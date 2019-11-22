@@ -1,4 +1,4 @@
-## Work in progress. 
+## Work in progress
 
 Currently an area to collect references, topics, or ideas that will be included in this document.
 
