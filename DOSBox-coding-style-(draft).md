@@ -15,8 +15,6 @@ When in doubt, assume 8 spaces per tab - but remember, that various tools will n
 
 *This does not apply to code in src/libs; follow rules in surrounding code in there.*
 
-Problems: C-style does not describe what to do with C++ constructor initializer lists nor parent classes; I suggest using 2 tabs (TODO: add examples).
-
 ## Breaking long lines and strings
 
 TODO
@@ -28,6 +26,24 @@ TODO
 Follow K&R style; follow kernel argumentation: [[kernel]](https://www.kernel.org/doc/html/v4.17/process/coding-style.html#placing-braces-and-spaces).
 
 Problems: Lots of DOSBox code (but seemingly not all) uses Java-style for function braces. C-style does not include rules for namespaces.
+
+### Formatting constructors
+C++ ctors are special because of initializer lists. K&R style does not apply directly, and placing opening
+brace in the same line as initializer list might result in reader conflating initializer list with c-tor body. 
+
+For this reason, (*when refactoring c-tors*), always use K&R style and always use **1 tab + 2 spaces** of indentation, this way:
+
+```
+Example::Example(int f, double b, int y)
+        : foo(f),
+          bar(b)
+{
+        for (auto &x : xs)
+                x = f + y;
+}
+```
+
+
 
 ## Order of includes
 
