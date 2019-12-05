@@ -35,11 +35,11 @@ For this reason, (*when refactoring c-tors*), always use K&R style and always us
 
 ```
 Example::Example(int f, double b, int y)
-        : foo(f),
-          bar(b)
+	: foo(f),
+	  bar(b)
 {
-        for (auto &x : xs)
-                x = f + y;
+	for (auto &x : xs)
+		x = f + y;
 }
 ```
 
