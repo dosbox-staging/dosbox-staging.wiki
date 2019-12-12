@@ -16,3 +16,5 @@ List of DOSBox forks:
   - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/)
   - [jDosbox](https://sourceforge.net/projects/jdosbox/)
   - [Naclbox](http://www.naclbox.com/) ([patche series](http://www.naclbox.com/about/thestart))
+
+List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
