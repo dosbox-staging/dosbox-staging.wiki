@@ -1,0 +1,18 @@
+List of DOSBox forks:
+
+- [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
+  - [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
+  - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x))
+  - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum))
+  - [duganchen/dosbox](https://github.com/duganchen/dosbox)
+  - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
+    - [ant-222/DOSBox-pixel-perfect](https://github.com/ant-222/DOSBox-pixel-perfect)
+  - [DOSBox with Long File Name support](https://sourceforge.net/projects/dosbox-svn-lfn/)
+  - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) (source on demand)
+  - [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) (source not public, project does not mention it at all)
+  - [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox)
+  - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
+  - [dbDOS](https://dbdos.com/) (according to Wikipedia)
+  - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/)
+  - [jDosbox](https://sourceforge.net/projects/jdosbox/)
+  - [Naclbox](http://www.naclbox.com/) ([patche series](http://www.naclbox.com/about/thestart))
