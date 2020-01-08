@@ -11,6 +11,7 @@ List of DOSBox forks:
   - [DOSBox with Long File Name support](https://sourceforge.net/projects/dosbox-svn-lfn/)
   - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) (source on demand)
   - [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) (source not public, project does not mention it at all)
+    - [gururise/dosbox](https://github.com/gururise/dosbox) (source dump of DosBox Turbo)
   - [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox)
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [dbDOS](https://dbdos.com/) (according to Wikipedia)
