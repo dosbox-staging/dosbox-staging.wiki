@@ -11,3 +11,20 @@ Regarding examples of a thorough governance approach, this Stack overflow answer
 - https://softwareengineering.stackexchange.com/questions/155488/ive-inherited-200k-lines-of-spaghetti-code-what-now/155505#155505
 
    **Note**: OP's question regarding spaghetti code does not apply here or to DOSBox SVN/upstream; it's the answer that provides a lot of value.
+
+
+How to reference content from an external author:
+
+1. Attribute the commit to the author using `commit --author="Firstname Lastname <user@email.address.org>".
+
+2. In the commit message body, do not mention the author by name or email, as they are already formally attributed as the commit author. 
+
+3. Postfix the commit's message body with an empty line followed by `Imported-from: URL`, for example:
+
+```
+... Prior commit message paragraphs.
+
+Imported-from: https://sourceforge.net/p/dosbox/patches/287/
+``` (EOF)
+
+All code imported from external sources is being marked this way, which should make it easy to automate various tasks in the future.
