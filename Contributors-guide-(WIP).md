@@ -1,10 +1,14 @@
-## Work in progress
+# Work in progress
 
 Currently an area to collect references, topics, or ideas that will be included in this document.
+
+## Script Locations
 
 Regarding where to put scripts:
  - https://github.com/dreamer/dosbox-staging/pull/48#discussion_r349174003
 
+
+## Governance Approach (example)
 
 Regarding examples of a thorough governance approach, this Stack overflow answer provides many well-reasoned topics:
 
@@ -13,7 +17,7 @@ Regarding examples of a thorough governance approach, this Stack overflow answer
    **Note**: OP's question regarding spaghetti code does not apply here or to DOSBox SVN/upstream; it's the answer that provides a lot of value.
 
 
-How to reference content from an external author:
+## Referencing works from external authors
 
 1. Attribute the commit to the author using `commit --author="Firstname Lastname <user@email.address.org>".
 
@@ -25,6 +29,7 @@ How to reference content from an external author:
 ... Prior commit message paragraphs.
 
 Imported-from: https://sourceforge.net/p/dosbox/patches/287/
-``` (EOF)
+```
+(EOF)
 
 All code imported from external sources is being marked this way, which should make it easy to automate various tasks in the future.
