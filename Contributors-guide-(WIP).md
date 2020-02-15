@@ -19,7 +19,7 @@ Regarding examples of a thorough governance approach, this Stack overflow answer
 
 ## Referencing works from external authors
 
-1. Attribute the commit to the author using `commit --author="Firstname Lastname <user@email.address.org>".
+1. Attribute the commit to the author using `commit --author="Firstname Lastname <user@email.address.org>"`.
 
 2. In the commit message body, do not mention the author by name or email, as they are already formally attributed as the commit author. 
 
