@@ -1,19 +1,19 @@
 | Game  | Screenshot | Comments  | autotype  |
 |:---|---|:---|:---|
-| 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  |   | -w 1 -p 0.5 y |
-| AD&D Dragon Strike | ![dragon](https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png)  |   | -w 1.5 -p 0.5 4 |
-| AD&D Legend I Eye of the Beholder | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  |   | -w 2 -p 0.5 4 1 y  |
-| Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png)  |   | -w 2 -p 0.5 n |
-| BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  |   | -w 1 -p 0.5 2 3 3 |
-| California Games II | ![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png)  |   | -w 2 -p 0.5 4 |
-| Chip's Challenge | ![chip](https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png)  |   | -w 2 -p 0.5 4 a k enter |
-| Countdown | ![count](https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png)  |   | -w 2 -p 0.5 1 4 2 4 |
-| Crime Wave | ![2020-03-29_14-41](https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png)  |   | -w 2 -p 0.5 enter enter |
-| Disney's Beauty and the Beast | ![beauty](https://user-images.githubusercontent.com/1557255/77862059-e99f7f80-71cd-11ea-8e6f-a59a2e6938d9.png)  |   | -w 1.5 -p 0.5 f1 f1 |
-| DuckTales The Quest for Gold | ![duck](https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png)  |   | -w 2 -p 0.5 n n n |
-| Earthworm Jim | ![ewg](https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png)  |   | -w 2 -p 0.5 2 |
-| Elite II Frontier | ![e2](https://user-images.githubusercontent.com/1557255/77862065-f6bc6e80-71cd-11ea-9e8b-8538b9fbd655.png)  |   | -w 3 -p 0.5 enter 1 1 |
-| Elite I Plus | ![e1-2](https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png)  |   | -w 2 -p 0.5 r m 1 1 enter |
+| 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | -w 1 -p 0.5 y |
+| AD&D Dragon Strike | ![dragon](https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png)  | Select VGA | -w 1.5 -p 0.5 4 |
+| AD&D Legend I Eye of the Beholder | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, Mouse  | -w 2 -p 0.5 4 1 y  |
+| Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png)  | Confirm controls | -w 2 -p 0.5 n |
+| BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | -w 1 -p 0.5 2 3 3 |
+| California Games II | ![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png)  | Select VGA  | -w 2 -p 0.5 4 |
+| Chip's Challenge | ![chip](https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png)  | Select VGA, Roland, and Keyboard  | -w 2 -p 0.5 4 a k enter |
+| Countdown | ![count](https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png)  | Select mouse, SoundBlaster, 220H, and IRQ-7 | -w 2 -p 0.5 1 4 2 4 |
+| Crime Wave | ![2020-03-29_14-41](https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png)  | Skip copy-protection | -w 2 -p 0.5 enter enter |
+| Disney's Beauty and the Beast | ![beauty](https://user-images.githubusercontent.com/1557255/77862059-e99f7f80-71cd-11ea-8e6f-a59a2e6938d9.png)  | Launch game  | -w 1.5 f1 |
+| DuckTales The Quest for Gold | ![duck](https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png)  | Skip crack and use keyboard | -w 2 -p 0.5 enter n |
+| Earthworm Jim | ![ewg](https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png)  | Select VGA | -w 2 2 |
+| Elite II Frontier | ![e2](https://user-images.githubusercontent.com/1557255/77862065-f6bc6e80-71cd-11ea-9e8b-8538b9fbd655.png)  | Skip Crack and select Roland MT-32  | -w 3 -p 0.5 enter 1 |
+| Elite I Plus | ![e1-2](https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png)  | Select Roland MT-32, VGA, and enter copy-protection | -w 2 -p 0.5 r m 1 1 enter |
 | F-117A Nighthawk Stealth Fighter 20 | ![f117](https://user-images.githubusercontent.com/1557255/77862075-0340c700-71ce-11ea-80c3-b068aaf9a4d1.png)  |   | -w 2 -p 0.5 n 3 |
 | F-19 Stealth Fighter | ![f19](https://user-images.githubusercontent.com/1557255/77862078-0936a800-71ce-11ea-92dc-0339e0fbfc51.png)  |   | -w 2 -p 0.5 n 1 |
 | Fascination | ![fasc](https://user-images.githubusercontent.com/1557255/77862079-0d62c580-71ce-11ea-899a-07c86f5235bc.png)  |   | -w 3 -p 1 enter enter |
