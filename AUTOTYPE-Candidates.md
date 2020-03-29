@@ -1,39 +1,39 @@
 | Game  | Screenshot | Comments  | autotype  |
 |:---|---|:---|:---|
-| 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | -w 1 -p 0.5 y |
-| AD&D Dragon Strike | ![dragon](https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png)  | Select VGA | -w 1.5 -p 0.5 4 |
-| AD&D Legend I Eye of the Beholder | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, Mouse  | -w 2 -p 0.5 4 1 y  |
-| Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png)  | Confirm controls | -w 2 -p 0.5 n |
-| BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | -w 1 -p 0.5 2 3 3 |
-| California Games II | ![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png)  | Select VGA  | -w 2 -p 0.5 4 |
-| Chip's Challenge | ![chip](https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png)  | Select VGA, Roland, and Keyboard  | -w 2 -p 0.5 4 a k enter |
-| Countdown | ![count](https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png)  | Select mouse, SoundBlaster, 220H, and IRQ-7 | -w 2 -p 0.5 1 4 2 4 |
-| Crime Wave | ![2020-03-29_14-41](https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png)  | Skip copy-protection | -w 2 -p 0.5 enter enter |
+| 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | -w 1 -p y |
+| AD&D Dragon Strike | ![dragon](https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png)  | Select VGA | -w 1.5 4 |
+| AD&D Legend I Eye of the Beholder | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, Mouse  | 4 1 y  |
+| Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png)  | Confirm controls | n |
+| BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | -w 1 2 3 3 |
+| California Games II | ![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png)  | Select VGA  | 4 |
+| Chip's Challenge | ![chip](https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png)  | Select VGA, Roland, and Keyboard  | 4 a k enter |
+| Countdown | ![count](https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png)  | Select mouse, SoundBlaster, 220H, and IRQ-7 | 1 4 2 4 |
+| Crime Wave | ![2020-03-29_14-41](https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png)  | Skip copy-protection | enter enter |
 | Disney's Beauty and the Beast | ![beauty](https://user-images.githubusercontent.com/1557255/77862059-e99f7f80-71cd-11ea-8e6f-a59a2e6938d9.png)  | Launch game  | -w 1.5 f1 |
-| DuckTales The Quest for Gold | ![duck](https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png)  | Skip crack and use keyboard | -w 2 -p 0.5 enter n |
-| Earthworm Jim | ![ewg](https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png)  | Select VGA | -w 2 2 |
-| Elite II Frontier | ![e2](https://user-images.githubusercontent.com/1557255/77862065-f6bc6e80-71cd-11ea-9e8b-8538b9fbd655.png)  | Skip Crack and select Roland MT-32  | -w 3 -p 0.5 enter 1 |
-| Elite I Plus | ![e1-2](https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png)  | Select Roland MT-32, VGA, and enter copy-protection | -w 2 -p 0.5 r m 1 1 enter |
+| DuckTales The Quest for Gold | ![duck](https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png)  | Skip crack and use keyboard | enter n |
+| Earthworm Jim | ![ewg](https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png)  | Select VGA | 2 |
+| Elite II Frontier | ![e2](https://user-images.githubusercontent.com/1557255/77862065-f6bc6e80-71cd-11ea-9e8b-8538b9fbd655.png)  | Skip Crack and select Roland MT-32  | -w 3 enter 1 |
+| Elite I Plus | ![e1-2](https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png)  | Select Roland MT-32, VGA, and enter copy-protection | r m 1 1 enter |
 | F-117A Nighthawk Stealth Fighter 20 | ![f117](https://user-images.githubusercontent.com/1557255/77862075-0340c700-71ce-11ea-80c3-b068aaf9a4d1.png)  |   | -w 2 -p 0.5 n 3 |
-| F-19 Stealth Fighter | ![f19](https://user-images.githubusercontent.com/1557255/77862078-0936a800-71ce-11ea-92dc-0339e0fbfc51.png)  |   | -w 2 -p 0.5 n 1 |
+| F-19 Stealth Fighter | ![f19](https://user-images.githubusercontent.com/1557255/77862078-0936a800-71ce-11ea-92dc-0339e0fbfc51.png)  |   | n 1 |
 | Fascination | ![fasc](https://user-images.githubusercontent.com/1557255/77862079-0d62c580-71ce-11ea-899a-07c86f5235bc.png)  |   | -w 3 -p 1 enter enter |
 | Fire Power | ![fire](https://user-images.githubusercontent.com/1557255/77862081-105db600-71ce-11ea-909f-69e9d6ff1c21.png)  |   | -w 1 -p 0.5 e |
-| Jimmy White's Whirlwind Snooker |  ![jimmy](https://user-images.githubusercontent.com/1557255/77862082-13f13d00-71ce-11ea-9b55-274e297e40d7.png) |   | -w 2 -p 0.5 2 2 2 |
+| Jimmy White's Whirlwind Snooker |  ![jimmy](https://user-images.githubusercontent.com/1557255/77862082-13f13d00-71ce-11ea-9b55-274e297e40d7.png) |   | 2 2 2 |
 | Leisure Suit Larry II | ![lsl2](https://user-images.githubusercontent.com/1557255/77862084-1b184b00-71ce-11ea-9e47-8967597e1c84.png)  |   | -w 1 -p 0.3 5 5 5 5 5 enter |
-| Lightspeed | ![ls](https://user-images.githubusercontent.com/1557255/77862088-1f446880-71ce-11ea-9adc-901150b70170.png)  |   | -w 2 -p 0.5 1 5 |
-| Lost Dutchman Mine | ![lost](https://user-images.githubusercontent.com/1557255/77862091-22d7ef80-71ce-11ea-88b4-39cdd6b746d6.png)  |   | -w 2 -p 0.5 4 |
-| M1 Tank Platoon | ![m1](https://user-images.githubusercontent.com/1557255/77862093-27040d00-71ce-11ea-8736-023a82fe6019.png)  |   | -w 2 -p 0.5 5 3 2 n |
+| Lightspeed | ![ls](https://user-images.githubusercontent.com/1557255/77862088-1f446880-71ce-11ea-9adc-901150b70170.png)  |   | 1 5 |
+| Lost Dutchman Mine | ![lost](https://user-images.githubusercontent.com/1557255/77862091-22d7ef80-71ce-11ea-88b4-39cdd6b746d6.png)  |   | 4 |
+| M1 Tank Platoon | ![m1](https://user-images.githubusercontent.com/1557255/77862093-27040d00-71ce-11ea-8736-023a82fe6019.png)  |   | 5 3 2 n |
 | Mystic Towers | ![myst](https://user-images.githubusercontent.com/1557255/77862097-2b302a80-71ce-11ea-819b-446afe1b14f3.png)  |   | -w 1.5 -p 1 1 1 1 |
 | Panza Kick Boxing | ![panz](https://user-images.githubusercontent.com/1557255/77862098-2ec3b180-71ce-11ea-85f0-6d795e2d48d2.png)  |   | -w 2 -p 0.5 f3 f6 |
 | Predator 2 | ![pred22](https://user-images.githubusercontent.com/1557255/77862105-3420fc00-71ce-11ea-92f1-d860bbe44e11.png)  |   | -w 2 -p 0.7 enter g s |
-| Prehistorik 2 | ![prehist](https://user-images.githubusercontent.com/1557255/77862108-384d1980-71ce-11ea-889e-2303cde4ab75.png)  |   | -w 4 -p 5 enter quote quote quote quote enter enter |
+| Prehistorik 2 | ![prehist](https://user-images.githubusercontent.com/1557255/77862108-384d1980-71ce-11ea-889e-2303cde4ab75.png)  |   | -w 4 -p 3 enter enter enter enter|
 | Quarantine | ![quar](https://user-images.githubusercontent.com/1557255/77862110-3be0a080-71ce-11ea-9452-b4ced0289ea4.png)  |   | -w 6 -p 0.3 1 1 1 enter enter |
-| Realms | ![realm](https://user-images.githubusercontent.com/1557255/77862111-3f742780-71ce-11ea-9fcc-160dc5afffd0.png)  |   | -w 2 -p 0.5 3 2 4 |
-| Red Storm Rising | ![red](https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png)  |   | -w 2 -p 0.5 n 4 4 |
-| Sid Meier's Civilization | ![civ](https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png)  |   | -w 1 -p 0.2 1 5 1 |
-| Street Rod 2 The Next Generation |   |   | -w 1 -p 0.5 3 1 |
-| Supaplex | ![supa](https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png)  |   | -w 10 -p 0.5 0 0 0 enter |
+| Realms | ![realm](https://user-images.githubusercontent.com/1557255/77862111-3f742780-71ce-11ea-9fcc-160dc5afffd0.png)  |   | 3 2 4 |
+| Red Storm Rising | ![red](https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png)  |   | n 4 4 |
+| Sid Meier's Civilization | ![civ](https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png)  |   | -w 1 -p 0.3 1 5 1 |
+| Street Rod 2 The Next Generation |   |   | -w 1 3 1 |
+| Supaplex | ![supa](https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png)  |   | -w 10 0 0 0 enter |
 | Super Street Fighter II Turbo | ![sf2](https://user-images.githubusercontent.com/1557255/77862129-5450bb00-71ce-11ea-96b5-f5bf1c920f15.png)  |   | -w 4 -p 1 g e n e s i s enter |
 | Sword of the Samurai | ![sword](https://user-images.githubusercontent.com/1557255/77862133-59156f00-71ce-11ea-8fb0-09351a384fa4.png)  |   | -w 2 -p 1 enter n n 1 5 |
-| Tetris Classic | ![tetris](https://user-images.githubusercontent.com/1557255/77862136-5dda2300-71ce-11ea-9040-53268f22fd27.png)  |   | -w 1 -p 0.5 1 1 0 enter |
-| The Hitchhiker's Guide to the Galaxy | ![hitch](https://user-images.githubusercontent.com/1557255/77862137-629ed700-71ce-11ea-9cab-c7ac5953d074.png)  |   | -w 2 -p 0.5 y |
+| Tetris Classic | ![tetris](https://user-images.githubusercontent.com/1557255/77862136-5dda2300-71ce-11ea-9040-53268f22fd27.png)  |   | -w 1 1 1 0 enter |
+| The Hitchhiker's Guide to the Galaxy | ![hitch](https://user-images.githubusercontent.com/1557255/77862137-629ed700-71ce-11ea-9cab-c7ac5953d074.png)  |   | y |
