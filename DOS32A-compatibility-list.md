@@ -45,7 +45,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Duke Nukem 3D | CD | duke3d.exe    | ✔️ |
 | Dungeon Keeper | CD/GoG| keeper.exe    | ✔️ |
 | Earthworm Jim| GoG | ewj.exe    | ✔️ |
-| Ecstatica | CD | dos4gw.exe    | ❌  |
+| Ecstatica | CD | dos4gw.exe    | ❌  | crash with DOS/32A |
 | Ecstatica 2| CD | e2dos.exe    | ✔️ |
 | Exhumed (Powerslave) | CD | dos4gw.exe    | ✔️ |
 | Fade to Black | CD | delphine.exe    | ✔️ |
@@ -101,6 +101,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Settlers | CD | intro.exe / sett.exe | 🚧 |
 | Settlers 2 | CD | s2.exe / s2edit.exe | 🚧 |
 | Shadow Warrior | CD | setmain.exe / sw.exe | 🚧 |
+| Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
 | Silent Hunter | GoG | se.exe / sh.exe | 🚧 |
 | SimCity 2000 | GoG | sc2000.exe | ✔️ |
 | SimCity 2000 | CD | sc2000.exe | ❌ | with cd version + dos32a game crashes after few minutes of gameplay |
@@ -136,4 +137,3 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | X-COM II Terror from the Deep | CD | dos4gw.exe | 🚧 |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
 | Z | CD | dos4gw.exe | 🚧 |
-| Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
