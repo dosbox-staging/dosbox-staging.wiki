@@ -5,33 +5,36 @@ DOS/32A. Why? How? For protected mode games that use extenders, you can also gen
     hospital.exe: MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 
 # Games working with [DOS/32A](https://dos32a.narechk.net/index_en.html)
-Below games have been successfully tested using either original CD/disk image or their [GoG](https://www.gog.com/)/[Steam](https://store.steampowered.com/) equivalent.
 
-Format: \<game name\>/\<filename to replace extender\>/(tested with CD/GoG version(s))
-* **11th hour/v32.exe (needs further testing as game is presently crashing)**
-* Abuse/abuse.exe (CD/GoG)
-* AD&D Legend III Eye of the Beholder III Assault of Myth Drannor/interp.exe (GoG)
-* AD&D Ravenloft I Strahd's Possession/rloft/sinstall.exe (GoG)
-* Afterlife/alifedos.exe (CD/GoG)
-* Al-Qadim/genier.exe (CD)
-* Albion/main.exe (CD)
-* Alien Rampage/rampage.exe (GoG)
-* Anvil of Dawn/anvil.exe (CD/GoG)
-* Archon Ultra/archon.exe (GoG)
-* Archimedean Dynasty (Schleichfahrt)/dos4gw.exe (CD)
-* Archimedean Dynasty (Schleichfahrt)/setup.exe (CD)
-* Ascendancy/ascend.exe (CD)
-* Azrael's Tear/r.exe (CD)
-* Azrael's Tear/tm.exe (CD)
-* Blood/blood.exe (CD)
-* Caesar II/ps.exe (CD/GoG)
+| Game    | Version(s) tested | Filename to replace | Status | Comments |
+|     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
+| **11th hour**  | CD | v32.exe     | :construction: | game is presently crashing|
+| Abuse | CD/GoG | abuse.exe      | ✔️ |
+| AD&D Eye of the Beholder III | GoG | interp.exe      | ✔️ | Assault of Myth Drannor|
+| AD&D Ravenloft I | GoG | sinstall.exe      | ✔️ | Strahd's Possession|
+| Afterlife | CD/GoG | alifedos.exe      | ✔️ |
+| Al-Qadim | CD | genier.exe      | ✔️ |
+| Albion | CD | main.exe      | ✔️ | DOS/32A mandatory|
+| Alien Rampage | GoG | rampage.exe      | ✔️ |
+| Anvil of Dawn | CD/GoG | anvil.exe      | ✔️ | 
+| Archon Ultra | GoG | archon.exe      | ✔️ | 
+| Archimedean Dynasty (Schleichfahrt) | CD| dos4gw.exe /  setup.exe     | ✔️ | 
+| Ascendancy | CD | ascend.exe     | ✔️ | 
+| Azrael's Tear | CD | r.exe / tm.exe | ✔️ | 
+| Blood | CD | blood.exe    | ✔️ | 
+| Caesar II | CD/GoG | ps.exe   | ✔️ | 
+| Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
+| Carmageddon | CD | carma.exe    | ✔️ | 
+| Command & Conquer | GOG | game.exe    | ✔️ |
+| Command & Conquer | CD | _setup.exe    | :construction: |
+| Conquest Earth | CD | cemarker.exe / cestart.exe    | ❌ | crash with DOS/32A |
+| Constructor | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
+| Cybermage | CD | cm_lo.exe    | ✔️ |
+| Deadline | CD | deadline.exe    | ✔️ |
+
 * Call of Cthulhu Prisoner of Ice/cdrom/ice640.exe (CD/GoG)
-* Callahan's Crosstime Saloon/ccs.exe (GoG)
-* Carmageddon/carma.exe (CD)
-* Command & Conquer/game.exe (GOG)
-* **Command & Conquer/_setup.exe (needs confirmation)** (CD)
-* Cybermage/cm_lo.exe (CD)
-* Deadline/deadline.exe (CD)
+
+
 * Descent I/descentr.exe (GoG)
 * Descent I/setup.exe (GoG)
 * Descent II/descent2.exe (CD)
@@ -165,8 +168,7 @@ Format: \<game name\>/\<filename to replace extender\>/(tested with CD/GoG versi
 * **Z/dos4gw.exe (needs confirmation)** (CD)
 
 # Games not working with [DOS/32A](https://dos32a.narechk.net/index_en.html)
-* Conquest Earth/game will crash with DOS/32A (CD)
-* Constructor/game will crash with DOS/32A (CD)
+
 * Ecstatica/dos4gw.exe (CD)
 * Fatal Racing (Whiplash)/fatal.exe (CD)
 * Fatal Racing (Whiplash)/process.exe (CD)
