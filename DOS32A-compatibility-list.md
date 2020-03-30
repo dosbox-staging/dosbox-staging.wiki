@@ -66,7 +66,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Jungle Strike | GoG | playgdv.exe    | ✔️ |
 | KKND | CD/GoG | kknd.exe    | ✔️ | Krush Kill N Destroy |
 | LBA | CD | dos4gw.exe    | 🚧  |
-| LBA 2 | CD | dos4gw.exe    | 🚧  |
+| LBA 2 | CD | dos4gw.exe    | 🚧  | Twinsen's Odyssey |
 | Lighthouse | CD | sier.exe    | 🚧 |
 | Lost Vikings 2 | CD | lostv.exe / thevoice   | 🚧 |
 | MAX | CD/GoG | max104.exe / maxrun.exe    | ✔️ | Mechanized Assault & Exploration |
