@@ -27,7 +27,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Caesar II | CD/GoG | ps.exe   | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | carma.exe    | ✔️ | 
-| Command & Conquer | GOG | game.exe    | ✔️ |
+| Command & Conquer | GoG | game.exe    | ✔️ |
 | Command & Conquer | CD | _setup.exe    | :construction: |
 | Conquest Earth | CD | cemarker.exe / cestart.exe    | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
