@@ -10,7 +10,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 
 | Game    | Version(s) tested | Filename to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
-| **11th hour**  | CD | v32.exe     | :construction: | game is presently crashing|
+| **11th hour**  | CD | v32.exe     | 🚧 | game is presently crashing|
 | Abuse | CD/GoG | abuse.exe      | ✔️ |
 | AD&D Eye of the Beholder III | GoG | interp.exe      | ✔️ | Assault of Myth Drannor|
 | AD&D Ravenloft I | GoG | sinstall.exe      | ✔️ | Strahd's Possession|
@@ -33,147 +33,107 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Constructor | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
 | Cybermage | CD | cm_lo.exe    | ✔️ |
 | Deadline | CD | deadline.exe    | ✔️ |
-
-* Call of Cthulhu Prisoner of Ice/cdrom/ice640.exe (CD/GoG)
-
-
-* Descent I/descentr.exe (GoG)
-* Descent I/setup.exe (GoG)
-* Descent II/descent2.exe (CD)
-* Descent II/setup.exe (CD)
-* Discworld/dwb.exe (GoG)
-* Disney's The Jungle Book/jungle.exe (GoG)
-* Disney's The Lion King/lionking.exe (GoG)
-* Doom I/doom.exe (CD/GoG)
-* Doom 2/doom2.exe (CD)
-* Duke Nukem 3D/duke3d.exe (CD)
-* Dungeon Keeper/keeper.exe (CD/GoG)
-* Earthworm Jim/ewj.exe (GoG)
-* Ecstatica 2/e2dos.exe (CD)
-* Exhumed (Powerslave)/dos4gw.exe (CD)
-* Fade to Black/delphine.exe (CD/GoG)
-* Fallout/fallout.exe (CD/GoG)
-* Funtrack (Ignition)/maindos.exe (CD)
-* Genewars/dos4gw.exe (CD)
-* Great Naval Battles Vol IV Burning Steel, 1939-1942/gnb4.exe (CD/GoG)
-* Harvester/dos4gw.exe (CD)
-* Heretic/heretic.exe (CD)
-* Heroes of Might & Magic/heroes.exe (CD)
-* Heroes of Might & Magic 2/heroes2.exe (CD)
-* Hexen Beyond Heretic/hexen.exe (CD/GoG)
-* Hi Octane/dos4gw.exe (CD)
-* IndyCar Series/indycar.exe (GoG)
-* Jagged Alliance Deadly Games/dg.exe (CD/GoG)
-* Jagged Alliance/ja.exe (CD/GoG)
-* Jungle Strike/cdrom/playgdv.exe (GoG)
-* Jungle Strike/jungle/playgdv.exe (GoG)
-* Krush Kill N Destroy (kknd)/kknd.exe (CD/GoG)
-* **LBA/dos4gw.exe (needs confirmation)** (CD)
-* **LBA2/dos4gw.exe (needs confirmation)** (CD)
-* **Lighthouse/sier.exe (needs confirmation)** (CD)
-* **Lost Vikings 2/lostv.exe (needs confirmation)** (CD)
-* **Lost Vikings 2/thevoice.exe (needs confirmation)** (CD)
-* MAX Mechanized Assault & Exploration/max104.exe (CD/GoG)
-* MAX Mechanized Assault & Exploration/maxrun.exe (CD/GoG)
-* **Master of Orion 2/orion2.exe (needs confirmation)** (CD)
-* **Master of Orion 2/setsound.exe (needs confirmation)** (CD)
-* MDK/mdk.exe (CD/GoG)
-* **MechWarrior 2/dos4gw.exe (needs confirmation)** (CD)
-* **MechWarrior 2 Mercenaries/dos4gw.exe (needs confirmation)** (CD)
-* Mega Man X/mmx/mmxrun.exe (GoG)
-* **Mega Race 2/m.exe (needs confirmation)** (CD)
-* Micro Machines 2 Turbo Tournament/mm2/mm2.exe (GoG)
-* Micro Machines 2 Turbo Tournament/mm2/_mm2_.exe (GoG)
-* Millennia Altered Destinies/player.exe (GoG)
-* Millennia Altered Destinies/playern.exe (GoG)
-* Millennia Altered Destinies/_setup.exe (GoG)
-* **Need for Speed/dos4gw.exe (needs confirmation)** (CD)
-* NHL 95/hockey/hockey.exe (GoG)
-* **Orion Burger/burger.exe (needs confirmation)** (CD)
-* **Orion Burger/setup.exe (needs confirmation)** (CD)
-* Pizza Tycoon/pt.exe  (GoG)
-* Primal Rage/prage.exe (GoG)
-* **Privateer 2/dark.exe (needs confirmation)** (CD)
-* **Privateer 2/osi.exe (needs confirmation)** (CD)
-* **Quarantine/dos4gw.exe (needs confirmation)** (CD)
-* **Quarantine 2/rw.exe (needs confirmation)** (CD)
-* **Rama/sier.exe (needs confirmation)** (CD)
-* Raptor Call of the Shadows/rap.exe (CD/GoG)
-* Realms of Arkania III Shadows over Riva/riva.exe (GoG)
-* **Redneck Rampage/rr.exe (needs confirmation)** (CD)
-* **Redneck Rampage/setmain.exe (needs confirmation)** (CD)
-* **Redneck Rampage/rdhelp.exe (needs confirmation)** (CD)
-* **Redneck Rampage 2/ra.exe (needs confirmation)** (CD)
-* **Redneck Rampage 2/setmain.exe (needs confirmation)** (CD)
-* **Ripper/player.exe (needs confirmation)** (CD)
-* **Ripper/ripper.exe (needs confirmation)** (CD)
-* **Ripper/setup.exe (needs confirmation)** (CD)
-* Rise of the Triad Dark War/rott.exe (CD/GoG)
-* **Screamer/dos4gw.exe (needs confirmation)** (CD)
-* **Screamer 2/setup.exe (needs confirmation)** (CD)
-* **Screamer 2/start65h.exe (needs confirmation)** (CD)
-* **Screamer 2/start65l.exe (needs confirmation)** (CD)
-* **Screamer 2/starth.exe (needs confirmation)** (CD)
-* **Screamer 2/startl.exe (needs confirmation)** (CD)
-* **Screamer Rally/st.exe (needs confirmation)** (CD)
-* **Screamer Rally/starth.exe (needs confirmation)** (CD)
-* **Screamer Rally/startl.exe (needs confirmation)** (CD)
-* **Settlers/intro.exe (needs confirmation)** (CD)
-* **Settlers/sett.exe (needs confirmation)** (CD)
-* **Settlers 2/s2.exe (needs confirmation)** (CD)
-* **Settlers 2/s2edit.exe (needs confirmation)** (CD)
-* **Shadow Warrior/setmain.exe (needs confirmation)** (CD)
-* **Shadow Warrior/sw.exe (needs confirmation)** (CD)
-* Silent Hunter/silent/se.exe (GoG)
-* Silent Hunter/silent/sh.exe (GoG)
-* SimCity 2000/sc2000.exe (GoG)
-* SimIsle Missions in the Rainforest/simisle.exe (CD/GoG)
-* **Star Control 3/sc3.exe (needs confirmation)** (CD)
-* **Star Wars Dark Forces/dos4gw.exe (needs confirmation)** (CD)
-* **Star Wars Tie Fighter/dos4gw.exe (needs confirmation)** (CD)
-* Steel Panthers/steel.exe (GoG)
-* **Stonekeep/dos4gw.exe (needs confirmation)** (CD)
-* Strife/strife1.exe (CD/GoG)
-* **Syndicate Plus/dos4gw.exe (needs confirmation)** (CD)
-* **Syndicate Wars/dos4gw.exe (needs confirmation)** (CD)
-* **Tekwar/dos4gw.exe (needs confirmation)** (CD)
-* Terminal Velocity/tv/game.exe (CD/GoG)
-* **Terminator Future Shock/install.exe (needs confirmation)** (CD)
-* **Terminator Future Shock/shock.exe (needs confirmation)** (CD)
-* **Terminator Future Shock/setup.exe (needs confirmation)** (CD)
-* **Terminator Skynet/install.exe (needs confirmation)** (CD)
-* **Terminator Skynet/skynet.exe (needs confirmation)** (CD)
-* **Terminator Skynet/setup.exe (needs confirmation)** (CD)
-* **Terra Nova/__ff.exe (needs confirmation)** (CD)
-* **Terra Nova/info.exe (needs confirmation)** (CD)
-* The Elder Scrolls Chapter II - Daggerfall/fall.exe (CD/GoG)
-* The Horde/horde/horde.exe (GoG)
-* The Smurfs/smurfs.exe (GoG)
-* Theme Hospital/hospital.exe (CD/GoG)
-* **Time Commando/dos4gw.exe (needs confirmation)** (CD)
-* Tomb Raider I/tomb.exe (CD/GoG)
-* Wacky Wheels/setup.exe (GoG)
-* Wacky Wheels/ww.exe (GoG)
-* **Warcraft I/dos4gw.exe (needs confirmation)** (CD)
-* Warcraft II Tides of Darkness/war2.exe (CD/GoG)
-* **WitchHaven I/dos4gw.exe (needs confirmation)** (CD)
-* **WitchHaven II/wh2.exe (needs confirmation)** (CD)
-* **WitchHaven II/setup.exe (needs confirmation)** (CD)
-* World of Aden Thunderscape/main.exe (GoG)
-* World Rally Fever/rolling.exe (GoG)
-* **X-COM I (UFO)/dos4gw.exe (needs confirmation)** (CD)
-* **X-COM II Terror from the Deep/dos4gw.exe (needs confirmation)** (CD)
-* X-COM III Apocalypse/sound/player.exe (CD/GoG)
-* X-COM III Apocalypse/tacexe/tacp.exe (CD/GoG)
-* X-COM III Apocalypse/ufoexe/smkp.exe (CD/GoG)
-* X-COM III Apocalypse/ufoexe/ufo2p.exe (CD/GoG)
-* **Z/dos4gw.exe (needs confirmation)** (CD)
-
-# Games not working with [DOS/32A](https://dos32a.narechk.net/index_en.html)
-
-* Ecstatica/dos4gw.exe (CD)
-* Fatal Racing (Whiplash)/fatal.exe (CD)
-* Fatal Racing (Whiplash)/process.exe (CD)
-* Shadowcaster/game will crash with DOS/32A (CD)
-* SimCity 2000/sc2000.exe (CD - crash after a few minutes in-game)
-* Space Hulk/dos4gw.exe (CD)
+| Descent I | CD/GoG | descentr.exe    | ✔️ |
+| Descent I | CD/GoG | setup.exe    | ✔️ |
+| Descent II | CD | descent2.exe    | ✔️ |
+| Descent II | CD | setup.exe    | ✔️ |
+| Discworld | GoG | dwb.exe | ✔️ |
+| Disney's The Jungle Book| GoG | jungle.exe    | ✔️ |
+| Disney's The Lion King | GoG | lionking.exe    | ✔️ |
+| Doom I | CD/GoG | doom.exe | ✔️ |
+| Doom 2 | CD | doom2.exe | ✔️ |
+| Duke Nukem 3D | CD | duke3d.exe    | ✔️ |
+| Dungeon Keeper | CD/GoG| keeper.exe    | ✔️ |
+| Earthworm Jim| GoG | ewj.exe    | ✔️ |
+| Ecstatica | CD | dos4gw.exe    | ❌  |
+| Ecstatica 2| CD | e2dos.exe    | ✔️ |
+| Exhumed (Powerslave) | CD | dos4gw.exe    | ✔️ |
+| Fade to Black | CD | delphine.exe    | ✔️ |
+| Fallout | CD/GoG | fallout.exe    | ✔️ |
+| Fatal Racing (Whiplash) | CD | fatal.exe / process.exe    | ❌ | crash with DOS/32A |
+| Funtrack (Ignition) | CD | maindos.exe    | ✔️ |
+| Genewars | CD | dos4gw.exe    | ✔️ |
+| Great Naval Battles Vol IV Burning Steel | GoG | gnb4.exe    | ✔️ |
+| Harvester| CD | dos4gw.exe    | ✔️ |
+| Heretic| CD | heretic.exe    | ✔️ |
+| Heroes of Might & Magic| CD | heroes.exe    | ✔️ |
+| Heroes of Might & Magic 2| CD | heroes2.exe    | ✔️ |
+| Hexen | CD/GoG | hexen.exe    | ✔️ |
+| Hi Octane | CD | dos4gw.exe    | ✔️ |
+| IndyCar Series | GoG | indycar.exe    | ✔️ |
+| Jagged Alliance | CD/GoG | ja.exe    | ✔️ |
+| Jagged Alliance Deadly Games | CD/GoG | dg.exe    | ✔️ |
+| Jungle Strike | GoG | playgdv.exe    | ✔️ |
+| KKND | CD/GoG | kknd.exe    | ✔️ | Krush Kill N Destroy |
+| LBA | CD | dos4gw.exe    | 🚧  |
+| LBA 2 | CD | dos4gw.exe    | 🚧  |
+| Lighthouse | CD | sier.exe    | 🚧 |
+| Lost Vikings 2 | CD | lostv.exe / thevoice   | 🚧 |
+| MAX | CD/GoG | max104.exe / maxrun.exe    | ✔️ | Mechanized Assault & Exploration |
+| Master of Orion 2 | CD | orion2.exe / setsound.exe | 🚧 |
+| MDK | CD/GoG | mdk.exe    | ✔️ |
+| MechWarrior 2 | CD | dos4gw.exe    | 🚧 |
+| MechWarrior 2 Mercenaries | CD | dos4gw.exe    | 🚧 |
+| Mega Man X | GoG | mmxrun.exe    | ✔️ |
+| Mega Race 2 | CD| m.exe    | 🚧 |
+| Micro Machines 2 Turbo Tournament | GoG | mm2.exe / _mm2_.exe | ✔️ |
+| MDK | CD/GoG | mdk.exe    | ✔️ |
+| Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
+| Need for Speed | CD | dos4gw.exe    | 🚧 |
+| NHL 95 | GoG | hockey.exe | ✔️ |
+| Orion Burger | CD | burger.exe / setup.exe | 🚧 |
+| Pizza Tycoon | GoG | pt.exe | ✔️ |
+| Primal Rage | GoG | prage.exe    | ✔️ |
+| Prisoner of Ice | GoG | ice640.exe    | ✔️ |
+| Privateer 2 | CD | dark.exe / osi.exe | 🚧 |
+| Quarantine | CD | dos4gw.exe    | 🚧 |
+| Quarantine 2 | CD | rw.exe | 🚧 |
+| Rama | CD | sier.exe    | 🚧 |
+| Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
+| Realms of Arkania III | GoG | riva.exe | ✔️ | Shadows over Riva |
+| Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | 🚧 |
+| Redneck Rampage 2 | CD | ra.exe / setmain.exe | 🚧 | Redneck Rampage Rides Again |
+| Ripper | CD | player.exe / ripper.exe / setup.exe | 🚧 |
+| Rise of the Triad Dark War | CD/GoG | rott.exe    | ✔️ |
+| Screamer | CD | dos4gw.exe | 🚧 |
+| Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | 🚧 |
+| Screamer Rally | CD | st.exe / starth.exe / startl.exe | 🚧 |
+| Settlers | CD | intro.exe / sett.exe | 🚧 |
+| Settlers 2 | CD | s2.exe / s2edit.exe | 🚧 |
+| Shadow Warrior | CD | setmain.exe / sw.exe | 🚧 |
+| Silent Hunter | GoG | se.exe / sh.exe | 🚧 |
+| SimCity 2000 | GoG | sc2000.exe | ✔️ |
+| SimCity 2000 | CD | sc2000.exe | ❌ | with cd version + dos32a game crashes after few minutes of gameplay |
+| SimIsle | GoG | simisle.exe | ✔️ | Missions in the Rainforest |
+| Space Hulk | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| Star Control 3 | CD | sc3.exe | 🚧 |
+| Star Wars Dark Forces | CD | dos4gw.exe | 🚧 |
+| Star Wars Tie Fighter | CD | dos4gw.exe | 🚧 |
+| Steel Panthers | GoG | steel.exe | ✔️ |
+| Stonekeep | CD | dos4gw.exe | 🚧 |
+| Strife | CD/GoG | strife1.exe | 🚧 |
+| Syndicate Plus | CD | dos4gw.exe | 🚧 |
+| Syndicate Wars | CD | dos4gw.exe | 🚧 |
+| Tekwar | CD | dos4gw.exe | 🚧 |
+| Terminal Velocity | CD/GoG | game.exe | ✔️ |
+| Terminator Future Shock | CD | install.exe / shock.exe / setup.exe | 🚧 |
+| Terminator Skynet | CD | install.exe / skynet.exe / setup.exe | 🚧 |
+| Terra Nova | CD | __ff.exe / info.exe | 🚧 |
+| The Elder Scrolls Daggerfall | CD/GoG | fall.exe | ✔️ |
+| The Horde | GoG | horde.exe | ✔️ |
+| The Smurfs | GoG | smurfs.exe | ✔️ |
+| Theme Hospital | CD/GoG | hospital.exe | ✔️ |
+| Time Commando | CD | dos4gw.exe | 🚧 |
+| Tomb Raider I | CD/GoG | tomb.exe | ✔️ |
+| Wacky Wheels | GoG | ww.exe | ✔️ |
+| Warcraft I | CD | dos4gw.exe | 🚧 |
+| Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
+| Witchaven I | CD | dos4gw.exe | 🚧 |
+| Witchaven II | CD | wh2.exe / setup.exe | 🚧 |
+| World of Aden Thunderscape | GoG | main.exe | ✔️ |
+| World Rally Fever | GoG | rolling.exe | ✔️ |
+| X-COM I (UFO)| CD | dos4gw.exe | 🚧 |
+| X-COM II Terror from the Deep | CD | dos4gw.exe | 🚧 |
+| X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
+| Z | CD | dos4gw.exe | 🚧 |
+| Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
