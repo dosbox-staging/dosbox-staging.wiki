@@ -20,7 +20,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Alien Rampage | GoG | rampage.exe      | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe      | ✔️ | 
 | Archon Ultra | GoG | archon.exe      | ✔️ | 
-| Archimedean Dynasty (Schleichfahrt) | CD| dos4gw.exe /  setup.exe     | ✔️ | 
+| Archimedean Dynasty | CD| dos4gw.exe /  setup.exe     | ✔️ | Schleichfahrt |
 | Ascendancy | CD | ascend.exe     | ✔️ | 
 | Azrael's Tear | CD | r.exe / tm.exe | ✔️ | 
 | Blood | CD | blood.exe    | ✔️ | 
@@ -47,17 +47,17 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Earthworm Jim| GoG | ewj.exe    | ✔️ |
 | Ecstatica | CD | dos4gw.exe    | ❌  | crash with DOS/32A |
 | Ecstatica 2| CD | e2dos.exe    | ✔️ |
-| Exhumed (Powerslave) | CD | dos4gw.exe    | ✔️ |
+| Exhumed | CD | dos4gw.exe    | ✔️ |  Powerslave |
 | Fade to Black | CD | delphine.exe    | ✔️ |
 | Fallout | CD/GoG | fallout.exe    | ✔️ |
-| Fatal Racing (Whiplash) | CD | fatal.exe / process.exe    | ❌ | crash with DOS/32A |
-| Funtrack (Ignition) | CD | maindos.exe    | ✔️ |
+| Fatal Racing | CD | fatal.exe / process.exe    | ❌ | Whiplash - crash with DOS/32A |
+| Funtrack | CD | maindos.exe    | ✔️ | Ignition |
 | Genewars | CD | dos4gw.exe    | ✔️ |
 | Great Naval Battles Vol IV Burning Steel | GoG | gnb4.exe    | ✔️ |
 | Harvester| CD | dos4gw.exe    | ✔️ |
 | Heretic| CD | heretic.exe    | ✔️ |
-| Heroes of Might & Magic| CD | heroes.exe    | ✔️ |
-| Heroes of Might & Magic 2| CD | heroes2.exe    | ✔️ |
+| Heroes of Might & Magic | CD | heroes.exe    | ✔️ |
+| Heroes of Might & Magic 2 | CD | heroes2.exe    | ✔️ |
 | Hexen | CD/GoG | hexen.exe    | ✔️ |
 | Hi Octane | CD | dos4gw.exe    | ✔️ |
 | IndyCar Series | GoG | indycar.exe    | ✔️ |
@@ -120,7 +120,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Terminator Future Shock | CD | install.exe / shock.exe / setup.exe | 🚧 |
 | Terminator Skynet | CD | install.exe / skynet.exe / setup.exe | 🚧 |
 | Terra Nova | CD | __ff.exe / info.exe | 🚧 |
-| The Elder Scrolls Daggerfall | CD/GoG | fall.exe | ✔️ |
+| The Elder Scrolls 2 Daggerfall | CD/GoG | fall.exe | ✔️ |
 | The Horde | GoG | horde.exe | ✔️ |
 | The Smurfs | GoG | smurfs.exe | ✔️ |
 | Theme Hospital | CD/GoG | hospital.exe | ✔️ |
@@ -133,7 +133,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Witchaven II | CD | wh2.exe / setup.exe | 🚧 |
 | World of Aden Thunderscape | GoG | main.exe | ✔️ |
 | World Rally Fever | GoG | rolling.exe | ✔️ |
-| X-COM I (UFO)| CD | dos4gw.exe | 🚧 |
+| X-COM I | CD | dos4gw.exe | 🚧 | UFO |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | 🚧 |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
 | Z | CD | dos4gw.exe | 🚧 |
