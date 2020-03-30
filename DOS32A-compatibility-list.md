@@ -20,15 +20,14 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Alien Rampage | GoG | rampage.exe      | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe      | ✔️ | 
 | Archon Ultra | GoG | archon.exe      | ✔️ | 
-| Archimedean Dynasty | CD| dos4gw.exe /  setup.exe     | ✔️ | Schleichfahrt |
+| Archimedean Dynasty | CD | dos4gw.exe /  setup.exe     | ✔️ | Schleichfahrt |
 | Ascendancy | CD | ascend.exe     | ✔️ | 
 | Azrael's Tear | CD | r.exe / tm.exe | ✔️ | 
 | Blood | CD | blood.exe    | ✔️ | 
 | Caesar II | CD/GoG | ps.exe   | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | carma.exe    | ✔️ | 
-| Command & Conquer | GoG | game.exe    | ✔️ |
-| Command & Conquer | CD | _setup.exe    | :construction: |
+| Command & Conquer | CD/GoG | game.exe / game.dat (cd) | ✔️ | CD version the file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe    | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
 | Cybermage | CD | cm_lo.exe    | ✔️ |
@@ -65,10 +64,10 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Jagged Alliance Deadly Games | CD/GoG | dg.exe    | ✔️ |
 | Jungle Strike | GoG | playgdv.exe    | ✔️ |
 | KKND | CD/GoG | kknd.exe    | ✔️ | Krush Kill N Destroy |
-| LBA | CD | dos4gw.exe    | 🚧  |
-| LBA 2 | CD | dos4gw.exe    | 🚧  | Twinsen's Odyssey |
-| Lighthouse | CD | sier.exe    | 🚧 |
-| Lost Vikings 2 | CD | lostv.exe / thevoice   | 🚧 |
+| LBA | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
+| LBA 2 | CD | dos4gw.exe    | ✔️  | Twinsen's Odyssey |
+| Lighthouse | CD | sier.exe    | ❌ | crash with DOS/32A |
+| Lost Vikings 2 | CD | lostv.exe / thevoice   | ✔️ |
 | MAX | CD/GoG | max104.exe / maxrun.exe    | ✔️ | Mechanized Assault & Exploration |
 | Master of Orion 2 | CD | orion2.exe / setsound.exe | 🚧 |
 | MDK | CD/GoG | mdk.exe    | ✔️ |
