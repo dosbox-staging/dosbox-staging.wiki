@@ -3,7 +3,7 @@ DOS/32A. Why? How? For protected mode games that use extenders, you can also gen
 
 ```
 $ file hospital.exe
-hospital.exe: MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
+MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 ```
 
 # Games working with [DOS/32A](https://dos32a.narechk.net/index_en.html)
