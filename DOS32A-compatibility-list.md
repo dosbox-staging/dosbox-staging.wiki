@@ -6,7 +6,7 @@ $ file hospital.exe
 MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 ```
 
-# Games working with [DOS/32A](https://dos32a.narechk.net/index_en.html)
+# List
 
 | Game    | Version(s) tested | Filename to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
