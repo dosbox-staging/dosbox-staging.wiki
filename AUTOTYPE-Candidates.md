@@ -1,6 +1,6 @@
 @nemo93: 
 * Blues Brothers (ask you to select between EGA/VGA and CGA with (E) or (C) - sorry I have no screenshot :( 
-* You may also have Lost Vikings (needs to check).
+* You may also have Lost Vikings (need to check).
 
 
 | Game  | Screenshot | Comments  | autotype  |
