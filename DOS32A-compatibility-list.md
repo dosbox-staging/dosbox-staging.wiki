@@ -10,7 +10,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 
 | Game    | Version(s) tested | Filename to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
-| **11th hour**  | CD | v32.exe     | 🚧 | game is presently crashing|
+| 11th hour | CD | v32.exe     | 🚧 | game is presently crashing|
 | Abuse | CD/GoG | abuse.exe      | ✔️ |
 | AD&D Eye of the Beholder III | GoG | interp.exe      | ✔️ | Assault of Myth Drannor|
 | AD&D Ravenloft I | GoG | sinstall.exe      | ✔️ | Strahd's Possession|
