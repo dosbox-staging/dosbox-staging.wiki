@@ -1,3 +1,6 @@
+@nemo93: Blues Brothers (ask you to select between EGA/VGA and CGA with (E) or (C) - sorry I have no screenshot :( You may also have Lost Vikings (needs to check).
+
+
 | Game  | Screenshot | Comments  | autotype  |
 |:---|---|:---|:---|
 | 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | -w 1 -p y |
