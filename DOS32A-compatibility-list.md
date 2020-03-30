@@ -1,4 +1,4 @@
-DOS/32A is a free, open-source DOS Extender which can be used as a drop-in replacement for the popular DOS/4GW DOS Extender and compatibles. Please read [this page](https://www.dosbox.com/wiki/TOOLS:DOS32A) to get further details as well as a step-by-step guide on how to proceed.
+[DOS/32A](https://dos32a.narechk.net/index_en.html) is a free, open-source DOS Extender which can be used as a drop-in replacement for the popular DOS/4GW DOS Extender and compatibles. Please read [this page](https://www.dosbox.com/wiki/TOOLS:DOS32A) to get further details as well as a step-by-step guide on how to proceed.
 
 ```
 $ file hospital.exe
