@@ -1,5 +1,4 @@
-# Intro
-DOS/32A. Why? How? For protected mode games that use extenders, you can also generally disable ems, which is generally more stable.
+DOS/32A is a free, open-source DOS Extender which can be used as a drop-in replacement for the popular DOS/4GW DOS Extender and compatibles. Please read [this page](https://www.dosbox.com/wiki/TOOLS:DOS32A) to get further details as well as a step-by-step guide on how to proceed.
 
 ```
 $ file hospital.exe
