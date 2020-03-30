@@ -24,7 +24,7 @@
 | Fascination | ![fasc](https://user-images.githubusercontent.com/1557255/77862079-0d62c580-71ce-11ea-899a-07c86f5235bc.png)  |   | -w 3 -p 1 enter enter |
 | Fire Power | ![fire](https://user-images.githubusercontent.com/1557255/77862081-105db600-71ce-11ea-909f-69e9d6ff1c21.png)  |   | -w 1 -p 0.5 e |
 | Jimmy White's Whirlwind Snooker |  ![jimmy](https://user-images.githubusercontent.com/1557255/77862082-13f13d00-71ce-11ea-9b55-274e297e40d7.png) |   | 2 2 2 |
-| Leisure Suit Larry II | ![lsl2](https://user-images.githubusercontent.com/1557255/77862084-1b184b00-71ce-11ea-9e47-8967597e1c84.png)  |   | -w 1 -p 0.3 5 5 5 5 5 enter |
+| Leisure Suit Larry II | ![lsl2](https://user-images.githubusercontent.com/1557255/77862084-1b184b00-71ce-11ea-9e47-8967597e1c84.png)  |   | -w 1 -p 0.3 0 7 2 4 enter |
 | Lightspeed | ![ls](https://user-images.githubusercontent.com/1557255/77862088-1f446880-71ce-11ea-9adc-901150b70170.png)  |   | 1 5 |
 | Lost Dutchman Mine | ![lost](https://user-images.githubusercontent.com/1557255/77862091-22d7ef80-71ce-11ea-88b4-39cdd6b746d6.png)  |   | 4 |
 | M1 Tank Platoon | ![m1](https://user-images.githubusercontent.com/1557255/77862093-27040d00-71ce-11ea-8736-023a82fe6019.png)  |   | 5 3 2 n |
