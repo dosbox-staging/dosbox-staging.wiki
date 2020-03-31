@@ -124,7 +124,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | The Horde | GoG | horde.exe | ✔️ |
 | The Smurfs | GoG | smurfs.exe | ✔️ |
 | Theme Hospital | CD/GoG | hospital.exe | ✔️ |
-| Time Commando | CD | dos4gw.exe | 🚧 |
+| Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Tomb Raider I | CD/GoG | tomb.exe | ✔️ |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
