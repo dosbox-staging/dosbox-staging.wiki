@@ -69,30 +69,30 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Lighthouse | CD | sier.exe    | ❌ | crash with DOS/32A |
 | Lost Vikings 2 | CD | lostv.exe / thevoice   | ✔️ |
 | MAX | CD/GoG | max104.exe / maxrun.exe    | ✔️ | Mechanized Assault & Exploration |
-| Master of Orion 2 | CD | orion2.exe / setsound.exe | 🚧 |
+| Master of Orion 2 | CD | orion2.exe / setsound.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe    | ✔️ |
 | MechWarrior 2 | CD | dos4gw.exe    | 🚧 |
-| MechWarrior 2 Mercenaries | CD | dos4gw.exe    | 🚧 |
+| MechWarrior 2 Mercenaries | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
 | Mega Man X | GoG | mmxrun.exe    | ✔️ |
-| Mega Race 2 | CD| m.exe    | 🚧 |
+| Mega Race 2 | CD| m.exe    | ✔️ |
 | Micro Machines 2 Turbo Tournament | GoG | mm2.exe / _mm2_.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe    | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
-| Need for Speed | CD | dos4gw.exe    | 🚧 |
+| Need for Speed | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
 | NHL 95 | GoG | hockey.exe | ✔️ |
-| Orion Burger | CD | burger.exe / setup.exe | 🚧 |
+| Orion Burger | CD | burger.exe / setup.exe | ✔️ |
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe    | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe    | ✔️ |
 | Privateer 2 | CD | dark.exe / osi.exe | 🚧 |
-| Quarantine | CD | dos4gw.exe    | 🚧 |
+| Quarantine | CD | dos4gw.exe    | ✔️ |
 | Quarantine 2 | CD | rw.exe | 🚧 |
-| Rama | CD | sier.exe    | 🚧 |
+| Rama | CD | sier.exe    | ❌ | crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
 | Realms of Arkania III | GoG | riva.exe | ✔️ | Shadows over Riva |
 | Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | 🚧 |
 | Redneck Rampage 2 | CD | ra.exe / setmain.exe | 🚧 | Redneck Rampage Rides Again |
-| Ripper | CD | player.exe / ripper.exe / setup.exe | 🚧 |
+| Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ |
 | Rise of the Triad Dark War | CD/GoG | rott.exe    | ✔️ |
 | Screamer | CD | dos4gw.exe | 🚧 |
 | Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | 🚧 |
@@ -101,7 +101,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Settlers 2 | CD | s2.exe / s2edit.exe | 🚧 |
 | Shadow Warrior | CD | setmain.exe / sw.exe | 🚧 |
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
-| Silent Hunter | GoG | se.exe / sh.exe | 🚧 |
+| Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
 | SimCity 2000 | GoG | sc2000.exe | ✔️ |
 | SimCity 2000 | CD | sc2000.exe | ❌ | with cd version + dos32a game crashes after few minutes of gameplay |
 | SimIsle | GoG | simisle.exe | ✔️ | Missions in the Rainforest |
@@ -135,4 +135,4 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | X-COM I | CD | dos4gw.exe | 🚧 | UFO |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | 🚧 |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
-| Z | CD | dos4gw.exe | 🚧 |
+| Z | CD | dos4gw.exe | ❌ | crash with DOS/32A |
