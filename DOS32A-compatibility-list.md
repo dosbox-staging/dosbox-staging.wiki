@@ -28,6 +28,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | carma.exe    | ✔️ | 
 | Command & Conquer | CD/GoG | game.exe / game.dat (cd) | ✔️ | CD version the file to alter is named after game.dat |
+| Command & Conquer Red Alert | CD/GoG | game.exe / game.dat (cd) | ✔️ | CD version the file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe    | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
 | Cybermage | CD | cm_lo.exe    | ✔️ |
@@ -71,11 +72,11 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | MAX | CD/GoG | max104.exe / maxrun.exe    | ✔️ | Mechanized Assault & Exploration |
 | Master of Orion 2 | CD | orion2.exe / setsound.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe    | ✔️ |
-| MechWarrior 2 | CD | dos4gw.exe    | 🚧 |
+| MechWarrior 2 | CD | dos4gw.exe    | 🚧 | game is presently crashing|
 | MechWarrior 2 Mercenaries | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
 | Mega Man X | GoG | mmxrun.exe    | ✔️ |
 | Mega Race 2 | CD| m.exe    | ✔️ |
-| Micro Machines 2 Turbo Tournament | GoG | mm2.exe / _mm2_.exe | ✔️ |
+| Micro Machines 2 Turbo Tournament | GoG | mm2.exe / \_mm2_.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe    | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
 | Need for Speed | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
@@ -86,35 +87,35 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Prisoner of Ice | GoG | ice640.exe    | ✔️ |
 | Privateer 2 | CD | dark.exe / osi.exe | 🚧 |
 | Quarantine | CD | dos4gw.exe    | ✔️ |
-| Quarantine 2 | CD | rw.exe | 🚧 |
+| Quarantine 2 | CD | rw.exe | ✔️ |
 | Rama | CD | sier.exe    | ❌ | crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
 | Realms of Arkania III | GoG | riva.exe | ✔️ | Shadows over Riva |
-| Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | 🚧 |
-| Redneck Rampage 2 | CD | ra.exe / setmain.exe | 🚧 | Redneck Rampage Rides Again |
+| Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
+| Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ |
 | Rise of the Triad Dark War | CD/GoG | rott.exe    | ✔️ |
-| Screamer | CD | dos4gw.exe | 🚧 |
-| Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | 🚧 |
-| Screamer Rally | CD | st.exe / starth.exe / startl.exe | 🚧 |
-| Settlers | CD | intro.exe / sett.exe | 🚧 |
-| Settlers 2 | CD | s2.exe / s2edit.exe | 🚧 |
-| Shadow Warrior | CD | setmain.exe / sw.exe | 🚧 |
+| Screamer | CD | dos4gw.exe | ✔️ |
+| Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | ❌ | crash with DOS/32A |
+| Screamer Rally | CD | st.exe / starth.exe / startl.exe | ❌ | crash with DOS/32A |
+| Settlers | CD | intro.exe / sett.exe | ✔️ |
+| Settlers 2 | CD | s2.exe / s2edit.exe | ✔️ |
+| Shadow Warrior | CD | setmain.exe / sw.exe | ✔️ |
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
 | SimCity 2000 | GoG | sc2000.exe | ✔️ |
 | SimCity 2000 | CD | sc2000.exe | ❌ | with cd version + dos32a game crashes after few minutes of gameplay |
 | SimIsle | GoG | simisle.exe | ✔️ | Missions in the Rainforest |
 | Space Hulk | CD | dos4gw.exe | ❌ | crash with DOS/32A |
-| Star Control 3 | CD | sc3.exe | 🚧 |
-| Star Wars Dark Forces | CD | dos4gw.exe | 🚧 |
-| Star Wars Tie Fighter | CD | dos4gw.exe | 🚧 |
+| Star Control 3 | CD | sc3.exe | ✔️ |
+| Star Wars Dark Forces | CD | dos4gw.exe | ✔️ |
+| Star Wars Tie Fighter | CD | dos4gw.exe | ✔️ |
 | Steel Panthers | GoG | steel.exe | ✔️ |
-| Stonekeep | CD | dos4gw.exe | 🚧 |
-| Strife | CD/GoG | strife1.exe | 🚧 |
-| Syndicate Plus | CD | dos4gw.exe | 🚧 |
-| Syndicate Wars | CD | dos4gw.exe | 🚧 |
-| Tekwar | CD | dos4gw.exe | 🚧 |
+| Stonekeep | CD | dos4gw.exe | ✔️ |
+| Strife | CD/GoG | strife1.exe | ✔️ |
+| Syndicate Plus | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| Syndicate Wars | CD | dos4gw.exe | ✔️ |
+| Tekwar | CD | dos4gw.exe | ✔️ |
 | Terminal Velocity | CD/GoG | game.exe | ✔️ |
 | Terminator Future Shock | CD | install.exe / shock.exe / setup.exe | 🚧 |
 | Terminator Skynet | CD | install.exe / skynet.exe / setup.exe | 🚧 |
@@ -126,7 +127,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Time Commando | CD | dos4gw.exe | 🚧 |
 | Tomb Raider I | CD/GoG | tomb.exe | ✔️ |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
-| Warcraft I | CD | dos4gw.exe | 🚧 |
+| Warcraft I | CD | dos4gw.exe | ✔️ |
 | Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
 | Witchaven I | CD | dos4gw.exe | 🚧 |
 | Witchaven II | CD | wh2.exe / setup.exe | 🚧 |
