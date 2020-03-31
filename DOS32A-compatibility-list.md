@@ -117,9 +117,9 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
 | Tekwar | CD | dos4gw.exe | ✔️ |
 | Terminal Velocity | CD/GoG | game.exe | ✔️ |
-| Terminator Future Shock | CD | install.exe / shock.exe / setup.exe | 🚧 |
-| Terminator Skynet | CD | install.exe / skynet.exe / setup.exe | 🚧 |
-| Terra Nova | CD | __ff.exe / info.exe | 🚧 |
+| Terminator Future Shock | CD | install.exe / shock.exe / setup.exe | ❌  | crash with DOS/32A |
+| Terminator Skynet | CD | install.exe / skynet.exe / setup.exe | ❌  | crash with DOS/32A |
+| Terra Nova | CD | __ff.exe / info.exe | ❌  | crash with DOS/32A |
 | The Elder Scrolls 2 Daggerfall | CD/GoG | fall.exe | ✔️ |
 | The Horde | GoG | horde.exe | ✔️ |
 | The Smurfs | GoG | smurfs.exe | ✔️ |
