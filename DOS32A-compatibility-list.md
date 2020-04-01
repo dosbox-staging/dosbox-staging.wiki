@@ -85,7 +85,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe    | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe    | ✔️ |
-| Privateer 2 | CD | dark.exe / osi.exe | 🚧 |
+| Privateer 2 | CD | dark.exe / osi.exe | 🚧 | game is presently crashing|
 | Quarantine | CD | dos4gw.exe    | ✔️ |
 | Quarantine 2 | CD | rw.exe | ✔️ |
 | Rama | CD | sier.exe    | ❌ | crash with DOS/32A |
@@ -93,7 +93,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Realms of Arkania III | GoG | riva.exe | ✔️ | Shadows over Riva |
 | Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Redneck Rampage Rides Again - crash with DOS/32A |
-| Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ |
+| Ripper | CD | player.exe / ripper.exe / setup.exe | 🚧 | game is presently crashing|
 | Rise of the Triad Dark War | CD/GoG | rott.exe    | ✔️ |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | ❌ | crash with DOS/32A |
@@ -129,11 +129,11 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Wacky Wheels | GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
 | Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
-| Witchaven I | CD | dos4gw.exe | 🚧 |
-| Witchaven II | CD | wh2.exe / setup.exe | 🚧 |
+| Witchaven I | CD | dos4gw.exe | ✔️ |
+| Witchaven II | CD | wh2.exe / setup.exe | ✔️ |
 | World of Aden Thunderscape | GoG | main.exe | ✔️ |
 | World Rally Fever | GoG | rolling.exe | ✔️ |
-| X-COM I | CD | dos4gw.exe | 🚧 | UFO |
-| X-COM II Terror from the Deep | CD | dos4gw.exe | 🚧 |
+| X-COM I | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
 | Z | CD | dos4gw.exe | ❌ | crash with DOS/32A |
