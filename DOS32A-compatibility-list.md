@@ -46,7 +46,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Dungeon Keeper | CD/GoG| keeper.exe    | ✔️ |
 | Earthworm Jim| GoG | ewj.exe    | ✔️ |
 | Ecstatica | CD | dos4gw.exe    | ❌  | crash with DOS/32A |
-| Ecstatica 2| CD | e2dos.exe    | ✔️ |
+| Ecstatica 2| CD | e2dos.exe    | 🚧 | game is presently crashing|
 | Exhumed | CD | dos4gw.exe    | ✔️ |  Powerslave |
 | Fade to Black | CD | delphine.exe    | ✔️ |
 | Fallout | CD/GoG | fallout.exe    | ✔️ |
