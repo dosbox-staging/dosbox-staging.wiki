@@ -1,7 +1,8 @@
 @nemo93: 
 * Blues Brothers (ask you to select between EGA/VGA and CGA with (E) or (C) - sorry I have no screenshot :( 
+  * (I run EGA.EXE and it loads straight to the game. Does your version include a batch file?)
 * You may also have Lost Vikings (need to check).
-
+  * Lost Vikings also starts straight to the game
 
 | Game  | Screenshot | Comments  | autotype  |
 |:---|---|:---|:---|
