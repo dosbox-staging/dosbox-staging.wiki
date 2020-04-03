@@ -82,6 +82,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Need for Speed | CD | dos4gw.exe    | ❌ | crash with DOS/32A |
 | NHL 95 | GoG | hockey.exe | ✔️ |
 | Orion Burger | CD | burger.exe / setup.exe | ✔️ |
+| Pandora Directive | CD | tex4.exe | ✔️ |
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe    | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe    | ✔️ |
@@ -126,6 +127,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | Theme Hospital | CD/GoG | hospital.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Tomb Raider I | CD/GoG | tomb.exe | ✔️ |
+| Under a Killing Moon | CD | tex3.exe or tex197.exe | ✔️ |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
 | Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
