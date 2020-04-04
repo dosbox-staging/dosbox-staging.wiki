@@ -1,6 +1,7 @@
 List of DOSBox forks:
 
 - [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
+  - [dosbox-staging](https://github.com/dreamer/dosbox-staging) ;)
   - [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x))
   - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum))
@@ -18,5 +19,6 @@ List of DOSBox forks:
   - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/)
   - [jDosbox](https://sourceforge.net/projects/jdosbox/)
   - [Naclbox](http://www.naclbox.com/) ([patche series](http://www.naclbox.com/about/thestart))
+  - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
 
 List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
