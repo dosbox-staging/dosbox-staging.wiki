@@ -9,7 +9,7 @@ List of DOSBox forks:
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
     - [ant-222/DOSBox-pixel-perfect](https://github.com/ant-222/DOSBox-pixel-perfect)
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
-  - [DOSBox with Long File Name support](https://sourceforge.net/projects/dosbox-svn-lfn/)
+  - [DOSBox with Long File Name support](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/))
   - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) (source on demand)
   - [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) (source not public, project does not mention it at all)
     - [gururise/dosbox](https://github.com/gururise/dosbox) (source dump of DosBox Turbo)
