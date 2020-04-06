@@ -77,10 +77,10 @@ The dosbox-staging team makes use
 
 | Name | Icon | Role | Link  |
 |---|---|---|---|
-| RedHat Linux  | <img src="https://worldvectorlogo.com/download/red-hat-1.svg" height="27">  |   |   |
-| Ubuntu Linux  | <img src="https://worldvectorlogo.com/download/ubuntu-4.svg" height="27">  |   |   |
-| Windows  | <img src="https://worldvectorlogo.com/download/microsoft-windows-22.svg" height="27">  |   |   |
-| macOS  | <img src="https://worldvectorlogo.com/download/apple.svg" height="27">  |   |   |
+| Fedora Linux  | <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Fedora_logo.svg" height="27">  |   |   |
+| Ubuntu Linux  | <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Ubuntu-Logo_ohne_Schriftzug.svg" height="27">  |   |   |
+| Windows  | <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" height="27">  |   |   |
+| macOS  | <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Apple_logo_grey.svg" height="27">  |   |   |
 | VirtualBox  |  <img src="https://www.vectorlogo.zone/logos/virtualbox/virtualbox-icon.svg" height="27"> |   |   |
 | GitHub-CI  | <img src="https://github.githubassets.com/images/modules/site/features/actions-live-logs.svg" height="27">   |   |   |
 
