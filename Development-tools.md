@@ -4,7 +4,7 @@ The dosbox-staging team makes use
 
 ## Versioning
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | Git  | <img src="https://user-images.githubusercontent.com/1557255/78574678-304d3500-77df-11ea-8961-d6d1197936cc.png" height="27">  | Eases branching, merging, and code management among distributed team |   |
 | GitHub  | <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" height="27">  | Allows team and community to collaborate within the repo  |   |
@@ -12,7 +12,7 @@ The dosbox-staging team makes use
 
 ## Editing
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | vi, vim | <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Vimlogo.svg" height="27">  |  Thorough CLI text editor  |  |
 | nano  | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Nano_text_editor.png" height="27">  | Basic CLI text editor |   |
@@ -20,13 +20,13 @@ The dosbox-staging team makes use
 
 ## Formatting
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 |Clang-format | <img src="https://llvm.org/img/DragonMedium.png" height="27">  | Formats changes per guidelines  |   |
 
 ## Building
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | GCC  | <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/GNU_Compiler_Collection_logo.svg" height="27"> | Builds the source on all platforms; release builds on Linux |   |
 | Clang  | <img src="https://llvm.org/img/DragonMedium.png" height="27">  | Builds the source on all platforms; release builds on macOS  |   |
@@ -34,7 +34,7 @@ The dosbox-staging team makes use
 
 ## Analyzing
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | pylint  | <img src="https://www.pylint.org/pylint.svg" height="27"> | Ensures python scripts conform to best practices |   |
 | markdownlint  |  | Ensures Markdown files conform to best practices  |   |
@@ -47,26 +47,26 @@ The dosbox-staging team makes use
 
 ## Visualizing
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | CppDepend  | <img src="https://www.cppdepend.com/images/cppdependlogo.png" height="27">  | Explore code flows and inter-relationships  |   |
 
 ## Optimizing
 
-| Name | Role | Link  |
+| Name | Role | Refs  |
 |---|---|---|
 | pmu-tools  | Captures performance samples from the Linux kernel  |   |
 | autofdo  | Converts Linux kernel performance samples to GCC and Clang-specific feedback inputs |   |
 
 ## Debugging
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | gdb  | <img src="https://www.gnu.org/software/gdb/images/archer.svg" height="27">  | Investigates runtime bugs by setting break points, showing variables, and printing backtraces  |   |
 
 ## Package Managers
 
-| Name  | Role | Link  |
+| Name  | Role | Refs  |
 |---|---|---|
 | dnf   | Installs build and runtime dependencies on Redhat-derived OSes  |   |
 | apt   | Installs build and runtime dependencies on Ubuntu-derived OSes  |   |
@@ -75,7 +75,7 @@ The dosbox-staging team makes use
 
 ## Operating Sytems
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | Fedora Linux  | <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Fedora_logo.svg" height="27">  | Linux distribution sponsored primarily by Red Hat |   |
 | Ubuntu Linux  | <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Ubuntu-Logo_ohne_Schriftzug.svg" height="27">  | Popular Linux distribution funded by Canonical  |   |
@@ -86,7 +86,7 @@ The dosbox-staging team makes use
 
 ## Platforms
 
-| Name | Icon | Role | Link  |
+| Name | Icon | Role | Refs  |
 |---|---|---|---|
 | x86-64 | <img src="https://upload.wikimedia.org/wikipedia/en/1/1a/AMD64_Logo.svg" height="27"> | Primary development and test platform  |   |
 | Raspberry Pi  | <img src="https://elinux.org/images/c/cb/Raspberry_Pi_Logo.svg" height="27">  | Runtime test environment for ARM and OpenGLES |   |
