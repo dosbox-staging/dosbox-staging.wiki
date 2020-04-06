@@ -1,6 +1,20 @@
 # Development Tools
 
-The dosbox-staging team makes use 
+An inventory of tools used by the dosbox-staging team and community.
+
+- [Development Tools](#development-tools)
+	- [Versioning](#versioning)
+	- [Editing](#editing)
+	- [Formatting](#formatting)
+	- [Building](#building)
+	- [Analyzing](#analyzing)
+	- [Visualizing](#visualizing)
+	- [Optimizing](#optimizing)
+	- [Debugging](#debugging)
+	- [Package Managers](#package-managers)
+	- [Operating Sytems](#operating-sytems)
+	- [Platforms](#platforms)
+
 
 ## Versioning
 
@@ -30,7 +44,7 @@ The dosbox-staging team makes use
 |---|---|---|---|
 | GCC  | <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/GNU_Compiler_Collection_logo.svg" height="27"> | Builds the source on all platforms; release builds on Linux |   |
 | Clang  | <img src="https://llvm.org/img/DragonMedium.png" height="27">  | Builds the source on all platforms; release builds on macOS  |   |
-| MSVC | <img src="https://visualstudio.microsoft.com/wp-content/uploads/2019/02/VSWinIcon_100x.png" height="27">  | Release builds on Windows  |   |
+| MSVC | <img src="https://visualstudio.microsoft.com/wp-content/uploads/2019/02/VSWinIcon_100x.png" height="27">  | Builds releases on Windows  |   |
 
 ## Analyzing
 
@@ -49,7 +63,7 @@ The dosbox-staging team makes use
 
 | Name | Icon | Role | Refs  |
 |---|---|---|---|
-| CppDepend  | <img src="https://www.cppdepend.com/images/cppdependlogo.png" height="27">  | Explore code flows and inter-relationships  |   |
+| CppDepend  | <img src="https://www.cppdepend.com/images/cppdependlogo.png" height="27">  | Displays code flows and structural inter-relationships  |   |
 
 ## Optimizing
 
@@ -62,7 +76,7 @@ The dosbox-staging team makes use
 
 | Name | Icon | Role | Refs  |
 |---|---|---|---|
-| gdb  | <img src="https://www.gnu.org/software/gdb/images/archer.svg" height="27">  | Investigates runtime bugs by setting break points, showing variables, and printing backtraces  |   |
+| gdb  | <img src="https://www.gnu.org/software/gdb/images/archer.svg" height="27">  | Investigates runtime bugs by setting break points, showing variables, and printing back-traces  |   |
 
 ## Package Managers
 
@@ -70,8 +84,8 @@ The dosbox-staging team makes use
 |---|---|---|
 | dnf   | Installs build and runtime dependencies on Redhat-derived OSes  |   |
 | apt   | Installs build and runtime dependencies on Ubuntu-derived OSes  |   |
-| vcpkg    | Install build and runtime dependencies on Windows  |   |
-| msys2-pacman    | Install build and runtime dependencies for GCC and Clang on Windows |   |
+| vcpkg    | Installs build and runtime dependencies on Windows  |   |
+| msys2-pacman    | Installs build and runtime dependencies for GCC and Clang on Windows |   |
 
 ## Operating Sytems
 
