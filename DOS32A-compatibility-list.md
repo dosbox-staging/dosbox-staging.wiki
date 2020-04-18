@@ -139,3 +139,4 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
 | Z | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| Zone Raiders | CD | dos4gw.exe | ✔️ |
