@@ -1,6 +1,6 @@
 ### Official NixOS Package
 
-Submission to [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) is pending, awaiting version 1.0
+Submitted to [NixOS/nixpkgs#85744](https://github.com/NixOS/nixpkgs/pull/85744), awaiting review.
 
 ### Nix User Repository (NUR)
 
