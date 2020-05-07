@@ -6,23 +6,23 @@
 
 ## Where is the config file?
 
-- **Linux**:  ~/.config/dosbox/
-- **macOS**: ~/Library/Preferences/DOSBox/
-- **Windows**: C:\Users\<username>\AppData\Local\DOSBox\
+- **Linux**:  `~/.config/dosbox/`
+- **macOS**: `~/Library/Preferences/DOSBox/`
+- **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
-Linux users can customize the parent (.config/) location by setting the XDG_CONFIG_HOME environment variable.
+Linux users can customize the parent (`.config/`) location by setting the XDG_CONFIG_HOME environment variable.
 
 ## Can I override just some settings for a game?
 
-Yes. You can use the `-conf` or `-userconf` parameters to load multiple "layered" configurations, where subsequent config files will overwrite settings from the previous ones (except `autoexec` section, which will be merged), e.g.:
+Yes. You can use the `-conf` or `-userconf` parameters to load multiple "layered" configurations, where subsequent config files override settings from the prior ones (except the `autoexec` section, which is merged and launched in sequence). For example:
 
 ``` shell
 dosbox -userconf -conf A.conf -conf B.conf
 ```
 
-First, your default configuration file is loaded.
-Second, `A.conf` is loaded, overriding any settings from your default configuration.
-Finally, `B.conf` is loaded, further overriding settings applied by A and the default configuration.
+1. First, your default configuration (`-userconf`) file is loaded.
+1. Second, `A.conf` is loaded, overriding any settings from your default configuration.
+1. Finally, `B.conf` is loaded, further overriding settings applied by A and the default configuration.
 
 Default behavior:
 - If no `-conf` parameters are passed, then `dosbox.conf` from **current working directory is used** (only this file; it doesn't matter directory is loaded as drive C or not.
@@ -53,6 +53,6 @@ B
 C
 ```
 
-References:
+## References
 - https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534
 - https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315
