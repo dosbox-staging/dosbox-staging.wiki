@@ -10,6 +10,7 @@
 
 # How-to's
 * [AUTOTYPE](AUTOTYPE-Candidates)
+* [DOS/32A extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 
 # Issues
