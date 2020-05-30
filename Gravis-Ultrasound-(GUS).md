@@ -19,7 +19,7 @@ ultradir = C:\ULTRASND
 Note: it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and to edit the `ultradir` path from `.conf` accordingly.
 
 # DOS games with GUS support
-[List](https://www.mobygames.com/attribute/sheet/attributeId,20/).
+Click [here](https://www.mobygames.com/attribute/sheet/attributeId,20/).
 
 # Human Machines Interface/HMI setup
 Check this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#human-machines-interfacehmi-setup).
