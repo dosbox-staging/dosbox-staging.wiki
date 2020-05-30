@@ -11,8 +11,9 @@
 * [AUTOTYPE](AUTOTYPE-Candidates)
 
 # Issues
-* [Apps](Remote-test)
-* [Games](Local-test)
+* [Apps](Apps-issues)
+* [Games](Games-issues)
+* [Sound](Sound-issues)
 
 # Dev
 * [Development tools](Development-tools)
