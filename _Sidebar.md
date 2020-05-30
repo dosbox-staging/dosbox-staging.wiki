@@ -10,7 +10,7 @@
 
 # How-to's
 * [AUTOTYPE](AUTOTYPE-Candidates)
-* [Gravis UltraSound](Install-Gravis-Ultrasound-(GUS))
+* [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 
 # Issues
 * [Apps](Apps-issues)
