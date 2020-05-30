@@ -1,7 +1,19 @@
 ## Game is running too fast/slow
 Please refer to [CPU Cycles](CPU-Cycles-Howto) howto.
 
-## Other
+## Carmageddon
+Carmageddon vertical stripes/lines. This is a known problem with the 64-bit version of DosBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DosBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DosBox build.
+
+## MDK 
+MDK will not launch properly as it will detect the device processor as "too slow" for the program to start (I recall the game required quite a decent machine to be playable back in the days).
+
+## Need for Speed SE
+Need for Speed SE video glitch, read [here](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
+
+## Theme Park
+Theme Park (CD version) was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked on the setup/install screen to have music+sfx (be sure it's enabled in your dosbox-staging config file).
+
+## Others
 
 | Game    | Version | Device | Status | Comments | Ticket |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
