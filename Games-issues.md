@@ -2,7 +2,7 @@
 Please refer to [CPU Cycles](CPU-Cycles-Howto) howto.
 
 ## Game setup reports "not enough space"
-Larger C drive is required to install full/complete version of some games like Fallout, M.A.X, KKND, etc. To configure  dosbox-staging with a "harddrive" of 1GB will do. Ensure to pass the `-freesize` to dosbox-staging:
+Larger C drive is required to install full/complete version of some games like Fallout, M.A.X, KKND, etc. Configure  dosbox-staging with a "harddrive" of 1GB to proceed. Ensure to pass the `-freesize` to dosbox-staging:
 ```
 $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
