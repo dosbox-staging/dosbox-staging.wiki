@@ -27,7 +27,22 @@ The only games that need `sbtype = sb16` or `gus` are the 41 games below that pl
 | Crusader: No Remorse | 1995 |  | 16-bit stereo up to 44.1kHz | Asylum Sound System | Requires v1.06 ASYLUM.DLL and 16-bit DMA selection. Mixing/output rate defined in CRUSADER.CFG (22kHz default) |
 | Fade to Black | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
 | FX Fighter | 1995 |  |16-bit mono @ 22kHz  |  |  |
-| Fade to Black | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
-| Fade to Black | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
-| Fade to Black | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
-| Fade to Black | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
+| Gabriel Knight II: The Beast Within | 1995 |  | 16-bit mono @ 22kHz  | SOL |  |
+| Hi Octane | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
+| Mission Critical | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
+| Space Quest 6: The Spinal Frontier | 1995 | 16-bit @ 22kHz (MIDI music) | 8 & 16-bit mono @ 22kHz  | SOL |  |
+| Torin's Passage | 1995 |  | 8 & 16-bit stereo @ 22kHz  | SOL |  |
+| AH-64D Longbow | 1996 |  | 16-bit stereo @22kHz  | Miles AIL/MSS |  |
+| Command & Conquer: Red Alert | 1996 | ADPCM mono @ 22kHz | 16-bit mono @ 22kHz | HMI SOS |  |
+| Crusader: No Regret | 1996 |  | 16-bit stereo up to 44.1kHz  | Asylum Sound System | Requires 16-bit DMA selection. Mixing/output rate defined in CRUSADER.CFG (22kHz default) |
+| Descent II | 1996 |  | 16-bit stereo @ 22kHz  | HMI SOS | Mixing/output rate defaults to 11kHz if system has < 16MB RAM. (Can be overridden with '-Sound22K' command-line switch.) |
+| Duke Nukem 3D | 1996 | 8-bit @ 11kHz (MIDI music)  | 16-bit stereo up to 44.1kHz | Apogee Sound System | Mixing/output rate defined in DUKE3D.CFG |
+| Eradicator | 1996 |  | 16-bit stereo @ 22kHz | Miles AIL/MSS |  |
+| M.A.X. | 1996 |  | 16-bit stereo @ 22kHz | HMI SOS |  |
+| Quake | 1996 | ?-bit @ 11kHz (CDA music) | 16-bit stereo up to  44.1kHz | Mixing/output rate defined with '-sspeed <rate>' command-line parameter (11kHz default) |
+| Shattered Steel | 1996 |  | 16-bit mono @ 22kHz | HMI SOS |  |
+| The Pandora Directive | 1996 |  | 16-bit stereo @ 22kHz | HMI SOS |  |
+| Wing Commander IV | 1996 | 16-bit stereo @ 22kHz | 8 & 16-bit stereo @ 22kHz | HMI SOS |  |
+| Blood | 1997 |  | 16-bit stereo up to 44.1kHz | Apogee Sound System | Mixing/output rate defined in BLOOD.CFG |
+| Dungeon Keeper | 1997 |  | 16-bit stereo @ 22kHz | Miles AIL/MSS |  |
+| Shadow Warrior | 1997 | 8-bit @ 22kHz (CDA music) | 16-bit stereo up to 44.1kHz  | Apogee Sound System | Mixing/output rate defined in SW.CFG |
