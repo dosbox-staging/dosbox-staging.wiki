@@ -17,6 +17,8 @@ ultradir = C:\ULTRASND
 
 Note: it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and to edit the `ultradir` path from `.conf` accordingly.
 
-[List of DOS games with GUS support](https://www.mobygames.com/attribute/sheet/attributeId,20/).
+# DOS games with GUS support
+[List](https://www.mobygames.com/attribute/sheet/attributeId,20/).
 
-[Thread](https://www.vogons.org/viewtopic.php?p=184969#p184969) to **fix** games relying on **Human Machines Interface/HMI setup**. Those will fail detection of GUS soundcard (like Terminator Future Shock, Daggerfall, Whitchaven, etc).
+# Human Machines Interface/HMI setup
+Check this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#human-machines-interfacehmi-setup).
