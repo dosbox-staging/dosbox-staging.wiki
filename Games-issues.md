@@ -1,6 +1,12 @@
 ## Game is running too fast/slow
 Please refer to [CPU Cycles](CPU-Cycles-Howto) howto.
 
+## Game won't let install
+larger C drive is required to install full/complete version of some games like Fallout, M.A.X, KKND, etc. To configure  dosbox-staging with a "harddrive" of 1GB will do. Ensure to pass the `-freesize` to dosbox-staging:
+```
+$ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
+```
+
 ## Specific
 * **Carmageddon** vertical stripes/lines. This is a known problem with the 64-bit version of DosBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DosBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DosBox build.
 
