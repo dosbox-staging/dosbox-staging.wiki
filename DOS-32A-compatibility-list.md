@@ -13,7 +13,7 @@
 | Alien Rampage | GoG | rampage.exe      | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe      | ✔️ | 
 | Archon Ultra | GoG | archon.exe      | ✔️ | 
-| Archimedean Dynasty | CD | dos4gw.exe /  setup.exe     | ✔️ | Schleichfahrt |
+| Archimedean Dynasty | CD | dos4gw.exe /  setup.exe     | ✔️ | Alt name: Schleichfahrt |
 | Ascendancy | CD | ascend.exe     | ✔️ | 
 | Azrael's Tear | CD | r.exe / tm.exe | ✔️ | 
 | Blood | CD | blood.exe    | ✔️ | 
