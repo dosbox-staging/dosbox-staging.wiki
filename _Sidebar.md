@@ -4,6 +4,7 @@
 
 # Lists
 * [DOS/32A compatibility](DOS-32A-compatibility-list)
+* [Games w 16-bit audio](Games-that-play-16-bit-audio)
 
 # Features
 * [Differences vs upstream](Differences-compared-to-upstream)
