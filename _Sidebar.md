@@ -3,6 +3,7 @@
 * [About](https://dosbox-staging.github.io/about/) / [Features](https://dosbox-staging.github.io/v0-75-0/)
 * [Changelog](https://dosbox-staging.github.io/)
 * [Config file FAQ](Config-file-FAQ)
+* [Config file examples](Config-file-examples)
 
 ### How-to's
 * [AUTOTYPE](AUTOTYPE-Candidates)
