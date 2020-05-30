@@ -4,15 +4,15 @@
 * [Changelog](https://dosbox-staging.github.io/)
 * [Config file FAQ](Config-file-FAQ)
 
-# Lists
-* [DOS/32A compatibility](DOS-32A-compatibility-list)
-* [Games w 16-bit audio](Games-that-play-16-bit-audio)
-
 # How-to's
 * [AUTOTYPE](AUTOTYPE-Candidates)
 * [CPU Cycles](CPU-Cycles-Howto)
 * [DOS/32A extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
+
+# Lists
+* [DOS/32A compatibility](DOS-32A-compatibility-list)
+* [Games w 16-bit audio](Games-that-play-16-bit-audio)
 
 # Issues
 * [Apps](Apps-issues)
