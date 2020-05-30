@@ -1,7 +1,7 @@
-### Game is running too fast/slow
+## Game is running too fast/slow
 Please refer to [CPU Cycles](CPU-Cycles-Howto) howto.
 
-### Other
+## Other
 
 | Game    | Version | Device | Status | Comments | Ticket |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
