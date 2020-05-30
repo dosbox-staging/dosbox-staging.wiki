@@ -3,7 +3,7 @@ dosbox-staging comes with **Gravis Ultrasound** (also known as GUS) support, but
 1. You must first find the GUS driver for dosbox-staging. As it's not 100% sure about the legality of the files no link can be shared from this wiki. 
 2. If you get the file archive it should typically be containing a "ULTRASND" folder with various files and folders within.
 3. Simply copy that "ULTRASND" folder where you could easily find it (eg. next to your "games" folder).
-4. Edit the `.conf` of your game(s) and get to the `[gus]` section. Modify it this way:
+4. Edit the `.conf` of the game and get to the `[gus]` section. Modify it this way:
 ```
 [gus]
 [...]
