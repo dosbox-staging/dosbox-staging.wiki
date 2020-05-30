@@ -1,0 +1,22 @@
+# Overview
+### [How to Build/Install](https://github.com/dosbox-staging/dosbox-staging/edit/master/BUILD.md)
+* [Config file FAQ](Config-file-FAQ)
+
+# Lists
+* [DOS/32A compatibility](DOS-32A-compatibility-list)
+
+# Features
+* [Differences vs upstream](Differences-compared-to-upstream)
+* [AUTOTYPE](AUTOTYPE-Candidates)
+
+# Issues
+* [Apps](Remote-test)
+* [Games](Local-test)
+
+# Dev
+* [Development tools](Development-tools)
+* [DOSBox coding style (draft)](DOSBox-coding-style-(draft))
+
+# Misc
+* [DOSBox forks](DOSBox-forks)
+* [Installing on NixOS](Installing-on-NixOS)
