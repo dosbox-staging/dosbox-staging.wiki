@@ -10,4 +10,15 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 * https://github.com/dosbox-staging/dosbox-staging/issues/407
 
 # Human Machines Interface/HMI setup
-[Thread](https://www.vogons.org/viewtopic.php?p=184969#p184969) to **fix** games relying on **Human Machines Interface/HMI setup**. Those will fail detection of GUS soundcard (like Terminator Future Shock, Daggerfall, Whitchaven, etc).
+[Thread](https://www.vogons.org/viewtopic.php?p=184969#p184969) to **fix** games relying on **Human Machines Interface/HMI setup**. Those will fail detection of GUS soundcard (like Terminator Future Shock, Daggerfall, Whitchaven, etc). Quote:
+
+```
+Open SETUP.INI and under [MIDISETTINGS] modify line with Device011 to Device011 = 3, 0x220, 0x230, 0x240.
+This will add more ports to Gravis UltraSound when you pick it up for MIDI in setup and set default port to 240.
+
+**Don't run ultramid.exe!**
+
+IMPORTANT! Run loadpats.exe located in game folder always before running setup or game.
+Run setup and pick Gravis UltraSound for MIDI which should now default to port 240.
+Test midi to see if it works (works here for me).
+```
