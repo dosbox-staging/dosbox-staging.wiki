@@ -1,6 +1,6 @@
 ### Overview
 ### [How to Build/Install](https://github.com/dosbox-staging/dosbox-staging/blob/master/BUILD.md)
-* [About](https://dosbox-staging.github.io/about/)
+* [About](https://dosbox-staging.github.io/about/) / [Features](https://dosbox-staging.github.io/v0-75-0/)
 * [Changelog](https://dosbox-staging.github.io/)
 * [Config file FAQ](Config-file-FAQ)
 
