@@ -7,7 +7,8 @@ Below are some config files examples. Those are "full" and include all sections,
 * assuming game files have been copied under `/home/pi/roms/pc/games/ALQADIM`
 * notice this game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
 * ...therefore Sound Blaster has been disabled `sbtype  = none` and the GUS driver folder has to be mounted
-* notice the CD image has to be mounted via the `imgmount` command for the game to properly run
+* notice the CD image has to be mounted via the `imgmount` command for the game to properly run.
+
 <details>
   <summary>Click to expand!</summary>
 
