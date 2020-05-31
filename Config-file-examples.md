@@ -1,6 +1,12 @@
 Below are some config files examples. Those are "full" and include all sections, this might not be the smartest way as config files can be used in a "layered" fashion. Please refer to [Config file FAQ](Config-file-FAQ) section from this wiki to learn more.
 
-# Wolfenstein 3D (Pi3)
+# Wolfenstein 3D
+* this conf will work just fine with a Raspberry Pi3 (most likely with any Pi's)
+* assuming this folder for games to be installed `/home/pi/roms/pc/games`
+* assuming Wolfenstein files have been copied under `/home/pi/roms/pc/games/WOLF3D`
+* notice the AUTOTYPE command to bypass setup screen in the `[autoexec]` section at the bottom
+<details>
+  <summary>Click to expand!</summary>
 
 ```
 [sdl]
@@ -95,16 +101,22 @@ keyboardlayout = auto
 ipx = false
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD WOLF3D
 AUTOTYPE -w 2 enter
 WOLF3D.EXE
 EXIT
 ```
+</details>
 
-# Wing Commander 2 (Pi3)
-
+# Wing Commander 2
+* this conf will work just fine with a Raspberry Pi3
+* assuming this folder for games to be installed `/home/pi/roms/pc/games`
+* assuming game files have been copied under `/home/pi/roms/pc/games/WINGC2`
+* notice the `cycles = fixed 4000` in the `[cpu]` section to ensure normal game speed.
+<details>
+  <summary>Click to expand!</summary>
 ```
 [sdl]
 fullscreen       = true
@@ -198,9 +210,10 @@ keyboardlayout = auto
 ipx = false
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD WINGC2
 CALL WC2.BAT
 EXIT
 ```
+</details>
