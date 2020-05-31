@@ -5,8 +5,8 @@ Below are some config files examples. Those are "full" and include all sections,
 * this conf will work just fine with a Raspberry Pi3 (most likely with any Pi's)
 * assuming this folder for games to be installed `/home/pi/roms/pc/games`
 * assuming game files have been copied under `/home/pi/roms/pc/games/ALQADIM`
-* notice this game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))
-* therefore Sound Blaster has been disabled `sbtype  = none` and the GUS driver folder has to be mounted
+* notice this game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
+* ...therefore Sound Blaster has been disabled `sbtype  = none` and the GUS driver folder has to be mounted
 * notice the CD image has to be mounted via the `imgmount` command for the game to properly run
 <details>
   <summary>Click to expand!</summary>
@@ -104,9 +104,9 @@ keyboardlayout = auto
 ipx = false
 
 [autoexec]
-mount u /home/pi/RetroPie/roms/pc/utils
-imgmount d /home/pi/RetroPie/roms/pc/games/alqadim/alqadim.img -t iso
-mount c /home/pi/RetroPie/roms/pc/games
+mount u /home/pi/roms/pc/utils
+imgmount d /home/pi/roms/pc/games/alqadim/alqadim.img -t iso
+mount c /home/pi/roms/pc/games
 C:
 CD ALQADIM
 CALL GENIE.BAT
