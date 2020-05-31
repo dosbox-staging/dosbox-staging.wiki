@@ -117,6 +117,7 @@ EXIT
 * notice the `cycles = fixed 4000` in the `[cpu]` section to ensure normal game speed.
 <details>
   <summary>Click to expand!</summary>
+
 ```
 [sdl]
 fullscreen       = true
