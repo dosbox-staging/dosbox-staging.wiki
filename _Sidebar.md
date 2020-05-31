@@ -6,12 +6,13 @@
 * [Config file examples](Config-file-examples)
 
 ### How-to's
-* [AUTOTYPE](AUTOTYPE-Candidates)
+* [AUTOTYPE](AUTOTYPE-Howto)
 * [CPU Cycles](CPU-Cycles-Howto)
 * [DOS/32A extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 
 ### Lists
+* [AUTOTYPE games](AUTOTYPE-Candidates)
 * [DOS/32A compatibility](DOS-32A-compatibility-list)
 * [Games w 16-bit audio](Games-that-play-16-bit-audio)
 
