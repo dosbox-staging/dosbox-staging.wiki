@@ -119,7 +119,7 @@ EXIT
 * this conf will work just fine with a Raspberry Pi3 (most likely with any Pi's)
 * assuming this folder for games to be installed `/home/pi/roms/pc/games`
 * assuming Wolfenstein files have been copied under `/home/pi/roms/pc/games/WOLF3D`
-* notice the AUTOTYPE command to bypass setup screen in the `[autoexec]` section at the bottom
+* notice the AUTOTYPE command to bypass setup screen in the `[autoexec]` section.
 <details>
   <summary>Click to expand!</summary>
 
