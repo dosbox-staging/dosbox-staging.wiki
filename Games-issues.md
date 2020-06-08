@@ -22,4 +22,4 @@ $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
 | Dungeon Keeper | CD | Pi3B+ | ❌ | game is crashing | [#247](https://github.com/dosbox-staging/dosbox-staging/issues/247) |
 | Tomb Raider 1 | CD | Pi3B+ |❌ | game is sometimes crashing | [#241](https://github.com/dosbox-staging/dosbox-staging/issues/241) |
-| Under Killing Moon | CD | Pi3B+ |❌ | "not enough memory" | [#255](https://github.com/dosbox-staging/dosbox-staging/issues/) |
+| Under Killing Moon | CD | Pi3B+ |❌ | "not enough memory" | [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255) |
