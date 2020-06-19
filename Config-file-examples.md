@@ -1,45 +1,54 @@
-Below are some config files examples. Those are "full" and include all sections, this might not be the smartest way as config files can be used in a "layered" fashion. Please refer to [Config file FAQ](Config-file-FAQ) section from this wiki to learn more.
+The below config files follow the convention detailed on the [Config file FAQ](Config-file-FAQ) section from this wiki. The idea is to take advantage of the layered approach to keep files easy to read. Also to not have to edit multiple files in various locations in case of issue.
 
+* You must have a default config file first. 
+* Then create one specific config file per game (ie. `<game_name>.conf`) to override some values.
+* Last add few lines in the `[autoexec]` section at the bottom to tell Dosbox-staging how to launch the game.
 
-# Al-Qadim: The Genie's Curse
-* this conf will work just fine with a Raspberry Pi3 (most likely with any Pi's)
-* assuming this folder for games to be installed `/home/pi/roms/pc/games`
-* assuming game files have been copied under `/home/pi/roms/pc/games/ALQADIM`
-* notice this game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
-* ...therefore Sound Blaster has been disabled `sbtype  = none` and the GUS driver folder has to be mounted
-* notice the CD image has to be mounted via the `imgmount` command for the game to properly run.
+To run a game (or a program), simply type in the following command:
+
+```
+$ ./dosbox-staging -userconf -conf <game_name>.conf
+```
+
+**All configuration files below have been successfully tested on Pi3/4.**
+
+# Default config file
+
+The file is located under `~/.config/dosbox/dosbox-staging.conf`. It can be generated automatically if you launch Dosbox-staging without any parameter and if no such file already in that path. If you have none it's fine to create one and copy/paste the below into it.
 
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Click to expand! (Raspberry Pi)</summary>
 
 ```
 [sdl]
 fullscreen       = true
+display          = 0
 fullresolution   = desktop
-windowresolution = desktop
-output           = texture
+windowresolution = original
+output           = texturenb
 texture_renderer = auto
 capture_mouse    = seamless middlerelease
 sensitivity      = 100
 waitonerror      = true
 priority         = higher,normal
-mapperfile       = mapper-SVN.map
+mapperfile       = mapper-sdl2-git.map
 
 [dosbox]
 language = 
-machine  = svga_s3
+machine  = vesa_nolfb
 captures = capture
 memsize  = 16
 
 [render]
 frameskip = 0
 aspect    = true
-scaler = none
+scaler    = none
+glshader  = none
 
 [cpu]
 core = dynamic
 cputype   = auto
-cycles = max 95% limit 34000
+cycles = auto
 cycleup   = 10
 cycledown = 20
 
@@ -55,7 +64,7 @@ mididevice = alsa
 midiconfig = 128:0
 
 [sblaster]
-sbtype  = none
+sbtype  = sb16
 sbbase  = 220
 irq     = 7
 dma     = 1
@@ -66,7 +75,7 @@ oplemu  = default
 oplrate = 44100
 
 [gus]
-gus      = true
+gus      = false
 gusrate  = 44100
 gusbase  = 240
 gusirq   = 5
@@ -94,6 +103,7 @@ serial1 = disabled
 serial2 = disabled
 serial3 = disabled
 serial4 = disabled
+phonebookfile = phonebook-git.txt
 
 [dos]
 xms            = true
@@ -103,6 +113,35 @@ keyboardlayout = auto
 
 [ipx]
 ipx = false
+
+[autoexec]
+# Lines in this section will be run at startup.
+# You can put your MOUNT lines here.
+```
+</details>
+
+
+# Al-Qadim: The Genie's Curse
+* create a dedicated `alqadim.conf` and copy/paste the below
+* game has been installed in `/home/pi/roms/pc/games/ALQADIM`
+* game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
+* ...thus Sound Blaster has been disabled and the GUS driver folder has to be mounted
+* notice the CD image is being mounted with the `imgmount` command.
+
+<details>
+  <summary>Click to expand!</summary>
+
+```
+[sblaster]
+sbtype  = none
+
+[gus]
+gus      = true
+gusrate  = 44100
+gusbase  = 240
+gusirq   = 5
+gusdma   = 3
+ultradir = U:\ULTRASND
 
 [autoexec]
 mount u /home/pi/roms/pc/utils
@@ -115,221 +154,78 @@ EXIT
 ```
 </details>
 
-# Wolfenstein 3D
-* this conf will work just fine with a Raspberry Pi3 (most likely with any Pi's)
-* assuming this folder for games to be installed `/home/pi/roms/pc/games`
-* assuming Wolfenstein files have been copied under `/home/pi/roms/pc/games/WOLF3D`
-* notice the AUTOTYPE command to bypass setup screen in the `[autoexec]` section.
+# Rise of the Triad (ROTT)
+* create a dedicated `rott.conf` and copy/paste the below
+* game has been installed in `/home/pi/roms/pc/games/ROTT`
+* game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
+* ...thus Sound Blaster has been disabled and the GUS driver folder has to be mounted
+
 <details>
   <summary>Click to expand!</summary>
 
 ```
-[sdl]
-fullscreen       = true
-fullresolution   = desktop
-windowresolution = desktop
-output           = texture
-texture_renderer = auto
-capture_mouse    = seamless middlerelease
-sensitivity      = 100
-waitonerror      = true
-priority         = higher,normal
-mapperfile       = mapper-SVN.map
-
-[dosbox]
-language = 
-machine  = svga_s3
-captures = capture
-memsize  = 16
-
-[render]
-frameskip = 0
-aspect    = true
-scaler = none
-
-[cpu]
-core = dynamic
-cputype   = auto
-cycles = max 95% limit 34000
-cycleup   = 10
-cycledown = 20
-
-[mixer]
-nosound   = false
-rate      = 44100
-blocksize = 1024
-prebuffer = 25
-
-[midi]
-mpu401     = intelligent
-mididevice = alsa
-midiconfig = 128:0
-
 [sblaster]
-sbtype  = sb16
-sbbase  = 220
-irq     = 7
-dma     = 1
-hdma    = 5
-sbmixer = true
-oplmode = auto
-oplemu  = default
-oplrate = 44100
+sbtype  = none
 
 [gus]
-gus      = false
+gus      = true
 gusrate  = 44100
 gusbase  = 240
 gusirq   = 5
 gusdma   = 3
-ultradir = C:\ULTRASND
+ultradir = U:\ULTRASND
 
-[speaker]
-pcspeaker = false
-pcrate    = 44100
-tandy     = off
-tandyrate = 44100
-disney    = false
+[autoexec]
+mount u /home/pi/RetroPie/roms/pc/utils
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD ROTT
+ROTT.EXE
+EXIT
+```
+</details>
 
-[joystick]
-joysticktype  = auto
-timed         = false
-autofire      = false
-swap34        = false
-buttonwrap    = false
-circularinput = false
-deadzone      = 10
+# Wing Commander 2
+* create a dedicated `wingc2.conf` and copy/paste the below
+* game has been installed in `/home/pi/roms/pc/games/WINGC2`
+* notice the `cycles = fixed 4000` to ensure normal game speed.
 
-[serial]
-serial1 = disabled
-serial2 = disabled
-serial3 = disabled
-serial4 = disabled
+<details>
+  <summary>Click to expand!</summary>
+
+```
+[cpu]
+cycles = fixed 4000
 
 [dos]
 xms            = true
-ems            = false
+ems            = true
 umb            = true
-keyboardlayout = auto
 
-[ipx]
-ipx = false
+[autoexec]
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD WINGC2
+CALL WC2.BAT
+EXIT
+```
+</details>
 
+# Wolfenstein 3D
+* create a dedicated `wolf3d.conf` and copy/paste the below
+* game has been installed in `/home/pi/roms/pc/games/WOLF3D`
+* notice the `AUTOTYPE` command to bypass setup screen automatically.
+
+<details>
+  <summary>Click to expand!</summary>
+
+```
 [autoexec]
 mount c /home/pi/roms/pc/games
 C:
 CD WOLF3D
 AUTOTYPE -w 2 enter
 WOLF3D.EXE
-EXIT
-```
-</details>
-
-# Wing Commander 2
-* this conf will work just fine with a Raspberry Pi3
-* assuming this folder for games to be installed `/home/pi/roms/pc/games`
-* assuming game files have been copied under `/home/pi/roms/pc/games/WINGC2`
-* notice the `cycles = fixed 4000` in the `[cpu]` section to ensure normal game speed.
-<details>
-  <summary>Click to expand!</summary>
-
-```
-[sdl]
-fullscreen       = true
-fullresolution   = desktop
-windowresolution = desktop
-output           = texture
-texture_renderer = auto
-capture_mouse    = seamless middlerelease
-sensitivity      = 100
-waitonerror      = true
-priority         = higher,normal
-mapperfile       = mapper-SVN.map
-
-[dosbox]
-language = 
-machine  = svga_s3
-captures = capture
-memsize  = 16
-
-[render]
-frameskip = 0
-aspect    = true
-scaler = none
-
-[cpu]
-core = dynamic
-cputype   = auto
-cycles = fixed 4000
-cycleup   = 10
-cycledown = 20
-
-[mixer]
-nosound   = false
-rate      = 44100
-blocksize = 1024
-prebuffer = 25
-
-[midi]
-mpu401     = intelligent
-mididevice = alsa
-midiconfig = 128:0
-
-[sblaster]
-sbtype  = sb16
-sbbase  = 220
-irq     = 7
-dma     = 1
-hdma    = 5
-sbmixer = true
-oplmode = auto
-oplemu  = default
-oplrate = 44100
-
-[gus]
-gus      = false
-gusrate  = 44100
-gusbase  = 240
-gusirq   = 5
-gusdma   = 3
-ultradir = C:\ULTRASND
-
-[speaker]
-pcspeaker = false
-pcrate    = 44100
-tandy     = off
-tandyrate = 44100
-disney    = false
-
-[joystick]
-joysticktype  = auto
-timed         = false
-autofire      = false
-swap34        = false
-buttonwrap    = false
-circularinput = false
-deadzone      = 10
-
-[serial]
-serial1 = disabled
-serial2 = disabled
-serial3 = disabled
-serial4 = disabled
-
-[dos]
-xms            = true
-ems            = true
-umb            = true
-keyboardlayout = auto
-
-[ipx]
-ipx = false
-
-[autoexec]
-mount c /home/pi/roms/pc/games
-C:
-CD WINGC2
-CALL WC2.BAT
 EXIT
 ```
 </details>
