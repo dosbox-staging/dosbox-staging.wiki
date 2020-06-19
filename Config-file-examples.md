@@ -1,4 +1,4 @@
-The below config files follow the convention detailed on the [Config file FAQ](Config-file-FAQ) section from this wiki. The idea is to take advantage of the layered approach to keep files easy to read. Also to not have to edit multiple files in various locations in case of issue.
+The below config files follow the convention detailed on the [Config file FAQ](Config-file-FAQ) section of this wiki. The idea is to take advantage of the layered approach to keep files easy to read. Also to not have to edit multiple files in various locations in case of issue.
 
 * You must have a default config file first. 
 * Then create one specific config file per game (ie. `<game_name>.conf`) to override some values.
@@ -123,7 +123,7 @@ ipx = false
 
 # Al-Qadim: The Genie's Curse
 * create a dedicated `alqadim.conf` and copy/paste the below
-* game has been installed in `/home/pi/roms/pc/games/ALQADIM`
+* game has been installed on `/home/pi/roms/pc/games/ALQADIM`
 * game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
 * ...thus Sound Blaster has been disabled and the GUS driver folder has to be mounted
 * notice the CD image is being mounted with the `imgmount` command.
@@ -156,7 +156,7 @@ EXIT
 
 # Rise of the Triad (ROTT)
 * create a dedicated `rott.conf` and copy/paste the below
-* game has been installed in `/home/pi/roms/pc/games/ROTT`
+* game has been installed on `/home/pi/roms/pc/games/ROTT`
 * game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
 * ...thus Sound Blaster has been disabled and the GUS driver folder has to be mounted
 
@@ -187,7 +187,7 @@ EXIT
 
 # Wing Commander 2
 * create a dedicated `wingc2.conf` and copy/paste the below
-* game has been installed in `/home/pi/roms/pc/games/WINGC2`
+* game has been installed on `/home/pi/roms/pc/games/WINGC2`
 * notice the `cycles = fixed 4000` to ensure normal game speed.
 
 <details>
@@ -213,7 +213,7 @@ EXIT
 
 # Wolfenstein 3D
 * create a dedicated `wolf3d.conf` and copy/paste the below
-* game has been installed in `/home/pi/roms/pc/games/WOLF3D`
+* game has been installed on `/home/pi/roms/pc/games/WOLF3D`
 * notice the `AUTOTYPE` command to bypass setup screen automatically.
 
 <details>
