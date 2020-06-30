@@ -22,8 +22,8 @@
 | Caesar II | CD/GoG | ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | carma.exe | ✔️ | 
-| Command & Conquer | CD/GoG | game.exe / game.dat (cd) | ✔️ | CD version: file to alter is named after `game.dat` |
-| Command & Conquer Red Alert | CD/GoG | game.exe / game.dat (cd) | ✔️ | CD version: file to alter is named after `game.dat` |
+| Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
+| Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe / CYB.EXE | ✔️ |
