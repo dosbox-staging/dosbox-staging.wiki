@@ -12,8 +12,6 @@ To run a game (or a program), simply type in the following command:
 $ ./dosbox-staging -userconf -conf <game_name>.conf
 ```
 
-**All configuration files below have been successfully tested on Pi3/4.**
-
 # Default config file
 
 The file is located under `~/.config/dosbox/dosbox-staging.conf`. It can be generated automatically if you launch Dosbox-staging without any parameter and if no such file already in that path. If you have none it's fine to create one and copy/paste the below into it.
