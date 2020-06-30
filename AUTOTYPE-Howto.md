@@ -8,7 +8,7 @@ Some immediate uses included:
 * Conducting a simple demo.
 
 # Usage
-`AUTOTYPE` is typically run in a batch file immediately before the command that starts the game. Like any program, AUTOTYPE's arguments (and the key sequence) can be customized at runtime via standard batch variables. Check for some [conf examples](Config-file-examples) and the list of [compatible games](AUTOTYPE-Candidates).
+`AUTOTYPE` is typically run in a batch file immediately before the command that starts the game. Like any program, AUTOTYPE's arguments (and the key sequence) can be customized at runtime via standard batch variables. Check for some [config examples](Config-file-examples) and the list of [compatible games](AUTOTYPE-Candidates).
 
 It allows for delaying input by any number of fractional seconds, likewise the pacing between keystrokes can be customized. It uses the comma `,` to allow for additional delays similar to modern phone numbers.
 
