@@ -10,7 +10,7 @@ $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ## Specific
 * **Carmageddon** vertical stripes/lines. This is a known problem with the 64-bit version of DosBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DosBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DosBox build.
 
-* **MDK** will not properly run if it detects the device processor running Dosbox-Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 166+. Get a faster device or ensure there's no fixed cpu cycles being set.
+* **MDK** will not properly run if it detects the device processor running Dosbox-Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there's no fixed cpu cycles being set.
 
 * **Need for Speed SE** video glitch. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for an interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
