@@ -26,8 +26,8 @@ display          = 0
 fullresolution   = desktop
 windowresolution = original
 output           = texturenb
-texture_renderer = auto
-capture_mouse    = seamless middlerelease
+texture_renderer = opengles2
+capture_mouse    = onstart middlerelease
 sensitivity      = 100
 waitonerror      = true
 priority         = higher,normal
@@ -46,9 +46,9 @@ scaler    = none
 glshader  = none
 
 [cpu]
-core = dynamic
+core      = dynamic
 cputype   = auto
-cycles = auto
+cycles    = auto
 cycleup   = 10
 cycledown = 20
 
@@ -99,10 +99,10 @@ circularinput = false
 deadzone      = 10
 
 [serial]
-serial1 = disabled
-serial2 = disabled
-serial3 = disabled
-serial4 = disabled
+serial1       = disabled
+serial2       = disabled
+serial3       = disabled
+serial4       = disabled
 phonebookfile = phonebook-git.txt
 
 [dos]
