@@ -36,7 +36,7 @@ C:\games\mygame>ren DOS4GW.BAK DOS4GW.EXE
 ### Internally
 
 Some games embed `DOS4GW.EXE` inside the game's own EXE file (e.g. `mygame.exe`). It is a little more complicated in this case to make the game use DOS32A instead, but it is still well worth it. What you need to do in this case is:
-1. (Optional) Back up the file that has DOS4GW.exe embedded in it. This usually means the game's main EXE. For example, copy `mygame.exe` to `mygame.old` (make sure you use _**copy**_ and _**not rename**_).
+1. (Optional) Back up the file that has `DOS4GW.EXE` embedded in it. This usually means the game's main EXE. For example, copy `mygame.exe` to `mygame.old` (make sure you use _**copy**_ and _**not rename**_).
 2. You must now "set" a path ("8dot3" style!) for DOS32A (e.g. `set dos32a=c:\progra~1\dosbox\dos32a`)
 3. Run `c:\progra~1\dosbox\dos32a\binw\sb /r mygame.exe`
 
