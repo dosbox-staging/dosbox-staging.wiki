@@ -20,5 +20,5 @@ $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 | Game    | Version | Device | Status | Comments | Ticket |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
-| Tomb Raider 1 | CD | Pi3B+/Pi4 |❌ | game is sometimes crashing | [#241](https://github.com/dosbox-staging/dosbox-staging/issues/241) |
+| Tomb Raider 1 | CD | Pi3B+/Pi4 |❌ | game is randomly crashing | [#241](https://github.com/dosbox-staging/dosbox-staging/issues/241) |
 | Under Killing Moon | CD | Pi3B+/Pi4 |❌ | "not enough memory" | [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255) |
