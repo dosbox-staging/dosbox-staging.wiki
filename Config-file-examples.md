@@ -1,3 +1,5 @@
+# Introduction
+
 The below config files follow the convention detailed on the [Config file FAQ](Config-file-FAQ) section of this wiki. The idea is to take advantage of the layered approach to keep files easy to read. Also to not have to edit multiple files in various locations in case of issue.
 
 * You must have a default config file first. 
@@ -214,7 +216,7 @@ EXIT
 # Wolfenstein 3D
 * create a dedicated `wolf3d.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WOLF3D`
-* notice the `AUTOTYPE` command to bypass setup screen automatically.
+* notice the [`AUTOTYPE`](https://github.com/dosbox-staging/dosbox-staging/wiki/AUTOTYPE-Howto) command to bypass setup screen automatically.
 
 <details>
   <summary>Click to expand!</summary>
