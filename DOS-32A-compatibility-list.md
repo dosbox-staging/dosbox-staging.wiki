@@ -26,7 +26,7 @@
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe | ❌ | crash with DOS/32A |
-| Cyberia | CD | dos4gw.exe / CYB.EXE | ✔️ |
+| Cyberia | CD | dos4gw.exe / cyb.exe | ✔️ |
 | Cybermage | CD | cm_lo.exe | ✔️ |
 | Deadline | CD | deadline.exe | ✔️ |
 | Descent I | CD/GoG | descentr.exe / setup.exe | ✔️ |
@@ -75,7 +75,7 @@
 | MechWarrior 2 | CD | dos4gw.exe | 🚧 | game is presently crashing |
 | MechWarrior 2 Mercenaries | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Mega Man X | GoG | mmxrun.exe | ✔️ |
-| Mega Race 2 | CD| m.exe | ✔️ |
+| Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe / mm2.exe / \_mm2_.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe    | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
