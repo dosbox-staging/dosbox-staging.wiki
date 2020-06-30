@@ -6,7 +6,6 @@ dosbox-staging comes with **Gravis Ultrasound** (also known as GUS) support, but
 4. Edit the `.conf` of the game and get to the `[gus]` section. Modify it this way:
 ```
 [gus]
-[...]
 gus      = true
 gusrate  = 44100
 gusbase  = 240
