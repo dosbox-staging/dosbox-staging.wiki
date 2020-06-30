@@ -15,6 +15,7 @@
 * [AUTOTYPE candidates](AUTOTYPE-Candidates)
 * [DOS/32A compatibility](DOS-32A-compatibility-list)
 * [Games w 16-bit audio](Games-that-play-16-bit-audio)
+* [Special Keys](Special-Keys)
 
 ### Issues
 * [Apps](Apps-issues)
