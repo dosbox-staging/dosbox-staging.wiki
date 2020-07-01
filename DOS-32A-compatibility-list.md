@@ -3,7 +3,7 @@
 
 | Game    | Version(s) tested | Filename to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
-| 11th hour | CD | v32.exe | 🚧 | game is presently crashing|
+| 11th hour | CD | dos4gw.exe / v32.exe | ✔️ | |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Assault of Myth Drannor|
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Strahd's Possession|
@@ -72,8 +72,8 @@
 | MAX | CD/GoG | max104.exe / maxrun.exe | ✔️ | Alt name: Mechanized Assault & Exploration |
 | Master of Orion 2 | CD | orion2.exe / setsound.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe | ✔️ |
-| MechWarrior 2 | CD | dos4gw.exe | 🚧 | game is presently crashing |
-| MechWarrior 2 Mercenaries | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| MechWarrior 2 | CD | dos4gw.exe | ✔️ |  |
+| MechWarrior 2 Mercenaries | CD | dos4gw.exe | ✔️ |  |
 | Mega Man X | GoG | mmxrun.exe | ✔️ |
 | Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe / mm2.exe / \_mm2_.exe | ✔️ |
