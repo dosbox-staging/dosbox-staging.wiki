@@ -10,6 +10,7 @@
 * [CPU Cycles](CPU-Cycles-Howto)
 * [DOS/32A extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
+* [Instant Launch](Instant-Launch)
 
 ### Lists
 * [AUTOTYPE candidates](AUTOTYPE-Candidates)
