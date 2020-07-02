@@ -88,7 +88,7 @@
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
-| Privateer 2 | CD | dark.exe / osi.exe | 🚧 | game is presently crashing |
+| Privateer 2 | CD | dos4gw.exe / dark.exe / osi.exe | ✔️ | ok too with patch v17 |
 | Quarantine | CD | dos4gw.exe | ✔️ |
 | Quarantine 2 | CD | rw.exe | ✔️ |
 | Rama | CD | sier.exe | ❌ | crash with DOS/32A |
@@ -96,7 +96,7 @@
 | Realms of Arkania III | GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
 | Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
-| Ripper | CD | player.exe / ripper.exe / setup.exe | 🚧 | game is presently crashing |
+| Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ | ok too with patch 1.05 |
 | Rise of the Triad Dark War | CD/GoG | rott.exe    | ✔️ |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | ❌ | crash with DOS/32A |
