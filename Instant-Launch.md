@@ -12,7 +12,7 @@ DOSBox-Staging introduces the `startup_verbosity` parameter which can be set in 
 
 ![](https://user-images.githubusercontent.com/1557255/86316323-4ea9ad80-bbe1-11ea-82a3-f06b9bed51bf.png)
 
-Graphically, this corresponds to:
+Graphically, this translates into:
 
 | Level | Splash Window | Welcome Banner | pre-executable stdout | Program Display |
 | :---: | :---: | :---: | :---: | :---: |
