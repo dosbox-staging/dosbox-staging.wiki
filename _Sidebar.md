@@ -19,8 +19,6 @@
 * [Special Keys](Special-Keys)
 
 ### Issues
-* [Apps](Apps-issues)
-* [Controls](Controls-issues)
 * [Games](Games-issues)
 * [Sound](Sound-issues)
 
