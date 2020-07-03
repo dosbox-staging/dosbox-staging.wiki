@@ -14,7 +14,7 @@ $ ./dosbox-staging -userconf -conf <game_name>.conf
 
 # Default config file
 
-The file is located under `~/.config/dosbox/dosbox-staging.conf`. It can be generated automatically if you launch Dosbox-staging without any parameter and if no such file already in that path. If you have none it's fine to create one and copy/paste the below into it.
+The file is located under `~/.config/dosbox/dosbox-staging.conf`. It can be generated automatically if you launch Dosbox-Staging without any parameter and if no such file already in that path. If you have none it's fine to create one and copy/paste the below into it.
 
 <details>
   <summary>Click to expand! (Raspberry Pi)</summary>
