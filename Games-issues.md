@@ -23,4 +23,4 @@ $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 | Game    | Version | Device | Status | Comments | Ticket |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
-| Under Killing Moon | CD | Pi3B+/Pi4 |❌ | "not enough memory" | [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255) |
+| Under a Killing Moon | CD | Pi3B+/Pi4 |❌ | "not enough memory" | [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255) |
