@@ -4,7 +4,7 @@ The below config files follow the convention detailed on the [Config file FAQ](C
 
 * You _**must have a default config file**_ first. 
 * Then create one specific config file per game (ie. `<game_name>.conf`) to override some values.
-* Last add few lines in the `[autoexec]` section at the bottom to tell Dosbox-staging how to launch the game.
+* Last add few lines in the `[autoexec]` section at the bottom to tell Dosbox-Staging how to launch the game.
 
 To run a game (or a program), simply type in the following command:
 
