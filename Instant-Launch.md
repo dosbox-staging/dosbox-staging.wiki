@@ -6,7 +6,7 @@ Motivations for instant-launch are to fall in-line with all other high-quality e
 
 # Usage
 
-DOSBox-Staging is introducing the `Startup Verbosity` parameter which can be found within the [dosbox.conf](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) file. It's designed to help users to chose a verbosity level.
+DOSBox-Staging introduces the `Startup Verbosity` parameter which can be found within the [dosbox.conf](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) file. It's designed to help users to chose a verbosity level.
 
 ![](https://user-images.githubusercontent.com/1557255/86316323-4ea9ad80-bbe1-11ea-82a3-f06b9bed51bf.png)
 
