@@ -6,7 +6,7 @@
 | 11th hour | CD | dos4gw.exe / v32.exe | ✔️ | |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor|
-| AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Strahd's Possession|
+| AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession|
 | Afterlife | CD/GoG | alifedos.exe | ✔️ |
 | Al-Qadim | CD | genier.exe | ✔️ |
 | Albion | CD | main.exe | ✔️ | DOS/32A mandatory|
