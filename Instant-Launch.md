@@ -36,7 +36,7 @@ This is non-executable `stdout` constructed by DOSBox-Staging prior to launching
 
 ![](https://user-images.githubusercontent.com/1557255/86316012-8ebc6080-bbe0-11ea-946e-7fd17755a0ce.png)
 
-If verbosity is set to silent, then this output is suppressed prior to the first executable.
+If verbosity is set to `silent`, then this output is suppressed prior to the first executable.
 
 ### How are batch files handled with '_silent_' startup verbosity?
 
