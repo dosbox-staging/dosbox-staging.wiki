@@ -27,6 +27,6 @@
 * [dosbox-staging coding style](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
 
 ### Misc
-* [DOSBox Manual](https://www.dosbox.com/DOSBoxManual.html)
+* [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [DOSBox forks](DOSBox-forks)
 * [Installing on NixOS](Installing-on-NixOS)
