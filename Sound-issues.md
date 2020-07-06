@@ -6,7 +6,7 @@
 ### Note
 Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfectly suitable without loss in quality or risking this startup 'pop' side-effect. The **only games** that need `sbtype = sb16` or `gus` are [these games](Games-that-play-16-bit-audio) that play 16-bit audio.
 
-### Check
+### Reference
 * https://github.com/dosbox-staging/dosbox-staging/issues/407
 
 # Human Machines Interface/HMI setup
@@ -42,5 +42,5 @@ MIXER CDAUDIO 70
 CALL WIPEOUT.BAT
 EXIT
 ```
-### Check
+### Reference
 * https://github.com/dosbox-staging/dosbox-staging/issues/474
