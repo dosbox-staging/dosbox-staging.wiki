@@ -24,7 +24,7 @@
 
 ### Dev
 * [Development tools](Development-tools)
-* [DOSBox coding style (draft)](DOSBox-coding-style-(draft))
+* [dosbox-staging coding style](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
 
 ### Misc
 * [DOSBox Manual](https://www.dosbox.com/DOSBoxManual.html)
