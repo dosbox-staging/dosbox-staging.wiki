@@ -27,5 +27,6 @@
 * [DOSBox coding style (draft)](DOSBox-coding-style-(draft))
 
 ### Misc
+* [DOSBox Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [DOSBox forks](DOSBox-forks)
 * [Installing on NixOS](Installing-on-NixOS)
