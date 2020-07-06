@@ -24,3 +24,23 @@ IMPORTANT! Run loadpats.exe located in game folder always before running setup o
 Run setup and pick Gravis UltraSound for MIDI which should now default to port 240. 
 Test midi to see if it works.
 ```
+
+# CD Audio too loud/can't hear sound effects
+This is likely caused by the game trying to override DOSbox mixer by setting volume via Sound Blaster. This can be disabled via `sblaster.sbmixer = false`. 
+
+Wipeout (Psygnosis, 1995) is a good example. Best way to configure this game is by adding the following to the `.conf` file:
+
+```
+[sblaster]
+sbmixer = false
+
+[autoexec]
+imgmount D ~/DOS/D/Wipeout/Wipeout.cue -t cdrom
+D:
+MIXER SB 80
+MIXER CDAUDIO 70
+CALL WIPEOUT.BAT
+EXIT
+```
+### Check
+* https://github.com/dosbox-staging/dosbox-staging/issues/474
