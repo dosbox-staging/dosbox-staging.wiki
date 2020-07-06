@@ -1,4 +1,4 @@
-# Symptom(s)
+# Symptoms
 * Initialization using DMA transfer causes audible 'pop'.
 * For 16-bit audio games, default volume is lower than 8-bit games.
 * Missing the low-pass filter that exists in hardware. ([discussion](https://www.vogons.org/viewtopic.php?f=32&t=49802))
