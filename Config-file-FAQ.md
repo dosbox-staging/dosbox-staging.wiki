@@ -5,6 +5,8 @@
 - [How is autoexec handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
 - [Any examples?](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples)
 
+---
+
 ## Where is the config file?
 
 - **Linux**:  `~/.config/dosbox/`
@@ -12,6 +14,8 @@
 - **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
 Linux users can customize the parent (`.config/`) location by setting the XDG_CONFIG_HOME environment variable.
+
+---
 
 ## Can I override just some settings for a game?
 
@@ -38,6 +42,8 @@ dosbox-staging version 0.75.0
 ---
 CONFIG: Loading primary file /home/dreamer_/.config/dosbox/dosbox-staging.conf
 ```
+
+---
 
 ## How is autoexec handled when using multiple config files?
 
