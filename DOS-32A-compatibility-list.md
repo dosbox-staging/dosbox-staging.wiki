@@ -1,3 +1,5 @@
+Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) to learn more about DOS/32A extender and on how to benefit from it.
+
 | Game    | Version(s) tested | Filename to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th hour | CD | dos4gw.exe / v32.exe | ✔️ | |
