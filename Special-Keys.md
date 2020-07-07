@@ -8,7 +8,7 @@ Note: If you're using a Mac and are having trouble with the function keys, you m
 | ALT-ENTER 	| Switch to full-screen (and back) |
 | ALT-PAUSE (ALT-F16 on OS X) | Pause emulation |
 | CTRL-F1 	| Show the keymapper configuration screen |
-| CTRL-F4 	| Update cached information about mounted drives. Useful if you changed something on a mounted drive outside of DOSBox. **Also cycles through disk images mounted using IMGMOUNT** |
+| **CTRL-F4** 	| Update cached information about mounted drives. Useful if you changed something on a mounted drive outside of DOSBox. **Also cycles through disk images mounted using IMGMOUNT** |
 | CTRL-F5 	| Save a screenshot (goes to capture folder) |
 | CTRL-ALT-F5 	| Start/Stop recording of AVI video |
 | CTRL-F6 	| Start/Stop recording sound output to a wave file (goes to capture folder) |
