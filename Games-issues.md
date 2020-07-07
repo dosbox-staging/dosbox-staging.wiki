@@ -1,4 +1,4 @@
-## Game is running too fast/slow
+# Game is running too fast/slow
 Please refer to [CPU Cycles](CPU-Cycles-Howto) howto **first**. 
 
 Other options to check for are the ones related to the soundcard. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
@@ -17,13 +17,17 @@ sbtype = sbpro1
 ### Raspberry Pi4
 If your games are running slow and/or FMVs are playing like a "slideshow", ensure to set a **fixed amount of cycles** in the `.conf` file of the game. Refer to [this ticket](https://github.com/dosbox-staging/dosbox-staging/issues/420#issuecomment-652393243) for some examples.
 
-## Game setup reports "not enough space"
+---
+
+# Game setup reports "not enough space"
 Larger C drive is required to install full/complete version of some games like Fallout, M.A.X, KKND, etc. Configure  dosbox-staging with a "harddrive" of 1GB to proceed. Ensure to pass the `-freesize` parameter to dosbox-staging:
 ```
 $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
 
-## Specific
+---
+
+# Specific
 * **Carmageddon** vertical stripes/lines. This is a known problem with the 64-bit version of DosBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DosBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DosBox build.
 
 * **MDK** will not properly run if it detects the device processor running Dosbox-Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there's no fixed cpu cycles being set.
@@ -32,7 +36,9 @@ $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 * **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked on the setup/install screen to have music+sfx (be sure it's enabled in your Dosbox-Staging config file).
 
-## Others
+---
+
+# Others
 
 | Game    | Version | Device | Status | Comments | Ticket |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
