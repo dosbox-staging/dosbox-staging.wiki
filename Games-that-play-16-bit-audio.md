@@ -1,7 +1,3 @@
-### References
-* https://github.com/dosbox-staging/dosbox-staging/issues/407
-* https://www.vogons.org/viewtopic.php?t=54670
-
 # List
 The only games that need `sbtype = sb16` or `gus` are the games below that play 16-bit audio.
 
@@ -47,3 +43,9 @@ The only games that need `sbtype = sb16` or `gus` are the games below that play 
 | The Pandora Directive | 1996 |  | 16-bit stereo @ 22kHz | HMI SOS |  |
 | Wing Commander III: Heart of the Tiger | 1994 | 16-bit @ 22kHz (MIDI music) | 16-bit mono @ 22kHz | HMI SOS | 16-bit status applies to FMV only. Gameplay mixing/output is 8-bit stereo @ 11kHz. |
 | Wing Commander IV | 1996 | 16-bit stereo @ 22kHz | 8 & 16-bit stereo @ 22kHz | HMI SOS |  |
+
+---
+
+# References
+* https://github.com/dosbox-staging/dosbox-staging/issues/407
+* https://www.vogons.org/viewtopic.php?t=54670
