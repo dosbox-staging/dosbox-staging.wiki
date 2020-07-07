@@ -15,7 +15,7 @@ sbtype = sbpro1
 ```
 
 ### Raspberry Pi4
-If your games are running slow and/or FMVs are playing like a "slideshow", ensure to set a fixed amount of cycles in the `.conf` file of the game. Refer to [this ticket](https://github.com/dosbox-staging/dosbox-staging/issues/420#issuecomment-652393243) for some examples.
+If your games are running slow and/or FMVs are playing like a "slideshow", ensure to set a **fixed amount of cycles** in the `.conf` file of the game. Refer to [this ticket](https://github.com/dosbox-staging/dosbox-staging/issues/420#issuecomment-652393243) for some examples.
 
 ## Game setup reports "not enough space"
 Larger C drive is required to install full/complete version of some games like Fallout, M.A.X, KKND, etc. Configure  dosbox-staging with a "harddrive" of 1GB to proceed. Ensure to pass the `-freesize` parameter to dosbox-staging:
