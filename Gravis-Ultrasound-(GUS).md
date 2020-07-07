@@ -24,5 +24,5 @@ Click [here](https://www.mobygames.com/attribute/sheet/attributeId,20/) to get a
 
 ---
 
-## Human Machines Interface/HMI setup
+## HMI setup detection issue
 Check this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#hmi-setup-with-gus).
