@@ -1,3 +1,3 @@
-The latest **stable** binary releases for [Linux](https://dosbox-staging.github.io/downloads/linux/), [Windows](https://dosbox-staging.github.io/downloads/windows/) or [macOS](https://dosbox-staging.github.io/downloads/macos/) are always available. For testing **unstable** development snapshots [are provided](https://dosbox-staging.github.io/downloads/devel/). 
+Latest **stable** binary releases for [Linux](https://dosbox-staging.github.io/downloads/linux/), [Windows](https://dosbox-staging.github.io/downloads/windows/) or [macOS](https://dosbox-staging.github.io/downloads/macos/). **Unstable** development [snapshots](https://dosbox-staging.github.io/downloads/devel/). 
 
 [Discord](https://discord.gg/WwAg3Xf) · [RSS](https://dosbox-staging.github.io/rss.xml)
