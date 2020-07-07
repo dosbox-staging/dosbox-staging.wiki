@@ -124,7 +124,7 @@ ipx = false
 
 ---
 
-# Al-Qadim: The Genie's Curse
+## Al-Qadim: The Genie's Curse
 * create a dedicated `alqadim.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
 * game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
@@ -157,7 +157,7 @@ EXIT
 ```
 </details>
 
-# Rise of the Triad (ROTT)
+## Rise of the Triad (ROTT)
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
 * game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
@@ -188,7 +188,7 @@ EXIT
 ```
 </details>
 
-# Wing Commander 2
+## Wing Commander 2
 * create a dedicated `wingc2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WINGC2`
 * notice the `cycles = fixed 4000` to ensure normal game speed.
@@ -214,7 +214,7 @@ EXIT
 ```
 </details>
 
-# Wolfenstein 3D
+## Wolfenstein 3D
 * create a dedicated `wolf3d.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WOLF3D`
 * notice the [`AUTOTYPE`](https://github.com/dosbox-staging/dosbox-staging/wiki/AUTOTYPE-Howto) command to bypass setup screen automatically.
