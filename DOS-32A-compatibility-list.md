@@ -30,8 +30,8 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Deadline | CD | deadline.exe | ✔️ |
 | Descent I | CD/GoG | descentr.exe / setup.exe | ✔️ |
 | Descent II | CD | descent2.exe / setup.exe | ✔️ |
-| Destruction Derby | CD | dos4gw.exe / dd.exe | ✔️ |
-| Destruction Derby 2 | CD | dos4gw.exe / dd2.exe / dd2hires.exe | ✔️ |
+| Destruction Derby I | CD | dos4gw.exe / dd.exe | ✔️ |
+| Destruction Derby II | CD | dos4gw.exe / dd2.exe / dd2hires.exe | ✔️ |
 | Discworld | GoG | dwb.exe | ✔️ |
 | Disney's The Jungle Book| GoG | jungle.exe | ✔️ |
 | Disney's The Lion King | GoG | lionking.exe | ✔️ |
