@@ -12,7 +12,7 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 ---
 
 # Human Machines Interface/HMI setup with GUS
-[Thread](https://www.vogons.org/viewtopic.php?p=184969#p184969) to **fix** games relying on **Human Machines Interface/HMI setup**. Those will fail detection of [Gravis Ultrasound](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)) (like Terminator Future Shock, Daggerfall, Whitchaven, etc).
+[Thread](https://www.vogons.org/viewtopic.php?p=184969#p184969) to **fix** games relying on **Human Machines Interface/HMI setup**. Those will fail detection of [Gravis Ultrasound](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)) during setup. Games include Terminator Future Shock, Daggerfall, Ripper, Whitchaven, etc.
 
 TL;DR:
 ```
