@@ -20,7 +20,7 @@ If your games are running slow and/or FMVs are playing like a "slideshow", ensur
 ---
 
 # Setup reports "not enough space"
-A larger C drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure  DOSbox-Staging with a hard-drive of at least 1GB to proceed. To do that ensure to pass the `-freesize` parameter to DOSbox-Staging:
+A larger C drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure  DOSbox-Staging with a hard-drive of at least 1GB to proceed. To do that ensure to pass the `-freesize` parameter to DOSbox-Staging (mind the quotes!):
 ```
 $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
