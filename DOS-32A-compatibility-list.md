@@ -1,6 +1,3 @@
-
-# List
-
 | Game    | Version(s) tested | Filename to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th hour | CD | dos4gw.exe / v32.exe | ✔️ | |
