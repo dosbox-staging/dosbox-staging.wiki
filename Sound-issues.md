@@ -9,7 +9,9 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 ### Reference
 * https://github.com/dosbox-staging/dosbox-staging/issues/407
 
-# Human Machines Interface/HMI setup
+---
+
+# Human Machines Interface/HMI setup with GUS
 [Thread](https://www.vogons.org/viewtopic.php?p=184969#p184969) to **fix** games relying on **Human Machines Interface/HMI setup**. Those will fail detection of [Gravis Ultrasound](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)) (like Terminator Future Shock, Daggerfall, Whitchaven, etc).
 
 TL;DR:
@@ -24,6 +26,8 @@ IMPORTANT! Run loadpats.exe located in game folder always before running setup o
 Run setup and pick Gravis UltraSound for MIDI which should now default to port 240. 
 Test midi to see if it works.
 ```
+
+---
 
 # CD Audio too loud/can't hear sound effects
 This is likely caused by the game trying to override DOSbox mixer by setting volume via Sound Blaster. This can be disabled via `sblaster.sbmixer = false`. 
