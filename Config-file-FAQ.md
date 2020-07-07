@@ -60,6 +60,8 @@ B
 C
 ```
 
+---
+
 ## References
 - https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534
 - https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315
