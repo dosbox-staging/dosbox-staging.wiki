@@ -1,5 +1,16 @@
 ## Game is running too fast/slow
-Please refer to [CPU Cycles](CPU-Cycles-Howto) howto.
+Please refer to [CPU Cycles](CPU-Cycles-Howto) howto first. Other options to check for are the ones related to the soundcard. For instance, try with those settings instead of the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
+```
+[mixer]
+rate = 22050
+
+[midi]
+mpu401 = none
+mididevice = none
+
+[sblaster]
+sbtype = sbpro1
+```
 
 ### Note about Raspberry Pi4
 If your games are running slow and/or FMVs are playing like a "slideshow", ensure to set a fixed amount of cycles in the `.conf` file of the game. Refer to [this ticket](https://github.com/dosbox-staging/dosbox-staging/issues/420#issuecomment-652393243) for some examples.
