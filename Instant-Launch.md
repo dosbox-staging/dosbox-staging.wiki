@@ -50,6 +50,8 @@ To make batch execution silent, **ensure the first line in the batch file** is: 
 
 **Pro-TIP:** inside a batch file, you can similarly hide a program text output by redirecting it's output, for example: `noisy\game.exe > NUL`, which silences its text output.
 
+---
+
 # References
 * https://github.com/dosbox-staging/dosbox-staging/issues/139
 * https://github.com/dosbox-staging/dosbox-staging/pull/477
