@@ -1,7 +1,7 @@
 ## Game is running too fast/slow
 Please refer to [CPU Cycles](CPU-Cycles-Howto) howto **first**. 
 
-Other options to check for are the ones related to the soundcard. For instance, try with those settings instead of the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
+Other options to check for are the ones related to the soundcard. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
 ```
 [mixer]
 rate = 22050
