@@ -8,7 +8,7 @@ Once "patched" your file executable should look like this:
 $ file hospital.exe
 MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 ```
-
+---
 # Usage
 (excerpt from [this page](https://www.dosbox.com/wiki/TOOLS:DOS32A))
 ### Externally
