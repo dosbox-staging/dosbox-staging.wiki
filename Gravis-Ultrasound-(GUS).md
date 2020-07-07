@@ -20,9 +20,9 @@ Note: it's ok to move the "ULTRASND" directory to another location. Just remembe
 ---
 
 ## DOS games with GUS support
-Click [here](https://www.mobygames.com/attribute/sheet/attributeId,20/).
+Click [here](https://www.mobygames.com/attribute/sheet/attributeId,20/) to get a list from MobyGames.
 
 ---
 
 ## Human Machines Interface/HMI setup
-Check this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#human-machines-interfacehmi-setup).
+Check this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#hmi-setup-with-gus).
