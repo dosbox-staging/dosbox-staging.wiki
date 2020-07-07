@@ -12,6 +12,6 @@ Whenever a game is running **too fast** you'll have to rely on the `fixed` param
 [cpu]
 cycles = fixed 4000
 ```
-
+---
 # Pi4
 With Dosbox-Staging on a **Pi4** without overclocking (stock) I was able to get up to **35000 cycles**. Roughly the same as Pi3 above.
