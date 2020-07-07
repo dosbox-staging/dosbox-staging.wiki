@@ -6,7 +6,7 @@ Some immediate uses included:
 * Pressing `enter` or `esc` to satisfy copy-protection bypass or intro banners
 * Typing pre-determined answers into startup copy-protection screens
 * Conducting a simple demo.
-
+---
 # Usage
 `AUTOTYPE` is typically run in a batch file immediately before the command that starts the game. Like any program, AUTOTYPE's arguments (and the key sequence) can be customized at runtime via standard batch variables. Check for some [config examples](Config-file-examples) and the list of [compatible games](AUTOTYPE-Candidates).
 
