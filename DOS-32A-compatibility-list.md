@@ -47,7 +47,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Fallout | CD/GoG | fallout.exe | ✔️ |
 | Fatal Racing | CD | fatal.exe / process.exe | ❌ | Alt name: Whiplash - crash with DOS/32A |
 | FIFA 97 | CD | fifados.exe | ✔️ |
-| Funtrack | CD | maindos.exe | ✔️ | Alt name: Ignition |
+| Fun Tracks | CD | maindos.exe | ✔️ | Alt name: Ignition |
 | FX Fighter | CD | dos4gw.exe / fight.exe | ✔️ |
 | Genewars | CD | dos4gw.exe | ✔️ |
 | Great Naval Battles Vol IV Burning Steel | GoG | gnb4.exe | ✔️ |
