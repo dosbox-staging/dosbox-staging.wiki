@@ -6,6 +6,8 @@ Motivations for instant-launch are to fall in-line with all other high-quality e
 
 This feature will eliminate visual redundancy. If the user launches multiple games in short succession, these screens act as unavoidable redundancy to the user's experience.
 
+---
+
 # Usage
 
 DOSBox-Staging introduces the `startup_verbosity` parameter which can be set in the [dosbox.conf](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) file. It's designed to help users to chose a verbosity level.
