@@ -5,6 +5,7 @@ List of DOSBox forks:
   - [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x))
     - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
+  - [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox) - backend for Boxer revival project
   - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum))
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
