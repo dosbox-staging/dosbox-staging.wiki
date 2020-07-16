@@ -92,7 +92,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Quarantine 2 | CD | rw.exe | ✔️ |
 | Rama | CD | sier.exe | ❌ | crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
-| Realms of Arkania III | GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
+| Realms of Arkania III | CD/GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
 | Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ | ok too with patch 1.05 |
