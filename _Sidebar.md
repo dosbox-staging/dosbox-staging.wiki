@@ -23,8 +23,9 @@
 * [Sound](Sound-issues)
 
 ### Dev
-* [Development tools](Development-tools)
 * [dosbox-staging coding style](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
+* [Development tools](Development-tools)
+* [Intel Compiler Tips](Intel-Compiler-Tips)
 
 ### Misc
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
