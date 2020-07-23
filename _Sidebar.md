@@ -23,7 +23,7 @@
 * [Sound](Sound-issues)
 
 ### Dev
-* [dosbox-staging coding style](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
+* [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
 * [Development tools](Development-tools)
 * [Intel Compiler Tips](Intel-Compiler-Tips)
 
