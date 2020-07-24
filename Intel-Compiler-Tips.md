@@ -88,11 +88,9 @@ That said - we could help the compiler vectorize this, but the code would get qu
 	}
 ```
 
-This would let the compiler parallelize these and allow for perhaps a 4x speed-up. We would then need a final serialized `for` loop to find the peak amplitudes among the `peaks[4]` sets, which would eat up the efficiency gained from the 4x speedup. 
+This would let the compiler vectorize the loop allowing for a (perhaps) a 4x speed-up, and require 12 loops. We would then need a final serialized `for` loop to find the peak amplitudes among the `peaks[4]`s which would "cost" us the efficiency gained from one of the 12 loops - so the speedup might be 4 * (11 / 12) ~= 3.6x.
 
-But that's ugly, and we don't want code like that.
-
-Here's an example when things go right:
+But that's ugly, and we don't want code like that. Here's an example when things go right:
 
 ``` text
 LOOP BEGIN at gus.cpp(767,3)
@@ -136,7 +134,7 @@ The code in question is about as straight forward as it gets:
 Other reasons why the compiler might not be able to vectorize:
 - branches within the loop
 - exceptions inside the loop
-- the estimated cost of unaligned accesses and/or a small loop count might make the cost greater than a serial loop
+- the estimated cost is greater than the serial loop. Costs can include:
+  - unaligned accesses (which are less efficient and need more pre-load time)
+  - a small loop count, making the SIMD preparation cost carry a greater portion of the overall cost
 - not being able to figure out the loop count to find a safe unroll size; such as complex or unrelated `while` conditions
-
-
