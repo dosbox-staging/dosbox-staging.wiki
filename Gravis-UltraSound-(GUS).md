@@ -95,8 +95,7 @@ tandy = off
 disney = false
 ```
 
-Crusader No Regret & No Remorse
-
+You might wonder why the famously touted Crusader No Regret & No Remorse games are not in the list. These games perform all its voice mixing in software, which is output to the GUS as a single 16-bit voice stream panned into equivalent left and right audio channels. That said - it does support the hardware GUS interface, it just doesn't leverage any of its capabilities.
 
 # MIDI / UltraMID Installation
 1. You must first find the GUS driver for dosbox-staging. As it's not 100% sure about the legality of the files no link can be shared from this wiki. 
