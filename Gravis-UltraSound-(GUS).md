@@ -33,7 +33,7 @@ References:
 - https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
 
 
-## Conf settings for Native GUS support
+# Conf settings for Native GUS support
 
 The following games support the GUS natively, and simply need to be configured to use the GUS.  The UltraMID directory and MIDI directory are not needed for these games.
 
