@@ -1,10 +1,10 @@
-## Introduction
+# Introduction
 
 _The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by providing sample-based music playback (marketed as "wavetable") using real-world sound recordings rather than artificial computer-generated waveforms, or "FM" synthesis, as the basis of a musical instrument. Samples of pianos or trumpets, for example, sound more like their real respective instruments._ -- Wikipedia.
 
 Up to 32 of these independent voice channels could be managed and mixed simultaneously in hardware, unlike the competing Sound Blaster card that provided two (left and right) stereo PCM playback streams which had to be generated in software.
 
-### Benefits
+## Benefits
 
 - **Quality**: the handful of games that took advantage of the GUS's hardware mixing capability were rewarded with greater dynamic range due to the GUS's sample interpolation or _"Interwave"_ as they called it.  this is true for both dosbox emulator users as well as hardware users.
     
@@ -14,48 +14,62 @@ Up to 32 of these independent voice channels could be managed and mixed simultan
 
 - **Lower CPU usage**: The GUS was capable of mixing in hardware up to 32 independent voice stream at relatively high playback rates (~19 KHz up to 44.1KHz), which was impossible for typical consumer 386 and 486 CPUs at the time. With the GUS offloading all of the playback effort, game (and demo) developers had almost the entire CPU available for other uses.
 
-    The distinction here is that dosbox's GUS "hardware" emulation and mixing is performed in native-compiled code, which also consumes significantly fewer CPU cycles versus having the original DOS emulated software perform that work inside dosbox's dynrec core. For example, the MOD player "Impulse Tracker" performs its voice mixing entirely in software and simply outputs a stereo stream (and requires 10-fold the CPU cycles to do so) versus the "CapaMOD" player that offloads all the voice handling to the GUS hardware. 
+    The distinction here is that dosbox's GUS "hardware" emulation and mixing is performed in native-compiled code, which also consumes significantly fewer CPU cycles versus having the original DOS emulated software perform that work inside dosbox's emulated x86 code. For example, the MOD player "Impulse Tracker" performs its voice mixing entirely in software and simply outputs a stereo stream (and requires 10-fold the CPU cycles to do so) versus the "CapaMOD" player that offloads all the voice handling to the GUS hardware. 
 
-# Types of Games Supported
+## Types of Supported Game Audio
 
-The GUS 
+Despite its technical superiority, the GUS struggled to gain equivalent wide-spread adoption like the Sound Blaster achieved. To bolster consumer confidence they tried to be compatible with as many game audio engines as possible:
+
+- **Gravis SBOS**: a Sound Blaster software emulator and FM translation layer that worked with roughly 65 SB-only games. dosbox users can entirely ignore this category, because dosbox offers excellent native Sound Blaster emulation.
+
+- **Gravis UltraMID and MegaEM**: a Roland / SC55 / and MIDI translation layer driving similar-sounding wavetable samples. Roughly 100 games worked with UltraMID and 144 games worked with MegaEM. 
+
+    dosbox users can almost entirely ignore this category because excellent external MIDI software such as Munt (for Roland MT-32 emulation), and various MIDI players such as Fluid Synth and Timidity are available.  Only a very small subset of games happens to sound excellent when using the UltraMID MIDI samples - such as Hocus Pocus and Rise of the Triad (if anyone knows of more, please edit this wiki or raise an issue).
+
+- **Native Support**: Roughly 40 games were developed that leverage the GUS's hardware mixing of sample-based voice streams; also known as "tracker music".  These are the games of the most interest to dosbox users, as it offers a very unique and rich music experience versus that offered by Sound Blaster and MIDI. 
+
+References:
+- https://www.mobygames.com/attribute/sheet/attributeId,20/
+- https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
 
 
-Only a handful of games offload sample-based instrument voices to the GUS for hardware mixing; also called "tracker music".
-The totality of these games are:
-- Acid_tetris
-- Alien_incident
-- Archon_ultra
-- axia
-- crusader_no_regret
-- death_rally
-- epic_pinball
-- extreme_pinball
-- flying_tigers_2
-- future_dimensions
-- in_pursuit
-- interpose
-- iron_seed
-- jazz_jackrabbit_holiday_hare
-- line_war_2
-- one_must_fall_2097
-- pinball_dreams
-- pinball_dreams_2
-- pinball_world
-- psycho_pinball
-- quake
-- rayman
-- silverball
-- star_control_2
-- star_gunner
-- super_frog
-- super_stardust
-- the_horde
-- turrican
-- vanguard
-- xixit
-- zone_66
+## Conf settings for Native GUS support
 
+The following games support the GUS natively, and simply need to be configured to use the GUS.  The UltraMID directory and MIDI directory are not needed for these games.
+
+- Acid Tetris
+- Alien Incident
+- Archon Ultra
+- Axia
+- Death Rally
+- Epic Pinball
+- Extreme Pinball
+- Flying Tigers 2
+- Future Dimensions
+- In Pursuit
+- Interpose
+- Iron Seed
+- Jazz Jackrabbit series
+- Line War 2
+- One Must Fall 2097
+- Pinball Dreams
+- Pinball Dreams 2
+- Pinball World
+- Psycho Pinball
+- Quake
+- Rayman
+- Silverball
+- Star Control 2
+- Star Gunner
+- Super Frog
+- Super Stardust
+- The Horde
+- Turrican
+- Vanguard
+- Xixit
+- Zone 66
+
+Native games should have all other sound devices disables, the mixer rate set to 44.1 KHz, and typically need cycles between 6000 and 20000: 
 
 ``` ini
 [cpu]
@@ -81,10 +95,10 @@ tandy = off
 disney = false
 ```
 
+Crusader No Regret & No Remorse
 
 
-
-# Midi / WaveTable Installation
+# MIDI / UltraMID Installation
 1. You must first find the GUS driver for dosbox-staging. As it's not 100% sure about the legality of the files no link can be shared from this wiki. 
 2. If you get the file archive it should typically be containing a "ULTRASND" folder with various files and folders within.
 3. Simply copy that "ULTRASND" folder where you could easily find it (eg. next to your "games" folder).
