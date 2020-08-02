@@ -22,16 +22,15 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 - **Gravis SBOS**: a Sound Blaster software emulator and FM translation layer that worked with roughly 65 SB-only games. dosbox users can entirely ignore this category, because dosbox offers excellent native Sound Blaster emulation.
 
-- **Gravis UltraMID and MegaEM**: a Roland / SC55 / and MIDI translation layer driving similar-sounding wavetable samples. Roughly 100 games worked with UltraMID and 144 games worked with MegaEM. 
+- **Gravis UltraMID and MegaEM**: a Roland / SC55 / and MIDI translation layer that populated the GUS with wavetable samples that sound similar to those MIDI samples. Roughly 100 games worked with UltraMID and 144 games worked with MegaEM. 
 
-    dosbox users can almost entirely ignore this category because excellent external MIDI software such as Munt (for Roland MT-32 emulation), and various MIDI players such as Fluid Synth and Timidity are available.  Only a very small subset of games happens to sound excellent when using the UltraMID MIDI samples - such as Hocus Pocus and Rise of the Triad (if anyone knows of more, please edit this wiki or raise an issue).
+    dosbox users can almost entirely ignore this category because excellent external MIDI software such as Munt (emulating the Roland MT-32), and various MIDI players such as Fluid Synth and Timidity are available that offer true MIDI playback with far higher quality samples.  There are only a tiny number of UltraMID games where the composer seems to specifically target the GUS wavetables and produced excellent sounding music that fared better than real MIDI or MT32- such as Hocus Pocus and Rise of the Triad (if anyone knows of more, please edit this wiki or raise an issue).
 
-- **Native Support**: Roughly 40 games were developed that leverage the GUS's hardware mixing of sample-based voice streams; also known as "tracker music".  These are the games of the most interest to dosbox users, as it offers a very unique and rich music experience versus that offered by Sound Blaster and MIDI. 
+- **Native Support**: Roughly 40 games were developed that leveraged the GUS's hardware mixing of sample-based voice streams; also known as "tracker music".  These are of the most interest to dosbox users, as their music offers a very unique and rich experience versus that offered by their Sound Blaster and/or MIDI equivalents. 
 
 References:
 - https://www.mobygames.com/attribute/sheet/attributeId,20/
 - https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
-
 
 # Conf settings for Native GUS support
 
