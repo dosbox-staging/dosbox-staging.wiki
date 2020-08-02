@@ -35,7 +35,7 @@ Structurally, the GUS source has been brought more in-line with the dosbox-stagi
 - Globals and static functions have been replaced with structs, classes and calling member functions
 - Smart containers and pointers are used for dynamically allocated objects (such as the `gus` device and `voices`).
 - The voice wave and volume controls are now types of a common struct.
-- The voice functions that manipulate the wave and volume controls have been collapsed into the same functions (removing some code duplication).
+- The voice functions that manipulate the wave and volume controls have been collapsed into common functions, which removed some code duplication.
 - Various warning and effective C++ cleanups.
 
 # Credits
