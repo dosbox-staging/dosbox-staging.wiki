@@ -1,6 +1,6 @@
 # Introduction
 
-Gravis UltraSound (GUS) emulation within dosbox has been very well programmed to replicate playback behavior of the original hardware, often matching algorithms documented in component processor specifications. The DOSBox-X project has furthered GUS emulation by including timed DMA transfers, mixing capabilities, and recording - all of which are necessary for improved emulation under Windows 3.1 and 95. 
+Gravis UltraSound (GUS) emulation within dosbox has been very well programmed to replicate playback behavior of the original hardware, often matching algorithms documented in component processor specifications. The DOSBox-X project has expanded on this by including timed DMA transfers, mixing capabilities, and recording - all of which are necessary for improved emulation under Windows 3.1 and 95. 
 
 All of that goodness aside, there are still concerns with GUS emulation:
 - Low output volume versus Sound Blaster - https://github.com/dosbox-staging/dosbox-staging/issues/425
@@ -11,7 +11,7 @@ All of that goodness aside, there are still concerns with GUS emulation:
 
 The dosbox-staging project has attempted to address these issues under a feature branch: `feature/gus-improvements-1`, implementing the following relatively minor adjustments:
 
-- Provides large DMA transfers of up to 64KB/each, similar to the ISA bus.
+- Provides large DMA transfers of up to 64KB/each, similar that of the ISA bus.
 - Uses PCM samples as-is without bit-shifting them upward in volume.
 - Handles the samples' fractional "inter-wave" portion using floating-point math.
 - Performs volume dampening using floating point values (ranging from 1.0 down to 0.0).
@@ -37,6 +37,10 @@ Structurally, the GUS source has been brought more in-line with the dosbox-stagi
 - The voice wave and volume controls are now types of a common struct.
 - The voice functions that manipulate the wave and volume controls have been collapsed into the same functions (removing some code duplication).
 - Various warning and effective C++ cleanups.
+
+# Credits
+
+The dosbox-staging project would not have been able to even attempt these admittedly topical adjustment without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you!
 
 # Listening Tests
 
