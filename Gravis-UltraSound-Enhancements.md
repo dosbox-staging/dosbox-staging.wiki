@@ -14,7 +14,7 @@ The dosbox-staging project has attempted to address these issues using a feature
 - Provides large DMA transfers of up to 64KB/each, similar that of the ISA bus.
 - Uses PCM samples as-is without bit-shifting them upward in volume.
 - Handles the samples' fractional "inter-wave" portion using floating-point math.
-- Performs volume dampening using floating point values (ranging from 1.0 down to 0.0).
+- Performs volume dampening using floating point values ranging from 1.0 down to 0.0.
 - Performs -3 dB constant power panning per the Gravis SDK.
 - Accumulates the set of active voices using floating-point math.
 - Detects and soft-limits (instead of clipping) the left and right channels independently when accumulations exceed the 16-bit sample range.
