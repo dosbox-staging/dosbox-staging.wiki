@@ -18,7 +18,7 @@ The dosbox-staging project has attempted to address these issues using a feature
 - Performs -3 dB constant power panning per the Gravis SDK.
 - Accumulates the set of active voices using floating-point math.
 - Detects and soft-limits (instead of clipping) the left and right channels independently when accumulations exceed the 16-bit sample range.
-- Generates the output samples dynamically as a function of the number of active voices.
+- Produces an output stream at a rate defined by the number of active voices, which is adjusted on the fly.
 - Generates a 16-bit signed stereo stream (not 32-bit) to dosbox's mixer.
 - Add a couple actionable log output line, for example:
 
