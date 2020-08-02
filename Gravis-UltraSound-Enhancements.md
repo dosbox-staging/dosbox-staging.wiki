@@ -1,4 +1,6 @@
 - [Introduction](#introduction)
+  - [Motivation](#motivation)
+  - [Hardware Accuracy](#hardware-accuracy)
 - [Development](#development)
   - [Scope](#scope)
   - [Credits](#credits)
@@ -16,7 +18,7 @@ All of that goodness aside, there are still concerns with GUS emulation:
 - https://github.com/dosbox-staging/dosbox-staging/issues/424 - Not implementing constant power panning as described in Gravis' SDK
 - https://github.com/dosbox-staging/dosbox-staging/issues/278 - Issues with stereo separation and volume, as well as no output in some cases (Quake).
 
-## Deviation from Strict Hardware Accuracy
+## Hardware Accuracy
 
 Addressing the above issues involved deviating from the current hardware-accurate implementation. Why would we consider such blasphemy? A quote says it well:
 
