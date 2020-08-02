@@ -49,7 +49,7 @@ Those wanting a gaming experience true to the hardware, which does not using flo
 
 The dosbox-staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
 
-# Listening Tests
+# Audio Comparisons
 
 The following is a small comparison of what users can generally expect when using builds based on the `feature/gus-improvements-1` branch, prior to it being merged.
 
@@ -62,9 +62,25 @@ All tests were performed by only changing the dosbox executable. The same `dosbo
 | Native | StarCon2 | Commander Scene | [:speaker: flac](https://drive.google.com/file/d/1ZZMnTJ7x7jsOQpQs7B3oGW98rW1n6PvG/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1zf7m1O3Y0mGk-7v1JXE205w9HF1cFqSz/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1H0u_I06uGKF-HdLKersi8beG8v6VR0e_/view?usp=sharing) |
 | Native | StarCon2 | Melnorme Scene | [:speaker: flac](https://drive.google.com/file/d/1G9m526RLw52k32yTs-NDTxS3-uIOgU3T/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/131Ugr8kbkHifB2vpoO9bB89W4VcGlTZh/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1Ilg9TntuVWCf4eBhbBY5dRXj5PgAPOHN/view?usp=sharing) |
 | Native | StarCon2 | Pkunk Scene | [:speaker: flac](https://drive.google.com/file/d/1G2sZDH_wqflk6WNP3b2pSkXPzFjZ5qJ5/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1aVfvgQos2MZ_rvyjZd1GoSue6G67xKRT/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1b63S4vZihDpKJABhTqby8bR6PhCm-T4s/view?usp=sharing) |
+| Native | OMF 2097 | Intro + Play | [:speaker: flac](https://drive.google.com/file/d/12_HjR7uCXTs8RHXbUUW3U56ApJ0I_fHU/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1wTFEBn_rJhtKcFpFbztEBc8xnzEZDslu/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1LOkCkQXYTb5E5fQLCFQOEfX74Nl8fYZ4/view?usp=sharing) |
+| Native | Silverball | Intro + Play | [:speaker: flac](https://drive.google.com/file/d/1Y3xbusiQVtx5BPeCjDsUe0OLhOAU2hNZ/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1h1Pu0gkntlUpJRRrWNdH93msG1aZb3Iw/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1GUh6ZuQtWRkvvgm0LUI9ZC9hMZQqxNwn/view?usp=sharing) |
+| Wavetable | RoTT | Intro + Play | [:speaker: flac](https://drive.google.com/file/d/1QXugAiNp6SfwVl0tPjA72niMAsqbwp-2/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1L0AlUhOPQPkN96_-MhNHmUqK_Bg3f35x/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/18XndtvvyTJk0Nr8D16MbgYlTne-ppQRH/view?usp=sharing) |
 
+## Visual comparison (Silverball):
 
+DOSBox-X
 
+![2020-08-02_01-04](https://user-images.githubusercontent.com/1557255/89118706-a182b900-d45c-11ea-97fa-e8ef1fecc35b.png)
+
+DOSBox
+
+![2020-08-02_01-03_1](https://user-images.githubusercontent.com/1557255/89118704-a0ea2280-d45c-11ea-9a28-a9592f72e2dd.png)
+
+dosbox-staging GUS feature branch:
+
+![2020-08-02_01-03](https://user-images.githubusercontent.com/1557255/89118703-a0ea2280-d45c-11ea-8e99-3bfe09d3e9a2.png)
+
+ 
 
 
 
