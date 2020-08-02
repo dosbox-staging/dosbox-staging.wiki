@@ -40,7 +40,7 @@ The dosbox-staging project has attempted to address these issues using a feature
 - Implements three runtime states: _halt_, _initialize_, and _play_ (previously called "Reset"). The mixer's audio channel is only activated during the _play_ state.
 - Produces an output stream at a rate defined by the number of active voices, which is adjusted on the fly.
 - Generates a 16-bit signed stereo stream (not 32-bit) fed into dosbox's mixer.
-- Produce informative and actionable audio information during and after shutdown. For example:
+- Produce informative and actionable audio information during playback and after shutdown. For example:
 
     ``` text
     --- (during play) ---
