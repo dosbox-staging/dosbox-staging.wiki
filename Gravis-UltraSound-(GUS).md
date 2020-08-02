@@ -159,7 +159,7 @@ UltraMID games are similar to native games in their configuration, however addit
     2. Type `cd ultrasnd`
     3. type `dir`, and confirm this directory contains the `ultramid.exe` TSR and `midi` sound bank directory. 
 
-    **:Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and update the `ultradir` path accordingly.
+    **Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and update the `ultradir` path accordingly.
 
 1. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
 
