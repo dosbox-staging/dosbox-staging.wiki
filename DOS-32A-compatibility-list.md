@@ -12,7 +12,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Alien Incident | CD | dos4gw.exe | ✔️ |
 | Alien Rampage | GoG | rampage.exe | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
-| Archon Ultra | GoG | archon.exe | ✔️ | 
+| Archon Ultra | GoG | archon.exe | ✔️ | Only replace if using SB audio; leave 4GW for GUS audio
 | Archimedean Dynasty | CD | dos4gw.exe /  setup.exe | ✔️ | Alt name: Schleichfahrt |
 | Ascendancy | CD | ascend.exe | ✔️ | 
 | Azrael's Tear | CD | r.exe / tm.exe | ✔️ | 
