@@ -38,9 +38,15 @@ Structurally, the GUS source has been brought more in-line with the dosbox-stagi
 - The voice functions that manipulate the wave and volume controls have been collapsed into common functions, which removed some code duplication.
 - Various warning and effective C++ cleanups.
 
-# Credits
+## Scope
 
-The dosbox-staging project would not have been able to even attempt these admittedly topical adjustment without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
+Similar to the DOSBox project, the above changes are meant for gaming; they are not meant to provide through demo-scene compatibility, hardware accuracy and quirks, or to permit use of the GUS emulator within Windows 3.1 or 95.  Those looking for this level of realism should use DOSBox-X.
+
+Those wanting a gaming experience true to the hardware, which does not using floating-point math or constant-power panning, should use DOSBox or DOSBox-X.
+
+## Credits
+
+The dosbox-staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
 
 # Listening Tests
 
