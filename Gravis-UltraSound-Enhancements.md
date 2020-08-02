@@ -58,6 +58,16 @@ All tests were performed by only changing the dosbox executable. The same `dosbo
 | Category | Title | Audio Sequence | DOSBox-X | DOSBox-SVN | dosbox-staging |
 | --- | --- | --- | --- | --- | --- |
 | Demo | 2nd Reality | Scene 3 | [:speaker: flac](https://drive.google.com/file/d/1TpE0TS4ITsEHo5vkO9DUEyppi73hwgvb/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/19kyNnaTLG8DmixanqC91Q4j9fhC0K-wd/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1wZ-cydHZlmYDXNMngrxijT5Md-namXb5/view?usp=sharing) |
+| MOD | CapaMOD | When Heaven Falls | [:speaker: flac](https://drive.google.com/file/d/11LRvCA3Q3_Du-Zy7re6EC3T6m9gzGByR/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1vcxvH4luH8V0QZYt3g9wv2S9jEcW6eTT/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1leZZoZWfVD2GWldq-BhOH1OhPr2tNCr3/view?usp=sharing) | 
+| Native | StarCon2 | Commander Scene | [:speaker: flac](https://drive.google.com/file/d/1ZZMnTJ7x7jsOQpQs7B3oGW98rW1n6PvG/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1zf7m1O3Y0mGk-7v1JXE205w9HF1cFqSz/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1H0u_I06uGKF-HdLKersi8beG8v6VR0e_/view?usp=sharing) |
+| Native | StarCon2 | Melnorme Scene | [:speaker: flac](https://drive.google.com/file/d/1G9m526RLw52k32yTs-NDTxS3-uIOgU3T/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/131Ugr8kbkHifB2vpoO9bB89W4VcGlTZh/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1Ilg9TntuVWCf4eBhbBY5dRXj5PgAPOHN/view?usp=sharing) |
+| Native | StarCon2 | Pkunk Scene | [:speaker: flac](https://drive.google.com/file/d/1G2sZDH_wqflk6WNP3b2pSkXPzFjZ5qJ5/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1aVfvgQos2MZ_rvyjZd1GoSue6G67xKRT/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1b63S4vZihDpKJABhTqby8bR6PhCm-T4s/view?usp=sharing) |
+
+
+
+
+
+
 
 
 
