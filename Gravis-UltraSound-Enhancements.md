@@ -40,7 +40,7 @@ Structurally, the GUS source has been brought more in-line with the dosbox-stagi
 
 # Credits
 
-The dosbox-staging project would not have been able to even attempt these admittedly topical adjustment without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you!
+The dosbox-staging project would not have been able to even attempt these admittedly topical adjustment without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
 
 # Listening Tests
 
