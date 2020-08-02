@@ -1,3 +1,14 @@
+- [Introduction](#introduction)
+  - [Benefits](#benefits)
+  - [Types of Supported Game Audio](#types-of-supported-game-audio)
+    - [List of UltraMID Games](#list-of-ultramid-games)
+    - [List of GUS-Native Games](#list-of-gus-native-games)
+- [Configuration Procedures](#configuration-procedures)
+  - [Configuration for GUS-Native Games](#configuration-for-gus-native-games)
+  - [Configuration for UltraMID Games](#configuration-for-ultramid-games)
+    - [Procedures](#procedures)
+  - [HMI setup detection issue](#hmi-setup-detection-issue)
+
 # Introduction
 
 _The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by providing sample-based music playback (marketed as "wavetable") using real-world sound recordings rather than artificial computer-generated waveforms, or "FM" synthesis, as the basis of a musical instrument. Samples of pianos or trumpets, for example, sound more like their real respective instruments._ -- Wikipedia.
@@ -24,22 +35,33 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 - **Gravis UltraMID and MegaEM**: a Roland / SC55 / and MIDI translation layer that populated the GUS with wavetable samples that sound similar to those MIDI samples. Roughly 100 games worked with UltraMID and 144 games worked with MegaEM. 
 
-    dosbox users can almost entirely ignore this category because excellent external MIDI software such as Munt (emulating the Roland MT-32), and various MIDI players such as Fluid Synth and Timidity are available that offer true MIDI playback with far higher quality samples.  There are only a tiny number of UltraMID games where the composer seems to specifically target the GUS wavetables and produced excellent sounding music that fared better than real MIDI or MT32- such as Hocus Pocus and Rise of the Triad (if anyone knows of more, please edit this wiki or raise an issue).
+    dosbox users can ignore this category because excellent external MIDI software such as Munt (emulating the Roland MT-32), and various MIDI players such as Fluid Synth and Timidity are available that offer true MIDI playback with far higher quality samples.
+    
+    There exists only a tiny number of games where the game composer specifically targeted the GUS MIDI banks, in which case these games are consider worth-while to setup. See the list below.
 
 - **Native Support**: Roughly 40 games were developed that leveraged the GUS's hardware mixing of sample-based voice streams; also known as "tracker music".  These are of the most interest to dosbox users, as their music offers a very unique and rich experience versus that offered by their Sound Blaster and/or MIDI equivalents. 
 
-References:
-- https://www.mobygames.com/attribute/sheet/attributeId,20/
-- https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
+### List of UltraMID Games
 
-# Conf settings for Native GUS support
+The vast majority of games supporting UltraMID had their musical scores composed against a real MIDI player. So when these games map their MIDI instruments down to the GUS set, the resulting music sounds like poor imitation of the real thing.
 
-The following games support the GUS natively, and simply need to be configured to use the GUS.  The UltraMID directory and MIDI directory are not needed for these games.
+We've only listed those games where their music tracks were composed against the GUS instrument set, and thus sound excellent offer an imprvement or match real MIDI output. 
+
+- Hocus Pocus
+- Rise of the Triad
+
+If you know of more, please raise and issue or edit this wiki page.
+
+
+### List of GUS-Native Games
+
+The following games support the GUS natively and simply need to be configured to use the GUS.  These games do not use the `ultramid = /some/path` environment variable nor do they need the `ultramid.exe` TSR or `midi` sound bank directory.
 
 - Acid Tetris
 - Alien Incident
 - Archon Ultra
 - Axia
+- Chuck Yeager (GUS edition)
 - Death Rally
 - Epic Pinball
 - Extreme Pinball
@@ -48,14 +70,13 @@ The following games support the GUS natively, and simply need to be configured t
 - In Pursuit
 - Interpose
 - Iron Seed
-- Jazz Jackrabbit series
+- Jazz Jackrabbit (full series)
 - Line War 2
 - One Must Fall 2097
 - Pinball Dreams
 - Pinball Dreams 2
 - Pinball World
 - Psycho Pinball
-- Quake
 - Rayman
 - Silverball
 - Star Control 2
@@ -68,7 +89,23 @@ The following games support the GUS natively, and simply need to be configured t
 - Xixit
 - Zone 66
 
-Native games should have all other sound devices disables, the mixer rate set to 44.1 KHz, and typically need cycles between 6000 and 20000: 
+You might wonder why the famously touted *Crusader No Regret & No Remorse* games are not in the list. Similar to *Quake*, these games perform their music and effects mixing entirely in software, which is output to the GUS as a single 16-bit voice stream.
+
+Despite technically supporting the GUS's hardware interface, they simply don't leverage any of its multi-voice capabilities - and because of that, they're not listed here nor do they provide any appreciable difference versus using the SB16.
+
+References:
+- https://www.mobygames.com/attribute/sheet/attributeId,20/
+- https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
+
+# Configuration Procedures
+
+The following two sections describe how to configure dosbox for GUS-Native games, and second for those games that use the UltraMID `midi` files and/or `UltraMID.exe` TSR.
+
+Setting up MEGAEM and SBOS configuration is not covered; please use dosbox's Sound Blaster and MIDI output for these games.
+
+## Configuration for GUS-Native Games
+
+Native games should have all other sound devices disabled, dosbox's master mixer rate set to 44.1 KHz, and a cycle count of (typically) something between 6000 and 20000: 
 
 ``` ini
 [cpu]
@@ -94,24 +131,37 @@ tandy = off
 disney = false
 ```
 
-You might wonder why the famously touted Crusader No Regret & No Remorse games are not in the list. These games perform their music and sfx mixing entirely in software, which is output to the GUS as a single 16-bit voice stream panned into equivalent left and right audio channels. That said - it does support the hardware GUS interface, it just doesn't leverage any of its capabilities.
+## Configuration for UltraMID Games
 
-# Installation and Conf Settings for UltraMID Games
+UltraMID games are similar to native games in their configuration, however additionally rely on:
+- the `ultradir` environment variable pointing to the `ultrasnd` directory,
+- the  `midi` sound bank directory being present within the  `ultrasnd` directory, and
+- the (optional) presence of the `ultramid.exe` TSR, which should be loaded prior to starting games that rely on it.
 
-1. Extract [ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.  The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.
-1. Edit the `[gus]` section of the `.conf` file, and point the `ultradir` variable to DOS-mounted `ultrasnd` path:
+### Procedures
 
-``` ini
-[gus]
-gus      = true
-ultradir = C:\ULTRASND
-```
+1. Start with Native GUS conf setup described in the prior section.
 
-1. You should now be able to start dosbox and type the following: `c:`, `cd ultrasnd`, and finally `dir` to have it list the contents of this ultrasnd directory. 
+1. Download and extract [:folder: ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.
+   
+    The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.
 
-    **:Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and to edit the `ultradir` path from `.conf` accordingly.
+2. Add the `ultradir` variable to your `[gus]` conf section:
 
-5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
+    ``` ini
+    [gus]
+    gus      = true
+    ultradir = c:\ultrasnd
+    ```
+
+1. Confirm your `ultradir` is setup properly, start dosbox and:
+    1. Type `c:`
+    2. Type `cd ultrasnd`
+    3. type `dir`, and confirm this directory contains the `ultramid.exe` TSR and `midi` sound bank directory. 
+
+    **:Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and update the `ultradir` path accordingly.
+
+1. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
 
 ---
 
