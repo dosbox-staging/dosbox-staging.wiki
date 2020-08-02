@@ -24,7 +24,7 @@ Addressing the above issues involved deviating from the current hardware-accurat
 
 _"The pieces of software that people want to enjoy are largely important works of digital art from a bygone era. Art is meant to be enjoyed. Presenting art in a format which is not acceptable in the current day and age is doing the artwork and its creators a great disservice"_ --  **@heydojo**.
 
-To that end, the dosbox-staging project strives to both preserve and maximize the fidelity in which these games present themselves. If that means deviating from hardware-accurate behavior, then we will do so if it improves the user experience.
+To that end, the dosbox-staging project strives to meet today's expectations on modern hardware. If that means not strictly adhering to original hardware behavior, then we will do so if it improves the user experience.
 
 # Development
 
