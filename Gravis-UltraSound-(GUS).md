@@ -2,7 +2,7 @@
 
 _The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by providing sample-based music playback (marketed as "wavetable") using real-world sound recordings rather than artificial computer-generated waveforms, or "FM" synthesis, as the basis of a musical instrument. Samples of pianos or trumpets, for example, sound more like their real respective instruments._ -- Wikipedia.
 
-Up to 32 of these independent voice channels could be managed and mixed simultaneously in hardware, unlike the competing Sound Blaster card that provided two (left and right) stereo PCM playback streams which had to be generated in software.
+Up to 32 of these independent voice channels could be managed and mixed simultaneously in hardware, unlike the competing Sound Blaster cards that provided two (left and right)  PCM playback streams which had to be generated in software.
 
 ## Benefits
 
