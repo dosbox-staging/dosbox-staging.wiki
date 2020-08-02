@@ -18,13 +18,11 @@ All of that goodness aside, there are still concerns with GUS emulation:
 
 ## Deviation from Strict Hardware Accuracy
 
-Tacking some of these involved deviating from the current hardware-accurate implementation (which is strictly integer bit-shift based).
-
-A quote:
+Tacking some of these involved deviating from the current hardware-accurate implementation (which is strictly integer bit-shift based). A quote:
 
 _"The pieces of software that people want to enjoy are largely important works of digital art from a bygone era. Art is meant to be enjoyed. Presenting art in a format which is not acceptable in the current day and age is doing the artwork and its creators a great disservice"_ --  **@heydojo**.
 
-To that end, the dosbox-staging project is willing deviate from hardware compliance when it improves the user experience. 
+To that end, the dosbox-staging project strives to both preserve and maximize the fidelity in which these games present themselves. If that means deviating from hardware-accurate behavior, then we will do so if it improves the user experience.
 
 # Development
 
