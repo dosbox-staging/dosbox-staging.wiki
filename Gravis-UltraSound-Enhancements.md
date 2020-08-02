@@ -17,7 +17,7 @@ The dosbox-staging project has attempted to address these issues using a feature
 - Performs volume dampening using floating point values ranging from 1.0 down to 0.0.
 - Performs -3 dB constant power panning per the Gravis SDK.
 - Accumulates the set of active voices using floating-point math.
-- Detects and soft-limits (instead of clipping) the left and right channels independently when accumulations exceed the 16-bit sample range.
+- Detects and soft-limits (instead of clips) the left and right channels independently when accumulations exceed the 16-bit sample range.
 - Implements three runtime states: _halt_, _initialize_, and _play_ (previously called "Reset"). The mixer's audio channel is only activated during actual playback.
 - Produces an output stream at a rate defined by the number of active voices, which is adjusted on the fly.
 - Generates a 16-bit signed stereo stream (not 32-bit) fed into dosbox's mixer.
