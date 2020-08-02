@@ -9,10 +9,22 @@
 
 Gravis UltraSound (GUS) emulation within DOSBox has been very well programmed to replicate playback behavior of the original hardware, often matching algorithms documented in component processor specifications. The DOSBox-X project has expanded on this by including timed DMA transfers, mixing capabilities, and recording - all of which are necessary for improved emulation under Windows 3.1 and 95. 
 
+## Motivation
+
 All of that goodness aside, there are still concerns with GUS emulation:
-- Low output volume versus Sound Blaster - https://github.com/dosbox-staging/dosbox-staging/issues/425
-- Not implementing constant power panning as described in Gravis' SDK (Instead using the hardware-accurate log-based algorithm described in AMD's component chip specification) - https://github.com/dosbox-staging/dosbox-staging/issues/424
-- Stereo separation and volume issues, as well as no output at all in some cases (Quake) - https://github.com/dosbox-staging/dosbox-staging/issues/278
+- https://github.com/dosbox-staging/dosbox-staging/issues/425 - Low output volume versus Sound Blaster 
+- https://github.com/dosbox-staging/dosbox-staging/issues/424 - Not implementing constant power panning as described in Gravis' SDK
+- https://github.com/dosbox-staging/dosbox-staging/issues/278 - Issues with stereo separation and volume, as well as no output in some cases (Quake).
+
+## Deviation from Strict Hardware Accuracy
+
+Tacking some of these involved deviating from the current hardware-accurate implementation (which is strictly integer bit-shift based).
+
+A quote:
+
+_"The pieces of software that people want to enjoy are largely important works of digital art from a bygone era. Art is meant to be enjoyed. Presenting art in a format which is not acceptable in the current day and age is doing the artwork and its creators a great disservice"_ --  **@heydojo**.
+
+To that end, the dosbox-staging project is willing deviate from hardware compliance when it improves the user experience. 
 
 # Development
 
