@@ -1,3 +1,10 @@
+- [Introduction](#introduction)
+- [Development](#development)
+  - [Scope](#scope)
+  - [Credits](#credits)
+- [Audio Comparisons](#audio-comparisons)
+  - [Waveform and Channel Comparison (Silverball)](#visual-comparison-silverball)
+
 # Introduction
 
 Gravis UltraSound (GUS) emulation within DOSBox has been very well programmed to replicate playback behavior of the original hardware, often matching algorithms documented in component processor specifications. The DOSBox-X project has expanded on this by including timed DMA transfers, mixing capabilities, and recording - all of which are necessary for improved emulation under Windows 3.1 and 95. 
