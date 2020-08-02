@@ -9,7 +9,7 @@ All of that goodness aside, there are still concerns with GUS emulation:
 
 # Development
 
-The dosbox-staging project has attempted to address these issues under a feature branch: `feature/gus-improvements-1`, implementing the following relatively minor adjustments:
+The dosbox-staging project has attempted to address these issues through feature branch, `feature/gus-improvements-1`, that:
 
 - Provides large DMA transfers of up to 64KB/each, similar that of the ISA bus.
 - Uses PCM samples as-is without bit-shifting them upward in volume.
