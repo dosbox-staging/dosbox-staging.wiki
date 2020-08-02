@@ -96,29 +96,22 @@ disney = false
 
 You might wonder why the famously touted Crusader No Regret & No Remorse games are not in the list. These games perform their music and sfx mixing entirely in software, which is output to the GUS as a single 16-bit voice stream panned into equivalent left and right audio channels. That said - it does support the hardware GUS interface, it just doesn't leverage any of its capabilities.
 
-# MIDI / UltraMID Installation
-1. You must first find the GUS driver for dosbox-staging. As it's not 100% sure about the legality of the files no link can be shared from this wiki. 
-2. If you get the file archive it should typically be containing a "ULTRASND" folder with various files and folders within.
-3. Simply copy that "ULTRASND" folder where you could easily find it (eg. next to your "games" folder).
-4. Edit the `.conf` of the game and get to the `[gus]` section. Modify it this way:
-```
+# Installation and Conf Settings for UltraMID Games
+
+1. Extract [ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.  The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.
+1. Edit the `[gus]` section of the `.conf` file, as follows:
+
+``` ini
 [gus]
 gus      = true
-gusrate  = 44100
-gusbase  = 240
-gusirq   = 5
-gusdma   = 3
 ultradir = C:\ULTRASND
 ```
-5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe` or `install.exe` located in your game's directory.
+
+1. If you use this setting (`ultradir = C:\ULTRASND`), you should be able to start dosbox and type the following: `c:`, `cd ultrasnd`, and finally `dir` to have it list the contents of this ultrasnd directory. 
+
+5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
 
 Note: it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and to edit the `ultradir` path from `.conf` accordingly.
-
----
-
-
-## DOS games with GUS support
-Click [here](https://www.mobygames.com/attribute/sheet/attributeId,20/) to get a list from MobyGames.
 
 ---
 
