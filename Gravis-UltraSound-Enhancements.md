@@ -73,7 +73,7 @@ All tests were performed by only changing the dosbox executable. The same `dosbo
 | Native | Silverball | Intro + Play | [:speaker: flac](https://drive.google.com/file/d/1Y3xbusiQVtx5BPeCjDsUe0OLhOAU2hNZ/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1h1Pu0gkntlUpJRRrWNdH93msG1aZb3Iw/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1GUh6ZuQtWRkvvgm0LUI9ZC9hMZQqxNwn/view?usp=sharing) |
 | Wavetable | RoTT | Intro + Play | [:speaker: flac](https://drive.google.com/file/d/1QXugAiNp6SfwVl0tPjA72niMAsqbwp-2/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/1L0AlUhOPQPkN96_-MhNHmUqK_Bg3f35x/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/18XndtvvyTJk0Nr8D16MbgYlTne-ppQRH/view?usp=sharing) |
 
-## Visual comparison (Silverball):
+## Visual comparison (Silverball)
 
 DOSBox-X
 
