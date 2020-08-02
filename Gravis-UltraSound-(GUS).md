@@ -8,7 +8,7 @@ Up to 32 of these independent voice channels could be managed and mixed simultan
 
 - **Quality**: the handful of games that took advantage of the GUS's hardware mixing capability were rewarded with greater dynamic range due to the GUS's sample interpolation or _"Interwave"_ as they called it.
     
-    Star Control 2, One Must Fall 2097, and Rise of the Triad are some examples where this quality difference is immediately apparent, with their 8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus the GUS.
+    Star Control 2 and One Must Fall 2097 are two examples where this quality difference is immediately apparent, with the games'  8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus the GUS.
 
 - **Noise floor**: The GUS has a lower noise floor than the competing Sound Blaster and SBPro card at the time, which could be heard as having less "hiss" on high-end headphones and stereo equipment at equivalent playback volumes. dosbox does not emulate "hiss" (thankfully!), so only hardware users may notice this distinction.
 
