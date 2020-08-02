@@ -12,7 +12,7 @@ Up to 32 of these independent voice channels could be managed and mixed simultan
 
 - **Noise floor**: The GUS classic [has a -85 dB noise floor](https://www.epanorama.net/documents/soundcardtest/gus_classic.html); significantly lower than the competing Sound Blaster and SBPro cards that produced noticeable hiss at high volumes.
 
-- **Lower CPU usage**: The GUS was capable of mixing in hardware up to 32 independent voice stream at relatively high playback rates (~19 KHz up to 44.1KHz), which was impossible for typical consumer 386 and 486 CPUs at the time. With the GUS offloading all of the playback effort, game (and demo) developers had almost the entire CPU available for other uses.
+- **Lower CPU usage**: The GUS was capable of mixing in hardware up to 32 independent voice streams at relatively high playback rates (~19 KHz at 32 voices and up to 44.1KHz at 14 voices), which was impossible for typical consumer 386 and 486 CPUs at the time. With the GUS offloading all of the playback effort, game (and demo) developers had almost the entire CPU available for other uses.
 
     The distinction here is that dosbox's GUS "hardware" emulation and mixing is performed in native-compiled code, which also consumes significantly fewer CPU cycles versus having the original DOS emulated software perform that work inside dosbox's emulated x86 code. For example, the MOD player "Impulse Tracker" performs its voice mixing entirely in software and simply outputs a stereo stream (and requires 10-fold the CPU cycles to do so) versus the "CapaMOD" player that offloads all the voice handling to the GUS hardware. 
 
