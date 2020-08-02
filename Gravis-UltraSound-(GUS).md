@@ -99,7 +99,7 @@ You might wonder why the famously touted Crusader No Regret & No Remorse games a
 # Installation and Conf Settings for UltraMID Games
 
 1. Extract [ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.  The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.
-1. Edit the `[gus]` section of the `.conf` file, as follows:
+1. Edit the `[gus]` section of the `.conf` file, and point the `ultradir` variable to DOS-mounted `ultrasnd` path:
 
 ``` ini
 [gus]
@@ -107,11 +107,11 @@ gus      = true
 ultradir = C:\ULTRASND
 ```
 
-1. If you use this setting (`ultradir = C:\ULTRASND`), you should be able to start dosbox and type the following: `c:`, `cd ultrasnd`, and finally `dir` to have it list the contents of this ultrasnd directory. 
+1. You should now be able to start dosbox and type the following: `c:`, `cd ultrasnd`, and finally `dir` to have it list the contents of this ultrasnd directory. 
+
+    **:Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and to edit the `ultradir` path from `.conf` accordingly.
 
 5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
-
-Note: it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and to edit the `ultradir` path from `.conf` accordingly.
 
 ---
 
