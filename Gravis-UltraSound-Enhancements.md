@@ -18,7 +18,7 @@ All of that goodness aside, there are still concerns with GUS emulation:
 
 ## Deviation from Strict Hardware Accuracy
 
-Tacking some of these involved deviating from the current hardware-accurate implementation (which is strictly integer bit-shift based). A quote:
+Tacking many of these involved deviating from the current hardware-accurate implementation. 
 
 _"The pieces of software that people want to enjoy are largely important works of digital art from a bygone era. Art is meant to be enjoyed. Presenting art in a format which is not acceptable in the current day and age is doing the artwork and its creators a great disservice"_ --  **@heydojo**.
 
