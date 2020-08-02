@@ -6,7 +6,7 @@ Up to 32 of these independent voice channels could be managed and mixed simultan
 
 ## Benefits
 
-- **Quality**: the handful of games that took advantage of the GUS's hardware mixing capability were rewarded with greater dynamic range due to the GUS's sample interpolation or _"Interwave"_ as they called it.  this is true for both dosbox emulator users as well as hardware users.
+- **Quality**: the handful of games that took advantage of the GUS's hardware mixing capability were rewarded with greater dynamic range due to the GUS's sample interpolation or _"Interwave"_ as they called it.  This benefit is true when playing games emulated in dosbox as well as hardware.
     
     Star Control 2, One Must Fall 2097, and Rise of the Triad are some examples where this quality difference is immediately apparent, with their 8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus the GUS.
 
