@@ -10,7 +10,7 @@ Up to 32 of these independent voice channels could be managed and mixed simultan
     
     Star Control 2 and One Must Fall 2097 are two examples where this quality difference is immediately apparent, with the games'  8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus the GUS.
 
-- **Noise floor**: The GUS has a lower noise floor than the competing Sound Blaster and SBPro card at the time, which could be heard as having less "hiss" on high-end headphones and stereo equipment at equivalent playback volumes. dosbox does not emulate "hiss" (thankfully!), so only hardware users may notice this distinction.
+- **Noise floor**: The GUS classic [has a -85 dB noise floor](https://www.epanorama.net/documents/soundcardtest/gus_classic.html); significantly lower than the competing Sound Blaster and SBPro cards that produced noticeable hiss at high volumes.
 
 - **Lower CPU usage**: The GUS was capable of mixing in hardware up to 32 independent voice stream at relatively high playback rates (~19 KHz up to 44.1KHz), which was impossible for typical consumer 386 and 486 CPUs at the time. With the GUS offloading all of the playback effort, game (and demo) developers had almost the entire CPU available for other uses.
 
