@@ -12,7 +12,7 @@ All of that goodness aside, there are still concerns with GUS emulation:
 The dosbox-staging project has attempted to address these issues using a feature branch (`feature/gus-improvements-1`) that:
 
 - Provides large DMA transfers of up to 64KB/each, similar that of the ISA bus.
-- Uses PCM samples as-is without bit-shifting them upward in volume.
+- Uses PCM samples as-is without bit-shifting them upward or downward in volume.
 - Handles the samples' fractional "inter-wave" portion using floating-point math.
 - Performs volume dampening using floating point values ranging from 1.0 down to 0.0.
 - Performs -3 dB constant power panning per the Gravis SDK.
@@ -49,5 +49,11 @@ Those wanting a gaming experience true to the hardware, which does not using flo
 The dosbox-staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
 
 # Listening Tests
+
+The following is a small comparison of what users can generally expect when using the `feature/gus-improvements-1` prior to it being merged to the mainline.  
+
+All tests were performed by only changing the dosbox executable. The same `dosbox.conf`, game files, and its configuration/settings were used without changes between runs.
+
+
 
 
