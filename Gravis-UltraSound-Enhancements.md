@@ -18,7 +18,7 @@ The dosbox-staging project has attempted to address these issues using a feature
 - Performs -3 dB constant power panning per the Gravis SDK.
 - Accumulates the set of active voices using floating-point math.
 - Detects and soft-limits (instead of clipping) the left and right channels independently when accumulations exceed the 16-bit sample range.
-- Implements three runtime states: halt, initialize, and play (previously called "Reset"). The mixer's audio channel is only activated during actual playback.
+- Implements three runtime states: _halt_, _initialize_, and _play_ (previously called "Reset"). The mixer's audio channel is only activated during actual playback.
 - Produces an output stream at a rate defined by the number of active voices, which is adjusted on the fly.
 - Generates a 16-bit signed stereo stream (not 32-bit) fed into dosbox's mixer.
 - Adds a couple actionable log output line, for example:
@@ -51,9 +51,13 @@ The dosbox-staging project would not have been able to even attempt these admitt
 
 # Listening Tests
 
-The following is a small comparison of what users can generally expect when using the `feature/gus-improvements-1` prior to it being merged to the mainline.  
+The following is a small comparison of what users can generally expect when using builds based on the `feature/gus-improvements-1` branch, prior to it being merged.
 
-All tests were performed by only changing the dosbox executable. The same `dosbox.conf`, game files, and its configuration/settings were used without changes between runs.
+All tests were performed by only changing the dosbox executable. The same `dosbox.conf`, game files, and their configuration/settings were used without changes between runs.
+
+| Category | Title | Audio Sequence | DOSBox-X | DOSBox-SVN | dosbox-staging |
+| --- | --- | --- | --- | --- | --- |
+| Demo | 2nd Reality | Scene 3 | [:speaker: flac](https://drive.google.com/file/d/1TpE0TS4ITsEHo5vkO9DUEyppi73hwgvb/view?usp=sharing) | [:speaker: flac](https://drive.google.com/file/d/19kyNnaTLG8DmixanqC91Q4j9fhC0K-wd/view?usp=sharing | [:speaker: flac](https://drive.google.com/file/d/1wZ-cydHZlmYDXNMngrxijT5Md-namXb5/view?usp=sharing |
 
 
 
