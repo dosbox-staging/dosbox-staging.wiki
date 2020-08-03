@@ -73,7 +73,7 @@ The dosbox-staging project would not have been able to even attempt these admitt
 
 # Audio Comparisons
 
-The following is a small comparison of what users can generally expect when using builds based on the `feature/gus-improvements-1` branch, prior to it being merged.
+The following is a small comparison of what can be expected when using the `feature/gus-improvements-1` branch, prior to it being merged.
 
 All tests were performed by only changing the dosbox executable. The same `dosbox.conf`, game files, and their configuration/settings were used without changes between runs.
 
