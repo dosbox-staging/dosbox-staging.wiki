@@ -63,9 +63,9 @@ Structurally, the GUS source has been brought more in-line with the dosbox-stagi
 
 ## Scope
 
-Similar to the DOSBox project, the above changes are meant for gaming; they are not meant to provide through demo-scene compatibility, hardware accuracy and quirks, or to permit use of the GUS emulator within Windows 3.1 or 95.  Those looking for this level of realism should use DOSBox-X.
+Similar to the DOSBox project, the above changes are meant for gaming; they are not meant to provide exhaustive demo-scene compatibility, hardware accuracy and quirks, or to emulate the GUS within Windows 3.1 or 95 (all of which involves significantly more code, complexity, performance, and other tradeoffs).  Those looking for this level of realism should use DOSBox-X.
 
-Those wanting a gaming experience true to the hardware, which does not using floating-point math or constant-power panning, should use DOSBox or DOSBox-X.
+Those who prioritize hardware complaince above other factors should continue to use DOSBox or DOSBox-X.
 
 ## Credits
 
