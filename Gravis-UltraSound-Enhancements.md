@@ -20,7 +20,7 @@ All of that goodness aside, there are still concerns with GUS emulation:
 
 ## Hardware Accuracy
 
-Addressing the above issues involved deviating from the current hardware-accurate implementation. Why would we consider such blasphemy? A quote says it well:
+Addressing some of these involved deviating from the current hardware-accurate implementation. Why would we consider such blasphemy? A quote says it well:
 
 _"The pieces of software that people want to enjoy are largely important works of digital art from a bygone era. Art is meant to be enjoyed. Presenting art in a format which is not acceptable in the current day and age is doing the artwork and its creators a great disservice"_ --  **@heydojo**.
 
