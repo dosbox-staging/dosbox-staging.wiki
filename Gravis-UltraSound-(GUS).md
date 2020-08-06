@@ -60,6 +60,7 @@ The following games support the GUS natively and simply need to be configured to
 
 - Acid Tetris
 - Alien Incident
+- Al-Qadim: The Genie's Curse
 - Archon Ultra
 - Axia
 - Chuck Yeager (GUS edition)
@@ -143,29 +144,26 @@ UltraMID games are similar to native games in their configuration, however addit
 ### Procedures
 
 1. Start with Native GUS conf setup described in the prior section.
-
-1. Download and extract [ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.
+2. Download and extract [ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.
    
-    The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.
+**The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.**
 
-2. Add the `ultradir` variable to your `[gus]` conf section:
+3. Add the `ultradir` variable to your `[gus]` conf section:
 
-    ``` ini
+    ```ini
     [gus]
     gus      = true
     ultradir = c:\ultrasnd
     ```
-
-1. Confirm your `ultradir` is setup properly, start dosbox and:
+4. Confirm your `ultradir` is setup properly, start dosbox and:
     1. Type `c:`
     2. Type `cd ultrasnd`
     3. type `dir`, and confirm this directory contains the `ultramid.exe` TSR and `midi` sound bank directory. 
 
     **Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and update the `ultradir` path accordingly.
+5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
 
-1. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
-
+Check the [config files section](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)) of that wiki for some further detailed examples.
 ---
-
 ## HMI setup detection issue
 Refer to this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#hmi-setup-with-gus).
