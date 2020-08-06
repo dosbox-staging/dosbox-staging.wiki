@@ -1,8 +1,8 @@
-- [Description](#description)
+- [Introduction](#introduction)
 - [Usage](#usage)
 
 ---
-# Description
+# Introduction
 AUTOTYPE performs scripted keyboard entry into the running DOS program.
 
 Some immediate uses included:
