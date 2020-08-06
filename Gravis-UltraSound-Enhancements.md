@@ -7,6 +7,7 @@
 - [Audio Comparisons](#audio-comparisons)
   - [Waveform and Channel Comparison (Silverball)](#visual-comparison-silverball)
 
+---
 # Introduction
 
 Gravis UltraSound (GUS) emulation within DOSBox has been very well programmed to replicate playback behavior of the original hardware, often matching algorithms documented in component processor specifications. The DOSBox-X project has expanded on this by including timed DMA transfers, mixing capabilities, and recording - all of which are necessary for improved emulation under Windows 3.1 and 95. 
@@ -26,6 +27,7 @@ _"The pieces of software that people want to enjoy are largely important works o
 
 To that end, the dosbox-staging project strives to meet today's expectations on modern hardware. If that means not strictly matching original hardware behavior, then we will do so if it stays faithful to the game authors' intentions.
 
+---
 # Development
 
 The dosbox-staging project has attempted to address these issues using a feature branch (`feature/gus-improvements-1`) that:
@@ -71,6 +73,7 @@ Those who prioritize hardware complaince above other factors should continue to 
 
 The dosbox-staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
 
+---
 # Audio Comparisons
 
 The following is a small comparison of what can be expected when using the `feature/gus-improvements-1` branch, prior to it being merged.
