@@ -1,5 +1,7 @@
 - [Introduction](#introduction)
 - [Usage](#usage)
+  - [Externally](#externally)
+  - [Internally](#internally)
 
 ---
 # Introduction
