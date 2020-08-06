@@ -1,3 +1,9 @@
+- [Game is running too fast/slow](#game-is-running-too-fastslow)
+  - [Raspberry Pi4](#raspberry-pi4)
+- [Setup reports "not enough space"](#setup-reports-not-enough-space)
+- [Specific](#specific)
+
+
 # Game is running too fast/slow
 Please refer to [CPU Cycles](CPU-Cycles-Howto) howto **first**. 
 
@@ -36,7 +42,4 @@ $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 * **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked on the setup/install screen to have music+sfx (be sure it's enabled in your Dosbox-Staging config file).
 
-* **Under a Killing Moon** "not enough memory". There's an ongoing ticket [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255).
-
-
----
+* **Under a Killing Moon** "not enough memory". There's an onpen ticket [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255).
