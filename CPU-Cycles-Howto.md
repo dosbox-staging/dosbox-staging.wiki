@@ -1,6 +1,10 @@
+- [Introduction](#introduction)
 - [Raspberry Pi3B+](#pi3b)
 - [Raspberry Pi4](#pi4)
 
+---
+# Introduction
+placeholder
 ---
 # Raspberry Pi3B+
 With dosbox-staging on a **Pi3B+** without overclocking (stock) I was able to get up to **34000 cycles**. Meaning a solid equivalent of a good 486DX2 or even Pentium 60 according to [this page](https://www.dosbox.com/wiki/Performance). Below the `cpu` setting I'm currently using for the majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
