@@ -4,7 +4,7 @@ The below config files follow the convention detailed on the [Config file FAQ](C
 
 * You _**must have a default config file**_ first. 
 * Then create _**one config file per game**_ (ie. `<game_name>.conf`) to override some values.
-* Last add few lines in the `[autoexec]` section at the bottom to tell Dosbox-Staging how to launch the game.
+* Last add few lines in the `[autoexec]` section at the bottom to tell dosbox-staging how to launch the game.
 
 To run a game (or a program), simply type in the following command:
 
@@ -16,7 +16,7 @@ $ ./dosbox-staging -userconf -conf <game_name>.conf
 
 # Default config file
 
-The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` or `dosbox-staging-git.conf`. It can be generated automatically if you launch Dosbox-Staging without any parameter and if no such file already exists in that path. If there's none it's fine to create one and copy/paste the below into it.
+The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` or `dosbox-staging-git.conf`. It can be generated automatically if you launch dosbox-staging without any parameter and if no such file already exists in that path. If there's none it's fine to create one and copy/paste the below into it.
 
 <details>
   <summary>Click to expand! (Raspberry Pi)</summary>
