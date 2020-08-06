@@ -1,6 +1,6 @@
-# Welcome to the DOSbox-Staging wiki!
+# Welcome to the dosbox-staging wiki!
 
-**DOSbox-Staging** is an attempt to revitalize DOSBox's development process. It's not a rewrite, but a continuation and improvement on the existing DOSBox codebase while leveraging modern development tools and practices.
+**dosbox-staging** is an attempt to revitalize DOSBox's development process. It's not a rewrite, but a continuation and improvement on the existing DOSBox codebase while leveraging modern development tools and practices.
 
 Check [website](https://dosbox-staging.github.io/) for further details.
 
