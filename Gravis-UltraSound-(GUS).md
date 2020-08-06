@@ -60,7 +60,6 @@ The following games support the GUS natively and simply need to be configured to
 
 - Acid Tetris
 - Alien Incident
-- Al-Qadim: The Genie's Curse
 - Archon Ultra
 - Axia
 - Chuck Yeager (GUS edition)
