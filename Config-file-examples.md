@@ -1,6 +1,11 @@
 - [Introduction](#introduction)
 - [Default config file](#default-config-file)
-- [References](#references)
+- [Game specific config files](#game-specific-config-files)
+  - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
+  - [Rise of the Triad](#rise-of-the-triad-rott)
+  - [Wing Commander 2](#wing-commander-2)
+  - [Wolfenstein 3D](#wolfenstein-3d)
+
 
 ---
 # Introduction
