@@ -1,5 +1,4 @@
 - [Symptoms](#symptoms)
-  - [Raspberry Pi4](#raspberry-pi4)
 - [HMI setup with GUS](#hmi-setup-with-gus)
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loudcant-hear-sound-effects)
 
