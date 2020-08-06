@@ -9,6 +9,7 @@
     - [Procedures](#procedures)
   - [HMI setup detection issue](#hmi-setup-detection-issue)
 
+---
 # Introduction
 
 _The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by providing sample-based music playback (marketed as "wavetable") using real-world sound recordings rather than artificial computer-generated waveforms, or "FM" synthesis, as the basis of a musical instrument. Samples of pianos or trumpets, for example, sound more like their real respective instruments._ -- Wikipedia.
@@ -97,6 +98,7 @@ References:
 - https://www.mobygames.com/attribute/sheet/attributeId,20/
 - https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
 
+---
 # Configuration Procedures
 
 The following two sections describe how to configure dosbox for GUS-Native games, and second for those games that use the UltraMID `midi` files and/or `UltraMID.exe` TSR.
@@ -142,7 +144,7 @@ UltraMID games are similar to native games in their configuration, however addit
 
 1. Start with Native GUS conf setup described in the prior section.
 
-1. Download and extract [:folder: ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.
+1. Download and extract [ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside your specific game's directory.
    
     The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.
 
@@ -166,4 +168,4 @@ UltraMID games are similar to native games in their configuration, however addit
 ---
 
 ## HMI setup detection issue
-Check this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#hmi-setup-with-gus).
+Refer to this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#hmi-setup-with-gus).
