@@ -1,6 +1,9 @@
-# Pi3B+
+- [Raspberry Pi3B+](#pi3b)
+- [Raspberry Pi4](#pi4)
 
-With Dosbox-Staging on a **Pi3B+** without overclocking (stock) I was able to get up to **34000 cycles**. Meaning a solid equivalent of a good 486DX2 or even Pentium 60 according to [this page](https://www.dosbox.com/wiki/Performance). Below the `cpu` setting I'm currently using for the majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
+---
+# Raspberry Pi3B+
+With dosbox-staging on a **Pi3B+** without overclocking (stock) I was able to get up to **34000 cycles**. Meaning a solid equivalent of a good 486DX2 or even Pentium 60 according to [this page](https://www.dosbox.com/wiki/Performance). Below the `cpu` setting I'm currently using for the majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
 
 ```
 [cpu]
@@ -13,5 +16,5 @@ Whenever a game is running **too fast** you'll have to rely on the `fixed` param
 cycles = fixed 4000
 ```
 ---
-# Pi4
-With Dosbox-Staging on a **Pi4** without overclocking (stock) I was able to get up to **35000 cycles**. Roughly the same as Pi3 above.
+# Raspberry Pi4
+With dosbox-staging on a **Pi4** without overclocking (stock) I was able to get up to **35000 cycles**. Roughly the same as Pi3 above.
