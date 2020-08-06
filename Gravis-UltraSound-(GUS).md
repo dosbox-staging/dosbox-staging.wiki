@@ -46,12 +46,12 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 The vast majority of games supporting UltraMID had their musical scores composed against a real MIDI player. So when these games map their MIDI instruments down to the GUS set, the resulting music sounds like poor imitation of the real thing.
 
-We've only listed those games where their music tracks were composed against the GUS instrument set, and thus sound excellent offer an imprvement or match real MIDI output. 
+We've only listed the following games where their music tracks were composed against the GUS instrument set, thus sound excellent and offer an improvement or match real MIDI output.
 
 - Hocus Pocus
 - Rise of the Triad
 
-If you know of more, please raise and issue or edit this wiki page.
+If you are aware of more, please raise an [issue](https://github.com/dosbox-staging/dosbox-staging/issues) or edit this wiki page.
 
 
 ### List of GUS-Native Games
