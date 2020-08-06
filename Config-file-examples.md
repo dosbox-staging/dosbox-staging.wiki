@@ -1,3 +1,8 @@
+- [Introduction](#introduction)
+- [Default config file](#default-config-file)
+- [References](#references)
+
+---
 # Introduction
 
 The below config files follow the convention detailed on the [Config file FAQ](Config-file-FAQ) section of this wiki. The idea is to take advantage of the layered approach to keep files easy to read. Also to not have to edit multiple files in various locations in case of issue.
@@ -123,6 +128,7 @@ ipx = false
 </details>
 
 ---
+# Game specific config files
 
 ## Al-Qadim: The Genie's Curse
 * create a dedicated `alqadim.conf` and copy/paste the below
