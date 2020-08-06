@@ -36,10 +36,7 @@ $ dosbox-staging -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 * **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked on the setup/install screen to have music+sfx (be sure it's enabled in your Dosbox-Staging config file).
 
+* **Under a Killing Moon** "not enough memory". There's an ongoing ticket [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255).
+
+
 ---
-
-# Others
-
-| Game    | Version | Device | Status | Comments | Ticket |
-|     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
-| Under a Killing Moon | CD | Pi3B+/Pi4 |❌ | "not enough memory" | [#255](https://github.com/dosbox-staging/dosbox-staging/issues/255) |
