@@ -2,7 +2,7 @@
 - [HMI setup with GUS](#hmi-setup-with-gus)
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loudcant-hear-sound-effects)
 
-
+---
 # Symptoms
 * Initialization using DMA transfer causes audible 'pop'.
 * For 16-bit audio games, default volume is lower than 8-bit games.
