@@ -1,10 +1,10 @@
-- [Description](#description)
+- [Introduction](#introduction)
 - [Usage](#usage)
 - [References](#references)
 
 ---
 
-# Description
+# Introduction
 
 Instant-launch would take place when dosbox-staging is started with an executable (`.bat`, `.com`, or `.exe`) on its command-line. Instant-launch would skip all DOSBox-specific visual output (logos / banners / other messages). This feature would also set the video-mode to whatever the game has requested, straight-away, without any prior video modes being set.
 
