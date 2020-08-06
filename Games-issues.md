@@ -9,7 +9,8 @@
 If you cannot run the 64-bit builds of dosbox-staging and got the following error message:
 
 ```
-The code execution cannot proceed because VCRUNTIME140_1.dll was not found. Reinstalling the program may fix this problem.
+The code execution cannot proceed because VCRUNTIME140_1.dll was not found. 
+Reinstalling the program may fix this problem.
 ```
 
 You need to install the latest Microsoft Visual C++ Redistributable for Visual Studio from [that link]( https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads ).
