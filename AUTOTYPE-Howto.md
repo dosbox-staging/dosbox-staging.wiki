@@ -1,3 +1,8 @@
+- [Description](#description)
+- [Usage](#usage)
+- [Game specific config files](#game-specific-config-files)
+  - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
+---
 # Description
 AUTOTYPE performs scripted keyboard entry into the running DOS program.
 
