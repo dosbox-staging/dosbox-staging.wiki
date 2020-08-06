@@ -1,7 +1,16 @@
+- [64-bit builds](#game-is-running-too-fastslow)
 - [Game is running too fast/slow](#game-is-running-too-fastslow)
   - [Raspberry Pi4](#raspberry-pi4)
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Specific](#specific)
+
+---
+# 64-bit builds
+If you cannot run the 64-bit builds of dosbox-staging and got the following error message: 
+```
+The code execution cannot proceed because VCRUNTIME140_1.dll was not found. Reinstalling the program may fix this problem.
+```
+You need to install `vc_redist.x64.exe` from [that link]( https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads ).
 
 ---
 # Game is running too fast/slow
