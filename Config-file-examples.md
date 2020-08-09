@@ -148,13 +148,10 @@ ipx = false
 ```
 [sblaster]
 sbtype  = none
+oplmode = none
 
 [gus]
 gus      = true
-gusrate  = 44100
-gusbase  = 240
-gusirq   = 5
-gusdma   = 3
 ultradir = U:\ULTRASND
 
 [autoexec]
@@ -180,13 +177,10 @@ EXIT
 ```
 [sblaster]
 sbtype  = none
+oplmode = none
 
 [gus]
 gus      = true
-gusrate  = 44100
-gusbase  = 240
-gusirq   = 5
-gusdma   = 3
 ultradir = U:\ULTRASND
 
 [autoexec]
