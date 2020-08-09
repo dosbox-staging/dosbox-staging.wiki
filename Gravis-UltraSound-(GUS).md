@@ -56,7 +56,7 @@ If you are aware of more, please raise an [issue](https://github.com/dosbox-stag
 
 ### List of GUS-Native Games
 
-The following games support the GUS natively and simply need to be configured to use the GUS.  These games do not use the `ultramid = /some/path` environment variable nor do they need the `ultramid.exe` TSR or `midi` sound bank directory.
+The following games support the GUS natively and simply need to be configured to use the GUS. These games do not use the `ultradir = /some/path` environment variable nor do they need the `ultramid.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program or any `midi` sound bank directory.
 
 - Acid Tetris
 - Alien Incident
