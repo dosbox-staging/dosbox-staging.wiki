@@ -90,13 +90,13 @@ The following games support the GUS natively and simply need to be configured to
 - Xixit
 - Zone 66
 
-References:
-- https://www.mobygames.com/attribute/sheet/attributeId,20/
-- https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
-
-You might wonder why the famously touted *Crusader No Regret & No Remorse* games are not in the list. Similar to *Quake*, these games perform their music and effects mixing entirely in software, which is output to the GUS as a single 16-bit voice stream.
+**Note**: you might wonder why the famously touted *Crusader No Regret & No Remorse* games are not in the list. Similar to *Quake*, these games perform their music and effects mixing entirely in software, which is output to the GUS as a single 16-bit voice stream.
 
 Despite technically supporting the GUS's hardware interface, they simply don't leverage any of its multi-voice capabilities - and because of that, they're not listed here nor do they provide any appreciable difference versus using the SB16.
+
+### References:
+- https://www.mobygames.com/attribute/sheet/attributeId,20/
+- https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
 
 ---
 # Configuration Procedures
