@@ -1,7 +1,7 @@
 - [Introduction](#introduction)
-- [Raspberry Pi](#pi)
-  - [Raspberry Pi3B+](#pi3b)
-  - [Raspberry Pi4](#pi4)
+- [Raspberry](#raspberry)
+  - [Pi3B+](#pi3b)
+  - [Pi4](#pi4)
 
 ---
 # Introduction
