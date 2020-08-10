@@ -24,5 +24,6 @@ List of DOSBox forks:
   - [jDosbox](https://sourceforge.net/projects/jdosbox/)
   - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
   - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
+  - [vDos](https://www.vdos.info/) / [vDosPlus](http://www.vdosplus.org/)
 
 List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
