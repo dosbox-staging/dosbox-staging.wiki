@@ -5,9 +5,7 @@
 
 ---
 # Introduction
-The term **cycles** refers to the amount of instructions dosbox-staging tries to emulate each millisecond.
-
-By default (`cycles = auto`) dosbox-staging tries to detect whether a game needs to be run with as many instructions emulated per time interval as possible (`cycles = max`, sometimes this results in game working too fast or unstable), or whether to use fixed amount of cycles (`cycles = 3000`, sometimes this results in game working too slow or too fast).
+The term **cycles** refers to the amount of instructions dosbox-staging tries to emulate each millisecond. Set to `cycles = max` to automatically run as many cycles as possible. Set to `cycles = auto` setting switches to `max` if appropriate. 
 
 _You can force the slow or fast behavior by setting a fixed amount of cycles in the configuration file._
 
