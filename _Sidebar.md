@@ -11,7 +11,7 @@
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
-* [Midi](staging-midi)
+* [Midi](MIDI)
 
 ### Lists
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
