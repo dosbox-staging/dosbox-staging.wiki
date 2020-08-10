@@ -5,7 +5,7 @@
 
 ---
 # Introduction
-The term **cycles** refers to the amount of instructions dosbox-staging tries to emulate each millisecond. Set to `cycles = max` to automatically run as many cycles as possible. Set to `cycles = auto` setting switches to `max` if appropriate. 
+The term **cycles** refers to the amount of instructions dosbox-staging tries to emulate each millisecond. Set to `cycles = max` to automatically run as many cycles as possible. By default set to `cycles = auto` setting which switches to `max` if appropriate. 
 
 _You can force the slow or fast behavior by setting a fixed amount of cycles in the configuration file._
 
