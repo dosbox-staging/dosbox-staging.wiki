@@ -7,7 +7,7 @@
   - [Configuration for GUS-Native Games](#configuration-for-gus-native-games)
   - [Configuration for UltraMID Games](#configuration-for-ultramid-games)
     - [Procedures](#procedures)
-  - [HMI setup detection issue](#hmi-setup-detection-issue)
+- [HMI setup detection issue](#hmi-setup-detection-issue)
 
 ---
 # Introduction
@@ -165,5 +165,5 @@ UltraMID games are similar to native games in their configuration, however addit
 Check the [config files section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) of that wiki for some further detailed examples.
 
 ---
-## HMI setup detection issue
+# HMI setup detection issue
 Refer to this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#hmi-setup-with-gus).
