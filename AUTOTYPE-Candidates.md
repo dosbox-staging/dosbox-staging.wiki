@@ -34,7 +34,7 @@
 | Red Storm Rising | ![red](https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png)  |   | n 4 4 |
 | Rise of the Triad: Dark War | ![rott](https://user-images.githubusercontent.com/8100500/89782724-1d909700-db16-11ea-9ab9-e5713124c99b.png) | Skip logos | -w 4 -p 1 enter enter enter |
 | Sid Meier's Civilization | ![civ](https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png)  |   | -w 1 -p 0.3 1 5 1 |
-| Street Rod 2 The Next Generation |   |   | -w 1 3 1 |
+| Street Rod 2 The Next Generation | ![street-rod-2-the-next-generation](https://user-images.githubusercontent.com/8100500/89812787-f4393080-db40-11ea-9c53-5cfec4e1ffa2.png)  |   | -w 1 3 1 |
 | Supaplex | ![supa](https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png)  |   | -w 10 0 0 0 enter |
 | Super Street Fighter II Turbo | ![sf2](https://user-images.githubusercontent.com/1557255/77862129-5450bb00-71ce-11ea-96b5-f5bf1c920f15.png)  |   | -w 4 -p 1 g e n e s i s enter |
 | Sword of the Samurai | ![sword](https://user-images.githubusercontent.com/1557255/77862133-59156f00-71ce-11ea-8fb0-09351a384fa4.png)  |   | -w 2 -p 1 enter n n 1 5 |
