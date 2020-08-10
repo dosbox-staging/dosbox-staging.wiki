@@ -5,8 +5,9 @@
 | AD&D Legend I Eye of the Beholder | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, Mouse  | 4 1 y  |
 | Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png)  | Confirm controls | n |
 | BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | -w 1 2 3 3 |
-| Blake Stone: Aliens of Gold | ![bsaog](https://cdn.discordapp.com/attachments/730385738998218762/741841677802799204/bs_aog_000.png) | Skip logos | -w .3 -p 2 enter enter enter enter enter enter |
-| Blake Stone: Planet Strike | ![bsps](https://cdn.discordapp.com/attachments/730385738998218762/741841681707565156/bs_fire_001.png)  | Skip logos | -w .3 -p 2 enter enter enter enter enter enter |
+| Blake Stone: Aliens of Gold | ![bs_aog_000](https://user-images.githubusercontent.com/8100500/89769181-01343080-dafd-11ea-83ae-a1a93f1b97a2.png) | Skip logos | -w .3 -p 2 enter enter enter enter enter enter |
+| Blake Stone: Planet Strike | ![bs_fire_001](https://user-images.githubusercontent.com/8100500/89769211-0b562f00-dafd-11ea-959d-7aaecc406e88.png)
+ | Skip logos | -w .3 -p 2 enter enter enter enter enter enter |
 | California Games II | ![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png)  | Select VGA  | 4 |
 | Chip's Challenge | ![chip](https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png)  | Select VGA, Roland, and Keyboard  | 4 a k enter |
 | Countdown | ![count](https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png)  | Select mouse, SoundBlaster, 220H, and IRQ-7 | 1 4 2 4 |
