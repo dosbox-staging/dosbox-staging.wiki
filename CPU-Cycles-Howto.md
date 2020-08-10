@@ -4,7 +4,7 @@
 
 ---
 # Introduction
-placeholder
+Amount of instructions dosbox-staging tries to emulate each millisecond. Set to `max` to automatically run as many cycles as possible. `auto` setting switches to `max` if appropriate. 
 
 ---
 # Raspberry Pi3B+
