@@ -32,6 +32,7 @@
 | Quarantine | ![quar](https://user-images.githubusercontent.com/1557255/77862110-3be0a080-71ce-11ea-9452-b4ced0289ea4.png)  |   | -w 6 -p 0.3 1 1 1 enter enter |
 | Realms | ![realm](https://user-images.githubusercontent.com/1557255/77862111-3f742780-71ce-11ea-9fcc-160dc5afffd0.png)  |   | 3 2 4 |
 | Red Storm Rising | ![red](https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png)  |   | n 4 4 |
+| Rise of the Triad: Dark War | ![rott](https://user-images.githubusercontent.com/8100500/89782724-1d909700-db16-11ea-9ab9-e5713124c99b.png) | Skip logos | -w 4 -p 1 enter enter enter |
 | Sid Meier's Civilization | ![civ](https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png)  |   | -w 1 -p 0.3 1 5 1 |
 | Street Rod 2 The Next Generation |   |   | -w 1 3 1 |
 | Supaplex | ![supa](https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png)  |   | -w 10 0 0 0 enter |
@@ -39,3 +40,5 @@
 | Sword of the Samurai | ![sword](https://user-images.githubusercontent.com/1557255/77862133-59156f00-71ce-11ea-8fb0-09351a384fa4.png)  |   | -w 2 -p 1 enter n n 1 5 |
 | Tetris Classic | ![tetris](https://user-images.githubusercontent.com/1557255/77862136-5dda2300-71ce-11ea-9040-53268f22fd27.png)  |   | -w 1 1 1 0 enter |
 | The Hitchhiker's Guide to the Galaxy | ![hitch](https://user-images.githubusercontent.com/1557255/77862137-629ed700-71ce-11ea-9cab-c7ac5953d074.png)  |   | y |
+| Wolfenstein 3D | ![wolf3d_000](https://user-images.githubusercontent.com/8100500/89782950-706a4e80-db16-11ea-9d2c-1c59cf26708b.png) | Skip logos | -w .6 -p 1 enter enter enter enter |
+| Wolfenstein 3D: Spear of Destiny | ![spear_000](https://user-images.githubusercontent.com/8100500/89782977-77915c80-db16-11ea-8775-dbdd6ba1a8f5.png) | Skip logos | -w 5 -p 1 enter enter enter |
