@@ -32,7 +32,7 @@ To that end, the dosbox-staging project strives to meet today's expectations on 
 
 The dosbox-staging project has attempted to address these issues using a feature branch (`feature/gus-improvements-1`) that:
 
-- Provides large DMA transfers of up to 64KB/each, similar that of the ISA bus.
+- Provides large DMA transfers of up to 8 KB/each.
 - Uses PCM samples as-is without bit-shifting them upward or downward in volume.
 - Handles the samples' fractional "inter-wave" portion using floating-point math.
 - Performs volume dampening using floating point values ranging from 1.0 down to 0.0.
