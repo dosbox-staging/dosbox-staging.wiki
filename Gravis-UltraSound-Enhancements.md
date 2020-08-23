@@ -30,7 +30,7 @@ To that end, the dosbox-staging project strives to meet today's expectations on 
 ---
 # Development
 
-The dosbox-staging project has attempted to address these issues using a feature branch (`feature/gus-improvements-1`) that:
+The dosbox-staging project has addressed these GUS issues through the following changes:
 
 - Provides large DMA transfers of up to 8 KB/each.
 - Uses PCM samples as-is without bit-shifting them upward or downward in volume.
@@ -76,7 +76,7 @@ The dosbox-staging project would not have been able to even attempt these admitt
 ---
 # Audio Comparisons
 
-The following is a small comparison of what can be expected when using the `feature/gus-improvements-1` branch, prior to it being merged.
+The following is a small comparison of what can be expected when using GUS emulation:
 
 All tests were performed by only changing the dosbox executable. The same `dosbox.conf`, game files, and their configuration/settings were used without changes between runs.
 
