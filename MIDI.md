@@ -1,4 +1,4 @@
-Draft. To be completed!
+# Draft. To be completed!
 
 FluidSynth is real-time, high-quality, cross-platform software MIDI
 synthesiser based on SoundFont 2 specification.
