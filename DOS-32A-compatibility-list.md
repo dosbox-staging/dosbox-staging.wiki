@@ -15,7 +15,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Archon Ultra | GoG | archon.exe | ✔️ | Only replace if using SB audio; leave 4GW for GUS audio
 | Archimedean Dynasty | CD | dos4gw.exe /  setup.exe | ✔️ | Alt name: Schleichfahrt |
 | Ascendancy | CD | ascend.exe | ✔️ | 
-| Azrael's Tear | CD | r.exe / tm.exe | ✔️ | 
+| Azrael's Tear | CD | r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
 | Blood | CD | blood.exe | ✔️ | 
 | Caesar II | CD/GoG | ps.exe | ✔️ | 
