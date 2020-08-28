@@ -65,4 +65,5 @@ Some observations:
 * Timidity++ 
 
 ### References:
+* https://github.com/dosbox-staging/dosbox-staging/issues/572
 * https://github.com/dosbox-staging/dosbox-staging/pull/539
