@@ -102,7 +102,7 @@ Below soundfonts are simply not appropriate for gaming.
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2
 
 [repology: fluid]: https://repology.org/project/fluid-soundfont/versions
-[repology: generaluser]: https://repology.org/project/generaluser-gs-soundfont/related
+[repology: generaluser]: https://repology.org/project/generaluser-soundfont/versions
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 
 
