@@ -55,24 +55,38 @@ Some observations:
     I noticed our new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
 
 ---
-### SoundFonts
+# Soundfonts
 
-(in alphabetical order)
+_All listed soundfonts are "ok" for personal use. Soundfonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself._
+
+### Free
+
+| Name                | Size        | License                                                   | Packages
+|--                   |--           |--                                                         |--
+| FluidR3             | 148 MB      | **Free** - custom (MIT-like)                              | [repology: fluid]
+| [GeneralUser]       | 31 MB       | **Free** - custom license                                 | [repology: generaluser]
+| [Musyng Kite]       | 990 MB      | **Free** - [CC BY-SA 3.0]                                 | ?
+
+### Non-Free
 
 | Name                | Size        | License                                                   | Packages
 |--                   |--           |--                                                         |--
 | [Arachno]           | 155 MB      | **Non-free** - "free" for non-commercial use              | AUR: `soundfont-arachno`
 | [Crisis GM]         | 1.57 **GB** | **Non-free** - "free" for home use, paid otherwise        | -
 | [FatBoy]            | 316 MB      | **Non-free** - "free" for non-commercial use, share-alike | AUR: `soundfont-fatboy`
-| FluidR3             | 148 MB      | **Free** - custom (MIT-like)                              | [repology: fluid]
-| [GeneralUser]       | 31 MB       | **Free** - custom license                                 | [repology: generaluser]
-| [Musyng Kite]       | 990 MB      | **Free** - [CC BY-SA 3.0]                                 | ?
 | [OmegaGMGS2]        | 278 MB      | **Non-free** - "free" to download                         | -
 | [Patch93's SC-55]   | 45 MB       | **Non-free** - *legally grey area*                        | -
 | [Timbres of Heaven] | 436 MB      | **Non-free** - several contradicting license statements   | AUR: `soundfont-toh`
 | [Titanic]           | 288 MB      | **Non-free** - missing license; "not for commercial use"  | AUR: `soundfont-titanic`
 
-\* - All listed soundfonts are "ok" for personal use. Soundfonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself.
+### Not recommended
+
+Below soundfonts are simply not appropriate for gaming.
+
+| Name                        | Size        | License     | Packages
+|--                           |--           |--           |--
+| [SGM-NicePianosGuitarsBass] | 310 MB      | -           | -
+| [SGM-Sal-Guit-Bass]         | 520 MB      | -           | -
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
@@ -81,6 +95,8 @@ Some observations:
 [Musyng Kite]: https://www.kvraudio.com/forum/viewtopic.php?t=351893
 [OmegaGMGS2]: https://musescore.org/en/node/109371
 [Patch93's SC-55]: https://musical-artifacts.com/artifacts/1228
+[SGM-NicePianosGuitarsBass]: https://drive.google.com/file/d/1WJuNdjHXUF7n9D7jPykZOOvIsU3q6i3g/view?usp=sharing
+[SGM-Sal-Guit-Bass]: https://drive.google.com/file/d/1HV8L5FdX5xZDqpJ83UCaoWPaHFQrLKHj/view?usp=sharing
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2
 
@@ -88,17 +104,13 @@ Some observations:
 [repology: generaluser]: https://repology.org/project/generaluser-gs-soundfont/related
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 
-<!-- thse fonts are not appropriate for gaming:
-* [SGM-NicePianosGuitarsBass](https://drive.google.com/file/d/1WJuNdjHXUF7n9D7jPykZOOvIsU3q6i3g/view?usp=sharing) (~310MB)
-* [SGM-Sal-Guit-Bass](https://drive.google.com/file/d/1HV8L5FdX5xZDqpJ83UCaoWPaHFQrLKHj/view?usp=sharing) (~520MB)
--->
 
 ---
-### Players
+# Players
 * Timidity++ 
 * FluidSynth
 
 ---
-### References:
+# References:
 * https://github.com/dosbox-staging/dosbox-staging/issues/572
 * https://github.com/dosbox-staging/dosbox-staging/pull/539
