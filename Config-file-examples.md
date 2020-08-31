@@ -152,7 +152,7 @@ oplmode = none
 
 [gus]
 gus      = true
-ultradir = U:\ULTRASND
+ultradir = u:\ultrasnd
 
 [autoexec]
 mount u /home/pi/roms/pc/utils
@@ -181,7 +181,7 @@ oplmode = none
 
 [gus]
 gus      = true
-ultradir = U:\ULTRASND
+ultradir = u:\ultrasnd
 
 [autoexec]
 mount u /home/pi/RetroPie/roms/pc/utils
