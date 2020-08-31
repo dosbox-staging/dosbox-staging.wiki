@@ -1,7 +1,11 @@
 - [Introduction](#introduction)
-- [Usage](#usage)
+- [General Midi](#general-midi)
+- [MT-32](#mt32)
 - [SoundFonts](#soundfonts)
+  - [Free](#free)
+  - [Non-Free](#nonfree)
 - [Players](#players)
+- [Usage](#usage)
 - [References](#references)
 
 ---
