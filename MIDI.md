@@ -1,3 +1,8 @@
+- [Introduction](#introduction)
+- [Usage](#usage)
+- [References](#references)
+
+---
 # Draft. To be completed!
 
 FluidSynth is real-time, high-quality, cross-platform software MIDI
@@ -27,7 +32,6 @@ http://www.fluidsynth.org/api/fluidsettings.xml
 There's also additional perk: with built-in support, the sound is being mixed via internal DOSBox mixer - thus we can control sound levels internally, OS controls sound from a single source, and external recording software (e.g. OBS) is easier to configure :)
 
 
-
 Compared to other FluidSynth patches we have:
 
     a bit improved soundfont loading :)
@@ -44,7 +48,7 @@ Some observations:
     Seems to work much better than FluidSynth 1.x I used in the past :)
     I noticed our new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
 
-
+---
 ### Sound Fonts (alphabetical order)
 
 | Name                | Size        | License                                                   | Packages
@@ -81,10 +85,12 @@ Some observations:
 * [SGM-Sal-Guit-Bass](https://drive.google.com/file/d/1HV8L5FdX5xZDqpJ83UCaoWPaHFQrLKHj/view?usp=sharing) (~520MB)
 -->
 
+---
 ### Recommended players
 * Timidity++ 
 * FluidSynth
 
+---
 ### References:
 * https://github.com/dosbox-staging/dosbox-staging/issues/572
 * https://github.com/dosbox-staging/dosbox-staging/pull/539
