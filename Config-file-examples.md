@@ -26,7 +26,9 @@ $ ./dosbox-staging -userconf -conf <game_name>.conf
 
 # Default config file
 
-The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` or `dosbox-staging-git.conf`. It can be generated automatically if you launch dosbox-staging without any parameter and if no such file already exists in that path. If there's none it's fine to create one and copy/paste the below into it.
+The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` or `dosbox-staging-git.conf`. 
+
+It can be generated automatically if you launch dosbox-staging without any parameter and if no such file already exists in that path. If there's none it's fine to create one and copy/paste the below into it.
 
 <details>
   <summary>Click to expand! (Raspberry Pi)</summary>
