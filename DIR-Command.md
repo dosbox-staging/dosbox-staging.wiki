@@ -1,5 +1,6 @@
 - [Introduction](#introduction)
 - [Usage](#usage)
+- [Reference](#reference)
 
 ---
 # Introduction
