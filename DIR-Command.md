@@ -27,7 +27,7 @@ sortorder                      N  By name (alphabetic)       S  By size (smalles
 For instance you could easily list any text and batch files (filename extension ".txt" or ".bat") by typing the following command:
 
 ```
-dir *.txt *.bat
+C:\> dir *.txt *.bat
 ```
 
 ---
