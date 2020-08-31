@@ -10,6 +10,7 @@
 * [CPU Cycles](CPU-Cycles-Howto)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
+* [IMGMOUNT](Imgmount)
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
 
