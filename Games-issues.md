@@ -52,4 +52,4 @@ $ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 * **Need for Speed SE** video glitch. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for an interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
-* **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked on the setup/install screen to have music+sfx (be sure it's enabled in your dosbox-staging config file).
+* **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked up on the setup/install screen to have music+sfx (be sure it's enabled in your dosbox-staging config file).
