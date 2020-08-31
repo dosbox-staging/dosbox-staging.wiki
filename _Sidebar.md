@@ -8,12 +8,12 @@
 ### Commands
 * [AUTOTYPE](AUTOTYPE-Howto)
 * [IMGMOUNT](Imgmount)
-* [Instant Launch](Instant-Launch)
 
 ### How-to's
 * [CPU Cycles](CPU-Cycles-Howto)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
+* [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
 
 ### Lists
