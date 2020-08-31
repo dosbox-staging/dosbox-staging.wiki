@@ -16,10 +16,10 @@ Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The followin
 ![](https://user-images.githubusercontent.com/1557255/91512829-c28dcc80-e897-11ea-806d-85b2fd306cba.png)
 
 ### Notes:
+* Currently supported image formats are: **ISO**, **CUE+BIN**, **CUE+ISO**, or **CUE+ISO+FLAC/OPUS/OGG/MP3/WAV**.
 * Image paths and filenames are _case-sensitive_ and either relative or absolute with respect to dosbox-staging's current-working directory.
 * [CTRL+F4](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys) swaps and mounts the next CDROM-SET or IMAGEFILE, if provided.
 * `-fs none` should be used with a blank image for fdisking in DOS.
-* Currently supported image formats are: **ISO**, **CUE+BIN**, **CUE+ISO**, or **CUE+ISO+FLAC/OPUS/OGG/MP3/WAV**.
 
 ---
 # Reference
