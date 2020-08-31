@@ -9,7 +9,7 @@
 * [AUTOTYPE](AUTOTYPE-Howto)
 * [DIR](DIR-Command)
 * [IMGMOUNT](Imgmount)
-* [Linux-style](GNU-Commands)
+* [GNU/Linux-style](GNU-Commands)
 
 ### How-to's
 * [CPU Cycles](CPU-Cycles-Howto)
