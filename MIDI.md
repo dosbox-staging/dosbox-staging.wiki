@@ -51,16 +51,16 @@ Some observations:
 |--                   |--           |--                                                         |--
 | [Arachno]           | 155 MB      | **Non-free** - "free" for non-commercial use              | AUR: `soundfont-arachno`
 | [Crisis GM]         | 1.57 **GB** | **Non-free** - "free" for home use, paid otherwise        | -
-| [FatBoy]            | 316 MB      | **Non-free** - share-alike, "free" for non-commercial use | AUR: `soundfont-fatboy`
+| [FatBoy]            | 316 MB      | **Non-free** - "free" for non-commercial use, share-alike | AUR: `soundfont-fatboy`
 | FluidR3             | 148 MB      | **Free** - custom/MIT                                     | [repology:fluid-soundfont]
 | [GeneralUser]       | 31 MB       | **Free** - custom                                         | AUR: `soundfont-generaluser`
 | [Musyng Kite]       | 990 MB      | **Free** - [CC BY-SA 3.0]                                 | ?
 | [OmegaGMGS2]        | 278 MB      | **Non-free** - "free" to download                         | -
 | [Patch93's SC-55]   | 45 MB       | **Non-free** - *legally grey area*                        | -
 | [Timbres of Heaven] | 436 MB      | **Non-free** - several contradicting license statements   | AUR: `soundfont-toh`
-| [Titanic]           | ?           | ?                                                         | AUR: `soundfont-titanic`
+| [Titanic]           | 288 MB      | **Non-free** - missing license; "not for commercial use"  | AUR: `soundfont-titanic`
 
-\* - All listed soundfonts can be used for playing the games. Soundfonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more.
+\* - All listed soundfonts are "ok" for personal use. Soundfonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself.
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
@@ -75,13 +75,10 @@ Some observations:
 [repology:fluid-soundfont]: https://repology.org/project/fluid-soundfont/versions
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 
-TODO: move rest of soundfonts to the table above
-
+<!-- thse fonts are not appropriate for gaming:
 * [SGM-NicePianosGuitarsBass](https://drive.google.com/file/d/1WJuNdjHXUF7n9D7jPykZOOvIsU3q6i3g/view?usp=sharing) (~310MB)
 * [SGM-Sal-Guit-Bass](https://drive.google.com/file/d/1HV8L5FdX5xZDqpJ83UCaoWPaHFQrLKHj/view?usp=sharing) (~520MB)
-
-
-* [Yamaha](https://www.google.com/search?client=firefox-b-d&q=yamaha+xg+sound+set)
+-->
 
 ### Recommended players
 * Timidity++ 
