@@ -158,9 +158,9 @@ gus      = true
 ultradir = u:\ultrasnd
 
 [autoexec]
-mount u /home/pi/roms/pc/utils
 imgmount d /home/pi/roms/pc/games/alqadim/alqadim.img -t cdrom
 mount c /home/pi/roms/pc/games
+mount u /home/pi/roms/pc/utils
 C:
 CD ALQADIM
 CALL GENIE.BAT
