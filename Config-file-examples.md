@@ -48,10 +48,11 @@ priority         = higher,normal
 mapperfile       = mapper-sdl2-git.map
 
 [dosbox]
-language = 
-machine  = vesa_nolfb
-captures = capture
-memsize  = 16
+language          = 
+machine           = vesa_nolfb
+captures          = capture
+memsize           = 16
+startup_verbosity = low
 
 [render]
 frameskip = 0
@@ -90,11 +91,10 @@ oplrate = 44100
 
 [gus]
 gus      = false
-gusrate  = 44100
 gusbase  = 240
 gusirq   = 5
 gusdma   = 3
-ultradir = U:\ULTRASND
+ultradir = u:\ultrasnd
 
 [speaker]
 pcspeaker = false
@@ -123,6 +123,7 @@ phonebookfile = phonebook-git.txt
 xms            = true
 ems            = false
 umb            = true
+ver            = 5.0
 keyboardlayout = auto
 
 [ipx]
