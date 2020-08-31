@@ -168,8 +168,8 @@ EXIT
 ## Rise of the Triad (ROTT)
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
-* game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
-* ...thus Sound Blaster has been disabled and the GUS driver folder has to be mounted
+* game makes proper use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
+* ...thus Sound Blaster has been disabled
 
 <details>
   <summary>Click to expand!</summary>
@@ -180,11 +180,9 @@ sbtype  = none
 oplmode = none
 
 [gus]
-gus      = true
-ultradir = u:\ultrasnd
+gus = true
 
 [autoexec]
-mount u /home/pi/RetroPie/roms/pc/utils
 mount c /home/pi/RetroPie/roms/pc/games
 C:
 CD ROTT
