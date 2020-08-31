@@ -45,12 +45,24 @@ Some observations:
     I noticed our new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
 
 
-
 ### Sound Fonts (alphabetical order)
-* [Arachno SoundFont](http://www.arachnosoft.com/main/download.php?id=soundfont-sf2) (148MB)
-* [Crisis General Midi](http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php) (1.57GB!)
-* [FatBoy](https://fatboy.site/) => too quiet? (~215MB)
-* FluidR3 GM/GS (should come packaged with many GNU/Linux distros)
+
+| Name        | Size        | Free<sup>*</sup>   | License                                | Packages
+|--           |--           |--                  |--                                      |--
+| [Arachno]   | 155 MB      | No                 | *non-commercial*                       | -
+| [Crisis GM] | 1.57 **GB** | No                 | *"free" for home use, can be licensed* | -
+| [FatBoy]    | 316 MB      | No                 | *share-alike, non-commercial*          | AUR: `soundfont-fatboy`
+| FluidR3     |             | Yes                | custom/MIT                             | [FluidR3 packages]
+
+* - All listed soundfonts can be used for playing the games; non-free means a font can't be freely used in some cases
+
+[Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
+[Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
+[FatBoy]: https://fatboy.site/
+[FluidR3 packages]: https://repology.org/project/fluid-soundfont/versions
+
+TODO: move rest of soundfonts to the table above
+
 * [GeneralUser](http://schristiancollins.com/generaluser.php) (~30MB)
 * [Musyng Kite (former Evanessence)](https://www.kvraudio.com/forum/viewtopic.php?t=351893) (~1GB!)
 * [OmegaGMGS2](http://www.mediafire.com/download/2as606szvw1pbw8/OmegaGMGS2.sf2) (265MB)
@@ -63,6 +75,7 @@ Some observations:
 
 ### Recommended players
 * Timidity++ 
+* FluidSynth
 
 ### References:
 * https://github.com/dosbox-staging/dosbox-staging/issues/572
