@@ -52,8 +52,8 @@ Some observations:
 | [Arachno]           | 155 MB      | **Non-free** - "free" for non-commercial use              | AUR: `soundfont-arachno`
 | [Crisis GM]         | 1.57 **GB** | **Non-free** - "free" for home use, paid otherwise        | -
 | [FatBoy]            | 316 MB      | **Non-free** - "free" for non-commercial use, share-alike | AUR: `soundfont-fatboy`
-| FluidR3             | 148 MB      | **Free** - custom/MIT                                     | [repology:fluid-soundfont]
-| [GeneralUser]       | 31 MB       | **Free** - custom                                         | AUR: `soundfont-generaluser`
+| FluidR3             | 148 MB      | **Free** - custom (MIT-like)                              | [repology: fluid]
+| [GeneralUser]       | 31 MB       | **Free** - custom license                                 | [repology: generaluser]
 | [Musyng Kite]       | 990 MB      | **Free** - [CC BY-SA 3.0]                                 | ?
 | [OmegaGMGS2]        | 278 MB      | **Non-free** - "free" to download                         | -
 | [Patch93's SC-55]   | 45 MB       | **Non-free** - *legally grey area*                        | -
@@ -72,7 +72,8 @@ Some observations:
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2
 
-[repology:fluid-soundfont]: https://repology.org/project/fluid-soundfont/versions
+[repology: fluid]: https://repology.org/project/fluid-soundfont/versions
+[repology: generaluser]: https://repology.org/project/generaluser-gs-soundfont/related
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 
 <!-- thse fonts are not appropriate for gaming:
