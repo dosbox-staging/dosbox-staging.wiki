@@ -12,7 +12,7 @@
 
 The below config files follow the convention detailed on the [Config file FAQ](Config-file-FAQ) section of this wiki. The idea is to take advantage of the layered approach to keep files easy to read. Also to not have to edit multiple files in various locations in case of issue.
 
-* First, you _**must have a default config file**_. 
+* First, you _**must have one default config file**_. 
 * Second, have _**one config file per game**_ (ie. `<game_name>.conf`) in order to override some values.
 * Last, add few lines in the `[autoexec]` section at the bottom to tell dosbox-staging how to launch the game.
 
