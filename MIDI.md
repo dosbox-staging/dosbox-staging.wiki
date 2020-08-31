@@ -1,5 +1,7 @@
 - [Introduction](#introduction)
 - [Usage](#usage)
+- [SoundFonts](#soundfonts)
+- [Players](#players)
 - [References](#references)
 
 ---
@@ -49,7 +51,9 @@ Some observations:
     I noticed our new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
 
 ---
-### Sound Fonts (alphabetical order)
+### SoundFonts
+
+(in alphabetical order)
 
 | Name                | Size        | License                                                   | Packages
 |--                   |--           |--                                                         |--
@@ -86,7 +90,7 @@ Some observations:
 -->
 
 ---
-### Recommended players
+### Players
 * Timidity++ 
 * FluidSynth
 
