@@ -5,13 +5,15 @@
 * [Config File FAQ](Config-file-FAQ)
 * [Config File Examples](Config-file-examples)
 
-### How-to's
+### Commands
 * [AUTOTYPE](AUTOTYPE-Howto)
+* [IMGMOUNT](Imgmount)
+* [Instant Launch](Instant-Launch)
+
+### How-to's
 * [CPU Cycles](CPU-Cycles-Howto)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
-* [IMGMOUNT](Imgmount)
-* [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
 
 ### Lists
