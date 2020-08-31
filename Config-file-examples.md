@@ -156,7 +156,7 @@ ultradir = U:\ULTRASND
 
 [autoexec]
 mount u /home/pi/roms/pc/utils
-imgmount d /home/pi/roms/pc/games/alqadim/alqadim.img -t iso
+imgmount d /home/pi/roms/pc/games/alqadim/alqadim.img -t cdrom
 mount c /home/pi/roms/pc/games
 C:
 CD ALQADIM
