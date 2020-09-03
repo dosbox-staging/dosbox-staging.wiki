@@ -35,7 +35,7 @@
 * [Feature Branch: GUS](Gravis-UltraSound-Enhancements)
 
 ### Misc
-* [DOSBox subreddit](https://www.reddit.com/r/dosbox/)
+* [DOSBox Subreddit](https://www.reddit.com/r/dosbox/)
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [DOSBox Forks](DOSBox-forks)
 * [Installing on NixOS](Installing-on-NixOS)
