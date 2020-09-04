@@ -1,4 +1,4 @@
-**Doom Family - Doom 1 and 2, Final Doom, Heretic, Hexen: Beyond Heretic, and Strife**:
+Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen: Beyond Heretic, and Strife**:
 
 * GZdoom, LZDoom, and QZDoom:  https://zdoom.org/downloads  
 * Chocolate Doom: https://www.chocolate-doom.org/wiki/index.php/Downloads
