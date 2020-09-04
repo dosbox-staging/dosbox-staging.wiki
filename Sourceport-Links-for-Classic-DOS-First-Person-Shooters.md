@@ -1,4 +1,4 @@
-Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen: Beyond Heretic, and Strife**:
+**Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen: Beyond Heretic, and Strife**:
 
 * GZdoom, LZDoom, and QZDoom:  https://zdoom.org/downloads  
 * Chocolate Doom: https://www.chocolate-doom.org/wiki/index.php/Downloads
@@ -17,19 +17,6 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * Darkplaces: https://icculus.org/twilight/darkplaces/download.html
 * Nquake (Multiplayer): https://www.nquake.com/
 * Quakeworld Discord Channel: http://discord.quake.world/
-
-**Quake 2**:
-
-* Yamagi-Quake (Single-player only): https://www.yamagi.org/quake2/
-* Q2Pro (Multiplayer only): http://skuller.net/q2pro/ 
-
-**Quake 3 Arena**:
-
-* Ioquake3: https://ioquake3.org/get-it/
-
-**Return to Castle Wolfenstein**:
-
-* IORTCW: https://github.com/iortcw/iortcw/releases
 
 **Descent 1 and 2**:
 
