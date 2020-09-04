@@ -38,5 +38,5 @@
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [DOSBox Forks](DOSBox-forks)
 * [Installing on NixOS](Installing-on-NixOS)
-* [Sourceport Links for Classic DOS First Person Shooters](https://github.com/dosbox-staging/dosbox-staging/wiki/Sourceport-Links-for-Classic-DOS-First-Person-Shooters)
+* [Sourceport Links for Classic DOS First Person Shooters](Sourceport-Links-for-Classic-DOS-First-Person-Shooters)
 
