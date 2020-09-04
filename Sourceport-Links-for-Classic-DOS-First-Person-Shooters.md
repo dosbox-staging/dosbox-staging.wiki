@@ -5,6 +5,9 @@ Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen: Beyond Heretic, and S
 * Crispy Doom and Crispy Heretic: https://github.com/fabiangreffrath/crispy-doom/releases
 * Zandronum (for multiplayer): https://zandronum.com/download
 * (G)Zdoom Discord Channel: https://discord.gg/tmTSDTp
+* Doomworld Forums: https://www.doomworld.com/forum
+* Doom 2 and other ID Software Games Custom Level Site: https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/
+* Cacowards: https://doomworld.com/cacowards/
 
 The Chocolate Doom link above also has download links for Crispy Heretic, Crispy Hexen, and Crispy Strife.
 
@@ -45,10 +48,11 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * Eduke32: https://dukeworld.duke4.net/eduke32/synthesis/latest
 * Eduke32 official site: https://eduke32.com/
 * Duke4 (Eduke32) Discord Channel: https://discord.gg/FQkMQ7r
+* Duke4 (Eduke32) Forums: https://forums.duke4.net/
 * DukeGDX (Duke3D), WangGDX (Shadow Warrior): https://m210.duke4.net/
 * BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel: https://discord.com/invite/kTVu6KU
 
-Eduke32 runs Duke3D and its expansions only, while VoidSW runs Shadow Warrior and its own expansions only. Ion Fury also runs on top of Eduke32.
+Eduke32 runs Duke3D and its expansions, as well as Ion Fury. VoidSW runs Shadow Warrior and its own expansions only. 
 
 **Blood, Redneck Rampage, Exhumed / Powerslave**:
 
