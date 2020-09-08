@@ -17,6 +17,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [Darkplaces](https://icculus.org/twilight/darkplaces/download.html)
 * [Nquake (Multiplayer Only)](https://www.nquake.com/)
 * [Quakeworld Discord Channel](http://discord.quake.world/)
+* [Quaddicted: Custom Quake 1 Levels](https://www.quaddicted.com/)
 
 **Descent 1 and 2**:
 
