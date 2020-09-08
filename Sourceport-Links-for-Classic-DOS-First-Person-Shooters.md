@@ -34,8 +34,8 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 
 * [Eduke32 - Latest Build](https://dukeworld.duke4.net/eduke32/synthesis/latest)
 * [Eduke32 - Official Site](https://eduke32.com/)
-* [Duke4 (Eduke32) Discord Channel](https://discord.gg/FQkMQ7r)
 * [Duke4 (Eduke32) Forums](https://forums.duke4.net/)
+* [Duke4 (Eduke32) Discord Channel](https://discord.gg/FQkMQ7r)
 * [BuildGDX: DukeGDX (Duke3D), WangGDX (Shadow Warrior)](https://m210.duke4.net/)
 * [BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel](https://discord.com/invite/kTVu6KU)
 
@@ -47,6 +47,7 @@ VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrio
 
 * [Nblood, Rednukem, and PCExhumed Download Links](https://lerppu.net/wannabethesis/)
 * [NBlood Sourcecode](https://github.com/nukeykt/NBlood)
+* [Duke4 Forums](https://forums.duke4.net/)
 * [Duke4 Discord Channel](https://discord.gg/FQkMQ7r)
 
 Duke4's discord channel also includes subsections for Nblood and PCExhumed.
@@ -61,7 +62,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Reflection Keen](https://github.com/NY00123/refkeen/releases/tag/release-20190125)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
 
-**Wolfenstein 3D, Spear of Destiny, SOD: Return to Danger, and SOD: Ultimate Challenge**:
+**Wolfenstein 3D, Spear of Destiny, SOD - Return to Danger, and SOD - Ultimate Challenge**:
 
 * [ECWolf](http://maniacsvault.net/ecwolf/download.php)
 * [LZWolf](http://wolf3d.net/lzwolf/)
