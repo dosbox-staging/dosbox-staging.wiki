@@ -1,75 +1,77 @@
 **Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen: Beyond Heretic, and Strife**:
 
-* GZdoom, LZDoom, and QZDoom:  https://zdoom.org/downloads  
-* Chocolate Doom: https://www.chocolate-doom.org/wiki/index.php/Downloads
-* Crispy Doom and Crispy Heretic: https://github.com/fabiangreffrath/crispy-doom/releases
-* Zandronum (for multiplayer): https://zandronum.com/download
-* (G)Zdoom Discord Channel: https://discord.gg/tmTSDTp
-* Doomworld Forums: https://www.doomworld.com/forum
-* Doom 2 and other ID Software Games Custom Level Site: https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/
-* Cacowards: https://doomworld.com/cacowards/
+* [GZdoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
+* [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
+* [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
+* [Zandronum (for multiplayer)](https://zandronum.com/download)
+* [(G)Zdoom Discord Channel](https://discord.gg/tmTSDTp)
+* [Doomworld Forums](https://www.doomworld.com/forum)
+* [IDGames: Doom 2 and other ID Software Games Custom Level Site](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/)
+* [Cacowards: Doomworld's Yearly Awards for the Best Doom Levels Made by the Doom Community](https://doomworld.com/cacowards/)
 
 The Chocolate Doom link above also has download links for Crispy Heretic, Crispy Hexen, and Crispy Strife.
 
 **Quake 1**:  
 
-* Quakespasm: http://quakespasm.sourceforge.net/download.htm 
-* Darkplaces: https://icculus.org/twilight/darkplaces/download.html
-* Nquake (Multiplayer): https://www.nquake.com/
-* Quakeworld Discord Channel: http://discord.quake.world/
+* [Quakespasm](http://quakespasm.sourceforge.net/download.htm) 
+* [Darkplaces](https://icculus.org/twilight/darkplaces/download.html)
+* [Nquake (Multiplayer Only)](https://www.nquake.com/)
+* [Quakeworld Discord Channel](http://discord.quake.world/)
 
 **Descent 1 and 2**:
 
-* DXX-Rebirth: https://www.dxx-rebirth.com/download-dxx-rebirth/
-* D2X-XL: http://www.descent2.de/d2x.html 
-* /r/descent Discord Channel: https://discord.gg/fFt7KCq
+* [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
+* [D2X-XL](http://www.descent2.de/d2x.html)
+* [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
 
 **Freespace 1 and 2**:
 
-* Knossos: https://fsnebula.org/knossos/
-* Knossos official support thread: https://www.hard-light.net/forums/index.php?topic=94068.0
-* Hard Light Discord Channel: http://discord.gg/YNVP3WR
+* [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
+* [Knossos - Official Support Thread](https://www.hard-light.net/forums/index.php?topic=94068.0)
+* [Hard Light Discord Channel](http://discord.gg/YNVP3WR)
 
 **Duke Nukem 3D, Shadow Warrior, and Ion Fury**:
 
-* Eduke32: https://dukeworld.duke4.net/eduke32/synthesis/latest
-* Eduke32 official site: https://eduke32.com/
-* Duke4 (Eduke32) Discord Channel: https://discord.gg/FQkMQ7r
-* Duke4 (Eduke32) Forums: https://forums.duke4.net/
-* DukeGDX (Duke3D), WangGDX (Shadow Warrior): https://m210.duke4.net/
-* BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel: https://discord.com/invite/kTVu6KU
+* [Eduke32 - Latest Build](https://dukeworld.duke4.net/eduke32/synthesis/latest)
+* [Eduke32 - Official Site](https://eduke32.com/)
+* [Duke4 (Eduke32) Discord Channel](https://discord.gg/FQkMQ7r)
+* [Duke4 (Eduke32) Forums](https://forums.duke4.net/)
+* [DukeGDX (Duke3D), WangGDX (Shadow Warrior)](https://m210.duke4.net/)
+* [BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel](https://discord.com/invite/kTVu6KU)
 
-Eduke32 runs Duke3D and its expansions, as well as Ion Fury. VoidSW runs Shadow Warrior and its own expansions only. 
+Eduke32 runs Duke3D and its expansions, as well as Ion Fury. 
+
+VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrior and its own expansions only. 
 
 **Blood, Redneck Rampage, Exhumed / Powerslave**:
 
-* Nblood, Rednukem, and PCExhumed download: https://lerppu.net/wannabethesis/
-* NBlood sourcecode: https://github.com/nukeykt/NBlood
-* Duke4 Discord Channel: https://discord.gg/FQkMQ7r
+* [Nblood, Rednukem, and PCExhumed download](https://lerppu.net/wannabethesis/)
+* [NBlood Sourcecode](https://github.com/nukeykt/NBlood)
+* [Duke4 Discord Channel](https://discord.gg/FQkMQ7r)
 
 Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
 **Catacombs 3D**
 
-* Reflection Keen: https://github.com/NY00123/refkeen/releases/tag/release-20190125
-* CatacombGL: https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta
+* [Reflection Keen](https://github.com/NY00123/refkeen/releases/tag/release-20190125)
+* [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
 
 **Wolfenstein 3D, Spear of Destiny, and all 3 Spear of Destiny mission packs**:
 
-* ECWolf: http://maniacsvault.net/ecwolf/download.php
-* LZWolf: http://wolf3d.net/lzwolf/
-* WolfSource (Wolfenstein 3D) Discord Channel: https://discord.gg/Fee7PBY
+* [ECWolf](http://maniacsvault.net/ecwolf/download.php)
+* [LZWolf](http://wolf3d.net/lzwolf/)
+* [WolfSource (Wolfenstein 3D) Discord Channel](https://discord.gg/Fee7PBY)
 
 ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Super 3D Noah's Ark."
 
 **Blake Stone: Aliens of Gold and Planet Strike**
 
-* Bstone: https://github.com/bibendovsky/bstone/releases
+* [Bstone](https://github.com/bibendovsky/bstone/releases)
 
 **Rise of the Triad: Dark War**
 
-* RottEXPR: https://github.com/LTCHIPS/rottexpr/releases/tag/v0.0
+* [RottEXPR](https://github.com/LTCHIPS/rottexpr/releases/tag/v0.0)
 
 **Ken's Labyrinth**
 
-* Lab3D-SDL: https://github.com/sacredbanana/lab3d-sdl/releases/tag/4.1.2
+* [Lab3D-SDL](https://github.com/sacredbanana/lab3d-sdl/releases/tag/4.1.2)
