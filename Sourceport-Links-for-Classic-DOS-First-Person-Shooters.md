@@ -36,7 +36,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [Eduke32 - Official Site](https://eduke32.com/)
 * [Duke4 (Eduke32) Discord Channel](https://discord.gg/FQkMQ7r)
 * [Duke4 (Eduke32) Forums](https://forums.duke4.net/)
-* [DukeGDX (Duke3D), WangGDX (Shadow Warrior)](https://m210.duke4.net/)
+* [BuildGDX: DukeGDX (Duke3D), WangGDX (Shadow Warrior)](https://m210.duke4.net/)
 * [BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel](https://discord.com/invite/kTVu6KU)
 
 Eduke32 runs Duke3D and its expansions, as well as Ion Fury. 
@@ -51,7 +51,11 @@ VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrio
 
 Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
-**Catacombs 3D**
+**Witchaven 1 + 2, TekWar, Legend of the Seven Paladins**:
+
+* [BuildGDX](https://m210.duke4.net/)
+
+**Catacombs 3D**:
 
 * [Reflection Keen](https://github.com/NY00123/refkeen/releases/tag/release-20190125)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
@@ -64,14 +68,14 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
 ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Super 3D Noah's Ark."
 
-**Blake Stone: Aliens of Gold and Planet Strike**
+**Blake Stone: Aliens of Gold and Planet Strike**:
 
 * [Bstone](https://github.com/bibendovsky/bstone/releases)
 
-**Rise of the Triad: Dark War**
+**Rise of the Triad: Dark War**:
 
 * [RottEXPR](https://github.com/LTCHIPS/rottexpr/releases/tag/v0.0)
 
-**Ken's Labyrinth**
+**Ken's Labyrinth**:
 
 * [Lab3D-SDL](https://github.com/sacredbanana/lab3d-sdl/releases/tag/4.1.2)
