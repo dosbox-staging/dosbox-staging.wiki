@@ -54,6 +54,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 **Witchaven 1 + 2, TekWar, Legend of the Seven Paladins**:
 
 * [BuildGDX](https://m210.duke4.net/)
+* [BuildGDX (Witchaven 1 + 2, TekWar, Legend of the Seven Paladins) Discord Channel](https://discord.com/invite/kTVu6KU)
 
 **Catacombs 3D**:
 
