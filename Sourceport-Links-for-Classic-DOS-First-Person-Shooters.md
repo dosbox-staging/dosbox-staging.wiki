@@ -45,7 +45,7 @@ VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrio
 
 **Blood, Redneck Rampage, Exhumed / Powerslave**:
 
-* [Nblood, Rednukem, and PCExhumed download](https://lerppu.net/wannabethesis/)
+* [Nblood, Rednukem, and PCExhumed Download Links](https://lerppu.net/wannabethesis/)
 * [NBlood Sourcecode](https://github.com/nukeykt/NBlood)
 * [Duke4 Discord Channel](https://discord.gg/FQkMQ7r)
 
