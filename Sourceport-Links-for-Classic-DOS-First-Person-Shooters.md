@@ -27,7 +27,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 **Freespace 1 and 2**:
 
 * [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
-* [Knossos - Official Support Thread](https://www.hard-light.net/forums/index.php?topic=94068.0)
+* [Knossos - Hard Light Forums' Official Support Thread](https://www.hard-light.net/forums/index.php?topic=94068.0)
 * [Hard Light Discord Channel](http://discord.gg/YNVP3WR)
 
 **Duke Nukem 3D, Shadow Warrior, and Ion Fury**:
@@ -61,7 +61,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Reflection Keen](https://github.com/NY00123/refkeen/releases/tag/release-20190125)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
 
-**Wolfenstein 3D, Spear of Destiny, and all 3 Spear of Destiny mission packs**:
+**Wolfenstein 3D, Spear of Destiny, SOD: Return to Danger, and SOD: Ultimate Challenge**:
 
 * [ECWolf](http://maniacsvault.net/ecwolf/download.php)
 * [LZWolf](http://wolf3d.net/lzwolf/)
