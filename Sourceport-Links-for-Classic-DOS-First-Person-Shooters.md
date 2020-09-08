@@ -70,7 +70,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
 ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Super 3D Noah's Ark."
 
-**Blake Stone: Aliens of Gold and Planet Strike**:
+**Blake Stone - Aliens of Gold and Planet Strike**:
 
 * [Bstone](https://github.com/bibendovsky/bstone/releases)
 
