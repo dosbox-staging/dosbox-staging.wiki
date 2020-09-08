@@ -74,7 +74,7 @@ ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Sup
 
 * [Bstone](https://github.com/bibendovsky/bstone/releases)
 
-**Rise of the Triad: Dark War**:
+**Rise of the Triad - Dark War**:
 
 * [RottEXPR](https://github.com/LTCHIPS/rottexpr/releases/tag/v0.0)
 
