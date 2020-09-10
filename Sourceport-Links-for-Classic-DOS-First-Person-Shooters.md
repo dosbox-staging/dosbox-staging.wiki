@@ -58,7 +58,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [BuildGDX](https://m210.duke4.net/)
 * [BuildGDX (Witchaven 1 + 2, TekWar, Legend of the Seven Paladins) Discord Channel](https://discord.com/invite/kTVu6KU)
 
-**Catacombs 3D**:
+**Catacombs 3D, Catacombs Abyss, Catacombs Armageddon, and Catacombs Apocalypse**:
 
 * [Reflection Keen](https://github.com/NY00123/refkeen/releases/tag/release-20190125)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
