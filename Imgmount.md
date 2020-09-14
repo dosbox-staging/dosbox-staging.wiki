@@ -13,7 +13,7 @@ Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The followin
 ---
 # Usage
 
-![](https://user-images.githubusercontent.com/1557255/91512829-c28dcc80-e897-11ea-806d-85b2fd306cba.png)
+![](https://user-images.githubusercontent.com/1557255/91782710-be70f000-ebb2-11ea-9460-e6e51a7bca91.png)
 
 ### Notes:
 * Currently supported image formats are: **ISO**, **CUE+BIN**, **CUE+ISO**, or **CUE+ISO+FLAC/OPUS/OGG/MP3/WAV**.
