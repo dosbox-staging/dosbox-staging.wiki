@@ -68,6 +68,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [ECWolf](http://maniacsvault.net/ecwolf/download.php)
 * [LZWolf](http://wolf3d.net/lzwolf/)
 * [WolfSource (Wolfenstein 3D) Discord Channel](https://discord.gg/Fee7PBY)
+* [Wolfenvault: Custom Wolf 3D and Spear of Destiny Levels](https://www.wolfenvault.com/index.html)
 
 ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Super 3D Noah's Ark."
 
