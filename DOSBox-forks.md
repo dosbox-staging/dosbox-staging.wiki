@@ -7,6 +7,7 @@ List of DOSBox forks:
     - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - (active) [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox) - backend for Boxer revival project
   - (active) [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
+  - [iDOS](https://litchie.com/dospad) - DOSBox for iOS
   - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum))
   - MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - defunct, source code on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
     - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
