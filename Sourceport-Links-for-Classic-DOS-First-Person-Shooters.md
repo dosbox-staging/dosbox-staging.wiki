@@ -9,6 +9,8 @@
 * [IDGames: Doom 2 and other ID Software Games Custom Level Site](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/)
 * [Cacowards: Doomworld's Yearly Awards for the Best Doom Levels Made by the Doom Community](https://doomworld.com/cacowards/)
 
+GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.
+
 The Chocolate Doom link above also has download links for Crispy Heretic, Crispy Hexen, and Crispy Strife.
 
 **Quake 1**:  
