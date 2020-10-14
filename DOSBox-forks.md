@@ -1,7 +1,7 @@
 List of DOSBox forks:
 
 - (barely active) [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
-  - (active) **[dosbox-staging](https://github.com/dreamer/dosbox-staging)** ;)
+  - (active) **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ;)
   - (active) [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
   - (active) [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
     - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
