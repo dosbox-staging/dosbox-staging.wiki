@@ -6,7 +6,7 @@
 
 ---
 # 64-bit builds
-If you cannot run the 64-bit builds of dosbox-staging and got the following error message:
+If you cannot run the 64-bit builds of DOSBox Staging and got the following error message:
 
 ```
 The code execution cannot proceed because VCRUNTIME140_1.dll was not found. 
@@ -38,7 +38,7 @@ If your games are running slow and/or FMVs are playing like a "slideshow", ensur
 ---
 
 # Setup reports "not enough space"
-A larger C drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure dosbox-staging with a hard-drive of at least 1GB to proceed. To do that ensure to pass the `-freesize` parameter to dosbox-staging (mind the quotes!):
+A larger C drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure DOSBox Staging with a hard-drive of at least 1GB to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (mind the quotes!):
 ```
 $ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
@@ -48,8 +48,8 @@ $ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 # Specific
 * **Carmageddon** vertical stripes/lines. This is a known problem with the 64-bit version of DosBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DosBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DosBox build.
 
-* **MDK** will not properly run if it detects the device processor running dosbox-staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set.
+* **MDK** will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set.
 
 * **Need for Speed SE** video glitch. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for an interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
-* **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked up on the setup/install screen to have music+sfx (be sure it's enabled in your dosbox-staging config file).
+* **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked up on the setup/install screen to have music+sfx (be sure it's enabled in your DOSBox Staging config file).
