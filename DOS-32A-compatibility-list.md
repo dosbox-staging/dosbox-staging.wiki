@@ -41,7 +41,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Dungeon Keeper | CD/GoG | keeper.exe | ✔️ |
 | Earthworm Jim| GoG | ewj.exe | ✔️ |
 | Ecstatica | CD | dos4gw.exe | ❌  | crash with DOS/32A |
-| Ecstatica 2 | CD | e2dos.exe | 🚧 | game is presently crashing |
+| Ecstatica 2 | CD | dos4gw.exe / e2dos.exe | ❌  | crash with DOS/32A (during intro) |
 | Exhumed | CD | dos4gw.exe | ✔️ |  Alt name: Powerslave |
 | Fade to Black | CD | delphine.exe | ✔️ |
 | Fallout | CD/GoG | fallout.exe | ✔️ |
