@@ -1,5 +1,5 @@
 - [Introduction](#introduction)
-  - [MT-32](#mt32)
+  - [MT-32](#mt-32)
   - [General Midi](#general-midi)
   - [Players](#players)
 - [Configuration](#configuration)
@@ -54,13 +54,11 @@ Some observations:
     Seems to work much better than FluidSynth 1.x I used in the past :)
     I noticed our new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
 
----
+
 ## MT-32
 
----
 ## General Midi
 
----
 ## Players
 * Timidity++ 
 * FluidSynth
