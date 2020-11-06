@@ -1,16 +1,16 @@
 - [Introduction](#introduction)
-- [General Midi](#general-midi)
-- [MT-32](#mt32)
+  - [MT-32](#mt32)
+  - [General Midi](#general-midi)
+  - [Players](#players)
+- [Configuration](#configuration)
 - [SoundFonts](#soundfonts)
   - [Free](#free)
   - [Non-Free](#non-free)
   - [Not Recommended](#not-recommended)
-- [Players](#players)
-- [Usage](#usage)
 - [References](#references)
 
 ---
-# Draft. To be completed!
+# Introduction (Draft. To be completed!)
 
 FluidSynth is real-time, high-quality, cross-platform software MIDI
 synthesiser based on SoundFont 2 specification.
@@ -38,7 +38,6 @@ http://www.fluidsynth.org/api/fluidsettings.xml
 
 There's also additional perk: with built-in support, the sound is being mixed via internal DOSBox mixer - thus we can control sound levels internally, OS controls sound from a single source, and external recording software (e.g. OBS) is easier to configure :)
 
-
 Compared to other FluidSynth patches we have:
 
     a bit improved soundfont loading :)
@@ -54,6 +53,17 @@ Some observations:
     On Linux, FSYNTH is usually being enabled by default because ALSA MIDI handler looks for weird ports to be open by default - that's bad
     Seems to work much better than FluidSynth 1.x I used in the past :)
     I noticed our new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
+
+---
+## MT-32
+
+---
+## General Midi
+
+---
+## Players
+* Timidity++ 
+* FluidSynth
 
 ---
 # Soundfonts
@@ -107,11 +117,7 @@ Below soundfonts are simply not appropriate for gaming.
 
 
 ---
-# Players
-* Timidity++ 
-* FluidSynth
-
----
 # References:
 * https://github.com/dosbox-staging/dosbox-staging/issues/572
 * https://github.com/dosbox-staging/dosbox-staging/pull/539
+* https://github.com/dosbox-staging/dosbox-staging/commit/9357eebacea94bcfd1cbb668a384545409da3f03
