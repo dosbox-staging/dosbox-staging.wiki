@@ -3,7 +3,7 @@
   - [Types of Supported Game Audio](#types-of-supported-game-audio)
     - [List of UltraMID Games](#list-of-ultramid-games)
     - [List of GUS-Native Games](#list-of-gus-native-games)
-- [Configuration](#configuration-procedures)
+- [Configuration](#configuration)
   - [Configuration for GUS-Native Games](#configuration-for-gus-native-games)
   - [Configuration for UltraMID Games](#configuration-for-ultramid-games)
     - [Procedures](#procedures)
