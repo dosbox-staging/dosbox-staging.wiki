@@ -99,7 +99,7 @@ Despite technically supporting the GUS's hardware interface, they simply don't l
 - https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
 
 ---
-# Configuration Procedures
+# Configuration
 
 The following two sections describe how to configure dosbox for GUS-Native games, and second for those games that use the UltraMID `midi` files and/or `UltraMID.exe` TSR.
 
