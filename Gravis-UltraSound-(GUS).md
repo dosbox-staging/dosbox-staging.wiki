@@ -143,7 +143,7 @@ UltraMID games are similar to native games in their configuration, however addit
 ### Procedures
 
 1. Start with the Native GUS conf setup described above.
-2. Download and extract [ultrasnd.zip](https://github.com/dosbox-staging/dosbox-staging/files/5011676/ultrasnd.zip) along-side your games or even inside a specific game's directory.
+2. Download and extract [ultrasnd.zip](https://drive.google.com/file/d/1eKzcpKvIR4_V4jTLHu5-6IHIMMCX0o2H/view) along-side your games or even inside a specific game's directory.
    
     **The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.**
 
