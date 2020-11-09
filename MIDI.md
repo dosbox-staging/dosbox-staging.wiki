@@ -108,22 +108,23 @@ _Recommended soundfonts are with gaming in mind._
 When your DOSBox Staging version comes with Fluidsynth support you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections.
 
 <details>
-  <summary>Click to expand! (Raspberry Pi)</summary>
+  <summary>Click to expand!</summary>
 
 ```
 [midi]
 #     mpu401: Type of MPU-401 to emulate.
 #             Possible values: intelligent, uart, none.
 #     mididevice: Device that will receive the MIDI data from emulated MPU-401.
-#             Use 'fluidsynth' to select built-in software synthesiser,
-#             see the fluidsynth section for detailed configuration.
-#             Use 'auto' to pick the first working device.
-#             Possible values: auto, oss, alsa, fluidsynth, none.
-#     midiconfig: Special configuration options for the device driver. This is usually the id or part of the name of the device you want to use
-#             (find the id/name with mixer/listmidi).
-#             Or in the case of coreaudio, you can specify a soundfont here.
-#             When using a Roland MT-32 rev. 0 as midi output device, some games may require a delay in order to prevent 'buffer overflow' issues.
-#             In that case, add 'delaysysex', for example: midiconfig=2 delaysysex
+#                 Use 'fluidsynth' to select built-in software synthesiser,
+#                 see the fluidsynth section for detailed configuration.
+#                 Use 'auto' to pick the first working device.
+#                 Possible values: auto, oss, alsa, fluidsynth, none.
+#     midiconfig: Special configuration options for the device driver. This is usually the id or part 
+#                 of the name of the device you want to use (find the id/name with mixer/listmidi).
+#                 Or in the case of coreaudio, you can specify a soundfont here.
+#             When using a Roland MT-32 rev. 0 as midi output device, some games may require a delay in 
+#             order to prevent 'buffer overflow' issues. In that case, add 'delaysysex', for example: 
+#             midiconfig=2 delaysysex
 #             See the README/Manual for more details.
 
 mpu401     = intelligent
