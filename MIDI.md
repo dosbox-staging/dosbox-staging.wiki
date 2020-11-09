@@ -1,7 +1,8 @@
 - [Introduction](#introduction)
-  - [MT-32](#mt-32)
+  - [Roland MT-32](#roland-mt-32)
   - [General Midi](#general-midi)
-  - [Players](#players)
+  - [Synthesizers](#synthesizers)
+    - [FluidSynth](#fluidSynth)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
   - [Output Level](#output-level)
@@ -16,41 +17,57 @@ _A file format that stores and exchanges the data is also defined. Advantages of
 
 -- continue reading on [Wikipedia](https://en.wikipedia.org/wiki/MIDI)
 
-## MT-32  (Draft. To be completed!)
+## Roland MT-32
+From [Wikipedia](https://en.wikipedia.org/wiki/Roland_MT-32):
 
-## General Midi  (Draft. To be completed!)
+_The Roland MT-32 Multi-Timbre Sound Module is a MIDI synthesizer module first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it was made prior to the release of the General MIDI standard, it uses its own proprietary format for MIDI file playback._
 
-## Players (Draft. To be completed!)
-* Timidity++ 
-* FluidSynth
+_Within Roland's family of Linear Arithmetic (LA) synthesizers, the multitimbral MT-32 series constitutes the budget prosumer line for computer music at home, the multitimbral D-5, D-10, D-20 and D-110 models constitute the professional line for general studio use, and the high-end monotimbral D-50 and D-550 models are for sophisticated multi-track studio work._
 
-FluidSynth is real-time, high-quality, cross-platform software MIDI synthesiser based on SoundFont 2 specification.
+_Despite its original purpose as a companion to other professional MIDI equipment, the MT-32 became one of several de facto standards for PC computer game publishers. [Sierra On-Line](https://en.wikipedia.org/wiki/Sierra_Entertainment), a leading PC game publisher of the time, took an interest in the sound-design of its PC games. Sierra secured a distribution deal to sell the MT-32 in the US, and invested heavily in giving its game titles (at the time) state-of-the-art sound by hiring professional composers to write in-game music. King's Quest IV, released in 1988, was the first Sierra title with a complete musical soundtrack scored on the MT-32._
 
-http://www.fluidsynth.org/
+_Although the MT-32's high price prevented it from dominating the end-user market of gamers, other PC publishers quickly followed Sierra's lead, expanding the role of music in their own game titles with Roland supporting the industry by releasing CM modules for computer users. The MT-32 remained popular for musical composition well into the early 1990s, when the game-industry began to shift toward CD Audio._
 
-World moved on to FluidSynth 2.x in the meantime; the patch was picked up by realnc and significantly improved to support FluidSynth 2.x and modern C++ (for his RetroArch dosbox-core); I picked up this version, cleaned it up for consistency with other DOSBox code and ported to dosbox-staging.
+_The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._
 
-The integration with FluidSynth will be turned on by default; if version 2.0.0 or newer is missing, then configure script exits with an error.
+=> [List](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) of MT-32-compatible computer games.
 
-User can explicitly disable the integration by passing --disable-fluidsynth parameter.
+## General Midi
+From [Wikipedia](https://en.wikipedia.org/wiki/General_MIDI):
 
-FluidSynth 2.x has many, many options - but not all of them should be exposed as user-facing tweaks; trim down the initial selection to bare minimum and improve documentation of those few.
+_General MIDI (also known as GM or GM 1) is a standardized specification for electronic musical instruments that respond to MIDI messages. GM was developed by the American MIDI Manufacturers Association (MMA) and the Japan MIDI Standards Committee (JMSC) and first published in 1991. The GM 1 specification was superseded by General MIDI 2 in 1999; however, GM 1 is still commonly used._
 
-See all available options here: http://www.fluidsynth.org/api/fluidsettings.xml
+_General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._
 
-There's also additional perk: with built-in support, the sound is being mixed via internal DOSBox mixer - thus we can control sound levels internally, OS controls sound from a single source, and external recording software (e.g. OBS) is easier to configure :)
+_The GM standard eliminates variation in note mapping. Some manufacturers had disagreed over what note number should represent middle C, but GM specifies that note number 69 plays A440, which in turn fixes middle C as note number 60. GM-compatible devices are required to respond to velocity, aftertouch, and pitch bend, to be set to specified default values at startup, and to support certain controller numbers such as for sustain pedal, and Registered Parameter Numbers._
 
-Compared to other FluidSynth patches we have:
+=> [List](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) of GM-compatible computer games.
 
-* a bit improved soundfont loading :)
-* new FluidSynth-specific .conf section with better documentation and conf entries more in line with rest of .conf file
-* using stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same); should prevent some cache trashing and prevents alignment issues
-* brought back copyright statement on top of the file + SPDX identifier, because it's important
-* removed chorus and reverb tweaks (at least for now); I am not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults)
+## Synthesizers
+
+### FluidSynth
+
+[FluidSynth](http://www.fluidsynth.org/) is real-time, high-quality, cross-platform software MIDI synthesiser based on SoundFont 2 specification.
+
+World moved on to FluidSynth 2.x in the meantime; the patch was picked up by @realnc and significantly improved to support FluidSynth 2.x and modern C++ (for his RetroArch [DOSBox-core](https://github.com/realnc/dosbox-core)). DOSBox Staging ported this version, cleaned it up for consistency with other DOSBox code.
+
+The integration with FluidSynth is turned on by default; if version 2.0.0 or newer is missing, then configure script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `configure` time.
+
+FluidSynth 2.x has **many, many options** - but not all of them should be exposed as user-facing tweaks. See all available options [here](http://www.fluidsynth.org/api/fluidsettings.xml).
+
+There's also an added perk: with built-in support, the sound is being mixed via internal DOSBox Staging mixer. Thus it can control sound levels internally, OS controls sound from a single source, and external recording software (e.g. OBS) is easier to configure.
+
+Compared to other FluidSynth patches DOSBox Staging comes with:
+
+* a bit improved soundfont loading.
+* new FluidSynth-specific `.conf` section with better documentation and conf entries more in line with rest of `.conf` file.
+* using stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
+* brought back copyright statement on top of the file + SPDX identifier, because it's important.
+* removed chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
 
 **Important note:**
 
-FSYNTH channel seems to be _somewhat quiet_ compared to SoundBlaster, at least in some games (can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command). On Linux, FSYNTH is usually being enabled by default because ALSA MIDI handler looks for weird ports to be open by default - that's bad. DOSBox Staging new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
+FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games (can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command). On GNU/Linux, FluidSynth is usually being enabled by default because ALSA MIDI handler looks for weird ports to be open by default - that's bad. DOSBox Staging new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
 
 ---
 # Soundfonts
