@@ -149,7 +149,6 @@ ipx = false
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
 * game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
 * ...thus Sound Blaster has been disabled and the GUS driver folder has to be mounted
-* notice the CD image is being mounted with the `imgmount` command.
 
 <details>
   <summary>Click to expand!</summary>
