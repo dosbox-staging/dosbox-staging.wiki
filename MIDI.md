@@ -41,9 +41,9 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 [FluidSynth](http://www.fluidsynth.org/) is real-time, high-quality, cross-platform software MIDI synthesiser based on SoundFont 2 specification.
 
-World moved on to FluidSynth 2.x in the meantime; the patch was picked up by @realnc and significantly improved to support FluidSynth 2.x and modern C++ (for his RetroArch [DOSBox-core](https://github.com/realnc/dosbox-core)). DOSBox Staging ported this version, cleaned it up for consistency with other DOSBox code.
+World moved on to FluidSynth 2.x in the meantime; the patch was picked up by @realnc and significantly improved to support FluidSynth 2.x and modern C++ (for his RetroArch [DOSBox-core](https://github.com/realnc/dosbox-core)). DOSBox Staging ported this version and cleaned it up for consistency with other DOSBox code.
 
-The integration with FluidSynth is turned on by default; if version 2.0.0 or newer is missing, then configure script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `configure` time.
+The integration with FluidSynth is turned on by default; if **version 2.0.0** or newer is missing, then configure script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `./configure` time.
 
 FluidSynth 2.x has **many, many options** - but not all of them should be exposed as user-facing tweaks. See all available options [here](http://www.fluidsynth.org/api/fluidsettings.xml).
 
