@@ -3,6 +3,7 @@
   - [General Midi](#general-midi)
   - [Synthesizers](#synthesizers)
     - [FluidSynth](#fluidSynth)
+    - [Munt](#munt)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
   - [Output Level](#output-level)
@@ -60,6 +61,10 @@ Compared to other FluidSynth patches DOSBox Staging comes with:
 **Important note:**
 
 FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games (can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command). On GNU/Linux, FluidSynth is usually being enabled by default because ALSA MIDI handler looks for weird ports to be open by default - that's bad. DOSBox Staging new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
+
+### Munt
+
+Not supported.
 
 ---
 # Soundfonts
