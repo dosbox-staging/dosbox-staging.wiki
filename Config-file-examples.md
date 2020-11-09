@@ -3,6 +3,7 @@
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
   - [Rise of the Triad](#rise-of-the-triad-rott)
+  - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
   - [Wolfenstein 3D](#wolfenstein-3d)
 
@@ -74,9 +75,14 @@ blocksize = 1024
 prebuffer = 25
 
 [midi]
-mpu401     = intelligent
-mididevice = alsa
+mpu401     = none
+mididevice = none
 midiconfig = 128:0
+
+[fluidsynth]
+soundfont     = /path to/soundfont.sf2
+fluid_rate    = 44100
+synth_threads = 2
 
 [sblaster]
 sbtype  = sb16
@@ -87,7 +93,6 @@ hdma    = 5
 sbmixer = true
 oplmode = auto
 oplemu  = default
-oplrate = 44100
 
 [gus]
 gus      = false
@@ -97,11 +102,12 @@ gusdma   = 3
 ultradir = u:\ultrasnd
 
 [speaker]
-pcspeaker = false
-pcrate    = 44100
-tandy     = off
-tandyrate = 44100
-disney    = false
+pcspeaker      = false
+pcrate         = 44100
+pc_zero_offset = auto
+tandy          = off
+tandyrate      = 44100
+disney         = false
 
 [joystick]
 joysticktype  = auto
@@ -190,6 +196,38 @@ mount c /home/pi/RetroPie/roms/pc/games
 C:
 CD ROTT
 ROTT.EXE
+EXIT
+```
+</details>
+
+## Under a Killing Moon
+* create a dedicated `uakm.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/uakm`
+* game does make proper use of [General MIDI](MIDI)
+* ensure to set a valid soundfont in `dosbox-staging-git.conf`
+* game does support multiple CD-ROM drives
+
+<details>
+  <summary>Click to expand!</summary>
+
+```
+[midi]
+mpu401     = intelligent
+mididevice = fluidsynth
+midiconfig = 128:0
+
+[joystick]
+joysticktype  = none
+
+[autoexec]
+imgmount d /home/pi/RetroPie/roms/pc/isos/uakm/uakm1.cue -t cdrom
+imgmount e /home/pi/RetroPie/roms/pc/isos/uakm/uakm2.cue -t cdrom
+imgmount f /home/pi/RetroPie/roms/pc/isos/uakm/uakm3.cue -t cdrom
+imgmount g /home/pi/RetroPie/roms/pc/isos/uakm/uakm4.cue -t cdrom
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD UAKM
+MOON.EXE
 EXIT
 ```
 </details>
