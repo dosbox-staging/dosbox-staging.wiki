@@ -26,8 +26,6 @@ _Within Roland's family of Linear Arithmetic (LA) synthesizers, the multitimbral
 
 _Despite its original purpose as a companion to other professional MIDI equipment, the MT-32 became one of several de facto standards for PC computer game publishers. [Sierra On-Line](https://en.wikipedia.org/wiki/Sierra_Entertainment), a leading PC game publisher of the time, took an interest in the sound-design of its PC games. Sierra secured a distribution deal to sell the MT-32 in the US, and invested heavily in giving its game titles (at the time) state-of-the-art sound by hiring professional composers to write in-game music. King's Quest IV, released in 1988, was the first Sierra title with a complete musical soundtrack scored on the MT-32._
 
-_Although the MT-32's high price prevented it from dominating the end-user market of gamers, other PC publishers quickly followed Sierra's lead, expanding the role of music in their own game titles with Roland supporting the industry by releasing CM modules for computer users. The MT-32 remained popular for musical composition well into the early 1990s, when the game-industry began to shift toward CD Audio._
-
 _The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._
 
 => [List](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) of MT-32-compatible computer games.
@@ -41,7 +39,7 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 _The GM standard eliminates variation in note mapping. Some manufacturers had disagreed over what note number should represent middle C, but GM specifies that note number 69 plays A440, which in turn fixes middle C as note number 60. GM-compatible devices are required to respond to velocity, aftertouch, and pitch bend, to be set to specified default values at startup, and to support certain controller numbers such as for sustain pedal, and Registered Parameter Numbers._
 
-=> [List](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) of GM-compatible computer games.
+=> [List](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games) of GM-compatible computer games.
 
 ## Synthesizers
 
