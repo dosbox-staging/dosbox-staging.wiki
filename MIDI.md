@@ -145,7 +145,7 @@ synth_threads = 2
 ```
 </details>
 
-Thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick a specific soundfont per game.
+Thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
 
 ### Output level
 
