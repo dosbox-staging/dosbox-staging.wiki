@@ -60,10 +60,6 @@ Compared to other FluidSynth patches DOSBox Staging comes with:
 * brought back copyright statement on top of the file + SPDX identifier, because it's important.
 * removed chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
 
-**Important note:**
-
-FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games (can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command). On GNU/Linux, FluidSynth is usually being enabled by default because ALSA MIDI handler looks for weird ports to be open by default - that's bad. DOSBox Staging new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
-
 ---
 # Soundfonts
 
@@ -153,6 +149,8 @@ synth_threads = 2
 Thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
 
 ### Output level
+
+FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games. It can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command. Or by using the following option.
 
 With DOSBox Staging it's possible to let users adjust a given soundfont's output level and thereby allowing them to normalize the output volume, independent of the levels used (or prefered) for a given game. User can specify this as an optional second parameter following the soundfont filename in the `soundfont = ` configuration parameter.
 
