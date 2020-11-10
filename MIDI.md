@@ -2,8 +2,8 @@
   - [Roland MT-32](#roland-mt-32)
   - [General Midi](#general-midi)
   - [Synthesizers](#synthesizers)
-    - [FluidSynth](#fluidSynth)
     - [Munt](#munt)
+    - [FluidSynth](#fluidSynth)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
   - [Output Level](#output-level)
@@ -38,13 +38,15 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 ## Synthesizers
 
-### FluidSynth
+### Munt (MT-32)
+
+Not supported.
+
+### FluidSynth (GM)
 
 [FluidSynth](http://www.fluidsynth.org/) is real-time, high-quality, cross-platform software MIDI synthesiser based on SoundFont 2 specification.
 
-World moved on to FluidSynth 2.x in the meantime; the patch was picked up by @realnc and significantly improved to support FluidSynth 2.x and modern C++ (for his RetroArch [DOSBox-core](https://github.com/realnc/dosbox-core)). DOSBox Staging ported this version and cleaned it up for consistency with other DOSBox code.
-
-The integration with FluidSynth is turned on by default; if **version 2.0.0** or newer is missing, then configure script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `./configure` time.
+World moved on to FluidSynth 2.x and a patch was picked up by @realnc to significantly improve FluidSynth 2.x and modern C++ support for his RetroArch [DOSBox-core](https://github.com/realnc/dosbox-core). DOSBox Staging ported this version and cleaned it up for consistency with other DOSBox code.
 
 FluidSynth 2.x has **many, many options** - but not all of them should be exposed as user-facing tweaks. See all available options [here](http://www.fluidsynth.org/api/fluidsettings.xml).
 
@@ -61,10 +63,6 @@ Compared to other FluidSynth patches DOSBox Staging comes with:
 **Important note:**
 
 FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games (can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command). On GNU/Linux, FluidSynth is usually being enabled by default because ALSA MIDI handler looks for weird ports to be open by default - that's bad. DOSBox Staging new pop-sound-protect implemented by @kcgen ("envelope") does its job and prevents some rare popping while using FluidSynth :)
-
-### Munt
-
-Not supported.
 
 ---
 # Soundfonts
@@ -109,6 +107,8 @@ _Recommended soundfonts are with gaming in mind._
 
 ---
 # Configuration
+
+The integration with FluidSynth is turned on by default. If **version 2.0.0** or newer is missing, then configure script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `./configure` time.
 
 When your DOSBox Staging version comes with Fluidsynth support you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections.
 
