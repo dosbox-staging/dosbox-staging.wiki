@@ -23,8 +23,7 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 
 ![](https://user-images.githubusercontent.com/3967/82702082-9ac41280-9c71-11ea-8b6e-44b28b5fb384.png)
 
+---
 ### References
 * https://github.com/dosbox-staging/dosbox-staging/pull/390
 * https://github.com/dosbox-staging/dosbox-staging/pull/505
-
----
