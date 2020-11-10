@@ -14,7 +14,8 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
 | Archon Ultra | GoG | archon.exe | ✔️ | Only replace if using SB audio; leave 4GW for GUS audio
 | Archimedean Dynasty | CD | dos4gw.exe /  setup.exe | ✔️ | Alt name: Schleichfahrt |
-| Ascendancy | CD | ascend.exe | ✔️ | 
+| Ascendancy | CD | ascend.exe | ✔️ |
+| Atlantis: The Lost Tales | CD | dos4gw.exe / atldos.exe | ✔️ | Works too with patch v3 |
 | Azrael's Tear | CD | r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
 | Blood | CD | blood.exe | ✔️ | 
@@ -130,6 +131,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Tomb Raider I | CD/GoG | tomb.exe | ✔️ |
 | Under a Killing Moon | CD | tex3.exe or tex197.exe | ✔️ |
+| Versailles 1685 | CD | dos4gw.exe / versaill.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
 | Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
