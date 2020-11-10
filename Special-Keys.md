@@ -1,9 +1,8 @@
-Default keybinding is presented below. Any key or combination can be changed using the keymapper (CTRL-F1).
+Any key or combination can be changed using the keymapper (CTRL-F1).
 
-![](https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png)
+![keymapper](https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png)
 
-Note: If you're using a Mac and are having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to `System Preferences > Keyboard`, going to the Keyboard area, and checking the `Use all F1, F2, etc` box. 
-
+---
 
 | Key | Action |
 | --- | --- |
@@ -23,6 +22,8 @@ Note: If you're using a Mac and are having trouble with the function keys, you m
 | CTRL-F11 	| Decrease DOSBox cycles (slows down the emulation) |
 | CTRL-F12 	| Increase DOSBox cycles (speeds up the emulation) |
 | ALT-F12 	| Unlock speed (turbo button) |
+
+**Note to Mac users**: If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to `System Preferences > Keyboard`, going to the Keyboard area, and checking the `Use all F1, F2, etc` box. 
 
 ---
 References:
