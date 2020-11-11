@@ -2,6 +2,7 @@
 - [Default config file](#default-config-file)
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
+  - [MDK](#mdk)
   - [Rise of the Triad](#rise-of-the-triad-rott)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
@@ -169,6 +170,41 @@ mount u /home/pi/roms/pc/utils
 C:
 CD ALQADIM
 CALL GENIE.BAT
+EXIT
+```
+</details>
+
+## MDK
+* create a dedicated `mdk.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/MDK`
+* game makes proper use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
+* ...thus Sound Blaster has been disabled
+
+<details>
+  <summary>Click to expand! (Raspberry 4)</summary>
+
+```
+[dosbox]
+machine = svga_s3
+
+[cpu]
+cycles  = 150000
+
+[sblaster]
+sbtype  = none
+oplmode = none
+
+[gus]
+gus      = true
+ultradir = u:\ultrasnd
+
+[autoexec]
+imgmount d /home/pi/RetroPie/roms/pc/isos/mdk/MDK.iso -t cdrom
+mount c /home/pi/RetroPie/roms/pc/games
+mount u /home/pi/RetroPie/roms/pc/utils
+C:
+CD MDK
+MDK.EXE
 EXIT
 ```
 </details>
