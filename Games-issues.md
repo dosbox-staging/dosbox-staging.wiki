@@ -3,6 +3,10 @@
   - [Raspberry Pi4](#raspberry-pi4)
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Specific](#specific)
+  - [Carmageddon](#carmageddon)
+  - [MDK](#mdk)
+  - [Need for Speed SE](#need-for-speed-se)
+  - [Theme Park (CD version)](#theme-park-cd-version)
 
 ---
 # 64-bit builds
@@ -46,10 +50,19 @@ $ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ---
 
 # Specific
-* **Carmageddon** vertical stripes/lines. This is a known problem with the 64-bit version of DosBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DosBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DosBox build.
 
-* **MDK** will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set.
+### Carmageddon
 
-* **Need for Speed SE** video glitch. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for an interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
+Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit version of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
 
-* **Theme Park (CD version)** was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked up on the setup/install screen to have music+sfx (be sure it's enabled in your DOSBox Staging config file).
+### MDK
+
+Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set.
+
+### Need for Speed SE
+
+FMV video glitch. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for an interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
+
+### Theme Park (CD version)
+
+Game was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked up on the setup/install screen to have music+sfx (be sure it's enabled in your DOSBox Staging config file).
