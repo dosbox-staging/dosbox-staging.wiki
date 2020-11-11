@@ -2,10 +2,11 @@
   - [Roland MT-32](#roland-mt-32)
   - [General Midi](#general-midi)
   - [Synthesizers](#synthesizers)
-    - [Munt](#munt-mt-32)
-    - [FluidSynth](#fluidSynth-gm)
+    - [Munt (MT-32)](#munt-mt-32)
+    - [FluidSynth (GM)](#fluidSynth-gm)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
+  - [Fluidsynth (static)](#fluidsynth-static)
   - [Output Level](#output-level)
 - [References](#references)
 
@@ -102,9 +103,10 @@ _Recommended soundfonts are with gaming in mind._
 ---
 # Configuration
 
-The integration with FluidSynth is turned on by default. If **version 2.0.0** or newer is missing, then configure script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `./configure` time.
+When your DOSBox Staging version comes with Fluidsynth support you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections. 
 
-When your DOSBox Staging version comes with Fluidsynth support you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections.
+**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
+
 
 <details>
   <summary>Click to expand!</summary>
@@ -144,7 +146,25 @@ synth_threads = 2
 ```
 </details>
 
-Thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
+
+### Fluidsynth (static)
+
+The integration with FluidSynth on DOSBox Staging is turned on by default. If **version 2.0.0** or newer is missing on your system, then `configure` script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `./configure` time.
+
+Some GNU/Linux distributions might not have packages available for FluidSynth 2.x. It's possible to compile and statically-link the latest FluidSynth 2.x `master` though. Follow this simple process to use the new static builder for FluidSynth:
+
+```
+$ git clone https://github.com/dosbox-staging/dosbox-staging.git
+$ cd dosbox-staging
+$ cd contrib/static-fluidsynth
+$ make
+```
+
+Copy and paste the resulting **two export lines** back into your shell. Then move back to the DOSBox Staging root source directory and compile it with your preferred flags.
+```
+$ cd ../..
+$ ./autogen.sh && ./configure && make clean && make
+```
 
 ### Output level
 
@@ -170,3 +190,4 @@ The user is informed when a soundfont is loaded (or not loaded), along with any 
 * https://github.com/dosbox-staging/dosbox-staging/issues/572
 * https://github.com/dosbox-staging/dosbox-staging/pull/539
 * https://github.com/dosbox-staging/dosbox-staging/commit/9357eebacea94bcfd1cbb668a384545409da3f03
+* https://github.com/dosbox-staging/dosbox-staging/issues/646
