@@ -166,6 +166,14 @@ $ cd ../..
 $ ./autogen.sh && ./configure && make clean && make
 ```
 
+In case of any issue it might due to some conflict with an already installed Fluidsynth package. If possible, it would be good to delete any Fluidsynth files and directories you can find in `/usr` or `/usr/local`. Then compile Fluidsynth and DOSBox Staging as described above. It should be then safe to reinstall Fluidsynth packages from your distribution.
+
+To find Fluidsynth files installed on your system, try this and delete any files listed: 
+
+```
+find /usr -name '*fluidsynth*'
+```
+
 ### Output level
 
 FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games. It can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command. Or by using the following option.
