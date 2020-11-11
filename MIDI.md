@@ -166,7 +166,7 @@ $ cd ../..
 $ ./autogen.sh && ./configure && make clean && make
 ```
 
-In case of any issue it might due to some conflict with an already installed Fluidsynth package. If possible, it would be good to delete any Fluidsynth files and directories you can find in `/usr` or `/usr/local`. Then compile Fluidsynth and DOSBox Staging as described above. It should be then safe to reinstall Fluidsynth packages from your distribution.
+**In case of any issue**: it might due to some conflict with an already installed Fluidsynth package. If possible, it would be good to delete any Fluidsynth files and directories you can find in `/usr` or `/usr/local`. Then compile Fluidsynth and DOSBox Staging as described above. It should be then safe to reinstall Fluidsynth packages from your distribution.
 
 To find Fluidsynth files installed on your system, try this and delete any files listed: 
 
