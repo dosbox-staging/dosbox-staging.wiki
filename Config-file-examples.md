@@ -148,25 +148,21 @@ ipx = false
 ## Al-Qadim: The Genie's Curse
 * create a dedicated `alqadim.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
-* game makes use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
-* ...thus Sound Blaster has been disabled and the GUS driver folder has to be mounted
+* game does make proper use of [General MIDI](MIDI)
+* ensure to set a valid soundfont in `dosbox-staging-git.conf`
 
 <details>
   <summary>Click to expand!</summary>
 
 ```
-[sblaster]
-sbtype  = none
-oplmode = none
-
-[gus]
-gus      = true
-ultradir = u:\ultrasnd
+[midi]
+mpu401     = intelligent
+mididevice = fluidsynth
+midiconfig = 128:0
 
 [autoexec]
 imgmount d /home/pi/roms/pc/games/alqadim/alqadim.img -t cdrom
 mount c /home/pi/roms/pc/games
-mount u /home/pi/roms/pc/utils
 C:
 CD ALQADIM
 CALL GENIE.BAT
