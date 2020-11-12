@@ -36,10 +36,6 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Fatal Racing | ✔️ | ✔️ | ✔️ |
 | Flashback (CD) | ✔️ | ❌ | ❌ |
 | Future Wars | ✔️ | ❌ | ❌ |
-
-
-
-
 | Magic Carpet 2 | ✔️ | ✔️ | ✔️ |
 | Orion Burger | ❌ | ✔️ | ✔️ |
 | Voyageurs du Temps | ✔️ | ❌ | ❌ |
