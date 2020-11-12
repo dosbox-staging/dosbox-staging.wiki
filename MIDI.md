@@ -25,7 +25,7 @@ _Despite its original purpose as a companion to other professional MIDI equipmen
 
 _The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._ -- [Wikipedia](https://en.wikipedia.org/wiki/Roland_MT-32)
 
-=> [List](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) of MT-32-compatible computer games.
+=> [List](MIDI-compatible-games) of MT-32-compatible computer games.
 
 ## General Midi
 
