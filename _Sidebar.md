@@ -22,6 +22,7 @@
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
+* [MT-32/GM games](MT-32-GM-games)
 * [Special Keys](Special-Keys)
 
 ### Issues
