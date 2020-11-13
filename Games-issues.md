@@ -4,6 +4,7 @@
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Specific](#specific)
   - [Carmageddon](#carmageddon)
+  - [Hi-Octane](#hi-octane)
   - [MDK](#mdk)
   - [Need for Speed SE](#need-for-speed-se)
   - [Theme Park (CD version)](#theme-park-cd-version)
@@ -54,6 +55,10 @@ $ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ### Carmageddon
 
 Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit version of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
+
+### Hi-Octane
+
+Freeze after intro wheneve General MIDI selected as music card. Due to a game bug with the driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
 
 ### MDK
 
