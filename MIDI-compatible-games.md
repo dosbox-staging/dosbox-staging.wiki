@@ -11,8 +11,10 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ |
 | Al-Qadim | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
+| Archimedean Dynasty | ❌ | ❌ | ❌ | ✔️ |
 | Arena (Elder Scrolls) | ✔️ | ✔️ | ✔️ | ❌ |
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ |
+| Batman Forever | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ |
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Blood | ❌ | ✔️ | ✔️ |✔️ |
