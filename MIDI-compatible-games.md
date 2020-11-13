@@ -51,7 +51,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | GTA: London 1969 | ❌ | ❌ | ❌ | ✔️ |
 | Heretic | ❌ | ✔️ | ✔️ | ❌ |
 | Hexen | ❌ | ✔️ | ✔️ | ❌ |
-| Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ |
+| Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | Freeze after intro if GM enabled. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
 | Heroes of Might and Magic | ❌ | ❌ | ✔️ | ❌ |
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ✔️ |
 | Horde | ❌ | ❌ | ✔️ | ❌ |
