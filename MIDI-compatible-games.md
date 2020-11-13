@@ -53,7 +53,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ |
 | LBA | ✔️ | ❌ | ✔️ | ❌ |
 | LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
-| Lemmings 3 | ❌ | ❌ | ✔️ | ✔️ |
+| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
