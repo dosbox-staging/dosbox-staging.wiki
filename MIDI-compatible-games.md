@@ -45,7 +45,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Heretic | ❌ | ✔️ | ✔️ | ❌ |
 | Hexen | ❌ | ✔️ | ✔️ | ❌ |
 | Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ |
-| Heroes of Might and Magic | ❌ | ❌ | ❌ | ✔️ |
+| Heroes of Might and Magic | ❌ | ❌ | ❌ | ❌ |
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ✔️ |
 | Horde | ❌ | ❌ | ✔️ | ❌ |
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ |
