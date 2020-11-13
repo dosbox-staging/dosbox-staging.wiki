@@ -1,42 +1,60 @@
 Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) to learn more about MIDI.
 
-| Game    | MT-32 | General MIDI | GUS |
-|     :---:    |     :---:      |     :---:      |     :---:     |
-| 11th hour | ✔️ | ✔️ | ✔️ |
-| Abuse | ❌ | ✔️ | ❌ |
-| Albion | ✔️ | ✔️ | ✔️ |
-| Alien Incident | ❌ | ❌ | ✔️ |
-| Aliens | ✔️ | ✔️ | ✔️ |
-| Al-Qadim | ❌ | ✔️ | ❌ |
-| Anvil of Dawn | ✔️ | ✔️ | ✔️ |
-| Arena (Elder Scrolls) | ✔️ | ✔️ | ✔️ |
-| Azrael's Tear | ✔️ | ✔️ | ✔️ |
-| Bioforge | ❌ | ✔️ | ❌ |
-| Blood | ❌ | ✔️ | ✔️ |
-| Caesar II | ✔️ | ✔️ | ✔️ |
-| Carmageddon | ✔️ | ✔️ | ✔️ |
-| Colonization | ✔️ | ✔️ | ❌ |
-| Constructor | ✔️ | ✔️ | ✔️ |
-| Cybermage | ❌ | ✔️ | ❌ |
-| Daggerfall (Elder Scrolls 2) | ✔️ | ✔️ | ✔️ |
-| Darkland | ✔️ | ❌ | ❌ |
-| Darksun | ✔️ | ✔️ | ❌ |
-| Descent I | ❌ | ✔️ | ✔️ |
-| Descent II | ❌ | ✔️ | ✔️ |
-| Doom I | ❌ | ✔️ | ✔️ |
-| Doom II | ❌ | ✔️ | ✔️ |
-| Death Rally | ❌ | ❌ | ✔️ |
-| Duke Nukem 3D | ❌ | ✔️ | ✔️ |
-| Dune 2 | ✔️ | ❌ | ❌ |
-| Earthsiege | ✔️ | ✔️ | ❌ |
-| Ecstatica | ❌ | ✔️ | ✔️ |
-| Ecstatica 2 | ❌ | ✔️ | ✔️ |
-| Fade to Black | ✔️ | ✔️ | ✔️ |
-| Falcon 3.0 | ✔️ | ❌ | ❌ |
-| Fatal Racing | ✔️ | ✔️ | ✔️ |
-| Flashback (CD) | ✔️ | ❌ | ❌ |
-| Future Wars | ✔️ | ❌ | ❌ |
-| Magic Carpet 2 | ✔️ | ✔️ | ✔️ |
-| Orion Burger | ❌ | ✔️ | ✔️ |
-| Voyageurs du Temps | ✔️ | ❌ | ❌ |
-| Whiplash | ✔️ | ✔️ | ✔️ |
+_There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)._
+
+| Game    | MT-32 | General MIDI | GUS (MIDI) | CD-DA | Comments |
+|     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
+| 11th hour | ✔️ | ✔️ | ✔️ |❌ |  |
+| Abuse | ❌ | ✔️ | ❌ |❌ |  |
+| Albion | ✔️ | ✔️ | ✔️ |❌ |  |
+| Alien Incident | ❌ | ❌ | ✔️ |❌ |  |
+| Aliens | ✔️ | ✔️ | ✔️ |❌ |  |
+| Al-Qadim | ❌ | ✔️ | ❌ |❌ | GUS (MIDI) available with a patch |
+| Anvil of Dawn | ✔️ | ✔️ | ✔️ |❌ |  |
+| Arena (Elder Scrolls) | ✔️ | ✔️ | ✔️ |❌ |  |
+| Azrael's Tear | ✔️ | ✔️ | ✔️ |❌ |  |
+| Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ |  |
+| Bioforge | ❌ | ✔️ | ❌ |❌ | GUS (MIDI) available with a patch |
+| Blood | ❌ | ✔️ | ✔️ |✔️ |  |
+| Caesar II | ✔️ | ✔️ | ✔️ |❌ |  |
+| Carmageddon | ✔️ | ✔️ | ✔️ | ✔️ |  |
+| Colonization | ✔️ | ✔️ | ❌ |❌ |  |
+| Constructor | ✔️ | ✔️ | ✔️ |❌ |  |
+| Cybermage | ❌ | ✔️ | ❌ |❌ |  |
+| Daggerfall (Elder Scrolls 2) | ✔️ | ✔️ | ✔️ |❌ |  |
+| Darkland | ✔️ | ❌ | ❌ |❌ |  |
+| Darksun | ✔️ | ✔️ | ❌ |❌ |  |
+| Descent I | ❌ | ✔️ | ✔️ |❌ |  |
+| Descent II | ❌ | ✔️ | ✔️ |❌ |  |
+| Doom I | ❌ | ✔️ | ✔️ |❌ |  |
+| Doom II | ❌ | ✔️ | ✔️ |❌ |  |
+| Death Rally | ❌ | ❌ | ✔️ |❌ |  |
+| Duke Nukem 3D | ❌ | ✔️ | ✔️ |❌ |  |
+| Dune 2 | ✔️ | ❌ | ❌ |❌ | GUS (MIDI) available with a patch |
+| Earthsiege | ✔️ | ✔️ | ❌ | ❌ |  |
+| Ecstatica | ❌ | ✔️ | ✔️ | ❌ |  |
+| Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ |  |
+| Fade to Black | ✔️ | ✔️ | ✔️ | ❌ |  |
+| Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ |  |
+| Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Whiplash |
+| Flashback (CD) | ✔️ | ❌ | ❌ | ❌ |  |
+| Future Wars | ✔️ | ❌ | ❌ | ❌ | Alt name: Voyageurs du Temps |
+| Heretic | ❌ | ✔️ | ✔️ | ❌ |  |
+| Hexen | ❌ | ✔️ | ✔️ | ❌ |  |
+| Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ |  |
+| Heroes of Might and Magic | ❌ | ❌ | ❌ | ✔️ |  |
+| Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ✔️ |  |
+| Horde | ❌ | ❌ | ✔️ | ❌ |  |
+| Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ |  |
+| Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ |  |
+| Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ |  |
+| LBA | ✔️ | ❌ | ✔️ | ❌ |  |
+| LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
+| Lemmings 3 | ❌ | ❌ | ✔️ | ✔️ |  |
+| Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
+| Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |  |
+| Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |  |
+| Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ |  |
+| Orion Burger | ❌ | ✔️ | ✔️ | ❌ |  |
+| Prisoner of the Ice | ❌ | ❌ | ✔️ | ✔️ |  |
+| Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |  |
