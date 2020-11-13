@@ -22,7 +22,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Constructor | ✔️ | ✔️ | ✔️ |❌ |  |
 | Cybermage | ❌ | ✔️ | ❌ |❌ |  |
 | Daggerfall (Elder Scrolls 2) | ✔️ | ✔️ | ✔️ |❌ |  |
-| Darkland | ✔️ | ❌ | ❌ |❌ |  |
+| Darklands | ✔️ | ❌ | ❌ |❌ |  |
 | Darksun | ✔️ | ✔️ | ❌ |❌ |  |
 | Descent I | ❌ | ✔️ | ✔️ |❌ |  |
 | Descent II | ❌ | ✔️ | ✔️ |❌ |  |
