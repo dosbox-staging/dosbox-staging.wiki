@@ -8,7 +8,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Abuse | ❌ | ✔️ | ❌ |❌ |  |
 | Albion | ✔️ | ✔️ | ✔️ |❌ |  |
 | Alien Incident | ❌ | ❌ | ✔️ |❌ |  |
-| Aliens | ✔️ | ✔️ | ✔️ |❌ |  |
+| Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ |❌ |  |
 | Al-Qadim | ❌ | ✔️ | ❌ |❌ | GUS (MIDI) available with a patch |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ |❌ |  |
 | Arena (Elder Scrolls) | ✔️ | ✔️ | ✔️ |❌ |  |
