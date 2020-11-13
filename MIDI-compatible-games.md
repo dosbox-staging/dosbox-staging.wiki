@@ -45,6 +45,10 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Fun Tracks | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
 | Future Wars | ✔️ | ❌ | ❌ | ❌ | Alt name: Voyageurs du Temps |
 | Future Wars (CD) | ✔️ | ❌ | ❌ | ✔️ | Alt name: Voyageurs du Temps |
+| FX Fighter | ❌ | ❌ | ❌ | ✔️ |
+| Genewars | ❌ | ❌ | ❌ | ✔️ |
+| GTA | ❌ | ❌ | ❌ | ✔️ |
+| GTA: London 1969 | ❌ | ❌ | ❌ | ✔️ |
 | Heretic | ❌ | ✔️ | ✔️ | ❌ |
 | Hexen | ❌ | ✔️ | ✔️ | ❌ |
 | Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ |
