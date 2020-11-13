@@ -58,7 +58,7 @@ Vertical stripes/lines will appear on-screen. This is a known problem with the 6
 
 ### Hi-Octane
 
-Freeze after intro wheneve General MIDI selected as music card. Due to a game bug with the driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
+Freeze will occur right after the intro when General MIDI is selected as music card. Due to a game bug with the driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
 
 ### MDK
 
