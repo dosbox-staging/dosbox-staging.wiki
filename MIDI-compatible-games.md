@@ -41,6 +41,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Whiplash |
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ |
+| Fun Tracks | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
 | Future Wars | ✔️ | ❌ | ❌ | ❌ | Alt name: Voyageurs du Temps |
 | Heretic | ❌ | ✔️ | ✔️ | ❌ |
 | Hexen | ❌ | ✔️ | ✔️ | ❌ |
