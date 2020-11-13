@@ -34,6 +34,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Death Rally | ❌ | ❌ | ✔️ | ❌ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ |
 | Dune 2 | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Dungeon Keeper | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ |
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ |
