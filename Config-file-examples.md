@@ -105,7 +105,7 @@ ultradir = u:\ultrasnd
 [speaker]
 pcspeaker      = false
 pcrate         = 44100
-pc_zero_offset = auto
+zero_offset    = auto
 tandy          = off
 tandyrate      = 44100
 disney         = false
