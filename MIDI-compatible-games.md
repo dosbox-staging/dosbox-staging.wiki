@@ -64,7 +64,8 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
-| Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ |
+| Magic Carpet | ✔️ | ✔️ | ❌ | ❌ |
+| Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ✔️ |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |
