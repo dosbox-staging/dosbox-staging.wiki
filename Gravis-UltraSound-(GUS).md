@@ -44,7 +44,7 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 ### List of UltraMID Games
 
-The vast majority of games supporting UltraMID had their musical scores composed against a real MIDI player. So when these games' drivers map their MIDI instruments down to the GUS set, the resulting music sounds like a poor imitation of the real time.
+The vast majority of games supporting UltraMID had their musical scores composed against a real MIDI player. So when these games' drivers map their MIDI instruments down to the GUS set, the resulting music sounds like a poor imitation of the real thing (ie: MIDI with a high-quality SoundFont).
 
 We've only listed the following games where their music tracks sounds equivalent or acceptable in their own right vesus real MIDI or MT-32 output:
 
