@@ -26,7 +26,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Darksun | ✔️ | ✔️ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ✔️ |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ |
-| Descent II | ❌ | ✔️ | ✔️ | ❌ |
+| Descent II | ❌ | ✔️ | ✔️ | ✔️ |
 | Doom I | ❌ | ✔️ | ✔️ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ |
 | Death Rally | ❌ | ❌ | ✔️ | ❌ |
