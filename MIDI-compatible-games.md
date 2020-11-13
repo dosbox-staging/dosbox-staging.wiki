@@ -44,6 +44,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ |
 | Fun Tracks | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
 | Future Wars | ✔️ | ❌ | ❌ | ❌ | Alt name: Voyageurs du Temps |
+| Future Wars (CD) | ✔️ | ❌ | ❌ | ✔️ | Alt name: Voyageurs du Temps |
 | Heretic | ❌ | ✔️ | ✔️ | ❌ |
 | Hexen | ❌ | ✔️ | ✔️ | ❌ |
 | Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ |
