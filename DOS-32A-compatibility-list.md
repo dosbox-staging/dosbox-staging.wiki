@@ -68,7 +68,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | LBA | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | LBA 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
 | Lighthouse | CD | sier.exe | ❌ | crash with DOS/32A |
-| Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't patch `thevoice.exe` or it won't launch |
+| Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't patch `thevoice.exe` (sound setup) or it won't launch |
 | MAX | CD/GoG | max104.exe / maxrun.exe | ✔️ | Alt name: Mechanized Assault & Exploration |
 | Master of Orion 2 | CD | orion2.exe / setsound.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe | ✔️ |
