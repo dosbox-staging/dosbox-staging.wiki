@@ -79,6 +79,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ |
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ |
+| Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
