@@ -33,6 +33,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Doom II | ❌ | ✔️ | ✔️ | ❌ |
 | Death Rally | ❌ | ❌ | ✔️ | ❌ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ |
+| Dune (CD) | ✔️ | ❌ | ❌ | ❌ |
 | Dune 2 | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ |
@@ -67,6 +68,18 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ |
 | Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ✔️ |
+| Martian Memorandum | ✔️ | ❌ | ❌ | ❌ |
+| Master of Orion | ✔️ | ✔️ | ❌ | ❌ |
+| Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ |
+| MechWarrior 2 | ✔️ | ✔️ | ✔️ | ✔️ |
+| MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
+| Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
+| One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
+| Pirates! Gold | ✔️ | ❌ | ❌ | ❌ |
+| Prehistorik | ✔️ | ❌ | ❌ | ❌ |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ✔️ |
+| Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
+| Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
+| Return of the Phantom | ✔️ | ❌ | ❌ | ❌ |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |
