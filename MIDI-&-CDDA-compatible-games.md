@@ -12,7 +12,6 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Al-Qadim | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ✔️ |
-| Arena (Elder Scrolls) | ✔️ | ✔️ | ✔️ | ❌ |
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ |
 | Batman Forever | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ✔️ |
@@ -23,7 +22,6 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Colonization | ✔️ | ✔️ | ❌ | ❌ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ |
-| Daggerfall (Elder Scrolls 2) | ✔️ | ✔️ | ✔️ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ✔️ |
@@ -39,6 +37,8 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ |
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ |
+| Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ |
+| Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ |
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Whiplash |
