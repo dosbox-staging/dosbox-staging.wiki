@@ -12,7 +12,7 @@ If you see a _shall_ requirement that would not deter you from using the DOS ROM
 
 _**Should**_ is used to indicate optional requirements that are not make-or-break. These may be implemented after the hard requirements, or in the worse case, not at all. If you see a _should_ requirement that, if not implemented, will prevent you from using the DOS ROM format - then please speak up so it can be moved to a shall.
 
-Remember that requirements describe what's needed or wanted, as opposed to how they will be provided.
+Remember that requirements describe _**what's**_ needed or wanted, as opposed to _**how**_ they will be provided.
 
 ## It Shall be Stand-Alone
 
