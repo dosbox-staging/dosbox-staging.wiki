@@ -1,25 +1,26 @@
+- *active* - project had some activity in the last 2 years
+- dead - no activity for at least 2 years
+
 List of DOSBox forks:
 
-- (barely active) [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
+- [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
   - **(active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ;)
+    - **(active)** [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox) - backend for Boxer revival project
   - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
   - **(active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
-    - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
-  - **(active)** [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox) - backend for Boxer revival project
+    - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
-  - [iDOS](https://litchie.com/dospad) - DOSBox for iOS
-  - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum))
-  - MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - defunct, source code on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
+  - **(active)** [iDOS](https://litchie.com/dospad) - DOSBox for iOS
+  - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
+  - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
+  - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum))
+  - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - defunct, source code on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
     - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
-  - [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
+  - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
-    - [ant-222/DOSBox-pixel-perfect](https://github.com/ant-222/DOSBox-pixel-perfect)
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) (not really a fork)
   - [DOSBox with Long File Name support](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - merged with DOSBox-X
-  - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) (source on demand)
-  - [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) (source not public, project does not mention it at all)
-    - [gururise/dosbox](https://github.com/gururise/dosbox) (source dump of DosBox Turbo)
   - [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox)
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [dbDOS](https://dbdos.com/) (according to Wikipedia)
@@ -28,30 +29,19 @@ List of DOSBox forks:
   - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
   - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
   - [vDos](https://www.vdos.info/) / [vDosPlus](http://www.vdosplus.org/)
-  - (**dead**) [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
+  - (dead) [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
+  - (dead) [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
+  - (inactive) [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
+    - (inactive) [gururise/dosbox](https://github.com/gururise/dosbox) - source dump of DosBox Turbo
+  - (dead) [aDOSBox](https://code.google.com/archive/p/adosbox/) - Android port
+  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
+  - (dead) [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
+  - (dead) [DOSBOXDC](http://gpf.dcemu.co.uk/dcdoxbox.shtml) - Sega Dreamcast port
 
 List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
 
 List copied from Wikipedia before linkology got taken down:
 ```
-===Android===
-* '''[http://sites.google.com/site/andosbox/ AnDOSBox]''' (ver. 0.74, v1.2.8, 2012-10-18)
-* '''[http://sites.google.com/site/dosboxturbo/ DosBox Turbo]''' (ver. 0.74 SVN, v2.1.20, 2015-02-25)
-* '''[http://magicbox.imejl.sk Magic Dosbox]''' (ver. 0.74, v1.0.29, 2015-06-30)
-* '''[http://play.google.com/store/apps/details?id=org.hystudio.android.dosbox aDOSBox]''' (ver. 0.73, v0.2.5, 2011-05-16)
-
-===Amiga 68k===
-* '''[https://aminet.net/package/misc/emu/DOSBox_RTG DOSBox_RTG]''' (ver. 0.74.019, 2020-07-27)
-
-===AmigaOS 4.0===
-* '''[http://www.os4depot.net/index.php?function=browse&cat=emulation/computer DOSBox for AmigaOS 4.0]''' (ver. 0.72, 2009-06-14)
-
-===Dingoo A320===
-* '''[http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html DOSBox for Dingoo A320]''' (ver. 0.74, 2013-03-11)
-
-===Dreamcast===
-* '''[http://gpf.dcemu.co.uk/dcdoxbox.shtml DOSBox for Dreamcast]''' (ver. 0.60, 2005?)
-
 ===Google Native Client===
 * '''[https://www.naclbox.com/ NaClBox]''' (ver. ?, ?)
 
