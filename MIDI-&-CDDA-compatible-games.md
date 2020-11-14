@@ -74,12 +74,23 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
+| Network Q RAC Rally Championship | ✔️ | ✔️ | ✔️ | ✔️ | Alt name: Rally |
 | One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ |
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ✔️ |
-| Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
-| Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
+| Quarantine | ❌ | ❌ | ❌ | ✔️ |
+| Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
+| Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ |
+| Rayman | ❌ | ❌ | ✔️ | ✔️ |
+| Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
+| Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Realms of Arkania: Star Trail |
+| Realms of Arkania III | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
+| Redneck Rampage | ❌ | ❌ | ❌ | ✔️ |
+| Redneck Rampage 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ |
+| Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ |
+| Rise of the Triad Dark War | ❌ | ✔️| ✔️ | ❌ |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |
+| Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ |
