@@ -1,0 +1,79 @@
+# DOS ROM Format
+
+# Requirements
+
+This section lists what's needed from the DOS ROM Format to provide value to the stakeholders. 
+
+_**Shall**_ is used to indicate hard make-or-break requirements. These must be met and their implementations verified.
+
+If a phrase doesn't use the word _shall_, then it's not a requirement. Shall is an awkward word, however the goal of this document is to ensure everyone's working with the same understanding, so it's important we use unambiguous wording.
+
+If you see a _shall_ requirement that would not deter you from using the DOS ROM Format, then please speak up so it can be considered as an optional requirement.
+
+_**Should**_ is used to indicate optional requirements that are not make-or-break. These may be implemented after the hard requirements, or in the worse case, not at all. If you see a _should_ requirement that, if not implemented, will prevent you from using the DOS ROM format - then please speak up so it can be moved to a shall.
+
+Remember that requirements describe what's needed or wanted, as opposed to how they will be provided.
+
+## It Shall be Stand-Alone
+
+(describe or add sub-requirements)
+
+## It Shall be User Friendly
+
+(describe or add sub-requirements)
+
+## It Shall be Compressible
+
+(describe or add sub-requirements)
+
+## It Shall be Immutable
+
+(describe or add sub-requirements)
+
+## It Shall be No Slower Than Baseline
+
+(describe or add sub-requirements)
+
+## It Shall be Lossless and Reversible
+
+(describe or add sub-requirements)
+
+## It Shall Detect Corruption 
+
+(describe or add sub-requirements)
+
+## It Shall be Future-Proof
+
+(describe or add sub-requirements)
+
+## It Shall be Versioned
+
+(describe or add sub-requirements)
+
+## It Should Define an Executable Entry Point
+
+(describe or add sub-requirements)
+
+## It Should Accept a Content Version and Date 
+
+(describe or add sub-requirements)
+
+## It Should Define a Drive-Mount Layout
+
+(describe or add sub-requirements)
+
+## It Should Define an Extensible Metadata File and Format 
+
+(describe or add sub-requirements)
+
+## It Should Define a Layout for Metadata Files
+
+(describe or add sub-requirements)
+
+## It Should Allow Addition of a Digital Signature
+
+(describe or add sub-requirements)
+
+## It Should Allow Authentication of the Digital Signature
+
+(describe or add sub-requirements)
