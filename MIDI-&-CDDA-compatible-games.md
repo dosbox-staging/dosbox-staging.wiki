@@ -84,6 +84,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Quarantine | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ |
+| Rampart | ✔️ | ❌ | ❌ | ❌ |
 | Rayman | ❌ | ❌ | ✔️ | ✔️ |
 | Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
 | Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Realms of Arkania: Star Trail |
