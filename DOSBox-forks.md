@@ -20,46 +20,43 @@ List of DOSBox forks:
   - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
     - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
-  - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) (not really a fork)
   - [DOSBox with Long File Name support](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - merged with DOSBox-X
-  - [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox)
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [dbDOS](https://dbdos.com/) (according to Wikipedia)
+  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
+  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
+  - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
+  - [vDos](https://www.vdos.info/) / [vDosPlus](http://www.vdosplus.org/)
+  - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
   - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
     - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
-  - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
   - (dead) [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
-  - [vDos](https://www.vdos.info/) / [vDosPlus](http://www.vdosplus.org/)
   - (dead) [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
   - (dead) [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
   - (dead) [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
     - (dead) [gururise/dosbox](https://github.com/gururise/dosbox) - source dump of DosBox Turbo
   - (dead) [aDOSBox](https://code.google.com/archive/p/adosbox/) - Android port
-  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
   - (dead) [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
   - (dead) [DOSBOXDC](http://gpf.dcemu.co.uk/dcdoxbox.shtml) - Sega Dreamcast port
-  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
   - (dead) [Symbian DOSBox](http://sourceforge.net/projects/s60dosbox/) - Symbian port
   - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
-  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
-  - (dead) DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
   - (dead) [DosBox for the GP2X](https://bjimba.blogspot.com/2006/02/dosbox-for-gp2x.html) ([wiki link](http://wiki.gp2x.org/articles/d/o/s/DOSBox.html)) - GP2X port
     - (dead) [DosBox for GP2x Wiz](http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198) - GP2X Wiz port
       - (dead) [Dosbox for GP2x Caanoo](http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826) - GP2x Caanoo port
-
+  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
+  - (dead) DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
+  - (dead) DosBox-Addons ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
+  - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; precursor to Munt (?)
+  - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
 
 List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
 
 List copied from Wikipedia before linkology got taken down:
 ```
-===IRIX===
-* '''[http://www.spam-filter.de/dosbox/dosbox_on_irix DOSBox for IRIX]''' (ver. 0.71, 2007?)
-
 ===Linux===
 * '''[https://code.launchpad.net/~i30817/+archive/dosbox-patched dosbox-patched]'''
-* '''<s>[http://garni.ch/dosbox/ DOSBox CVS for Linux]</s>'''
 * '''[http://www.vogons.org/viewtopic.php?p=186679#186679 Zirias]'''
 
 ===macOS,OSX===
@@ -72,12 +69,7 @@ List copied from Wikipedia before linkology got taken down:
 * '''[http://wells.osall.com/files/download.php?id=1727 DOSBox "Optimized" for PXA270]''' (ver. 0.70, 2007-03-19)
 
 ===Windows===
-* '''[http://www.wpdos.org/dosbox-vdos-lfn.html DOSBox SVN-lfn]'''
-* '''[http://www.emucr.com/search/label/DOSBox EmuCR]''' (ver. ?,?)
 * '''[http://www.si-gamer.net/gulikoza/ gulikoza]'''
 * '''<s>[http://builds.tharos-online.de/index.php?dir=&sort=date&order=desc Tharos]</s>''
 * '''[http://www.vogons.org/viewtopic.php?p=193022#193022 UBER BUILD]'''
-
-===Windows,Linux,macOS===
-* '''<s>[http://www.artworxinn.com/alex/downloads.htm DOSBox with MT-32 emulation]</s>'''
 ```
