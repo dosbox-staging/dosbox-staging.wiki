@@ -5,16 +5,19 @@ List of DOSBox forks:
 
 - **(active)** [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
   - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ;)
-    - **(very active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer), [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox)
+    - **(active)** [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox) - backend for MadTheSane's Boxer
   - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
+  - (dead) [Boxer](http://boxerapp.com/)
+    - **(very active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
   - **(active)** [iDOS](https://litchie.com/dospad) - DOSBox for iOS
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
-  - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum))
-  - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - defunct, source code on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
+  - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
+  - (dead) [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used on Internet Archive
+  - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
     - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
@@ -24,10 +27,10 @@ List of DOSBox forks:
   - [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox)
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [dbDOS](https://dbdos.com/) (according to Wikipedia)
-  - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/)
-  - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/)
+  - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
+    - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
   - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
-  - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
+  - (dead) [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
   - [vDos](https://www.vdos.info/) / [vDosPlus](http://www.vdosplus.org/)
   - (dead) [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
   - (dead) [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
@@ -40,22 +43,19 @@ List of DOSBox forks:
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
   - (dead) [Symbian DOSBox](http://sourceforge.net/projects/s60dosbox/) - Symbian port
   - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
+  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
+  - (dead) DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
+  - (dead) [DosBox for the GP2X](https://bjimba.blogspot.com/2006/02/dosbox-for-gp2x.html) ([wiki link](http://wiki.gp2x.org/articles/d/o/s/DOSBox.html)) - GP2X port
+    - (dead) [DosBox for GP2x Wiz](http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198) - GP2X Wiz port
+      - (dead) [Dosbox for GP2x Caanoo](http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826) - GP2x Caanoo port
+
 
 List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
 
 List copied from Wikipedia before linkology got taken down:
 ```
-===GP2x===
-* '''[http://wiki.gp2x.org/wiki/DosBox DOSBox for GP2x]''' (ver. 0.72, 2009-01-03)
-* '''[http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198 DOSBox for GP2x Wiz]''' (ver. 0.72, 2009-08-27)
-* '''[http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826 DOSBox for GP2x Caanoo]''' (ver. 0.74, 2012-01-14)
-
 ===IRIX===
 * '''[http://www.spam-filter.de/dosbox/dosbox_on_irix DOSBox for IRIX]''' (ver. 0.71, 2007?)
-
-===JavaScript===
-* '''[https://github.com/dreamlayers/em-dosbox Em-DOSBox]''' (ver. ?, ?)
-* '''[http://sourceforge.net/projects/jsdosbox/ JsDOSBox]''' (ver. 0.74, v3.2, 2015-02-14)
 
 ===Linux===
 * '''[https://code.launchpad.net/~i30817/+archive/dosbox-patched dosbox-patched]'''
@@ -67,12 +67,6 @@ List copied from Wikipedia before linkology got taken down:
 
 ===OSX===
 * '''[http://www.spam-filter.de/bastelstunde#dosbox DOSBox for Mac OSX]'''
-
-===Pocket PC / Windows Mobile===
-* '''[http://n0p.8bit.fm DosBox PPC]''' (ver. 0.73, 2009-07-06)
-
-===PSP===
-* '''[http://www.pspdosbox.co.uk DOSBox PSP]''' (ver. 0.71, 2008-08-03)
 
 ===PXA270===
 * '''[http://wells.osall.com/files/download.php?id=1727 DOSBox "Optimized" for PXA270]''' (ver. 0.70, 2007-03-19)
