@@ -52,25 +52,20 @@ List of DOSBox forks:
   - (dead) DosBox-Addons ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
   - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
   - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
+  - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
 
 List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
 
 List copied from Wikipedia before linkology got taken down:
 ```
 ===Linux===
-* '''[https://code.launchpad.net/~i30817/+archive/dosbox-patched dosbox-patched]'''
-* '''[http://www.vogons.org/viewtopic.php?p=186679#186679 Zirias]'''
+* [https://code.launchpad.net/~i30817/+archive/dosbox-patched dosbox-patched]
+* [http://www.vogons.org/viewtopic.php?p=186679#186679 Zirias]
 
-===macOS,OSX===
-* '''[https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1 Dominus]'''
-
-===OSX===
-* '''[http://www.spam-filter.de/bastelstunde#dosbox DOSBox for Mac OSX]'''
-
-===PXA270===
-* '''[http://wells.osall.com/files/download.php?id=1727 DOSBox "Optimized" for PXA270]''' (ver. 0.70, 2007-03-19)
+===macOS, Mac OS X===
+* [https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1 Dominus]
 
 ===Windows===
-* '''[http://builds.tharos-online.de/index.php?dir=&sort=date&order=desc Tharos]''
-* '''[http://www.vogons.org/viewtopic.php?p=193022#193022 UBER BUILD]'''
+* [http://builds.tharos-online.de/index.php?dir=&sort=date&order=desc Tharos]
+* [http://www.vogons.org/viewtopic.php?p=193022#193022 UBER BUILD]
 ```
