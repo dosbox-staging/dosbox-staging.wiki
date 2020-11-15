@@ -1,14 +1,14 @@
-- **active** - project had some activity in the last 2 years
+- **active** - project had significant activity in the last 2 years
 - dead - no activity for at least 2 years
 
 List of DOSBox forks:
 
-- [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
-  - **(active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ;)
-    - **(active)** [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox) - backend for Boxer revival project
-  - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
-  - **(active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
+- **(active)** [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
+  - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ;)
+    - **(very active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer), [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox)
+  - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
+  - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
   - **(active)** [iDOS](https://litchie.com/dospad) - DOSBox for iOS
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
@@ -25,7 +25,7 @@ List of DOSBox forks:
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [dbDOS](https://dbdos.com/) (according to Wikipedia)
   - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/)
-  - [jDosbox](https://sourceforge.net/projects/jdosbox/)
+  - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/)
   - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
   - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
   - [vDos](https://www.vdos.info/) / [vDosPlus](http://www.vdosplus.org/)
@@ -52,9 +52,6 @@ List copied from Wikipedia before linkology got taken down:
 
 ===IRIX===
 * '''[http://www.spam-filter.de/dosbox/dosbox_on_irix DOSBox for IRIX]''' (ver. 0.71, 2007?)
-
-===Java===
-* '''[http://jdosbox.sourceforge.net jDosbox]''' (ver. v0.74, v0.74.28, 2013-02-27)
 
 ===JavaScript===
 * '''[https://github.com/dreamlayers/em-dosbox Em-DOSBox]''' (ver. ?, ?)
