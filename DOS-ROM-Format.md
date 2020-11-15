@@ -50,7 +50,11 @@ Remember that requirements describe _**what's**_ needed or wanted, as opposed to
 
 (describe or add sub-requirements)
 
-## It Should Define an Executable Entry Point
+## It Should Define a Default Executable Entry Point
+
+(describe or add sub-requirements)
+
+## It Should Define an Alternate (non-Default) Executable Entry Point
 
 (describe or add sub-requirements)
 
