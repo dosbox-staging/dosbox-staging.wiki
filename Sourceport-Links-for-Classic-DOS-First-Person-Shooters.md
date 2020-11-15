@@ -8,6 +8,9 @@
 * [Doomworld Forums](https://www.doomworld.com/forum)
 * [IDGames: Doom 2 and other ID Software Games Custom Level Site](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/)
 * [Cacowards: Doomworld's Yearly Awards for the Best Doom Levels Made by the Doom Community](https://doomworld.com/cacowards/)
+* [Doomworld: The Top 100 Wads of All Time]https://www.doomworld.com/10years/bestwads/
+* [Our Top 25 Missed Cacowards]https://www.doomworld.com/25years/top-25-missed-cacowards/
+* [The Top 100 Most Memorable Doom Maps]https://www.doomworld.com/25years/top-100-memorable-maps/
 
 GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.
 
