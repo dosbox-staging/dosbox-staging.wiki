@@ -12,7 +12,7 @@ List of DOSBox forks:
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
   - (dead) [Boxer](http://boxerapp.com/)
     - **(very active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
-  - **(active)** [iDOS](https://litchie.com/dospad) - DOSBox for iOS
+  - **(active)** [iDOS](https://litchie.com/dospad) - iOS port
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
@@ -22,13 +22,15 @@ List of DOSBox forks:
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) (not really a fork)
-  - [DOSBox with Long File Name support](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - merged with DOSBox-X
+  - [DOSBox with Long File Name support](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer shifted development to DOSBox-X
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
-  - [dbDOS](https://dbdos.com/) (according to Wikipedia)
+  - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; source code for newer versions available after making a small donation
+    - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDos ([source](https://www.vdos.info/reviews_links.html))
+    - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
   - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
-  - [vDos](https://www.vdos.info/) / [vDosPlus](http://www.vdosplus.org/)
+  - (dead) [gulikoza's build](http://www.si-gamer.net/gulikoza/) - source of Voodoo patch
   - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
   - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
     - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
@@ -48,7 +50,7 @@ List of DOSBox forks:
   - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
   - (dead) DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
   - (dead) DosBox-Addons ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
-  - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; precursor to Munt (?)
+  - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
   - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
 
 List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
@@ -69,7 +71,6 @@ List copied from Wikipedia before linkology got taken down:
 * '''[http://wells.osall.com/files/download.php?id=1727 DOSBox "Optimized" for PXA270]''' (ver. 0.70, 2007-03-19)
 
 ===Windows===
-* '''[http://www.si-gamer.net/gulikoza/ gulikoza]'''
-* '''<s>[http://builds.tharos-online.de/index.php?dir=&sort=date&order=desc Tharos]</s>''
+* '''[http://builds.tharos-online.de/index.php?dir=&sort=date&order=desc Tharos]''
 * '''[http://www.vogons.org/viewtopic.php?p=193022#193022 UBER BUILD]'''
 ```
