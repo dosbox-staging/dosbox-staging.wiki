@@ -17,6 +17,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Axia | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ |
 | Batman Forever | ❌ | ❌ | ❌ | ✔️ |
+| Battle Chess (CD) | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ✔️ |
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Blood | ❌ | ✔️ | ✔️ |✔️ |
@@ -82,7 +83,6 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ |
 | Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ |
-| MDK | ✔️ | ❌ | ✔️ | ❌ | ?? Not sure |
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
@@ -97,6 +97,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ✔️ |
+| Quake | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ |
