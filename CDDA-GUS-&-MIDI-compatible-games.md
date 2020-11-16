@@ -4,13 +4,17 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 
 | Game    | MT-32 | General MIDI | GUS (MIDI) | CD-DA | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
-| 11th hour | ✔️ | ✔️ | ✔️ | ❌ |
+| 7th Guest | ✔️ | ✔️ | ❌ | ❌ |
+| 11th Hour | ✔️ | ✔️ | ✔️ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Al-Qadim | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ |
 | Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ |
-| Al-Qadim | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Alone in the Dark (CD) | ❌ | ❌ | ❌ | ✔️ |
+| Alone in the Dark 2 | ❌ | ❌ | ❌ | ✔️ |
+| Alone in the Dark 3 | ❌ | ❌ | ❌ | ✔️ |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ✔️ |
 | Archon Ultra | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
