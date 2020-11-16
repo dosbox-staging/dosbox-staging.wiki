@@ -48,6 +48,7 @@ sensitivity      = 100
 waitonerror      = true
 priority         = higher,normal
 mapperfile       = mapper-sdl2-git.map
+screensaver      = allow
 
 [dosbox]
 language          = 
