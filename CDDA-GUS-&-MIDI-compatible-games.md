@@ -72,7 +72,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | LBA | ✔️ | ❌ | ✔️ | ❌ |
 | LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
-| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | 
+| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) / Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |
@@ -82,6 +82,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ |
 | Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ |
+| MDK | ✔️ | ❌ | ✔️ | ❌ |
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
