@@ -20,7 +20,7 @@ Up to 32 of these independent voices could be managed and mixed simultaneously i
 
 - **Quality**: the handful of games that took advantage of the GUS's hardware mixing capability were rewarded with greater dynamic range due to the GUS's sample interpolation or _"Interwave"_ as they called it.
     
-    Star Control 2 and One Must Fall 2097 are two examples where this quality difference is immediately apparent, with the games'  8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus the GUS.
+    Star Control 2 and One Must Fall 2097 are two examples where this quality difference is immediately apparent, with the games' 8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus the GUS.
 
 - **Noise floor**: The GUS classic [has a -85 dB noise floor](https://www.epanorama.net/documents/soundcardtest/gus_classic.html); significantly lower than the competing Sound Blaster and SBPro cards that produced noticeable hiss at high volumes.
 
@@ -58,7 +58,7 @@ If you are aware of more, please raise an [issue](https://github.com/dosbox-stag
 
 The following games support the GUS natively and simply need to be configured to use the GUS. These games do not use the `ultradir = /some/path` environment variable nor do they need the `ultramid.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program or any `midi` sound bank directory.
 
-A list of such games is available [here](MIDI-&-CDDA-compatible-games) on the Wiki.
+A list of such games is available [here](CDDA-GUS-&-MIDI-compatible-games) on the Wiki.
 
 **Note**: you might wonder why the famously touted *Crusader No Regret & No Remorse* games are not in the list. Similar to *Quake*, these games perform their music and effects mixing entirely in software, which is output to the GUS as a single 16-bit voice stream.
 
