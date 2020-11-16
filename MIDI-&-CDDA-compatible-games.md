@@ -110,6 +110,9 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ |
 | Rise of the Triad: Dark War | ❌ | ✔️ | ✔️ | ❌ |
+| Screamer | ❌ | ❌ | ❌ | ✔️ |
+| Screamer 2 | ❌ | ❌ | ❌ | ✔️ |
+| Screamer Rally | ❌ | ❌ | ❌ | ✔️ |
 | Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
 | Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
 | Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
