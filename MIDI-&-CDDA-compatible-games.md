@@ -6,15 +6,15 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
 | 11th hour | ✔️ | ✔️ | ✔️ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ |
-| Acid Tetris | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Acid Tetris | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ |
-| Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ |
 | Al-Qadim | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ✔️ |
-| Archon Ultra | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Axia | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Archon Ultra | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Axia | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ |
 | Batman Forever | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ✔️ |
@@ -22,14 +22,14 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Blood | ❌ | ✔️ | ✔️ |✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ |
 | Carmageddon | ✔️ | ✔️ | ✔️ | ✔️ |
-| Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ✔️ |
-| Death Rally | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Death Rally | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ✔️ |
 | Doom I | ❌ | ✔️ | ✔️ | ❌ |
@@ -43,17 +43,16 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ |
 | Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ |
 | Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ |
-| Epic Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Extreme Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Epic Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Extreme Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ |
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Whiplash |
 | FIFA (CD) | ❌ | ❌ | ❌ | ✔️ |
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ |
-| Flying Tigers 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Flying Tigers 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Fun Tracks | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
-| Future Dimensions | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Future Wars | ✔️ | ❌ | ❌ | ❌ | Alt name: Voyageurs du Temps |
+| Future Dimensions | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Future Wars (CD) | ✔️ | ❌ | ❌ | ✔️ | Alt name: Voyageurs du Temps |
 | FX Fighter | ❌ | ❌ | ❌ | ✔️ |
 | Genewars | ❌ | ❌ | ❌ | ✔️ |
@@ -64,18 +63,18 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
 | Heroes of Might and Magic | ❌ | ❌ | ✔️ | ❌ |
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ✔️ |
-| Horde | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| In Pursuit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Interpose | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Iron Seed | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Horde | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| In Pursuit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Interpose | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Iron Seed | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ |
-| Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | LBA | ✔️ | ❌ | ✔️ | ❌ |
 | LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
-| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ |
+| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | 
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
-| Line War 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Line War 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ |
@@ -87,12 +86,12 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ✔️ | ✔️ | ✔️ | ✔️ | Alt name: Rally |
-| One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
-| Pinball Dreams | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Pinball Dreams 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Pinball World | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Psycho Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Pinball Dreams | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Pinball Dreams 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Pinball World | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Psycho Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ |
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ |
@@ -101,7 +100,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ |
 | Rampart | ✔️ | ❌ | ❌ | ❌ |
-| Rayman | ❌ | ❌ | ✔️ | ✔️ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Rayman | ❌ | ❌ | ✔️ | ✔️ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
 | Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Realms of Arkania: Star Trail |
 | Realms of Arkania III | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
@@ -113,15 +112,15 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Screamer | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ✔️ |
 | Screamer Rally | ❌ | ❌ | ❌ | ✔️ |
-| Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Super Stardust | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Super Stardust | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |
 | Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ |
-| Turrican | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Xixit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
-| Zone 66 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#list-of-gus-native-games) |
+| Turrican | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Xixit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Zone 66 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
