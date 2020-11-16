@@ -22,7 +22,7 @@
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
-* [MIDI / CDDA games](MIDI-&-CDDA-compatible-games)
+* [CDDA / GUS / MIDI games](CDDA-GUS-&-MIDI-compatible-games)
 * [Special Keys](Special-Keys)
 
 ### Issues
