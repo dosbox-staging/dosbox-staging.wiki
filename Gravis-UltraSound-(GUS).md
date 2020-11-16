@@ -60,7 +60,7 @@ Those games support the Gravis UltraSound natively and simply need to be configu
 
 A list of GUS-Native games is available [here](CDDA-GUS-&-MIDI-compatible-games) on the Wiki.
 
-**Note**: you might wonder why the famously touted **Crusader No Regret** & **Crusader No Remorse** games are not in the list. Similar to **Quake**, these games perform their music and effects mixing _entirely in software_, which is output to the Gravis UltraSound as a single 16-bit voice stream.
+**Note**: you might wonder why the famously touted **Crusader No Remorse** & **Crusader No Regret** games are not in the list. Similar to **Quake**, these games perform their music and effects mixing _entirely in software_, which is output to the Gravis UltraSound as a single 16-bit voice stream.
 
 Despite technically supporting the Gravis's hardware interface, they simply don't leverage any of its multi-voice capabilities - and because of that, they're not listed [here](CDDA-GUS-&-MIDI-compatible-games) nor do they provide _any appreciable difference versus using the Sound Blaster 16_.
 
