@@ -25,7 +25,7 @@ _Despite its original purpose as a companion to other professional MIDI equipmen
 
 _The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._ -- [Wikipedia](https://en.wikipedia.org/wiki/Roland_MT-32)
 
-=> [List](MIDI-compatible-games) of MT-32-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
+=> [List](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
 
 ## General Midi
 
@@ -33,7 +33,7 @@ _General MIDI (also known as GM or GM 1) is a standardized specification for ele
 
 _General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._ -- [Wikipedia](https://en.wikipedia.org/wiki/General_MIDI)
 
-=> => [List](MIDI-compatible-games) of GM-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
+=> => [List](CDDA-GUS-&-MIDI-compatible-games) of GM-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
 
 
 ## Synthesizers
