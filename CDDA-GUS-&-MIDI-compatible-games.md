@@ -82,7 +82,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ |
 | Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ |
-| MDK | ✔️ | ❌ | ✔️ | ❌ |
+| MDK | ✔️ | ❌ | ✔️ | ❌ | ?? Not sure |
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
