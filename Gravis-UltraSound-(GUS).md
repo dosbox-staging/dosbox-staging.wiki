@@ -1,8 +1,8 @@
 - [Introduction](#introduction)
   - [Benefits](#benefits)
   - [Types of Supported Game Audio](#types-of-supported-game-audio)
-    - [List of UltraMID Games](#list-of-ultramid-games)
-    - [List of GUS-Native Games](#list-of-gus-native-games)
+    - [UltraMID Games](#ultramid-games)
+    - [GUS-Native Games](#gus-native-games)
 - [Configuration](#configuration)
   - [Configuration for GUS-Native Games](#configuration-for-gus-native-games)
   - [Configuration for UltraMID Games](#configuration-for-ultramid-games)
@@ -42,7 +42,7 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 - **Native Support**: Roughly 40 games were developed that leveraged the GUS's multi-voice hardware mixing capabilities; also known as "tracker music".  These are of the most interest to dosbox users, as their music is typically unique in sound composition (being sample-based) and superior in quality versus that offered by their Sound Blaster and/or MIDI equivalents. 
 
-### List of UltraMID Games
+### UltraMID Games
 
 The vast majority of games supporting UltraMID had their musical scores composed against a real MIDI player. So when these games' drivers map their MIDI instruments down to the GUS set, the resulting music sounds like a poor imitation of the real thing (ie: MIDI with a high-quality SoundFont).
 
@@ -54,41 +54,11 @@ We've only listed the following games where their music tracks sounds equivalent
 If you are aware of more, please raise an [issue](https://github.com/dosbox-staging/dosbox-staging/issues) or edit this wiki page.
 
 
-### List of GUS-Native Games
+### GUS-Native Games
 
 The following games support the GUS natively and simply need to be configured to use the GUS. These games do not use the `ultradir = /some/path` environment variable nor do they need the `ultramid.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program or any `midi` sound bank directory.
 
-- Acid Tetris
-- Alien Incident
-- Archon Ultra
-- Axia
-- Chuck Yeager (GUS edition)
-- Death Rally
-- Epic Pinball
-- Extreme Pinball
-- Flying Tigers 2
-- Future Dimensions
-- In Pursuit
-- Interpose
-- Iron Seed
-- Jazz Jackrabbit (full series)
-- Line War 2
-- One Must Fall 2097
-- Pinball Dreams
-- Pinball Dreams 2
-- Pinball World
-- Psycho Pinball
-- Rayman
-- Silverball
-- Star Control 2
-- Star Gunner
-- Super Frog
-- Super Stardust
-- The Horde
-- Turrican
-- Vanguard
-- Xixit
-- Zone 66
+A list of such games is available [here](MIDI-&-CDDA-compatible-games) on the Wiki.
 
 **Note**: you might wonder why the famously touted *Crusader No Regret & No Remorse* games are not in the list. Similar to *Quake*, these games perform their music and effects mixing entirely in software, which is output to the GUS as a single 16-bit voice stream.
 
