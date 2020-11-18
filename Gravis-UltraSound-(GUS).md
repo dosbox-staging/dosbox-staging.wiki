@@ -89,12 +89,11 @@ disney = false
 
 The vast majority of games supporting `UltraMID` had their musical scores composed against a real MIDI player. So when these games' drivers map their MIDI instruments down to the GUS set, the resulting music sounds like a poor imitation of the real thing (ie: MIDI with a high-quality SoundFont).
 
-We've only listed the following games where their music tracks sounds equivalent or acceptable in their own right vesus real MIDI or MT-32 output:
+We've only listed the following games where their music tracks sounds equivalent or acceptable in their own right vesus real MIDI or MT-32 output. If you are aware of more, please raise an [issue](https://github.com/dosbox-staging/dosbox-staging/issues) or edit this wiki page.
 
 - Hocus Pocus
 - Rise of the Triad
 
-If you are aware of more, please raise an [issue](https://github.com/dosbox-staging/dosbox-staging/issues) or edit this wiki page.
 
 UltraMID games are similar to native games in their configuration, however additionally rely on:
 - the `ultradir` environment variable pointing to the `ultrasnd` directory,
