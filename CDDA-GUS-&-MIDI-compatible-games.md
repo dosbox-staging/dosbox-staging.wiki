@@ -39,6 +39,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Descent II | ❌ | ✔️ | ✔️ | ✔️ |
 | Doom I | ❌ | ✔️ | ✔️ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ |
+| DragonSphere | ✔️ | ❌ | ❌ | ❌ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ |
 | Dune (CD) | ✔️ | ❌ | ❌ | ❌ |
 | Dune 2 | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
@@ -70,6 +71,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ✔️ |
 | Horde | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | In Pursuit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Inherit the Earth: Quest for the Orb | ✔️ | ✔️ | ✔️ | ❌ |
 | Interpose | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Iron Seed | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ |
@@ -149,9 +151,11 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Time Commando | ❌ | ✔️ | ✔️ | ✔️ |
 | Tomb Raider | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ |
-| Turrican | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Turrican | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | UFO | ✔️ | ✔️ | ✔️ | ❌ | Alt Name: X-COM |
-| Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Wipeout | ❌ | ❌ | ❌ | ✔️ |
-| Xixit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Zone 66 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Xixit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Zone 66 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+
+[GUS Native]: Gravis-Ultrasound-(GUS)#gus-native-games
