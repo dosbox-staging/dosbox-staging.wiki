@@ -147,7 +147,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Theme Hospital | ❌ | ✔️ | ✔️ | ❌ |
 | Tie Fighter | ✔️ | ✔️ | ✔️ | ❌ |
 | Time Commando | ❌ | ✔️ | ✔️ | ✔️ |
-| TombRaider | ❌ | ❌ | ❌ | ✔️ |
+| Tomb Raider | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ |
 | Turrican | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | UFO | ✔️ | ✔️ | ✔️ | ❌ | Alt Name: X-COM |
