@@ -92,7 +92,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
-| Network Q RAC Rally Championship | ✔️ | ✔️ | ✔️ | ✔️ | Alt name: Rally |
+| Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
 | One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
 | Pinball Dreams | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
