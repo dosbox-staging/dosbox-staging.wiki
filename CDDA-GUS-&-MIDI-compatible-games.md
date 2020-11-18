@@ -26,7 +26,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Blood | ❌ | ✔️ | ✔️ |✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ |
-| Carmageddon | ✔️ | ✔️ | ✔️ | ✔️ |
+| Carmageddon | ❌ | ❌ | ❌ | ✔️ |
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ |
@@ -118,15 +118,40 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Screamer | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ✔️ |
 | Screamer Rally | ❌ | ❌ | ❌ | ✔️ |
+| Settlers | ✔️ | ❌ | ❌ | ❌ |
+| Settlers 2 | ✔️ | ✔️ | ✔️ | ✔️ |
+| Shadow Warrior | ❌ | ❌ | ❌ | ✔️ |
+| Shadowcaster | ❌ | ✔️ | ❌ | ❌ |
+| Shellshock | ✔️ | ✔️ | ✔️ | ✔️ |
 | Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ |
+| Spirit of Excalibur | ✔️ | ❌ | ❌ | ✔️ |
 | Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ |
 | Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ |
+| Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ |
+| Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ |
+| Stonekeep | ❌ | ✔️ | ❌ | ❌ |
+| Strife | ❌ | ✔️ | ✔️ | ❌ |
 | Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Super Stardust | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |
+| Syndicate Wars | ❌ | ❌ | ❌ | ✔️ |
+| System Shock | ❌ | ✔️ | ❌ | ❌ |
+| Tekwar | ✔️ | ✔️ | ✔️ | ✔️ |
+| Terminator Future Shock | ✔️ | ✔️ | ✔️ | ❌ |
 | Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ |
+| Terminator Skynet | ✔️ | ✔️ | ✔️ | ❌ |
+| Terra Nova | ❌ | ✔️ | ✔️ | ❌ |
+| Theme Hospital | ❌ | ✔️ | ✔️ | ❌ |
+| Tie Fighter | ✔️ | ✔️ | ✔️ | ❌ |
+| Time Commando | ❌ | ✔️ | ✔️ | ✔️ |
+| TombRaider | ❌ | ❌ | ❌ | ✔️ |
+| Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ |
 | Turrican | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| UFO | ✔️ | ✔️ | ✔️ | ❌ | Alt Name: X-COM |
 | Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Wipeout | ❌ | ❌ | ❌ | ✔️ |
 | Xixit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Zone 66 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
