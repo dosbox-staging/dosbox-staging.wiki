@@ -1,12 +1,10 @@
 - [Introduction](#introduction)
   - [Benefits](#benefits)
   - [Types of Supported Game Audio](#types-of-supported-game-audio)
-    - [UltraMID Games](#ultramid-games)
-    - [GUS-Native Games](#gus-native-games)
 - [Configuration](#configuration)
-  - [Configuration for GUS-Native Games](#configuration-for-gus-native-games)
-  - [Configuration for UltraMID Games](#configuration-for-ultramid-games)
-    - [Procedures](#procedures)
+  - [GUS-Native Games](#gus-native-games)
+  - [UltraMID Games](#ultramid-games)
+    - [Procedure](#procedure)
 - [HMI setup detection issue](#hmi-setup-detection-issue)
 
 ---
@@ -42,28 +40,6 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 - **Native Support**: Roughly 40 games were developed that leveraged the GUS's multi-voice hardware mixing capabilities; also known as "tracker music".  These are of the most interest to DOSBox users, as their music is typically unique in sound composition (being sample-based) and superior in quality versus that offered by their Sound Blaster and/or MIDI equivalents. Check the [list](CDDA-GUS-&-MIDI-compatible-games).
 
-### UltraMID Games
-
-The vast majority of games supporting UltraMID had their musical scores composed against a real MIDI player. So when these games' drivers map their MIDI instruments down to the GUS set, the resulting music sounds like a poor imitation of the real thing (ie: MIDI with a high-quality SoundFont).
-
-We've only listed the following games where their music tracks sounds equivalent or acceptable in their own right vesus real MIDI or MT-32 output:
-
-- Hocus Pocus
-- Rise of the Triad
-
-If you are aware of more, please raise an [issue](https://github.com/dosbox-staging/dosbox-staging/issues) or edit this wiki page.
-
-
-### GUS-Native Games
-
-Those games support the Gravis UltraSound natively and simply need to be configured to use it. Such games do not use the `ultradir = /some/path` environment variable nor do they need the `ultramid.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program or any `midi` sound bank directory.
-
-A list of GUS-Native games is available [here](CDDA-GUS-&-MIDI-compatible-games) on the Wiki.
-
-**Note**: you might wonder why the famously touted **Crusader No Remorse** & **Crusader No Regret** games are not in the list. Similar to **Quake**, these games perform their music and effects mixing _entirely in software_, which is output to the Gravis UltraSound as a single 16-bit voice stream.
-
-Despite technically supporting the Gravis's hardware interface, they simply don't leverage any of its multi-voice capabilities - and because of that, they're not listed [here](CDDA-GUS-&-MIDI-compatible-games) nor do they provide _any appreciable difference versus using the Sound Blaster 16_.
-
 ### References:
 - https://www.mobygames.com/attribute/sheet/attributeId,20/
 - https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
@@ -73,11 +49,17 @@ Despite technically supporting the Gravis's hardware interface, they simply don'
 
 The following two sections describe how to configure dosbox for GUS-Native games, and second for those games that use the UltraMID `midi` files and/or `UltraMID.exe` TSR.
 
-Setting up MEGAEM and SBOS configuration is not covered; please use dosbox's Sound Blaster and MIDI output for these games.
+Setting up MEGAEM and SBOS configuration is not covered; please use DOSBox Staging's Sound Blaster and MIDI output for these games.
 
-## Configuration for GUS-Native Games
+## GUS-Native Games
 
-Native GUS games should have all other sound devices disabled, dosbox's master mixer rate set to 44.1 KHz, and a fixed cycle count (typically) between 6000 and 20000: 
+Those games support the Gravis UltraSound natively and simply need to be configured to use it. Such games do not use the `ultradir = /some/path` environment variable nor do they need the `ultramid.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program or any `midi` sound bank directory.
+
+A list of GUS-Native games is available [here](CDDA-GUS-&-MIDI-compatible-games) on the Wiki.
+
+**Note**: you might wonder why the famously touted **Crusader No Remorse** & **Crusader No Regret** games are not in the list. Similar to **Quake**, these games perform their music and effects mixing _entirely in software_, which is output to the Gravis UltraSound as a single 16-bit voice stream. Despite technically supporting the Gravis's hardware interface, they simply don't leverage any of its multi-voice capabilities - and because of that, they're not part of the [list](CDDA-GUS-&-MIDI-compatible-games) nor do they provide _any appreciable difference versus using the Sound Blaster 16_.
+
+GUS-Native games should have all other sound devices **disabled**, DOSBox Staging's master mixer rate set to 44.1 KHz, and a fixed cycle count (typically) between 6000 and 20000: 
 
 ``` ini
 [cpu]
@@ -103,16 +85,25 @@ tandy = off
 disney = false
 ```
 
-## Configuration for UltraMID Games
+## UltraMID Games
+
+The vast majority of games supporting `UltraMID` had their musical scores composed against a real MIDI player. So when these games' drivers map their MIDI instruments down to the GUS set, the resulting music sounds like a poor imitation of the real thing (ie: MIDI with a high-quality SoundFont).
+
+We've only listed the following games where their music tracks sounds equivalent or acceptable in their own right vesus real MIDI or MT-32 output:
+
+- Hocus Pocus
+- Rise of the Triad
+
+If you are aware of more, please raise an [issue](https://github.com/dosbox-staging/dosbox-staging/issues) or edit this wiki page.
 
 UltraMID games are similar to native games in their configuration, however additionally rely on:
 - the `ultradir` environment variable pointing to the `ultrasnd` directory,
 - the  `midi` sound bank directory being present within the  `ultrasnd` directory, and
 - the (optional) presence of the `ultramid.exe` TSR, which should be loaded prior to starting games that rely on it.
 
-### Procedures
+### Procedure
 
-1. Start with the Native GUS conf setup described above.
+1. Start with the Native GUS configuration setup described above.
 2. Download and extract [ultrasnd.zip](https://drive.google.com/file/d/1eKzcpKvIR4_V4jTLHu5-6IHIMMCX0o2H/view) along-side your games or even inside a specific game's directory.
    
     **The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.**
@@ -133,6 +124,8 @@ UltraMID games are similar to native games in their configuration, however addit
 5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
 
 Check the [config files section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) of that wiki for some further detailed examples.
+
+
 
 ---
 # HMI setup detection issue
