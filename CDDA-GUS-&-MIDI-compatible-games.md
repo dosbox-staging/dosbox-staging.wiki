@@ -122,7 +122,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Settlers 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | Shadow Warrior | ❌ | ❌ | ❌ | ✔️ |
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ |
-| Shellshock | ✔️ | ✔️ | ✔️ | ✔️ |
+| Shellshock | ❌ | ❌ | ❌ | ✔️ |
 | Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
 | Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ |
 | Spirit of Excalibur | ✔️ | ❌ | ❌ | ✔️ |
