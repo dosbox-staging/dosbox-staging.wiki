@@ -7,18 +7,18 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | 7th Guest | ✔️ | ✔️ | ❌ | ❌ |
 | 11th Hour | ✔️ | ✔️ | ✔️ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ |
-| Acid Tetris | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Acid Tetris | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Al-Qadim | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ |
-| Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ |
 | Alone in the Dark (CD) | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 2 | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 3 | ❌ | ❌ | ❌ | ✔️ |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ✔️ |
-| Archon Ultra | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Axia | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Archon Ultra | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Axia | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ |
 | Batman Forever | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ✔️ |
@@ -27,14 +27,14 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Blood | ❌ | ✔️ | ✔️ |✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ |
 | Carmageddon | ❌ | ❌ | ❌ | ✔️ |
-| Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ✔️ |
-| Death Rally | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Death Rally | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ✔️ |
 | Doom I | ❌ | ✔️ | ✔️ | ❌ |
@@ -49,16 +49,16 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ |
 | Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ |
 | Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ |
-| Epic Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Extreme Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Epic Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Extreme Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ |
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Whiplash |
 | FIFA (CD) | ❌ | ❌ | ❌ | ✔️ |
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ |
-| Flying Tigers 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Flying Tigers 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fun Tracks | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
-| Future Dimensions | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Future Dimensions | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Future Wars (CD) | ✔️ | ❌ | ❌ | ✔️ | Alt name: Voyageurs du Temps |
 | FX Fighter | ❌ | ❌ | ❌ | ✔️ |
 | Genewars | ❌ | ❌ | ❌ | ✔️ |
@@ -69,19 +69,19 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
 | Heroes of Might and Magic | ❌ | ❌ | ✔️ | ❌ |
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ✔️ |
-| Horde | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| In Pursuit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Horde | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| In Pursuit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Inherit the Earth: Quest for the Orb | ✔️ | ✔️ | ✔️ | ❌ |
-| Interpose | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Iron Seed | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Interpose | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Iron Seed | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ |
-| Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | LBA | ✔️ | ❌ | ✔️ | ❌ |
 | LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
-| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) / Alt names: All New World of Lemmings / The Lemmings Chronicles |
+| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] / Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
-| Line War 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Line War 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ |
@@ -93,12 +93,12 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ✔️ | ✔️ | ✔️ | ✔️ | Alt name: Rally |
-| One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
-| Pinball Dreams | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Pinball Dreams 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Pinball World | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Psycho Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Pinball Dreams | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Pinball Dreams 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Pinball World | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Psycho Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ |
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ |
@@ -108,7 +108,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ |
 | Rampart | ✔️ | ❌ | ❌ | ❌ |
-| Rayman | ❌ | ❌ | ✔️ | ✔️ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Rayman | ❌ | ❌ | ✔️ | ✔️ | [GUS Native] |
 | Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
 | Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Realms of Arkania: Star Trail |
 | Realms of Arkania III | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
@@ -125,19 +125,19 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Shadow Warrior | ❌ | ❌ | ❌ | ✔️ |
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ |
 | Shellshock | ❌ | ❌ | ❌ | ✔️ |
-| Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ |
 | Spirit of Excalibur | ✔️ | ❌ | ❌ | ✔️ |
-| Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ |
-| Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ |
 | Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ |
 | Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ |
 | Stonekeep | ❌ | ✔️ | ❌ | ❌ |
 | Strife | ❌ | ✔️ | ✔️ | ❌ |
-| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
-| Super Stardust | ❌ | ❌ | ✔️ | ❌ | [GUS Native](Gravis-Ultrasound-(GUS)#gus-native-games) |
+| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Super Stardust | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |
 | Syndicate Wars | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ |
