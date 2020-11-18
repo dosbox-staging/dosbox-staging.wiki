@@ -103,7 +103,7 @@ UltraMID games are similar to native games in their configuration, however addit
 
 ### Procedure
 
-1. Start with the Native GUS configuration setup described above.
+1. Start with the Native GUS configuration setup described [above](#gus-native-games).
 2. Download and extract [ultrasnd.zip](https://drive.google.com/file/d/1eKzcpKvIR4_V4jTLHu5-6IHIMMCX0o2H/view) along-side your games or even inside a specific game's directory.
    
     **The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.**
@@ -115,15 +115,15 @@ UltraMID games are similar to native games in their configuration, however addit
     gus      = true
     ultradir = c:\ultrasnd
     ```
-4. Confirm your `ultradir` is setup properly, start dosbox and:
-    1. Type `c:`
-    2. Type `cd ultrasnd`
-    3. type `dir`, and confirm this directory contains the `ultramid.exe` TSR and `midi` the sound bank directory. 
+4. Confirm your `ultradir` is setup properly, start DOSBox Staging and:
+    * Type `c:`
+    * Type `cd ultrasnd`
+    * Type `dir`, and confirm this directory contains the `ultramid.exe` TSR and `midi` the sound bank directory. 
 
     **Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and update the `ultradir` path accordingly.
 5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
 
-Check the [config files section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) of that wiki for some further detailed examples.
+Check the [config files section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) of that wiki for few examples.
 
 
 
