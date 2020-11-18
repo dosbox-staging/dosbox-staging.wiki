@@ -108,7 +108,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ |
 | Rampart | ✔️ | ❌ | ❌ | ❌ |
-| Rayman | ❌ | ❌ | ✔️ | ✔️ | [GUS Native] |
+| Rayman | ❌ | ❌ | ❌ | ✔️ |
 | Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
 | Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Realms of Arkania: Star Trail |
 | Realms of Arkania III | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
