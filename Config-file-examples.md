@@ -35,7 +35,7 @@ It can be generated automatically if you launch DOSBox Staging without any param
 <details>
   <summary>Click to expand! (Raspberry Pi)</summary>
 
-```
+``` ini
 [sdl]
 fullscreen       = true
 display          = 0
@@ -155,7 +155,7 @@ ipx = false
 <details>
   <summary>Click to expand!</summary>
 
-```
+``` ini
 [midi]
 mpu401     = intelligent
 mididevice = fluidsynth
@@ -171,60 +171,28 @@ EXIT
 ```
 </details>
 
-## MDK
-* create a dedicated `mdk.conf` and copy/paste the below
-* game has been installed on `/home/pi/roms/pc/games/MDK`
-* game makes proper use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
-* ...thus Sound Blaster has been disabled
-
-<details>
-  <summary>Click to expand! (Raspberry 4)</summary>
-
-```
-[dosbox]
-machine = svga_s3
-
-[cpu]
-cycles  = 150000
-
-[sblaster]
-sbtype  = none
-oplmode = none
-
-[gus]
-gus      = true
-ultradir = u:\ultrasnd
-
-[autoexec]
-imgmount d /home/pi/RetroPie/roms/pc/isos/mdk/MDK.iso -t cdrom
-mount c /home/pi/RetroPie/roms/pc/games
-mount u /home/pi/RetroPie/roms/pc/utils
-C:
-CD MDK
-MDK.EXE
-EXIT
-```
-</details>
 
 ## Rise of the Triad (ROTT)
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
-* game makes proper use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS))...
-* ...thus Sound Blaster has been disabled
+* game makes proper use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#ultramid-games)...
+* yet it's not a native GUS support
 
 <details>
   <summary>Click to expand!</summary>
 
-```
+``` ini
 [sblaster]
 sbtype  = none
 oplmode = none
 
 [gus]
 gus = true
+ultradir = u:\ultrasnd
 
 [autoexec]
 mount c /home/pi/RetroPie/roms/pc/games
+mount u /home/pi/RetroPie/roms/pc/utils
 C:
 CD ROTT
 ROTT.EXE
@@ -242,7 +210,7 @@ EXIT
 <details>
   <summary>Click to expand!</summary>
 
-```
+``` ini
 [midi]
 mpu401     = intelligent
 mididevice = fluidsynth
@@ -272,7 +240,7 @@ EXIT
 <details>
   <summary>Click to expand!</summary>
 
-```
+``` ini
 [cpu]
 cycles = fixed 4000
 
@@ -298,7 +266,7 @@ EXIT
 <details>
   <summary>Click to expand!</summary>
 
-```
+``` ini
 [autoexec]
 mount c /home/pi/roms/pc/games
 C:
