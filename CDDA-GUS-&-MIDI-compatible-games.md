@@ -127,7 +127,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Shellshock | ❌ | ❌ | ❌ | ✔️ |
 | Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ |
-| Spirit of Excalibur | ✔️ | ❌ | ❌ | ✔️ |
+| Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ✔️ |
 | Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ |
 | Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -151,11 +151,31 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Time Commando | ❌ | ✔️ | ✔️ | ✔️ |
 | Tomb Raider | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ |
-| Turrican | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| UFO | ✔️ | ✔️ | ✔️ | ❌ | Alt Name: X-COM |
+| Turrican 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Ultima VII | ✔️ | ❌ | ❌ | ❌ | GUS and General MIDI available with a patch |
+| Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ |
+| Ultima VIII | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Ultima Underworld | ✔️ | ❌ | ❌ | ❌ |
+| Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ |
+| Utopia | ✔️ | ❌ | ❌ | ❌ |
 | Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ |
+| Warcraft | ❌ | ✔️ | ✔️ | ❌ |
+| Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ |
+| Wing Commander | ✔️ | ❌ | ❌ | ❌ |
+| Wing Commander 2 | ✔️ | ❌ | ❌ | ❌ |
+| Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ |
+| Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ |
+| Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ |
 | Wipeout | ❌ | ❌ | ❌ | ✔️ |
+| Witchaven | ✔️ | ✔️ | ✔️ | ❌ |
+| Witchaven 2 : Blood Vengeance | ✔️ | ✔️ | ✔️ | ❌ |
+| Worms | ❌ | ❌ | ❌ | ✔️ |
+| X-COM | ✔️ | ✔️ | ✔️ | ❌ | Alt Name: UFO |
+| X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ |
+| X-Wing | ✔️ | ✔️ | ❌ | ❌ |
 | Xixit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Z | ✔️ | ✔️ | ✔️ | ❌ |
 | Zone 66 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 
 [GUS Native]: Gravis-Ultrasound-(GUS)#gus-native-games
