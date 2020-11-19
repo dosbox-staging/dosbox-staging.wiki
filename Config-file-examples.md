@@ -2,6 +2,7 @@
 - [Default config file](#default-config-file)
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
+  - [One Must Fall 2097](#one-must-fall-2097)
   - [Rise of the Triad](#rise-of-the-triad-rott)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
@@ -170,12 +171,35 @@ EXIT
 ```
 </details>
 
+## One Must Fall 2097
+* create a dedicated `omf2097.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/OMF`
+* game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#gus-native-games) natively
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[sblaster]
+sbtype  = none
+oplmode = none
+
+[gus]
+gus = true
+
+[autoexec]
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD OMF
+OMF.EXE
+EXIT
+```
+</details>
 
 ## Rise of the Triad (ROTT)
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
-* game makes proper use of [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#ultramid-games)...
-* yet it's not a native GUS support
+* game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#ultramid-games) via UltraMID
 
 <details>
   <summary>Click to expand!</summary>
