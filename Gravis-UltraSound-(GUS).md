@@ -18,7 +18,7 @@ Up to 32 of these independent voices could be managed and mixed simultaneously i
 
 - **Quality**: the handful of games that took advantage of the GUS's hardware mixing capability were rewarded with greater dynamic range due to the GUS's sample interpolation or _"Interwave"_ as they called it.
     
-    Star Control 2 and One Must Fall 2097 are two examples where this quality difference is immediately apparent, with the games' 8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus the GUS.
+    **One Must Fall 2097** and **Star Control 2** are two great examples where this quality difference is immediately apparent, with the games' 8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus Gravis UltraSound.
 
 - **Noise floor**: The GUS classic [has a -85 dB noise floor](https://www.epanorama.net/documents/soundcardtest/gus_classic.html); significantly lower than the competing Sound Blaster and SBPro cards that produced noticeable hiss at high volumes.
 
@@ -61,6 +61,9 @@ A list of GUS-Native games is available [here](CDDA-GUS-&-MIDI-compatible-games)
 
 GUS-Native games should have all other sound devices **disabled**, DOSBox Staging's master mixer rate set to 44.1 KHz, and a fixed cycle count (typically) between 6000 and 20000: 
 
+<details>
+  <summary>Click to expand!</summary>
+
 ``` ini
 [cpu]
 cycles = 20000
@@ -84,6 +87,7 @@ pcspeaker = false
 tandy = off
 disney = false
 ```
+</details>
 
 ## UltraMID Games
 
