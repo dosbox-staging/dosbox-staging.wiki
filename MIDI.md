@@ -73,7 +73,7 @@ _Recommended soundfonts are with gaming in mind._
 
 | Name                | Size        | License                                    | Free | Recommended | Packages
 |--                   | :---:       |--                                          | :---: |    :---:    |--
-| [Arachno]           | 155MB      | "free" for non-commercial use              | ❌ |               | AUR: `soundfont-arachno`
+| [Arachno]           | 155MB      | "free" for non-commercial use              | ❌ |  ✔️          | AUR: `soundfont-arachno`
 | [Crisis GM]         | 1.57**GB** | "free" for home use, paid otherwise        | ❌ |               | -
 | [FatBoy]            | 316MB      | "free" for non-commercial use, share-alike | ❌ |              | AUR: `soundfont-fatboy`
 | FluidR3             | 148MB      | custom (MIT-like)                          | ✔️ |   ✔️         | [repology: fluid]
@@ -169,10 +169,10 @@ $ ./autogen.sh && ./configure && make clean && make
 
 **In case of any issue**: it might due to some conflict with an already installed Fluidsynth package. If possible, it would be good to delete any Fluidsynth files and directories you can find in `/usr` or `/usr/local`. Then compile Fluidsynth and DOSBox Staging as described above. It should be then safe to reinstall Fluidsynth packages from your distribution.
 
-To find Fluidsynth files installed on your system, try this and delete any files listed: 
+To find Fluidsynth files installed on your system, try this command and delete any files listed: 
 
 ```
-find /usr -name '*fluidsynth*'
+$ find /usr -name '*fluidsynth*'
 ```
 
 ### Output level
