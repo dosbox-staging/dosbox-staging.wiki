@@ -33,7 +33,7 @@
 * [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
 * [Development Tools](Development-tools)
 * [Intel Compiler Tips](Intel-Compiler-Tips)
-* [Gravis US Enhancements](Gravis-UltraSound-Enhancements)
+* [GUS Enhancements](Gravis-UltraSound-Enhancements)
 
 ### Misc
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
