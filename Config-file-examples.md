@@ -2,7 +2,6 @@
 - [Default config file](#default-config-file)
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
-  - [MDK](#mdk)
   - [Rise of the Triad](#rise-of-the-triad-rott)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
