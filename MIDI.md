@@ -112,7 +112,7 @@ When your DOSBox Staging version comes with Fluidsynth support you should be abl
 <details>
   <summary>Click to expand!</summary>
 
-```
+``` ini
 [midi]
 #     mpu401: Type of MPU-401 to emulate.
 #             Possible values: intelligent, uart, none.
