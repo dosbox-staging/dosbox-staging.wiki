@@ -17,20 +17,20 @@ _You can force the slow or fast behavior by setting a fixed amount of cycles in 
 ### Pi3B+
 With DOSBox Staging on a **Pi3B+** without overclock (stock) I was able to get up to **34000 cycles**. Meaning a solid equivalent of a 486DX2 or even Pentium 60 according to [this page](https://www.dosbox.com/wiki/Performance). Below the `cpu` setting I'm currently using for the majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
 
-```
+``` ini
 [cpu]
 cycles = max 95% limit 34000
 ```
 
 Whenever a game is running **too fast** you'll have to rely on the `fixed` parameter of `cycles`. Good example with Wing Commander (1 and 2):
-```
+``` ini
 [cpu]
 cycles = fixed 4000
 ```
 
 ### Pi4
 With DOSBox Staging on a **Pi4** without overclock (stock) I was able to get up to **35000 cycles**. Roughly the same as Pi3 above. For most demanding games I got relatively decent results by setting:
-```
+``` ini
 [cpu]
 cycles = 35000
 ```
