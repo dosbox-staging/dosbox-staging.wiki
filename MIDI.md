@@ -183,7 +183,7 @@ With DOSBox Staging it's possible to let users adjust a given soundfont's output
 
 Values can range from **1 to 500**; or 1% up to 500% of the original levels. If an invalid value is provided, it defaults to no-scaling or native levels. For example:
 
-```
+``` ini
 soundfont = /path to/soundfont.sf2       # default, no scaling up or down.
 soundfont = /path to/soundfont.sf2  1    # attentuates to 1% of original.
 soundfont = /path to/soundfont.sf2  50   # attenuates to 50% of original.
