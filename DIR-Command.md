@@ -8,7 +8,7 @@ Displays a list of files and subdirectories in a directory. It is one of the bas
 
 
 # Usage
-``` ini
+``` 
 DIR [drive:][path][filename] [/[W|B]] [/P] [/[AD]|[A-D]] [/O[-][N|E|S|D]]
 
 [drive:][path][filename]       Specifies drive, directory, and/or files to list.
