@@ -8,7 +8,7 @@ This is likely caused by the game trying to override DOSBox Staging mixer by set
 
 Wipeout (Psygnosis, 1995) is a good example. Best way to configure this game is by adding the following to the `.conf` file:
 
-```
+``` ini
 [sblaster]
 sbmixer = false
 
