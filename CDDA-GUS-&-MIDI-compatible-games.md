@@ -15,6 +15,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Alone in the Dark (CD) | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 2 | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 3 | ❌ | ❌ | ❌ | ✔️ |
+| Amok | ❌ | ❌ | ❌ | ✔️ |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ✔️ |
 | Archon Ultra | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -28,6 +29,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ |
 | Carmageddon | ❌ | ❌ | ❌ | ✔️ |
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| City of Lost Children | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ |
@@ -40,6 +42,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Doom I | ❌ | ✔️ | ✔️ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ |
 | DragonSphere | ✔️ | ❌ | ❌ | ❌ |
+| Dreams to Reality | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ |
 | Dune (CD) | ✔️ | ❌ | ❌ | ❌ |
 | Dune 2 | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
