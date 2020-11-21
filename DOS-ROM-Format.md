@@ -34,11 +34,13 @@ If deemed compressible, ROM content will be compressed using best-in-class, wide
 
 The resulting ROM size need to be competitive against current compression formats (Circa 2020 examples include ZIP, RAR, 7zip, and tar.xz/gz)  that users deem the ROM format an acceptable choice for storing DOS games.
 
-Conext: compression codecs (deflate, gzip, LZMA, ZStandard, ..) are mathematical algorithms that compressed some input data into output data. Container formats, which aren't discussed in this requirement, describe how the output data is stored and organized in a file (ZIP, RAR, tar, ...).
+Context: compression codecs (deflate, gzip, LZMA, ZStandard, ..) are mathematical algorithms that compressed some input data into output data. Container formats, which aren't discussed in this requirement, describe how the output data is stored and organized in a file (ZIP, RAR, tar, ...).
 
 ## It Shall be No Slower Than Baseline
 
-(describe or add sub-requirements)
+When a ROM is in use, reading content from it should be just as fast versus if the ROM format was not used.
+
+Note that if performance tests are conducted, fair cache states must be ensured. That is, both the ROM and external directory should be in cold-cache prior to testing.
 
 ## It Shall be Lossless and Reversible
 
