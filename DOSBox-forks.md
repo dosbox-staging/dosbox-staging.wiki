@@ -17,6 +17,7 @@ List of DOSBox forks:
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
   - (dead) [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used on Internet Archive
+    - [js-dos](https://github.com/caiiiycuk/js-dos)
   - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
     - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
