@@ -77,6 +77,7 @@ _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| KGB | ✔️ | ❌ | ❌ | ❌ | Alt name: Conspiracy |
 | LBA | ✔️ | ❌ | ✔️ | ❌ |
 | LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
 | Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] / Alt names: All New World of Lemmings / The Lemmings Chronicles |
