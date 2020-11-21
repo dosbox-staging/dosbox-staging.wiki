@@ -14,19 +14,19 @@ _**Should**_ is used to indicate optional requirements that are not make-or-brea
 
 Remember that requirements describe _**what's**_ needed or wanted, as opposed to _**how**_ they will be provided.
 
-## It Shall be Stand-Alone
+## It Shall be Self-Contained
 
-(describe or add sub-requirements)
+Zero or more files and/or subdirectories may be packaged into the format and the result will be a single file, and only a single file, capable of meeting the requirements listed here.
+
+## It Shall be Immutable
+
+
 
 ## It Shall be User Friendly
 
 (describe or add sub-requirements)
 
 ## It Shall be Compressible
-
-(describe or add sub-requirements)
-
-## It Shall be Immutable
 
 (describe or add sub-requirements)
 
