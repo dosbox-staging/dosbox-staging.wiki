@@ -16,15 +16,17 @@ Remember that requirements describe _**what's**_ needed or wanted, as opposed to
 
 ## It Shall be Self-Contained
 
-Zero or more files and/or subdirectories may be packaged into the format and the result will be a single file, and only a single file, capable of meeting the requirements listed here.
+Zero or more files and/or subdirectories may be packaged into the ROM and the result will be a single file, and only a single file, capable of meeting the requirements listed here.
 
 ## It Shall be Immutable
 
-
+All content in the ROM will not modifiable when mounted.
 
 ## It Shall be User Friendly
 
-(describe or add sub-requirements)
+Adoption of the ROM format will hinge on minimizing the extra effort it takes to create a ROM and iteratively work on a game packaged in an ROM. Therefore, it needs to be as simple as possible to both pack and unpack a ROM.
+
+If an emphasis is to be made on packing or unpacking, then it should go toward packing - because the integrator is likely to maintain a master tree of game directories from which ROMs are generated.
 
 ## It Shall be Compressible
 
