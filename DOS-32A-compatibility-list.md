@@ -22,6 +22,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Caesar II | CD/GoG | ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | carma.exe | ✔️ | 
+| City of Lost Children | CD | dos4gw.exe / cite.exe | ❌  | crash with DOS/32A - Alt name: Cité des enfants perdus |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
@@ -38,6 +39,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Disney's The Lion King | GoG | lionking.exe | ✔️ |
 | Doom I | CD/GoG | doom.exe | ✔️ |
 | Doom 2 | CD | doom2.exe | ✔️ |
+| Dreams to Reality | CD | dos4gw.exe / dreams.exe | ✔️ |
 | Duke Nukem 3D | CD | duke3d.exe | ✔️ |
 | Dungeon Keeper | CD/GoG | keeper.exe | ✔️ |
 | Earthworm Jim| GoG | ewj.exe | ✔️ |
