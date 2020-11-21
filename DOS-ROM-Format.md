@@ -2,7 +2,7 @@
 
 # Requirements
 
-This section lists what's needed from the DOS ROM Format to provide value to the stakeholders. 
+This section lists what's needed from the DOS ROM Format to provide value to the community. 
 
 _**Shall**_ is used to indicate hard make-or-break requirements. These must be met and their implementations verified.
 
@@ -44,11 +44,15 @@ Note that if performance tests are conducted, fair cache states must be ensured.
 
 ## It Shall be Lossless and Reversible
 
-(describe or add sub-requirements)
+The files, directory structure, and their date/time stamps placed into the ROM format will be restorable exactly as such, in bit-identical form. 
 
 ## It Shall Detect Corruption 
 
-(describe or add sub-requirements)
+Data checksum record(s) will be generated at the time of ROM creation, and will allow the integrity of the content to be verified.
+
+Integrity records should (typically) make up no more than 1% of the total ROM size.
+
+Well maintained, open-standard, and 3rd party tested technology should be used as the basis of the integrity records. In addition, the solution should provide best-in-class false positive rates (to minimize collision-odds) and throughput (to maximize performance).
 
 ## It Shall be Future-Proof
 
