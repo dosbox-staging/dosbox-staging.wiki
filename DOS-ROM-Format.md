@@ -56,19 +56,29 @@ Well maintained, open-standard, and 3rd party tested technology should be used a
 
 ## It Shall be Future-Proof
 
-(describe or add sub-requirements)
+The format will allow extraction by one or more ubiquitous off-the-shelf tools, in the event the main project becomes defunct or unmaintained.  This will permit archival restoration and avoid the ROMs being "locked up" due to employing a bespoke format.
 
 ## It Shall be Versioned
 
-(describe or add sub-requirements)
+The format itself will be versioned. The version format must be sortable as strings without requiring numeric inference.
+For example:
+  2020.01.01
+  2020.01.20
+  2020.11.02
+
+The ROM should provide a way (or be capable of) being asked for its version.
 
 ## It Should Define a Default Executable Entry Point
 
-(describe or add sub-requirements)
+The format shall define a default executable filename (likely a .bat file), that if it exists, will be launched automatically on startup (see requirement below).
+
+The ROM should provide a way (or be capable of) being asked if a default entry point exists. 
 
 ## It Should Define an Alternate (non-Default) Executable Entry Point
 
-(describe or add sub-requirements)
+The format shall define an alternate executable filename (likely a .bat file), that if it exists, will be launched instead of the default startup, when requested.
+
+The ROM should provide a way (or be capable of) being asked if an alternate entry point exists. 
 
 ## It Should Accept a Content Version and Date 
 
