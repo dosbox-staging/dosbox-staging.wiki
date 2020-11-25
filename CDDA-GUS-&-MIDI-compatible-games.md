@@ -1,6 +1,6 @@
-Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) to learn more about MIDI. The list below has been created by carefully checking the sound options available in the `INSTALL/SETUP.EXE` programs for each game. A quick analysis of the structure of the ISO/BIN file has been done also to check for CD-DA tracks.
+Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) to learn more about MIDI. The list below has been created by carefully checking the sound options available in the `INSTALL/SETUP.EXE` programs for each game. A quick analysis of the structure of the ISO/BIN file(s) has been done also to check for CD-DA tracks.
 
-_There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)._
+This is not an exhaustive list. _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)._
 
 | Game    | MT-32 | General MIDI | GUS (MIDI) | CDDA | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
