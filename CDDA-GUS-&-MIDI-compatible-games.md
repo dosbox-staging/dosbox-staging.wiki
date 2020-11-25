@@ -31,7 +31,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | City of Lost Children | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ |
-| Conan the Cimerian (CD) | ✔️ | ❌ | ❌ | ✔️ |
+| Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ✔️ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ |
