@@ -38,7 +38,7 @@ Context: compression codecs (deflate, gzip, LZMA, ZStandard, ..) are mathematica
 
 ## It Shall be No Slower Than Baseline
 
-When a ROM is in use, reading content from it should be just as fast versus if the ROM format was not used.
+When a ROM is in use, reading content from it will be just as fast versus if the ROM format was not used.
 
 Note that if performance tests are conducted, fair cache states must be ensured. That is, both the ROM and external directory should be in cold-cache prior to testing.
 
@@ -60,13 +60,17 @@ The format will allow extraction by one or more ubiquitous off-the-shelf tools, 
 
 ## It Shall be Versioned
 
-The format itself will be versioned. The version format must be sortable as strings without requiring numeric inference.
-For example:
-  2020.01.01
-  2020.01.20
-  2020.11.02
+The version will identify the ROM format being used. 
 
-The ROM should provide a way (or be capable of) being asked for its version.
+The ROM will provide a way (or be capable of) being asked for its version.
+
+All future ROM formats will provide the version content in the same place and form, such that older software implementations will be able to query newer versions of the ROM format (and not read garbage or an absent file).
+
+All versions used in the ROM format must be sortable as strings without requiring numeric inference.
+For example (this is merely an illustrative example; the design will specify the actual format):
+  2020.01.01
+  2020.07.20
+  2020.11.02
 
 ## It Should Define a Default Executable Entry Point
 
@@ -80,9 +84,11 @@ The format shall define an alternate executable filename (likely a .bat file), t
 
 The ROM should provide a way (or be capable of) being asked if an alternate entry point exists. 
 
-## It Should Accept a Content Version and Date 
+## It Should Accept an Integration Version and Date 
 
-(describe or add sub-requirements)
+The integrator should be able to apply a version (in the format described above) and current or specified date-stamp.
+
+The purpose of this is to version the _integration_ task, to allow the same content to to undergo additions and fixes over-time, and for those ROMs to be easily differentiated and compared (and deprecated versions easily pruned).
 
 ## It Should Define a Drive-Mount Layout
 
