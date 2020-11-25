@@ -47,7 +47,7 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 ---
 # Configuration
 
-The following two sections describe how to configure dosbox for GUS-Native games, and second for those games that use the UltraMID `midi` files and/or `UltraMID.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program.
+The following two sections describe how to configure DOSBox Staging for GUS-Native games and for those games that use the UltraMID `midi` files and/or `UltraMID.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program.
 
 Setting up MEGAEM and SBOS configuration is not covered; please use DOSBox Staging's Sound Blaster and MIDI output for these games.
 
