@@ -1,15 +1,10 @@
 ### Overview
 ### [Build/Install](https://github.com/dosbox-staging/dosbox-staging/blob/master/BUILD.md)
 * [About](https://dosbox-staging.github.io/about/)
-* [Changelog / Features](https://dosbox-staging.github.io/)
+* [Changelog](https://dosbox-staging.github.io/)
+* Features
 * [Config File FAQ](Config-file-FAQ)
 * [Config File Examples](Config-file-examples)
-
-### Commands
-* [AUTOTYPE](AUTOTYPE-Howto)
-* [DIR](DIR-Command)
-* [IMGMOUNT](Imgmount)
-* [GNU/Linux-style](GNU-Commands)
 
 ### How-to's
 * [CPU Cycles](CPU-Cycles-Howto)
@@ -17,6 +12,7 @@
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
+* Retropie Integration
 
 ### Lists
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
@@ -28,6 +24,12 @@
 ### Issues
 * [Games](Games-issues)
 * [Sound](Sound-issues)
+
+### Commands
+* [AUTOTYPE](AUTOTYPE-Howto)
+* [DIR](DIR-Command)
+* [IMGMOUNT](Imgmount)
+* [GNU/Linux-style](GNU-Commands)
 
 ### Dev
 * [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
