@@ -25,27 +25,33 @@ up so it can be moved to a shall.
 Remember that requirements describe _**what's**_ needed or wanted, as opposed to
 _**how**_ they will be provided.
 
-## It Shall be Self-Contained
+## The ROM Shall be Self-Contained
 
 Zero or more files and/or subdirectories may be packaged into the ROM and the
 result will be a single file, and only a single file, capable of meeting the
 requirements listed here.
 
-## It Shall be Immutable
+## The Content Shall be Immutable
 
 All content in the ROM will not modifiable when mounted.
 
-## It Shall be User Friendly
+## Writes 
+Although the scope of this ROM format is limited to the binary file and
+its format, the need for a DOS program to change files still exists. It's
+assumed that a parallel  requirement implies that writes or changes to the active
+
+## Packaging a ROM Shall be Easy
 
 Adoption of the ROM format will hinge on minimizing the extra effort it takes to
 create a ROM and iteratively work on a game packaged in an ROM. Therefore, it
 needs to be as simple as possible to both pack and unpack a ROM.
 
-If an emphasis is to be made on packing or unpacking, then it should go toward
-packing - because the integrator is likely to maintain a master tree of game
-directories from which ROMs are generated.
+Emphasis (and effort) should go toward packing as opposed to inline-updates or
+unpacking, because integrators are likely to maintain a master tree from which
+new ROMs are periodically generated. Prior ROMs will simply be deprecated or
+discarded.
 
-## It Shall be Compressible
+## Content Shall be Compressed
 
 If deemed compressible, ROM content will be compressed using best-in-class,
 widely used, and well supported compression codec(s).
@@ -55,11 +61,11 @@ formats (Circa 2020 examples include ZIP, RAR, 7zip, and tar.xz/gz)  that users
 deem the ROM format an acceptable choice for storing DOS games.
 
 Context: compression codecs (deflate, gzip, LZMA, ZStandard, ..) are
-mathematical algorithms that compressed some input data into output data.
+mathematical algorithms that compress some input data into output data.
 Container formats, which aren't discussed in this requirement, describe how the
 output data is stored and organized in a file (ZIP, RAR, tar, ...).
 
-## It Shall be No Slower Than Baseline
+## Performance Shall be No Slower Than Baseline
 
 When a ROM is in use, reading content from it will be just as fast versus if the
 ROM format was not used.
@@ -68,12 +74,12 @@ Note that if performance tests are conducted, fair cache states must be ensured.
 That is, both the ROM and external directory should be in cold-cache prior to
 testing.
 
-## It Shall be Lossless and Reversible
+## Structure and Content Shall be Reversible
 
 The files, directory structure, and their date/time stamps placed into the ROM
 format will be restorable exactly as such, in bit-identical form. 
 
-## It Shall Detect Corruption 
+## Corruption Shall be Detectable 
 
 Data checksum record(s) will be generated at the time of ROM creation, and will
 allow the integrity of the content to be verified.
@@ -86,16 +92,27 @@ as the basis of the integrity records. In addition, the solution should provide
 best-in-class false positive rates (to minimize collision-odds) and throughput
 (to maximize performance).
 
-## It Shall be Future-Proof
+## Extraction Shall be Possible Using Multiple Tools (Future-Proof)
 
-The format will allow extraction by one or more ubiquitous off-the-shelf tools,
-in the event the main project becomes defunct or unmaintained.  This will permit
-archival restoration and avoid the ROMs being "locked up" due to employing a
-bespoke format.
+The format will be extractable by more than one open-source, separately
+maintained off-the-shelf tools. 
 
-## It Shall be Versioned
+This will permit archival restoration and avoid the ROMs being "locked up" due
+to employing a one-off format in the event the main project becomes defunct or
+unmaintained. 
 
-The version will identify the ROM format being used. 
+This doesn't limit the format to the most ubiquitous formats, such as 1970s
+TAR or Phil Katz's 1989 ZIP format. Current, recent, and niche formats are all
+on the table provided they meet this requirement.
+
+## The Format Shall be Extensible and Versioned
+
+Over time, new or unforeseen needs might arise that necessitate changing or
+adding to the ROM format itself.  The design shall allow this without damaging
+backward compatibility; ie: be extensible.
+
+The ROM format itself will be versioned, and that version shall existing inside
+the generated ROMs.
 
 The ROM will provide a way (or be capable of) being asked for its version.
 
@@ -103,27 +120,29 @@ All future ROM formats will provide the version content in the same place and
 form, such that older software implementations will be able to query newer
 versions of the ROM format (and not read garbage or an absent file).
 
-All versions used in the ROM format must be sortable as strings without
-requiring numeric inference. For example (this is merely an illustrative
-example; the design will specify the actual format):
+The format of the version must be sortable as strings without requiring
+numeric inference. For example:
 
 - 2020.01.01
 - 2020.07.20
 - 2020.11.02
 
-## It Should Define a Default Executable Entry Point
+This is merely an illustrative example; the design will specify the actual
+format.
+
+## An Optional Primary Executable Entry Point Shall be Definable
 
 The format shall define a default executable filename (likely a .bat file), that
 if it exists, will be launched automatically on startup (see requirement below).
 
-The ROM should provide a way (or be capable of) being asked if a default entry
+The ROM shall provide a way (or be capable of) being asked if a default entry
 point exists. 
 
-## It Should Define an Alternate (non-Default) Executable Entry Point
+## An Optional Alternate Executable Entry Point Shall be Definable
 
-The format shall define an alternate executable filename (likely a .bat file),
-that if it exists, will be launched instead of the default startup, when
-requested.
+The format shall define an alternate executable filename (likely an
+installation or configuration .bat file), that if it exists, will be launched
+instead of the primary executable point, when requested.
 
 The ROM should provide a way (or be capable of) being asked if an alternate
 entry point exists. 
