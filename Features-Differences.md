@@ -78,3 +78,5 @@ DOSBox Staging does not support audio playback using physical CDs. Using CD Digi
 [4]:https://scan.coverity.com/projects/dosbox-staging
 [5]:tests/README.md
 [Development builds]:https://dosbox-staging.github.io/downloads/devel/
+
+---
