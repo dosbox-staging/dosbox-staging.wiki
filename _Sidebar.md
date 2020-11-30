@@ -2,7 +2,7 @@
 ### [Build/Install](https://github.com/dosbox-staging/dosbox-staging/blob/master/BUILD.md)
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
-* Features
+* [Features](features-differences)
 * [Config File FAQ](Config-file-FAQ)
 * [Config File Examples](Config-file-examples)
 
@@ -12,7 +12,7 @@
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
-* Retropie Integration
+* [Retropie Integration](retropie-integration)
 
 ### Lists
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
