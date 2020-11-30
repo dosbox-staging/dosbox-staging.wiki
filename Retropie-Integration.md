@@ -104,6 +104,36 @@ $ sudo ./RetroPie-Setup/retropie_setup.sh
 /opt/retropie/emulators/dosbox-staging/bin/dosbox <- DOSBox Staging binary
 ```
 
+You now have to tell Retropie to pick DOSBox Staging as default. To do that first open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way:
+
+``` ini
+dosbox = "bash /home/pi/RetroPie/roms/pc/+Start\ DOSBox.sh %ROM%"
+dosbox-staging = "bash /home/pi/RetroPie/roms/pc/+Start\ DOSBox-staging.sh %ROM%"
+default = "dosbox-staging"
+```
+
+Second create and edit `/home/pi/RetroPie/roms/pc/+Start\ DOSBox-staging.sh`:
+
+``` bash
+#!/bin/bash
+
+params=("$@")
+if [[ -z "${params[0]}" ]]; then
+    params=(-c "@MOUNT C /home/pi/RetroPie/roms/pc -freesize 1024" -c "@C:")
+elif [[ "${params[0]}" == *.sh ]]; then
+    midi_synth start
+    bash "${params[@]}"
+    midi_synth stop
+    exit
+elif [[ "${params[0]}" == *.conf ]]; then
+    params=(-userconf -conf "${params[@]}")
+else
+    params+=(-exit)
+fi
+
+"/opt/retropie/emulators/dosbox-staging/bin/dosbox" "${params[@]}"
+```
+
 ---
 # References
 * https://retropie.org.uk/forum/topic/25041/dosbox-official-thread
