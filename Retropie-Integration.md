@@ -111,7 +111,7 @@ dosbox-staging = "bash /home/pi/RetroPie/roms/pc/+Start\ DOSBox-staging.sh %ROM%
 default = "dosbox-staging"
 ```
 
-Second create and edit `/home/pi/RetroPie/roms/pc/+Start\ DOSBox-staging.sh`:
+Second create and edit `/home/pi/RetroPie/roms/pc/+Start DOSBox-staging.sh`:
 
 <details>
   <summary>Show me the script!</summary>
