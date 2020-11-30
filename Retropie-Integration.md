@@ -89,7 +89,6 @@ function configure_dosbox-staging() {
 </details>
 
 
-
 Then launch **Retropie-Setup** as usual with the following command:
 
 ```
@@ -114,6 +113,9 @@ default = "dosbox-staging"
 
 Second create and edit `/home/pi/RetroPie/roms/pc/+Start\ DOSBox-staging.sh`:
 
+<details>
+  <summary>Show me the script!</summary>
+
 ``` bash
 #!/bin/bash
 
@@ -133,6 +135,7 @@ fi
 
 "/opt/retropie/emulators/dosbox-staging/bin/dosbox" "${params[@]}"
 ```
+</details>
 
 ---
 # References
