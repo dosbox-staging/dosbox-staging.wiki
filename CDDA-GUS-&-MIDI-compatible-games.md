@@ -13,7 +13,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ |
 | Alone in the Dark (CD) | ❌ | ❌ | ❌ | ✔️ |
-| Alone in the Dark 2 | ❌ | ❌ | ❌ | ✔️ |
+| Alone in the Dark 2 (CD) | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 3 | ❌ | ❌ | ❌ | ✔️ |
 | Amok | ❌ | ❌ | ❌ | ✔️ |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
@@ -125,6 +125,8 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Screamer | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ✔️ |
 | Screamer Rally | ❌ | ❌ | ❌ | ✔️ |
+| Secret of Monkey Island | ✔️ | ❌ | ❌ | ❌ |
+| Secret of Monkey Island 2 | ✔️ | ❌ | ❌ | ❌ |
 | Settlers | ✔️ | ❌ | ❌ | ❌ |
 | Settlers 2 | ✔️ | ✔️ | ✔️ | ✔️ |
 | Shadow Warrior | ❌ | ❌ | ❌ | ✔️ |
