@@ -5,8 +5,8 @@
 ---
 ## Differences compared to upstream DOSBox "SVN"
 
-|                          | DOSBox Staging                               | DOSBox SVN
-|     :---:                |     :---:                                    |     :---:      
+|                          | DOSBox Staging                               | DOSBox SVN     |
+|     :---:                |     :---:                                    |     :---:      |
 | **Pixel-perfect mode**   | Yes (`output=openglpp` or `output=texturepp`)| N/A
 | **Resizable window**     | Experimental (`windowresolution=resizable`)  | N/A
 | **Relative window size** | N/A                                          | `windowresolution=X%`
@@ -38,8 +38,8 @@
 DOSBox Staging does not support audio playback using physical CDs. Using CD Digital Audio emulation (loading CD music via [cue sheets](https://en.wikipedia.org/wiki/Cue_sheet_(computing)) or mounting [ISO images](https://en.wikipedia.org/wiki/ISO_image)) is preferred instead.
 
 
-|                | DOSBox Staging<sup>†</sup> | DOSBox SVN<sup>‡</sup>
-|-               |-                           |-
+|                | DOSBox Staging<sup>†</sup> | DOSBox SVN<sup>‡</sup>  |
+|     :---:      |     :---:                  |     :---:               |
 | **Opus**       | Yes (libopus)              | No
 | **OGG/Vorbis** | Yes (built-in)             | Yes - SDL\_sound 1.2 (libvorbis)<sup>[6],＊</sup>
 | **MP3**        | Yes (built-in)             | Yes - SDL\_sound 1.2 (libmpg123)<sup>[6],＊,§</sup>
@@ -58,8 +58,8 @@ DOSBox Staging does not support audio playback using physical CDs. Using CD Digi
 ---
 ## For developers
 
-|                                | DOSBox Staging              | DOSBox
-|-                               |-                            |-
+|                                | DOSBox Staging              | DOSBox                  | 
+|     :---:                      |     :---:                   |     :---:               |
 | **Version control**            | Git                         | [SVN]
 | **Language**                   | C++14                       | C++03<sup>[1]</sup>
 | **SDL**                        | 2.0.2                       | 1.2<sup>＊</sup>
