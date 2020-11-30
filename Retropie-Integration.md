@@ -5,29 +5,20 @@
 ---
 # Introduction
 
-**Note**: script is far from being perfect! Feel free to adapt it to your needs. I'll provide no support for it. It will compile a specific branch of this repository kindly provided (and maintained) by @kcgen which is kc/fps-pacing-1 (master+some tweaks for pi4).
+[Retropie](https://retropie.org.uk/) allows you to turn your Raspberry Pi, ODroid C1/C2, or PC into a retro-gaming machine. It builds upon Raspbian, EmulationStation, RetroArch and many other projects to enable you to play your favourite Arcade, home-console, and classic PC games with the minimum set-up. For power users it also provides a large variety of configuration tools to customise the system as you want.
+
+RetroPie sits on top of a full OS, you can install it on an existing Raspbian, or start with the RetroPie image and add additional software later.
 
 ---
 # Usage
 
-Just copy/paste the above in a script named after dosbox-staging.sh that you must store at this location:
+**Note**: this script is far from being perfect! Feel free to adapt it to your needs. I'll provide no support for it.
+
+
+Just copy/paste the below in a file named after `dosbox-staging.sh` that you must store at this location:
 
 ```
 <home>/RetroPie-Setup/scriptmodules/emulators/
-```
-
-Then launch Retropie Setup as usual with the following command from your <home> directory:
-
-```
-$ sudo ./RetroPie-Setup/retropie_setup.sh
-```
-
-Update Retropie script from within the GUI and once done, navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn) and you'll have latest Fluidsynth enabled as well. The following directories and binary will be created:
-
-```
-/opt/retropie/emulators/dosbox-staging/share/
-/opt/retropie/emulators/dosbox-staging/bin/
-/opt/retropie/emulators/dosbox-staging/bin/dosbox <- DOSBox Staging binary
 ```
 
 <details>
@@ -97,6 +88,22 @@ function configure_dosbox-staging() {
 }
 ```
 </details>
+
+
+
+Then launch **Retropie-Setup** as usual with the following command from your `<home>` directory:
+
+```
+$ sudo ./RetroPie-Setup/retropie_setup.sh
+```
+
+**Update** Retropie script from within the GUI and once done, navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn) and you'll have latest Fluidsynth enabled as well. The following directories and binary will be created:
+
+```
+/opt/retropie/emulators/dosbox-staging/share/
+/opt/retropie/emulators/dosbox-staging/bin/
+/opt/retropie/emulators/dosbox-staging/bin/dosbox <- DOSBox Staging binary
+```
 
 ---
 # References
