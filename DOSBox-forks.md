@@ -1,4 +1,5 @@
 - **active** - project had significant activity in the last 2 years
+- dormant - no apparent activity for at least 1 year
 - dead - no activity for at least 2 years
 
 List of DOSBox forks:
@@ -22,16 +23,16 @@ List of DOSBox forks:
     - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
-  - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) (not really a fork)
   - [DOSBox with Long File Name support](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer shifted development to DOSBox-X
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; source code for newer versions available after making a small donation
-    - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDos ([source](https://www.vdos.info/reviews_links.html))
-    - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
+    - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDos ([source](https://www.vdos.info/reviews_links.html))
+    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
-  - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
+  - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
+  - (dead) [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
   - (dead) [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) - SDL2 + some additional Android work
   - (dead) [gulikoza's build](http://www.si-gamer.net/gulikoza/) - source of Voodoo patch
   - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
