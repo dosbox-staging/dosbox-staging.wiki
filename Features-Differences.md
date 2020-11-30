@@ -1,9 +1,9 @@
-- [Summary of differences compared to upstream DOSBox "SVN"](#where-is-the-config-file)
+- [Differences compared to upstream DOSBox "SVN"](#where-is-the-config-file)
 - [Codecs supported for CD-DA emulation](#can-i-override-just-some-settings-for-a-game)
 - [For developers](#how-is-autoexec-handled-when-using-multiple-config-files)
 
 ---
-## Summary of differences compared to upstream DOSBox "SVN"
+## Differences compared to upstream DOSBox "SVN"
 
 |                          | DOSBox Staging                               | DOSBox SVN
 |-                         |-                                             |-
