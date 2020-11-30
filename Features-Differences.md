@@ -12,7 +12,7 @@
 | **Relative window size** | N/A                                               | `windowresolution = X%`     |
 | **[OPL] emulators**      | compat, fast, mame, nuked<sup>[8]</sup>           | compat, fast, mame     |
 | **[CGA]/mono support**   | Yes (`machine = cga_mono`)<sup>[9]</sup>          | Only CGA with colour     |
-| **[Wayland] support**    | Experimental (use `SDL_VIDEODRIVER=wayland`)      | N/A     |
+| **[Wayland] support**    | Experimental (use `SDL_VIDEODRIVER = wayland`)    | N/A     |
 | **Modem phonebook file** | Yes (`phonebookfile = <name>`)                    | N/A     |
 | **Autotype command**     | Yes<sup>[10]</sup>                                | N/A     |
 | **Startup verbosity**    | Yes<sup>[11]</sup>                                | N/A     |
