@@ -14,7 +14,7 @@ List of DOSBox forks:
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
   - (dead) [Boxer](http://boxerapp.com/)
     - **(very active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
-  - **(active)** [iDOS](https://litchie.com/dospad) - iOS port
+  - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
@@ -33,6 +33,7 @@ List of DOSBox forks:
   - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
   - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
     - (dead) [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
+  - (dead) [UBER BUILD](http://www.vogons.org/viewtopic.php?p=193022#193022)
   - (dead) [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
   - (dead) [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) - SDL2 + some additional Android work
   - (dead) [gulikoza's build](http://www.si-gamer.net/gulikoza/) - source of Voodoo patch
@@ -65,12 +66,10 @@ List copied from Wikipedia before linkology got taken down:
 ```
 ===Linux===
 * [https://code.launchpad.net/~i30817/+archive/dosbox-patched dosbox-patched]
-* [http://www.vogons.org/viewtopic.php?p=186679#186679 Zirias]
 
 ===macOS, Mac OS X===
 * [https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1 Dominus]
 
 ===Windows===
 * [http://builds.tharos-online.de/index.php?dir=&sort=date&order=desc Tharos]
-* [http://www.vogons.org/viewtopic.php?p=193022#193022 UBER BUILD]
 ```
