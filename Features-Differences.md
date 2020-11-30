@@ -1,6 +1,6 @@
-- [Differences compared to upstream DOSBox "SVN"](#where-is-the-config-file)
-- [Codecs supported for CD-DA emulation](#can-i-override-just-some-settings-for-a-game)
-- [For developers](#how-is-autoexec-handled-when-using-multiple-config-files)
+- [Differences compared to upstream DOSBox "SVN"](#differences-compared-to-upstream-dosbox-svn)
+- [Codecs supported for CD-DA emulation](#codecs-supported-for-cd-da-emulation)
+- [For developers](#for-developers)
 
 ---
 ## Differences compared to upstream DOSBox "SVN"
