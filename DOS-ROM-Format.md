@@ -35,10 +35,14 @@ requirements listed here.
 
 All content in the ROM will not modifiable when mounted.
 
-## Writes 
 Although the scope of this ROM format is limited to the binary file and
-its format, the need for a DOS program to change files still exists. It's
-assumed that a parallel  requirement implies that writes or changes to the active
+its format, DOS programs will still need the ability to update existing
+files as well as add or delete files from the archive. 
+
+In these cases, changes will not touch the ROM itself. Changes will need
+to be managed externally in a separate writable area. DOSBox already
+includes this using an 'overlay' mount-point, however, separate
+requirements should be written detailing that behavior.
 
 ## Packaging a ROM Shall be Easy
 
