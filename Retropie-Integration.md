@@ -22,7 +22,7 @@ Just copy/paste the below in a file named after `dosbox-staging.sh` that you mus
 ```
 
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Show me the script!</summary>
 
 ``` bash
 #!/usr/bin/env bash
