@@ -4,21 +4,21 @@
 
 ---
 ## Differences compared to upstream DOSBox "SVN"
-
-|                          | DOSBox Staging                               | DOSBox SVN     |
-|     :---:                |     :---:                                    |     :---:      |
-| **Pixel-perfect mode**   | Yes (`output=openglpp` or `output=texturepp`)| N/A      |
-| **Resizable window**     | Experimental (`windowresolution=resizable`)  | N/A     |
-| **Relative window size** | N/A                                          | `windowresolution = X%`     |
-| **[OPL] emulators**      | compat, fast, mame, nuked<sup>[8]</sup>      | compat, fast, mame     |
-| **[CGA]/mono support**   | Yes (`machine=cga_mono`)<sup>[9]</sup>       | Only CGA with colour     |
-| **[Wayland] support**    | Experimental (use `SDL_VIDEODRIVER=wayland`) | N/A     |
-| **Modem phonebook file** | Yes (`phonebookfile=<name>`)                 | N/A     |
-| **Autotype command**     | Yes<sup>[10]</sup>                           | N/A     |
-| **Startup verbosity**    | Yes<sup>[11]</sup>                           | N/A     |
-| **[GUS] enhancements**   | Yes<sup>[12]</sup>                           | N/A     |
-| **Raw mouse input**      | Yes (`raw_mouse_input=true`)                 | N/A     |
-| **[FluidSynth] MIDI**    | Yes<sup>[13]</sup> (FluidSynth 2.x)          | Only external synths     |
+ 
+|                          | DOSBox Staging                                    | DOSBox SVN     |
+|     :---:                |     :---:                                         |     :---:      |
+| **Pixel-perfect mode**   | Yes (`output = openglpp` or `output = texturepp`) | N/A      |
+| **Resizable window**     | Experimental (`windowresolution = resizable`)     | N/A     |
+| **Relative window size** | N/A                                               | `windowresolution = X%`     |
+| **[OPL] emulators**      | compat, fast, mame, nuked<sup>[8]</sup>           | compat, fast, mame     |
+| **[CGA]/mono support**   | Yes (`machine = cga_mono`)<sup>[9]</sup>          | Only CGA with colour     |
+| **[Wayland] support**    | Experimental (use `SDL_VIDEODRIVER=wayland`)      | N/A     |
+| **Modem phonebook file** | Yes (`phonebookfile = <name>`)                    | N/A     |
+| **Autotype command**     | Yes<sup>[10]</sup>                                | N/A     |
+| **Startup verbosity**    | Yes<sup>[11]</sup>                                | N/A     |
+| **[GUS] enhancements**   | Yes<sup>[12]</sup>                                | N/A     |
+| **Raw mouse input**      | Yes (`raw_mouse_input = true`)                    | N/A     |
+| **[FluidSynth] MIDI**    | Yes<sup>[13]</sup> (FluidSynth 2.x)               | Only external synths     |
 
 [OPL]:https://en.wikipedia.org/wiki/Yamaha_YMF262
 [CGA]:https://en.wikipedia.org/wiki/Color_Graphics_Adapter
