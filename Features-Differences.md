@@ -1,7 +1,9 @@
+- [Summary of differences compared to upstream DOSBox "SVN"](#where-is-the-config-file)
+- [Codecs supported for CD-DA emulation](#can-i-override-just-some-settings-for-a-game)
+- [For developers](#how-is-autoexec-handled-when-using-multiple-config-files)
 
+---
 ## Summary of differences compared to upstream DOSBox "SVN"
-
-### Feature differences
 
 |                          | DOSBox Staging                               | DOSBox SVN
 |-                         |-                                             |-
@@ -30,10 +32,11 @@
 [12]: https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-UltraSound-Enhancements
 [13]: https://github.com/dosbox-staging/dosbox-staging/issues/262#issuecomment-734719260
 
+---
+## Codecs supported for CD-DA emulation
 
 DOSBox Staging does not support audio playback using physical CDs. Using CD Digital Audio emulation (loading CD music via [cue sheets](https://en.wikipedia.org/wiki/Cue_sheet_(computing)) or mounting [ISO images](https://en.wikipedia.org/wiki/ISO_image)) is preferred instead.
 
-### Codecs supported for CD-DA emulation:
 
 |                | DOSBox Staging<sup>†</sup> | DOSBox SVN<sup>‡</sup>
 |-               |-                           |-
@@ -52,8 +55,8 @@ DOSBox Staging does not support audio playback using physical CDs. Using CD Digi
 [6]:https://www.dosbox.com/wiki/MOUNT#Mounting_a_CUE.2FBIN-Pair_as_volume
 [7]:https://sourceforge.net/p/dosbox/code-0/HEAD/tree/dosbox/trunk/src/dos/cdrom_image.cpp#l536
 
-
-### For developers
+---
+## For developers
 
 |                                | DOSBox Staging              | DOSBox
 |-                               |-                            |-
