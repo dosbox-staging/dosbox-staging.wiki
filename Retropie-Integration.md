@@ -27,13 +27,8 @@ Just copy/paste the below in a file named after `dosbox-staging.sh` that you mus
 ``` bash
 #!/usr/bin/env bash
 
-# This file is part of The RetroPie Project
 #
-# The RetroPie Project is the legal property of its developers, whose names are
-# too numerous to list here. Please refer to the COPYRIGHT.md file distributed with this source.
 #
-# See the LICENSE.md file at the top-level directory of this distribution and
-# at https://raw.githubusercontent.com/RetroPie/RetroPie-Setup/master/LICENSE.md
 #
 
 rp_module_id="dosbox-staging"
@@ -49,8 +44,11 @@ function depends_dosbox-staging() {
 }
 
 function sources_dosbox-staging() {
-    #gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git"
-    gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git" "kc/fps-pacing-1"
+    # Master branch
+    gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git"
+    
+    # Specific branch for testing pi4
+    #gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git" "kc/fps-pacing-1"
 }
 
 function build_dosbox-staging() {
@@ -64,6 +62,7 @@ function build_dosbox-staging() {
     # Fluidsynth
     cd $md_build/contrib/static-fluidsynth
     make
+    # Not a fan!    
     export FLUIDSYNTH_CFLAGS="-I/home/pi/RetroPie-Setup/tmp/build/dosbox-staging/contrib/static-fluidsynth/include -pthread -I/usr/include/glib-2.0 -I/usr/lib/arm-linux-gnueabihf/glib-2.0/include"
     export FLUIDSYNTH_LIBS="/home/pi/RetroPie-Setup/tmp/build/dosbox-staging/contrib/static-fluidsynth/lib/libfluidsynth.a -lgthread-2.0 -pthread -lglib-2.0 -lm"
     cd $md_build
@@ -81,7 +80,7 @@ function install_dosbox-staging() {
 }
 
 function configure_dosbox-staging() {
-#    configure_dosbox
+    # configure_dosbox
     if [[ "$md_mode" == "install" ]]; then
         local config_path=$(su "$user" -c "\"$md_inst/bin/dosbox\" -writeconf")
     fi
@@ -97,7 +96,7 @@ Then launch **Retropie-Setup** as usual with the following command from your `<h
 $ sudo ./RetroPie-Setup/retropie_setup.sh
 ```
 
-**Update** Retropie script from within the GUI and once done, navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn) and you'll have latest Fluidsynth enabled as well. The following directories and binary will be created:
+**Update** Retropie script from within the GUI and once done, navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth enabled as well. The following directories and binary will be created:
 
 ```
 /opt/retropie/emulators/dosbox-staging/share/
