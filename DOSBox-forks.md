@@ -19,7 +19,7 @@ List of DOSBox forks:
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
-  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) (not really a fork)
+  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
   - [DOSBox SVN-lfn](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer shifted development to DOSBox-X
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
