@@ -90,7 +90,7 @@ function configure_dosbox-staging() {
 
 
 
-Then launch **Retropie-Setup** as usual with the following command from your `<home>` directory:
+Then launch **Retropie-Setup** as usual with the following command:
 
 ```
 $ sudo ./RetroPie-Setup/retropie_setup.sh
