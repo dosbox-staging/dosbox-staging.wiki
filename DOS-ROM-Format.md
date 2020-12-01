@@ -69,6 +69,76 @@ mathematical algorithms that compress some input data into output data.
 Container formats, which aren't discussed in this requirement, describe how the
 output data is stored and organized in a file (ZIP, RAR, tar, ...).
 
+## DOS Content Shall be Organized into Drive Mount Directories
+
+The ROM format will provide a layout to associate content with drives and
+drive-types. Images for floppies, CDROMs, and HDDs will follow a naming pattern.
+
+When the ROM is opened, the content and/or images will be mounted acordingly.
+
+For example, some games want floppies mounted in A: and B:. Some want a basic C:
+and their game directory under that, while some early HDD games used a floppy
+for save-games. Late-stage DOS games typically installed to C: and used one or
+more CDROM images rotated through D: or even allowed multiple CDROM drives to
+service the game's needs.
+
+This requirement will provide a flexible layout to handle all such games in an
+easy to understand and implement fashion. For example:
+
+The design and implementation will specify the actual layout and image naming,
+however to provide ideas the follow is provided merely as an example:
+
+A 2-disk game that uses A: and B: floppy drives:
+
+```
+ROM/
+ |- a_floppy/image.img
+ `- b_floppy/image.img
+```
+
+A game that uses three floppies, all rotated through A:
+
+```
+ROM/
+ `- a_floppy/image-1.img, image-2.img, image-3.img
+```
+
+A HDD-installed game that uses one multimedia CDROM in D:
+
+```
+ROM/
+ |- c_hdd/game/...
+ `- d_cdrom/image.iso
+```
+
+A HDD-installed game that uses one multi-mode CD-CA CDROM in D:
+
+```
+ROM/
+ |- c_hdd/jones/<files> ...
+ `- d_cdrom/image.cue, image.bin
+```
+
+A HDD-installed game that uses 4 CDROMs rotated through D:
+
+```
+ROM/
+ |- c_hdd/wc4/<files> ...
+ `- d_cdrom/image-1.cue, image-1.bin, image-2.cue, image-2.bin, ...
+```
+
+A HDD-installed game that can read all it's CDROMs from multiple drives, shown
+with various CDROM-content options.
+
+```
+ROM/
+ |- c_hdd/muppets/<files> ...
+ |- d_cdrom/image.cue, image.bin
+ |- e_cdrom/image.iso
+ `- f_cdrom/<files>
+ ```
+
+
 ## Performance Shall be No Slower Than Baseline
 
 When a ROM is in use, reading content from it will be just as fast versus if the
@@ -78,7 +148,7 @@ Note that if performance tests are conducted, fair cache states must be ensured.
 That is, both the ROM and external directory should be in cold-cache prior to
 testing.
 
-## Structure and Content Shall be Reversible
+## Content Shall be Recoverable
 
 The files, directory structure, and their date/time stamps placed into the ROM
 format will be restorable exactly as such, in bit-identical form. 
@@ -160,9 +230,6 @@ The purpose of this is to version the _integration_ task, to allow the same
 content to to undergo additions and fixes over-time, and for those ROMs to be
 easily differentiated and compared (and deprecated versions easily pruned).
 
-## It Should Define a Drive-Mount Layout
-
-(describe or add sub-requirements)
 
 ## It Should Define an Extensible Metadata File and Format 
 
