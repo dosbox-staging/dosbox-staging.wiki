@@ -29,7 +29,7 @@ List of DOSBox forks:
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; source code for newer versions available after making a small donation
     - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDos ([source](https://www.vdos.info/reviews_links.html))
     - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
-  - (dormant) [Win31D](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
+  - (dormant) [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
   - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - (dead) [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
   - (dead) [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used on Internet Archive
