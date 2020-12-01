@@ -233,11 +233,65 @@ easily differentiated and compared (and deprecated versions easily pruned).
 
 ## It Should Define an Extensible Metadata File and Format 
 
-(describe or add sub-requirements)
+It should be possible and easy to query/see, update, and add or remove metadata
+describing the content.
+
+An extensible best-in-class human-centered format should be used. Metadata
+fields covering attributes of the majority of commercial and home-brew titles
+should be defined.
+
+Examples of fields might include: name, alternate_name(s), publisher,
+developer, release_date, game_version, patched, copy_protection_type,
+crack_type, cracked_by, description, genre, perspective, gameplay, setting,
+credit(s).
+
+This might also include system requirements such as: machine-type, cpu speed,
+ram, cdrom, floppy, and hdd space; and supported hardware such as video modes,
+sound cards for effects, sound cards for music, general midi, cdrom-audio,
+joystick, and mouse control.
+
+The metadata format itself should be versioned and the specific version included
+when writing metadata. This is to permit changes over time, on an as-needed
+basis.
+
+This metadata file should use a standardized name and path. Once defined, it
+should remain as-is for all future revisions of the ROM format (to ensure
+backward compatibility).
 
 ## It Should Define a Layout for Metadata Files
 
-(describe or add sub-requirements)
+It should be possible and easy to query/see, update, and add or remove
+file-based supporting metadata.
+
+A directory layout and standardized filenames for metadata files should be
+defined. These standardized names should include the ability to include more
+than one or sequential records of the same type.
+
+An example of some file-based metadata, as examples:
+
+- box cover
+- box side
+- box back
+- floppy
+- floppy sleive front
+- floppy sleive back
+- cdrom
+- cdrom booklet
+- cdrom case front
+- cdrom case back
+- manual
+- guide book
+- strategy book
+- hint book
+- map
+- quick ref
+- copy protection ref
+- code wheel
+- warranty
+- registration
+- notice
+- promo
+
 
 ## It Should Allow Addition of a Digital Signature
 
