@@ -149,6 +149,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Syndicate Wars | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ |
 | Tekwar | ✔️ | ✔️ | ✔️ | ✔️ |
+| Terminator 2 | ✔️ | ❌ | ❌ | ❌ | Run the game with: `C:\>TERM.EXE R` |
 | Terminator Future Shock | ✔️ | ✔️ | ✔️ | ❌ |
 | Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ |
 | Terminator Skynet | ✔️ | ✔️ | ✔️ | ❌ |
