@@ -18,6 +18,8 @@ List of DOSBox forks:
   - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
+  - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
+  - [unnamed Dominus' snapshot](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1) - Dominus fixes broken official macOS builds, but it's hard to tell what code he merges in exactly
   - DOSBox Pure - ([YouTube](https://www.youtube.com/watch?v=svL6rzmr1E4)) - there's no code available, smells like vaporware
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
@@ -64,16 +66,4 @@ List of DOSBox forks:
   - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
 
-List of older forks: https://www.dosbox.com/wiki/Unofficial_ports
-
-List copied from Wikipedia before linkology got taken down:
-```
-===Linux===
-* [https://code.launchpad.net/~i30817/+archive/dosbox-patched dosbox-patched]
-
-===macOS, Mac OS X===
-* [https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1 Dominus]
-
-===Windows===
-* [http://builds.tharos-online.de/index.php?dir=&sort=date&order=desc Tharos]
-```
+Equivalent list of old DOSBox wiki: https://www.dosbox.com/wiki/Unofficial_ports
