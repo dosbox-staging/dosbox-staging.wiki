@@ -91,7 +91,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
 | Privateer 2 | CD | dos4gw.exe / dark.exe / osi.exe | ✔️ | ok too with patch v17 |
-|Pył | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48, ems=false, cycles=100000` |
+| Pył | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
 | Quarantine 2 | CD | rw.exe | ✔️ |
 | Rama | CD | sier.exe | ❌ | crash with DOS/32A |
