@@ -2,6 +2,7 @@
 - [Default config file](#default-config-file)
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
+  - [Doom](#doom)
   - [One Must Fall 2097](#one-must-fall-2097)
   - [Pył](#py%C5%82)
   - [Rise of the Triad](#rise-of-the-triad-rott)
@@ -166,6 +167,33 @@ mount c /home/pi/roms/pc/games
 C:
 CD ALQADIM
 CALL GENIE.BAT
+EXIT
+```
+</details>
+
+## Doom
+* ensure to have a [default config file](#default-config-file)
+* create a dedicated `doom.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/DOOM`
+* game does make proper use of [General MIDI](MIDI)
+* ensure to set a valid soundfont in `dosbox-staging-git.conf`
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[cpu]
+cycles = 100000
+
+[midi]
+mpu401     = intelligent
+mididevice = fluidsynth
+
+[autoexec]
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD DOOM
+DOOM.EXE
 EXIT
 ```
 </details>
