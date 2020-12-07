@@ -2,6 +2,7 @@
 - [Game is running too fast/slow](#game-is-running-too-fastslow)
   - [Raspberry Pi4](#raspberry-pi4)
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
+- [Screen flickering](#screen-flickering)
 - [Specific](#specific)
   - [Carmageddon](#carmageddon)
   - [Hi-Octane](#hi-octane)
@@ -42,6 +43,17 @@ If your games are running slow and/or FMVs are playing like a "slideshow", ensur
 
 ---
 
+# Screen flickering
+
+If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine=` setting from the `[dosbox]` section of the conf file for `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc) but not only. 
+
+If flickering still goes on, for instance on Blood 1.10+ then use `machine = svga_paradise` instead.
+
+### References:
+* https://sourceforge.net/p/dosbox/bugs/530/
+* https://github.com/dosbox-staging/dosbox-staging/issues/366
+
+---
 # Setup reports "not enough space"
 A larger C drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure DOSBox Staging with a hard-drive of at least 1GB to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (mind the quotes!):
 ```
