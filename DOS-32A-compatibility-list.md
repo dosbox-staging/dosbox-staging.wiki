@@ -7,7 +7,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor|
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession|
 | Afterlife | CD/GoG | alifedos.exe | ✔️ |
-| [Al-Qadim](#al-qadim-the-genies-curse) | CD | genier.exe | ✔️ |
+| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | CD | genier.exe | ✔️ |
 | Albion | CD | main.exe | ✔️ | DOS/32A mandatory|
 | Alien Incident | CD | dos4gw.exe | ✔️ |
 | Alien Rampage | GoG | rampage.exe | ✔️ |
