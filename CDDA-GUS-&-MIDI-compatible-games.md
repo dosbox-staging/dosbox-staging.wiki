@@ -8,7 +8,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | 11th Hour | ✔️ | ✔️ | ✔️ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Al-Qadim | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ |
 | Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ |
@@ -40,7 +40,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Death Rally | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ✔️ |
-| Doom I | ❌ | ✔️ | ✔️ | ❌ |
+| [Doom I](Config-file-examples#doom) | ❌ | ✔️ | ✔️ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ |
 | DragonSphere | ✔️ | ❌ | ❌ | ❌ |
 | Dreams to Reality | ❌ | ❌ | ❌ | ✔️ |
@@ -98,8 +98,9 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
-| One Must Fall 2097 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
+| Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ |
 | Pinball Dreams | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball Dreams 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball World | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -121,7 +122,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Redneck Rampage 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ |
-| Rise of the Triad: Dark War | ❌ | ✔️ | ✔️ | ❌ |
+| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ |
 | Screamer | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ✔️ |
 | Screamer Rally | ❌ | ❌ | ❌ | ✔️ |
@@ -165,13 +166,14 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Ultima VIII | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
 | Ultima Underworld | ✔️ | ❌ | ❌ | ❌ |
 | Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ |
+| [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ |
 | Utopia | ✔️ | ❌ | ❌ | ❌ |
 | Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ |
 | Warcraft | ❌ | ✔️ | ✔️ | ❌ |
 | Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ |
 | Wing Commander | ✔️ | ❌ | ❌ | ❌ |
-| Wing Commander 2 | ✔️ | ❌ | ❌ | ❌ |
+| [Wing Commander 2](Config-file-examples#wing-commander-2) | ✔️ | ❌ | ❌ | ❌ |
 | Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ |
 | Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ |
 | Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ |
