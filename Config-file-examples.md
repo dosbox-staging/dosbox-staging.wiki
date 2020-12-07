@@ -146,6 +146,7 @@ ipx = false
 # Game specific config files
 
 ## Al-Qadim: The Genie's Curse
+* ensure to have a [default config file](#default-config-file)
 * create a dedicated `alqadim.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
 * game does make proper use of [General MIDI](MIDI)
@@ -170,6 +171,7 @@ EXIT
 </details>
 
 ## One Must Fall 2097
+* ensure to have a [default config file](#default-config-file)
 * create a dedicated `omf2097.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/OMF`
 * game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#gus-native-games) natively
@@ -195,6 +197,7 @@ EXIT
 </details>
 
 ## Pył
+* ensure to have a [default config file](#default-config-file)
 * create a dedicated `pyl.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/PYL`
 
@@ -256,6 +259,7 @@ Game options:
 </details>
 
 ## Rise of the Triad (ROTT)
+* ensure to have a [default config file](#default-config-file)
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
 * game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#ultramid-games) via UltraMID
@@ -283,6 +287,7 @@ EXIT
 </details>
 
 ## Under a Killing Moon
+* ensure to have a [default config file](#default-config-file)
 * create a dedicated `uakm.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/uakm`
 * game does make proper use of [General MIDI](MIDI)
@@ -314,6 +319,7 @@ EXIT
 </details>
 
 ## Wing Commander 2
+* ensure to have a [default config file](#default-config-file)
 * create a dedicated `wingc2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WINGC2`
 * notice the `cycles = fixed 4000` to ensure normal game speed.
@@ -340,6 +346,7 @@ EXIT
 </details>
 
 ## Wolfenstein 3D
+* ensure to have a [default config file](#default-config-file)
 * create a dedicated `wolf3d.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WOLF3D`
 * notice the [`AUTOTYPE`](https://github.com/dosbox-staging/dosbox-staging/wiki/AUTOTYPE-Howto) command to bypass setup screen automatically.
