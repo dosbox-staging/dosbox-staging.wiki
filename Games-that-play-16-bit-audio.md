@@ -20,7 +20,7 @@ The only games that need `sbtype = sb16` or `gus` are the games below that play 
 | Gabriel Knight: Sins of the Fathers | 1993 |  | 16-bit mono @ 11kHz      | SOL |  |
 | Gabriel Knight: Sins of the Fathers (CD) | 1994 |  | 16-bit mono @ 22kHz      | SOL |  |
 | Gabriel Knight II: The Beast Within | 1995 |  | 16-bit mono @ 22kHz  | SOL |  |
-| Hi Octane | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
+| Hi-Octane | 1995 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524) |
 | King's Quest VII: The Princeless Bride | 1994 |  | 16-bit mono @ 22kHz  | SOL |  |
 | Leisure Suit Larry 6: Shape Up or Slip Out | 1993 |  | 16-bit mono @ 11kHz & 22kHz     | SOL |  |
 | Leisure Suit Larry 6: Shape Up or Slip Out (CD) | 1994 |  | 16-bit mono @ 22kHz  | SOL |  |
