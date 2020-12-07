@@ -5,7 +5,7 @@
   - [Doom](#doom)
   - [One Must Fall 2097](#one-must-fall-2097)
   - [Pył](#py%C5%82)
-  - [Rise of the Triad](#rise-of-the-triad-rott)
+  - [Rise of the Triad: Dark War](#rise-of-the-triad)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
   - [Wolfenstein 3D](#wolfenstein-3d)
@@ -286,7 +286,7 @@ Game options:
 ```
 </details>
 
-## Rise of the Triad (ROTT)
+## Rise of the Triad: Dark War
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
