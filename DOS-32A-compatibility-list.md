@@ -84,14 +84,14 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Need for Speed | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Network Q RAC Rally Championship | CD | dos4gw.exe / ral.exe | ✔️ |
 | NHL 95 | GoG | hockey.exe | ✔️ |
-| [One Must Fall 2097](#one-must-fall-2097) | CD | dos4gw.exe | ✔️ |
+| [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | CD | dos4gw.exe | ✔️ |
 | Orion Burger | CD | burger.exe / setup.exe | ✔️ |
 | Pandora Directive | CD | tex4.exe | ✔️ |
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
 | Privateer 2 | CD | dos4gw.exe / dark.exe / osi.exe | ✔️ | ok too with patch v17 |
-| [Pył](#py%C5%82) | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
+| [Pył](Config-file-examples#py%C5%82) | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
 | Quarantine 2 | CD | rw.exe | ✔️ |
 | Rama | CD | sier.exe | ❌ | crash with DOS/32A |
@@ -100,7 +100,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ | ok too with patch 1.05 |
-| [Rise of the Triad - Dark War](#rise-of-the-triad-rott) | CD/GoG | rott.exe    | ✔️ |
+| [Rise of the Triad - Dark War](Config-file-examples#rise-of-the-triad-rott) | CD/GoG | rott.exe    | ✔️ |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | ❌ | crash with DOS/32A |
 | Screamer Rally | CD | st.exe / starth.exe / startl.exe | ❌ | crash with DOS/32A |
@@ -133,7 +133,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Theme Hospital | CD/GoG | hospital.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Tomb Raider I | CD/GoG | tomb.exe | ✔️ |
-| [Under a Killing Moon](#under-a-killing-moon) | CD | tex3.exe or tex197.exe | ✔️ |
+| [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | CD | tex3.exe or tex197.exe | ✔️ |
 | Versailles 1685 | CD | dos4gw.exe / versaill.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
