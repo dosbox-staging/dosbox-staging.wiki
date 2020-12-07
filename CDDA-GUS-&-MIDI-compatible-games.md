@@ -84,7 +84,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | KGB | ✔️ | ❌ | ❌ | ❌ | Alt name: Conspiracy |
 | LBA | ✔️ | ❌ | ✔️ | ❌ |
 | LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
-| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] / Alt names: All New World of Lemmings / The Lemmings Chronicles |
+| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |
