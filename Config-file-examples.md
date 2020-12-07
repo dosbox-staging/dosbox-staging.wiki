@@ -3,6 +3,7 @@
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
   - [One Must Fall 2097](#one-must-fall-2097)
+  - [Pył](#pyl)
   - [Rise of the Triad](#rise-of-the-triad-rott)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
@@ -79,11 +80,9 @@ prebuffer = 25
 [midi]
 mpu401     = none
 mididevice = none
-midiconfig = 128:0
 
 [fluidsynth]
 soundfont     = /path to/soundfont.sf2
-fluid_rate    = 44100
 synth_threads = 2
 
 [sblaster]
@@ -159,7 +158,6 @@ ipx = false
 [midi]
 mpu401     = intelligent
 mididevice = fluidsynth
-midiconfig = 128:0
 
 [autoexec]
 imgmount d /home/pi/roms/pc/games/alqadim/alqadim.img -t cdrom
@@ -193,6 +191,67 @@ C:
 CD OMF
 OMF.EXE
 EXIT
+```
+</details>
+
+## Pył
+* create a dedicated `pyl.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/PYL`
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[dosbox]
+memsize = 48
+
+[cpu]
+cycles  = 100000
+
+[dos]
+xms = true
+ems = false
+umb = false
+
+[autoexec]
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD PYL
+PYLDEMO.EXE -V6
+```
+</details>
+
+<details>
+  <summary>Supported flags. Click to expand!</summary>
+
+``` ini
+Sound options: 
+ -AUTO : autodetection (default)
+ -NOSOUND : no sound
+ -SB -SB20 -SBPRO -SB16 : sound card type
+ -A210 -A220 -A230 -A240 -A50 -A260 -A280 : sound card port address
+ -I2 -I3 -I4 -I5 -I6 -I7 -I8 -I9 -I10: sound card irq
+ -D0 -D1 -D3 : sound card low dma channel
+ -H5 -H6 -H7 : sound card hi dma channel
+Graphic options: 
+ -V0 : auto detect graphics (default)
+ -V1 : 3DFX Voodoo 640x480 16bpp
+ -V2 : VESA 2.0 linear buffer 640x480 16bpp
+ -V3 : VESA 1.2 banked buffer 640x480 16bpp
+ -V4 : Null driver 640x480 16bpp
+ -V5 : VESA 2.0 linear buffer 320x200 16bpp
+ -V6 : VESA 1.2 banked buffer 320x200 16bpp
+Game options: 
+ -L levelname    : start game with this level
+ -LN levelnumber : start game with this level
+ -S slotnumber   : load game from this savegame slot
+ -LAN language   : language version
+                     polish (default)
+                     english
+ -SAVE           : save demo file [for current level]
+ -PLAY           : load and use demo file [for current level]
+ -RECORD path    : create screenshots from each frame
+                   [or press X in game for sigle frame]
 ```
 </details>
 
@@ -237,7 +296,6 @@ EXIT
 [midi]
 mpu401     = intelligent
 mididevice = fluidsynth
-midiconfig = 128:0
 
 [joystick]
 joysticktype  = none
