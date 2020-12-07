@@ -3,7 +3,7 @@
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
   - [One Must Fall 2097](#one-must-fall-2097)
-  - [Pył](#pyl)
+  - [Pył](#py%C5%82)
   - [Rise of the Triad](#rise-of-the-triad-rott)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
