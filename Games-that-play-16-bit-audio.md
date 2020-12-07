@@ -32,13 +32,13 @@ The only games that need `sbtype = sb16` or `gus` are the games below that play 
 | Quake | 1996 | ?-bit @ 11kHz (CDA music) | 16-bit stereo up to  44.1kHz | Mixing/output rate defined with '-sspeed <rate>' command-line parameter (11kHz default) |
 | Quest for Glory IV: Shadows of Darkness | 1993 |  | 16-bit mono @ 11kHz & 22kHz    | SOL |  |
 | Quest for Glory IV: Shadows of Darkness (CD) | 1994 |  | 16-bit mono @ 11kHz & 22kHz    | SOL |  |
-| Rise of the Triad: Dark War | 1994 | 8-bit @ 11kHz  | 16-bit mono @ 11kHz  | Apogee Sound System |  |
+| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | 1994 | 8-bit @ 11kHz  | 16-bit mono @ 11kHz  | Apogee Sound System |  |
 | Shadow Warrior | 1997 | 8-bit @ 22kHz (CDA music) | 16-bit stereo up to 44.1kHz  | Apogee Sound System | Mixing/output rate defined in SW.CFG |
 | Shattered Steel | 1996 |  | 16-bit mono @ 22kHz | HMI SOS |  |
 | Slater and Charlie Go Camping | 1993 |  | 16-bit mono @ 11kHz & 22kHz    | SOL | Requires updated AUDBLAST.DRV |
 | Space Quest 6: The Spinal Frontier | 1995 | 16-bit @ 22kHz (MIDI music) | 8 & 16-bit mono @ 22kHz  | SOL |  |
 | Torin's Passage | 1995 |  | 8 & 16-bit stereo @ 22kHz  | SOL |  |
-| Under a Killing Moon | 1994 | 16-bit @ 22kHz (MIDI music) | 16-bit stereo @ 22kHz  | HMI SOS |  |
+| [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | 1994 | 16-bit @ 22kHz (MIDI music) | 16-bit stereo @ 22kHz  | HMI SOS |  |
 | The Pandora Directive | 1996 |  | 16-bit stereo @ 22kHz | HMI SOS |  |
 | Wing Commander III: Heart of the Tiger | 1994 | 16-bit @ 22kHz (MIDI music) | 16-bit mono @ 22kHz | HMI SOS | 16-bit status applies to FMV only. Gameplay mixing/output is 8-bit stereo @ 11kHz. |
 | Wing Commander IV | 1996 | 16-bit stereo @ 22kHz | 8 & 16-bit stereo @ 22kHz | HMI SOS |  |
