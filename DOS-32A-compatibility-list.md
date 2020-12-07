@@ -100,7 +100,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ | ok too with patch 1.05 |
-| [Rise of the Triad - Dark War](Config-file-examples#rise-of-the-triad-rott) | CD/GoG | rott.exe    | ✔️ |
+| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe    | ✔️ |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | ❌ | crash with DOS/32A |
 | Screamer Rally | CD | st.exe / starth.exe / startl.exe | ❌ | crash with DOS/32A |
