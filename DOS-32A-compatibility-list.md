@@ -37,7 +37,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Discworld | GoG | dwb.exe | ✔️ |
 | Disney's The Jungle Book| GoG | jungle.exe | ✔️ |
 | Disney's The Lion King | GoG | lionking.exe | ✔️ |
-| Doom I | CD/GoG | doom.exe | ✔️ |
+| [Doom I](Config-file-examples#doom) | CD/GoG | doom.exe | ✔️ |
 | Doom 2 | CD | doom2.exe | ✔️ |
 | Dreams to Reality | CD | dos4gw.exe / dreams.exe | ✔️ |
 | Duke Nukem 3D | CD | duke3d.exe | ✔️ |
