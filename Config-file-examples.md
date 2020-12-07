@@ -5,7 +5,7 @@
   - [Doom](#doom)
   - [One Must Fall 2097](#one-must-fall-2097)
   - [Pył](#py%C5%82)
-  - [Rise of the Triad: Dark War](#rise-of-the-triad)
+  - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
   - [Wolfenstein 3D](#wolfenstein-3d)
