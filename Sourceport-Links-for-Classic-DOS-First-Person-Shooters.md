@@ -4,6 +4,7 @@
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
 * [Zandronum (for multiplayer)](https://zandronum.com/download)
+* [Zandronum Discord Channel](https://discord.gg/fNW79Fm)
 * [(G)Zdoom Discord Channel](https://discord.gg/tmTSDTp)
 * [Doomworld Forums](https://www.doomworld.com/forum)
 * [IDGames: Doom 2 and other ID Software Games Custom Level Site](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/)
@@ -29,6 +30,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
 * [D2X-XL](http://www.descent2.de/d2x.html)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
+* [https://www.enspiar.com/dmdb/](Descent Mission Database: Custom Descent Levels)
 
 **Freespace 1 and 2**:
 
