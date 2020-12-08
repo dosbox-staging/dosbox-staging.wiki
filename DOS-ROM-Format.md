@@ -2,32 +2,30 @@
 
 ## Requirements
 
-- [DOS ROM Format](#dos-rom-format)
-  - [Requirements](#requirements)
-    - [Preamble](#preamble)
-    - [The ROM Shall be Self-Contained](#the-rom-shall-be-self-contained)
-    - [The Content Shall be Immutable](#the-content-shall-be-immutable)
-    - [Packaging a ROM Shall be Easy](#packaging-a-rom-shall-be-easy)
-    - [Content Shall be Compressed](#content-shall-be-compressed)
-    - [DOS Content Shall be Organized into Drive Mount Directories](#dos-content-shall-be-organized-into-drive-mount-directories)
-    - [Performance Shall be No Slower Than Baseline](#performance-shall-be-no-slower-than-baseline)
-    - [Content Shall be Recoverable](#content-shall-be-recoverable)
-    - [Corruption Shall be Detectable](#corruption-shall-be-detectable)
-    - [Extraction Shall be Possible Using Multiple Tools (Future-Proof)](#extraction-shall-be-possible-using-multiple-tools-future-proof)
-    - [The Format Shall be Extensible and Versioned](#the-format-shall-be-extensible-and-versioned)
-    - [An Optional Primary Executable Entry Point Shall be Definable](#an-optional-primary-executable-entry-point-shall-be-definable)
-    - [An Optional Alternate Executable Entry Point Shall be Definable](#an-optional-alternate-executable-entry-point-shall-be-definable)
-    - [It Should Accept an Integration Version and Date](#it-should-accept-an-integration-version-and-date)
-    - [It Should Define an Extensible Metadata File and Format](#it-should-define-an-extensible-metadata-file-and-format)
-    - [It Should Define a Layout for Metadata Files](#it-should-define-a-layout-for-metadata-files)
-    - [It Should Allow the Addition of a Digital Signature during Creation](#it-should-allow-the-addition-of-a-digital-signature-during-creation)
-      - [Background](#background)
-      - [Requirement Wording](#requirement-wording)
-    - [It Should Define the Name and Location for the Signer's Public Key](#it-should-define-the-name-and-location-for-the-signers-public-key)
-    - [It Should Allow the Authentication of a Digital Signature](#it-should-allow-the-authentication-of-a-digital-signature)
+- [Preamble](#preamble)
+- [The ROM Shall be Self-Contained](#the-rom-shall-be-self-contained)
+- [The Content Shall be Immutable](#the-content-shall-be-immutable)
+- [Packaging a ROM Shall be Easy](#packaging-a-rom-shall-be-easy)
+- [Content Shall be Compressed](#content-shall-be-compressed)
+- [DOS Content Shall be Organized into Drive Mount Directories](#dos-content-shall-be-organized-into-drive-mount-directories)
+- [Performance Shall be No Slower Than Baseline](#performance-shall-be-no-slower-than-baseline)
+- [Content Shall be Recoverable](#content-shall-be-recoverable)
+- [Corruption Shall be Detectable](#corruption-shall-be-detectable)
+- [Extraction Shall be Possible Using Multiple Tools (Future-Proof)](#extraction-shall-be-possible-using-multiple-tools-future-proof)
+- [The Format Shall be Extensible and Versioned](#the-format-shall-be-extensible-and-versioned)
+- [An Optional Primary Executable Entry Point Shall be Definable](#an-optional-primary-executable-entry-point-shall-be-definable)
+- [An Optional Alternate Executable Entry Point Shall be Definable](#an-optional-alternate-executable-entry-point-shall-be-definable)
+- [It Should Accept an Integration Version and Date](#it-should-accept-an-integration-version-and-date)
+- [It Should Define an Extensible Metadata File and Format](#it-should-define-an-extensible-metadata-file-and-format)
+- [It Should Define a Layout for Metadata Files](#it-should-define-a-layout-for-metadata-files)
+- [It Should Allow the Addition of a Digital Signature during Creation](#it-should-allow-the-addition-of-a-digital-signature-during-creation)
+    - [Background](#background)
+    - [Requirement Wording](#requirement-wording)
+- [It Should Define the Name and Location for the Signer's Public Key](#it-should-define-the-name-and-location-for-the-signers-public-key)
+- [It Should Allow the Authentication of a Digital Signature](#it-should-allow-the-authentication-of-a-digital-signature)
 
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Click to expand requirements</summary>
 
 ### Preamble
 
@@ -108,11 +106,8 @@ for save-games. Late-stage DOS games typically installed to C: and used one or
 more CDROM images rotated through D: or even allowed multiple CDROM drives to
 service the game's needs.
 
-This requirement will provide a flexible layout to handle all such games in an
-easy to understand and implement fashion. For example:
-
 The design and implementation will specify the actual layout and image naming,
-however to provide ideas the follow is provided merely as an example:
+however the follow is provided merely as an example:
 
 A 2-disk game that uses A: and B: floppy drives:
 
@@ -286,8 +281,8 @@ backward compatibility).
 
 ### It Should Define a Layout for Metadata Files
 
-It should be possible and easy to query/see, update, add, or remove
-file-based supporting metadata.
+It should be possible and easy to query/see, update, add, or remove file-based
+supporting metadata.
 
 A directory layout and standardized filenames for metadata files should be
 defined. These standardized names should include the ability to include more
@@ -334,7 +329,7 @@ private key.  They will simply be able to put their own (different) signature on
 the ROM, which users can detect and discard as not from the desired release
 team.
 
-#### Requirement Wording
+#### Description
 
 The creator may digitally sign their ROM using an RFC-4880 compiliant
 (public-private key pair) detached signature during the ROM generation process.
@@ -344,32 +339,28 @@ be cleanly separated from the ROM container format during the verification
 process. One example of how to do this is to simply append the signature to the
 end of the container's format.
 
-Existing 3rd party best-in-class tools should be used as-is, and in the most
-simple and explicit way to put the full burden of correctness on the tools
-shoulders.
+Existing 3rd party best-in-class tools should be used.
 
-Effort should be made to stream-line and simplify this for the user. The user
-shojuld not have to become PKI, PGP, or GPG experts in the technology or
-command-line tools. It should be as simple as ARJ's "envelope" feature was (ie:
-a simple toggle-flag).
+Effort should be made to stream-line and simplify this for the user. They
+shouldn't have to become public-key infrastructure experts or GPG's command-line
+tool wizards. Enabling signed ROM creation should be as easy as it was to enable
+ARJ's "envelope" feature (ie: a simple argument or setting).
 
 To allow verification of the signature, the signer's public key should be
 provided inside the ROM format.
 
 ### It Should Define the Name and Location for the Signer's Public Key
 
-If the ROM creator has requested signing during the creation process, then the
-signer's public key shall be copied into a fixed metadata location with
-standardized name, such that it can be used during the signature authentication
-process.
+If the ROM creator included their signature, then their public key shall be
+copied into a fixed metadata location with standardized name such that it can be
+used during the signature authentication process.
 
 ### It Should Allow the Authentication of a Digital Signature
 
-If a ROM contains a digital signature, the format should allow the verification
-of the ROM and signature by separating the ROM-portion from the
-signature-portion.
+If a ROM contains a digital signature and public key in the expected locations,
+the format should allow the verification of the two records.
 
 Existing 3rd party best-in-class tools shall be leveraged, and effort should be
-made to stream-line and simplify this for the user.
+made to stream-line and simplify this.
 
 </details>
