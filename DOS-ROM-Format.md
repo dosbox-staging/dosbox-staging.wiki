@@ -260,7 +260,7 @@ backward compatibility).
 
 ## It Should Define a Layout for Metadata Files
 
-It should be possible and easy to query/see, update, and add or remove
+It should be possible and easy to query/see, update, add, or remove
 file-based supporting metadata.
 
 A directory layout and standardized filenames for metadata files should be
@@ -293,10 +293,55 @@ An example of some file-based metadata, as examples:
 - promo
 
 
-## It Should Allow Addition of a Digital Signature
+## It Should Allow the Addition of a Digital Signature during Creation
 
-(describe or add sub-requirements)
+### Background
 
-## It Should Allow Authentication of the Digital Signature
+The purpose of the signature is to provide a crypographically-secure way to
+positively confirm a ROM is binary-identical to the signer's, at the time of
+generation.
 
-(describe or add sub-requirements)
+The key is here "positively confirm".  It's entirely possible for someone to
+modify the ROM and implant their own signature, however they will never be able
+to impersonate the original signer because they don't have the original signer's
+private key.  They will simply be able to put their own (different) signature on
+the ROM, which users can detect and discard as not from the desired release
+team.
+
+### Requirement Wording
+
+The creator may digitally sign their ROM using an RFC-4880 compiliant
+(public-private key pair) detached signature during the ROM generation process.
+
+The resulting detached signature shall be made part of the ROM in a way that can
+be cleanly separated from the ROM container format during the verification
+process. One example of how to do this is to simply append the signature to the
+end of the container's format.
+
+Existing 3rd party best-in-class tools should be used as-is, and in the most
+simple and explicit way to put the full burden of correctness on the tools
+shoulders.
+
+Effort should be made to stream-line and simplify this for the user. The user
+shojuld not have to become PKI, PGP, or GPG experts in the technology or
+command-line tools. It should be as simple as ARJ's "envelope" feature was (ie:
+a simple toggle-flag).
+
+To allow verification of the signature, the signer's public key should be
+provided inside the ROM format.
+
+## It Should Define the Name and Location for the Signer's Public Key
+
+If the ROM creator has requested signing during the creation process, then the
+signer's public key shall be copied into a fixed metadata location with
+standardized name, such that it can be used during the signature authentication
+process.
+
+## It Should Allow the Authentication of a Digital Signature
+
+If a ROM contains a digital signature, the format should allow the verification
+of the ROM and signature by separating the ROM-portion from the
+signature-portion.
+
+Existing 3rd party best-in-class tools shall be leveraged, and effort should be
+made to stream-line and simplify this for the user.
