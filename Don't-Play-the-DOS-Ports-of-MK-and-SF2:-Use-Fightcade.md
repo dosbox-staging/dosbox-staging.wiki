@@ -2,7 +2,7 @@
 
 1) Download, install [Fightcade](https://www.fightcade.com), and create a Fightcade account.
 
-2) Create a [Discord](https://www.discord.com) account and join the [Fightcade Discord Channel](https://discord.gg/EyERRSg).If you want some Fighting Game Discord channels to join, use this link as well:
+2) Create a [Discord](https://www.discord.com) account and join the [Fightcade Discord Channel](https://discord.gg/EyERRSg). If you want some Fighting Game Discord channels to join, use this link as well:
 
 * [Fighting Game Community Discord Channel Spreadsheet](https://docs.google.com/spreadsheets/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/edit#gid=1066344564)
 
