@@ -2,6 +2,9 @@
 
 ## Requirements
 
+**Completion level**: 75%. Please review and refine the requirements so they can
+be finalized.
+
 - [Preamble](#preamble)
 - [The ROM Shall be Self-Contained](#the-rom-shall-be-self-contained)
 - [The Content Shall be Immutable](#the-content-shall-be-immutable)
@@ -364,3 +367,29 @@ Existing 3rd party best-in-class tools shall be leveraged, and effort should be
 made to stream-line and simplify this.
 
 </details>
+
+## Design
+
+**Completion level**: 10%. This is a *First cut* meant to get ideas and
+discussion going. 
+
+Besides meeting the requirements, the design needs to take into consideration
+pros and cons of the project's ability to realistically manage the design
+feature, the technical lay of the land (exising libraries), and any other
+real-world constraints or issues.
+
+
+## Implementation Plan
+
+**Completion level**: not started.
+
+
+## Verification Cross-Reference Matrix (VCRM)
+
+**Completion level**: not started.
+
+This section cross references each requirement to a design element, and from
+each design element to an implementation point.
+
+This goal of the VCRM is to ensure all requirements have been considered in the
+design and implementation.
