@@ -1,37 +1,63 @@
 # DOS ROM Format
 
-# Requirements
+## Requirements
 
-This section lists what's needed from the DOS ROM Format to provide value to the
-community. 
+- [DOS ROM Format](#dos-rom-format)
+  - [Requirements](#requirements)
+    - [Preamble](#preamble)
+    - [The ROM Shall be Self-Contained](#the-rom-shall-be-self-contained)
+    - [The Content Shall be Immutable](#the-content-shall-be-immutable)
+    - [Packaging a ROM Shall be Easy](#packaging-a-rom-shall-be-easy)
+    - [Content Shall be Compressed](#content-shall-be-compressed)
+    - [DOS Content Shall be Organized into Drive Mount Directories](#dos-content-shall-be-organized-into-drive-mount-directories)
+    - [Performance Shall be No Slower Than Baseline](#performance-shall-be-no-slower-than-baseline)
+    - [Content Shall be Recoverable](#content-shall-be-recoverable)
+    - [Corruption Shall be Detectable](#corruption-shall-be-detectable)
+    - [Extraction Shall be Possible Using Multiple Tools (Future-Proof)](#extraction-shall-be-possible-using-multiple-tools-future-proof)
+    - [The Format Shall be Extensible and Versioned](#the-format-shall-be-extensible-and-versioned)
+    - [An Optional Primary Executable Entry Point Shall be Definable](#an-optional-primary-executable-entry-point-shall-be-definable)
+    - [An Optional Alternate Executable Entry Point Shall be Definable](#an-optional-alternate-executable-entry-point-shall-be-definable)
+    - [It Should Accept an Integration Version and Date](#it-should-accept-an-integration-version-and-date)
+    - [It Should Define an Extensible Metadata File and Format](#it-should-define-an-extensible-metadata-file-and-format)
+    - [It Should Define a Layout for Metadata Files](#it-should-define-a-layout-for-metadata-files)
+    - [It Should Allow the Addition of a Digital Signature during Creation](#it-should-allow-the-addition-of-a-digital-signature-during-creation)
+      - [Background](#background)
+      - [Requirement Wording](#requirement-wording)
+    - [It Should Define the Name and Location for the Signer's Public Key](#it-should-define-the-name-and-location-for-the-signers-public-key)
+    - [It Should Allow the Authentication of a Digital Signature](#it-should-allow-the-authentication-of-a-digital-signature)
 
-_**Shall**_ is used to indicate hard make-or-break requirements. These must be
-met and their implementations verified.
+<details>
+  <summary>Click to expand!</summary>
 
-If a phrase doesn't use the word _shall_, then it's not a requirement. Shall is
-an awkward word, however the goal of this document is to ensure everyone's
-working with the same understanding, so it's important we use unambiguous
-wording.
+### Preamble
+
+The requirements describe _**what's**_ needed or wanted, as opposed to _**how**_
+they will be provided.
+
+We use _**Shall**_ to indicate make-or-break requirements. These must be met and
+their implementations verified.
+
+Shall is an awkward word, however the goal of this document is to ensure
+everyone's working with the same understanding, so it's important we use
+unambiguous wording.
 
 If you see a _shall_ requirement that would not deter you from using the DOS ROM
 Format, then please speak up so it can be considered as an optional requirement.
 
-_**Should**_ is used to indicate optional requirements that are not
-make-or-break. These may be implemented after the hard requirements, or in the
-worse case, not at all. If you see a _should_ requirement that, if not
-implemented, will prevent you from using the DOS ROM format - then please speak
-up so it can be moved to a shall.
+We use _**Should**_ for requirements that aren't make-or-break. These *may* be
+implemented after the hard requirements, or in the worse case, they may not be
+implemented at all. If you see a _should_ requirement that, if not implemented,
+will prevent you from using the DOS ROM format - then please speak up so it can
+be moved to a shall.
 
-Remember that requirements describe _**what's**_ needed or wanted, as opposed to
-_**how**_ they will be provided.
-
-## The ROM Shall be Self-Contained
+Remember that requirements 
+### The ROM Shall be Self-Contained
 
 Zero or more files and/or subdirectories may be packaged into the ROM and the
 result will be a single file, and only a single file, capable of meeting the
 requirements listed here.
 
-## The Content Shall be Immutable
+### The Content Shall be Immutable
 
 All content in the ROM will not modifiable when mounted.
 
@@ -44,7 +70,7 @@ to be managed externally in a separate writable area. DOSBox already
 includes this using an 'overlay' mount-point, however, separate
 requirements should be written detailing that behavior.
 
-## Packaging a ROM Shall be Easy
+### Packaging a ROM Shall be Easy
 
 Adoption of the ROM format will hinge on minimizing the extra effort it takes to
 create a ROM and iteratively work on a game packaged in an ROM. Therefore, it
@@ -55,7 +81,7 @@ unpacking, because integrators are likely to maintain a master tree from which
 new ROMs are periodically generated. Prior ROMs will simply be deprecated or
 discarded.
 
-## Content Shall be Compressed
+### Content Shall be Compressed
 
 If deemed compressible, ROM content will be compressed using best-in-class,
 widely used, and well supported compression codec(s).
@@ -69,7 +95,7 @@ mathematical algorithms that compress some input data into output data.
 Container formats, which aren't discussed in this requirement, describe how the
 output data is stored and organized in a file (ZIP, RAR, tar, ...).
 
-## DOS Content Shall be Organized into Drive Mount Directories
+### DOS Content Shall be Organized into Drive Mount Directories
 
 The ROM format will provide a layout to associate content with drives and
 drive-types. Images for floppies, CDROMs, and HDDs will follow a naming pattern.
@@ -139,7 +165,7 @@ ROM/
  ```
 
 
-## Performance Shall be No Slower Than Baseline
+### Performance Shall be No Slower Than Baseline
 
 When a ROM is in use, reading content from it will be just as fast versus if the
 ROM format was not used.
@@ -148,12 +174,12 @@ Note that if performance tests are conducted, fair cache states must be ensured.
 That is, both the ROM and external directory should be in cold-cache prior to
 testing.
 
-## Content Shall be Recoverable
+### Content Shall be Recoverable
 
 The files, directory structure, and their date/time stamps placed into the ROM
 format will be restorable exactly as such, in bit-identical form. 
 
-## Corruption Shall be Detectable 
+### Corruption Shall be Detectable 
 
 Data checksum record(s) will be generated at the time of ROM creation, and will
 allow the integrity of the content to be verified.
@@ -166,7 +192,7 @@ as the basis of the integrity records. In addition, the solution should provide
 best-in-class false positive rates (to minimize collision-odds) and throughput
 (to maximize performance).
 
-## Extraction Shall be Possible Using Multiple Tools (Future-Proof)
+### Extraction Shall be Possible Using Multiple Tools (Future-Proof)
 
 The format will be extractable by more than one open-source, separately
 maintained off-the-shelf tools. 
@@ -179,7 +205,7 @@ This doesn't limit the format to the most ubiquitous formats, such as 1970s
 TAR or Phil Katz's 1989 ZIP format. Current, recent, and niche formats are all
 on the table provided they meet this requirement.
 
-## The Format Shall be Extensible and Versioned
+### The Format Shall be Extensible and Versioned
 
 Over time, new or unforeseen needs might arise that necessitate changing or
 adding to the ROM format itself.  The design shall allow this without damaging
@@ -204,7 +230,7 @@ numeric inference. For example:
 This is merely an illustrative example; the design will specify the actual
 format.
 
-## An Optional Primary Executable Entry Point Shall be Definable
+### An Optional Primary Executable Entry Point Shall be Definable
 
 The format shall define a default executable filename (likely a .bat file), that
 if it exists, will be launched automatically on startup (see requirement below).
@@ -212,7 +238,7 @@ if it exists, will be launched automatically on startup (see requirement below).
 The ROM shall provide a way (or be capable of) being asked if a default entry
 point exists. 
 
-## An Optional Alternate Executable Entry Point Shall be Definable
+### An Optional Alternate Executable Entry Point Shall be Definable
 
 The format shall define an alternate executable filename (likely an
 installation or configuration .bat file), that if it exists, will be launched
@@ -221,7 +247,7 @@ instead of the primary executable point, when requested.
 The ROM should provide a way (or be capable of) being asked if an alternate
 entry point exists. 
 
-## It Should Accept an Integration Version and Date 
+### It Should Accept an Integration Version and Date 
 
 The integrator should be able to apply a version (in the format described above)
 and current or specified date-stamp.
@@ -231,7 +257,7 @@ content to to undergo additions and fixes over-time, and for those ROMs to be
 easily differentiated and compared (and deprecated versions easily pruned).
 
 
-## It Should Define an Extensible Metadata File and Format 
+### It Should Define an Extensible Metadata File and Format 
 
 It should be possible and easy to query/see, update, and add or remove metadata
 describing the content.
@@ -258,7 +284,7 @@ This metadata file should use a standardized name and path. Once defined, it
 should remain as-is for all future revisions of the ROM format (to ensure
 backward compatibility).
 
-## It Should Define a Layout for Metadata Files
+### It Should Define a Layout for Metadata Files
 
 It should be possible and easy to query/see, update, add, or remove
 file-based supporting metadata.
@@ -293,9 +319,9 @@ An example of some file-based metadata, as examples:
 - promo
 
 
-## It Should Allow the Addition of a Digital Signature during Creation
+### It Should Allow the Addition of a Digital Signature during Creation
 
-### Background
+#### Background
 
 The purpose of the signature is to provide a crypographically-secure way to
 positively confirm a ROM is binary-identical to the signer's, at the time of
@@ -308,7 +334,7 @@ private key.  They will simply be able to put their own (different) signature on
 the ROM, which users can detect and discard as not from the desired release
 team.
 
-### Requirement Wording
+#### Requirement Wording
 
 The creator may digitally sign their ROM using an RFC-4880 compiliant
 (public-private key pair) detached signature during the ROM generation process.
@@ -330,14 +356,14 @@ a simple toggle-flag).
 To allow verification of the signature, the signer's public key should be
 provided inside the ROM format.
 
-## It Should Define the Name and Location for the Signer's Public Key
+### It Should Define the Name and Location for the Signer's Public Key
 
 If the ROM creator has requested signing during the creation process, then the
 signer's public key shall be copied into a fixed metadata location with
 standardized name, such that it can be used during the signature authentication
 process.
 
-## It Should Allow the Authentication of a Digital Signature
+### It Should Allow the Authentication of a Digital Signature
 
 If a ROM contains a digital signature, the format should allow the verification
 of the ROM and signature by separating the ROM-portion from the
@@ -345,3 +371,5 @@ signature-portion.
 
 Existing 3rd party best-in-class tools shall be leveraged, and effort should be
 made to stream-line and simplify this for the user.
+
+</details>
