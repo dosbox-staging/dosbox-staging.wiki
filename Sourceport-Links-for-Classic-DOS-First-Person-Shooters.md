@@ -30,7 +30,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
 * [D2X-XL](http://www.descent2.de/d2x.html)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
-* [https://www.enspiar.com/dmdb/](Descent Mission Database: Custom Descent Levels)
+* [Descent Mission Database: Custom Descent Levels](https://www.enspiar.com/dmdb/)
 
 **Freespace 1 and 2**:
 
