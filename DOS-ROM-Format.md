@@ -374,9 +374,77 @@ made to stream-line and simplify this.
 discussion going. 
 
 Besides meeting the requirements, the design needs to take into consideration
-pros and cons of the project's ability to realistically manage the design
-feature, the technical lay of the land (exising libraries), and any other
-real-world constraints or issues.
+the pros and cons of the project's ability to realistically achieve the desired
+design elements, the technical lay of the land (exising libraries), and any
+other real-world constraints or issues.
+
+### Container Format
+
+Leverage CHD plus contribute improvements upstream to both MAME and libchdr to
+meet our needs (See compression).
+
+CHD is simply a read-only arbirary block format, therefore the DOS ROM format
+will standardize the filesystem (ISO-9660), layout of directories, and (for
+metadata) filenames.
+
+This standardization will transform a general `.CHD` ROM into a DOS ROM Pack, or
+`.DRP` (pronunciation: *drop*).  Although `.DRP`s will still be `.CHD`s and will
+be extractable by current genration CHD tools, their content will none-the-less
+be tailored specifically to the needs described here.
+
+### Behavior
+
+In order for the format to hold records suitable for configuring DOSBox on
+startup (similar to an internal conf file), the ROM will need to be opened and
+"mounted" in a host-like manner with the content available very early in
+DOSBox's startup sequence, similar to when the existing conf files are loaded.
+
+### Compression
+
+[Zstandard](https://facebook.github.io/zstd/) is the ideal compression codec
+that meets the requirements as:
+- It's in wide-spread use (RPM, Deb, Linux kernel, TAR/zstd, and even ZIP)
+- It's dual-licensed BSD and GPL-2
+- Its maintainers are funded by large corporations (Facebook, Google, etc)
+- Performance-wise, it reaches the current Pareto frontie with decompression
+  rates faster than any other currently-available algorithm while providing
+  similar or better compression ratios (often approaching LZMA and XZ).
+
+The MAME project wants ZStandard added to CHD [contributed
+upstream](https://github.com/mamedev/mame/issues/7402) and libchdr, the library
+to read it, is also not opposed to adding ZStandard
+(https://github.com/rtissera/libchdr/issues/35).
+
+
+### Performance
+
+On a 4 GHz Skylake-based processor, a single ZStandard thread is capable of
+decompressing at roughly 2.7 GiB/s. Assuming an SSD read-rate of 600 MiB/s and
+HDD read-rate of 120 MiB/s, we can expect the following performance:
+
+- Data that's 20% compressible will be read *and* decompressed in roughly the
+  same time it takes the read the data if it were left uncompressed on the SSD
+  and 20% faster than reading it from HDD.
+- Data that's 40% compressible will be read *and* decompressed roughly 37%
+  faster than reading it uncompressed from the SSD and 61% faster than reading
+  it uncompressed from the HDD.
+- Data that's 65% compressible will be read *and* decompressed in less than half
+  the time it takes to read it uncompressed data from the SSD and in one third
+  of the time it takes to read it uncompressed from the HDD.
+
+If we scale these numbers down to a Raspberry Pi 3, assuming a decompression
+rate of 750 MiB/s and SDCard read speed of 20 MiB/s:
+
+- 20% compression reduces read duration by 18%.
+- 40% compression reduces read duration by 39%.
+- 65% compression reduces read duration by 64%.
+
+To further accelerate the performance, it's suggested that [threaded
+read-ahead](https://github.com/rtissera/libchdr/issues/34) and a [last-recently
+used cache](https://github.com/rtissera/libchdr/issues/36) be added to libchdr.
+The author of libchdr is ameanable to both.
+
+### More Design elements coming ...
 
 
 ## Implementation Plan
