@@ -19,6 +19,7 @@ List of DOSBox forks:
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
+  - **(active)** [Ldosbox for Android] ([Playstore](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US)) - Android Port  
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
   - DOSBox Pure - ([YouTube](https://www.youtube.com/watch?v=svL6rzmr1E4)) - there's no code available, smells like vaporware
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
@@ -65,6 +66,6 @@ List of DOSBox forks:
   - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
   - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
-  - **(active)** [Ldosbox for Android] ([Playstore](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US)) - Android Port
+  
 
 Equivalent list of old DOSBox wiki: https://www.dosbox.com/wiki/Unofficial_ports
