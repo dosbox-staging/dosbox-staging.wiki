@@ -1,4 +1,4 @@
-**Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen: Beyond Heretic, and Strife**:
+## Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen: Beyond Heretic, and Strife:
 
 * [GZdoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
@@ -17,7 +17,7 @@ GZDoom supports all Doom-engine games as shown above and most Doom mods rely on 
 
 The Chocolate Doom link above also has download links for Crispy Heretic, Crispy Hexen, and Crispy Strife.
 
-**Quake 1**:  
+## Quake 1:  
 
 * [Quakespasm](http://quakespasm.sourceforge.net/download.htm) 
 * [Darkplaces](https://icculus.org/twilight/darkplaces/download.html)
@@ -25,20 +25,20 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [Quakeworld Discord Channel](http://discord.quake.world/)
 * [Quaddicted: Custom Quake 1 Levels](https://www.quaddicted.com/)
 
-**Descent 1 and 2**:
+## Descent 1 and 2:
 
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
 * [D2X-XL](http://www.descent2.de/d2x.html)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
 * [Descent Mission Database: Custom Descent Levels](https://www.enspiar.com/dmdb/)
 
-**Freespace 1 and 2**:
+## Freespace 1 and 2:
 
 * [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
 * [Knossos - Hard Light Forums' Official Support Thread](https://www.hard-light.net/forums/index.php?topic=94068.0)
 * [Hard Light Discord Channel](http://discord.gg/YNVP3WR)
 
-**Duke Nukem 3D, Shadow Warrior, and Ion Fury**:
+## Duke Nukem 3D, Shadow Warrior, and Ion Fury:
 
 * [Eduke32 - Latest Build](https://dukeworld.duke4.net/eduke32/synthesis/latest)
 * [Eduke32 - Official Site](https://eduke32.com/)
@@ -51,21 +51,26 @@ Eduke32 runs Duke3D and its expansions, as well as Ion Fury.
 
 VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrior and its own expansions only. 
 
-**Blood, Redneck Rampage, Exhumed / Powerslave**:
+## Blood, Redneck Rampage, Exhumed / Powerslave:
 
 * [Nblood, Rednukem, and PCExhumed Download Links](https://lerppu.net/wannabethesis/)
 * [NBlood Sourcecode](https://github.com/nukeykt/NBlood)
+* [BuildGDX: PowerslaveGDX](https://m210.duke4.net/)
+* [BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel](https://discord.com/invite/kTVu6KU)
+* [Exhumed / Powerslave: How to Extract BOOK.MOV from GAME.GOG Using WinCDEmu Portable](https://www.gog.com/forum/powerslave/how_to_extract_bookmov_from_gamegog_using_wincdemu_portable)
 * [Duke4 Forums](https://forums.duke4.net/)
 * [Duke4 Discord Channel](https://discord.gg/FQkMQ7r)
 
+The BOOK.MOV link is for the Exhumed / Powerslave sourceports PowerslaveGDX and PCExhumed, which need this file in order to play the movie sequences in Exhumed / Powerslave.
+
 Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
-**Witchaven 1 + 2, TekWar, Legend of the Seven Paladins**:
+## Witchaven 1 + 2, TekWar, Legend of the Seven Paladins:
 
 * [BuildGDX](https://m210.duke4.net/)
 * [BuildGDX (Witchaven 1 + 2, TekWar, Legend of the Seven Paladins) Discord Channel](https://discord.com/invite/kTVu6KU)
 
-**Catacombs 3D, Catacombs Abyss, Catacombs Armageddon, and Catacombs Apocalypse**:
+## Catacombs 3D, Catacombs Abyss, Catacombs Armageddon, and Catacombs Apocalypse:
 
 * [Reflection Keen](https://github.com/NY00123/refkeen/tags)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
