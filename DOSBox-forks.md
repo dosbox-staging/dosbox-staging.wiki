@@ -66,4 +66,6 @@ List of DOSBox forks:
   - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
 
+ - (active) [Ldosbox for Android] (https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US) - Android Port
+
 Equivalent list of old DOSBox wiki: https://www.dosbox.com/wiki/Unofficial_ports
