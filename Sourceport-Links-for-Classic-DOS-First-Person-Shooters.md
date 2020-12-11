@@ -51,7 +51,7 @@ Eduke32 runs Duke3D and its expansions, as well as Ion Fury.
 
 VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrior and its own expansions only. 
 
-## Blood, Redneck Rampage, Exhumed / Powerslave:
+## Blood, Redneck Rampage, and Exhumed / Powerslave:
 
 * [Nblood, Rednukem, and PCExhumed Download Links](https://lerppu.net/wannabethesis/)
 * [NBlood Sourcecode](https://github.com/nukeykt/NBlood)
@@ -65,7 +65,7 @@ The BOOK.MOV link is for the Exhumed / Powerslave sourceports PowerslaveGDX and 
 
 Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
-## Witchaven 1 + 2, TekWar, Legend of the Seven Paladins:
+## Witchaven 1 + 2, TekWar, and Legend of the Seven Paladins:
 
 * [BuildGDX](https://m210.duke4.net/)
 * [BuildGDX (Witchaven 1 + 2, TekWar, Legend of the Seven Paladins) Discord Channel](https://discord.com/invite/kTVu6KU)
