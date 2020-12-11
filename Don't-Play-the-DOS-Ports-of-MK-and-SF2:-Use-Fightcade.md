@@ -48,3 +48,5 @@ For example:
 * Fightcade\emulator\ggpofba\ggpofba-ng.exe
 
 * Fightcade\emulator\fbneo\fcadefbneo.exe
+
+* If you want to use Fightcade 1, **Fightcade\emulator\ggpofba\ggpofba-ng.exe** is Fightcade 1's offline mode and you will follow the same instructions to configure it as with Fightcade 2.
