@@ -9,16 +9,21 @@
 3) In your Fightcade installation, find and open the file below:
 * Fightcade\emulator\fbneo\fcadefbneo.exe
 
-* Before opening Fightcade or fcadefbneo.exe, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure those peripherals within either place.
-
-* Press F6 and point the program to your ROMs folder by pressing "ROMs Dirs".
 * FcadeFBNeo.exe is your offline mode where you can play single-player mode for these games, as well as setup joysticks, controllers, etc.
 
-* **Please note that Dosbox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself.**
+* Before opening Fightcade 2 or fcadefbneo.exe, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure those peripherals within either place.  You can also play fighting games with your keyboard, though that is not recommended.
 
-4) Open Fightcade 2 and log into your Fightcade account. Fightcade 2 has much better netcode than Fightcade 1, which is why you will be using FC2 for this purpose.
+4) After fcadefbneo.exe is open and running, press F5 to configure your controls, then press F6 and point the program to your ROMs folder by pressing "ROMs Dirs".  
 
-5) Search for the game you want to play by using its romname and make sure that the room you join is for **Fightcade 2** (FC2).  Romnames are listed below in *italics*.
+5) After configuring your ROMs directory, under Options, tick the "Show Available" checkbox.  If your roms appear in this list, the games will run correctly.  If they do not, find the correct rom versions that will. 
+
+* **Please note that Dosbox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself**.
+* **Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
+
+
+6) Open Fightcade 2 and log into your Fightcade account. Fightcade 2 has much better netcode than Fightcade 1, which is why you will be using FC2 for this purpose.
+
+7) Search for the game you want to play by using its romname and make sure that the room you join is for **Fightcade 2** (FC2).  Romnames are listed below in *italics*.
 
 For example:
 
