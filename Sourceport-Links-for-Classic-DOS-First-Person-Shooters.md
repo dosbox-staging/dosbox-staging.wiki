@@ -42,6 +42,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 
 * [Eduke32 - Latest Build](https://dukeworld.duke4.net/eduke32/synthesis/latest)
 * [Eduke32 - Official Site](https://eduke32.com/)
+* [Eduke32 - Installation Guide for Duke 3D's Official Add-ons](https://wiki.eduke32.com/wiki/Installation_Guide_for_Official_Add-ons)
 * [Duke4 (Eduke32) Forums](https://forums.duke4.net/)
 * [Duke4 (Eduke32) Discord Channel](https://discord.gg/FQkMQ7r)
 * [BuildGDX: DukeGDX (Duke3D), WangGDX (Shadow Warrior)](https://m210.duke4.net/)
