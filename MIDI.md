@@ -101,8 +101,8 @@ _Recommended soundfonts are with gaming in mind._
 [SGM-Sal-Guit-Bass]: https://drive.google.com/file/d/1HV8L5FdX5xZDqpJ83UCaoWPaHFQrLKHj/view?usp=sharing
 [SGM-YamahaGrand-Guit-Bass]: https://sites.google.com/site/soundfonts4u/
 [Timbres of Heaven]: http://midkar.com/soundfonts/
-[Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2
----
+[Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
+
 # Configuration
 
 When your DOSBox Staging version comes with Fluidsynth support you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections. 
