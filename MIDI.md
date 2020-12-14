@@ -52,13 +52,13 @@ FluidSynth 2.x has **many, many options** - but not all of them should be expose
 
 There's also an added perk: with built-in support, the sound is being mixed via internal DOSBox Staging mixer. Thus it can control sound levels internally, OS controls sound from a single source, and external recording software (e.g. OBS) is easier to configure.
 
-Compared to other FluidSynth patches DOSBox Staging comes with:
+Compared to other FluidSynth patches, DOSBox Staging:
 
-* a bit improved soundfont loading.
-* new FluidSynth-specific `.conf` section with better documentation and conf entries more in line with rest of `.conf` file.
-* using stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
-* brought back copyright statement on top of the file + SPDX identifier, because it's important.
-* removed chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
+* Improves soundfont loading.
+* Manages FluidSynth settings in it's own `.conf` section with better documentation and entries more in line with rest of `.conf` file.
+* Uses a stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
+* Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
+* Removes chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
 
 ---
 # Soundfonts
@@ -102,6 +102,8 @@ _Recommended soundfonts are with gaming in mind._
 [SGM-YamahaGrand-Guit-Bass]: https://sites.google.com/site/soundfonts4u/
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
+
+For more soundfonts, the SynthFont site maintains a meta-list of download pages: http://www.synthfont.com/links_to_soundfonts.html
 
 # Configuration
 
