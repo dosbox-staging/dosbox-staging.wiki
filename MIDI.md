@@ -71,20 +71,21 @@ _All listed soundfonts are "ok" for personal use. Soundfonts marked "Non-free" h
 
 _Recommended soundfonts are with gaming in mind._
 
-| Name                | Size        | License                                    | Free | Recommended | Packages
-|--                   | :---:       |--                                          | :---: |    :---:    |--
-| [Arachno]           | 155MB      | "free" for non-commercial use              | ❌ |  ✔️          | AUR: `soundfont-arachno`
-| [Crisis GM]         | 1.57**GB** | "free" for home use, paid otherwise        | ❌ |               | -
-| [FatBoy]            | 316MB      | "free" for non-commercial use, share-alike | ❌ |              | AUR: `soundfont-fatboy`
-| FluidR3             | 148MB      | custom (MIT-like)                          | ✔️ |   ✔️         | [repology: fluid]
-| [GeneralUser]       | 31MB       | custom license                             | ✔️ |              | [repology: generaluser]
-| [Musyng Kite]       | 990MB      | [CC BY-SA 3.0]                             | ✔️ |              | ?
-| [OmegaGMGS2]        | 278MB      | "free" to download                         | ❌ |              | -
-| [Patch93's SC-55]   | 45MB       | *legally grey area*                        | ❌ |              | -
-| [SGM-NicePianosGuitarsBass] | 310MB | -                                       | ❌ |   ❌        | -
-| [SGM-Sal-Guit-Bass]         | 520MB | -                                       | ❌ |   ❌        | -
-| [Timbres of Heaven] | 436MB      | several contradicting license statements   | ❌ |              | AUR: `soundfont-toh`
-| [Titanic]           | 288MB      | missing license; "not for commercial use"  | ❌ |              | AUR: `soundfont-titanic`
+| Name                | Size (MiB) | License                                    | Free | Recommended | Packages
+|--                   | :---:     |--                                          | :---: |    :---:    |--
+| [Arachno]           | 155       | "free" for non-commercial use              | ❌ |  ✔️          | AUR: `soundfont-arachno`
+| [Crisis GM]         | 1570      | "free" for home use, paid otherwise        | ❌ |               | -
+| [FatBoy]            | 316       | "free" for non-commercial use, share-alike | ❌ |              | AUR: `soundfont-fatboy`
+| FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [repology: fluid]
+| [GeneralUser]       | 31        | custom license                             | ✔️ |              | [repology: generaluser]
+| [Musyng Kite]       | 990       | [CC BY-SA 3.0]                             | ✔️ |              | ?
+| [OmegaGMGS2]        | 278       | "free" to download                         | ❌ |              | -
+| [Patch93's SC-55]   | 45        | *legally grey area*                        | ❌ |              | -
+| [SGM-NicePianosGuitarsBass] | 310 | missing license                          | ❌ |   ❌         | -
+| [SGM-Sal-Guit-Bass]         | 520 | missing license                          | ❌ |   ❌         | -
+| [SGM-YamahaGrand-Guit-Bass] | 238 | missing license                          | ❌ |  ✔️          |
+| [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | AUR: `soundfont-toh`
+| [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | AUR: `soundfont-titanic`
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
@@ -98,9 +99,9 @@ _Recommended soundfonts are with gaming in mind._
 [repology: generaluser]: https://repology.org/project/generaluser-soundfont/versions
 [SGM-NicePianosGuitarsBass]: https://drive.google.com/file/d/1WJuNdjHXUF7n9D7jPykZOOvIsU3q6i3g/view?usp=sharing
 [SGM-Sal-Guit-Bass]: https://drive.google.com/file/d/1HV8L5FdX5xZDqpJ83UCaoWPaHFQrLKHj/view?usp=sharing
+[SGM-YamahaGrand-Guit-Bass]: https://sites.google.com/site/soundfonts4u/
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2
-
 ---
 # Configuration
 
