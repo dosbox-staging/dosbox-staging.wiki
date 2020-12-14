@@ -83,7 +83,7 @@ _Recommended soundfonts are with gaming in mind._
 | [Patch93's SC-55]   | 45        | *legally grey area*                        | ❌ |              | -
 | [SGM-NicePianosGuitarsBass] | 310 | missing license                          | ❌ |   ❌         | -
 | [SGM-Sal-Guit-Bass]         | 520 | missing license                          | ❌ |   ❌         | -
-| [SGM-YamahaGrand-Guit-Bass] | 238 | missing license                          | ❌ |  ✔️          |
+| [SGM-YamahaGrand-Guit-Bass] | 538 | missing license                          | ❌ |  ✔️          |
 | [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | AUR: `soundfont-toh`
 | [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | AUR: `soundfont-titanic`
 
