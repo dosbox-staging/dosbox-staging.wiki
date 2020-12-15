@@ -102,8 +102,8 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ | ok too with patch 1.05 |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe    | ✔️ |
 | Screamer | CD | dos4gw.exe | ✔️ |
-| Screamer 2 | CD | setup.exe / start65h.exe / start65l.exe / starth.exe / startl.exe  | ❌ | crash with DOS/32A |
-| Screamer Rally | CD | st.exe / starth.exe / startl.exe | ❌ | crash with DOS/32A |
+| Screamer 2 | CD | dos4gw.exe | ✔️ |
+| Screamer Rally | CD | dos4gw.exe | ✔️ |
 | Settlers | CD | intro.exe / sett.exe | ✔️ |
 | Settlers 2 | CD | s2.exe / s2edit.exe | ✔️ |
 | Shadow Warrior | CD | setmain.exe / sw.exe | ✔️ |
