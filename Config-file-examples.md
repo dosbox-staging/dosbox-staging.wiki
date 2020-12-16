@@ -68,7 +68,7 @@ glshader  = none
 [cpu]
 core      = dynamic
 cputype   = auto
-cycles    = auto
+cycles    = 25000
 cycleup   = 10
 cycledown = 20
 
