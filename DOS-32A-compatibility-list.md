@@ -97,6 +97,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Rama | CD | sier.exe | ❌ | crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
 | Realms of Arkania III | CD/GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
+| Rebel Assault | CD | dos4gw.exe | ✔️ | only possible after patching to 1.8 |
 | Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ | ok too with patch 1.05 |
