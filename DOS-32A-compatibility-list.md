@@ -2,13 +2,13 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 
 | Game    | Version(s) tested | File(s) to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
-| 11th hour | CD | dos4gw.exe / v32.exe | ✔️ | |
+| 11th hour | CD | dos4gw.exe / v32.exe | ✔️ |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
-| AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor|
-| AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession|
+| AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
+| AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | alifedos.exe | ✔️ |
 | [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | CD | genier.exe | ✔️ |
-| Albion | CD | main.exe | ✔️ | DOS/32A mandatory|
+| Albion | CD | main.exe | ✔️ | DOS/32A mandatory |
 | Alien Incident | CD | dos4gw.exe | ✔️ |
 | Alien Rampage | GoG | rampage.exe | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
@@ -22,7 +22,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Caesar II | CD/GoG | ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | carma.exe | ✔️ | 
-| City of Lost Children | CD | dos4gw.exe / cite.exe | ❌  | crash with DOS/32A - Alt name: Cité des enfants perdus |
+| City of Lost Children | CD | dos4gw.exe / cite.exe | ❌  | crash with DOS/32A |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
@@ -63,23 +63,25 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Hexen | CD/GoG | hexen.exe | ✔️ |
 | Hi-Octane | CD | dos4gw.exe | ✔️ |
 | IndyCar Series | GoG | indycar.exe | ✔️ |
-| Jagged Alliance | CD/GoG | ja.exe | ✔️ |
+| Jagged Alliance | CD/GoG | dos4gw.exe / ja.exe | ✔️ |
 | Jagged Alliance Deadly Games | CD/GoG | dg.exe | ✔️ |
 | Jungle Strike | GoG | playgdv.exe | ✔️ |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
 | LBA | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | LBA 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
 | Lighthouse | CD | sier.exe | ❌ | crash with DOS/32A |
-| Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't patch `thevoice.exe` (sound setup) or it won't launch |
+| Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't patch `thevoice.exe` (sound setup) or it won't run |
+| Magic Carpet | CD/GoG | dos4gw.exe | ✔️ |
+| Magic Carpet 2 | CD/GoG | dos4gw.exe | ✔️ |
 | MAX | CD/GoG | max104.exe / maxrun.exe | ✔️ | Alt name: Mechanized Assault & Exploration |
 | Master of Orion 2 | CD | orion2.exe / setsound.exe | ✔️ |
 | MDK | CD/GoG | mdk.exe | ✔️ |
-| MechWarrior 2 | CD | dos4gw.exe | ✔️ |  |
-| MechWarrior 2 Mercenaries | CD | dos4gw.exe | ✔️ |  |
+| MechWarrior 2 | CD | dos4gw.exe | ✔️ | 
+| MechWarrior 2 Mercenaries | CD | dos4gw.exe | ✔️ | 
 | Mega Man X | GoG | mmxrun.exe | ✔️ |
 | Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe / mm2.exe / \_mm2_.exe | ✔️ |
-| MDK | CD/GoG | mdk.exe    | ✔️ |
+| MDK | CD/GoG | mdk.exe | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
 | Need for Speed | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Network Q RAC Rally Championship | CD | dos4gw.exe / ral.exe | ✔️ |
@@ -112,7 +114,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Shellshock | CD | dos4gw.exe | ✔️ |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
 | SimCity 2000 | GoG | sc2000.exe | ✔️ |
-| SimCity 2000 | CD | sc2000.exe | ❌ | cd version + dos32a will crash after few minutes of gameplay |
+| SimCity 2000 | CD | sc2000.exe | ❌ | CD version + DOS/32A will crash after few minutes of gameplay |
 | SimIsle | GoG | simisle.exe | ✔️ | Alt name: Missions in the Rainforest |
 | Space Hulk | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Star Control 3 | CD | sc3.exe | ✔️ |
