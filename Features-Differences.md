@@ -14,29 +14,29 @@
 | **[CGA]/mono support**   | Yes (`machine = cga_mono`)<sup>[9]</sup>          | Only CGA with colour     |
 | **[Wayland] support**    | Experimental (use `SDL_VIDEODRIVER = wayland`)    | N/A     |
 | **Modem phonebook file** | Yes (`phonebookfile = <name>`)                    | N/A     |
-| **Autotype command**     | Yes<sup>[10]</sup>                                | N/A     |
+| **[Autotype] command**     | Yes<sup>[10]</sup>                                | N/A     |
 | **Startup verbosity**    | Yes<sup>[11]</sup>                                | N/A     |
 | **[GUS] enhancements**   | Yes<sup>[12]</sup>                                | N/A     |
 | **Raw mouse input**      | Yes (`raw_mouse_input = true`)                    | N/A     |
 | **[FluidSynth] MIDI**    | Yes<sup>[13]</sup> (FluidSynth 2.x)               | Only external synths     |
 
-[OPL]:https://en.wikipedia.org/wiki/Yamaha_YMF262
+[Autotype]: AUTOTYPE-Howto
 [CGA]:https://en.wikipedia.org/wiki/Color_Graphics_Adapter
-[Wayland]:https://en.wikipedia.org/wiki/Wayland_(display_server_protocol)
-[GUS]: https://en.wikipedia.org/wiki/Gravis_Ultrasound
 [FluidSynth]: http://www.fluidsynth.org/
-[8]:https://www.vogons.org/viewtopic.php?f=9&t=37782
-[9]:https://github.com/dosbox-staging/dosbox-staging/commit/ffe3c5ab7fb5e28bae78f07ea987904f391a7cf8
-[10]:https://github.com/dosbox-staging/dosbox-staging/commit/239396fec83dbba6a1eb1a0f4461f4a427d2be38
+[GUS]: https://en.wikipedia.org/wiki/Gravis_Ultrasound
+[OPL]:https://en.wikipedia.org/wiki/Yamaha_YMF262
+[Wayland]:https://en.wikipedia.org/wiki/Wayland_(display_server_protocol)
+[8]: https://www.vogons.org/viewtopic.php?f=9&t=37782
+[9]: https://github.com/dosbox-staging/dosbox-staging/commit/ffe3c5ab7fb5e28bae78f07ea987904f391a7cf8
+[10]: https://github.com/dosbox-staging/dosbox-staging/commit/239396fec83dbba6a1eb1a0f4461f4a427d2be38
 [11]: https://github.com/dosbox-staging/dosbox-staging/pull/477
-[12]: https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-UltraSound-Enhancements
+[12]: Gravis-UltraSound-Enhancements
 [13]: https://github.com/dosbox-staging/dosbox-staging/issues/262#issuecomment-734719260
 
 ---
 ## Codecs supported for CD-DA emulation
 
 DOSBox Staging does not support audio playback using physical CDs. Using CD Digital Audio emulation (loading CD music via [cue sheets](https://en.wikipedia.org/wiki/Cue_sheet_(computing)) or mounting [ISO images](https://en.wikipedia.org/wiki/ISO_image)) is preferred instead.
-
 
 |                | DOSBox Staging<sup>†</sup> | DOSBox SVN<sup>‡</sup>  |
 |     :---:      |     :---:                  |     :---:               |
@@ -71,12 +71,10 @@ DOSBox Staging does not support audio playback using physical CDs. Using CD Digi
 | **Unit tests**                 | Yes<sup>[5]</sup>           | No
 | **Automated regression tests** | WIP                         | No
 
-[SVN]:https://sourceforge.net/projects/dosbox/
-[1]:https://sourceforge.net/p/dosbox/patches/283/
-[2]:https://github.com/dosbox-staging/dosbox-staging/actions?query=workflow%3A%22Code+analysis%22
-[3]:https://github.com/dosbox-staging/dosbox-staging/actions?query=workflow%3A%22PVS-Studio+analysis%22
-[4]:https://scan.coverity.com/projects/dosbox-staging
-[5]:tests/README.md
-[Development builds]:https://dosbox-staging.github.io/downloads/devel/
-
----
+[Development builds]: https://dosbox-staging.github.io/downloads/devel/
+[SVN]: https://sourceforge.net/projects/dosbox/
+[1]: https://sourceforge.net/p/dosbox/patches/283/
+[2]: https://github.com/dosbox-staging/dosbox-staging/actions?query=workflow%3A%22Code+analysis%22
+[3]: https://github.com/dosbox-staging/dosbox-staging/actions?query=workflow%3A%22PVS-Studio+analysis%22
+[4]: https://scan.coverity.com/projects/dosbox-staging
+[5]: tests/README.md
