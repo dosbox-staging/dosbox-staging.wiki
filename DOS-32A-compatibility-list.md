@@ -31,7 +31,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Cybermage | CD | dos4gw.exe / cm_lo.exe | ✔️ |
 | Deadline | CD | dos4gw.exe / deadline.exe | ✔️ |
 | Descent I | CD/GoG | descentr.exe | ✔️ |
-| Descent II | CD | descent2.exe / setup.exe | ✔️ |
+| Descent II | CD | descent2.exe | ✔️ |
 | Destruction Derby I | CD | dos4gw.exe / dd.exe | ✔️ |
 | Destruction Derby II | CD | dos4gw.exe / dd2.exe / dd2hires.exe | ✔️ |
 | Discworld | GoG | dwb.exe | ✔️ |
