@@ -2,11 +2,11 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 
 | Game    | Version(s) tested | File(s) to replace | Status | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
-| 11th hour | CD | dos4gw.exe / v32.exe | ✔️ |
+| 11th hour | CD | dos4gw.exe | ✔️ |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
-| Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
+| Afterlife | CD/GoG | dos4gw.exe | ✔️ |
 | [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | CD | genier.exe | ✔️ |
 | Albion | CD | dos4gw.exe / albion.exe / main.exe | ✔️ | DOS/32A mandatory |
 | Alien Incident | CD | dos4gw.exe | ✔️ |
@@ -14,15 +14,15 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
 | Archon Ultra | GoG | archon.exe | ✔️ | Only replace if using SB audio; leave 4GW for GUS audio
 | Archimedean Dynasty | CD | dos4gw.exe | ✔️ | Alt name: Schleichfahrt |
-| Ascendancy | CD | dos4gw.exe / ascend.exe | ✔️ |
+| Ascendancy | CD | dos4gw.exe | ✔️ |
 | Atlantis: The Lost Tales | CD | dos4gw.exe / atldos.exe | ✔️ | Works too with patch v3 |
 | Azrael's Tear | CD | dos4gw.exe / r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
 | Blood | CD | dos4gw.exe / blood.exe | ✔️ | Ok too with patches 1.02 and above |
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
-| Carmageddon | CD | dos4gw.exe / carma.exe | ✔️ | 
-| City of Lost Children | CD | dos4gw.exe / cite.exe | ❌  | crash with DOS/32A |
+| Carmageddon | CD | dos4gw.exe | ✔️ | 
+| City of Lost Children | CD | dos4gw.exe | ✔️  |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
@@ -108,7 +108,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Screamer 2 | CD | dos4gw.exe | ✔️ |
 | Screamer Rally | CD | dos4gw.exe | ✔️ |
 | Settlers | CD | intro.exe / sett.exe | ✔️ |
-| Settlers 2 | CD | dos4gw.exe / s2.exe / s2edit.exe | ✔️ |
+| Settlers 2 | CD | dos4gw.exe | ✔️ |
 | Shadow Warrior | CD | setmain.exe / sw.exe | ✔️ |
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
 | Shellshock | CD | dos4gw.exe | ✔️ |
