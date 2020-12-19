@@ -8,7 +8,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | alifedos.exe | ✔️ |
 | [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | CD | genier.exe | ✔️ |
-| Albion | CD | main.exe | ✔️ | DOS/32A mandatory |
+| Albion | CD | dos4gw.exe / albion.exe / main.exe | ✔️ | DOS/32A mandatory |
 | Alien Incident | CD | dos4gw.exe | ✔️ |
 | Alien Rampage | GoG | rampage.exe | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
@@ -108,7 +108,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Screamer 2 | CD | dos4gw.exe | ✔️ |
 | Screamer Rally | CD | dos4gw.exe | ✔️ |
 | Settlers | CD | intro.exe / sett.exe | ✔️ |
-| Settlers 2 | CD | s2.exe / s2edit.exe | ✔️ |
+| Settlers 2 | CD | dos4gw.exe / s2.exe / s2edit.exe | ✔️ |
 | Shadow Warrior | CD | setmain.exe / sw.exe | ✔️ |
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
 | Shellshock | CD | dos4gw.exe | ✔️ |
