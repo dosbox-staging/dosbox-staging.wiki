@@ -18,19 +18,19 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Atlantis: The Lost Tales | CD | dos4gw.exe / atldos.exe | ✔️ | Works too with patch v3 |
 | Azrael's Tear | CD | dos4gw.exe / r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
-| Blood | CD | blood.exe | ✔️ | Ok too with patches 1.02 and above |
-| Caesar II | CD/GoG | ps.exe | ✔️ | 
+| Blood | CD | dos4gw.exe / blood.exe | ✔️ | Ok too with patches 1.02 and above |
+| Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
-| Carmageddon | CD | carma.exe | ✔️ | 
+| Carmageddon | CD | dos4gw.exe / carma.exe | ✔️ | 
 | City of Lost Children | CD | dos4gw.exe / cite.exe | ❌  | crash with DOS/32A |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe / cyb.exe | ✔️ |
-| Cybermage | CD | cm_lo.exe | ✔️ |
-| Deadline | CD | deadline.exe | ✔️ |
-| Descent I | CD/GoG | descentr.exe / setup.exe | ✔️ |
+| Cybermage | CD | dos4gw.exe / cm_lo.exe | ✔️ |
+| Deadline | CD | dos4gw.exe / deadline.exe | ✔️ |
+| Descent I | CD/GoG | descentr.exe | ✔️ |
 | Descent II | CD | descent2.exe / setup.exe | ✔️ |
 | Destruction Derby I | CD | dos4gw.exe / dd.exe | ✔️ |
 | Destruction Derby II | CD | dos4gw.exe / dd2.exe / dd2hires.exe | ✔️ |
@@ -41,7 +41,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Doom 2 | CD | doom2.exe | ✔️ |
 | Dreams to Reality | CD | dos4gw.exe / dreams.exe | ✔️ |
 | Duke Nukem 3D | CD | duke3d.exe | ✔️ |
-| Dungeon Keeper | CD/GoG | keeper.exe | ✔️ |
+| Dungeon Keeper | CD/GoG | dos4gw.exe / keeper.exe | ✔️ |
 | Earthworm Jim| GoG | ewj.exe | ✔️ |
 | Ecstatica | CD | dos4gw.exe | ❌  | crash with DOS/32A |
 | Ecstatica 2 | CD | dos4gw.exe / e2dos.exe | ❌  | crash with DOS/32A (during intro) |
