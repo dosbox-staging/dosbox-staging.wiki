@@ -16,7 +16,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Archimedean Dynasty | CD | dos4gw.exe | ✔️ | Alt name: Schleichfahrt |
 | Ascendancy | CD | dos4gw.exe / ascend.exe | ✔️ |
 | Atlantis: The Lost Tales | CD | dos4gw.exe / atldos.exe | ✔️ | Works too with patch v3 |
-| Azrael's Tear | CD | r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
+| Azrael's Tear | CD | dos4gw.exe / r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
 | Blood | CD | blood.exe | ✔️ | Ok too with patches 1.02 and above |
 | Caesar II | CD/GoG | ps.exe | ✔️ | 
