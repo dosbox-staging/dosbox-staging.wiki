@@ -6,14 +6,14 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Abuse | CD/GoG | abuse.exe | ✔️ |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
-| Afterlife | CD/GoG | alifedos.exe | ✔️ |
+| Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
 | [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | CD | genier.exe | ✔️ |
 | Albion | CD | dos4gw.exe / albion.exe / main.exe | ✔️ | DOS/32A mandatory |
 | Alien Incident | CD | dos4gw.exe | ✔️ |
 | Alien Rampage | GoG | rampage.exe | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
 | Archon Ultra | GoG | archon.exe | ✔️ | Only replace if using SB audio; leave 4GW for GUS audio
-| Archimedean Dynasty | CD | dos4gw.exe /  setup.exe | ✔️ | Alt name: Schleichfahrt |
+| Archimedean Dynasty | CD | dos4gw.exe / setup.exe | ✔️ | Alt name: Schleichfahrt |
 | Ascendancy | CD | dos4gw.exe / ascend.exe | ✔️ |
 | Atlantis: The Lost Tales | CD | dos4gw.exe / atldos.exe | ✔️ | Works too with patch v3 |
 | Azrael's Tear | CD | r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
