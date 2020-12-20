@@ -25,7 +25,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | City of Lost Children | CD | dos4gw.exe | ✔️  |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
-| Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
+| Conquest Earth | CD | dos4gw.exe / cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe | ✔️ |
 | Cybermage | CD | dos4gw.exe | ✔️ |
@@ -91,24 +91,24 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
-| Privateer 2 | CD | dos4gw.exe / dark.exe / osi.exe | ✔️ | ok too with patch v17 |
+| Privateer 2 | CD | dos4gw.exe | ✔️ | ok too with patch v17 |
 | [Pył](Config-file-examples#py%C5%82) | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
-| Quarantine 2 | CD | rw.exe | ✔️ |
+| Quarantine 2 | CD | dos4gw.exe | ✔️ |
 | Rama | CD | sier.exe | ❌ | crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
 | Realms of Arkania III | CD/GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
 | Rebel Assault | CD | dos4gw.exe | ✔️ | only possible after patching to 1.8 |
-| Redneck Rampage | CD | rr.exe / setmain.exe / rdhelp.exe  | ❌ | crash with DOS/32A |
-| Redneck Rampage 2 | CD | ra.exe / setmain.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
-| Ripper | CD | player.exe / ripper.exe / setup.exe | ✔️ | ok too with patch 1.05 |
-| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe    | ✔️ |
+| Redneck Rampage | CD | dos4gw.exe / rr.exe | ❌ | crash with DOS/32A |
+| Redneck Rampage 2 | CD | dos4gw.exe / ra.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
+| Ripper | CD | player.exe / ripper.exe | ✔️ | ok too with patch 1.05 |
+| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe | ✔️ |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | dos4gw.exe | ✔️ |
 | Screamer Rally | CD | dos4gw.exe | ✔️ |
 | Settlers | CD | intro.exe / sett.exe | ✔️ |
 | Settlers 2 | CD | dos4gw.exe | ✔️ |
-| Shadow Warrior | CD | setmain.exe / sw.exe | ✔️ |
+| Shadow Warrior | CD | sw.exe | ✔️ |
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
 | Shellshock | CD | dos4gw.exe | ✔️ |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
@@ -126,25 +126,25 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
 | Tekwar | CD | dos4gw.exe | ✔️ |
 | Terminal Velocity | CD/GoG | game.exe | ✔️ |
-| Terminator Future Shock | CD | install.exe / shock.exe / setup.exe | ❌  | crash with DOS/32A |
-| Terminator Skynet | CD | install.exe / skynet.exe / setup.exe | ❌  | crash with DOS/32A |
+| Terminator Future Shock | CD | shock.exe | ❌  | crash with DOS/32A |
+| Terminator Skynet | CD | dos4gw.exe / skynet.exe | ❌  | crash with DOS/32A |
 | Terra Nova | CD | __ff.exe / info.exe | ❌  | crash with DOS/32A |
 | The Elder Scrolls 2 Daggerfall | CD/GoG | fall.exe | ✔️ |
 | The Horde | GoG | horde.exe | ✔️ |
 | The Smurfs | GoG | smurfs.exe | ✔️ |
-| Theme Hospital | CD/GoG | hospital.exe | ✔️ |
+| Theme Hospital | CD/GoG | dos4gw.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Tomb Raider I | CD/GoG | dos4gw.exe | ✔️ |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | CD | tex3.exe or tex197.exe | ✔️ |
-| Versailles 1685 | CD | dos4gw.exe / versaill.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
+| Versailles 1685 | CD | dos4gw.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
 | Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
 | Witchaven I | CD | dos4gw.exe | ✔️ |
-| Witchaven II | CD | wh2.exe / setup.exe | ✔️ |
+| Witchaven II | CD | wh2.exe | ✔️ |
 | World of Aden Thunderscape | GoG | main.exe | ✔️ |
 | World Rally Fever | GoG | rolling.exe | ✔️ |
-| X-COM I | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| X-COM I | CD | dos4gw.exe | ✔️ | patch to latest version (1.4) |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
 | Z | CD | dos4gw.exe | ❌ | crash with DOS/32A |
