@@ -4,7 +4,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 
 | Game    | MT-32 | General MIDI | GUS "MIDI" | GUS "Native" | CDDA | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |     :---:     |
-| 7th Guest | ✔️ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| 7th Guest | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
