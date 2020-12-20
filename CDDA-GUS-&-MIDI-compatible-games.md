@@ -57,135 +57,135 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Extreme Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Whiplash |
-| FIFA (CD) | ❌ | ❌ | ❌ | ✔️ |
-| Flashback (CD) | ✔️ | ❌ | ❌ | ❌ |
-| Flying Tigers 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Fun Tracks | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
-| Future Dimensions | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Future Wars (CD) | ✔️ | ❌ | ❌ | ✔️ | Alt name: Voyageurs du Temps |
-| FX Fighter | ❌ | ❌ | ❌ | ✔️ |
-| Genewars | ❌ | ❌ | ❌ | ✔️ |
-| GTA | ❌ | ❌ | ❌ | ✔️ |
-| GTA: London 1969 | ❌ | ❌ | ❌ | ✔️ |
-| Heretic | ❌ | ✔️ | ✔️ | ❌ |
-| Hexen | ❌ | ✔️ | ✔️ | ❌ |
-| Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
-| Heroes of Might and Magic | ❌ | ❌ | ✔️ | ❌ |
-| Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ✔️ |
-| Horde | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| In Pursuit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Inherit the Earth: Quest for the Orb | ✔️ | ✔️ | ✔️ | ❌ |
-| Interpose | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Iron Seed | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ |
-| Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ |
-| Jazz Jackrabbit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| KGB | ✔️ | ❌ | ❌ | ❌ | Alt name: Conspiracy |
-| LBA | ✔️ | ❌ | ✔️ | ❌ |
-| LBA 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
-| Lemmings 3 | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
-| Lemmings 3D | ❌ | ✔️ | ✔️ | ✔️ | Alt name: 3D Lemmings |
-| Line War 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Lost Vikings | ✔️ | ✔️ | ❌ | ❌ |
-| Lost Vikings 2 | ❌ | ❌ | ❌ | ✔️ |
-| Magic Carpet | ✔️ | ✔️ | ❌ | ❌ |
-| Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ✔️ |
-| Martian Memorandum | ✔️ | ❌ | ❌ | ❌ |
-| Master of Orion | ✔️ | ✔️ | ❌ | ❌ |
-| Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ |
-| MechWarrior 2 | ✔️ | ✔️ | ✔️ | ✔️ |
-| MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ✔️ |
-| Micro Machines 2 | ❌ | ❌ | ❌ | ✔️ |
-| Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
-| [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Orion Burger | ❌ | ✔️ | ✔️ | ❌ |
-| Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ |
-| Pinball Dreams | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Pinball Dreams 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Pinball World | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Psycho Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Pirates! Gold | ✔️ | ❌ | ❌ | ❌ |
-| Prehistorik | ✔️ | ❌ | ❌ | ❌ |
-| Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ |
-| Prisoner of the Ice | ❌ | ❌ | ✔️ | ✔️ |
-| Quake | ❌ | ❌ | ❌ | ✔️ |
-| Quarantine | ❌ | ❌ | ❌ | ✔️ |
-| Quarantine 2 | ❌ | ❌ | ❌ | ✔️ |
-| Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ |
-| Rampart | ✔️ | ❌ | ❌ | ❌ |
-| Rayman | ❌ | ❌ | ❌ | ✔️ |
-| Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
-| Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Realms of Arkania: Star Trail |
-| Realms of Arkania III | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
-| Redneck Rampage | ❌ | ❌ | ❌ | ✔️ |
-| Redneck Rampage 2 | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
-| Return of the Phantom | ✔️ | ❌ | ❌ | ❌ |
-| Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ |
-| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ |
-| Screamer | ❌ | ❌ | ❌ | ✔️ |
-| Screamer 2 | ❌ | ❌ | ❌ | ✔️ |
-| Screamer Rally | ❌ | ❌ | ❌ | ✔️ |
-| Secret of Monkey Island | ✔️ | ❌ | ❌ | ❌ |
-| Secret of Monkey Island 2 | ✔️ | ❌ | ❌ | ❌ |
-| Settlers | ✔️ | ❌ | ❌ | ❌ |
-| Settlers 2 | ✔️ | ✔️ | ✔️ | ✔️ |
-| Shadow Warrior | ❌ | ❌ | ❌ | ✔️ |
-| Shadowcaster | ❌ | ✔️ | ❌ | ❌ |
-| Shellshock | ❌ | ❌ | ❌ | ✔️ |
-| Silverball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ |
-| Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ✔️ |
-| Star Control 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ |
-| Star Gunner | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ |
-| Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ |
-| Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ |
-| Stonekeep | ❌ | ✔️ | ❌ | ❌ |
-| Strife | ❌ | ✔️ | ✔️ | ❌ |
-| Super Frog | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Super Stardust | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ |
-| Syndicate Wars | ❌ | ❌ | ❌ | ✔️ |
-| System Shock | ❌ | ✔️ | ❌ | ❌ |
-| Tekwar | ✔️ | ✔️ | ✔️ | ✔️ |
-| Terminator 2 | ✔️ | ❌ | ❌ | ❌ | Run the game with: `C:\>TERM.EXE R` |
-| Terminator Future Shock | ✔️ | ✔️ | ✔️ | ❌ |
-| Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ |
-| Terminator Skynet | ✔️ | ✔️ | ✔️ | ❌ |
-| Terra Nova | ❌ | ✔️ | ✔️ | ❌ |
-| Theme Hospital | ❌ | ✔️ | ✔️ | ❌ |
-| Tie Fighter | ✔️ | ✔️ | ✔️ | ❌ |
-| Time Commando | ❌ | ✔️ | ✔️ | ✔️ |
-| Tomb Raider | ❌ | ❌ | ❌ | ✔️ |
-| Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ |
-| Turrican 2 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Ultima VII | ✔️ | ❌ | ❌ | ❌ | GUS and General MIDI available with a patch |
-| Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ |
-| Ultima VIII | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
-| Ultima Underworld | ✔️ | ❌ | ❌ | ❌ |
-| Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ |
-| [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ |
-| Utopia | ✔️ | ❌ | ❌ | ❌ |
-| Vanguard | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ |
-| Warcraft | ❌ | ✔️ | ✔️ | ❌ |
-| Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ |
-| Wing Commander | ✔️ | ❌ | ❌ | ❌ |
-| [Wing Commander 2](Config-file-examples#wing-commander-2) | ✔️ | ❌ | ❌ | ❌ |
-| Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ |
-| Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ |
-| Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ |
-| Wipeout | ❌ | ❌ | ❌ | ✔️ |
-| Witchaven | ✔️ | ✔️ | ✔️ | ❌ |
-| Witchaven 2 : Blood Vengeance | ✔️ | ✔️ | ✔️ | ❌ |
-| Worms | ❌ | ❌ | ❌ | ✔️ |
-| X-COM | ✔️ | ✔️ | ✔️ | ❌ | Alt Name: UFO |
-| X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ |
-| X-Wing | ✔️ | ✔️ | ❌ | ❌ |
-| Xixit | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Z | ✔️ | ✔️ | ✔️ | ❌ |
-| Zone 66 | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Whiplash |
+| FIFA (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Flying Tigers 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Fun Tracks | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
+| Future Dimensions | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | Alt name: Voyageurs du Temps |
+| FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Genewars | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| GTA: London 1969 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Heretic | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Hexen | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
+| Heroes of Might and Magic | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Horde | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| In Pursuit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Inherit the Earth: Quest for the Orb | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Interpose | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Iron Seed | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | Alt name: Conspiracy |
+| LBA | ✔️ | ❌ | ✔️ | ❌ | ❌ |
+| LBA 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
+| Lemmings 3 | ❌ | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
+| Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
+| Line War 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Lost Vikings | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Lost Vikings 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Master of Orion | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| MechWarrior 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
+| [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Pinball Dreams | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Pinball Dreams 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Psycho Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ✔️ |
+| Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Quarantine 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Rampart | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Rayman | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
+| Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Realms of Arkania: Star Trail |
+| Realms of Arkania III | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
+| Redneck Rampage | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Redneck Rampage 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
+| Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Screamer 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Screamer Rally | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Secret of Monkey Island | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Secret of Monkey Island 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Settlers | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Settlers 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | No music if GUS selected as music card. Bug? |
+| Shadow Warrior | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Shadowcaster | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Shellshock | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |
+| Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Star Gunner | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Stonekeep | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Strife | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Super Frog | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Super Stardust | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Tekwar | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Terminator 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | Run the game with: `C:\>TERM.EXE R` |
+| Terminator Future Shock | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Terminator Skynet | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Terra Nova | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Theme Hospital | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Tie Fighter | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Time Commando | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| Tomb Raider | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Ultima VII | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS and General MIDI available with a patch |
+| Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Ultima VIII | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Utopia | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Vanguard | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Warcraft | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| [Wing Commander 2](Config-file-examples#wing-commander-2) | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Wipeout | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Witchaven | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Witchaven 2 : Blood Vengeance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Worms | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| X-COM | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt Name: UFO |
+| X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| X-Wing | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Xixit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Z | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Zone 66 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 
 [GUS Native]: Gravis-Ultrasound-(GUS)#gus-native-games
