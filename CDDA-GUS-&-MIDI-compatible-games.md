@@ -2,61 +2,61 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 
 This is not exhaustive hence feel free to participate in adding more games. _There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)._
 
-| Game    | MT-32 | General MIDI | [GUS](Gravis-Ultrasound-(GUS)) | CDDA | Comments |
-|     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |
-| 7th Guest | ✔️ | ✔️ | ❌ | ❌ |
-| 11th Hour | ✔️ | ✔️ | ✔️ | ❌ |
-| Abuse | ❌ | ✔️ | ❌ | ❌ |
-| Acid Tetris | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
-| Albion | ✔️ | ✔️ | ✔️ | ❌ |
-| Alien Incident | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ |
-| Alone in the Dark (CD) | ❌ | ❌ | ❌ | ✔️ |
-| Alone in the Dark 2 (CD) | ❌ | ❌ | ❌ | ✔️ |
-| Alone in the Dark 3 | ❌ | ❌ | ❌ | ✔️ |
-| Amok | ❌ | ❌ | ❌ | ✔️ |
-| Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ |
-| Archimedean Dynasty | ❌ | ❌ | ❌ | ✔️ |
-| Archon Ultra | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Axia | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ |
-| Batman Forever | ❌ | ❌ | ❌ | ✔️ |
-| Battle Chess (CD) | ❌ | ❌ | ❌ | ✔️ |
-| Betrayal at Krondor | ✔️ | ✔️ | ❌ | ✔️ |
-| Bioforge | ❌ | ✔️ | ❌ | ❌ | GUS (MIDI) available with a patch |
-| Blood | ❌ | ✔️ | ✔️ |✔️ |
-| Caesar II | ✔️ | ✔️ | ✔️ | ❌ |
-| Carmageddon | ❌ | ❌ | ❌ | ✔️ |
-| Chuck Yeager (GUS edition) | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| City of Lost Children | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
-| Colonization | ✔️ | ✔️ | ❌ | ❌ |
-| Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ✔️ |
-| Constructor | ✔️ | ✔️ | ✔️ | ❌ |
-| Cybermage | ❌ | ✔️ | ❌ | ❌ |
-| Darklands | ✔️ | ❌ | ❌ | ❌ |
-| Darksun | ✔️ | ✔️ | ❌ | ❌ |
-| Darksun 2 | ❌ | ❌ | ❌ | ✔️ |
-| Death Rally | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Descent I | ❌ | ✔️ | ✔️ | ❌ |
-| Descent II | ❌ | ✔️ | ✔️ | ✔️ |
-| [Doom I](Config-file-examples#doom) | ❌ | ✔️ | ✔️ | ❌ |
-| Doom II | ❌ | ✔️ | ✔️ | ❌ |
-| DragonSphere | ✔️ | ❌ | ❌ | ❌ |
-| Dreams to Reality | ❌ | ❌ | ❌ | ✔️ |
-| Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ |
-| Dune (CD) | ✔️ | ❌ | ❌ | ❌ |
-| Dune 2 | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
-| Dungeon Keeper | ❌ | ❌ | ❌ | ✔️ |
-| Earthsiege | ✔️ | ✔️ | ❌ | ❌ |
-| Ecstatica | ❌ | ✔️ | ✔️ | ❌ |
-| Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ |
-| Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ |
-| Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ |
-| Epic Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Extreme Pinball | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Fade to Black | ✔️ | ✔️ | ✔️ | ❌ |
-| Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ |
+| Game    | MT-32 | General MIDI | GUS "MIDI" | GUS "Native" | CDDA | Comments |
+|     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |     :---:     |
+| 7th Guest | ✔️ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| 11th Hour | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Albion | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Alien Incident | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Alone in the Dark (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Alone in the Dark 2 (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Alone in the Dark 3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Amok | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Archimedean Dynasty | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Archon Ultra | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Axia | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
+| Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Carmageddon | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| City of Lost Children | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
+| Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |
+| Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| [Doom I](Config-file-examples#doom) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Dune 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Epic Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Extreme Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Fade to Black | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | Alt name: Whiplash |
 | FIFA (CD) | ❌ | ❌ | ❌ | ✔️ |
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ |
