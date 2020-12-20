@@ -8,17 +8,17 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | dos4gw.exe | ✔️ |
 | [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | CD | genier.exe | ✔️ |
-| Albion | CD | dos4gw.exe / albion.exe / main.exe | ✔️ | DOS/32A mandatory |
+| Albion | CD | dos4gw.exe | ✔️ | DOS/32A mandatory |
 | Alien Incident | CD | dos4gw.exe | ✔️ |
 | Alien Rampage | GoG | rampage.exe | ✔️ |
 | Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
 | Archon Ultra | GoG | archon.exe | ✔️ | Only replace if using SB audio; leave 4GW for GUS audio
 | Archimedean Dynasty | CD | dos4gw.exe | ✔️ | Alt name: Schleichfahrt |
 | Ascendancy | CD | dos4gw.exe | ✔️ |
-| Atlantis: The Lost Tales | CD | dos4gw.exe / atldos.exe | ✔️ | Works too with patch v3 |
-| Azrael's Tear | CD | dos4gw.exe / r.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
+| Atlantis: The Lost Tales | CD | dos4gw.exe | ✔️ | Works too with patch v3 |
+| Azrael's Tear | CD | dos4gw.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
-| Blood | CD | dos4gw.exe / blood.exe | ✔️ | Ok too with patches 1.02 and above |
+| Blood | CD | dos4gw.exe | ✔️ | Ok too with patches 1.02 and above |
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
@@ -27,31 +27,31 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
 | Constructor | CD | dos4gw.exe | ❌ | crash with DOS/32A |
-| Cyberia | CD | dos4gw.exe / cyb.exe | ✔️ |
-| Cybermage | CD | dos4gw.exe / cm_lo.exe | ✔️ |
-| Deadline | CD | dos4gw.exe / deadline.exe | ✔️ |
+| Cyberia | CD | dos4gw.exe | ✔️ |
+| Cybermage | CD | dos4gw.exe | ✔️ |
+| Deadline | CD | dos4gw.exe | ✔️ |
 | Descent I | CD/GoG | descentr.exe | ✔️ |
 | Descent II | CD | descent2.exe | ✔️ |
-| Destruction Derby I | CD | dos4gw.exe / dd.exe | ✔️ |
-| Destruction Derby II | CD | dos4gw.exe / dd2.exe / dd2hires.exe | ✔️ |
+| Destruction Derby I | CD | dos4gw.exe | ✔️ |
+| Destruction Derby II | CD | dos4gw.exe | ✔️ |
 | Discworld | GoG | dwb.exe | ✔️ |
 | Disney's The Jungle Book| GoG | jungle.exe | ✔️ |
 | Disney's The Lion King | GoG | lionking.exe | ✔️ |
 | [Doom I](Config-file-examples#doom) | CD/GoG | doom.exe | ✔️ |
 | Doom 2 | CD | doom2.exe | ✔️ |
-| Dreams to Reality | CD | dos4gw.exe / dreams.exe | ✔️ |
+| Dreams to Reality | CD | dos4gw.exe | ✔️ |
 | Duke Nukem 3D | CD | duke3d.exe | ✔️ |
-| Dungeon Keeper | CD/GoG | dos4gw.exe / keeper.exe | ✔️ |
+| Dungeon Keeper | CD/GoG | dos4gw.exe | ✔️ |
 | Earthworm Jim| GoG | ewj.exe | ✔️ |
 | Ecstatica | CD | dos4gw.exe | ❌  | crash with DOS/32A |
-| Ecstatica 2 | CD | dos4gw.exe / e2dos.exe | ❌  | crash with DOS/32A (during intro) |
+| Ecstatica 2 | CD | dos4gw.exe | ✔️ |
 | Exhumed | CD | dos4gw.exe | ✔️ |  Alt name: Powerslave |
-| Fade to Black | CD | delphine.exe | ✔️ |
-| Fallout | CD/GoG | fallout.exe | ✔️ |
+| Fade to Black | CD | dos4gw.exe | ✔️ |
+| Fallout | CD/GoG | dos4gw.exe | ✔️ |
 | Fatal Racing | CD | fatal.exe / process.exe | ❌ | Alt name: Whiplash - crash with DOS/32A |
-| FIFA 97 | CD | fifados.exe | ✔️ |
-| Fun Tracks | CD | maindos.exe | ✔️ | Alt name: Ignition |
-| FX Fighter | CD | dos4gw.exe / fight.exe | ✔️ |
+| FIFA 97 | CD | fifados.exe | ✔️ | Don't alter dos4gw.exe |
+| Fun Tracks | CD | dos4gw.exe | ✔️ | Alt name: Ignition |
+| FX Fighter | CD | dos4gw.exe | ✔️ |
 | Genewars | CD | dos4gw.exe | ✔️ |
 | Great Naval Battles Vol IV Burning Steel | GoG | gnb4.exe | ✔️ |
 | GTA | CD | dos4gw.exe / gta8.exe / gta24.exe / gtafx.exe | ✔️ | 
@@ -64,30 +64,29 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Hi-Octane | CD | dos4gw.exe | ✔️ |
 | IndyCar Series | GoG | indycar.exe | ✔️ |
 | Jagged Alliance | CD/GoG | dos4gw.exe / ja.exe | ✔️ |
-| Jagged Alliance Deadly Games | CD/GoG | dg.exe | ✔️ |
+| Jagged Alliance Deadly Games | CD/GoG | dos4gw.exe / dg.exe | ✔️ |
 | Jungle Strike | GoG | playgdv.exe | ✔️ |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
 | LBA | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | LBA 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
-| Lighthouse | CD | sier.exe | ❌ | crash with DOS/32A |
+| Lighthouse | CD | dos4gw.exe | ✔️ |
 | Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't patch `thevoice.exe` (sound setup) or it won't run |
 | Magic Carpet | CD/GoG | dos4gw.exe | ✔️ |
 | Magic Carpet 2 | CD/GoG | dos4gw.exe | ✔️ |
-| MAX | CD/GoG | max104.exe / maxrun.exe | ✔️ | Alt name: Mechanized Assault & Exploration |
-| Master of Orion 2 | CD | orion2.exe / setsound.exe | ✔️ |
-| MDK | CD/GoG | mdk.exe | ✔️ |
+| MAX | CD/GoG | dos4gw.exe | ✔️ | Alt name: Mechanized Assault & Exploration |
+| Master of Orion 2 | CD | orion2.exe | ✔️ |
+| MDK | CD/GoG | dos4gw.exe | ✔️ |
 | MechWarrior 2 | CD | dos4gw.exe | ✔️ | 
 | MechWarrior 2 Mercenaries | CD | dos4gw.exe | ✔️ | 
 | Mega Man X | GoG | mmxrun.exe | ✔️ |
 | Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
-| Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe / mm2.exe / \_mm2_.exe | ✔️ |
-| MDK | CD/GoG | mdk.exe | ✔️ |
+| Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
 | Need for Speed | CD | dos4gw.exe | ❌ | crash with DOS/32A |
-| Network Q RAC Rally Championship | CD | dos4gw.exe / ral.exe | ✔️ |
+| Network Q RAC Rally Championship | CD | dos4gw.exe | ✔️ |
 | NHL 95 | GoG | hockey.exe | ✔️ |
 | [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | CD | dos4gw.exe | ✔️ |
-| Orion Burger | CD | burger.exe / setup.exe | ✔️ |
+| Orion Burger | CD | burger.exe | ✔️ |
 | Pandora Directive | CD | tex4.exe | ✔️ |
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
@@ -135,7 +134,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | The Smurfs | GoG | smurfs.exe | ✔️ |
 | Theme Hospital | CD/GoG | hospital.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
-| Tomb Raider I | CD/GoG | tomb.exe | ✔️ |
+| Tomb Raider I | CD/GoG | dos4gw.exe | ✔️ |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | CD | tex3.exe or tex197.exe | ✔️ |
 | Versailles 1685 | CD | dos4gw.exe / versaill.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
