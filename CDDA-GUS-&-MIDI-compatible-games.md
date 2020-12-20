@@ -8,7 +8,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | 11th Hour | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Alien Incident | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -24,7 +24,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
-| Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Carmageddon | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -46,7 +46,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Dune 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Dune 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -163,7 +163,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Ultima VII | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS and General MIDI available with a patch |
 | Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Ultima VIII | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS (MIDI) available with a patch |
+| Ultima VIII | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
