@@ -18,7 +18,9 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Atlantis: The Lost Tales | CD | dos4gw.exe | ✔️ | Works too with patch v3 |
 | Azrael's Tear | CD | dos4gw.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
+| Big Red Racing | CD | dos4gw.exe | ✔️ |
 | Blood | CD | dos4gw.exe | ✔️ | Ok too with patches 1.02 and above |
+| Bud Tucker in Double Trouble | CD | dos4gw.exe | ✔️ |
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
@@ -92,6 +94,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
 | Privateer 2 | CD | dos4gw.exe | ✔️ | ok too with patch v17 |
+| Pro Pinball 2: Timeshock! | CD | dos4gw.exe | ✔️ |
 | [Pył](Config-file-examples#py%C5%82) | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
 | Quarantine 2 | CD | dos4gw.exe | ✔️ |
