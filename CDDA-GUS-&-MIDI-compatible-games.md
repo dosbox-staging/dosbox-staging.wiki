@@ -24,6 +24,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
+| Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -94,6 +95,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| MechWarrior | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -109,6 +111,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ✔️ |
+| Pro Pinball 2: Timeshock! | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
