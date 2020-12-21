@@ -21,7 +21,7 @@ List of DOSBox forks:
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - **(active)** [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US) - Android Port  
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
-  - DOSBox Pure - ([YouTube](https://www.youtube.com/watch?v=svL6rzmr1E4)) - there's no code available, smells like vaporware
+  - [DOSBox Pure](https://github.com/schellingb/dosbox-pure)
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
