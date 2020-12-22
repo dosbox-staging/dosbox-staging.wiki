@@ -34,6 +34,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -164,6 +165,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Tomb Raider | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Tyrian | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Ultima VII | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS and General MIDI available with a patch |
 | Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Ultima VIII | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
@@ -172,6 +174,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Utopia | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Vanguard | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Veil of Darkness | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Warcraft | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
