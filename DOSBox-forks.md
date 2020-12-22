@@ -20,8 +20,10 @@ List of DOSBox forks:
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - **(active)** [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US) - Android Port  
+  - *(active)* [DOSBox Pure](https://github.com/schellingb/dosbox-pure)
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
-  - [DOSBox Pure](https://github.com/schellingb/dosbox-pure)
+  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
+    - **(active)** [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
@@ -60,8 +62,6 @@ List of DOSBox forks:
   - (dead) [DosBox for the GP2X](https://bjimba.blogspot.com/2006/02/dosbox-for-gp2x.html) ([wiki link](http://wiki.gp2x.org/articles/d/o/s/DOSBox.html)) - GP2X port
     - (dead) [DosBox for GP2x Wiz](http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198) - GP2X Wiz port
       - (dead) [Dosbox for GP2x Caanoo](http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826) - GP2x Caanoo port
-  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
-    - **(active)** [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - (dead) DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
   - (dead) DosBox-Addons ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
   - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
