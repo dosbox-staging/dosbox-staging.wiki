@@ -24,11 +24,12 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
+| Chewy Esc from F5 | CD | dos4gw.exe | ✔️ | 
 | City of Lost Children | CD | dos4gw.exe | ✔️  |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | dos4gw.exe / cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
-| Constructor | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| Constructor | CD | dos4gw.exe / game.exe | ❌ | crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe | ✔️ |
 | Cybermage | CD | dos4gw.exe | ✔️ |
 | Deadline | CD | dos4gw.exe | ✔️ |
