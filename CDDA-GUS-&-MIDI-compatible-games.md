@@ -140,6 +140,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |
+| Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ | Start the game with `STARCON.EXE /S:mt32` |
 | Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Star Gunner | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
