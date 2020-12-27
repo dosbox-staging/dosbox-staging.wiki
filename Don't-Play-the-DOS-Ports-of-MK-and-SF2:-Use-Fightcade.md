@@ -13,9 +13,9 @@
 
 * Before opening Fightcade 2 or fcadefbneo.exe, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure those peripherals within either place.  You can also play fighting games with your keyboard, though that is not recommended.
 
-4) After fcadefbneo.exe is open and running, press F5 to configure your controls, then press F6 and point the program to your ROMs folder by pressing "ROMs Dirs".  
+4) After fcadefbneo.exe is open and running, press F6 and point the program to your ROMs folder by pressing "ROMs Dirs".  
 
-5) After configuring your ROMs directory, under Options, tick the "Show Available" checkbox.  If your roms appear in this list, the games will run correctly.  If they do not, find the correct rom versions that will. Once you have made sure your roms are working and your controls are set up to your own liking, close FBNeo.
+5) After configuring your ROMs directory, under Options, tick the "Show Available" checkbox.  If your roms appear in this list, the games will run correctly.  If they do not, find the correct rom versions that will. Once you have made sure your roms are working and your controls are set up to your own liking by pressing F5, close FBNeo.  
 
 * **Please note that Dosbox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself**.
 * **Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
