@@ -74,16 +74,17 @@ _Recommended soundfonts are with gaming in mind._
 | Name                | Size (MiB) | License                                    | Free | Recommended | Packages
 |--                   | :---:     |--                                          | :---: |    :---:    |--
 | [Arachno]           | 155       | "free" for non-commercial use              | ❌ |  ✔️          | AUR: `soundfont-arachno`
-| [Crisis GM]         | 1570      | "free" for home use, paid otherwise        | ❌ |               | -
+| [Crisis GM]         | 1570      | "free" for home use, paid otherwise        | ❌ |              | -
 | [FatBoy]            | 316       | "free" for non-commercial use, share-alike | ❌ |              | AUR: `soundfont-fatboy`
 | FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [repology: fluid]
 | [GeneralUser]       | 31        | custom license                             | ✔️ |              | [repology: generaluser]
 | [Musyng Kite]       | 990       | [CC BY-SA 3.0]                             | ✔️ |              | ?
 | [OmegaGMGS2]        | 278       | "free" to download                         | ❌ |              | -
 | [Patch93's SC-55]   | 45        | *legally grey area*                        | ❌ |              | -
+| [Trevor0402's SC-55] | 10       | *legally grey area*                        | ❌ |              | -
 | [SGM-NicePianosGuitarsBass] | 310 | missing license                          | ❌ |   ❌         | -
 | [SGM-Sal-Guit-Bass]         | 520 | missing license                          | ❌ |   ❌         | -
-| [SGM-YamahaGrand-Guit-Bass] | 538 | missing license                          | ❌ |  ✔️          |
+| [SGM-YamahaGrand-Guit-Bass] | 538 | missing license                          | ❌ |   ✔️         |
 | [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | AUR: `soundfont-toh`
 | [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | AUR: `soundfont-titanic`
 
@@ -95,6 +96,7 @@ _Recommended soundfonts are with gaming in mind._
 [Musyng Kite]: https://www.kvraudio.com/forum/viewtopic.php?t=351893
 [OmegaGMGS2]: https://musescore.org/en/node/109371
 [Patch93's SC-55]: https://musical-artifacts.com/artifacts/1228
+[Trevor0402's SC-55]: https://www.doomworld.com/forum/topic/118828-the-most-accurate-sc-55-soundfont-out-now/
 [repology: fluid]: https://repology.org/project/fluid-soundfont/versions
 [repology: generaluser]: https://repology.org/project/generaluser-soundfont/versions
 [SGM-NicePianosGuitarsBass]: https://drive.google.com/file/d/1WJuNdjHXUF7n9D7jPykZOOvIsU3q6i3g/view?usp=sharing
