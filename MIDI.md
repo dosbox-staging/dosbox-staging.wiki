@@ -73,20 +73,21 @@ _Recommended soundfonts are with gaming in mind._
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Packages
 |--                   | :---:     |--                                          | :---: |    :---:    |--
-| [Arachno]           | 155       | "free" for non-commercial use              | ❌ |  ✔️          | AUR: `soundfont-arachno`
-| [Crisis GM]         | 1570      | "free" for home use, paid otherwise        | ❌ |              | -
-| [FatBoy]            | 316       | "free" for non-commercial use, share-alike | ❌ |              | AUR: `soundfont-fatboy`
-| FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [repology: fluid]
-| [GeneralUser]       | 31        | custom license                             | ✔️ |              | [repology: generaluser]
+| FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [![Packaging status](https://repology.org/badge/tiny-repos/fluid-soundfont.svg)](https://repology.org/project/fluid-soundfont/versions)
+| [GeneralUser]       | 31        | custom license                             | ✔️ |              | [![Packaging status](https://repology.org/badge/tiny-repos/generaluser-soundfont.svg)](https://repology.org/project/generaluser-soundfont/versions)
+| [FatBoy]            | 316       | "free" for non-commercial use, share-alike | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-fatboy.svg)](https://repology.org/project/soundfont-fatboy/versions)
+| [Arachno]           | 155       | "free" for non-commercial use              | ❌ |  ✔️          | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-arachno.svg)](https://repology.org/project/soundfont-arachno/versions)
+| [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-toh.svg)](https://repology.org/project/soundfont-toh/versions)
+| [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-titanic.svg)](https://repology.org/project/soundfont-titanic/versions)
 | [Musyng Kite]       | 990       | [CC BY-SA 3.0]                             | ✔️ |              | ?
+| [Crisis GM]         | 1570      | "free" for home use, paid otherwise        | ❌ |              | -
 | [OmegaGMGS2]        | 278       | "free" to download                         | ❌ |              | -
 | [Patch93's SC-55]   | 45        | *legally grey area*                        | ❌ |              | -
 | [Trevor0402's SC-55] | 10       | *legally grey area*                        | ❌ |              | -
 | [SGM-NicePianosGuitarsBass] | 310 | missing license                          | ❌ |   ❌         | -
 | [SGM-Sal-Guit-Bass]         | 520 | missing license                          | ❌ |   ❌         | -
 | [SGM-YamahaGrand-Guit-Bass] | 538 | missing license                          | ❌ |   ✔️         |
-| [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | AUR: `soundfont-toh`
-| [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | AUR: `soundfont-titanic`
+
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
