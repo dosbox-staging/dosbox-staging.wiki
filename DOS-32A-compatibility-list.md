@@ -26,6 +26,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
 | Chewy Esc from F5 | CD | dos4gw.exe | ✔️ | 
 | City of Lost Children | CD | dos4gw.exe | ✔️  |
+| Clif Danger | CD | dos4gw.exe | ✔️ |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Conquest Earth | CD | dos4gw.exe / cemarker.exe / cestart.exe | ❌ | crash with DOS/32A |
@@ -70,6 +71,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Jagged Alliance Deadly Games | CD/GoG | dos4gw.exe / dg.exe | ✔️ |
 | Jungle Strike | GoG | playgdv.exe | ✔️ |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
+| Lands of Lore 2 | CD | lolg.dat | ✔️ |
 | LBA | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | LBA 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
 | Lighthouse | CD | dos4gw.exe | ✔️ |
