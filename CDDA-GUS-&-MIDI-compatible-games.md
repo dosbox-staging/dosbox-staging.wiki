@@ -24,6 +24,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
+| Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
@@ -32,6 +33,7 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | City of Lost Children | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ |
@@ -84,6 +86,8 @@ This is not exhaustive hence feel free to participate in adding more games. _The
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | Alt name: Conspiracy |
+| Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | LBA | ✔️ | ❌ | ✔️ | ❌ | ❌ |
 | LBA 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
 | Lemmings 3 | ❌ | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
