@@ -17,7 +17,7 @@ ICC's reports lead to a handful of small changes in the GUS feature branch that 
 Intel allows their compiler to be used for non-commercial purposes.
 Fill out the application here: https://registrationcenter.intel.com/en/forms/?programid=OPNSRC&productid=2908 , and Intel will respond within a week with your license.
 
-## Offline installer direct downloads:
+## Offline Installers
 
 - Linux: [Parallel Studio XE Professional 2020 Update 4](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17114/parallel_studio_xe_2020_update4_professional_edition.tgz)
 
