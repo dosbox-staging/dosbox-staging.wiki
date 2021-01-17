@@ -4,7 +4,7 @@
 
 Intel's proprietary compiler (ICC) generates optimized code for IA-32 and Intel 64 architectures, and non-optimized code for non-Intel but compatible processors, such as certain AMD processors [[Wikipedia Intel C++ Compiler](https://en.wikipedia.org/wiki/Intel_C%2B%2B_Compiler)].
 
-### Context to dosbox-staging
+### Context to DOSBox Staging
 
 Of notable value is that ICC generates helpful reports for why it could (or couldn't) optimize or vectorize a particular chunk of code or loop. These reports, combined with its [Advisor](https://software.intel.com/content/www/us/en/develop/tools/advisor.html) tool, can provide insight on how to make small adjustments that allow GCC, Clang, and the Visual Studio (compilers we _do_ care about) to better optimize the code.
 
@@ -16,6 +16,16 @@ ICC's reports lead to a handful of small changes in the GUS feature branch that 
 
 Intel allows their compiler to be used for non-commercial purposes.
 Fill out the application here: https://registrationcenter.intel.com/en/forms/?programid=OPNSRC&productid=2908 , and Intel will respond within a week with your license.
+
+## Offline installer direct downloads:
+
+- Linux: [Parallel Studio XE Professional 2020 Update 4](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17114/parallel_studio_xe_2020_update4_professional_edition.tgz)
+
+- Linux: [vTune](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17388/l_oneapi_vtune_p_2021.1.1.61_offline.sh) and [Collector](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17388/vtune_profiler_2021.1.1_target_collector.tar.gz) 2021
+
+- MacOS: [vTune](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17386/m_oneapi_vtune_p_2021.1.1.62_offline.dmg) and [Collector](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17386/vtune_profiler_2021.1.1_target_collector.tar.gz) 2021
+
+- Windows: [vTune](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17452/w_oneapi_vtune_p_2021.1.1.68_offline.exe) and [Collector](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17452/vtune_profiler_2021.1.1_target_collector.tar.gz) 2021
 
 ## Installing the Compiler
 
