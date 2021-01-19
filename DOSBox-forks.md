@@ -5,7 +5,7 @@
 
 List of DOSBox forks:
 
-- **(active)** [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
+- **(active)** [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/)) - *trunk is active, but there was no major release for almost 11 years now…*
   - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** 😊
     - [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox-staging) - backend for MadTheSane's Boxer
   - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
