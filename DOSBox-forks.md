@@ -6,13 +6,14 @@
 List of DOSBox forks:
 
 - **(active)** [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/))
-  - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ;)
+  - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** 😊
     - [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox-staging) - backend for MadTheSane's Boxer
   - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
+  - **(very active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
   - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
-  - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
+  - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure)
   - (dead) [Boxer](http://boxerapp.com/)
     - **(very active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
   - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
@@ -20,25 +21,25 @@ List of DOSBox forks:
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - **(active)** [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US) - Android Port  
-  - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure)
-  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
-    - **(active)** [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
-  - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
   - [DOSBox SVN-lfn](http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html) ([SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer shifted development to DOSBox-X
-  - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
+  - (dead) [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
+    - [js-dos](https://github.com/caiiiycuk/js-dos)
+    - [DOSee](https://github.com/bengarrett/DOSee)
+  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
+    - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; source code for newer versions available after making a small donation
     - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDos ([source](https://www.vdos.info/reviews_links.html))
     - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
+  - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
+  - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - (dormant) [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
   - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - (dead) [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
-  - (dead) [DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used on Internet Archive
-    - [js-dos](https://github.com/caiiiycuk/js-dos)
   - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
   - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
     - (dead) [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
