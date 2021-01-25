@@ -20,7 +20,9 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 ## Quake 1:  
 
 * [Quakespasm](http://quakespasm.sourceforge.net/download.htm) 
+* [Quakespasm-Spiked](https://github.com/Shpoike/Quakespasm/tags)
 * [Darkplaces](https://icculus.org/twilight/darkplaces/download.html)
+* [FTE-QW](https://fte.triptohell.info/downloads)
 * [Nquake (Multiplayer Only)](https://www.nquake.com/)
 * [Quakeworld Discord Channel](http://discord.quake.world/)
 * [Quaddicted: Custom Quake 1 Levels](https://www.quaddicted.com/)
