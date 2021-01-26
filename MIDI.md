@@ -82,6 +82,7 @@ _Recommended soundfonts are with gaming in mind._
 | [Musyng Kite]       | 990       | [CC BY-SA 3.0]                             | ✔️ |              | ?
 | [Crisis GM]         | 1570      | "free" for home use, paid otherwise        | ❌ |              | -
 | [OmegaGMGS2]        | 278       | "free" to download                         | ❌ |              | -
+| [HEDSound MT32/CM32L as SF2] | 480 | Free for all use-cases |  ✔️  |              | -
 | [Patch93's SC-55]   | 45        | *legally grey area*                        | ❌ |              | -
 | [Trevor0402's SC-55] | 10       | *legally grey area*                        | ❌ |              | -
 | [SGM-NicePianosGuitarsBass] | 310 | missing license                          | ❌ |   ❌         | -
@@ -94,6 +95,7 @@ _Recommended soundfonts are with gaming in mind._
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
 [FatBoy]: https://fatboy.site/
 [GeneralUser]: http://schristiancollins.com/generaluser.php
+[HEDSound MT32/CM32L as SF2]: https://www.hedsound.com/2019/06/mt32-cm64l-sf2-for-everyone.html
 [Musyng Kite]: https://www.kvraudio.com/forum/viewtopic.php?t=351893
 [OmegaGMGS2]: https://musescore.org/en/node/109371
 [Patch93's SC-55]: https://musical-artifacts.com/artifacts/1228
