@@ -206,18 +206,19 @@ on the table provided they meet this requirement.
 ### It Shall Be Packed in a Consistent Order
 
 The packing process should follow a consistent order such that unchanged
-sequences of files will result in packed blocks being the same in content. 
-Likewise, updated files will result in some number of changed blocks.
-The resulting binary file will then be suitable for block-level delta
-transfer, such as using the cross-platform and open zsync protocol.
+sequences of files will result in the same sequence of packed blocks
+but possibly at a different starting position within the updated package.
 
-In the zsync example, this will allow server(s) to host the most up-to
-date ROM packages along with corresponding .zsync filse (one per game).
+This property of having sequences of unchanged blocks will make the package
+suitable for block-level delta transfers, such as using the `zsync` protocol.
 
-Users, will be able to perform a delta-update using zync regardless if
-their ROM packages are one version behind or several. In all cases,
-the zsync approach transfers the minimum number of compressed blocks
-needed to get the users package in-sync with the hosted package. 
+Using `zsync` as an example, a server(s) can host the most up-to-date ROM
+packages along with a corresponding `.zsync` file per package.
+
+Users will be able to perform a delta-update using `zsync` regardless if
+their ROM package is one or several revisions out-of-date. In all cases,
+only the minimum number of compressed blocks will be transfered to get
+the user's package in-sync with the hosted revision.
 
 ### The Format Shall be Extensible and Versioned
 
