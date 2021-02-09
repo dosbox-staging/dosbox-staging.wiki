@@ -205,7 +205,7 @@ on the table provided they meet this requirement.
 
 ### It Shall Be Packed in a Consistent Order
 
-The packing process should follow a consistent order such that unchanged
+The packing process will follow a consistent order such that unchanged
 sequences of files will result in the same sequence of packed blocks
 but possibly at a different starting position within the updated package.
 
