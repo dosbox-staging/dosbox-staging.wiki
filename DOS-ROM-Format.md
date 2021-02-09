@@ -15,6 +15,7 @@ be finalized.
 - [Content Shall be Recoverable](#content-shall-be-recoverable)
 - [Corruption Shall be Detectable](#corruption-shall-be-detectable)
 - [Extraction Shall be Possible Using Multiple Tools (Future-Proof)](#extraction-shall-be-possible-using-multiple-tools-future-proof)
+- [It Shall Be Packed in a Consistent Order](#it-shall-be-packed-in-a-consistent-order)
 - [The Format Shall be Extensible and Versioned](#the-format-shall-be-extensible-and-versioned)
 - [An Optional Primary Executable Entry Point Shall be Definable](#an-optional-primary-executable-entry-point-shall-be-definable)
 - [An Optional Alternate Executable Entry Point Shall be Definable](#an-optional-alternate-executable-entry-point-shall-be-definable)
@@ -51,7 +52,6 @@ implemented at all. If you see a _should_ requirement that, if not implemented,
 will prevent you from using the DOS ROM format - then please speak up so it can
 be moved to a shall.
 
-Remember that requirements 
 ### The ROM Shall be Self-Contained
 
 Zero or more files and/or subdirectories may be packaged into the ROM and the
@@ -202,6 +202,22 @@ unmaintained.
 This doesn't limit the format to the most ubiquitous formats, such as 1970s
 TAR or Phil Katz's 1989 ZIP format. Current, recent, and niche formats are all
 on the table provided they meet this requirement.
+
+### It Shall Be Packed in a Consistent Order
+
+The packing process should follow a consistent order such that unchanged
+sequences of files will result in packed blocks being the same in content. 
+Likewise, updated files will result in some number of changed blocks.
+The resulting binary file will then be suitable for block-level delta
+transfer, such as using the cross-platform and open zsync protocol.
+
+In the zsync example, this will allow server(s) to host the most up-to
+date ROM packages along with corresponding .zsync filse (one per game).
+
+Users, will be able to perform a delta-update using zync regardless if
+their ROM packages are one version behind or several. In all cases,
+the zsync approach transfers the minimum number of compressed blocks
+needed to get the users package in-sync with the hosted package. 
 
 ### The Format Shall be Extensible and Versioned
 
@@ -366,6 +382,7 @@ the format should allow the verification of the two records.
 Existing 3rd party best-in-class tools shall be leveraged, and effort should be
 made to stream-line and simplify this.
 
+
 </details>
 
 ## Design
@@ -392,7 +409,7 @@ This standardization will transform a general `.CHD` ROM into a DOS ROM Pack, or
 be extractable by current genration CHD tools, their content will none-the-less
 be tailored specifically to the needs described here.
 
-### Behavior
+### Behaviour
 
 In order for the format to hold records suitable for configuring DOSBox on
 startup (similar to an internal conf file), the ROM will need to be opened and
