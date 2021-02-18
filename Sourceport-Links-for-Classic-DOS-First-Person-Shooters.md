@@ -78,7 +78,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Reflection Keen](https://github.com/NY00123/refkeen/tags)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
 
-**Wolfenstein 3D, Spear of Destiny, SOD - Return to Danger, and SOD - Ultimate Challenge**:
+## **Wolfenstein 3D, Spear of Destiny, SOD - Return to Danger, and SOD - Ultimate Challenge**:
 
 * [ECWolf](http://maniacsvault.net/ecwolf/download.php)
 * [LZWolf](http://wolf3d.net/lzwolf/)
@@ -89,14 +89,14 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
 ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Super 3D Noah's Ark."
 
-**Blake Stone - Aliens of Gold and Planet Strike**:
+## **Blake Stone - Aliens of Gold and Planet Strike**:
 
 * [Bstone](https://github.com/bibendovsky/bstone/releases)
 
-**Rise of the Triad - Dark War**:
+## **Rise of the Triad - Dark War**:
 
 * [RottEXPR](https://github.com/LTCHIPS/rottexpr/releases/tag/v0.0)
 
-**Ken's Labyrinth**:
+## **Ken's Labyrinth**:
 
 * [Lab3D-SDL](https://github.com/sacredbanana/lab3d-sdl/releases/tag/4.1.2)
