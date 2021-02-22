@@ -10,6 +10,7 @@ List of DOSBox forks:
     - [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox-staging) - backend for MadTheSane's Boxer
   - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
+    - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - **(very active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
   - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
@@ -37,7 +38,6 @@ List of DOSBox forks:
     - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
   - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
-  - (dormant) [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
   - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - (dead) [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
   - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
