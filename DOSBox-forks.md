@@ -8,7 +8,7 @@ List of DOSBox forks:
 - **(active)** [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/)) - *trunk is active, but there was no major release for almost 11 years now…*
   - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** 😊
     - [MaddTheSane/dosbox](https://github.com/MaddTheSane/dosbox-staging) - backend for MadTheSane's Boxer
-    - [DOSBox Staging Pyra Port](https://pyra-handheld.com/repo/apps/38)
+    - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
   - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
     - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
