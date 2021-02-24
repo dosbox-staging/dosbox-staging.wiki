@@ -5,19 +5,19 @@
 
 List of DOSBox forks:
 
-- **(active)** [DOSBox](https://www.dosbox.com/) ([SourceForge](https://sourceforge.net/projects/dosbox/)) - *trunk is active, but there was no major release for almost 11 years now…*
-  - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** 😊
+- **(active)** [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/)) - *trunk is active, but there was no major release for almost 11 years now…*
+  - **(very active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social) 😊
     - [MaddTheSane/dosbox-staging](https://github.com/MaddTheSane/dosbox-staging) - backend for MadTheSane's Boxer
     - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
-  - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) (active)
+  - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
     - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
-  - **(very active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
+  - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
   - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
   - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure)
   - (dead) [Boxer](http://boxerapp.com/)
-    - **(very active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
+    - **(active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
   - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
   - **(active)** [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
