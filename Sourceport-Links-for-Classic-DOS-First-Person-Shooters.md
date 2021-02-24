@@ -94,7 +94,7 @@ ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Sup
 * [Bstone](https://github.com/bibendovsky/bstone/releases)
 * [Planet Strike - Area 8 Missing Detonator Workaround](https://www.gog.com/forum/blake_stone_series/blake_stone_planet_strike_area_8_no_detonator_workaround)
 
-Note: You can also enable debug mode in the Bstone sourceport by running the `--cheats` command-line option, then pressing `Backspace + w` once you are in game.
+Note: You can also enable debug mode in the Bstone sourceport by running the `--cheats` command-line option, then pressing `Backspace` + `w` once you are in game.
 
 ## **Rise of the Triad - Dark War**:
 
