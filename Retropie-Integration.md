@@ -28,9 +28,10 @@ Just copy/paste the below in a file named after `dosbox-staging.sh` that you mus
 #!/usr/bin/env bash
 
 #
+# Version for v0.77 onwards: geared towards meson build toolchain
 #
+# Note: Won't work with dosbox-staging v0.76 or earlier
 #
-
 rp_module_id="dosbox-staging"
 rp_module_desc="DOS emulator (enhanced DOSBox-Staging fork)"
 rp_module_help="ROM Extensions: .bat .com .exe .sh .conf\n\nCopy your DOS games to $romdir/pc"
@@ -39,51 +40,78 @@ rp_module_section="exp"
 
 function depends_dosbox-staging() {
     local depends=(build-essential automake libasound2-dev libpng-dev \
-                 libsdl2-dev libsdl2-net-dev libopusfile-dev)
+                 libsdl2-dev libsdl2-net-dev libopusfile-dev meson ninja-build)
     depends_dosbox "${depends[@]}"
 }
 
 function sources_dosbox-staging() {
     # Master branch
-    gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git"
-    
+    #gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git"
+
     # Specific branch for testing pi4
-    #gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git" "kc/fps-pacing-1"
+    gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git" "kc/fps-pacing-1"
 }
 
 function build_dosbox-staging() {
-    local params=()
+    # should be obsolete once fluidsynth 2 exists as raspbian package
+    cd "$md_build/contrib/static-fluidsynth"
+    make -j $(nproc)
+    # use pkg-config
+    export PKG_CONFIG_PATH="${md_build}/contrib/static-fluidsynth/fluidsynth/build"
 
-    ! isPlatform "x11" && params+=(--disable-opengl)
-    # add or override params from calling function
-    params+=(CPPFLAGS="-DNDEBUG" CFLAGS="-O3 -march=native" CXXFLAGS="-O3 -march=native")
-    params+=("$@")
+    cd "$md_build"
 
-    # Fluidsynth
-    cd $md_build/contrib/static-fluidsynth
-    make
-    # Not a fan!    
-    export FLUIDSYNTH_CFLAGS="-I/home/pi/RetroPie-Setup/tmp/build/dosbox-staging/contrib/static-fluidsynth/include -pthread -I/usr/include/glib-2.0 -I/usr/lib/arm-linux-gnueabihf/glib-2.0/include"
-    export FLUIDSYNTH_LIBS="/home/pi/RetroPie-Setup/tmp/build/dosbox-staging/contrib/static-fluidsynth/lib/libfluidsynth.a -lgthread-2.0 -pthread -lglib-2.0 -lm"
-    cd $md_build
-
-    ./autogen.sh
-    ./configure --prefix="$md_inst" "${params[@]}"
-    make clean
-    make -j$(nproc)
-    md_ret_require="$md_build/src/dosbox"
+    meson setup -Dbuildtype=release build
+    ninja -C build
 }
 
 function install_dosbox-staging() {
-    make install
+    mkdir -p "$md_inst/bin"
+    cp "$md_build/build/dosbox" "$md_inst/bin/"
+
+    # should be obsolete once fluidsynth 2 exists as raspbian package
+    cp "$md_build/build/subprojects/munt-libmt32emu_2_4_2/libmt32emu.so" "/usr/local/lib"
+    ldconfig
+
     md_ret_require="$md_inst/bin/dosbox"
 }
 
 function configure_dosbox-staging() {
-    # configure_dosbox
+    local launcher_name="+Start DOSBox-staging.sh"
+    local def="0"
+
+    mkRomDir "pc"
+    rm -f "$romdir/pc/$launcher_name"
     if [[ "$md_mode" == "install" ]]; then
-        local config_path=$(su "$user" -c "\"$md_inst/bin/dosbox\" -writeconf")
-    fi
+        cat > "$romdir/pc/$launcher_name" << _EOF_
+#!/bin/bash
+#
+# if present
+#   /home/pi/.config/dosbox/dosbox-staging-git.conf
+# will be used as primary config
+#
+params=("\$@")
+if [[ -z "\${params[0]}" ]]; then
+    params=(-c "@MOUNT C $romdir/pc -freesize 1024" -c "@C:")
+elif [[ "\${params[0]}" == *.sh ]]; then
+    midi_synth start
+    bash "\${params[@]}"
+    midi_synth stop
+    exit
+elif [[ "\${params[0]}" == *.conf ]]; then
+    params=(-userconf -conf "\${params[@]}")
+else
+    params+=(-exit)
+fi
+
+"$md_inst/bin/dosbox" "\${params[@]}"
+_EOF_
+        chmod +x "$romdir/pc/$launcher_name"
+        chown $user:$user "$romdir/pc/$launcher_name"
+
+        addEmulator "$def" "$md_id" "pc" "bash $romdir/pc/${launcher_name// /\\ } %ROM%"
+        addSystem "pc"
+   fi
 }
 ```
 </details>
@@ -95,15 +123,26 @@ Then launch **Retropie-Setup** as usual with the following command:
 $ sudo ./RetroPie-Setup/retropie_setup.sh
 ```
 
-**Update** Retropie script from within the GUI and once done, navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth enabled as well. The following directories and binary will be created:
+**Note for dialog based installation** From within the GUI navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth enabled as well.
+
+Alternatively you may choose the shortcut:
 
 ```
-/opt/retropie/emulators/dosbox-staging/share/
+$ sudo ./RetroPie-Setup/retropie_packages.sh dosbox-staging
+```
+
+**Update for v0.77**: The script above also handles to add an entry to the `<Retropie>/configs/pc/emulators.cfg` file and also puts a launcher file in `<home>/RetroPie/roms/pc`, named `+Start DOSBox-staging.sh`.
+
+You will find the dosbox-staging binary in:
+
+```
 /opt/retropie/emulators/dosbox-staging/bin/
 /opt/retropie/emulators/dosbox-staging/bin/dosbox <- DOSBox Staging binary
 ```
 
-You now have to tell Retropie to pick DOSBox Staging as default. To do that first open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way:
+The fluidsynth 2.0.0 library will be put in `/usr/loca/lib`.
+
+You now may want to instruct Retropie to pick DOSBox Staging as default. To do that first open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way (note the `default =` keyword):
 
 ``` ini
 dosbox = "bash /home/pi/RetroPie/roms/pc/+Start\ DOSBox.sh %ROM%"
@@ -111,33 +150,8 @@ dosbox-staging = "bash /home/pi/RetroPie/roms/pc/+Start\ DOSBox-staging.sh %ROM%
 default = "dosbox-staging"
 ```
 
-Second create and edit `/home/pi/RetroPie/roms/pc/+Start DOSBox-staging.sh`:
-
-<details>
-  <summary>Show me the script!</summary>
-
-``` bash
-#!/bin/bash
-
-params=("$@")
-if [[ -z "${params[0]}" ]]; then
-    params=(-c "@MOUNT C /home/pi/RetroPie/roms/pc -freesize 1024" -c "@C:")
-elif [[ "${params[0]}" == *.sh ]]; then
-    midi_synth start
-    bash "${params[@]}"
-    midi_synth stop
-    exit
-elif [[ "${params[0]}" == *.conf ]]; then
-    params=(-userconf -conf "${params[@]}")
-else
-    params+=(-exit)
-fi
-
-"/opt/retropie/emulators/dosbox-staging/bin/dosbox" "${params[@]}"
-```
-</details>
-
 ---
 # References
 * https://retropie.org.uk/forum/topic/25041/dosbox-official-thread
 * https://github.com/dosbox-staging/dosbox-staging/issues/733
+* [Migration to Meson #854](https://github.com/dosbox-staging/dosbox-staging/issues/854)
