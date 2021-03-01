@@ -18,7 +18,16 @@ This feature will eliminate visual redundancy. If the user launches multiple gam
 
 DOSBox Staging introduces the `startup_verbosity` parameter which can be set in the [dosbox.conf](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) file. It's designed to help users to chose a verbosity level.
 
-![](https://user-images.githubusercontent.com/1557255/86316323-4ea9ad80-bbe1-11ea-82a3-f06b9bed51bf.png)
+```
+# startup_verbosity: Controls verbosity prior to displaying the program:
+#  Verbosity   | Splash | Welcome | Early stdout
+#  high        |  yes   |   yes   |    yes
+#  medium      |  no    |   yes   |    yes
+#  low         |  no    |   no    |    yes
+#  quiet       |  no    |   no    |    no
+#  splash_only |  yes   |   no    |    no
+#  auto        | 'low' if exec or dir is passed, otherwise 'high'
+```
 
 Graphically, this translates into:
 
@@ -27,8 +36,8 @@ Graphically, this translates into:
 | High | ![](https://user-images.githubusercontent.com/1557255/86315555-3fc1fb80-bbdf-11ea-8e8d-b58518eed405.png) | ![](https://user-images.githubusercontent.com/1557255/86315556-405a9200-bbdf-11ea-803e-5889b165dcfd.png)| ![](https://user-images.githubusercontent.com/1557255/86316012-8ebc6080-bbe0-11ea-946e-7fd17755a0ce.png)| ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
 | Medium | no | ![](https://user-images.githubusercontent.com/1557255/86315556-405a9200-bbdf-11ea-803e-5889b165dcfd.png)| ![](https://user-images.githubusercontent.com/1557255/86316012-8ebc6080-bbe0-11ea-946e-7fd17755a0ce.png)| ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
 | Low | no | no | ![](https://user-images.githubusercontent.com/1557255/86316012-8ebc6080-bbe0-11ea-946e-7fd17755a0ce.png)| ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
-| Silent | no | no | no | ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
-
+| Quiet | no | no | no | ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
+| Splash Only | ![](https://user-images.githubusercontent.com/1557255/86315555-3fc1fb80-bbdf-11ea-8e8d-b58518eed405.png) | no | no | ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
 
 ### '_high_' startup verbosity is default
 
