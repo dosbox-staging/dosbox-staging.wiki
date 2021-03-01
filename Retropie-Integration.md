@@ -123,7 +123,7 @@ Then launch **Retropie-Setup** as usual with the following command:
 $ sudo ./RetroPie-Setup/retropie_setup.sh
 ```
 
-**Note for dialog based installation** From within the GUI navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth enabled as well.
+**Note for dialog based installation** From within the GUI navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth and Munt libraries enabled as well.
 
 Alternatively you may choose the shortcut:
 
