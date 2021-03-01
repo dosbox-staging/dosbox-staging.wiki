@@ -34,7 +34,7 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 - **Gravis UltraMID and MegaEM**: a Roland / SC55 / and MIDI translation layer that populated the GUS with wavetable samples that sounded similar to either Roland's or the General MIDI set, respectively. Roughly 100 games worked with UltraMID and 144 games worked with MegaEM. 
 
-    DOSBox Staging users can also safely ignore this category because superior and flawless [Roland MT-32](MIDI#munt-mt-32) emulation is available via Munt and General MIDI players such as [FluidSynth](MIDI#fluidsynth-gm) and Timidity are available that offer true MIDI playback with far higher quality samples.
+    DOSBox Staging users can also safely ignore this category because superior and flawless [Roland MT-32](MIDI#munt-mt-32) emulation is available via Munt. Also General MIDI players such as [FluidSynth](MIDI#fluidsynth-gm) or Timidity are available that offer true MIDI playback with far higher quality samples.
     
     There exists only a small number of games where the GUS MIDI banks offer comparable quality; see [below](#ultramid-games).
 
