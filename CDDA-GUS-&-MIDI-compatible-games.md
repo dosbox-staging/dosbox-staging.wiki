@@ -33,12 +33,12 @@ This is not an exhaustive list hence feel free to participate in adding more gam
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | City of Lost Children | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-| Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |
+| Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | model = auto (or cm32l) |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
-| Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -46,11 +46,11 @@ This is not an exhaustive list hence feel free to participate in adding more gam
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | [Doom I](Config-file-examples#doom) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Dune 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
+| Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
+| Dune 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 / GUS "MIDI" available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -60,14 +60,14 @@ This is not an exhaustive list hence feel free to participate in adding more gam
 | Epic Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Extreme Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Whiplash |
 | FIFA (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Flying Tigers 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fun Tracks | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
 | Future Dimensions | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | Alt name: Voyageurs du Temps |
+| Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |  model = auto (or cm32l) / Alt name: Voyageurs du Temps |
 | FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Genewars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -85,11 +85,11 @@ This is not an exhaustive list hence feel free to participate in adding more gam
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | Alt name: Conspiracy |
+| KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) / Alt name: Conspiracy |
 | Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| LBA | ✔️ | ❌ | ✔️ | ❌ | ❌ |
-| LBA 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
+| Little Big Adventure | ❌ | ✔️ | ✔️ | ❌ | ❌ | Falsely claims to support MT32! Alt name: Relentless |
+| Little Big Adventure 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
 | Lemmings 3 | ❌ | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -100,7 +100,7 @@ This is not an exhaustive list hence feel free to participate in adding more gam
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| MechWarrior | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| MechWarrior | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -112,31 +112,31 @@ This is not an exhaustive list hence feel free to participate in adding more gam
 | Pinball Dreams 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Psycho Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ✔️ |
 | Pro Pinball 2: Timeshock! | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Rampart | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Rampart | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Rayman | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | ❌ | Alt name: Realms of Arkania: Blade of Destiny |
+| Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) / Alt name: Realms of Arkania: Blade of Destiny |
 | Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Realms of Arkania: Star Trail |
 | Realms of Arkania III | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
 | Redneck Rampage | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Redneck Rampage 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
-| Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer Rally | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Secret of Monkey Island | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Secret of Monkey Island 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Settlers | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Settlers | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
 | Settlers 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | No music if GUS selected as music card. Bug? |
 | Shadow Warrior | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ | ❌ |
