@@ -11,6 +11,7 @@
     - [Output Level](#fluidsynth-output-level)
   - [Munt](#munt)
     - [Build Munt](#build-munt)
+    - [MT-32 ROMs](#mt-32-roms)
 - [References](#references)
 
 ---
@@ -230,6 +231,20 @@ $ ls libmt32emu.so
 
 Copy that file to some convenient place like `/usr/local/lib` for instance.
 
+### MT-32 ROMs
+
+As stated above the original ROM images are copyrighted by Roland Corporation, who manufactured the MT-32. Thus these ROMs files are not freely available nor distributable.
+
+The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
+
+In case both sets of ROMs are provided, the default value (`model = auto`) prefers **CM-32L**. ROMs files must be named as follows:
+
+* CM32L_CONTROL.ROM
+* CM32L_PCM.ROM
+* MT32_CONTROL.ROM
+* MT32_PCM.ROM
+
+Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) page on that Wiki to know which value works best.
 
 ---
 # References:
@@ -237,3 +252,4 @@ Copy that file to some convenient place like `/usr/local/lib` for instance.
 * https://github.com/dosbox-staging/dosbox-staging/pull/539
 * https://github.com/dosbox-staging/dosbox-staging/commit/9357eebacea94bcfd1cbb668a384545409da3f03
 * https://github.com/dosbox-staging/dosbox-staging/issues/646
+* https://github.com/dosbox-staging/dosbox-staging/issues/257
