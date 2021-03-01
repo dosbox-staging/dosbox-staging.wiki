@@ -3,6 +3,7 @@
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
   - [Doom](#doom)
+  - [Dune 2](#dune-2)
   - [One Must Fall 2097](#one-must-fall-2097)
   - [Pył](#py%C5%82)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
@@ -50,20 +51,21 @@ sensitivity      = 100
 waitonerror      = true
 priority         = higher,normal
 mapperfile       = mapper-sdl2-git.map
-screensaver      = allow
+screensaver      = auto
 
 [dosbox]
 language          = 
 machine           = vesa_nolfb
 captures          = capture
 memsize           = 16
-startup_verbosity = low
+startup_verbosity = quiet
 
 [render]
-frameskip = 0
-aspect    = true
-scaler    = none
-glshader  = none
+frameskip          = 0
+aspect             = true
+monochrome_palette = white
+scaler             = none
+glshader           = none
 
 [cpu]
 core      = dynamic
@@ -80,11 +82,15 @@ prebuffer = 25
 
 [midi]
 mpu401     = none
+midiconfig = 
 mididevice = none
 
 [fluidsynth]
 soundfont     = /path to/soundfont.sf2
-synth_threads = 2
+
+[mt32]
+model  = auto
+romdir =
 
 [sblaster]
 sbtype  = sb16
@@ -105,7 +111,7 @@ ultradir = u:\ultrasnd
 
 [speaker]
 pcspeaker      = false
-pcrate         = 44100
+pcrate         = 18939
 zero_offset    = auto
 tandy          = off
 tandyrate      = 44100
@@ -194,6 +200,39 @@ mount c /home/pi/RetroPie/roms/pc/games
 C:
 CD DOOM
 DOOM.EXE
+EXIT
+```
+</details>
+
+## Dune 2
+* ensure to have a [default config file](#default-config-file)
+* create a dedicated `dune2.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/DUNE2`
+* game does make proper use of [MT-32](MIDI)
+* ensure you do have a valid set of MT-32 roms in `dosbox-staging-git.conf`
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[cpu]
+cycles = 15000
+
+[midi]
+mpu401     = intelligent
+mididevice = mt32
+
+[mt32]
+model  = mt32
+
+[joystick]
+joysticktype  = none
+
+[autoexec]
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD DUNE2
+DUNE2.EXE
 EXIT
 ```
 </details>
