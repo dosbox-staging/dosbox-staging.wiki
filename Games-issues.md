@@ -5,6 +5,7 @@
 - [Screen flickering](#screen-flickering)
 - [Specific](#specific)
   - [Carmageddon](#carmageddon)
+  - [Chessmaster 3000](#chessmaster-3000)
   - [Hi-Octane](#hi-octane)
   - [MDK](#mdk)
   - [Need for Speed SE](#need-for-speed-se)
@@ -68,6 +69,10 @@ $ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit version of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
 
+### Chessmaster 3000
+
+Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. For reference [ticket](https://github.com/dosbox-staging/dosbox-staging/issues/902) with more details.
+
 ### Hi-Octane
 
 Freeze will occur right after the intro when General MIDI is selected as music card. Due to a game bug with the driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
@@ -82,4 +87,4 @@ FMV video glitch. Read this [post](http://www.os2museum.com/wp/need-for-speed-se
 
 ### Theme Park (CD version)
 
-Game was a bit a pain to get working with sound. The best way was to start from a clean install and I've found out the default "sb16" driver/soundcard must be picked up on the setup/install screen to have music+sfx (be sure it's enabled in your DOSBox Staging config file).
+Game was a bit of a pain to get properly working sound. The best way is to start from a clean install. Then I've found out the default `sb16` driver/soundcard must be picked up on the setup/install screen to have music + sfx (be sure it's enabled in your DOSBox Staging config file).
