@@ -120,7 +120,7 @@ _Recommended soundfonts are with gaming in mind._
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
 
-For more soundfonts, the SynthFont [website](http://www.synthfont.com/links_to_soundfonts.html) maintains a meta-list of download pages.
+For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_soundfonts.html) maintains a meta-list of download pages.
 
 ---
 # Configuration
