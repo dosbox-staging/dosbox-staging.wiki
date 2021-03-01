@@ -25,6 +25,8 @@ _Despite its original purpose as a companion to other professional MIDI equipmen
 
 _The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._ -- [Wikipedia](https://en.wikipedia.org/wiki/Roland_MT-32)
 
+[Differences](https://en.wikipedia.org/wiki/Roland_MT-32#MT-32_compatible_models) between the Roland MT-32, CM-32L, CM-32P, CM-64, LAPC-I and MT-100.
+
 => [List](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
 
 ## General Midi
@@ -40,7 +42,7 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 ### Munt (MT-32)
 
-Not supported.
+[Munt](https://github.com/munt/munt) is a multi-platform software synthesiser emulating (somewhat inaccurately) pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with Roland Corp.
 
 ### FluidSynth (GM)
 
