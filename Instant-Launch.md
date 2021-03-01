@@ -19,7 +19,6 @@ This feature will eliminate visual redundancy. If the user launches multiple gam
 DOSBox Staging introduces the `startup_verbosity` parameter which can be set in the [dosbox.conf](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) file. It's designed to help users to chose a verbosity level.
 
 ```
-# startup_verbosity: Controls verbosity prior to displaying the program:
 #  Verbosity   | Splash | Welcome | Early stdout
 #  high        |  yes   |   yes   |    yes
 #  medium      |  no    |   yes   |    yes
