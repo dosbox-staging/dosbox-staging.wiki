@@ -52,7 +52,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
-| Dune 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 / GUS "MIDI" available with a patch |
+| [Dune 2](Config-file-examples#dune-2) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 / GUS "MIDI" available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
