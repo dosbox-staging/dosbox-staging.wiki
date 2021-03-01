@@ -27,7 +27,7 @@ _The proliferation of the General MIDI standard, along with competition from les
 
 [Differences](https://en.wikipedia.org/wiki/Roland_MT-32#MT-32_compatible_models) between the Roland MT-32, CM-32L, CM-32P, CM-64, LAPC-I and MT-100.
 
-=> [List](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
+=> [List](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games / Or check this one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
 
 ## General Midi
 
@@ -42,7 +42,13 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 ### Munt (MT-32)
 
-[Munt](https://github.com/munt/munt) is a multi-platform software synthesiser emulating (somewhat inaccurately) pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with Roland Corp.
+[Munt](https://github.com/munt/munt) is a multi-platform software synthesiser emulating (somewhat inaccurately) pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with [Roland Corporation](https://www.roland.com/).
+
+DOSBox Staging now comes with built-in support for MT-32 (enabled by default). In a nutshell the [libmt32emu](https://github.com/munt/munt/tree/master/mt32emu) library will be compiled for your system. Then users are required to provide a couple of ROMs which contain the necessary data and samples. 
+
+Please note that original ROM images are _**copyrighted**_ by [Roland Corporation](https://www.roland.com/), who manufactured the MT-32. Therefore it would be illegal to provide or package those ROMs along with DOSBox Staging.
+
+MUNT can emulate the Roland CM-32L as well as the MT-32. If you have ROM files from both the MT-32 and the CM-32L, then MUNT will default to emulating the CM-32L.
 
 ### FluidSynth (GM)
 
@@ -124,39 +130,19 @@ When your DOSBox Staging version comes with Fluidsynth support you should be abl
 
 ``` ini
 [midi]
-#     mpu401: Type of MPU-401 to emulate.
-#             Possible values: intelligent, uart, none.
-#     mididevice: Device that will receive the MIDI data from emulated MPU-401.
-#                 Use 'fluidsynth' to select built-in software synthesiser,
-#                 see the fluidsynth section for detailed configuration.
-#                 Use 'auto' to pick the first working device.
-#                 Possible values: auto, oss, alsa, fluidsynth, none.
-#     midiconfig: Special configuration options for the device driver. This is usually the id or part 
-#                 of the name of the device you want to use (find the id/name with mixer/listmidi).
-#                 Or in the case of coreaudio, you can specify a soundfont here.
-#             When using a Roland MT-32 rev. 0 as midi output device, some games may require a delay in 
-#             order to prevent 'buffer overflow' issues. In that case, add 'delaysysex', for example: 
-#             midiconfig=2 delaysysex
-#             See the README/Manual for more details.
-
 mpu401     = intelligent
+midiconfig = 
 mididevice = fluidsynth
 
 [fluidsynth]
-#    soundfont: Path to a SoundFont file in .sf2 format to use with FluidSynth.
-#    synth_threads: If set to a value greater than 1, then additional synthesis
-#                   threads will be created to take advantage of many CPU cores.
-#                   (min 1, max 256)
-
 soundfont     = /path to/soundfont.sf2
-synth_threads = 2
 ```
 </details>
 
 
 ### Fluidsynth (static)
 
-The integration with FluidSynth on DOSBox Staging is turned on by default. If **version 2.0.0** or newer is missing on your system, then `configure` script exits with an error. User can explicitly disable the integration by passing `--disable-fluidsynth` parameter at `./configure` time.
+The integration with FluidSynth 2.X on DOSBox Staging is turned on by default. User can explicitly disable the integration by passing `-Duse_fluidsynth=false` parameter to Meson.
 
 Some GNU/Linux distributions might not have packages available for FluidSynth 2.x. It's possible to compile and statically-link the latest FluidSynth 2.x `master` though. Follow this simple process to use the new static builder for FluidSynth:
 
@@ -167,10 +153,17 @@ $ cd contrib/static-fluidsynth
 $ make
 ```
 
-Copy and paste the resulting **two export lines** back into your shell. Then move back to the DOSBox Staging root source directory and compile it with your preferred flags.
+Copy and paste the resulting **two export lines** back into your shell. Alternatively you can also rely on `pkg-config` instead:
+
+```
+export PKG_CONFIG_PATH="${md_build}/contrib/static-fluidsynth/fluidsynth/build"
+```
+
+Then move back to the DOSBox Staging root source directory and compile it with your preferred flags.
 ```
 $ cd ../..
-$ ./autogen.sh && ./configure && make clean && make
+$ meson setup -Dbuildtype=release build
+$ ninja -C build
 ```
 
 **In case of any issue**: it might due to some conflict with an already installed Fluidsynth package. If possible, it would be good to delete any Fluidsynth files and directories you can find in `/usr` or `/usr/local`. Then compile Fluidsynth and DOSBox Staging as described above. It should be then safe to reinstall Fluidsynth packages from your distribution.
