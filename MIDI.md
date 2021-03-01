@@ -8,7 +8,7 @@
 - [Configuration](#configuration)
   - [Fluidsynth](#fluidsynth)
     - [Build Fluidsynth](#build-fluidsynth)
-    - [Output Level](#output-level)
+    - [Output Level](#fluidsynth-output-level)
   - [Munt](#munt)
     - [Build Munt](#build-munt)
 - [References](#references)
