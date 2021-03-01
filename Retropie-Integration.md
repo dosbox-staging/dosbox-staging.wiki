@@ -140,7 +140,7 @@ You will find the dosbox-staging binary in:
 /opt/retropie/emulators/dosbox-staging/bin/dosbox <- DOSBox Staging binary
 ```
 
-The fluidsynth 2.x library will be put in `/usr/local/lib`.
+The Fluidsynth and Munt libraries will be put in `/usr/local/lib`.
 
 You now may want to instruct Retropie to pick DOSBox Staging as default. To do that first open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way (note the `default =` keyword):
 
