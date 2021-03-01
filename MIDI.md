@@ -233,16 +233,18 @@ Copy that file to some convenient place like `/usr/local/lib` for instance.
 
 ### MT-32 ROMs
 
-As stated above the original ROM images are copyrighted by Roland Corporation, who manufactured the MT-32. Thus these ROMs files are not freely available nor distributable.
+As stated above the original ROM images are copyrighted by Roland Corporation, who manufactured the MT-32. _**Thus these ROMs files are not freely available nor distributable.**_
 
 The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
 
 In case both sets of ROMs are provided, the default value (`model = auto`) prefers **CM-32L**. ROMs files must be named as follows:
 
-* CM32L_CONTROL.ROM
-* CM32L_PCM.ROM
-* MT32_CONTROL.ROM
-* MT32_PCM.ROM
+```
+CM32L_CONTROL.ROM
+CM32L_PCM.ROM
+MT32_CONTROL.ROM
+MT32_PCM.ROM
+```
 
 Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) page on that Wiki to know which value works best.
 
