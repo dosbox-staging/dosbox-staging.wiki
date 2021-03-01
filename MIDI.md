@@ -125,10 +125,9 @@ For more soundfonts, the SynthFont site maintains a meta-list of download pages:
 
 ## Fluidsynth
 
-When DOSBox Staging version does have Fluidsynth support enabled you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections. 
+Integration with FluidSynth 2.x on DOSBox Staging is turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_fluidsynth=false` parameter to Meson. When DOSBox Staging does have Fluidsynth support enabled you should edit your `dosbox-staging-git.conf` file to tune the following sections. 
 
 **Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
-
 
 <details>
   <summary>Click to expand!</summary>
@@ -140,11 +139,11 @@ midiconfig =
 mididevice = fluidsynth
 
 [fluidsynth]
-soundfont     = /path to/soundfont.sf2
+soundfont = /path to/soundfont.sf2
 ```
 </details>
 
-The integration with FluidSynth 2.x on DOSBox Staging is turned on by default. User can explicitly disable the integration by passing `-Duse_fluidsynth=false` parameter to Meson.
+### Build FluidSynth
 
 Some GNU/Linux distributions might not have packages available for FluidSynth 2.x. It's possible to compile and statically-link the latest FluidSynth 2.x `master` though. Follow this simple process to build FluidSynth:
 
@@ -197,9 +196,9 @@ The user is informed when a soundfont is loaded (or not loaded), along with any 
 
 ## Munt
 
-When DOSBox Staging version does have Fluidsynth support enabled you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections. 
+Munt support on DOSBox Staging is now turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_mt32emu=false` parameter to Meson. When DOSBox Staging does have Munt support enabled you should edit your `dosbox-staging-git.conf` file to tune the following sections. 
 
-**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
+**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific MT-32 model per game.
 
 
 <details>
@@ -209,36 +208,26 @@ When DOSBox Staging version does have Fluidsynth support enabled you should be a
 [midi]
 mpu401     = intelligent
 midiconfig = 
-mididevice = fluidsynth
+mididevice = mt32
 
-[fluidsynth]
-soundfont     = /path to/soundfont.sf2
+[mt32]
+model  = auto
+romdir = /path/to/mt32roms
 ```
 </details>
 
-The integration with FluidSynth 2.x on DOSBox Staging is turned on by default. User can explicitly disable the integration by passing `-Duse_fluidsynth=false` parameter to Meson.
-
-Some GNU/Linux distributions might not have packages available for FluidSynth 2.x. It's possible to compile and statically-link the latest FluidSynth 2.x `master` though. Follow this simple process to build FluidSynth:
+GNU/Linux distributions might not have packages available for Munt and its `libmt32emu` library. Whenever DOSBox Staging will be built from source the libmt32emu library will be compiled as well. You may find it in that location:
 
 ```
 $ git clone https://github.com/dosbox-staging/dosbox-staging.git
 $ cd dosbox-staging
-$ cd contrib/static-fluidsynth
-$ make
+[Build DOSBox Staging]
+$ cd build/subprojects/munt-libmt32emu_2_4_2/
+$ ls libmt32emu.so
 ```
 
-Copy and paste the resulting **two export lines** back into your shell. Alternatively you can also rely on `pkg-config` instead:
+Copy that file to some convenient place like `/usr/local/lib` for instance.
 
-```
-export PKG_CONFIG_PATH="${md_build}/contrib/static-fluidsynth/fluidsynth/build"
-```
-
-Then move back to the DOSBox Staging root source directory and compile it with your preferred flags.
-```
-$ cd ../..
-$ meson setup -Dbuildtype=release build
-$ ninja -C build
-```
 
 ---
 # References:
