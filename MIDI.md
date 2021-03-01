@@ -216,7 +216,9 @@ romdir = /path/to/mt32roms
 ```
 </details>
 
-GNU/Linux distributions might not have packages available for Munt and its `libmt32emu` library. Whenever DOSBox Staging will be built from source the libmt32emu library will be compiled as well. You may find it in that location:
+### Build Munt
+
+GNU/Linux distributions might not have packages available for Munt and its `libmt32emu` library. Whenever DOSBox Staging will be built from source the `libmt32emu` library will be compiled as well. You may find it in that location after DOSBox Staging has been successfully built:
 
 ```
 $ git clone https://github.com/dosbox-staging/dosbox-staging.git
