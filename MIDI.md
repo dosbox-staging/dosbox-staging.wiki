@@ -6,8 +6,9 @@
     - [FluidSynth (GM)](#fluidSynth-gm)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
-  - [Fluidsynth (static)](#fluidsynth-static)
-  - [Output Level](#output-level)
+  - [Fluidsynth)](#fluidsynth)
+    - [Output Level](#output-level)
+  - [Munt](#munt)
 - [References](#references)
 
 ---
@@ -120,7 +121,9 @@ For more soundfonts, the SynthFont site maintains a meta-list of download pages:
 
 # Configuration
 
-When your DOSBox Staging version comes with Fluidsynth support you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections. 
+## Fluidsynth
+
+When DOSBox Staging version does have Fluidsynth support enabled you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections. 
 
 **Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
 
@@ -139,12 +142,9 @@ soundfont     = /path to/soundfont.sf2
 ```
 </details>
 
+The integration with FluidSynth 2.x on DOSBox Staging is turned on by default. User can explicitly disable the integration by passing `-Duse_fluidsynth=false` parameter to Meson.
 
-### Fluidsynth (static)
-
-The integration with FluidSynth 2.X on DOSBox Staging is turned on by default. User can explicitly disable the integration by passing `-Duse_fluidsynth=false` parameter to Meson.
-
-Some GNU/Linux distributions might not have packages available for FluidSynth 2.x. It's possible to compile and statically-link the latest FluidSynth 2.x `master` though. Follow this simple process to use the new static builder for FluidSynth:
+Some GNU/Linux distributions might not have packages available for FluidSynth 2.x. It's possible to compile and statically-link the latest FluidSynth 2.x `master` though. Follow this simple process to build FluidSynth:
 
 ```
 $ git clone https://github.com/dosbox-staging/dosbox-staging.git
@@ -174,7 +174,7 @@ To find Fluidsynth files installed on your system, try this command and delete a
 $ find /usr -name '*fluidsynth*'
 ```
 
-### Output level
+### FluidSynth Output level
 
 FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games. It can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command. Or by using the following option.
 
@@ -192,6 +192,51 @@ soundfont = /path to/soundfont.sf2 -35   # out of bounds, reset to default.
 ```
 
 The user is informed when a soundfont is loaded (or not loaded), along with any attenuation or amplification percentage.
+
+## Munt
+
+When DOSBox Staging version does have Fluidsynth support enabled you should be able to edit your `dosbox-staging-git.conf` file to modify the following sections. 
+
+**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
+
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[midi]
+mpu401     = intelligent
+midiconfig = 
+mididevice = fluidsynth
+
+[fluidsynth]
+soundfont     = /path to/soundfont.sf2
+```
+</details>
+
+The integration with FluidSynth 2.x on DOSBox Staging is turned on by default. User can explicitly disable the integration by passing `-Duse_fluidsynth=false` parameter to Meson.
+
+Some GNU/Linux distributions might not have packages available for FluidSynth 2.x. It's possible to compile and statically-link the latest FluidSynth 2.x `master` though. Follow this simple process to build FluidSynth:
+
+```
+$ git clone https://github.com/dosbox-staging/dosbox-staging.git
+$ cd dosbox-staging
+$ cd contrib/static-fluidsynth
+$ make
+```
+
+Copy and paste the resulting **two export lines** back into your shell. Alternatively you can also rely on `pkg-config` instead:
+
+```
+export PKG_CONFIG_PATH="${md_build}/contrib/static-fluidsynth/fluidsynth/build"
+```
+
+Then move back to the DOSBox Staging root source directory and compile it with your preferred flags.
+```
+$ cd ../..
+$ meson setup -Dbuildtype=release build
+$ ninja -C build
+```
 
 ---
 # References:
