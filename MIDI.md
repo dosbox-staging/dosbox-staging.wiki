@@ -6,7 +6,7 @@
     - [FluidSynth (GM)](#fluidSynth-gm)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
-  - [Fluidsynth)](#fluidsynth)
+  - [Fluidsynth](#fluidsynth)
     - [Output Level](#output-level)
   - [Munt](#munt)
 - [References](#references)
