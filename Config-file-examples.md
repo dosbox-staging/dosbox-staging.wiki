@@ -86,7 +86,7 @@ midiconfig =
 mididevice = none
 
 [fluidsynth]
-soundfont     = /path to/soundfont.sf2
+soundfont = /path to/soundfont.sf2
 
 [mt32]
 model  = auto
