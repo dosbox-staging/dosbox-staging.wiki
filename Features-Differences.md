@@ -14,15 +14,19 @@
 | **[CGA]/mono support**   | Yes (`machine = cga_mono`)<sup>[9]</sup>          | Only CGA with colour     |
 | **[Wayland] support**    | Experimental (use `SDL_VIDEODRIVER = wayland`)    | N/A     |
 | **Modem phonebook file** | Yes (`phonebookfile = <name>`)                    | N/A     |
-| **[Autotype] command**     | Yes<sup>[10]</sup>                                | N/A     |
+| **[Autotype] command**   | Yes<sup>[10]</sup>                                | N/A     |
 | **Startup verbosity**    | Yes<sup>[11]</sup>                                | N/A     |
 | **[GUS] enhancements**   | Yes<sup>[12]</sup>                                | N/A     |
 | **Raw mouse input**      | Yes (`raw_mouse_input = true`)                    | N/A     |
 | **[FluidSynth] MIDI**    | Yes<sup>[13]</sup> (FluidSynth 2.x)               | Only external synths     |
+| **[MT-32] emulator**     | Yes<sup>＊</sup> (libmt32emu 2.4.2)               | N/A
+
+<sup>＊- Requires original ROM files</sup>
 
 [Autotype]: AUTOTYPE-Howto
 [CGA]:https://en.wikipedia.org/wiki/Color_Graphics_Adapter
 [FluidSynth]: http://www.fluidsynth.org/
+[MT-32]: https://en.wikipedia.org/wiki/Roland_MT-32
 [GUS]: https://en.wikipedia.org/wiki/Gravis_Ultrasound
 [OPL]:https://en.wikipedia.org/wiki/Yamaha_YMF262
 [Wayland]:https://en.wikipedia.org/wiki/Wayland_(display_server_protocol)
@@ -62,7 +66,7 @@ DOSBox Staging does not support audio playback using physical CDs. Using CD Digi
 |     :---:                      |     :---:                   |     :---:               |
 | **Version control**            | Git                         | [SVN]
 | **Language**                   | C++14                       | C++03<sup>[1]</sup>
-| **SDL**                        | 2.0.2                       | 1.2<sup>＊</sup>
+| **SDL**                        | >= 2.0.2                    | 1.2<sup>＊</sup>
 | **CI**                         | Yes                         | No
 | **Static analysis**            | Yes<sup>[2],[3],[4]</sup>   | No
 | **Dynamic analysis**           | Yes                         | No
