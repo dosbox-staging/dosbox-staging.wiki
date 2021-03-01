@@ -7,8 +7,10 @@
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
   - [Fluidsynth](#fluidsynth)
+    - [Build Fluidsynth](#build-fluidsynth)
     - [Output Level](#output-level)
   - [Munt](#munt)
+    - [Build Munt](#build-munt)
 - [References](#references)
 
 ---
