@@ -71,7 +71,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Jagged Alliance Deadly Games | CD/GoG | dos4gw.exe / dg.exe | ✔️ |
 | Jungle Strike | GoG | playgdv.exe | ✔️ |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
-| Lands of Lore 2 | CD | lolg.dat | ✔️/❌ | Doesn't work with patch 1.30 |
+| Lands of Lore 2 | CD | lolg.dat | ✔️❌ | Doesn't work with patch 1.30 |
 | Little Big Adventure | CD | dos4gw.exe | ❌ | crash with DOS/32A / Alt name: Relentless |
 | Little Big Adventure 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
 | Lighthouse | CD | dos4gw.exe | ✔️ |
