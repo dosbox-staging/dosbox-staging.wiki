@@ -46,10 +46,10 @@ function depends_dosbox-staging() {
 
 function sources_dosbox-staging() {
     # Master branch
-    #gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git"
+    gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git"
 
-    # Specific branch for testing pi4
-    gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git" "kc/fps-pacing-1"
+    # Specific branch for pi4 (throttling)
+    #gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git" "kc/fps-pacing-1"
 }
 
 function build_dosbox-staging() {
