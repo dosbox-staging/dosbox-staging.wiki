@@ -8,7 +8,7 @@
   - [Chessmaster 3000](#chessmaster-3000)
   - [Hi-Octane](#hi-octane)
   - [MDK](#mdk)
-  - [Need for Speed SE](#need-for-speed-se)
+  - [Need for Speed](#need-for-speed)
   - [Theme Park (CD version)](#theme-park-cd-version)
 
 ---
@@ -81,11 +81,11 @@ Freeze will occur right after the intro when General MIDI is selected as music c
 
 Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set. Check the [config file section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#mdk).
 
-### Need for Speed SE
+### Need for Speed
 
 **FMV video glitch**
 
-In short, get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then look for the byte at offset 607E6(h) in the `NFS.EXE` file (dated 6-17-96, size 1,254,591 bytes). After changing it from zero (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then look for the byte at offset 607E6(h) in the `NFS.EXE` file (dated 6-17-96, size 1,254,591 bytes). After changing it from zero (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
 **DOS/32A compatibility**
 
