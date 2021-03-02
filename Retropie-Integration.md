@@ -93,9 +93,7 @@ params=("\$@")
 if [[ -z "\${params[0]}" ]]; then
     params=(-c "@MOUNT C $romdir/pc -freesize 1024" -c "@C:")
 elif [[ "\${params[0]}" == *.sh ]]; then
-    midi_synth start
     bash "\${params[@]}"
-    midi_synth stop
     exit
 elif [[ "\${params[0]}" == *.conf ]]; then
     params=(-userconf -conf "\${params[@]}")
