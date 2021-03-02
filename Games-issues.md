@@ -71,7 +71,7 @@ Vertical stripes/lines will appear on-screen. This is a known problem with the 6
 
 ### Chessmaster 3000
 
-Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. For reference [ticket](https://github.com/dosbox-staging/dosbox-staging/issues/902) with more details.
+Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. Reference [ticket](https://github.com/dosbox-staging/dosbox-staging/issues/902) for further details.
 
 ### Hi-Octane
 
