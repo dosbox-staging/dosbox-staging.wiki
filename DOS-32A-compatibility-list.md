@@ -29,7 +29,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Clif Danger | CD | dos4gw.exe | ✔️ |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
-| Conquest Earth | CD | dos4gw.exe / shell.exe / recreate.exe / upinst.exe | ❌ | crash with DOS/32A |
+| Conquest Earth | CD | dos4gw.exe / shell.exe / recreate.exe / upinst.exe | ✔️❌ | Might crash with DOS/32A on some versions (eg. fr) |
 | Constructor | CD | dos4gw.exe / game.exe | ❌ | crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe | ✔️ |
 | Cybermage | CD | dos4gw.exe | ✔️ |
