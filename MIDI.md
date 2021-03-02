@@ -48,11 +48,11 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 [Munt](https://github.com/munt/munt) is a multi-platform software synthesiser emulating (somewhat inaccurately) pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with [Roland Corporation](https://www.roland.com/).
 
-DOSBox Staging now comes with built-in support for MT-32 (enabled by default). In a nutshell the [libmt32emu](https://github.com/munt/munt/tree/master/mt32emu) library will be compiled for your system. Then users are required to provide a couple of ROMs which contain the necessary data and samples. 
+DOSBox Staging now comes with built-in support for MT-32 (enabled by default). In a nutshell the [libmt32emu](https://github.com/munt/munt/tree/master/mt32emu) library will be compiled for your system at build time. Then users are required to provide a couple of ROMs which contain the necessary data and samples. 
 
 Please note that original ROM images are _**copyrighted**_ by [Roland Corporation](https://www.roland.com/), who manufactured the MT-32. Therefore it would be illegal to provide or package those ROMs along with DOSBox Staging.
 
-MUNT can emulate the Roland CM-32L as well as the MT-32. If you have ROM files from both the MT-32 and the CM-32L, then MUNT will default to emulating the CM-32L.
+MUNT can emulate the Roland CM-32L as well as the MT-32. If you have ROM files from both the MT-32 and the CM-32L, then DOSBox Staging will default to emulating the CM-32L.
 
 ### FluidSynth (GM)
 
