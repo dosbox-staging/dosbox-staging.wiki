@@ -84,14 +84,16 @@ Game will not properly run if it detects the device processor running DOSBox Sta
 ### Need for Speed SE
 
 **FMV video glitch**
+
 In short, get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then look for the byte at offset 607E6(h) in the `NFS.EXE` file (dated 6-17-96, size 1,254,591 bytes). After changing it from zero (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
 **DOS/32A compatibility**
-_Thanks to @GranMinigun for reporting this trick and for taking time to provide great explanation. _
+
+_Thanks to @GranMinigun for reporting this trick and for taking time to provide great explanation._
 
 Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265396 bytes. `DOS/32A` binary is 27504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal stuff! 
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `NFS.EXE` according to your version. _[HxD](https://mh-nexus.de/en/hxd/)) will backup the edited file by default but it can't hurt to make another backup of `NFS.EXE`._
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `NFS.EXE` according to your version. _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `NFS.EXE`._
 
 Need for Speed v1.3:
 ```
