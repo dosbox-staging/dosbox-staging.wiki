@@ -118,4 +118,6 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 ---
 ### Theme Park (CD version)
 
-Game was a bit of a pain to get properly working sound. The best way is to start from a clean install. Then I've found out the default `sb16` driver/soundcard must be picked up on the setup/install screen to have music + sfx (be sure it's enabled in your DOSBox Staging config file).
+Game was a bit of a pain to get proper sound. The best way is to start from a clean install. Then I've found out the default `sb16` driver/soundcard must be picked up on the setup/install screen to have music + sfx (be sure it's enabled in your DOSBox Staging config file).
+
+---
