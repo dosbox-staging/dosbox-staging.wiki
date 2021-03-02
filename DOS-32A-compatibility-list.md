@@ -72,8 +72,8 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Jungle Strike | GoG | playgdv.exe | ✔️ |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
 | Lands of Lore 2 | CD | lolg.dat | ✔️/❌ | Doesn't work with patch 1.30 |
-| LBA | CD | dos4gw.exe | ❌ | crash with DOS/32A |
-| LBA 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
+| Little Big Adventure | CD | dos4gw.exe | ❌ | crash with DOS/32A / Alt name: Relentless |
+| Little Big Adventure 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
 | Lighthouse | CD | dos4gw.exe | ✔️ |
 | Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't patch `thevoice.exe` (sound setup) or it won't run |
 | Magic Carpet | CD/GoG | dos4gw.exe | ✔️ |
@@ -87,7 +87,8 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
-| Need for Speed | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| Need for Speed | CD | dos4gw.exe | ❌ | crash with DOS/32A. A workaround is [available](Games-issues#need-for-speed). |
+| Need for Speed: Special Edition | CD | dos4gw.exe | ❌ | crash with DOS/32A. A workaround is [available](Games-issues#need-for-speed). |
 | Network Q RAC Rally Championship | CD | dos4gw.exe | ✔️ |
 | NHL 95 | GoG | hockey.exe | ✔️ |
 | [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | CD | dos4gw.exe | ✔️ |
