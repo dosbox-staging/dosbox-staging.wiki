@@ -77,7 +77,7 @@ Game launches and exits just after a few seconds with a `Critical Error! Hardwar
 ---
 ### Hi-Octane
 
-Freeze will occur right after the intro when General MIDI is selected as music card. Due to a game bug with the driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
+Freeze will occur right after the introduction and whenever General MIDI is selected as music card. This is due to a bug with the driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
 
 ---
 ### MDK
