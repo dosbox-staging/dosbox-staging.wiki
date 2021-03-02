@@ -1,6 +1,6 @@
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loudcant-hear-sound-effects)
 - [HMI setup with GUS](#hmi-setup-with-gus)
-- [Symptoms](#symptoms)
+- [Sound Blaster-specific](#sound-blaster-specific)
 
 ---
 # CD Audio too loud/can't hear sound effects
@@ -41,7 +41,8 @@ Test midi to see if it works.
 ```
 
 ---
-# Symptoms
+# Sound Blaster-specific
+
 * Initialization using DMA transfer causes audible 'pop'.
 * For 16-bit audio games, default volume is lower than 8-bit games.
 * Missing the low-pass filter that exists in hardware. ([discussion](https://www.vogons.org/viewtopic.php?f=32&t=49802))
@@ -51,3 +52,5 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 
 ### Reference
 * https://github.com/dosbox-staging/dosbox-staging/issues/407
+
+---
