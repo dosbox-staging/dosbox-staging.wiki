@@ -7,7 +7,7 @@
 
 [Retropie](https://retropie.org.uk/) allows you to turn your Raspberry Pi, ODroid C1/C2, or PC into a retro-gaming machine. It builds upon Raspbian, EmulationStation, RetroArch and many other projects to enable you to play your favourite Arcade, home-console, and classic PC games with the minimum set-up. For power users it also provides a large variety of configuration tools to customise the system as you want.
 
-RetroPie sits on top of a full OS, you can install it on an existing Raspbian, or start with the RetroPie image and add additional software later.
+RetroPie sits on top of a full OS, you can install it on an existing Raspberry OS environment, or start with the RetroPie image and add additional software later.
 
 ---
 # Usage
