@@ -122,7 +122,7 @@ Then launch **Retropie-Setup** as usual with the following command:
 $ sudo ./RetroPie-Setup/retropie_setup.sh
 ```
 
-**Note for dialog based installation** From within the GUI navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth and Munt libraries built as well.
+From within the GUI navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth and Munt libraries built as well.
 
 Alternatively you may choose the shortcut:
 
@@ -130,18 +130,18 @@ Alternatively you may choose the shortcut:
 $ sudo ./RetroPie-Setup/retropie_packages.sh dosbox-staging
 ```
 
-**Update for v0.77**: The script above also handles to add an entry to the `<Retropie>/configs/pc/emulators.cfg` file and also puts a launcher file in `<home>/RetroPie/roms/pc`, named `+Start DOSBox-staging.sh`.
+**Note**: the above script handles the addition of an entry to the `<Retropie>/configs/pc/emulators.cfg` file and also puts a launcher file in `<home>/RetroPie/roms/pc`, named `+Start DOSBox-staging.sh`.
 
-You will find the dosbox-staging binary in:
+You will find the DOSBox Staging binary in:
 
 ```
 /opt/retropie/emulators/dosbox-staging/bin/
 /opt/retropie/emulators/dosbox-staging/bin/dosbox <- DOSBox Staging binary
 ```
 
-The Fluidsynth and Munt libraries will be put in `/usr/local/lib`.
+The Fluidsynth and Munt libraries will be copied over `/usr/local/lib`.
 
-You now may want to instruct Retropie to pick DOSBox Staging as default. To do that first open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way (note the `default =` keyword):
+You may now want to instruct Retropie to pick DOSBox Staging as default. To do that first open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way (note the `default =` keyword):
 
 ``` ini
 dosbox = "bash /home/pi/RetroPie/roms/pc/+Start\ DOSBox.sh %ROM%"
