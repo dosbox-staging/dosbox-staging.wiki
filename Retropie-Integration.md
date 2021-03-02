@@ -53,14 +53,13 @@ function sources_dosbox-staging() {
 }
 
 function build_dosbox-staging() {
-    # should be obsolete once fluidsynth 2 exists as raspbian package
+    # should be obsolete once Fluidsynth 2.x exists as Raspberry OS package
     cd "$md_build/contrib/static-fluidsynth"
     make -j $(nproc)
     # use pkg-config
     export PKG_CONFIG_PATH="${md_build}/contrib/static-fluidsynth/fluidsynth/build"
 
     cd "$md_build"
-
     meson setup -Dbuildtype=release build
     ninja -C build
 }
@@ -69,7 +68,7 @@ function install_dosbox-staging() {
     mkdir -p "$md_inst/bin"
     cp "$md_build/build/dosbox" "$md_inst/bin/"
 
-    # should be obsolete once fluidsynth 2 exists as raspbian package
+    # should be obsolete once libmt32emu 2.x exists as Raspberry OS package
     cp "$md_build/build/subprojects/munt-libmt32emu_2_4_2/libmt32emu.so" "/usr/local/lib"
     ldconfig
 
