@@ -356,7 +356,7 @@ EXIT
 ## Under a Killing Moon
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `uakm.conf` and copy/paste the below
-* game has been installed on `/home/pi/roms/pc/games/uakm`
+* game has been installed on `/home/pi/roms/pc/games/UAKM`
 * game does make proper use of [General MIDI](MIDI)
 * ensure to set a valid soundfont in `dosbox-staging-git.conf`
 * game does support multiple CD-ROM drives
