@@ -6,12 +6,12 @@
     - [FluidSynth (GM)](#fluidSynth-gm)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
-  - [Fluidsynth](#fluidsynth)
-    - [Build Fluidsynth](#build-fluidsynth)
-    - [Output Level](#fluidsynth-output-level)
   - [Munt](#munt)
     - [Build Munt](#build-munt)
     - [MT-32 ROMs](#mt-32-roms)
+  - [Fluidsynth](#fluidsynth)
+    - [Build Fluidsynth](#build-fluidsynth)
+    - [Output Level](#fluidsynth-output-level)
 - [References](#references)
 
 ---
@@ -125,6 +125,59 @@ For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_s
 ---
 # Configuration
 
+## Munt
+
+Munt support on DOSBox Staging is now turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_mt32emu=false` parameter to Meson. When DOSBox Staging does have Munt support enabled you should edit your `dosbox-staging-git.conf` file to tune the following sections. 
+
+**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific MT-32 model per game.
+
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[midi]
+mpu401     = intelligent
+midiconfig = 
+mididevice = mt32
+
+[mt32]
+model  = auto
+romdir = /path/to/mt32roms
+```
+</details>
+
+### Build Munt
+
+GNU/Linux distributions might not have packages available for Munt and its `libmt32emu` library. Whenever DOSBox Staging will be built from source the `libmt32emu` library will be compiled as well. You may find it in that location after DOSBox Staging has been successfully built:
+
+```
+$ git clone https://github.com/dosbox-staging/dosbox-staging.git
+$ cd dosbox-staging
+[Build DOSBox Staging]
+$ cd build/subprojects/munt-libmt32emu_2_4_2/
+$ ls libmt32emu.so
+```
+
+Copy that file to some convenient place like `/usr/local/lib` for instance.
+
+### MT-32 ROMs
+
+As stated above the original ROM images are copyrighted by Roland Corporation, who manufactured the MT-32. _**Thus these ROMs files are not freely available nor distributable.**_
+
+The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
+
+In case both sets of ROMs are provided, the default value (`model = auto`) prefers **CM-32L**. ROMs files must be named as follows:
+
+```
+CM32L_CONTROL.ROM
+CM32L_PCM.ROM
+MT32_CONTROL.ROM
+MT32_PCM.ROM
+```
+
+Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) page on that Wiki to know which value works best.
+
 ## Fluidsynth
 
 Integration with FluidSynth 2.x on DOSBox Staging is turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_fluidsynth=false` parameter to Meson. When DOSBox Staging does have Fluidsynth support enabled you should edit your `dosbox-staging-git.conf` file to tune the following sections. 
@@ -195,59 +248,6 @@ soundfont = /path to/soundfont.sf2 -35   # out of bounds, reset to default.
 ```
 
 The user is informed when a soundfont is loaded (or not loaded), along with any attenuation or amplification percentage.
-
-## Munt
-
-Munt support on DOSBox Staging is now turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_mt32emu=false` parameter to Meson. When DOSBox Staging does have Munt support enabled you should edit your `dosbox-staging-git.conf` file to tune the following sections. 
-
-**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific MT-32 model per game.
-
-
-<details>
-  <summary>Click to expand!</summary>
-
-``` ini
-[midi]
-mpu401     = intelligent
-midiconfig = 
-mididevice = mt32
-
-[mt32]
-model  = auto
-romdir = /path/to/mt32roms
-```
-</details>
-
-### Build Munt
-
-GNU/Linux distributions might not have packages available for Munt and its `libmt32emu` library. Whenever DOSBox Staging will be built from source the `libmt32emu` library will be compiled as well. You may find it in that location after DOSBox Staging has been successfully built:
-
-```
-$ git clone https://github.com/dosbox-staging/dosbox-staging.git
-$ cd dosbox-staging
-[Build DOSBox Staging]
-$ cd build/subprojects/munt-libmt32emu_2_4_2/
-$ ls libmt32emu.so
-```
-
-Copy that file to some convenient place like `/usr/local/lib` for instance.
-
-### MT-32 ROMs
-
-As stated above the original ROM images are copyrighted by Roland Corporation, who manufactured the MT-32. _**Thus these ROMs files are not freely available nor distributable.**_
-
-The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
-
-In case both sets of ROMs are provided, the default value (`model = auto`) prefers **CM-32L**. ROMs files must be named as follows:
-
-```
-CM32L_CONTROL.ROM
-CM32L_PCM.ROM
-MT32_CONTROL.ROM
-MT32_PCM.ROM
-```
-
-Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) page on that Wiki to know which value works best.
 
 ---
 # References:
