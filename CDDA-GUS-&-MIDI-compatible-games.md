@@ -145,23 +145,23 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Shellshock | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-| Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ | Start the game with `STARCON.EXE /S:mt32` |
+| Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | model = auto (or cm32l) |
+| Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / Start the game with `STARCON.EXE /S:mt32` |
 | Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Star Gunner | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Stonekeep | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Strife | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Super Frog | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Super Stardust | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Tekwar | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| Terminator 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | Run the game with: `C:\>TERM.EXE R` |
+| Terminator 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / Run the game with: `C:\>TERM.EXE R` |
 | Terminator Future Shock | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Terminator Skynet | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -173,20 +173,20 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Tyrian | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Ultima VII | ✔️ | ❌ | ❌ | ❌ | ❌ | GUS and General MIDI available with a patch |
-| Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Ultima VII | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / GUS and General MIDI available with a patch |
+| Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Ultima VIII | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
-| Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Utopia | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Utopia | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Vanguard | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Veil of Darkness | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Veil of Darkness | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Warcraft | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| [Wing Commander 2](Config-file-examples#wing-commander-2) | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 | 
+| [Wing Commander 2](Config-file-examples#wing-commander-2) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 | 
 | Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
