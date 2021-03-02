@@ -69,18 +69,22 @@ $ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit version of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
 
+---
 ### Chessmaster 3000
 
 Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. Reference [ticket](https://github.com/dosbox-staging/dosbox-staging/issues/902) for further details.
 
+---
 ### Hi-Octane
 
 Freeze will occur right after the intro when General MIDI is selected as music card. Due to a game bug with the driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
 
+---
 ### MDK
 
 Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set. Check the [config file section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#mdk).
 
+---
 ### Need for Speed
 
 **FMV video glitch**
@@ -111,6 +115,7 @@ Need for Speed Special Edition:
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in that [section](DOS-32A-How-To#externally). Game will then run with `DOS/32A` as extender without crashing.
 
+---
 ### Theme Park (CD version)
 
 Game was a bit of a pain to get properly working sound. The best way is to start from a clean install. Then I've found out the default `sb16` driver/soundcard must be picked up on the setup/install screen to have music + sfx (be sure it's enabled in your DOSBox Staging config file).
