@@ -106,9 +106,19 @@ _EOF_
         chmod +x "$romdir/pc/$launcher_name"
         chown $user:$user "$romdir/pc/$launcher_name"
 
-        addEmulator "$def" "$md_id" "pc" "bash $romdir/pc/${launcher_name// /\\ } %ROM%"
-        addSystem "pc"
-   fi
+        local config_path=$(su "$user" -c "\"$md_inst/bin/dosbox\" -printconf")
+        if [[ -f "$config_path" ]]; then
+                iniConfig "=" "" "$config_path"
+                iniSet "fullscreen" "true"
+                iniSet "fullresolution" "desktop"
+                iniSet "output" "texturenb"
+                iniSet "cycles" "25000"
+                iniSet "mididevice" "fluidsynth"
+        fi
+    fi
+
+   addEmulator "$def" "$md_id" "pc" "bash $romdir/pc/${launcher_name// /\\ } %ROM%"
+   addSystem "pc"
 }
 ```
 </details>
