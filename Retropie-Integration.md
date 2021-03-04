@@ -113,7 +113,6 @@ _EOF_
                 iniSet "fullresolution" "desktop"
                 iniSet "output" "texturenb"
                 iniSet "cycles" "25000"
-                iniSet "mididevice" "fluidsynth"
         fi
     fi
 
