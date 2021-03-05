@@ -143,7 +143,7 @@ $ sudo ./RetroPie-Setup/retropie_packages.sh dosbox-staging
 
 You will find the DOSBox Staging binary under:
 
-```
+```shell
 /opt/retropie/emulators/dosbox-staging/COPYING
 /opt/retropie/emulators/dosbox-staging/dosbox <- DOSBox Staging binary
 /opt/retropie/emulators/dosbox-staging/libmt32emu.so <- Munt library for mt32
