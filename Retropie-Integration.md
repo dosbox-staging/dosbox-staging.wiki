@@ -33,46 +33,45 @@ Just copy/paste the below in a file named after `dosbox-staging.sh` that you mus
 # Note: Won't work with dosbox-staging v0.76 or earlier
 #
 rp_module_id="dosbox-staging"
-rp_module_desc="DOS emulator (enhanced DOSBox-Staging fork)"
+rp_module_desc="DOS emulator (enhanced and modern DOSBox fork)"
 rp_module_help="ROM Extensions: .bat .com .exe .sh .conf\n\nCopy your DOS games to $romdir/pc"
 rp_module_licence="GPL2 https://github.com/dosbox-staging/dosbox-staging/blob/master/COPYING"
+rp_module_repo="git https://github.com/dosbox-staging/dosbox-staging.git master"
+#rp_module_repo="git https://github.com/dosbox-staging/dosbox-staging.git kc/fps-pacing-1" // experimental for Pi4 only
 rp_module_section="exp"
 
 function depends_dosbox-staging() {
-    local depends=(build-essential automake libasound2-dev libpng-dev \
-                 libsdl2-dev libsdl2-net-dev libopusfile-dev meson ninja-build)
-    depends_dosbox "${depends[@]}"
+    getDepends ccache build-essential meson ninja-build libasound2-dev libpng-dev libsdl2-dev libsdl2-net-dev libopusfile-dev libfluidsynth-dev
 }
 
 function sources_dosbox-staging() {
-    # Master branch
-    gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git"
-
-    # Specific branch for pi4 (throttling)
-    #gitPullOrClone "$md_build" "https://github.com/dosbox-staging/dosbox-staging.git" "kc/fps-pacing-1"
+    gitPullOrClone
 }
 
 function build_dosbox-staging() {
-    # should be obsolete once Fluidsynth 2.x exists as Raspberry OS package
-    cd "$md_build/contrib/static-fluidsynth"
+    # Fluidsynth (static)
+    cd $md_build/contrib/static-fluidsynth
     make -j $(nproc)
-    # use pkg-config
     export PKG_CONFIG_PATH="${md_build}/contrib/static-fluidsynth/fluidsynth/build"
+    export LD_LIBRARY_PATH="\$LD_LIBRARY_PATH:$md_inst"
 
-    cd "$md_build"
+    cd $md_build
     meson setup -Dbuildtype=release build
     ninja -C build
+
+    md_ret_require=(
+        "$md_build/build/dosbox"
+        "$md_build/build/subprojects/munt-libmt32emu_2_4_2/libmt32emu.so"
+    )
 }
 
 function install_dosbox-staging() {
-    mkdir -p "$md_inst/bin"
-    cp "$md_build/build/dosbox" "$md_inst/bin/"
-
-    # should be obsolete once libmt32emu 2.x exists as Raspberry OS package
-    cp "$md_build/build/subprojects/munt-libmt32emu_2_4_2/libmt32emu.so" "/usr/local/lib"
-    ldconfig
-
-    md_ret_require="$md_inst/bin/dosbox"
+    md_ret_files=(
+        'build/dosbox'
+        'build/subprojects/munt-libmt32emu_2_4_2/libmt32emu.so'
+        'COPYING'
+        'README'
+    )
 }
 
 function configure_dosbox-staging() {
@@ -101,12 +100,15 @@ else
     params+=(-exit)
 fi
 
-"$md_inst/bin/dosbox" "\${params[@]}"
+# MT-32 Munt library
+export LD_LIBRARY_PATH="\$LD_LIBRARY_PATH:$md_inst"
+
+"$md_inst/dosbox" "\${params[@]}"
 _EOF_
         chmod +x "$romdir/pc/$launcher_name"
         chown $user:$user "$romdir/pc/$launcher_name"
 
-        local config_path=$(su "$user" -c "\"$md_inst/bin/dosbox\" -printconf")
+        local config_path=$(su "$user" -c "\"$md_inst/dosbox\" -printconf")
         if [[ -f "$config_path" ]]; then
                 iniConfig "=" "" "$config_path"
                 iniSet "fullscreen" "true"
@@ -137,18 +139,19 @@ Alternatively you may choose the shortcut:
 $ sudo ./RetroPie-Setup/retropie_packages.sh dosbox-staging
 ```
 
-**Note**: the above script handles the addition of an entry to the `<Retropie>/configs/pc/emulators.cfg` file and also puts a launcher file in `<home>/RetroPie/roms/pc`, named `+Start DOSBox-staging.sh`.
+**Note**: the above script handles the addition of an entry to the `<Retropie>/configs/pc/emulators.cfg` file and also puts a wrapper in `<home>/RetroPie/roms/pc`, named after `+Start DOSBox-staging.sh`.
 
-You will find the DOSBox Staging binary in:
+You will find the DOSBox Staging binary under:
 
 ```
-/opt/retropie/emulators/dosbox-staging/bin/
-/opt/retropie/emulators/dosbox-staging/bin/dosbox <- DOSBox Staging binary
+/opt/retropie/emulators/dosbox-staging/COPYING
+/opt/retropie/emulators/dosbox-staging/dosbox <- DOSBox Staging binary
+/opt/retropie/emulators/dosbox-staging/libmt32emu.so <- Munt library for mt32
+/opt/retropie/emulators/dosbox-staging/README
+/opt/retropie/emulators/dosbox-staging/retropie.pkg
 ```
 
-The Fluidsynth and Munt libraries will be copied over `/usr/local/lib`.
-
-You may now want to instruct Retropie to pick DOSBox Staging as default. To do that first open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way (note the `default =` keyword):
+You may now want to instruct Retropie to pick DOSBox Staging as default - in case you have other forks installed. To do that open the following file `<Retropie>/configs/pc/emulators.cfg` and modify it this way (note the `default =` keyword):
 
 ``` ini
 dosbox = "bash /home/pi/RetroPie/roms/pc/+Start\ DOSBox.sh %ROM%"
