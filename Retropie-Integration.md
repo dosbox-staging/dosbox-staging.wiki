@@ -37,7 +37,8 @@ rp_module_desc="DOS emulator (enhanced and modern DOSBox fork)"
 rp_module_help="ROM Extensions: .bat .com .exe .sh .conf\n\nCopy your DOS games to $romdir/pc"
 rp_module_licence="GPL2 https://github.com/dosbox-staging/dosbox-staging/blob/master/COPYING"
 rp_module_repo="git https://github.com/dosbox-staging/dosbox-staging.git master"
-#rp_module_repo="git https://github.com/dosbox-staging/dosbox-staging.git kc/fps-pacing-1" // experimental for Pi4 only
+# experimental for Pi4 only
+# rp_module_repo="git https://github.com/dosbox-staging/dosbox-staging.git kc/fps-pacing-1"
 rp_module_section="exp"
 
 function depends_dosbox-staging() {
