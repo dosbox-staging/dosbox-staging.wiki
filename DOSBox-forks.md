@@ -41,6 +41,7 @@ List of DOSBox forks:
   - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
+  - (dead) [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) - port implementing OpenGL ES (!)
   - (dead) DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X
   - (dead) [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
   - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
