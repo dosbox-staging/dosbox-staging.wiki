@@ -82,7 +82,7 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 ---
 ### MDK
 
-Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set. Check the [config file section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#mdk).
+Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (though manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set. Check the [config file section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#mdk).
 
 ---
 ### Need for Speed
