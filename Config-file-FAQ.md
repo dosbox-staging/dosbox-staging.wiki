@@ -31,7 +31,7 @@ $ ./dosbox -userconf -conf A.conf -conf B.conf
 
 Default behavior:
 - If no `-conf` parameters are passed, then `dosbox-staging.conf` from **current working directory is used** (only this file; it doesn't matter directory is loaded as drive C or not).
-- If there's no `dosbox-staging.conf.conf` in current working directory, then default conf file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`).
+- If there's no `dosbox-staging.conf` in current working directory, then default conf file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`).
 - If default file does not exist, then a new one is generated.
 
 You can see exactly which files were loaded on stderr/terminal output (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
