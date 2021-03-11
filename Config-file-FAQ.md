@@ -19,10 +19,10 @@ Linux users can customize the parent (`.config/`) location by setting the XDG_CO
 
 ## Can I override just some settings for a game?
 
-Yes. You can use the `-conf` or `-userconf` parameters to load multiple "layered" configurations, where subsequent config files override settings from the prior ones (except the `autoexec` section, which is merged and launched in sequence). For example:
+**Yes**. You can use the `-conf` or `-userconf` parameters to load multiple "layered" configurations, where subsequent config files override settings from the prior ones (except the `autoexec` section, which is merged and launched in sequence). For example:
 
 ``` shell
-dosbox -userconf -conf A.conf -conf B.conf
+$ ./dosbox -userconf -conf A.conf -conf B.conf
 ```
 
 1. First, your default configuration (`-userconf`) file is loaded.
@@ -30,15 +30,15 @@ dosbox -userconf -conf A.conf -conf B.conf
 1. Finally, `B.conf` is loaded, further overriding settings applied by A and the default configuration.
 
 Default behavior:
-- If no `-conf` parameters are passed, then `dosbox.conf` from **current working directory is used** (only this file; it doesn't matter directory is loaded as drive C or not.
-- If there's no `dosbox.conf` in current working directory, then default conf file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`.
+- If no `-conf` parameters are passed, then `dosbox-staging.conf.conf` from **current working directory is used** (only this file; it doesn't matter directory is loaded as drive C or not).
+- If there's no `dosbox-staging.conf.conf` in current working directory, then default conf file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`).
 - If default file does not exist, then a new one is generated.
 
-You can see exactly which files were loaded on stderr (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
+You can see exactly which files were loaded on stderr/terminal output (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
 
 ```
 $ ./dosbox 
-dosbox-staging version 0.75.0
+dosbox-staging version 0.7x
 ---
 CONFIG: Loading primary file /home/dreamer_/.config/dosbox/dosbox-staging.conf
 ```
