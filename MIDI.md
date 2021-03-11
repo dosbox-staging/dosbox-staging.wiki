@@ -50,7 +50,7 @@ DOSBox Staging now comes with built-in support for MT-32 (enabled by default). I
 
 Please note that original ROM images are _**copyrighted**_ by [Roland Corporation](https://www.roland.com/), who manufactured the MT-32. Therefore it would be illegal to provide or package those ROMs along with DOSBox Staging.
 
-MUNT can emulate the Roland CM-32L as well as the MT-32. If you have ROM files from both the MT-32 and the CM-32L, then DOSBox Staging will default to emulating the CM-32L.
+Munt can emulate the Roland CM-32L as well as the MT-32. If you have ROM files from both the MT-32 and the CM-32L, then DOSBox Staging will default to emulating the CM-32L.
 
 ### FluidSynth (GM)
 
