@@ -13,7 +13,7 @@
 - **macOS**: `~/Library/Preferences/DOSBox/`
 - **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
-Linux users can customize the parent (`.config/`) location by setting the XDG_CONFIG_HOME environment variable.
+Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
 
 ---
 
