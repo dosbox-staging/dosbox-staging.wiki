@@ -31,7 +31,7 @@ $ ./dosbox-staging -userconf -conf <game_name>.conf
 
 # Default config file
 
-The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` or `dosbox-staging-git.conf`. 
+The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
 
 It can be generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in that path. If there's none it's fine to create one and copy/paste the below into it.
 
