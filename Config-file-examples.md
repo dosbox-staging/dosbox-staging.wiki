@@ -157,7 +157,7 @@ ipx = false
 * create a dedicated `alqadim.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
 * game does make proper use of [General MIDI](MIDI)
-* ensure to set a valid soundfont in `dosbox-staging-git.conf`
+* ensure to set a valid soundfont in `dosbox-staging.conf`
 
 <details>
   <summary>Click to expand!</summary>
@@ -182,7 +182,7 @@ EXIT
 * create a dedicated `doom.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/DOOM`
 * game does make proper use of [General MIDI](MIDI)
-* ensure to set a valid soundfont in `dosbox-staging-git.conf`
+* ensure to set a valid soundfont in `dosbox-staging.conf`
 
 <details>
   <summary>Click to expand!</summary>
@@ -209,7 +209,7 @@ EXIT
 * create a dedicated `dune2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/DUNE2`
 * game does make proper use of [MT-32](MIDI)
-* ensure you do have a valid set of MT-32 roms in `dosbox-staging-git.conf`
+* ensure you do have a valid set of MT-32 roms in `dosbox-staging.conf`
 
 <details>
   <summary>Click to expand!</summary>
@@ -358,7 +358,7 @@ EXIT
 * create a dedicated `uakm.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/UAKM`
 * game does make proper use of [General MIDI](MIDI)
-* ensure to set a valid soundfont in `dosbox-staging-git.conf`
+* ensure to set a valid soundfont in `dosbox-staging.conf`
 * game does support multiple CD-ROM drives
 
 <details>
