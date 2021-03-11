@@ -53,7 +53,7 @@ File `a.conf` has "@echo A" inside, file `b.conf` has "@echo B" inside - when us
 $ dosbox -c "@echo C" -conf a.conf -conf b.conf
 ```
 
-Then dosbox shell will write:
+Then DOSBox Staging shell will output:
 ```
 A
 B
