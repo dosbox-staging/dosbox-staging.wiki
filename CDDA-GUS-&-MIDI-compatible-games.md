@@ -4,7 +4,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 
 The below is not an exhaustive list hence feel free to participate in adding more games. There's a more thorough list available on _[Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)._
 
-| Game    | MT-32 | General MIDI | GUS "UltraMID" | GUS "Native" | CDDA | Comments |
+| Game    | MT-32 | General MIDI | GUS "[UltraMID](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#ultramid-games)" | GUS "Native" | CDDA | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |     :---:     |
 | 7th Guest | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
