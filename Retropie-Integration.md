@@ -132,7 +132,7 @@ Then launch **Retropie-Setup** as usual with the following command:
 $ sudo ./RetroPie-Setup/retropie_setup.sh
 ```
 
-From within the GUI navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth and Munt libraries built as well.
+From within the GUI navigate to `Manage Packages > Manage Experimental`. There you should see a `dosbox-staging` entry. Go for it and choose to `Install/Update from Source`. Compilation should go smooth (~7-8mn on a pi4) and you'll have latest Fluidsynth and Munt libraries built-in as well.
 
 Alternatively you may choose the shortcut:
 
@@ -147,7 +147,6 @@ You will find the DOSBox Staging binary under:
 ```shell
 /opt/retropie/emulators/dosbox-staging/COPYING
 /opt/retropie/emulators/dosbox-staging/dosbox <- DOSBox Staging binary
-/opt/retropie/emulators/dosbox-staging/libmt32emu.so <- Munt library for mt32
 /opt/retropie/emulators/dosbox-staging/README
 /opt/retropie/emulators/dosbox-staging/retropie.pkg
 ```
