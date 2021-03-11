@@ -58,7 +58,7 @@ If flickering still goes on, for instance on Blood 1.10+ then use `machine = svg
 # Setup reports "not enough space"
 A larger C drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure DOSBox Staging with a hard-drive of at least 1GB to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (mind the quotes!):
 ```
-$ dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
+$ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
 
 ---
