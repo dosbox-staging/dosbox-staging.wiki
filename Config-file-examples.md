@@ -24,7 +24,7 @@ The below config files follow the convention detailed on the [Config file FAQ](C
 To run a game (or a program), simply type in the following command:
 
 ```
-$ ./dosbox-staging -userconf -conf <game_name>.conf
+$ ./dosbox -userconf -conf <game_name>.conf
 ```
 
 ---
