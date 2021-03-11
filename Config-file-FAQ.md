@@ -50,7 +50,7 @@ CONFIG: Loading primary file /home/dreamer_/.config/dosbox/dosbox-staging.conf
 File `a.conf` has "@echo A" inside, file `b.conf` has "@echo B" inside - when user runs:
 
 ```
-$ dosbox -c "@echo C" -conf a.conf -conf b.conf
+$ ./dosbox -c "@echo C" -conf a.conf -conf b.conf
 ```
 
 Then DOSBox Staging shell will output:
