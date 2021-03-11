@@ -127,7 +127,7 @@ For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_s
 
 Munt support for DOSBox Staging is now turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_mt32emu=false` parameter to Meson at build time. When DOSBox Staging does have Munt support enabled you should edit your `dosbox-staging.conf` file to tune the following sections. 
 
-**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific MT-32 model per game.
+**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific MT-32 model per game.
 
 
 <details>
@@ -166,7 +166,7 @@ Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-com
 
 Integration with FluidSynth 2.x on DOSBox Staging is turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_fluidsynth=false` parameter to Meson. When DOSBox Staging does have Fluidsynth support enabled you should edit your `dosbox-staging` file to tune the following sections. 
 
-**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you could pick one specific soundfont per game.
+**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
 
 <details>
   <summary>Click to expand!</summary>
