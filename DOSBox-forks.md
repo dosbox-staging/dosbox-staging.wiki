@@ -33,6 +33,8 @@ List of DOSBox forks:
     - [DOSee](https://github.com/bengarrett/DOSee)
   - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
     - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
+  - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
+    - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) - Maintenance fork, updated against SVN r-4301
   - (dormant) [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; source code for newer versions available after making a small donation
     - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDos ([source](https://www.vdos.info/reviews_links.html))
     - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
@@ -63,7 +65,6 @@ List of DOSBox forks:
   - (dead) [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
   - (dead) [DOSBOXDC](http://gpf.dcemu.co.uk/dcdoxbox.shtml) - Sega Dreamcast port
   - (dead) [Symbian DOSBox](http://sourceforge.net/projects/s60dosbox/) - Symbian port
-  - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
   - (dead) [DosBox for the GP2X](https://bjimba.blogspot.com/2006/02/dosbox-for-gp2x.html) ([wiki link](http://wiki.gp2x.org/articles/d/o/s/DOSBox.html)) - GP2X port
     - (dead) [DosBox for GP2x Wiz](http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198) - GP2X Wiz port
       - (dead) [Dosbox for GP2x Caanoo](http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826) - GP2x Caanoo port
