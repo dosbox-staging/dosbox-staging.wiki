@@ -18,6 +18,7 @@
 | Earthworm Jim | ![ewg](https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png)  | Select VGA | 2 |
 | Elite II Frontier | ![e2](https://user-images.githubusercontent.com/1557255/77862065-f6bc6e80-71cd-11ea-9e8b-8538b9fbd655.png)  | Skip Crack and select Roland MT-32  | -w 3 enter 1 |
 | Elite I Plus | ![e1-2](https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png)  | Select Roland MT-32, VGA, and enter copy-protection | r m 1 1 enter |
+| Epic Pinball | ![epic-pinball](https://user-images.githubusercontent.com/10419911/111160324-442a1b00-859a-11eb-802b-e683f4addd3f.png) | Skip intro screens | -w 2.15 -p .6 enter enter |
 | F-117A Nighthawk Stealth Fighter 20 | ![f117](https://user-images.githubusercontent.com/1557255/77862075-0340c700-71ce-11ea-80c3-b068aaf9a4d1.png)  |   | -w 2 -p 0.5 n 3 |
 | F-19 Stealth Fighter | ![f19](https://user-images.githubusercontent.com/1557255/77862078-0936a800-71ce-11ea-92dc-0339e0fbfc51.png)  |   | n 1 |
 | Fascination | ![fasc](https://user-images.githubusercontent.com/1557255/77862079-0d62c580-71ce-11ea-899a-07c86f5235bc.png)  |   | -w 3 -p 1 enter enter |
