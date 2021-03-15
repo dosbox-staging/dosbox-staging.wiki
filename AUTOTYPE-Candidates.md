@@ -4,7 +4,7 @@
 | AD&D Dragon Strike | ![dragon](https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png)  | Select VGA | -w 1.5 4 |
 | AD&D Legend I Eye of the Beholder | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, Mouse  | 4 1 y  |
 | Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png)  | Confirm controls | n |
-| Astérix & Obelix | | Skip to the main menu | autotype -w 3 -p 7 enter enter enter enter enter |
+| Astérix & Obelix | | Skip to the main menu | -w 3 -p 7 enter enter enter enter enter |
 | BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | -w 1 2 3 3 |
 | Blake Stone: Aliens of Gold | ![bs_aog_000](https://user-images.githubusercontent.com/8100500/89769181-01343080-dafd-11ea-83ae-a1a93f1b97a2.png) | Skip logos | -w .3 -p 2 enter enter enter enter enter enter |
 | Blake Stone: Planet Strike | ![bs_fire_001](https://user-images.githubusercontent.com/8100500/89769211-0b562f00-dafd-11ea-959d-7aaecc406e88.png) | Skip logos | -w .3 -p 2 enter enter enter enter enter enter |
@@ -12,7 +12,7 @@
 | Chip's Challenge | ![chip](https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png)  | Select VGA, Roland, and Keyboard  | 4 a k enter |
 | Countdown | ![count](https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png)  | Select mouse, SoundBlaster, 220H, and IRQ-7 | 1 4 2 4 |
 | Crime Wave | ![2020-03-29_14-41](https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png)  | Skip copy-protection | enter enter |
-| Crusader: No Remorse | | Skip intro screens |  autotype -w 4 -p 2 enter enter |
+| Crusader: No Remorse | | Skip intro screens | -w 4 -p 2 enter enter |
 | Disney's Beauty and the Beast | ![beauty](https://user-images.githubusercontent.com/1557255/77862059-e99f7f80-71cd-11ea-8e6f-a59a2e6938d9.png)  | Launch game  | -w 1.5 f1 |
 | DuckTales The Quest for Gold | ![duck](https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png)  | Skip crack and use keyboard | enter n |
 | Earthworm Jim | ![ewg](https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png)  | Select VGA | 2 |
@@ -25,7 +25,7 @@
 | Jill of the Jungle |  ![jill1_000](https://user-images.githubusercontent.com/8100500/99152360-99fcbe00-26a1-11eb-9422-faa63e28aff5.png) | Use this autotype after you have configured Jill of the Jungle to have the settings as pictured here.  You must configure these settings for each Jill episode, which has its own separate executable:  Jill1.exe, Jill2.exe, and Jill3.exe.  | autotype -w 1 enter |
 | Jimmy White's Whirlwind Snooker |  ![jimmy](https://user-images.githubusercontent.com/1557255/77862082-13f13d00-71ce-11ea-9b55-274e297e40d7.png) |   | 2 2 2 |
 | Leisure Suit Larry II | ![lsl2](https://user-images.githubusercontent.com/1557255/77862084-1b184b00-71ce-11ea-9e47-8967597e1c84.png)  |   | -w 1 -p 0.3 0 7 2 4 enter |
-| KBG: Conspiracy | | Skip intro screens | autotype -w 2.8 -p 0.8 esc , enter , , , enter enter |
+| KBG: Conspiracy | | Skip intro screens | -w 2.8 -p 0.8 esc , enter , , , enter enter |
 | Lightspeed | ![ls](https://user-images.githubusercontent.com/1557255/77862088-1f446880-71ce-11ea-9adc-901150b70170.png)  |   | 1 5 |
 | Lost Dutchman Mine | ![lost](https://user-images.githubusercontent.com/1557255/77862091-22d7ef80-71ce-11ea-88b4-39cdd6b746d6.png)  |   | 4 |
 | M1 Tank Platoon | ![m1](https://user-images.githubusercontent.com/1557255/77862093-27040d00-71ce-11ea-8736-023a82fe6019.png)  |   | 5 3 2 n |
