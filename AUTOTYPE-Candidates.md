@@ -48,5 +48,6 @@
 | Sword of the Samurai | ![sword](https://user-images.githubusercontent.com/1557255/77862133-59156f00-71ce-11ea-8fb0-09351a384fa4.png)  |   | -w 2 -p 1 enter n n 1 5 |
 | Tetris Classic | ![tetris](https://user-images.githubusercontent.com/1557255/77862136-5dda2300-71ce-11ea-9040-53268f22fd27.png)  |   | -w 1 1 1 0 enter |
 | The Hitchhiker's Guide to the Galaxy | ![hitch](https://user-images.githubusercontent.com/1557255/77862137-629ed700-71ce-11ea-9cab-c7ac5953d074.png)  |   | y |
+| Tyrian 2000 | ![tyrian2k](https://user-images.githubusercontent.com/10419911/111359406-c2b2b580-868b-11eb-86b1-3eb2ec2053a0.png) | Skip logos | -w 1.8 enter enter |
 | [Wolfenstein 3D](Config-file-examples#wolfenstein-3d) | ![wolf3d_000](https://user-images.githubusercontent.com/8100500/89782950-706a4e80-db16-11ea-9d2c-1c59cf26708b.png) | Skip logos | -w .6 -p 1 enter enter enter enter |
 | Wolfenstein 3D: Spear of Destiny | ![spear_000](https://user-images.githubusercontent.com/8100500/89782977-77915c80-db16-11ea-8775-dbdd6ba1a8f5.png) | Skip logos | -w 5 -p 1 enter enter enter |
