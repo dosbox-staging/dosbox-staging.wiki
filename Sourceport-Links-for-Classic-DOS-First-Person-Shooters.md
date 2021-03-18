@@ -33,6 +33,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [D2X-XL](http://www.descent2.de/d2x.html)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
 * [Descent Mission Database: Custom Descent Levels](https://www.enspiar.com/dmdb/)
+* [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaigns)
 
 ## Freespace 1 and 2:
 
