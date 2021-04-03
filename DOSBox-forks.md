@@ -31,6 +31,7 @@ List of DOSBox forks:
   - (dead) [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
     - [js-dos](https://github.com/caiiiycuk/js-dos)
     - [DOSee](https://github.com/bengarrett/DOSee)
+    - [Rewarp](https://rewarp.app/) (author did not publish the source code)
   - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
     - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
