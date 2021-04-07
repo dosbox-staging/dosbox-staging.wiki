@@ -50,10 +50,18 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [Duke4 (Eduke32) Discord Channel](https://discord.gg/FQkMQ7r)
 * [BuildGDX: DukeGDX (Duke3D), WangGDX (Shadow Warrior)](https://m210.duke4.net/)
 * [BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel](https://discord.com/invite/kTVu6KU)
+* [Eduke32-OldMP: Multiplayer Only](https://voidpoint.io/StrikerTheHedgefox/eduke32-csrefactor/-/releases)
+* [Eduke32-OldMP: Duke4 Forum Thread](https://forums.duke4.net/topic/6523-eduke32-oldmp/)
 
 Eduke32 runs Duke3D and its expansions, as well as Ion Fury. 
 
 VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrior and its own expansions only. 
+
+Eduke32 and VoidSW's latest builds currently do not have multiplayer support.  
+
+Eduke32-OldMP is the only way to do so for Duke3D. There is also currently no equivalent of Eduke32-OldMP for VoidSW.
+
+When OldMP's netcode is eventually completed, that functionality will also be added to the latest builds of both Eduke32 **and** VoidSW.
 
 ## Blood, Redneck Rampage, and Exhumed / Powerslave:
 
