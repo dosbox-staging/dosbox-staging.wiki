@@ -77,6 +77,14 @@ The BOOK.MOV link is for the Exhumed / Powerslave sourceports PowerslaveGDX and 
 
 Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
+## Raze Sourceport - Duke 3D, Redneck Rampage, Blood, Shadow Warrior, Exhumed / Powerslave, NAM, WW2GI:
+
+* [Raze - Zdoom Page](https://raze.zdoom.org/downloads)
+* [Raze - Github Page](https://github.com/coelckers/Raze)
+* [Raze - Official Wiki](https://raze.zdoom.org/wiki/Main_Page)
+* [Raze - GZDoom Wiki](https://zdoom.org/wiki/Raze)
+* [Raze - Official Discord Channel](https://discord.gg/tmTSDTp)
+
 ## Witchaven 1 + 2, TekWar, and Legend of the Seven Paladins:
 
 * [BuildGDX](https://m210.duke4.net/)
