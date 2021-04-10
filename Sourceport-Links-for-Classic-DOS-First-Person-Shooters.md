@@ -84,7 +84,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Raze - Official Wiki](https://raze.zdoom.org/wiki/Main_Page)
 * [Raze - GZDoom Wiki](https://zdoom.org/wiki/Raze)
 * [Raze - Official Discord Channel](https://discord.gg/tmTSDTp)
-* [Duke4 Forum Post by Nightfright - Instructions for Running Build Engine Games in Raze](https://forums.duke4.net/topic/10988-graf-zahl-razes-eduke32-game-code-from-his-fork/page__view__findpost__p__358492)
+* [Duke4 Forum Post (Post No. 353) by Nightfright - Instructions for Running Build Engine Games in Raze](https://forums.duke4.net/topic/10988-graf-zahl-razes-eduke32-game-code-from-his-fork/page__view__findpost__p__358492)
 
 ## Witchaven 1 + 2, TekWar, and Legend of the Seven Paladins:
 
