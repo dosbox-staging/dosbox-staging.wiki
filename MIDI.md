@@ -162,10 +162,11 @@ MT32_CONTROL.ROM
 MT32_PCM.ROM
 ```
 
-Support for interleaved bitwise IC ROM dumps in libmt32emu (starting from version 2.5.0) has been added. These _versioned_ ROMs are readily available in the consistently-named MAME MT-32 and CM-32L sets, as follows:
+Support for interleaved bitwise IC ROM dumps in `libmt32emu` (starting from version **2.5.0**) has been added. These _versioned_ ROMs are readily available in the consistently-named MAME MT-32 and CM-32L sets, as follows:
 
 <details>
   <summary>Click to expand!</summary>
+
 | model | supporting ROMs |
 | --- | --- |
 | mt32_1_04 | mt32_1.0.4.ic26.bin<br>mt32_1.0.4.ic27.bin |
@@ -175,6 +176,7 @@ Support for interleaved bitwise IC ROM dumps in libmt32emu (starting from versio
 | mt32_bluer | blue_ridge__mt32a.bin<br>blue_ridge__mt32b.bin |
 | cm32l_1_00 | lapc-i.v1.0.0.ic3.bin |
 | cm32l_1_02 | cm32l_control.rom |
+
 </details>
 
 In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and used. This should translate into:
