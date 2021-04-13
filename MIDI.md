@@ -171,6 +171,8 @@ _Versioned_ ROMs are part of the [MAME](https://en.wikipedia.org/wiki/MAME) [vid
 | MT-32 v1.05 | mt32_105 | mt32_1.0.5.ic26.bin, mt32_1.0.5.ic27.bin |
 | MT-32 v1.04 | mt32_104 | mt32_1.0.4.ic26.bin, mt32_1.0.4.ic27.bin |
 
+</details>
+
 In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and used. This should translate into:
 
 ![](https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png)
