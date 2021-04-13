@@ -21,7 +21,7 @@ _A file format that stores and exchanges the data is also defined. Advantages of
 
 ## Roland MT-32
 
-_The Roland MT-32 Multi-Timbre Sound Module is a MIDI synthesizer module first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it was made prior to the release of the General MIDI standard, it uses its own proprietary format for MIDI file playback._
+_The Roland MT-32 Multi-Timbre Sound Module is a Linear Arithmetic synthesizer module first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it used proprietary MIDI specification developed by Roland prior to the release of the General MIDI standard, it is therefore not compatible with General MIDI sequences._
 
 _Despite its original purpose as a companion to other professional MIDI equipment, the MT-32 became one of several de facto standards for PC computer game publishers. [Sierra On-Line](https://en.wikipedia.org/wiki/Sierra_Entertainment), a leading PC game publisher of the time, took an interest in the sound-design of its PC games. Sierra secured a distribution deal to sell the MT-32 in the US, and invested heavily in giving its game titles (at the time) state-of-the-art sound by hiring professional composers to write in-game music. King's Quest IV, released in 1988, was the first Sierra title with a complete musical soundtrack scored on the MT-32._
 
@@ -31,7 +31,7 @@ _The proliferation of the General MIDI standard, along with competition from les
 
 => [List](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games / Or check this one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
 
-## General Midi
+## General MIDI
 
 _General MIDI (also known as GM or GM 1) is a standardized specification for electronic musical instruments that respond to MIDI messages. GM was developed by the American MIDI Manufacturers Association (MMA) and the Japan MIDI Standards Committee (JMSC) and first published in 1991. The GM 1 specification was superseded by General MIDI 2 in 1999; however, GM 1 is still commonly used._
 
@@ -42,9 +42,9 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 ## Synthesizers
 
-### Munt (MT-32)
+### Munt (libmt32emu)
 
-[Munt](https://github.com/munt/munt) is a multi-platform software synthesiser emulating (somewhat inaccurately) pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with [Roland Corporation](https://www.roland.com/).
+[Munt](https://github.com/munt/munt) is a multi-platform software synthesizer emulating pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with [Roland Corporation](https://www.roland.com/).
 
 DOSBox Staging now comes with built-in support for MT-32 (enabled by default). In a nutshell the [libmt32emu](https://github.com/munt/munt/tree/master/mt32emu) library will be compiled for your system at build time. Then users are required to provide a couple of ROMs which contain the necessary data and samples. 
 
