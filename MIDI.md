@@ -178,6 +178,8 @@ In DOSBox Staging you'll be able to run the command mixer /listmidi to check whi
 
 ![](https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png)
 
+In the screen above `mt32_107` is the user's selected model. The green highlighted 'y' additionally indicates which directory will be used during the actual loading.
+
 Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) page on that Wiki to know which value works best.
 
 ## Fluidsynth
