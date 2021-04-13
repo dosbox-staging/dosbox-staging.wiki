@@ -151,7 +151,9 @@ As stated above the original ROM images are copyrighted by Roland Corporation, w
 
 The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
 
-In case both sets of ROMs are provided, the default value (`model = auto`) prefers **CM-32L**. ROMs files must be named as follows:
+Game musicians sometimes used bugs (or features) in early MT-32 ROM versions to create specific sounds that were changed or removed in later ROM versions. In a nutshell those versions are known as **MT32 new** and **MT32 old** which are aliases for 2.04 and 1.07 respectively. For instance Dune 2 will sound better when **MT32 old** is selected.
+
+In case several sets of ROMs are provided, the default value (`model = auto`) prefers **CM-32L** first then **MT-32 old** and **MT-32 new** in that order. _Unversioned_ ROMs files must be named as follows:
 
 ```
 CM32L_CONTROL.ROM
@@ -159,6 +161,22 @@ CM32L_PCM.ROM
 MT32_CONTROL.ROM
 MT32_PCM.ROM
 ```
+
+Support for interleaved bitwise IC ROM dumps in libmt32emu (starting from version 2.5.0) has been added. These _versioned_ ROMs are readily available in the consistently-named MAME MT-32 and CM-32L sets, as follows:
+
+| model | supporting ROMs |
+| --- | --- |
+| mt32_1_04 | mt32_1.0.4.ic26.bin<br>mt32_1.0.4.ic27.bin |
+| mt32_1_05 | mt32_1.0.5.ic26.bin<br>mt32_1.0.5.ic27.bin |
+| mt32_1_06 | mt32_1.0.6.ic26.bin<br>mt32_1.0.6.ic27.bin |
+| mt32_1_07 | mt32_1.0.7.ic26.bin<br>mt32_1.0.7.ic27.bin |
+| mt32_bluer | blue_ridge__mt32a.bin<br>blue_ridge__mt32b.bin |
+| cm32l_1_00 | lapc-i.v1.0.0.ic3.bin |
+| cm32l_1_02 | cm32l_control.rom |
+
+In DOSBox Staging you'll be able to run the command mixer /listmidi to check which ROMs are detected and used. This should translate into:
+
+![](https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png)
 
 Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) page on that Wiki to know which value works best.
 
