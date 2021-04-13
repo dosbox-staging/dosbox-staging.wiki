@@ -241,3 +241,4 @@ The user is informed when a soundfont is loaded (or not loaded), along with any 
 * https://github.com/dosbox-staging/dosbox-staging/commit/9357eebacea94bcfd1cbb668a384545409da3f03
 * https://github.com/dosbox-staging/dosbox-staging/issues/646
 * https://github.com/dosbox-staging/dosbox-staging/issues/257
+* https://github.com/dosbox-staging/dosbox-staging/issues/964
