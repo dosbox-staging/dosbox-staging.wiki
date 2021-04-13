@@ -138,7 +138,7 @@ Using the layering approach of DOSBox [configuration files](https://github.com/d
 
 ### MT-32 ROMs
 
-As stated above the original ROM images are copyrighted by Roland Corporation, who manufactured the MT-32. _**Therefore such ROMs files are not freely available nor distributable.**_
+Note that the MT-32 and CM-32L ROMs are copyrighted by the Roland Corporation and _**thus are not distributable.**_
 
 The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
 
