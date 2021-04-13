@@ -12,7 +12,7 @@ RetroPie sits on top of a full OS, you can install it on an existing Raspberry O
 ---
 # Usage
 
-**Note**: this script is far from being perfect! Feel free to adapt it to your needs. I'll provide no support for it.
+**Note**: this script is far from being perfect. Feel free to adapt it to your needs.
 
 
 Just copy/paste the below in a file named after `dosbox-staging.sh` that you must store at this location:
