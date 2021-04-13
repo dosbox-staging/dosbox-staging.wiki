@@ -2,12 +2,12 @@
   - [Roland MT-32](#roland-mt-32)
   - [General MIDI](#general-midi)
   - [Synthesizers](#synthesizers)
-    - [Munt (mt32emu)](#munt-mt32emu)
+    - [mt32emu (LA)](#mt32emu-la)
     - [FluidSynth (GM)](#fluidSynth-gm)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
-  - [Munt](#munt)
-    - [MT-32 ROMs](#mt-32-roms)
+  - [mt32emu](#mt32emu)
+    - [mt32emu ROMs](#mt32emu-roms)
   - [Fluidsynth](#fluidsynth)
     - [Output Level](#fluidsynth-output-level)
 - [References](#references)
@@ -21,7 +21,7 @@ _A file format that stores and exchanges the data is also defined. Advantages of
 
 ## Roland MT-32
 
-_The Roland MT-32 Multi-Timbre Sound Module is a Linear Arithmetic synthesizer module first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it used proprietary MIDI specification developed by Roland prior to the release of the General MIDI standard, it is therefore not compatible with General MIDI sequences._
+_The Roland MT-32 Multi-Timbre Sound Module is a [Linear Arithmetic synthesizer](https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis) first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it used proprietary MIDI specification developed by Roland prior to the release of the General MIDI standard, it is therefore not compatible with General MIDI sequences._
 
 _Despite its original purpose as a companion to other professional MIDI equipment, the MT-32 became one of several de facto standards for PC computer game publishers. [Sierra On-Line](https://en.wikipedia.org/wiki/Sierra_Entertainment), a leading PC game publisher of the time, took an interest in the sound-design of its PC games. Sierra secured a distribution deal to sell the MT-32 in the US, and invested heavily in giving its game titles (at the time) state-of-the-art sound by hiring professional composers to write in-game music. King's Quest IV, released in 1988, was the first Sierra title with a complete musical soundtrack scored on the MT-32._
 
@@ -42,25 +42,17 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 ## Synthesizers
 
-### Munt (mt32emu)
+### mt32emu (LA)
 
-[Munt](https://github.com/munt/munt) is a multi-platform software synthesizer emulating pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with [Roland Corporation](https://www.roland.com/).
+Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is not endorsed by or affiliated with the [Roland Corporation](https://www.roland.com/).
 
-DOSBox Staging now comes with built-in support for MT-32 (enabled by default). In a nutshell the [libmt32emu](https://github.com/munt/munt/tree/master/mt32emu) library will be compiled for your system at build time. Then users are required to provide a couple of ROMs which contain the necessary data and samples. 
-
-Please note that original ROM images are _**copyrighted**_ by [Roland Corporation](https://www.roland.com/), who manufactured the MT-32. Therefore it would be illegal to provide or package those ROMs along with DOSBox Staging.
-
-Munt can emulate the Roland CM-32L as well as the MT-32. If you have ROM files from both the MT-32 and the CM-32L, then DOSBox Staging will default to emulating the CM-32L.
+DOSBox Staging now comes with mt32emu built-in. To use this feature, you will need to provide a set of ROM files from the hardware and thus are not distributed with DOSBox Staging.  The configuration section below discussed these details.
 
 ### FluidSynth (GM)
 
-[FluidSynth](http://www.fluidsynth.org/) is real-time, high-quality, cross-platform software MIDI synthesiser based on SoundFont 2 specification. With it you'll be able to playback General MIDI sound.
+[FluidSynth](http://www.fluidsynth.org/) is a real-time, high-quality, cross-platform software MIDI synthesiser based on the SoundFont 2 specification. DOSBox Staging comes with FluidSynth 2.x built-in. 
 
-World moved on to FluidSynth 2.x and a patch was picked up by @realnc to significantly improve FluidSynth 2.x and modern C++ support for his RetroArch [DOSBox-core](https://github.com/realnc/dosbox-core). DOSBox Staging ported this version and cleaned it up for consistency with other DOSBox code.
-
-FluidSynth 2.x has **many, many options** - but not all of them should be exposed as user-facing tweaks. See all available options [here](http://www.fluidsynth.org/api/fluidsettings.xml).
-
-There's also an added perk: with built-in support, the sound is being mixed via internal DOSBox Staging mixer. Thus it can control sound levels internally, OS controls sound from a single source, and external recording software (e.g. OBS) is easier to configure.
+Compared to other DOSBox forks, DOSBox Staging's FluidSynth audio is mixed internally allowing its sound level to be controlled via DOSBox's `mixer`. This also makes and external recording software (e.g. OBS) easier to configure.
 
 Compared to other FluidSynth patches, DOSBox Staging:
 
@@ -123,12 +115,9 @@ For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_s
 ---
 # Configuration
 
-## Munt
+## mt32emu
 
-Munt support for DOSBox Staging is now turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_mt32emu=false` parameter to Meson at build time. When DOSBox Staging does have Munt support enabled you should edit your `dosbox-staging.conf` file to tune the following sections. 
-
-**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific MT-32 model per game.
-
+mt32emu support for DOSBox Staging is now built-in by default and can be configured as followed:
 
 <details>
   <summary>Click to expand!</summary>
@@ -143,15 +132,19 @@ romdir = /path/to/mt32-roms
 ```
 </details>
 
+Using the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific MT-32 model per game.
+
+**Note**: for those building DOSBox Staging, you can (optionally) remove support for mt32emu by passing the `-Duse_mt32emu=false` parameter to Meson at setup-time. 
+
 ### MT-32 ROMs
 
 As stated above the original ROM images are copyrighted by Roland Corporation, who manufactured the MT-32. _**Therefore such ROMs files are not freely available nor distributable.**_
 
-The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
+The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
 
-DOSBox Staging supports the loading of both versioned and unversioned ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting, `model = auto`, will attempt to load ROMs for **CM-32L** first, then **MT-32 old**, and finally **MT-32 new**. 
+DOSBox Staging supports the loading of both versioned and unversioned ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 old**, and finally **MT-32 new**. 
 
-Although the vast majority of games sounds best with CM-32L, there are many games that rely on the older MT-32 models. Feel free to refer to the table of [MT-32-compatible games and their recommended model(s)](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) and the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
+Although the vast majority of games sounds best using the CM-32L model, there are many games that rely on the older MT-32 models. Feel free to refer to the table of [MT-32-compatible games and their recommended model(s)](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) and the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
 
 _Unversioned_ ROMs must be named as follows:
 
