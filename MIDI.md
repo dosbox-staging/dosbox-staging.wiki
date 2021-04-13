@@ -144,7 +144,7 @@ The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing 
 
 DOSBox Staging supports the loading of both versioned and unversioned ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 old**, and finally **MT-32 new**. 
 
-Although the vast majority of games well served by the CM-32L model, there are many games that rely on the older MT-32 models. Feel free to refer to the table of [MT-32-compatible games and their recommended model(s)](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) and the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
+Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models. Feel free to refer to the table of [MT-32-compatible games and their recommended model(s)](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) and the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
 
 _Unversioned_ ROMs must be named as follows:
 
