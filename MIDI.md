@@ -1,8 +1,8 @@
 - [Introduction](#introduction)
   - [Roland MT-32](#roland-mt-32)
-  - [General Midi](#general-midi)
+  - [General MIDI](#general-midi)
   - [Synthesizers](#synthesizers)
-    - [Munt (MT-32)](#munt-mt-32)
+    - [Munt (mt32emu)](#munt-mt32emu)
     - [FluidSynth (GM)](#fluidSynth-gm)
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
@@ -42,7 +42,7 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 ## Synthesizers
 
-### Munt (libmt32emu)
+### Munt (mt32emu)
 
 [Munt](https://github.com/munt/munt) is a multi-platform software synthesizer emulating pre-GM MIDI devices such as the Roland MT-32, CM-32L, CM-64 and LAPC-I. In no way endorsed by or affiliated with [Roland Corporation](https://www.roland.com/).
 
@@ -135,13 +135,11 @@ Munt support for DOSBox Staging is now turned on by default. Though users can st
 
 ``` ini
 [midi]
-mpu401     = intelligent
-midiconfig = 
 mididevice = mt32
 
 [mt32]
 model  = auto
-romdir = /path/to/mt32roms
+romdir = /path/to/mt32-roms
 ```
 </details>
 
@@ -151,9 +149,11 @@ As stated above the original ROM images are copyrighted by Roland Corporation, w
 
 The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
 
-Game musicians sometimes used bugs (or features) in early MT-32 ROM versions to create specific sounds that were changed or removed in later ROM versions. In a nutshell those versions are known as **MT32 new** and **MT32 old** which are aliases for 2.04 and 1.07 respectively. For instance Dune 2 will sound better when **MT32 old** is selected.
+DOSBox Staging supports the loading of both versioned and unversioned ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting, `model = auto`, will attempt to load ROMs for **CM-32L** first, then **MT-32 old**, and finally **MT-32 new**. 
 
-In case several sets of ROMs are provided, the default value (`model = auto`) prefers **CM-32L** first then **MT-32 old** and **MT-32 new** in that order. _Unversioned_ ROMs files must be named as follows:
+Although the vast majority of games sounds best with CM-32L, there are many games that rely on the older MT-32 models. Feel free to refer to the table of [MT-32-compatible games and their recommended model(s)](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) and the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
+
+_Unversioned_ ROMs must be named as follows:
 
 ```
 CM32L_CONTROL.ROM
@@ -162,22 +162,21 @@ MT32_CONTROL.ROM
 MT32_PCM.ROM
 ```
 
-Support for interleaved bitwise IC ROM dumps in `libmt32emu` (starting from version **2.5.0**) has been added. These _versioned_ ROMs are readily available in the consistently-named MAME MT-32 and CM-32L sets, as follows:
+_Versioned_ ROMs are part of the [MAME](https://en.wikipedia.org/wiki/MAME) [video game preservation project](https://en.wikipedia.org/wiki/Video_game_preservation). Learn more by searching for _"mt32 mame roms"_ and _"cm32l mame roms"_.  These ROMs support the following models:
 
 <details>
   <summary>Click to expand!</summary>
 
-| model | supporting ROMs |
-| --- | --- |
-| mt32_1_04 | mt32_1.0.4.ic26.bin<br>mt32_1.0.4.ic27.bin |
-| mt32_1_05 | mt32_1.0.5.ic26.bin<br>mt32_1.0.5.ic27.bin |
-| mt32_1_06 | mt32_1.0.6.ic26.bin<br>mt32_1.0.6.ic27.bin |
-| mt32_1_07 | mt32_1.0.7.ic26.bin<br>mt32_1.0.7.ic27.bin |
-| mt32_bluer | blue_ridge__mt32a.bin<br>blue_ridge__mt32b.bin |
-| cm32l_1_00 | lapc-i.v1.0.0.ic3.bin |
-| cm32l_1_02 | cm32l_control.rom |
-
-</details>
+| Model | `model = ...` | Control ROMs |
+| --- | --- | --- |
+| CM-32L/LAPC-I v1.02 | cm32l_102 | cm32l_control.rom |
+| CM-32L/LAPC-I  1.00 | cm32l_100 | lapc-i.v1.0.0.ic3.bin |
+| MT-32 v2.04 ("new") | mt32_204 or mt32_new | mt32_2.0.4.ic28.bin |
+| MT-32 v1.07 ("old") | mt32_107 or mt32_old | mt32_1.0.7.ic26.bin, mt32_1.0.7.ic27.bin |
+| MT-32 BlueRidge | mt32_bluer | blue_ridge__mt32a.bin, blue_ridge__mt32b.bin |
+| MT-32 v1.06 | mt32_106 | mt32_1.0.6.ic26.bin, mt32_1.0.6.ic27.bin |
+| MT-32 v1.05 | mt32_105 | mt32_1.0.5.ic26.bin, mt32_1.0.5.ic27.bin |
+| MT-32 v1.04 | mt32_104 | mt32_1.0.4.ic26.bin, mt32_1.0.4.ic27.bin |
 
 In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and used. This should translate into:
 
@@ -185,11 +184,9 @@ In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check w
 
 In the screen above `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
 
-Feel free to refer to the [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) page on that Wiki to know which value works best.
+## FluidSynth
 
-## Fluidsynth
-
-Integration with FluidSynth 2.x on DOSBox Staging is turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_fluidsynth=false` parameter to Meson. When DOSBox Staging does have Fluidsynth support enabled you should edit your `dosbox-staging` file to tune the following sections. 
+Integration with FluidSynth 2.x on DOSBox Staging is turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_fluidsynth=false` parameter to Meson. When DOSBox Staging does have FluidSynth support enabled you should edit your `dosbox-staging` file to tune the following sections. 
 
 **Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
 
@@ -198,8 +195,6 @@ Integration with FluidSynth 2.x on DOSBox Staging is turned on by default. Thoug
 
 ``` ini
 [midi]
-mpu401     = intelligent
-midiconfig = 
 mididevice = fluidsynth
 
 [fluidsynth]
@@ -207,9 +202,9 @@ soundfont = /path to/soundfont.sf2
 ```
 </details>
 
-**In case of any issue**: it might due to some conflict with an already installed Fluidsynth package. If possible, it would be good to delete any Fluidsynth files and directories you can find in `/usr` or `/usr/local`. Then compile Fluidsynth and DOSBox Staging as usual. It should be then safe to reinstall Fluidsynth packages from your distribution.
+**In case of any issue**: it might due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then compile FluidSynth and DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
 
-To find Fluidsynth files installed on your system, try this command and delete any files listed: 
+To find FluidSynth files installed on your system, try this command and delete any files listed: 
 
 ```
 $ find /usr -name '*fluidsynth*'
