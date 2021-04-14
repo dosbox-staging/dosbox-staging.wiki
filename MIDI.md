@@ -117,7 +117,7 @@ For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_s
 
 ## mt32emu
 
-mt32emu support for DOSBox Staging is now built-in by default and can be configured as followed:
+mt32emu support for DOSBox Staging is now built-in by default and can be configured by editing your `dosbox-staging` file as follows:
 
 <details>
   <summary>Click to expand!</summary>
@@ -138,13 +138,13 @@ Using the layering approach of DOSBox [configuration files](https://github.com/d
 
 ### MT-32 ROMs
 
-Note that the MT-32 and CM-32L ROMs are copyrighted by the Roland Corporation and _**thus are not distributable.**_
+The MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not distributable.**_ The ROM contains PCM samples and are required to get any sound out of the MT-32 device selected.
 
 The ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
 
-DOSBox Staging supports the loading of both versioned and unversioned ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 old**, and finally **MT-32 new**. 
+DOSBox Staging supports the loading of both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
 
-Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models. Feel free to refer to the table of [MT-32-compatible games and their recommended model(s)](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) and the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
+Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models (eg. Dune 2). Feel free to refer to the table of [MT-32-compatible games and their recommended model(s)](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) and the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
 
 _Unversioned_ ROMs must be named as follows:
 
@@ -173,7 +173,7 @@ _Versioned_ ROMs are part of the [MAME](https://en.wikipedia.org/wiki/MAME) [vid
 
 </details>
 
-In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and used. This should translate into:
+In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and currently used. This should translate into:
 
 ![](https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png)
 
