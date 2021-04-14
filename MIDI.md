@@ -7,7 +7,7 @@
 - [SoundFonts](#soundfonts)
 - [Configuration](#configuration)
   - [mt32emu](#mt32emu)
-    - [mt32emu ROMs](#mt32emu-roms)
+    - [MT-32 ROMs](#mt-32-roms)
   - [Fluidsynth](#fluidsynth)
     - [Output Level](#fluidsynth-output-level)
 - [References](#references)
