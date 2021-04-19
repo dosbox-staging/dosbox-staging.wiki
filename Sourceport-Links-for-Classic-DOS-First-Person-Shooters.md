@@ -121,3 +121,11 @@ Note: You can also enable debug mode in the Bstone sourceport by running the `--
 ## **Ken's Labyrinth**:
 
 * [Lab3D-SDL](https://github.com/sacredbanana/lab3d-sdl/releases/tag/4.1.2)
+
+## **In Pursuit of Greed**:
+
+* [xGreed - Github](https://github.com/jval1972/xGreed)
+* [xGreed - Version 1.0.1.20 Download](https://sourceforge.net/projects/xgreed/files/xGreed%201.0/xGreed_1.0.1.20_bin.zip/download)
+* [xGreed - Version 1.0.1.19 Download](https://sourceforge.net/projects/xgreed/files/xGreed%201.0/xGreed_1.0.1.19_bin.zip/download)
+
+The above download links can also be found on the xGreed Github page.
