@@ -125,7 +125,7 @@ Note: You can also enable debug mode in the Bstone sourceport by running the `--
 ## **In Pursuit of Greed**:
 
 * [xGreed - Github](https://github.com/jval1972/xGreed)
-* [Xgreed - Doomworld Thread](https://www.doomworld.com/forum/topic/115331-xgreed-source-port-of-the-game-in-pursuit-of-greed/)
+* [xGreed - Doomworld Thread](https://www.doomworld.com/forum/topic/115331-xgreed-source-port-of-the-game-in-pursuit-of-greed/)
 * [xGreed - Version 1.0.1.20 Download](https://sourceforge.net/projects/xgreed/files/xGreed%201.0/xGreed_1.0.1.20_bin.zip/download)
 * [xGreed - Version 1.0.1.19 Download](https://sourceforge.net/projects/xgreed/files/xGreed%201.0/xGreed_1.0.1.19_bin.zip/download)
 
