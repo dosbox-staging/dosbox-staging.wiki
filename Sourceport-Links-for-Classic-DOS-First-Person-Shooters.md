@@ -1,4 +1,4 @@
-## Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen 1, Strife, HacX: Twitch 'n Kill, Chex Quest 1 & 2:
+## Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen 1, Strife, HacX, Chex Quest 1 & 2:
 
 * [GZdoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
