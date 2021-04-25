@@ -12,6 +12,7 @@
 * [Doomworld: The Top 100 Wads of All Time](https://www.doomworld.com/10years/bestwads/)
 * [Doomworld: The Top 100 Most Memorable Doom Maps](https://www.doomworld.com/25years/top-100-memorable-maps/)
 * [Doomworld: Our Top 25 Missed Cacowards](https://www.doomworld.com/25years/top-25-missed-cacowards/)
+* [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 
 GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.
 
