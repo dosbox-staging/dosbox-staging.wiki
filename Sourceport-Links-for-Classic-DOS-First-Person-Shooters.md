@@ -1,4 +1,4 @@
-## Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen 1, and Strife:
+## Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen 1, Strife, HacX: Twitch 'n Kill, Chex Quest 1 & 2:
 
 * [GZdoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
@@ -13,8 +13,11 @@
 * [Doomworld: The Top 100 Most Memorable Doom Maps](https://www.doomworld.com/25years/top-100-memorable-maps/)
 * [Doomworld: Our Top 25 Missed Cacowards](https://www.doomworld.com/25years/top-25-missed-cacowards/)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
+* [HacX: Twitch 'n Kill (Freeware) - Download Link](https://www.doomworld.com/idgames/themes/hacx/hacx12)
+* [Chex Quest 1 - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_Compact)
+* [Chex Quest 2 - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_2)
 
-GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.
+GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.  
 
 The Chocolate Doom link above also has download links for Crispy Heretic, Crispy Hexen, and Crispy Strife.
 
@@ -28,7 +31,7 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [Quakeworld Discord Channel](http://discord.quake.world/)
 * [Quaddicted: Custom Quake 1 Levels](https://www.quaddicted.com/)
 
-## Descent 1 and 2:
+## Descent 1 & 2:
 
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
 * [D2X-XL](http://www.descent2.de/d2x.html)
@@ -36,13 +39,13 @@ The Chocolate Doom link above also has download links for Crispy Heretic, Crispy
 * [Descent Mission Database: Custom Descent Levels](https://www.enspiar.com/dmdb/)
 * [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaigns)
 
-## Freespace 1 and 2:
+## Freespace 1 & 2:
 
 * [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
 * [Knossos - Hard Light Forums' Official Support Thread](https://www.hard-light.net/forums/index.php?topic=94068.0)
 * [Hard Light Discord Channel](http://discord.gg/YNVP3WR)
 
-## Duke Nukem 3D, Shadow Warrior, and Ion Fury:
+## Duke Nukem 3D, Shadow Warrior, & Ion Fury:
 
 * [Eduke32 - Latest Build](https://dukeworld.duke4.net/eduke32/synthesis/latest)
 * [Eduke32 - Official Site](https://eduke32.com/)
@@ -64,7 +67,7 @@ Eduke32-OldMP is the only way to do so for Duke3D. There is also currently no eq
 
 When OldMP's netcode is eventually completed, that functionality will also be added to the latest builds of both Eduke32 **and** VoidSW.
 
-## Blood, Redneck Rampage, and Exhumed / Powerslave:
+## Blood, Redneck Rampage, & Exhumed / Powerslave:
 
 * [Nblood, Rednukem, and PCExhumed Download Links](https://lerppu.net/wannabethesis/)
 * [NBlood Sourcecode](https://github.com/nukeykt/NBlood)
@@ -87,17 +90,17 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Raze - Official Discord Channel](https://discord.gg/tmTSDTp)
 * [Duke4 Forum Post (Post No. 350) by Nightfright - Instructions for Running Build Engine Games in Raze](https://forums.duke4.net/topic/10988-graf-zahl-razes-eduke32-game-code-from-his-fork/page__view__findpost__p__358492)
 
-## Witchaven 1 + 2, TekWar, and Legend of the Seven Paladins:
+## Witchaven 1 + 2, TekWar, & Legend of the Seven Paladins:
 
 * [BuildGDX](https://m210.duke4.net/)
 * [BuildGDX (Witchaven 1 + 2, TekWar, Legend of the Seven Paladins) Discord Channel](https://discord.com/invite/kTVu6KU)
 
-## Catacombs 3D, Catacombs Abyss, Catacombs Armageddon, and Catacombs Apocalypse:
+## Catacombs 3D, Catacombs Abyss, Catacombs Armageddon, & Catacombs Apocalypse:
 
 * [Reflection Keen](https://github.com/NY00123/refkeen/tags)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
 
-## **Wolfenstein 3D, Spear of Destiny, SOD - Return to Danger, and SOD - Ultimate Challenge**:
+## **Wolfenstein 3D, Spear of Destiny, SOD - Return to Danger, & SOD - Ultimate Challenge**:
 
 * [ECWolf](http://maniacsvault.net/ecwolf/download.php)
 * [LZWolf](http://wolf3d.net/lzwolf/)
@@ -108,7 +111,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
 ECWolf also supports the GOG and itch.io releases of the Wolf-3d engine FPS "Super 3D Noah's Ark."
 
-## **Blake Stone - Aliens of Gold and Planet Strike**:
+## **Blake Stone - Aliens of Gold & Planet Strike**:
 
 * [Bstone](https://github.com/bibendovsky/bstone/releases)
 * [Planet Strike - Area 8 Missing Detonator Workaround](https://www.gog.com/forum/blake_stone_series/blake_stone_planet_strike_area_8_no_detonator_workaround)
