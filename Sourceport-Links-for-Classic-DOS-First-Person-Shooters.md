@@ -14,8 +14,8 @@
 * [Doomworld: Our Top 25 Missed Cacowards](https://www.doomworld.com/25years/top-25-missed-cacowards/)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [HacX: Twitch 'n Kill (Freeware) - Download Link](https://www.doomworld.com/idgames/themes/hacx/hacx12)
-* [Chex Quest 1 - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_Compact)
-* [Chex Quest 2 - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_2)
+* [Chex Quest 1 (Freeware) - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_Compact)
+* [Chex Quest 2 (Freeware) - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_2)
 
 GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.  
 
@@ -88,7 +88,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Raze - Official Wiki](https://raze.zdoom.org/wiki/Main_Page)
 * [Raze - GZDoom Wiki](https://zdoom.org/wiki/Raze)
 * [Raze - Official Discord Channel](https://discord.gg/tmTSDTp)
-* [Duke4 Forum Post (Post No. 350) by Nightfright - Instructions for Running Build Engine Games in Raze](https://forums.duke4.net/topic/10988-graf-zahl-razes-eduke32-game-code-from-his-fork/page__view__findpost__p__358492)
+* [Duke4 Forum Post (Scroll Down to Post No. 350) by Nightfright - Instructions for Running Build Engine Games in Raze](https://forums.duke4.net/topic/10988-graf-zahl-razes-eduke32-game-code-from-his-fork/page__st__330)
 
 ## Witchaven 1 + 2, TekWar, & Legend of the Seven Paladins:
 
