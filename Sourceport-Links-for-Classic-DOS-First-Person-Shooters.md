@@ -99,6 +99,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 
 * [Reflection Keen](https://github.com/NY00123/refkeen/tags)
 * [CatacombGL](https://github.com/ArnoAnsems/CatacombGL/releases/tag/v0.4.3-beta)
+* [CatacombGL - Arno's Doomworld Thread](https://www.doomworld.com/forum/topic/102331-catacombgl-052-supporting-all-catacomb-3d-games/)
 
 ## **Wolfenstein 3D, Spear of Destiny, SOD - Return to Danger, & SOD - Ultimate Challenge**:
 
@@ -136,3 +137,51 @@ Note: You can also enable debug mode in the Bstone sourceport by running the `--
 The above download links can also be found on the xGreed Github page.
 
 Note: xGreed's project status is currently **alpha**. A lot of things are not tested or not working yet. Direct all questions, comments, or concerns to jval in the above doomworld thread or xGreed Github page.
+
+
+***
+
+
+## Purchasing Games DRM-Free from GOG.COM
+
+To extract individual files from the GOG installers below for the source ports found above, use the program [Inno-Extract](https://constexpr.org/innoextract/#download).
+
+* [Ultimate Doom](https://www.gog.com/game/the_ultimate_doom)
+* [Doom 2 and Final Doom](https://www.gog.com/game/doom_ii_final_doom)
+* [Heretic and Hexen Collection](https://www.gog.com/game/heretic_hexen_collection)
+* [The Original Strife: Veteran Edition](https://www.gog.com/game/strife_veteran_edition)
+
+HacX and Chex Quest 1 & 2 are **freeware**, so both games are **not** sold on GOG.
+
+* [Quake: The Offering](https://www.gog.com/game/quake_the_offering)
+* [Descent 1](https://www.gog.com/game/descent)
+* [Descent 2](https://www.gog.com/game/descent_2)
+* [Freespace 1](https://www.gog.com/game/freespace_expansion)
+* [Freespace 2](https://www.gog.com/game/freespace_2)
+
+* [Duke Nukem 3D - Atomic Edition and expansion packs](https://www.zoom-platform.com/product/duke-nukem-3d-atomic-edition)
+
+In Duke 3D's case, Gearbox removed Duke Nukem 3D Atomic Edition from GOG and left the World Tour Edition only available on Steam.  Zoom Platform has its own legal arrangement to sell Duke Nukem 3D Atomic Edition and its expansions DRM-Free.
+
+* [Shadow Warrior - Classic Redux](https://www.gog.com/game/shadow_warrior_classic_redux)
+
+Although Shadow Warrior is also offered free on GOG, the free version does not come with the expansion packs Wanton Destruction and Twin Dragon as GRP files.  Classic Redux does come with those expansion pack group files.
+
+* [Ion Fury](https://www.gog.com/game/ion_fury)
+* [Blood](https://www.gog.com/game/blood_fresh_supply)
+* [Redneck Rampage](https://www.gog.com/game/redneck_rampage_collection)
+* [Exhumed / Powerslave](https://www.gog.com/game/powerslave)
+* [Catacombs](https://www.gog.com/game/catacombs_pack)
+* [Wolfenstein 3D and Spear of Destiny](https://www.gog.com/game/wolfenstein_3d_and_spear_of_destiny)
+* [Super 3D Noah's Ark](https://www.gog.com/game/super_3d_noahs_ark)
+* [Blake Stone: Aliens of Gold](https://www.gog.com/game/blake_stone_aliens_of_gold)
+* [Blake Stone: Planet Strike](https://www.gog.com/game/blake_stone_planet_strike)
+* [Rise of the Triad: Dark War](https://www.gog.com/game/rise_of_the_triad__dark_war)
+
+All of the following games are also freeware and or not actively being sold, so you will **not** find them on GOG either:
+
+* Witchaven 1 + 2 
+* TekWar
+* Legend of the Seven Paladins
+* Ken's Labyrinth 
+* In Pursuit of Greed
