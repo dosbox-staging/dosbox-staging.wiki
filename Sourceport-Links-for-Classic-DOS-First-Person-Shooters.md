@@ -144,7 +144,7 @@ Note: xGreed's project status is currently **alpha**. A lot of things are not te
 
 ## Purchasing Games DRM-Free from GOG.COM
 
-To extract individual files from the GOG installers below for the source ports found above, use the program [Inno-Extract](https://constexpr.org/innoextract/#download).
+To extract individual files from the all of the GOG installers listed below for the source ports found above, use the program [Inno-Extract](https://constexpr.org/innoextract/#download).
 
 * [Ultimate Doom](https://www.gog.com/game/the_ultimate_doom)
 * [Doom 2 and Final Doom](https://www.gog.com/game/doom_ii_final_doom)
