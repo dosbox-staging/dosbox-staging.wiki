@@ -215,9 +215,9 @@ Values can range from **1 to 500**; or 1% up to 500% of the original levels. If 
 
 ``` ini
 soundfont = /path to/soundfont.sf2       # default, no scaling up or down.
-soundfont = /path to/soundfont.sf2  1    # attentuates to 1% of original.
-soundfont = /path to/soundfont.sf2  50   # attenuates to 50% of original.
-soundfont = /path to/soundfont.sf2  200  # amplifies by 200% of original.
+soundfont = /path to/soundfont.sf2  1    # attenuates original by 1%.
+soundfont = /path to/soundfont.sf2  50   # attenuates original by 50%.
+soundfont = /path to/soundfont.sf2  200  # amplifies original by 200%.
 soundfont = /path to/soundfont.sf2  800  # out of bounds, reset to default.
 soundfont = /path to/soundfont.sf2 -35   # out of bounds, reset to default.
 ```
