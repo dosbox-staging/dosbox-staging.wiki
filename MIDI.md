@@ -219,9 +219,9 @@ soundfont = /path to/way-too-soft.sf2 400 # amplifies to 400% of original.
 soundfont = /path to/soundfont.sf2 -35    # out of bounds; number is ignored.
 ```
 
-**Why have two settings instead of one?** If you have 50 games each with a slightly different `mixer fsynth ...` level, and you then decided to a try a different soundfont and found out it's twice as loud as your prior soundfont - then you can simply "dial-it-down" with `soundfont = loudfont.sf2 50`, instead of adjusting all of your 50 games' levels.
+When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). You can ignore this information if you're happy with the level, or it might help you adjust dial-in your soundfont levels (especially if your trying many different soundfonts). 
 
-When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). 
+**Why have two settings instead of one?** If you have 50 games each with a slightly different `mixer fsynth ...` level, and you decide to a try a different soundfont and find it's twice as loud as your prior soundfont - then you can simply "dial-it-down" with `soundfont = loudfont.sf2 50` instead of adjusting all of your 50 games' levels.
 
 ---
 # References:
