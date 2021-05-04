@@ -9,7 +9,7 @@
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
   - [Fluidsynth](#fluidsynth)
-    - [Output Level](#fluidsynth-output-level)
+    - [Output Levels](#fluidsynth-output-levels)
 - [References](#references)
 
 ---
@@ -66,8 +66,6 @@ Compared to other FluidSynth patches, DOSBox Staging:
 # Soundfonts
 
 To put it simply, a soundFont is a library of instrumental sound samples, instructions and parameters which, when loaded by a compatible synthesizer (either implemented in hardware or in software), will dramatically change the sound of MIDI output. It follows that your choice of soundFont can have a noticeable impact on your classic video game experience.
-
-Please keep in mind soundfonts can have **_wildly different average amplitude levels_** resulting in inconsistent output volumes when a user relies on different soundfonts for various games.
 
 _All listed soundfonts are "ok" for personal use. Soundfonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself._
 
@@ -205,24 +203,25 @@ To find FluidSynth files installed on your system, try this command and delete a
 $ find /usr -name '*fluidsynth*'
 ```
 
-### FluidSynth Output level
+### FluidSynth Output Levels
 
-FluidSynth channel seems to be _somewhat quiet_ compared to SoundBlaster, at least with some games. It can be tweaked using [MIXER](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#cd-audio-too-loudcant-hear-sound-effects) command. Or by using the following option.
+Two aspect control the loudness of your MIDI music:
+1. **The game**: some games provide a volume adjustment while other use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
 
-With DOSBox Staging it's possible to let users adjust a given soundfont's output level and thereby allowing them to normalize the output volume, independent of the levels used (or prefered) for a given game. User can specify this as an optional second parameter following the soundfont filename in the `soundfont = ` configuration parameter.
-
-Values can range from **1 to 500**; or 1% up to 500% of the original levels. If an invalid value is provided, it defaults to no-scaling or native levels. For example:
+2.** The Soundfont**: some soundfonts might be louder or quieter than others. For example, Timbre's of Heaven is typically much louder than other soundfonts, all other things held equal. You can adjust your soundfont's baseline level independent of your per-game `mixer fsynth` settings. To do so, add a percentage after your soundfont's filename in DOSBox's `soundfont = ` settings.  Values can range from **1 to 500**; or 1% to 500% of the original levels. For example:
 
 ``` ini
-soundfont = /path to/soundfont.sf2       # default, no scaling up or down.
-soundfont = /path to/soundfont.sf2  1    # attenuates original by 1%.
-soundfont = /path to/soundfont.sf2  50   # attenuates original by 50%.
-soundfont = /path to/soundfont.sf2  200  # amplifies original by 200%.
-soundfont = /path to/soundfont.sf2  800  # out of bounds, reset to default.
-soundfont = /path to/soundfont.sf2 -35   # out of bounds, reset to default.
+soundfont = /path to/sweet-spot.sf2       # default, this soundfont doesn't need adjustment
+soundfont = /path to/way-too-loud.sf2  20 # attenuates to 20% of original.
+soundfont = /path to/bit-too-loud.sf2  80 # attenuates to 80% of original.
+soundfont = /path to/bit-too-soft.sf2 150 # amplifies to 150% of original.
+soundfont = /path to/way-too-soft.sf2 400 # amplifies to 400% of original.
+soundfont = /path to/soundfont.sf2 -35    # out of bounds; number is ignored.
 ```
 
-The user is informed when a soundfont is loaded (or not loaded), along with any attenuation or amplification percentage.
+**Why have two settings instead of one?** If you have 50 games each with a slightly different `mixer fsynth ...` level, and you then decided to a try a different soundfont and found out it's twice as loud as your prior soundfont - then you can simply "dial-it-down" with `soundfont = loudfont.sf2 50`, instead of adjusting all of your 50 games' levels.
+
+When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). 
 
 ---
 # References:
