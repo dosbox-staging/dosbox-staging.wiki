@@ -1,18 +1,18 @@
 ## Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen 1, Strife, HacX, Chex Quest 1 & 2:
 
-* [GZdoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
+* [GZDoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
+* [(G)ZDoom Discord Channel](https://discord.gg/tmTSDTp)
+* [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
 * [Zandronum (for multiplayer)](https://zandronum.com/download)
 * [Zandronum Discord Channel](https://discord.gg/fNW79Fm)
-* [(G)Zdoom Discord Channel](https://discord.gg/tmTSDTp)
 * [Doomworld Forums](https://www.doomworld.com/forum)
 * [IDGames: Doom 2 and other ID Software Games Custom Level Site](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/)
 * [Cacowards: Doomworld's Yearly Awards for the Best Doom Levels Made by the Doom Community](https://doomworld.com/cacowards/)
 * [Doomworld: The Top 100 Wads of All Time](https://www.doomworld.com/10years/bestwads/)
 * [Doomworld: The Top 100 Most Memorable Doom Maps](https://www.doomworld.com/25years/top-100-memorable-maps/)
 * [Doomworld: Our Top 25 Missed Cacowards](https://www.doomworld.com/25years/top-25-missed-cacowards/)
-* [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [HacX: Twitch 'n Kill (Freeware) - Download Link](https://www.doomworld.com/idgames/themes/hacx/hacx12)
 * [Chex Quest 1 (Freeware) - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_Compact)
 * [Chex Quest 2 (Freeware) - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_2)
@@ -20,6 +20,14 @@
 GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.  
 
 The Chocolate Doom link above also has download links for Crispy Heretic, Crispy Hexen, and Crispy Strife.
+
+Regarding Mr. Icarus' video, if you plan on playing custom levels for any of the other Doom-engine games shown above, you will additionally need `heretic.wad`, `hexen.wad`, `hexdd.wad`, `strife1.wad` (or `sve.wad`), `hacx.wad`, `chex.wad`, and/or `chex2.wad` to play custom levels for their respective games. Place these IWADs in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs.
+
+Although `hexdd.wad` is classified as an IWAD by GZDoom, the file `hexdd.wad` **cannot** be run by itself because it is Hexen's **official expansion pack** called "Deathkings of the Dark Citadel". You must place both `hexen.wad` and `hexdd.wad` in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs. Open GZDoom as normal, **then** select Deathkings of the Dark Citadel from the IWAD selection menu.
+
+Strife: Veteran Edition requires `sve.wad`, while the original Strife requires `strife1.wad`.  The optional file `voices.wad` is so that you hear voice acting during various in-game menus.  If you want that voice acting, place both `sve.wad` or (`strife1.wad` instead) and `voices.wad` in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs.  Open GZDoom as normal, then select Strife: Veteran Edition from the IWAD selection menu.
+
+If you are wondering what the differences are between Strife and Strife: Veteran Edition, go [here](https://doomwiki.org/wiki/Strife:_Veteran_Edition).
 
 ## Quake 1:  
 
