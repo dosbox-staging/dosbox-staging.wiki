@@ -25,9 +25,9 @@ Regarding Mr. Icarus' video, if you plan on playing custom levels for any of the
 
 Although `hexdd.wad` is classified as an IWAD by GZDoom, the file `hexdd.wad` **cannot** be run by itself because it is Hexen's **official expansion pack** called "Deathkings of the Dark Citadel". You must place both `hexen.wad` and `hexdd.wad` in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs. Open GZDoom as normal, **then** select Deathkings of the Dark Citadel from the IWAD selection menu.
 
-Strife: Veteran Edition requires `sve.wad`, while the original Strife requires `strife1.wad`.  The optional file `voices.wad` is so that you hear voice acting during various in-game menus.  If you want that voice acting, place both `sve.wad` or (`strife1.wad` instead) and `voices.wad` in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs.  Open GZDoom as normal, then select Strife: Veteran Edition from the IWAD selection menu.
+Strife: Veteran Edition requires `sve.wad`, while the original Strife, known as Strife: Quest for the Sigil, requires `strife1.wad`.  The optional file `voices.wad` is so that you hear voice acting during various in-game menus.  If you want that voice acting, place both `sve.wad` or (`strife1.wad` instead) and `voices.wad` in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs.  Open GZDoom as normal, then select Strife: Veteran Edition (or Strife: Quest for the Sigil) from the IWAD selection menu. You can also place both `sve.wad` and `strife1.wad` in the GZDoom executable's folder and both games will show up in the IWAD selection menu, so you can play either one.  
 
-If you are wondering what the differences are between Strife and Strife: Veteran Edition, go [here](https://doomwiki.org/wiki/Strife:_Veteran_Edition).
+If you are wondering what the differences are between Strife: Quest for the Sigil and Strife: Veteran Edition, go [here](https://doomwiki.org/wiki/Strife:_Veteran_Edition).
 
 ## Quake 1:  
 
