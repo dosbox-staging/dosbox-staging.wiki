@@ -3,6 +3,7 @@
 * [GZDoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
 * [(G)ZDoom Discord Channel](https://discord.gg/tmTSDTp)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
+* [Mr. Icarus Discord Channel](https://discord.gg/eHnBpgu4Dn)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
 * [Zandronum (for multiplayer)](https://zandronum.com/download)
