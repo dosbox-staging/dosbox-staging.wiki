@@ -18,17 +18,20 @@
 * [Chex Quest 1 (Freeware) - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_Compact)
 * [Chex Quest 2 (Freeware) - Download Link](http://gallery.xboltz.net/downloads/#Chex_Quest_2)
 
-GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.  
+GZDoom supports all Doom-engine games as shown above and most Doom mods rely on GZdoom in order to run correctly.
 
 The Chocolate Doom link above also has download links for Crispy Heretic, Crispy Hexen, and Crispy Strife.
 
 Regarding Mr. Icarus' video, if you plan on playing custom levels for any of the other Doom-engine games shown above, you will additionally need `heretic.wad`, `hexen.wad`, `hexdd.wad`, `strife1.wad` (or `sve.wad`), `hacx.wad`, `chex.wad`, and/or `chex2.wad` to play custom levels for their respective games. Place these IWADs in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs.
+
+Zandronum is a multiplayer fork of GZDoom, so follow the same steps that Mr. Icarus uses for GZDoom in order to set up Zandronum.
 
 Although `hexdd.wad` is classified as an IWAD by GZDoom, the file `hexdd.wad` **cannot** be run by itself because it is Hexen's **official expansion pack** called "Deathkings of the Dark Citadel". You must place both `hexen.wad` and `hexdd.wad` in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs. Open GZDoom as normal, **then** select Deathkings of the Dark Citadel from the IWAD selection menu.
 
 Strife: Veteran Edition requires `sve.wad`, while the original Strife, known as Strife: Quest for the Sigil, requires `strife1.wad`.  The optional file `voices.wad` is so that you hear voice acting during various in-game menus.  If you want that voice acting, place both `sve.wad` or (`strife1.wad` instead) and `voices.wad` in the same folder as GZDoom's executable that Icarus does for the Doom and Doom 2 IWADs.  Open GZDoom as normal, then select Strife: Veteran Edition (or Strife: Quest for the Sigil) from the IWAD selection menu. You can also place both `sve.wad` and `strife1.wad` in the GZDoom executable's folder and both games will show up in the IWAD selection menu, so you can play either one.  
 
 If you are wondering what the differences are between Strife: Quest for the Sigil and Strife: Veteran Edition, go [here](https://doomwiki.org/wiki/Strife:_Veteran_Edition).
+
 
 ## Quake 1:  
 
