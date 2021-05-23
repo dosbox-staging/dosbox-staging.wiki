@@ -6,7 +6,7 @@
 List of DOSBox forks:
 
 - **(active)** [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
-  - **(active)** **[DOSBox Staging](https://github.com/dreamer/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social) 😊
+  - **(active)** **[DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social) 😊
     - [MaddTheSane/dosbox-staging](https://github.com/MaddTheSane/dosbox-staging) - backend for MadTheSane's Boxer
     - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
   - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
@@ -16,7 +16,7 @@ List of DOSBox forks:
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) - realnc's RetroArch core
   - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) (patch series)
-  - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure)
+  - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social)
   - (dead) [Boxer](http://boxerapp.com/)
     - **(active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
   - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
@@ -77,4 +77,4 @@ List of DOSBox forks:
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
   
 
-Equivalent list of old DOSBox wiki: https://www.dosbox.com/wiki/Unofficial_ports
+Equivalent list of old DOSBox wiki: https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds and https://www.dosbox.com/wiki/Unofficial_ports
