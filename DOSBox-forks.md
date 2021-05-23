@@ -77,4 +77,4 @@ List of DOSBox forks:
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
   
 
-Equivalent list of old DOSBox wiki: https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds and https://www.dosbox.com/wiki/Unofficial_ports
+Equivalent list(s) of old DOSBox wiki: [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports)
