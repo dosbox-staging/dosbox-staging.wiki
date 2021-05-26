@@ -32,6 +32,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Carmageddon | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Chex Quest | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | City of Lost Children | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -105,6 +106,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | MechWarrior | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Michael Jordan in Flight | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
 | [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
