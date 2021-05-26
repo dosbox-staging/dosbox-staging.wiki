@@ -110,6 +110,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Redneck Rampage 2 | CD | dos4gw.exe / ra.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe | ✔️ | ok too with patch 1.05 |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe | ✔️ |
+| Scorched Planet | CD | dos4gw.exe | ✔️ | Don't patch `splanet.exe` |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | dos4gw.exe | ✔️ |
 | Screamer Rally | CD | dos4gw.exe | ✔️ |
