@@ -75,6 +75,6 @@ List of DOSBox forks:
   - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
   - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
-  
+  - (dead) [DebugDOSBox](https://github.com/Patedam/DebugDosBox) with replacement debugger UI using ImGui and gl3w. 
 
 Equivalent list(s) of old DOSBox wiki: [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports)
