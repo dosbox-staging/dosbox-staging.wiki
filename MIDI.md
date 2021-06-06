@@ -132,8 +132,6 @@ romdir = /path/to/mt32-roms
 
 Using the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific MT-32 model per game.
 
-**Note**: for those building DOSBox Staging, you can (optionally) remove support for mt32emu by passing the `-Duse_mt32emu=false` parameter to Meson at setup-time. 
-
 ### MT-32 ROMs
 
 MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not distributable.**_ The ROMs contain PCM samples and are required to get any sound out of the MT-32 device selected.
