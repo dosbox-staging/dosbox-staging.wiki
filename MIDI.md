@@ -193,7 +193,10 @@ soundfont = /path to/soundfont.sf2
 ```
 </details>
 
-**In case of any issue**: it might due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then compile FluidSynth and DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
+The path can be absolute or relative, if you prefer a custom location of your soundfont collection.
+You may also place your soundfont files within the `soundfonts` directory within your DOSBox configuration directory, in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
+
+**In case of issues**: it might due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then compile FluidSynth and DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
 
 To find FluidSynth files installed on your system, try this command and delete any files listed: 
 
