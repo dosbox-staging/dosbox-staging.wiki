@@ -207,7 +207,7 @@ $ find /usr -name '*fluidsynth*'
 ### FluidSynth Output Levels
 
 Two aspect control the loudness of your MIDI music:
-1. **The game**: some games provide a volume adjustment while other use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
+1. **The game**: some games provide a volume adjustment while others use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
 
 2. **The Soundfont**: some soundfonts might be louder or quieter than others. For example, Timbre's of Heaven is typically much louder than other soundfonts, all other things held equal. You can adjust your soundfont's baseline level independent of your per-game `mixer fsynth` settings. To do so, add a percentage after your soundfont's filename in DOSBox's `soundfont = ` settings.  Values can range from **1 to 500**; or 1% to 500% of the original levels. For example:
 
@@ -220,7 +220,7 @@ soundfont = /path to/way-too-soft.sf2 400 # amplifies to 400% of original.
 soundfont = /path to/soundfont.sf2 -35    # out of bounds; number is ignored.
 ```
 
-When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). You can ignore this information if you're happy with the level, or it might help you further tune your soundfont levels (especially if your trying many different soundfonts). 
+When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). You can ignore this information if you're happy with the level, or it might help you further tune your soundfont levels (especially if you're trying many different soundfonts). 
 
 **Why have two settings instead of one?** If you have 50 games each with a slightly different `mixer fsynth ...` level, and you decide to a try a different soundfont and find it's twice as loud as your prior soundfont - then you can simply "dial-it-down" with `soundfont = loudfont.sf2 50` instead of adjusting all of your 50 games' levels.
 
