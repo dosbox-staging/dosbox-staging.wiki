@@ -177,7 +177,7 @@ In the screen above `mt32_107` is the user's selected model. The green highlight
 
 ## FluidSynth
 
-Integration with FluidSynth 2.x on DOSBox Staging is turned on by default. Though users can still explicitly disable this behavior by passing `-Duse_fluidsynth=false` parameter to Meson. When DOSBox Staging does have FluidSynth support enabled you should edit your `dosbox-staging` file to tune the following sections. 
+FluidSynth 2.2 is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred soundfont. 
 
 **Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
 
