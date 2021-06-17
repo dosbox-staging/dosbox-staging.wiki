@@ -12,7 +12,7 @@ The SSI-2001 audio card was released in 1989 by the Innovation Computer Corporat
 
 ![](http://www.vgmpf.com/Wiki/images/5/5b/SSI_2001.jpg)
 
-By this time, the SID chip had already helped initiate the demo scene and make the Commodore 64 the best-selling home computer in history.
+By this time, the SID chip had already helped initiate the demo scene and had made the Commodore 64 the best-selling home computer in history.
 
 The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous work in the synthesizer industry, but was not impressed by the current state of computer sound chips.  _"I thought the sound chips on the market, including those in the Atari computers, were primitive and obviously had been designed by people who knew nothing about music."_ — Robert Yannes, On the Edge: The Spectacular Rise and Fall of Commodore [[Ref]](https://en.wikipedia.org/wiki/MOS_Technology_6581)
 
