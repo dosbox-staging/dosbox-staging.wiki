@@ -30,7 +30,7 @@ Emulation of the SID chip exists under the [reSID](http://sidplay2.sourceforge.n
 
 ## Configuration Setting
 
-The most likely SSI-2001 hardware in use today are reproduction cards, therefore Staging tries to support similar adjustable settings that these cards offer, which include selecting the model of SID chip to use, its clock rate, and filtering strength. 
+Reproduction cards are the most likely (if not only) way to experience the SSI-2001 today on a hardware platform. To produce a similar experience, Staging provides similar settings that these cards offer, namely: selecting the model of SID chip to use, its clock rate, and filtering strength.
 
 You can enable and configuring support in Staging using the following conf section:
 
