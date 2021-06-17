@@ -8,11 +8,11 @@
 
 # Background
 
-The SSI-2001 audio card was released in 1989 by the Innovation Computer Corporation for the PC market.
+The SSI-2001 audio card was released in 1989 by the Innovation Computer Corporation. It brought Commodore's programmable sound generator chip, the Sound Interface Device (SID), to the PC. 
 
 ![](http://www.vgmpf.com/Wiki/images/5/5b/SSI_2001.jpg)
 
-It brought Commodore's programmable sound generator chip, the Sound Interface Device (SID), to the PC. When the SSI-2001 was release in 1989, the SID chip had already helped initiate the demo scene and make the Commodore 64 the best-selling home computer in history.
+When the SSI-2001 was released in 1989, the SID chip had already helped initiate the demo scene and make the Commodore 64 the best-selling home computer in history.
 
 The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous work in the synthesizer industry, but was not impressed by the current state of computer sound chips.  _"I thought the sound chips on the market, including those in the Atari computers, were primitive and obviously had been designed by people who knew nothing about music."_ — Robert Yannes, On the Edge: The Spectacular Rise and Fall of Commodore [[Ref]](https://en.wikipedia.org/wiki/MOS_Technology_6581)
 
