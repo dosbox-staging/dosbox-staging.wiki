@@ -5,6 +5,7 @@
     - [mt32emu (LA)](#mt32emu-la)
     - [FluidSynth (GM)](#fluidSynth-gm)
 - [SoundFonts](#soundfonts)
+  - [Creative](#creative)
 - [Configuration](#configuration)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
@@ -109,6 +110,24 @@ _Recommended soundfonts are with gaming in mind._
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
 
 For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_soundfonts.html) maintains a meta-list of download pages.
+
+## Creative
+
+These Creative Soundfonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your DOSBox-Staging configuration file.
+
+The sample recordings are numbered and here is the description:
+
+Sample 1 - Battle Isle 2 Jogrwai Map - For alot of guitar overdrive effects.
+
+Sample 2 - Theme Hospital Steady - For a modern sound and some piano instruments.
+
+Sample 3 - Tie Fighter Title Screen - For a comparison about a very well known music.
+
+Sample 4 - Warcraft 2 Human 3 - For an orchestral experience.
+
+| Name                | Size  | Description and Source                         | Sample1 | Sample2 | Sample3 | Sample 4
+|--                   | :---: |--                                              |  :---:  |  :---:  |  :---:  |  :---:
+| 1MGM                | 1 MB  | Creative AWE32 Official ROM Dump               | [Play](https://user-images.githubusercontent.com/85445102/122560331-c82feb00-d040-11eb-80c4-cf67981d756d.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560396-da118e00-d040-11eb-803e-ac5b65b4c42b.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560464-edbcf480-d040-11eb-8fd4-0778b6dbc9cf.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560495-f57c9900-d040-11eb-91f1-284f2e9f1e27.mp4)
 
 ---
 # Configuration
