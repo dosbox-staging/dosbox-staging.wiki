@@ -136,6 +136,15 @@ Sample 4 - Warcraft 2 Human 3 - For an orchestral experience.
 | 8MBGM               | 8 MB  | E-mu General MIDI Collection Disc              | [Play](https://user-images.githubusercontent.com/85445102/122560374-d3831680-d040-11eb-88b2-1db0c8a619b8.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560443-e5fd5000-d040-11eb-86fc-b4dc82116231.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560484-f281a880-d040-11eb-95e4-c30c50f9e120.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560532-ff9e9780-d040-11eb-9773-fd6f4d223dca.mp4)
 | 28MBGM              | 28 MB | Creative X-Fi Vista Installation Disc          | [Play](https://user-images.githubusercontent.com/85445102/122560381-d5e57080-d040-11eb-87df-71159cedbdf0.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560448-e8f84080-d040-11eb-92b1-2dba6a0d884a.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560487-f3b2d580-d040-11eb-94ec-af5b566ddddf.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560539-01685b00-d041-11eb-9374-5c274caafefb.mp4)
 
+Also available:
+- 4MBGMSFX.sf2 clone of 4MBGM.sf2 but with SFX set.
+- 8MBGMSFX.sf2 clone of 8MBGM.sf2 but with SFX set.
+- CT2MGM.sf2 clone of 2GMGSMT.sf2 but coming from the Creative Installation Disc.
+- CT4MGM.sf2 clone of 4GMGSMT.sf2 but coming from the Creative Installation Disc.
+- CT8MGM.sf2 clone of 8MBGM.sf2 but with SFX set and coming from the Creative Installation Disc.
+- EMUAPS_2meg_version.sf2 clone of 2GMGSMT.sf2 but coming from E-mu Disc.
+- EMUAPS_8MB.sf2 clone of 8MBGM.sf2 but coming from E-mu Disc.
+
 ---
 # Configuration
 
