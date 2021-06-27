@@ -36,17 +36,19 @@ You can enable and configuring support in Staging using the following conf secti
 
 ``` ini
 [innovation]
-#   sidmodel: Model of chip to use in the Innovation SSI-2001 card:
-#              - none: disables the card, which is the default.
-#              - 6581: the original chip, known for its bassy and rich character.
-#              - 8580: a later revision that more closely matched the SID specification.
-#                      It fixed the 6581's DC bias and is less prone to distortion.
-#             Possible values: none, 6581, 8580.
-#   sidclock: The chip's clock frequency, which is jumperable on modern reproduction cards.
-#              - default uses 0.895 MHz per all SSI-2001 cards.
-#              - c64ntsc uses 1.023 MHz per NTSC Commodore PCs.
-#              - c64pal  uses 0.985 MHz per PAL Commodore PCs.
-#              - hardsid uses 1.000 MHz available on the DuoSID reproduction card.
+#   sidmodel: Model of chip to emulate in the Innovation SSI-2001 card:
+#              - auto:  Selects the 6581 chip.
+#              - 6581:  The original chip, known for its bassy and rich character.
+#              - 8580:  A later revision that more closely matched the SID specification.
+#                       It fixed the 6581's DC bias and is less prone to distortion.
+#                       The 8580 is an option on reproduction cards, like the DuoSID.
+#              - none:  Disables the card.
+#             Possible values: auto, 6581, 8580, none.
+#   sidclock: The SID chip's clock frequency, which is jumperable on reproduction cards.
+#              - default: uses 0.895 MHz, per the original SSI-2001 card.
+#              - c64ntsc: uses 1.023 MHz, per NTSC Commodore PCs and the DuoSID.
+#              - c64pal:  uses 0.985 MHz, per PAL Commodore PCs and the DuoSID.
+#              - hardsid: uses 1.000 MHz, available on the DuoSID.
 #             Possible values: default, c64ntsc, c64pal, hardsid.
 #    sidport: The IO port address of the Innovation SSI-2001.
 #             Possible values: 240, 260, 280, 2a0, 2c0.
@@ -54,11 +56,12 @@ You can enable and configuring support in Staging using the following conf secti
 #             Adjusts the 6581's filtering strength as a percent from 0 to 100.
 # 8580filter: Adjusts the 8580's filtering strength as a percent from 0 to 100.
 
-sidmodel   = 6581
+sidmodel   = auto
 sidclock   = default
 sidport    = 280
 6581filter = 50
 8580filter = 50
+
 ```
 
 The above settings with produce the following in Ultima 6: [:speaker: click-to-play](https://user-images.githubusercontent.com/1557255/115122354-4eaa4c80-9f6c-11eb-9660-1feffb5183b7.mp4) 
