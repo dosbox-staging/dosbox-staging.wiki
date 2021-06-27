@@ -23,6 +23,8 @@ merging to master
  - two reviewers (when possible)
 
 syncing from upstream
+
+```
  2102  git clone https://github.com/dosbox-staging/dosbox-staging
  2103  cd dosbox-staging/
 
@@ -71,7 +73,7 @@ syncing from upstream
  2216  gl
  2217  ls
  2218  cd dosbox-git-svn-4459/
-
+```
 
 documentation
  - readme
