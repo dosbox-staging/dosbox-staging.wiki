@@ -106,7 +106,7 @@ Some good reading:
     ```
 
     This script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
-1. `cd dosbox-git-svn-r<revision>`,
+1. `cd dosbox-git-svn-<revision>`,
 1. Inspect the commits, then perform the indicated push command, as provided by the import script.
 
 ## 4.2. Merging SVN commits to Staging
