@@ -33,6 +33,7 @@
 
 ### Dev
 * [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
+* [Maintenance & Release Notes](https://github.com/dosbox-staging/dosbox-staging/wiki/Maintenance-and-Release-Notes)
 * [Development Tools](Development-tools)
 * [Intel Compiler Tips](Intel-Compiler-Tips)
 * [GUS Enhancements](Gravis-UltraSound-Enhancements)
