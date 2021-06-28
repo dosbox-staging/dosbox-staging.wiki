@@ -141,14 +141,17 @@ Note: You can also enable debug mode in the Bstone sourceport by running the `--
 
 ## **In Pursuit of Greed**:
 
+* [Greed CD-Rom (Freeware) - Download Link](http://www.redshadowsoftware.com/projects/greed)
 * [xGreed - Github](https://github.com/jval1972/xGreed)
 * [xGreed - Doomworld Thread](https://www.doomworld.com/forum/topic/115331-xgreed-source-port-of-the-game-in-pursuit-of-greed/)
 * [xGreed - Version 1.0.1.20 Download](https://sourceforge.net/projects/xgreed/files/xGreed%201.0/xGreed_1.0.1.20_bin.zip/download)
 * [xGreed - Version 1.0.1.19 Download](https://sourceforge.net/projects/xgreed/files/xGreed%201.0/xGreed_1.0.1.19_bin.zip/download)
 
-The above download links can also be found on the xGreed Github page.
+On the Greed CD-Rom page, scroll down to where it says "Full Build (as originally released)" and click on "Greed CD-Rom".
 
-Note: xGreed's project status is currently **alpha**. A lot of things are not tested or not working yet. Direct all questions, comments, or concerns to jval in the above doomworld thread or xGreed Github page.
+The above xGreed download links can also be found on the xGreed Github page.
+
+Note: xGreed's project status is currently **alpha**. A lot of things are not tested or not working yet. Direct all questions, comments, or concerns to **jval** in the above doomworld thread or xGreed Github page.
 
 
 ***
