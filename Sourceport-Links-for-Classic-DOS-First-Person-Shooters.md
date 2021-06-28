@@ -184,15 +184,15 @@ Although Shadow Warrior is also offered free on GOG, the free version does not c
 * [Redneck Rampage](https://www.gog.com/game/redneck_rampage_collection)
 * [Exhumed / Powerslave](https://www.gog.com/game/powerslave)
 * [Catacombs](https://www.gog.com/game/catacombs_pack)
+* [Witchaven 1 + 2](https://www.gog.com/game/witchaven_witchaven_ii_blood_vengeance)
 * [Wolfenstein 3D and Spear of Destiny](https://www.gog.com/game/wolfenstein_3d_and_spear_of_destiny)
 * [Super 3D Noah's Ark](https://www.gog.com/game/super_3d_noahs_ark)
 * [Blake Stone: Aliens of Gold](https://www.gog.com/game/blake_stone_aliens_of_gold)
 * [Blake Stone: Planet Strike](https://www.gog.com/game/blake_stone_planet_strike)
 * [Rise of the Triad: Dark War](https://www.gog.com/game/rise_of_the_triad__dark_war)
 
-All of the following games are also freeware and or not actively being sold, so you will **not** find them on GOG either:
+All of the following games are also freeware and/or not actively being sold, so you will **not** find them on GOG either:
 
-* Witchaven 1 + 2 
 * TekWar
 * Legend of the Seven Paladins
 * Ken's Labyrinth 
