@@ -122,6 +122,8 @@ Some good reading:
     - save and name the commit `Merge 'svn/trunk' r<revision>`
     - use `gitk` to confirm the `svn/trunk` branch exists in parallel to Staging's main branch
       ![gitk-showing-parallel-svn-trunk-branch](https://user-images.githubusercontent.com/1557255/123679575-7d5e6200-d7fc-11eb-86a2-446aaec45f2c.png)
+        
+      **Note:** :warning: the merged branch in the screenshot is missing the `r<revision>` notation. Please replace this screenshot with a better after merging r4460_
 1. Build and test
 1. `git push -u origin <your-initials>/merge-r<revision>`
 1. Address any CI issues with new commits
