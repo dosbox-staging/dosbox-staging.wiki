@@ -143,7 +143,7 @@ Some good reading:
 
 ## 5.1. Generating Language Files
 
-See scripts in ``contrib/translations`.
+See scripts in `contrib/translations`.
 
 - `encode.sh` should be run when [condition? - TBD]
 - `update-en.sh` should be run when [condition? - TBD]
