@@ -67,7 +67,7 @@
 
 ## 4.1. Pulling SVN Revisions
 
-Note: this currently can only be run by one committer ID. It won't work for now.
+**Note:** the import script currently supports one committer ID.  Contact @dreamer when the next upstream commit is created (so he can perform the import or can help update the script to allow other maintainers to perform the import).
 
 1. Checkout the `po/better-import-script` branch
 1. `cd ./scripts/import-from-svn`
