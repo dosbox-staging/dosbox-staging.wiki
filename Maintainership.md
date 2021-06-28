@@ -15,30 +15,30 @@ work-in-progress (rough notes right now)
 ## Contributing
 
 ### Prerequisites
- - learn about the [project's goals](https://dosbox-staging.github.io/about/)
- - read our coding style guide [link]
- - read effective c++14/17 references [link]
- - create a GitHub account
- - fork the project on GitHub
- - make a branch for your change, named `<alias-or-initials>/<feature>-<version>` -> `kc/add-ps1-audio-1`
- - read good-commit-message guide [link]
+ - Learn about the [project's goals](https://dosbox-staging.github.io/about/)
+ - Read our coding style guide [link]
+ - Read effective c++14/17 references [link]
+ - Create a GitHub account
+ - Fork the project on GitHub
+ - Make a branch for your change, named `<alias-or-initials>/<feature>-<version>` -> `kc/add-ps1-audio-1`
+ - Read good-commit-message guide [link]
 
 ### Making changes on your branch
- - separate types of changes into distinct commits: for example, normalizing function and variable names versus refactoring logic
- - each commit should compile
- - each commit should cover one cohesive change
- - this approach ensures bugs and regressions can be isolated to a single commit using git-bisect
- - use ./scripts/format-commits.sh to format commits as you go (manually adjust if readability is notably harmed)
+ - Separate types of changes into distinct commits: for example, normalizing function and variable names versus refactoring logic
+ - Each commit should compile
+ - Each commit should cover one cohesive change
+ - This approach ensures bugs and regressions can be isolated to a single commit using git-bisect
+ - Use ./scripts/format-commits.sh to format commits as you go (manually adjust if readability is notably harmed)
 
 ### Continuous Integration
- - when pushing to GitHub, inspect the CI results on the 'Actions' page
- - new warnings or new analyzed bugs will block merges
- - some warnings are acceptable (MAYBE_UNUSED under Clang and deprecated string security warnings under VC2019), in these cases update the allowed warnings under ./github/workflow/*.yml 
+ - When pushing to GitHub, inspect the CI results on the 'Actions' page
+ - New warnings or new analyzed bugs will block merges
+ - Some warnings are acceptable (MAYBE_UNUSED under Clang and deprecated string security warnings under VC2019), in these cases update the allowed warnings under ./github/workflow/*.yml 
 
 ### Pushing / Committing
- - push your branch and open a PR for review
- - address comments using `fixup!` commits or squash changes
- - request one, ideally two reviewers
+ - Push your branch and open a PR for review
+ - Address comments using `fixup!` commits or squash changes
+ - Request one, ideally two reviewers
 
 ### Review
  - insert tips for reviewers
@@ -49,7 +49,7 @@ work-in-progress (rough notes right now)
 
 Note: this currently can only be run by one committer ID. It won't work for now. 
 
-1. checkout the `po/better-import-script` branch
+1. Checkout the `po/better-import-script` branch
 1. `cd ./scripts/import-from-svn`
 1. `./import-from-svn.sh`
 1. `cd dosbox-git-svn-r<rev-number>`, this is a new mini-repo with only a `svn/trunk` branch
@@ -62,19 +62,19 @@ Note: this currently can only be run by one committer ID. It won't work for now.
 1. `git checkout master`
 1. `git checkout -b kc/merge-revnumber`
 1. `git merge svn/trunk`
-  - resolve any conflicts
-  - save and name the commit `Merge 'svn/trunk' rNUMBER`
-  - use `gitk` to confirm the SVN branch exists in parallel to Staging's main branch
-1. push the branch upstream [get commands]
-1. merge the change to master [get commands]
-1. [maybe switch to master branch.. get command]
+    - resolve any conflicts
+    - save and name the commit `Merge 'svn/trunk' rNUMBER`
+    - use `gitk` to confirm the SVN branch exists in parallel to Staging's main branch
+1. Push the branch upstream [TBD get commands]
+1. Merge the change to master [TBD get commands]
+1. [maybe switch to master branch.. TBD get command]
 1. `git reset --hard <latest-commit-from-svn`
 
 ## Updating Documentation
  - readme.md
  - build.md
- - translations files in ./contrib
- - packaging [TBD]
+ - translation files in ./contrib
+ - packaging.md [TBD]
 
 ## Generating Language Files
 
@@ -85,25 +85,25 @@ TBD
 ### Documentation updates
 1. Confirm in-source-repo documentation is up-to-date (readme / build / etc..)
 1. Checkout staging's IO repo
-  - create new release branch (v0.76.0-release)
-  - copy old release notes file to newly named MD file (ie: `./content/v0.76.0-release-notes.md`
-  - rounds up changes: 
+1. Create new release branch (v0.76.0-release)
+1. Copy old release notes file to newly named MD file (ie: `./content/v0.76.0-release-notes.md`
+1. Rounds up changes: 
     - look through old PRs starting from prior release date through to current date
     - insert commands to round up contributors, SVN commits, and numeric stats from repo
-  - populate new release notes
-  - update links to new binaries [md files TBD]
-  - Don't merge the branch to `pages` until the release files are actually available
+1. Populate new release notes
+1. Udate links to new binaries [md files TBD]
+1. Note: Don't merge the branch to `pages` until the release files are actually available
 
 ### Release Process
-1. wait until after Sunday GMT, then generate a build for testing (GitHub's CI VM's rollover weekly)
-1. test the builds for the week and make fixes if needed.
-1. update version strings in some hardcoded files, find them with: `git grep 'v0.76.0'`
-1. add new `<release>` tag in `metainfo.xml`
-1. create an annotated git-tag`  example: `v0.76.0`
-1. create a release branch with updated window artifact names [exact filename TBD]
-1. sanity-check the binaries generated from the release branch
-1. create a new release from the 'releases' area of github, using the previously created tag and the generated binaries from the release branch
-1. merge the github IO branch to `pages`, which will automatically update the blog with the new release post.
+1. Wait until after Sunday GMT, then generate a build for testing (GitHub's CI VM's rollover weekly)
+1. Test the builds for the week and make fixes if needed.
+1. Update version strings in some hardcoded files, find them with: `git grep 'v0.76.0'`
+1. Add new `<release>` tag in `metainfo.xml`
+1. Create an annotated git-tag`  example: `v0.76.0`
+1. Create a release branch with updated window artifact names [exact filename TBD]
+1. Sanity-check the binaries generated from the release branch
+1. Create a new release from the 'releases' area of github, using the previously created tag and the generated binaries from the release branch
+1. Merge the github IO branch to `pages`, which will automatically update the blog with the new release post.
 
 ### Notify repository maintainer groups (optional)
  - list of maintainers (TBD)
