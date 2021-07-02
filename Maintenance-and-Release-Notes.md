@@ -147,31 +147,35 @@ Some good reading:
 
 See scripts in `contrib/translations`.
 
+*FIX ME*: Currently the translation sources include an architecture hotkey #define "Cmd" (or "Ctrl") depending on the architecture.  For 0.78, update the `encode.sh` and generate these on the CI platform, so the resulting release files contain the translation files with the right platform-specific define being used.
+ 
 - `encode.sh` should be run when [condition? - TBD]
 - `update-en.sh` should be run when [condition? - TBD]
 
 ## 5.2. Blog Update (for releases)
 
 1. Confirm in-source-repo documentation is up-to-date (readme / build / etc..)
-1. Checkout staging's IO repo
-1. Create new branch (release, ie: `v0.76.0-release`)
-1. Copy old release notes file to newly named MD file (ie: `./content/v0.76.0-release-notes.md`)
+1. Checkout staging's documentation IO repo: github.com/dosbox-staging/dosbox-staging.github.io
+1. Checkout (or create) a new branch for the release (release, ie: `v0.76.0-release`)
+1. Copy old release notes file to newly named MD file (ie: `./content/v0.76.0.md`)
 1. Rounds up changes:
     - look through old PRs starting from prior release date through to current date
     - insert commands to round up contributors, SVN commits, and numeric stats from repo
 1. Populate new release notes
-1. Udate links to new binaries [md files TBD]
-1. Note: Don't merge the branch to `pages` until the release files are actually available
+1. Update the platform-specific download pages (`content/downloads/*/index.md`) with new links, sha256 sums, and old download links
+1. **Note**: Don't merge the branch to `pages` until the release files are actually available
 
 # 6. Releasing a New Version
 
 1. Confirm documentation is up-to-date (above)
 2. Wait until after Sunday GMT, then generate a build for testing (GitHub's CI VM's rollover weekly)
 3. Test the builds for the week and make fixes if needed.
-4. Update version strings in some hardcoded files, find them with: `git grep 'v0.76.0'`
-5. Add new `<release>` tag in `metainfo.xml`
-6. Create an annotated git-tag, for example: `v0.76.0`
-7. Create a release branch with updated window artifact names [exact filename TBD]
-8. Sanity-check the binaries generated from the release branch
-9. Create a new release from the 'releases' area of github, using the previously created tag and the generated binaries from the release branch
-10. Merge the github IO branch to `pages`, which will automatically update the blog with the new release post.
+4. Create an annotated git-tag on the master branch `git tag -a v0.77.0 -m "DOSBox Staging 0.77.0 release"` and push it: `git push origin v0.77.0`
+5. Create a release branch `release/0.77.x`
+6. Update version strings in some hardcoded files, find them with: `git grep 'v0.77.0'`
+7. Add a new `<release>` tag in `metainfo.xml`
+8. On the release branch, change the first instance of `--abbrev=4` (or 5) to `--abbrev=0` to keep the release artifact names free from the commit postfix.
+9. Push the branch and check that the binaries are nicely name (when running them, inspect the console output)
+10. Download and unpack the Linux and macOS binaries (which are unecessarily zipped).
+11. On GitHub, create a new release from the 'releases' area of github, using the existing tag, and drag the binaries onto the release.
+12. Merge the github IO branch to `pages`, which will automatically update the blog with the new release post.
