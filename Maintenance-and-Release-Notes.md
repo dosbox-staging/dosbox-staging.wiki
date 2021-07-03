@@ -155,6 +155,7 @@ See scripts in `contrib/translations`.
 ## 5.2. Blog Update (for releases)
 
 1. Confirm in-source-repo documentation is up-to-date (readme / build / etc..)
+1. Cross-check dependency version changes (Meson/SDL/GCC/Clang/MT32/FluidSynth/etc..) against documentation (README.md, BUILD.md, PACKAGERS.md, Fedora build spec) 
 1. Checkout staging's documentation IO repo: github.com/dosbox-staging/dosbox-staging.github.io
 1. Checkout (or create) a new branch for the release (release, ie: `v0.76.0-release`)
 1. Copy old release notes file to newly named MD file (ie: `./content/v0.76.0.md`)
