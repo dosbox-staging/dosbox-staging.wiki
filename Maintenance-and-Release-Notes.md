@@ -173,7 +173,8 @@ See scripts in `contrib/translations`.
 3. Test the builds for the week and make fixes if needed.
 4. Create an annotated git-tag on the master branch `git tag -a v0.77.0 -m "DOSBox Staging 0.77.0 release"` and push it: `git push origin v0.77.0`
 5. Create a release branch `release/0.77.x`
-6. Update version strings in some hardcoded files, find them with: `git grep 'v0.77.0'`
+6. Update version strings in some hardcoded files, find them with: `git grep '0..77..0'`
+  - Update version in `src/winres.rc`
 7. Add a new `<release>` tag in `metainfo.xml`
 8. On the release branch, change the first instance of `--abbrev=4` (or 5) to `--abbrev=0` to keep the release artifact names free from the commit postfix.
 9. Push the branch and check that the binaries are nicely name (when running them, inspect the console output)
