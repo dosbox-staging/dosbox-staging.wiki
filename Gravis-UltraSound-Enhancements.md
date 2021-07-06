@@ -30,7 +30,7 @@ To that end, the dosbox-staging project strives to meet today's expectations on 
 ---
 # Development
 
-The dosbox-staging project has addressed these GUS issues through the following changes:
+The DOSBox Staging project has addressed these GUS issues through the following changes:
 
 - Provides large DMA transfers of up to 8 KB/each.
 - Uses PCM samples as-is without bit-shifting them upward or downward in volume.
@@ -71,7 +71,7 @@ Those who prioritize hardware complaince above other factors should continue to 
 
 ## Credits
 
-The dosbox-staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
+The DOSBox Staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
 
 ---
 # Audio Comparisons
@@ -101,7 +101,7 @@ DOSBox
 
 ![2020-08-02_01-03_1](https://user-images.githubusercontent.com/1557255/89118704-a0ea2280-d45c-11ea-9a28-a9592f72e2dd.png)
 
-dosbox-staging GUS feature branch:
+DOSBox Staging GUS feature branch:
 
 ![2020-08-02_01-03](https://user-images.githubusercontent.com/1557255/89118703-a0ea2280-d45c-11ea-8e99-3bfe09d3e9a2.png)
 
