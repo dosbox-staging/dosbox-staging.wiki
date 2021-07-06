@@ -25,10 +25,10 @@ sortorder                      N  By name (alphabetic)       S  By size (smalles
                                E  By extension (alphabetic)  D  By date & time (oldest first)
 ```
 
-For instance you could easily list any text and batch files (filename extension `.txt` or `.bat`) by typing the following command:
+For instance you could easily list any text and batch files (filename extension `.txt`) by typing the following command:
 
 ```
-C:\> dir *.txt *.bat
+C:\> dir *.txt
 ```
 
 
