@@ -28,6 +28,9 @@ List of DOSBox forks:
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
+  - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
+    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
+      - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - (dead) [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
     - [js-dos](https://github.com/caiiiycuk/js-dos)
@@ -37,9 +40,6 @@ List of DOSBox forks:
     - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
     - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) - Maintenance fork, updated against SVN r-4301
-  - (dormant) [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; source code for newer versions available after making a small donation
-    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
-      - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - (dormant) [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
   - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
