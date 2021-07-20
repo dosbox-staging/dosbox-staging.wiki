@@ -2,6 +2,7 @@
 
 * [GZDoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
 * [(G)ZDoom Discord Channel](https://discord.gg/tmTSDTp)
+* [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [Mr. Icarus Discord Channel](https://discord.gg/eHnBpgu4Dn)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
