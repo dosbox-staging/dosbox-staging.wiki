@@ -5,7 +5,7 @@
 ---
 ## Differences compared to upstream DOSBox "SVN"
  
-| *Feature*                   | *DOSBox Staging*                                     | *DOSBox SVN*
+| Feature                     | DOSBox Staging                                       |  DOSBox SVN
 |-                            |-                                                     |-
 | **Pixel-perfect mode**      | Yes (`output=openglpp` or `output=texturepp`)        | N/A
 | **Resizable window**        | Yes (for all `output=opengl` modes)                  | N/A
