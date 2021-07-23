@@ -12,7 +12,6 @@
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
-* [Retropie Integration](retropie-integration)
 
 ### Lists
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
