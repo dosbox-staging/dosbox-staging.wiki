@@ -13,10 +13,12 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Alien Incident | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Alien Trilogy | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Alone in the Dark (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 2 (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Alpha Storm | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Amok | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -146,7 +148,8 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Shellshock | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Sim City 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| SimCity: Enhanced CD-ROM | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| SimCity 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | model = auto (or cm32l) |
 | Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / Start the game with `STARCON.EXE /S:mt32` |
 | Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
