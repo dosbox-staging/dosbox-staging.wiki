@@ -32,14 +32,14 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
-| Blackthorne | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| BlackThorne | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: BlackHawk |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Carmageddon | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Chasm: The Rift | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Chex Quest | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| City of Lost Children | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
+| City of Lost Children, The | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: La Cité des enfants perdus |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | model = auto (or cm32l) |
