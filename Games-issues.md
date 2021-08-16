@@ -41,7 +41,7 @@ sbtype = sbpro1
 ```
 
 ### cycles = auto
-By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to `cycles = auto` parameter under `[cpu]` section. It works most of the time but there are cases where it fails. When this happens the game will run too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
+By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of `dosbox-staging.conf`. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
 
 ---
 
