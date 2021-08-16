@@ -6,8 +6,8 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 
 | Game    | MT-32 | General MIDI | GUS "[UltraMID](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#ultramid-games)" | GUS "Native" | CDDA | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |     :---:     |
-| 7th Guest | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-| 11th Hour | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
