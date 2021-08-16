@@ -20,6 +20,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Atlantis: The Lost Tales | CD | dos4gw.exe | ✔️ | Works too with patch v3 |
 | Azrael's Tear | CD | dos4gw.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
+| Bedlam | CD | dos4gw.exe | ✔️ |
 | Big Red Racing | CD | dos4gw.exe | ✔️ |
 | Blood | CD | dos4gw.exe | ✔️ | Ok too with patches 1.02 and above |
 | Bud Tucker in Double Trouble | CD | dos4gw.exe | ✔️ |
@@ -35,6 +36,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Constructor | CD | dos4gw.exe / game.exe | ❌ | crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe | ✔️ |
 | Cybermage | CD | dos4gw.exe | ✔️ |
+| CyClones | CD | cyclone.exe | ✔️ | Don't confuse with cyclones.exe (mind the 's') |
 | Deadline | CD | dos4gw.exe | ✔️ |
 | Descent I | CD/GoG | descentr.exe | ✔️ |
 | Descent II | CD | descent2.exe | ✔️ |
@@ -112,6 +114,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Redneck Rampage 2 | CD | dos4gw.exe / ra.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe | ✔️ | ok too with patch 1.05 |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe | ✔️ |
+| Roland Garros 97 | CD | dos4gw.exe | ✔️ |
 | Scorched Planet | CD | dos4gw.exe | ✔️ | Don't patch `splanet.exe` |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | dos4gw.exe | ✔️ |
