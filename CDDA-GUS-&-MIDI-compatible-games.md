@@ -32,7 +32,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
-| Blackthorne | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Blackthorne | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Carmageddon | ❌ | ❌ | ❌ | ❌ | ✔️ |
