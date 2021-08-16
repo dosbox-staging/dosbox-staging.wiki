@@ -25,7 +25,13 @@ You need to install the latest Microsoft Visual C++ Redistributable for Visual S
 
 ---
 # Game is too fast/slow
-Please refer to [CPU Cycles](CPU-Cycles-Howto) how-to **first**. 
+
+### cycles = auto
+By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of `dosbox-staging.conf`. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
+
+Feel free to refer to the [CPU Cycles](CPU-Cycles-Howto) how-to. 
+
+### Soundcard
 
 Other options to check for are the ones related to the soundcard. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
 ``` ini
@@ -39,9 +45,6 @@ mididevice = none
 [sblaster]
 sbtype = sbpro1
 ```
-
-### cycles = auto
-By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of `dosbox-staging.conf`. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
 
 ---
 
