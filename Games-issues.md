@@ -86,7 +86,9 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 
 ---
 ### Last Express, The
-If you receive the `Hard drive cache not found (please reinstall)` message on running `EXPRESS.EXE` then you'll have to copy a missing file to your installation folder. There are quite many different versions of the game (for Mac, Windows, MS-Dos) but the file you're looking for is named **HD.HPF** and has a size of roughly 30MB. You can find it within the `data1.cab` file from the `WINDOWS` directory of the first CD. It's possible to open that file with some specific tool but the easiest way would be to install the game normally using Windows. The **HD.HPF** file should be also available uncompressed on the Mac portion of the CD directory structure (if you have the hybrid Mac/Windows release). Once **HD.HPF** has been copied over, content of the game folder should look like this:
+If you receive the `Hard drive cache not found (please reinstall)` message on running `EXPRESS.EXE` then you'll have to copy a missing file to your installation folder. There are quite many different versions of the game (for Mac, Windows, MS-Dos) but the file you're looking for is named **HD.HPF** and has a size of roughly 30MB. You can find it within the `data1.cab` file from the `WINDOWS` directory of the first CD. It's possible to open that file with some specific tool but the easiest way would be to install the game normally using Windows. The **HD.HPF** file should be also available uncompressed on the Mac portion of the CD directory structure (if you have the hybrid Mac/Windows release). 
+
+Once **HD.HPF** has been copied over, content of the game folder should look like this:
 
 ```
 C:\EXPRESS\
@@ -97,6 +99,8 @@ INSTALL.LOG
 README.TXT
 UNINSTAL.EXE
 ```
+More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
+
 ---
 ### MDK
 
