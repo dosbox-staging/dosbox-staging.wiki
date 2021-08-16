@@ -6,6 +6,7 @@
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Hi-Octane](#hi-octane)
+  - [Last Express, The](#last-express,-the)
   - [MDK](#mdk)
   - [Need for Speed](#need-for-speed)
   - [Privateer 2](#privateer-2)
@@ -82,6 +83,10 @@ Game launches and exits just after a few seconds with a `Critical Error! Hardwar
 ### Hi-Octane
 
 Freeze will occur right after the introduction and whenever General MIDI is selected as music card. This is due to a game bug with the MPU401 MIDI driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
+
+---
+### Last Express, The
+aa
 
 ---
 ### MDK
