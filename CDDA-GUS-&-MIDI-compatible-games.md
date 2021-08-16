@@ -18,7 +18,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Alone in the Dark (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 2 (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Alone in the Dark 3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Alpha Storm | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Alpha Storm | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Amok | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Anvil of Dawn | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -27,13 +27,16 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
 | Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
+| Blackthorne | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Carmageddon | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Chasm: The Rift | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Chex Quest | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | City of Lost Children | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Cité des enfants perdus |
@@ -43,6 +46,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -98,6 +102,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Lemmings 3 | ❌ | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Lollypop | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -137,6 +142,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Roland Garros 97 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer Rally | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -148,7 +154,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Shellshock | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| SimCity: Enhanced CD-ROM | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| SimCity: Enhanced CD-ROM | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | SimCity 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | model = auto (or cm32l) |
 | Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / Start the game with `STARCON.EXE /S:mt32` |
