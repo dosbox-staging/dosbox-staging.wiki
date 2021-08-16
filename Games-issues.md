@@ -1,6 +1,5 @@
 - [64-bit builds](#64-bit-builds)
 - [Game is running too fast/slow](#game-is-running-too-fastslow)
-  - [Raspberry Pi4](#raspberry-pi4)
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
 - [Specific](#specific)
