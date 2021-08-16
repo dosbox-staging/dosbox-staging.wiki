@@ -9,6 +9,8 @@
   - [Hi-Octane](#hi-octane)
   - [MDK](#mdk)
   - [Need for Speed](#need-for-speed)
+  - [Privateer 2](#privateer-2)
+  - [Shellshock](#shellshock)
   - [Theme Park (CD version)](#theme-park-cd-version)
 
 ---
@@ -39,8 +41,8 @@ mididevice = none
 sbtype = sbpro1
 ```
 
-### Raspberry Pi4
-If your games are running slow and/or FMVs are playing like a "slideshow", ensure to set a **fixed amount of cycles** in the `.conf` file of the game. Refer to [this ticket](https://github.com/dosbox-staging/dosbox-staging/issues/420#issuecomment-652393243) for some examples.
+### cycles = auto
+By default DOSBox Staging will try to "guess" how many cycles your application does require. It works most of the time but there are cases where it fails. When this happens the game will run too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
 
 ---
 
@@ -114,6 +116,14 @@ Need for Speed Special Edition:
 ```
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in that [section](DOS-32A-How-To#externally). Game will then run with `DOS/32A` as extender without crashing.
+
+---
+### Privateer 2
+Freeze will occur right during the main introduction FMV (where the Privateer 2 logo spins). This will happen whenever General MIDI is selected as music card in setup. Selecting no music card or Sound Blaster 16 will workaround the issue.
+
+---
+### Shellshock
+Crash will occur right after the first logo FMV. This will happen whenever General MIDI is selected as music card in setup. Selecting no music card or Sound Blaster 16 will workaround the issue.
 
 ---
 ### Theme Park (CD version)
