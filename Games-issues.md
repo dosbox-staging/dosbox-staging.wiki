@@ -1,5 +1,5 @@
 - [64-bit builds](#64-bit-builds)
-- [Game is running too fast/slow](#game-is-running-too-fastslow)
+- [Game is too fast/slow](#game-is-too-fastslow)
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
 - [Specific](#specific)
@@ -24,7 +24,7 @@ Reinstalling the program may fix this problem.
 You need to install the latest Microsoft Visual C++ Redistributable for Visual Studio (**vc_redist.x64.exe**) from [here]( https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads ).
 
 ---
-# Game is running too fast/slow
+# Game is too fast/slow
 Please refer to [CPU Cycles](CPU-Cycles-Howto) how-to **first**. 
 
 Other options to check for are the ones related to the soundcard. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
