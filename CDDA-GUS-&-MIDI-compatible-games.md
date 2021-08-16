@@ -102,7 +102,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Lemmings 3 | ❌ | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Lollypop | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Lollypop | ❌ | ❌ | ❌ | ❌ | ✔️ | Selecting MT32 will disable sound FX. Enable a SoundBlaster only. |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
