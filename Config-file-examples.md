@@ -160,6 +160,11 @@ ipx = false
 ```
 </details>
 
+If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added (deprecated ones will be removed). Your existing settings will be retained however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
+```
+C:\>config -wc
+```
+
 ---
 # Game specific config files
 
@@ -273,11 +278,6 @@ OMF.EXE
 EXIT
 ```
 </details>
-
-If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added (deprecated ones will be removed). Your existing settings will be retained however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
-```
-C:\>config -wc
-```
 
 ## Pył
 * ensure to have a [default config file](#default-config-file)
