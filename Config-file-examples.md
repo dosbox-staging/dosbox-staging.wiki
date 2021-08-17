@@ -31,7 +31,7 @@ $ ./dosbox -userconf -conf <game_name>.conf
 
 # Default config file
 
-The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
+The file is located under `~/.config/dosbox/` (**Linux**), `~/Library/Preferences/DOSBox/` (**MacOS**) or `C:\Users\<username>\AppData\Local\DOSBox\` (**Windows**). It should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
 
 It can be generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the above path. If there's none then it's fine to create one and copy/paste the below into it.
 
@@ -160,7 +160,7 @@ ipx = false
 ```
 </details>
 
-If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added (deprecated ones will be removed). Your existing settings will be retained however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
+If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added. Your _existing settings will be retained_ however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
 ```
 C:\>config -wc
 ```
