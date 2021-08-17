@@ -139,7 +139,7 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 
 ---
 ### Privateer 2
-Freeze will occur right during the main introduction FMV (where the Privateer 2 logo spins). This will happen whenever General MIDI is selected as music card in setup. Selecting no music card or Sound Blaster 16 will workaround the issue.
+Freeze will occur right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): game bug with the MPU401 MIDI driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Copy the "padded" `MPU401.MDI` to your game installation folder.
 
 ---
 ### Shellshock
