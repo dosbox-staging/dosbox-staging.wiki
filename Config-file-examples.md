@@ -2,6 +2,7 @@
 - [Default config file](#default-config-file)
 - [Game specific config files](#game-specific-config-files)
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
+  - [Another World/Out of This World](#another-world)
   - [Doom](#doom)
   - [Dune 2](#dune-2)
   - [One Must Fall 2097](#one-must-fall-2097)
@@ -193,6 +194,39 @@ EXIT
 ```
 </details>
 
+## Another World
+* ensure to have a [default config file](#default-config-file)
+* create a dedicated `another.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/ANOTHER`
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[sdl]
+capture_mouse = nomouse
+
+[cpu]
+cycles = 5000
+
+[mixer]
+rate = 22050
+
+[sblaster]
+sbtype = sbpro1
+
+[dos]
+xms = false
+
+[autoexec]
+mount c /home/pi/RetroPie/roms/pc/games
+C:
+CD ANOTHER
+CALL GO.BAT
+EXIT
+```
+</details>
+
 ## Doom
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `doom.conf` and copy/paste the below
@@ -204,8 +238,8 @@ EXIT
   <summary>Click to expand!</summary>
 
 ``` ini
-[cpu]
-cycles = 100000
+[sdl]
+capture_mouse = nomouse
 
 [midi]
 mpu401     = intelligent
@@ -405,19 +439,28 @@ EXIT
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `wingc2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WINGC2`
-* notice the `cycles = fixed 4000` to ensure normal game speed.
+* game does make proper use of [MT-32](MIDI)
+* ensure you do have a valid set of MT-32 roms in `dosbox-staging.conf`
+* notice the `cycles = 4000` to ensure proper game speed.
 
 <details>
   <summary>Click to expand!</summary>
 
 ``` ini
 [cpu]
-cycles = fixed 4000
+cycles = 4000
+
+[midi]
+mpu401     = intelligent
+mididevice = mt32
+
+[mt32]
+model  = mt32
 
 [dos]
-xms            = true
-ems            = true
-umb            = true
+xms    = true
+ems    = true
+umb    = true
 
 [autoexec]
 mount c /home/pi/RetroPie/roms/pc/games
@@ -432,12 +475,19 @@ EXIT
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `wolf3d.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WOLF3D`
+* `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
 * notice the [`AUTOTYPE`](https://github.com/dosbox-staging/dosbox-staging/wiki/AUTOTYPE-Howto) command to bypass setup screen automatically.
 
 <details>
   <summary>Click to expand!</summary>
 
 ``` ini
+[sdl]
+capture_mouse = nomouse
+
+[cpu]
+cycles = 30000
+
 [autoexec]
 mount c /home/pi/roms/pc/games
 C:
