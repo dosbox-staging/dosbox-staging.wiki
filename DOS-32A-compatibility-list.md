@@ -21,6 +21,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Azrael's Tear | CD | dos4gw.exe | ✔️ |  Don't patch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
 | Bedlam | CD | dos4gw.exe | ✔️ |
+| Bedlam 2: Absolute Bedlam | CD | dos4gw.exe | ✔️ |
 | Big Red Racing | CD | dos4gw.exe | ✔️ |
 | Blood | CD | dos4gw.exe | ✔️ | Ok too with patches 1.02 and above |
 | Bud Tucker in Double Trouble | CD | dos4gw.exe | ✔️ |
@@ -148,6 +149,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Theme Hospital | CD/GoG | dos4gw.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Tomb Raider I | CD/GoG | dos4gw.exe | ✔️ |
+| Track Attack | CD | go.exe | ✔️ |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | CD | tex3.exe or tex197.exe | ✔️ |
 | Versailles 1685 | CD | dos4gw.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
