@@ -33,7 +33,7 @@ $ ./dosbox -userconf -conf <game_name>.conf
 
 The file is located under `~/.config/dosbox/` (Linux), `~/Library/Preferences/DOSBox/` (macOS) or `C:\Users\<username>\AppData\Local\DOSBox\` (Windows). It should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
 
-It can be generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in that path. If there's none it's fine to create one and copy/paste the below into it.
+It can be generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the above path. If there's none then it's fine to create one and copy/paste the below into it.
 
 <details>
   <summary>Click to expand! (Raspberry Pi)</summary>
@@ -42,14 +42,17 @@ It can be generated automatically if you launch DOSBox Staging without any param
 [sdl]
 fullscreen       = true
 display          = 0
+vsync            = true
+vsync_skip       = 7000
 fullresolution   = desktop
-windowresolution = original
+windowresolution = default
 output           = texturenb
 texture_renderer = opengles2
 capture_mouse    = onstart middlerelease
 sensitivity      = 100
+raw_mouse_input  = false
 waitonerror      = true
-priority         = higher,normal
+priority         = auto,auto
 mapperfile       = mapper-sdl2-git.map
 screensaver      = auto
 
@@ -70,15 +73,15 @@ glshader           = none
 [cpu]
 core      = dynamic
 cputype   = auto
-cycles    = 25000
+cycles    = auto
 cycleup   = 10
 cycledown = 20
 
 [mixer]
 nosound   = false
-rate      = 44100
-blocksize = 1024
-prebuffer = 25
+rate      = 48000
+latency   = 15
+negotiate = true
 
 [midi]
 mpu401     = none
@@ -109,6 +112,13 @@ gusirq   = 5
 gusdma   = 3
 ultradir = u:\ultrasnd
 
+[innovation]
+sidmodel   = none
+sidclock   = default
+sidport    = 280
+6581filter = 50
+8580filter = 50
+
 [speaker]
 pcspeaker      = false
 pcrate         = 18939
@@ -116,6 +126,7 @@ zero_offset    = auto
 tandy          = off
 tandyrate      = 44100
 disney         = false
+ps1audio    = false
 
 [joystick]
 joysticktype  = auto
@@ -262,6 +273,11 @@ OMF.EXE
 EXIT
 ```
 </details>
+
+If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added (deprecated ones will be removed). Your existing settings will be retained however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
+```
+C:\>config -wc
+```
 
 ## Pył
 * ensure to have a [default config file](#default-config-file)
