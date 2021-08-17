@@ -58,6 +58,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Fade to Black | CD | dos4gw.exe | ✔️ |
 | Fallout | CD/GoG | dos4gw.exe | ✔️ |
 | Fatal Racing | CD | fatal.exe / process.exe | ❌ | Alt name: Whiplash - crash with DOS/32A |
+| FIFA 96 | CD | fifa96.exe | ✔️ |
 | FIFA 97 | CD | fifados.exe | ✔️ | Don't alter dos4gw.exe |
 | Fun Tracks | CD | dos4gw.exe | ✔️ | Alt name: Ignition |
 | FX Fighter | CD | dos4gw.exe | ✔️ |
@@ -149,7 +150,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Theme Hospital | CD/GoG | dos4gw.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Tomb Raider I | CD/GoG | dos4gw.exe | ✔️ |
-| Track Attack | CD | go.exe | ✔️ |
+| Track Attack | CD | go.exe / mainloop.exe / ram.exe | ❌ | crash with DOS/32A |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | CD | tex3.exe or tex197.exe | ✔️ |
 | Versailles 1685 | CD | dos4gw.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
 | Wacky Wheels | GoG | ww.exe | ✔️ |
