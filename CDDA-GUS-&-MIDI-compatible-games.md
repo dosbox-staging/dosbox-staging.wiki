@@ -28,6 +28,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Bedlam 2: Absolute Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
 | Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -173,6 +174,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Tekwar | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Terminator 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / Run the game with: `C:\>TERM.EXE R` |
+| Terminator 2029 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Terminator Future Shock | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Terminator Skynet | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -181,6 +183,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Tie Fighter | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Time Commando | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Tomb Raider | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Track Attack | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Tyrian | ❌ | ✔️ | ✔️ | ❌ | ❌ |
