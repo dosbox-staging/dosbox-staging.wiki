@@ -37,7 +37,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Constructor | CD | dos4gw.exe / game.exe | ❌ | crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe | ✔️ |
 | Cybermage | CD | dos4gw.exe | ✔️ |
-| CyClones | CD | cyclone.exe | ✔️ | Don't confuse with cyclones.exe (mind the 's') |
+| CyClones | CD | cyclone.exe | ✔️ | Don't touch `cyclones.exe` (mind the 's') |
 | Deadline | CD | dos4gw.exe | ✔️ |
 | Descent I | CD/GoG | descentr.exe | ✔️ |
 | Descent II | CD | descent2.exe | ✔️ |
@@ -59,7 +59,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Fallout | CD/GoG | dos4gw.exe | ✔️ |
 | Fatal Racing | CD | fatal.exe / process.exe | ❌ | Alt name: Whiplash - crash with DOS/32A |
 | FIFA 96 | CD | fifa96.exe | ✔️ |
-| FIFA 97 | CD | fifados.exe | ✔️ | Don't alter dos4gw.exe |
+| FIFA 97 | CD | fifados.exe | ✔️ | Don't touch dos4gw.exe |
 | Fun Tracks | CD | dos4gw.exe | ✔️ | Alt name: Ignition |
 | FX Fighter | CD | dos4gw.exe | ✔️ |
 | Genewars | CD | dos4gw.exe | ✔️ |
@@ -81,7 +81,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Little Big Adventure | CD | dos4gw.exe | ❌ | crash with DOS/32A / Alt name: Relentless |
 | Little Big Adventure 2 | CD | dos4gw.exe | ✔️  | Alt name: Twinsen's Odyssey |
 | Lighthouse | CD | dos4gw.exe | ✔️ |
-| Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't patch `thevoice.exe` (sound setup) or it won't run |
+| Lost Vikings 2 | CD | lostv.exe | ✔️ | Don't touch `thevoice.exe` (sound setup) |
 | Magic Carpet | CD/GoG | dos4gw.exe | ✔️ |
 | Magic Carpet 2 | CD/GoG | dos4gw.exe | ✔️ |
 | MAX | CD/GoG | dos4gw.exe | ✔️ | Alt name: Mechanized Assault & Exploration |
@@ -93,8 +93,8 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
-| Need for Speed | CD | dos4gw.exe | ❌ | crash with DOS/32A. A workaround is [available](Games-issues#need-for-speed). |
-| Need for Speed: Special Edition | CD | dos4gw.exe | ❌ | crash with DOS/32A. A workaround is [available](Games-issues#need-for-speed). |
+| Need for Speed | CD | dos4gw.exe | ❌ | crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
+| Need for Speed: Special Edition | CD | dos4gw.exe | ❌ | crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
 | Network Q RAC Rally Championship | CD | dos4gw.exe | ✔️ |
 | NHL 95 | GoG | hockey.exe | ✔️ |
 | [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | CD | dos4gw.exe | ✔️ |
@@ -111,13 +111,13 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Rama | CD | sier.exe | ❌ | crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
 | Realms of Arkania III | CD/GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
-| Rebel Assault | CD | dos4gw.exe | ✔️ | only possible after patching to 1.8 |
+| Rebel Assault | CD | dos4gw.exe | ✔️ | only working with patch 1.8 |
 | Redneck Rampage | CD | dos4gw.exe / rr.exe | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | dos4gw.exe / ra.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Ripper | CD | player.exe / ripper.exe | ✔️ | ok too with patch 1.05 |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe | ✔️ |
 | Roland Garros 97 | CD | dos4gw.exe | ✔️ |
-| Scorched Planet | CD | dos4gw.exe | ✔️ | Don't patch `splanet.exe` |
+| Scorched Planet | CD | dos4gw.exe | ✔️ | Don't touch `splanet.exe` |
 | Screamer | CD | dos4gw.exe | ✔️ |
 | Screamer 2 | CD | dos4gw.exe | ❌ | Keyboard won't work (!!) with DOS/32A |
 | Screamer Rally | CD | dos4gw.exe | ✔️ |
@@ -127,8 +127,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
 | Shellshock | CD | dos4gw.exe | ✔️❌ | Crash if General MIDI as music card. Disable MIDI/chose SB16 or simply don't use DOS/32A |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
-| SimCity 2000 | GoG | sc2000.exe | ✔️ |
-| SimCity 2000 | CD | sc2000.exe | ❌ | CD version + DOS/32A will crash after few minutes of gameplay |
+| SimCity 2000 | CD/GoG | sc2000.exe | ✔️❌ | CD version + DOS/32A will crash after few minutes of gameplay |
 | SimIsle | GoG | simisle.exe | ✔️ | Alt name: Missions in the Rainforest |
 | Space Hulk | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Star Control 3 | CD | sc3.exe | ✔️ |
