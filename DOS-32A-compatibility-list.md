@@ -29,7 +29,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
 | Chewy Esc from F5 | CD | dos4gw.exe | ✔️ | 
-| City of Lost Children | CD | dos4gw.exe | ✔️  |
+| City of Lost Children | CD | cite.exe | ✔️ | Don't touch dos4gw.exe |
 | Clif Danger | CD | dos4gw.exe | ✔️ |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after game.dat |
@@ -49,7 +49,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | [Doom I](Config-file-examples#doom) | CD/GoG | doom.exe | ✔️ |
 | Doom 2 | CD | doom2.exe | ✔️ |
 | Dreams to Reality | CD | dos4gw.exe | ✔️ |
-| Duke Nukem 3D | CD | duke3d.exe | ✔️ |
+| Duke Nukem 3D | CD | duke3d.exe | ✔️❌ | Crash if General MIDI as music card. Disable MIDI/chose SB16 or simply don't use DOS/32A |
 | Dungeon Keeper | CD/GoG | dos4gw.exe | ✔️ |
 | Earthworm Jim| GoG | ewj.exe | ✔️ |
 | Ecstatica | CD | dos4gw.exe | ❌  | crash with DOS/32A |
@@ -119,13 +119,13 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Roland Garros 97 | CD | dos4gw.exe | ✔️ |
 | Scorched Planet | CD | dos4gw.exe | ✔️ | Don't patch `splanet.exe` |
 | Screamer | CD | dos4gw.exe | ✔️ |
-| Screamer 2 | CD | dos4gw.exe | ✔️ |
+| Screamer 2 | CD | dos4gw.exe | ❌ | Keyboard won't work (!!) with DOS/32A |
 | Screamer Rally | CD | dos4gw.exe | ✔️ |
 | Settlers | CD | intro.exe / sett.exe | ✔️ |
 | Settlers 2 | CD | dos4gw.exe | ✔️ |
 | Shadow Warrior | CD | sw.exe | ✔️ |
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
-| Shellshock | CD | dos4gw.exe | ✔️ |
+| Shellshock | CD | dos4gw.exe | ✔️❌ | Crash if General MIDI as music card. Disable MIDI/chose SB16 or simply don't use DOS/32A |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
 | SimCity 2000 | GoG | sc2000.exe | ✔️ |
 | SimCity 2000 | CD | sc2000.exe | ❌ | CD version + DOS/32A will crash after few minutes of gameplay |
@@ -139,7 +139,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Strife | CD/GoG | strife1.exe | ✔️ |
 | Syndicate Plus | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
-| Tekwar | CD | dos4gw.exe | ✔️ |
+| Tekwar | CD | dos4gw.exe/tekwar | ✔️❌ | Choppy FMVs if General MIDI as music card. Disable MIDI/chose SB16 or simply don't use DOS/32A |
 | Terminal Velocity | CD/GoG | game.exe | ✔️ |
 | Terminator Future Shock | CD | shock.exe | ❌  | crash with DOS/32A |
 | Terminator Skynet | CD | dos4gw.exe / skynet.exe | ❌  | crash with DOS/32A |
