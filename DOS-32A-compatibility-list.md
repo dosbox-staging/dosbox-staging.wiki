@@ -114,6 +114,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Rebel Assault | CD | dos4gw.exe | ✔️ | only working with patch 1.8 |
 | Redneck Rampage | CD | dos4gw.exe / rr.exe | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | dos4gw.exe / ra.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
+| Re-Loaded | CD | dos4gw.exe | ✔️ | Alt name: Reloaded |
 | Ripper | CD | player.exe / ripper.exe | ✔️ | ok too with patch 1.05 |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe | ✔️ |
 | Roland Garros 97 | CD | dos4gw.exe | ✔️ |
