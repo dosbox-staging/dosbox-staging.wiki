@@ -120,6 +120,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Panzer General | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Pinball Dreams | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball Dreams 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -140,6 +141,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Realms of Arkania III | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
 | Redneck Rampage | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Redneck Rampage 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
+| Re-Loaded | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Reloaded |
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
