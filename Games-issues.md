@@ -1,16 +1,17 @@
 - [64-bit builds](#64-bit-builds)
 - [Game is too fast/slow](#game-is-too-fastslow)
+- [Game is acting weird](#game-is-acting-weird)
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
 - [Specific](#specific)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
+  - [Fifa 96](#fifa-96)
   - [Hi-Octane](#hi-octane)
   - [Last Express, The](#last-express-the)
   - [MDK](#mdk)
   - [Need for Speed](#need-for-speed)
   - [Privateer 2](#privateer-2)
-  - [Shellshock](#shellshock)
   - [Theme Park (CD version)](#theme-park-cd-version)
 
 ---
@@ -34,7 +35,7 @@ Feel free to refer to the [CPU Cycles](CPU-Cycles-Howto) how-to.
 
 ### Soundcard
 
-Other options to check for are the ones related to the soundcard. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
+Other options to check for are the ones related to the soundcard configuration. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
 ``` ini
 [mixer]
 rate = 22050
@@ -48,7 +49,11 @@ sbtype = sbpro1
 ```
 
 ---
+# Game is acting weird
 
+Should your games suffer from choppy FMVs, crashes, freezes or even make your keyboard unresponsive (eg. Screamer 2) there's a chance you have chosen to rely on the [DOS/32A extender](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To). If that's the case simply revert back to the **DOS4GW extender** packaged with the game. This should do the trick.
+
+---
 # Screen flickering
 
 If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine=` setting from the `[dosbox]` section of the conf file for `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc) but not only. 
@@ -67,7 +72,6 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
 
 ---
-
 # Specific
 
 ### Carmageddon
@@ -78,6 +82,23 @@ Vertical stripes/lines will appear on-screen. This is a known problem with the 6
 ### Chessmaster 3000
 
 Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. Reference [ticket](https://github.com/dosbox-staging/dosbox-staging/issues/902) for further details.
+
+---
+### Fifa 96
+Should the game refuse to install on the hard drive (claiming there's not enough space or more generic error message) then make sure to **disable any EMS memory** by setting this parameter in your `.conf` file. Game will install without issue after setting that up.
+```ini
+[dos]
+ems = false
+```
+**Note**: Fifa 96 will play just fine from the CD. It's _not required_ to install it on the hard drive. Just remember to run the game with the specific `-P<path>` parameter to tell it where to save the game parameters/replays. For instance, to run the game from CD and to save everything under the `C:\FIFA96` directory:
+```ini
+[autoexec]
+imgmount d /home/pi/roms/pc/isos/fifa96.cue -t cdrom
+mount c /home/pi/roms/pc/games
+D:
+FIFA96.EXE -PC:\FIFA96
+EXIT
+```
 
 ---
 ### Hi-Octane
@@ -139,11 +160,7 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 
 ---
 ### Privateer 2
-Freeze will occur right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): game bug with the MPU401 MIDI driver. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Copy the "padded" `MPU401.MDI` to your game installation folder.
-
----
-### Shellshock
-Crash will occur right after the first logo FMV. This will happen whenever General MIDI is selected as music card in setup. Selecting no music card or Sound Blaster 16 will workaround the issue.
+Freeze will occur right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
 
 ---
 ### Theme Park (CD version)
