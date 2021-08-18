@@ -6,6 +6,7 @@
 - [Specific](#specific)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
+  - [Down in the Dumps](#down-in-the-dumps)
   - [Fifa 96](#fifa-96)
   - [Hi-Octane](#hi-octane)
   - [Last Express, The](#last-express-the)
@@ -84,6 +85,13 @@ Vertical stripes/lines will appear on-screen. This is a known problem with the 6
 ### Chessmaster 3000
 
 Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. Reference [ticket](https://github.com/dosbox-staging/dosbox-staging/issues/902) for further details.
+
+---
+### Down in the Dumps
+
+It's actually impossible to install that game provided there's a divide-by-zero error (thrown by DOS4GW). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an iso image it's way faster than expected hence the crash. Further details at [this location](https://www.vogons.org/viewtopic.php?p=160371#p160371).
+
+The game will run just fine from the CD.
 
 ---
 ### Fifa 96
