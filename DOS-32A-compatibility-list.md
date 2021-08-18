@@ -138,7 +138,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Strife | CD/GoG | strife1.exe | ✔️ |
 | Syndicate Plus | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
-| Tekwar | CD | dos4gw.exe/tekwar | ✔️❌ | Choppy FMVs if General MIDI as music card. Disable MIDI/chose SB16 or simply don't use DOS/32A |
+| Tekwar | CD | dos4gw.exe / tekwar.exe | ✔️❌ | Choppy FMVs if General MIDI as music card. Disable MIDI/chose SB16 or simply don't use DOS/32A |
 | Terminal Velocity | CD/GoG | game.exe | ✔️ |
 | Terminator Future Shock | CD | shock.exe | ❌  | crash with DOS/32A |
 | Terminator Skynet | CD | dos4gw.exe / skynet.exe | ❌  | crash with DOS/32A |
