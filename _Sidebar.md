@@ -3,7 +3,6 @@
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
 * [Documentation](Documentation)
-* [Features](https://github.com/dosbox-staging/dosbox-staging/blob/master/README.md)
 * [FAQ](FAQ)
 
 ### How-to's
