@@ -34,7 +34,7 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
 | Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Bioforge | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
+| Bioforge | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | BlackThorne | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: BlackHawk |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -62,7 +62,7 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
-| [Dune 2](Config-file-examples#dune-2) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 / GUS "MIDI" available with a patch |
+| [Dune 2](Config-file-examples#dune-2) | ✔️ | ❌ | ✔️ | ❌ | ❌ | model = mt32 / GUS "MIDI" available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -105,7 +105,7 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Lemmings 3 | ❌ | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Lollypop | ❌ | ❌ | ❌ | ❌ | ✔️ | Selecting MT32 will disable sound FX. Enable a SoundBlaster only. |
+| Lollypop | ❌ | ❌ | ❌ | ❌ | ✔️ | Selecting MT32 will disable sound FX. Enable SoundBlaster only. |
 | Lost Vikings | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -147,7 +147,7 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Return to Zork | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Roland Garros 97 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -155,7 +155,7 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Secret of Monkey Island | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Secret of Monkey Island 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Settlers | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
-| Settlers 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | No music if GUS selected as music card. Bug? |
+| Settlers 2 | ✔️ | ✔️ | ❌ | ❌ | ✔️ | No music if GUS selected as music card. Bug? |
 | Shadow Warrior | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Shellshock | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -191,10 +191,10 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Track Attack | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Tyrian | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Ultima VII | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / GUS and General MIDI available with a patch |
+| Tyrian | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Ultima VII | ✔️ | ✔️ | ✔️ | ❌ | ❌ |  model = auto (or cm32l) / GUS and General MIDI available with a patch |
 | Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| Ultima VIII | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
+| Ultima VIII | ✔️ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
