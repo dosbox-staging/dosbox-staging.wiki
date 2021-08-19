@@ -2,6 +2,8 @@
   - [Where is the config file?](#where-is-the-config-file)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is autoexec handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
+- [Video](#video)
+  - Pipeline Breakdown(#pipeline-breakdown)
 - [Raspberry Pi](#raspberry-pi)
 
 ---
@@ -59,6 +61,34 @@ C
 ### References
 - https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534
 - https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315
+
+---
+# Video
+
+### Pipeline Breakdown
+
+DOS video mode > SW Scaler > HW Processing `output=` > Host output `texture_renderer=`
+
+1. **DOS video mode**: this is an emulated video mode used by the game. For example, the game might be drawing a 320x200 pixel image of VGA data to the emulated video card, thinking it's running on CRT at 70 Hz. But really its just writing to a 320x200 memory block in DOSBox.
+2. **SW Scaler**: historically, the next step scaled up the image using software routines. Using things like normal2x are no longer needed because the next step can do that in hardware.
+3. **HW Processing**: will use accelerated routines to scale the image to the desired window size. The `output =` setting also lets us fine-tune the type of scaling - be it "soft", nearest-neighbour (`nb`), or pixel-perfect (`pp`).
+    If we're processing the image using OpenGL routines (`output = opengl*`) then the configured `glshader =` will also be applied.
+    If we're processing using SDL's accelerated routines (`output = texture*`), then we forfeit the ability to apply GL shaders, however we still get accelerated scaling brokered by SDL.
+4. **Host output**: Finally we have the interface to the host, and deciding what hardware API should be used to hand over the processed image. This is best left to auto to let SDL pick the best choice (be it OpenGLES2 on the Raspberry Pi, Vulkan on macOS, OpenGL on Linux, or Direct3D on Windows).
+
+# What's considered the best generic choice
+
+If you don't care about glshaders and prefer sharp pixels, then `output = texturenb` and `texture_renderer = auto` is universally compatible across platforms (macOS, Pi, Window, Linux, and even others). This works great on everything we've thrown at it.
+
+... But if you want shaders, then use `output = openglnb` and `texture_renderer = auto`.
+
+Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in both scenarios).
+
+# Does that mean output=texturenb with `texture_renderer = opengl` is the same as just having `output = opengnb`?
+
+* Yes, in that both images will be scaled to nearest neighbour.
+* No, in that output = opengl means the DOS output will be processed using OpenGL routines, and the selected `glshader` will be applied. Where as `output = texture` means the DOS output will be processed using SDL's routines, so `glshaders` won't be applied.
+
 
 ---
 # Raspberry Pi
