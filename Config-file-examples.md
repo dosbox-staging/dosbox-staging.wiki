@@ -42,9 +42,15 @@ Depending on your system, the file could be found into one of the following loca
 
 **Note**: GNU/Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
 
-<details>
-  <summary>Click to expand! (Raspberry Pi)</summary>
+If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added. Your _existing settings will be retained_ however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
+```
+C:\>config -wc
+```
 
+### Default config file for various systems
+<details>
+  <summary>Raspberry Pi (Click to expand)</summary>
+ 
 ``` ini
 [sdl]
 fullscreen       = true
@@ -166,11 +172,6 @@ ipx = false
 # You can put your MOUNT lines here.
 ```
 </details>
-
-If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added. Your _existing settings will be retained_ however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
-```
-C:\>config -wc
-```
 
 ---
 # Game specific config files
