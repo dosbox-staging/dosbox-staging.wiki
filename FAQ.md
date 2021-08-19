@@ -96,17 +96,17 @@ DOS video mode > SW Scaler > HW Processing `output=` > Host output `texture_rend
 3. **HW Processing**: will use accelerated routines to scale the image to the desired window size. The `output =` setting also lets us fine-tune the type of scaling - be it "soft", nearest-neighbour (`nb`), or pixel-perfect (`pp`).
     If we're processing the image using OpenGL routines (`output = opengl*`) then the configured `glshader =` will also be applied.
     If we're processing using SDL's accelerated routines (`output = texture*`), then we forfeit the ability to apply GL shaders, however we still get accelerated scaling brokered by SDL.
-4. **Host output**: Finally we have the interface to the host, and deciding what hardware API should be used to hand over the processed image. This is best left to auto to let SDL pick the best choice (be it OpenGLES2 on the Raspberry Pi, Vulkan on macOS, OpenGL on Linux, or Direct3D on Windows).
+4. **Host output**: Finally we have the interface to the host, and deciding what hardware API should be used to hand over the processed image. This is best left to `auto` to let SDL pick the best choice (be it OpenGLES2 on the Raspberry Pi, Vulkan on macOS, OpenGL on Linux, or Direct3D on Windows).
 
 ### What's considered the best generic choice
 
-If you don't care about glshaders and prefer sharp pixels, then `output = texturenb` and `texture_renderer = auto` is universally compatible across platforms (macOS, Pi, Window, Linux, and even others). This works great on everything we've thrown at it.
+If you don't care about `glshaders` and prefer sharp pixels, then `output = texturenb` and `texture_renderer = auto` is universally compatible across platforms (macOS, Pi, Window, Linux, and even others). This works great on everything we've thrown at it.
 
 ... But if you want shaders, then use `output = openglnb` and `texture_renderer = auto`.
 
 Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in both scenarios).
 
-### Does that mean output=texturenb with `texture_renderer = opengl` is the same as just having `output = opengnb`?
+### Does that mean `output = texturenb` with `texture_renderer = opengl` is the same as just having `output = opengnb`?
 
 * Yes, in that both images will be scaled to nearest neighbour.
 * No, in that `output = openg`l means the DOS output will be processed using OpenGL routines, and the selected `glshader` will be applied. Whereas `output = texture` means the DOS output will be processed using SDL's routines, so `glshaders` won't be applied.
