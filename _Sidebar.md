@@ -2,7 +2,7 @@
 ### [Build/Install](https://github.com/dosbox-staging/dosbox-staging/blob/master/BUILD.md)
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
-* [Features](features-differences)
+* [Features](https://github.com/dosbox-staging/dosbox-staging/blob/master/README.md)
 * [Config File FAQ](Config-file-FAQ)
 * [Config File Examples](Config-file-examples)
 
