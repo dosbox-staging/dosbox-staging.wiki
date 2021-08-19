@@ -87,7 +87,7 @@ Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in bo
 ### Does that mean output=texturenb with `texture_renderer = opengl` is the same as just having `output = opengnb`?
 
 * Yes, in that both images will be scaled to nearest neighbour.
-* No, in that output = opengl means the DOS output will be processed using OpenGL routines, and the selected `glshader` will be applied. Where as `output = texture` means the DOS output will be processed using SDL's routines, so `glshaders` won't be applied.
+* No, in that `output = openg`l means the DOS output will be processed using OpenGL routines, and the selected `glshader` will be applied. Whereas `output = texture` means the DOS output will be processed using SDL's routines, so `glshaders` won't be applied.
 
 
 ---
