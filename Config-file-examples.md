@@ -32,7 +32,7 @@ $ ./dosbox -userconf -conf <game_name>.conf
 
 # Default config file
 
-It's generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the above path. If there's none then it's fine to create one and copy/paste the below examples straight into it. The default config file should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
+It's generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the below path. If there's none then it's fine to create one and copy/paste the below examples straight into it. The default config file should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
 
 Depending on your system, the file could be found into one of the following locations:
 
