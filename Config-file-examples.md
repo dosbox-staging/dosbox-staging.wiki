@@ -5,6 +5,7 @@
   - [Another World/Out of This World](#another-world)
   - [Doom](#doom)
   - [Dune 2](#dune-2)
+  - [Mad Dog II](#mad-dog-ii)
   - [One Must Fall 2097](#one-must-fall-2097)
   - [Pył](#py%C5%82)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
@@ -192,7 +193,7 @@ mpu401     = intelligent
 mididevice = fluidsynth
 
 [autoexec]
-imgmount d /home/pi/roms/pc/games/alqadim/alqadim.img -t cdrom
+imgmount d /home/pi/roms/pc/isos/alqadim/alqadim.img -t cdrom
 mount c /home/pi/roms/pc/games
 C:
 CD ALQADIM
@@ -226,7 +227,7 @@ sbtype = sbpro1
 xms = false
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD ANOTHER
 CALL GO.BAT
@@ -253,7 +254,7 @@ mpu401     = intelligent
 mididevice = fluidsynth
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD DOOM
 DOOM.EXE
@@ -286,7 +287,7 @@ model  = mt32
 joysticktype  = none
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD DUNE2
 DUNE2.EXE
@@ -294,6 +295,35 @@ EXIT
 ```
 </details>
 
+## Mad Dog II
+* ensure to have a [default config file](#default-config-file)
+* create a dedicated `maddog2.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/maddog2`
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[cpu]
+cycles = 8000
+
+[mixer]
+rate = 22050
+
+[sblaster]
+sbtype = sbpro1
+
+[autoexec]
+imgmount d /home/pi/roms/pc/isos/maddog2/maddog2.iso -t cdrom
+mount c /home/pi/roms/pc/games
+C:
+CD MADDOG2
+CALL MADDOG2.BAT
+EXIT
+```
+</details>
+
+---
 ## One Must Fall 2097
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `omf2097.conf` and copy/paste the below
@@ -312,7 +342,7 @@ oplmode = none
 gus = true
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD OMF
 OMF.EXE
@@ -341,7 +371,7 @@ ems = false
 umb = false
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD PYL
 PYLDEMO.EXE -V6
@@ -401,8 +431,8 @@ gus = true
 ultradir = u:\ultrasnd
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
-mount u /home/pi/RetroPie/roms/pc/utils
+mount c /home/pi/roms/pc/games
+mount u /home/pi/roms/pc/utils
 C:
 CD ROTT
 ROTT.EXE
@@ -430,11 +460,11 @@ mididevice = fluidsynth
 joysticktype  = none
 
 [autoexec]
-imgmount d /home/pi/RetroPie/roms/pc/isos/uakm/uakm1.cue -t cdrom
-imgmount e /home/pi/RetroPie/roms/pc/isos/uakm/uakm2.cue -t cdrom
-imgmount f /home/pi/RetroPie/roms/pc/isos/uakm/uakm3.cue -t cdrom
-imgmount g /home/pi/RetroPie/roms/pc/isos/uakm/uakm4.cue -t cdrom
-mount c /home/pi/RetroPie/roms/pc/games
+imgmount d /home/pi/roms/pc/isos/uakm/uakm1.cue -t cdrom
+imgmount e /home/pi/roms/pc/isos/uakm/uakm2.cue -t cdrom
+imgmount f /home/pi/roms/pc/isos/uakm/uakm3.cue -t cdrom
+imgmount g /home/pi/roms/pc/isos/uakm/uakm4.cue -t cdrom
+mount c /home/pi/roms/pc/games
 C:
 CD UAKM
 MOON.EXE
@@ -470,7 +500,7 @@ ems    = true
 umb    = true
 
 [autoexec]
-mount c /home/pi/RetroPie/roms/pc/games
+mount c /home/pi/roms/pc/games
 C:
 CD WINGC2
 CALL WC2.BAT
