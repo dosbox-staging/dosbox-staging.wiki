@@ -209,6 +209,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Wipeout | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Witchaven | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Witchaven 2 : Blood Vengeance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| World Rally Fever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Worms | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | X-COM | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt Name: UFO |
 | X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -216,5 +217,6 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Xixit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Z | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Zone 66 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Zork Nemesis | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 
 [GUS Native]: Gravis-Ultrasound-(GUS)#gus-native-games
