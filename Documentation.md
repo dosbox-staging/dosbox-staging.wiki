@@ -1,4 +1,4 @@
-Documentation
+Currently one of the best source to find details about parameters and settings is the default config file itself. Below the file automatically created by DOSBox Staging (vanilla).
 
 ```ini
 # This is the configuration file for dosbox-staging (0.78.0).
@@ -403,3 +403,5 @@ ipx = false
 # Lines in this section will be run at startup.
 # You can put your MOUNT lines here.
 ```
+
+---
