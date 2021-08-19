@@ -202,6 +202,7 @@ EXIT
 ```
 </details>
 
+---
 ## Another World
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `another.conf` and copy/paste the below
@@ -235,6 +236,7 @@ EXIT
 ```
 </details>
 
+---
 ## Doom
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `doom.conf` and copy/paste the below
@@ -262,6 +264,7 @@ EXIT
 ```
 </details>
 
+---
 ## Dune 2
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `dune2.conf` and copy/paste the below
@@ -295,6 +298,7 @@ EXIT
 ```
 </details>
 
+---
 ## Mad Dog II
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `maddog2.conf` and copy/paste the below
@@ -350,6 +354,7 @@ EXIT
 ```
 </details>
 
+---
 ## Pył
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `pyl.conf` and copy/paste the below
@@ -412,6 +417,7 @@ Game options:
 ```
 </details>
 
+---
 ## Rise of the Triad: Dark War
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `rott.conf` and copy/paste the below
@@ -440,6 +446,7 @@ EXIT
 ```
 </details>
 
+---
 ## Under a Killing Moon
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `uakm.conf` and copy/paste the below
@@ -472,6 +479,7 @@ EXIT
 ```
 </details>
 
+---
 ## Wing Commander 2
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `wingc2.conf` and copy/paste the below
@@ -508,6 +516,7 @@ EXIT
 ```
 </details>
 
+---
 ## Wolfenstein 3D
 * ensure to have a [default config file](#default-config-file)
 * create a dedicated `wolf3d.conf` and copy/paste the below
