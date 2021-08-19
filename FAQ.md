@@ -1,3 +1,6 @@
+- [Audio](#audio)
+  - [MIDI](#midi)
+    - [How can I tell what CM32 rom file version I have?](#how-can-i-tell-what-cm32-rom-file-version-i-have)
 - [Configuration](#configuration)
   - [Where is the config file?](#where-is-the-config-file)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
@@ -6,6 +9,17 @@
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using windowresolution=large?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - [Raspberry Pi](#raspberry-pi)
+
+---
+# Audio
+
+## MIDI
+### How can I tell what CM32 rom file version I have?
+
+A console message will describe the version of ROM being used, for example:
+```
+MT32: Initialized CM-32L/LAPC-I Control v1.02
+```
 
 ---
 # Configuration
@@ -94,7 +108,7 @@ Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in bo
 * https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875871171
 
 ---
-### Is a scaler needed or ignored if using `windowresolution = large`?
+## Is a scaler needed or ignored if using `windowresolution = large`?
 
 For standard scaling, set scaler = none and let it be done in hardware instead (The only remaining use for scaler is for people who still want to use things like 2xsai, super2xsai, supereagle, etc..). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875878402)]
 
