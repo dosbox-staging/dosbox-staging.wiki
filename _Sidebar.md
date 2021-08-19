@@ -3,11 +3,11 @@
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
 * [Features](https://github.com/dosbox-staging/dosbox-staging/blob/master/README.md)
-* [Config File FAQ](Config-file-FAQ)
-* [Config File Examples](Config-file-examples)
+* [CPU Cycles](CPU-Cycles-Howto)
 
 ### How-to's
-* [CPU Cycles](CPU-Cycles-Howto)
+* [Config File FAQ](Config-file-FAQ)
+* [Config File Examples](Config-file-examples)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
