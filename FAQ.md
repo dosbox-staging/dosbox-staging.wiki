@@ -3,7 +3,7 @@
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is autoexec handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
 - [Video](#video)
-  - Pipeline Breakdown(#pipeline-breakdown)
+  - [Pipeline Breakdown](#pipeline-breakdown)
 - [Raspberry Pi](#raspberry-pi)
 
 ---
