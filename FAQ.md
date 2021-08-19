@@ -116,7 +116,7 @@ Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in bo
 
 ## Is a scaler needed or ignored if using `windowresolution = large`?
 
-For standard scaling, set scaler = none and let it be done in hardware instead (The only remaining use for scaler is for people who still want to use things like 2xsai, super2xsai, supereagle, etc..). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875878402)]
+For standard scaling, set `scaler = none` and let it be done in hardware instead (the only remaining use for scaler is for people who still want to use things like 2xsai, super2xsai, supereagle, etc..). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875878402)]
 
 ---
 # Miscellaneous
