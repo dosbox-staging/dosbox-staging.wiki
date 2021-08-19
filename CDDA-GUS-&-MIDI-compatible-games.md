@@ -4,7 +4,7 @@ The following list is not exhaustive hence feel free to participate in adding mo
 
 **If you're confused about the various sound options always give **General Midi** a preference to get the best audio experience.**
 
-_**Ctrl+F**_ is handy to search for specific title(s).
+_**Ctrl+F**_ comes in handy to search for specific title(s).
 
 | Game    | [MT-32](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) | [General MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) | GUS "[UltraMID](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#ultramid-games)" | GUS "[Native](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#gus-native-games)" | CDDA | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |     :---:     |
