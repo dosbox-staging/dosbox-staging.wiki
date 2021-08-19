@@ -16,9 +16,7 @@
 
 ## `oplrate` and `gusrate` are gone?
 
-I assume this means everything except `pcrate` and `tandyrate` is controlled by the mixer rate value?
-
-=> Correct. Eventually we will get rid of those too; but need to do the work to confirm we can and that there are no audio regressions.
+Means everything except `pcrate` and `tandyrate` is controlled by the mixer rate value. Eventually we will get rid of those too; but need to do the work to confirm we can and that there are no audio regressions.
 
 ## MIDI
 ### How can I tell what CM32 rom file version I have?
