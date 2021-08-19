@@ -4,6 +4,7 @@
   - [How is autoexec handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
 - [Video](#video)
   - [Pipeline Breakdown](#pipeline-breakdown)
+  - Is a scaler needed or ignored if using windowresolution=large ?
 - [Raspberry Pi](#raspberry-pi)
 
 ---
@@ -91,6 +92,11 @@ Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in bo
 
 ### Reference 
 * https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875871171
+
+---
+### Is a scaler needed or ignored if using `windowresolution = large`?
+
+For standard scaling, set scaler = none and let it be done in hardware instead (The only remaining use for scaler is for people who still want to use things like 2xsai, super2xsai, supereagle, etc..). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875878402)]
 
 ---
 # Raspberry Pi
