@@ -12,7 +12,7 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ❌ | ❌ | ❌ | GUS "MIDI" available with a patch |
+| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Alien Incident | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Alien Trilogy | ❌ | ❌ | ❌ | ❌ | ✔️ |
