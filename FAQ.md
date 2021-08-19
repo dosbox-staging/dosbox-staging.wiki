@@ -9,7 +9,9 @@
 - Video
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
-- [Raspberry Pi](#raspberry-pi)
+- Miscellaneous
+  - [Raspberry Pi](#raspberry-pi)
+  - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
 
 ---
 # Audio
@@ -112,13 +114,14 @@ Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in bo
 ### Reference 
 * https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875871171
 
----
 ## Is a scaler needed or ignored if using `windowresolution = large`?
 
 For standard scaling, set scaler = none and let it be done in hardware instead (The only remaining use for scaler is for people who still want to use things like 2xsai, super2xsai, supereagle, etc..). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875878402)]
 
 ---
-# Raspberry Pi
+# Miscellaneous
+
+## Raspberry Pi
 It's worth mentioning that prior to DOSBox Staging 0.78 it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release 0.78 a major performance boost allows for proper use of cycles = auto. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you'll have to set a fixed amount of cycles instead. Check that [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) for some examples.
 
 ### Pi3B+
@@ -141,5 +144,9 @@ With DOSBox Staging prior to 0.78 on a **Pi4** without overclock (stock) it was 
 [cpu]
 cycles = 35000
 ```
+
+## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
+
+The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
 ---
