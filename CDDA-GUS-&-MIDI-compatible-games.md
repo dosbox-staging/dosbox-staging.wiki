@@ -1,10 +1,12 @@
-Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) to learn more about MIDI. The list below has been created by carefully checking the sound options available in the `INSTALL/SETUP.EXE` programs for each game. A quick analysis of the structure of the ISO/BIN file(s) has also been done to check for CD-DA tracks.
+### Note
 
-**Note**: if you're confused about the various sound options always give **General Midi** a preference to get the best audio experience.
+The following list is not exhaustive hence feel free to participate in adding more games. There's a more thorough list available on _[Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)_. 
 
-The below is not an exhaustive list hence feel free to participate in adding more games. There's a more thorough list available on _[Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)._
+**If you're confused about the various sound options always give **General Midi** a preference to get the best audio experience.**
 
-| Game    | MT-32 | General MIDI | GUS "[UltraMID](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#ultramid-games)" | GUS "Native" | CDDA | Comments |
+_**Ctrl+F**_ is handy to search for specific title(s).
+
+| Game    | [MT-32](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) | [General MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) | GUS "[UltraMID](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#ultramid-games)" | GUS "[Native](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#gus-native-games)" | CDDA | Comments |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |     :---:     |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
