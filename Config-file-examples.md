@@ -16,7 +16,7 @@
 ---
 # Introduction
 
-The below config files follow the convention detailed on the [FAQ](FAQ). The idea is to take advantage of the layered approach to keep files easy to read. Also not to have to edit multiple files in various locations in case of issue.
+The below config files follow the convention detailed in the [FAQ](FAQ) section. The idea is to take advantage of the layered approach to keep files easy to read. Also not to have to edit multiple files in various locations in case of issue.
 
 * First, you _**must have one default config file**_. 
 * Second, have _**one config file per game**_ (ie. `<game_name>.conf`) in order to override some values.
