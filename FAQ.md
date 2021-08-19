@@ -65,7 +65,7 @@ C
 ---
 # Video
 
-### Pipeline Breakdown
+## Pipeline Breakdown
 
 DOS video mode > SW Scaler > HW Processing `output=` > Host output `texture_renderer=`
 
