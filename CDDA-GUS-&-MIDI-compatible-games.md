@@ -143,6 +143,7 @@ The below is not an exhaustive list hence feel free to participate in adding mor
 | Redneck Rampage 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
 | Re-Loaded | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Reloaded |
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Return to Zork | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Roland Garros 97 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
