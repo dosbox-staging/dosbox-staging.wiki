@@ -4,6 +4,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th Hour, The | CD | dos4gw.exe | ✔️ |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
+| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | makes the game too fast/colors get messy |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
@@ -159,9 +160,10 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Witchaven I | CD | dos4gw.exe | ✔️ |
 | Witchaven II | CD | wh2.exe | ✔️ |
 | World of Aden Thunderscape | GoG | main.exe | ✔️ |
-| World Rally Fever | GoG | rolling.exe | ✔️ |
+| World Rally Fever | CD/GoG | rolling.exe | ✔️ | don't touch other .exe's |
 | X-COM I | CD | dos4gw.exe | ✔️ | patch to latest version (1.4) |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
 | Z | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Zone Raiders | CD | dos4gw.exe | ✔️ |
+| Zork Nemesis | CD | dos4gw.exe | ✔️ |
