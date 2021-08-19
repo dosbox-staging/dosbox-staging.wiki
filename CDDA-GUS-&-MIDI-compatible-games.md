@@ -147,7 +147,7 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Return to Zork | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Roland Garros 97 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -191,10 +191,10 @@ _**Ctrl+F**_ is handy to search for specific title(s).
 | Track Attack | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Tyrian | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Tyrian | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Ultima VII | ✔️ | ✔️ | ✔️ | ❌ | ❌ |  model = auto (or cm32l) / GUS and General MIDI available with a patch |
 | Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| Ultima VIII | ✔️ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
+| Ultima VIII | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
