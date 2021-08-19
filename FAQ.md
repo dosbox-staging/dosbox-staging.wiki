@@ -4,7 +4,7 @@
   - [How is autoexec handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
 - [Video](#video)
   - [Pipeline Breakdown](#pipeline-breakdown)
-  - Is a scaler needed or ignored if using windowresolution=large ?
+  - [Is a scaler needed or ignored if using windowresolution=large?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - [Raspberry Pi](#raspberry-pi)
 
 ---
