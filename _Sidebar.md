@@ -3,7 +3,7 @@
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
 * [Features](https://github.com/dosbox-staging/dosbox-staging/blob/master/README.md)
-* [CPU Cycles](CPU-Cycles-Howto)
+* [FAQ](FAQ)
 
 ### How-to's
 * [Config File FAQ](Config-file-FAQ)
