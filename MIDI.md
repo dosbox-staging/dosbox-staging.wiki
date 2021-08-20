@@ -164,13 +164,13 @@ romdir = /path/to/mt32-roms
 ```
 </details>
 
-Using the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific MT-32 model per game.
+**Tip**: using the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific MT-32 model per game.
 
 ### MT-32 ROMs
 
 MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not distributable.**_ The ROMs contain PCM samples and are required to get any sound out of the MT-32 device selected.
 
-These ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging configuration folder. 
+These ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging [configuration folder](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file). 
 
 DOSBox Staging supports the loading of both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
 
@@ -228,7 +228,7 @@ soundfont = /path to/soundfont.sf2
 </details>
 
 The path can be absolute or relative, if you prefer a custom location of your soundfont collection.
-You may also place your soundfont files within the `soundfonts` directory within your DOSBox configuration directory, in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
+You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file), in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
 
 **In case of issues**: it might due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then compile FluidSynth and DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
 
