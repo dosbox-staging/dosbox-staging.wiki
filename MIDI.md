@@ -150,7 +150,7 @@ Also available:
 
 ## mt32emu
 
-mt32emu support for DOSBox Staging is now built-in by default and can be configured by editing your `dosbox-staging` file as follows:
+[mt32emu](https://github.com/munt/munt/tree/master/mt32emu) support for DOSBox Staging is now built-in by default and can be configured by editing your `dosbox-staging` file as follows:
 
 <details>
   <summary>Click to expand!</summary>
@@ -212,9 +212,9 @@ In the screen above `mt32_107` is the user's selected model. The green highlight
 
 ## FluidSynth
 
-FluidSynth 2.2 is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred soundfont. 
+FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred soundfont. 
 
-**Note**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
+**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
 
 <details>
   <summary>Click to expand!</summary>
