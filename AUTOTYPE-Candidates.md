@@ -1,7 +1,7 @@
 ## In case of issue
 DOSBox Staging might not properly understand a key should specific keyboard layout has been set up in `dosbox-staging.conf` (eg. `keyboardlayout = fr` instead of `auto`). For instance the number "1" might be wrongly interpreted as another character depending on the layout. Therefore don't forget to rely on the `capslock` or `numlock` commands. 
 
-Example given for Civilization and with a keyboard layout set to french (`keyboardlayout = fr`):
+Example given for Civilization with a keyboard layout set to french (`keyboardlayout = fr`):
 ```
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
