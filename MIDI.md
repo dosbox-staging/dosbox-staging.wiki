@@ -47,18 +47,18 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is not endorsed by or affiliated with the [Roland Corporation](https://www.roland.com/).
 
-DOSBox Staging now comes with mt32emu built-in. To use this feature, you will need to provide a set of ROM files dumped from the hardware. The configuration section below discussed these details.
+DOSBox Staging now comes with [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) built-in. To use this feature, you will need to provide a set of ROM files dumped from the hardware. The configuration section below discussed these details.
 
 ### FluidSynth (GM)
 
 [FluidSynth](http://www.fluidsynth.org/) is a real-time, high-quality, cross-platform software MIDI synthesiser based on the SoundFont 2 specification. DOSBox Staging comes with FluidSynth 2.x built-in. 
 
-Compared to other DOSBox forks, DOSBox Staging's FluidSynth audio is mixed internally allowing its sound level to be controlled via DOSBox's `mixer`. This also makes and external recording software (e.g. OBS) easier to configure.
+Compared to other DOSBox forks, DOSBox Staging's FluidSynth audio is mixed internally allowing its sound level to be controlled via DOSBox's `mixer`. This also makes any external recording software (e.g. OBS) easier to configure.
 
 Compared to other FluidSynth patches, DOSBox Staging:
 
 * Improves soundfont loading.
-* Manages FluidSynth settings in it's own `.conf` section with better documentation and entries more in line with rest of `.conf` file.
+* Manages FluidSynth settings in it's own `.conf` section with better documentation and entries more in-line with rest of `.conf` file.
 * Uses a stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
 * Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
 * Removes chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
