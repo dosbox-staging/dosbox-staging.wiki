@@ -213,7 +213,7 @@ In the screen above `mt32_107` is the user's selected model. The green highlight
 
 FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred [soundfont](#soundfonts). 
 
-**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples, you can pick one specific soundfont per game.
+**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
 
 <details>
   <summary>Click to expand!</summary>
