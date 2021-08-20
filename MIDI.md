@@ -4,8 +4,8 @@
   - [Synthesizers](#synthesizers)
     - [mt32emu (LA)](#mt32emu-la)
     - [FluidSynth (GM)](#fluidSynth-gm)
-- [SoundFonts](#soundfonts)
-  - [Creative](#creative)
+  - [SoundFonts](#soundfonts)
+    - [Creative](#creative)
 - [Configuration](#configuration)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
@@ -63,8 +63,7 @@ Compared to other FluidSynth patches, DOSBox Staging:
 * Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
 * Removes chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
 
----
-# Soundfonts
+## Soundfonts
 
 To put it simply, a soundFont is a library of instrumental sound samples, instructions and parameters which, when loaded by a compatible synthesizer (either implemented in hardware or in software), will dramatically change the sound of MIDI output. It follows that your choice of soundFont can have a noticeable impact on your classic video game experience.
 
