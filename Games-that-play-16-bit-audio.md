@@ -1,4 +1,4 @@
-The only games that need `sbtype = sb16` or `gus` are the games below that play 16-bit audio.
+The only games that do really need `sbtype = sb16` or `gus = true` are the ones below that play 16-bit audio.
 
 | Game    | Year | Internal Sound Data | PCM Output Format | Audio Engine/Library | Comments |
 |     :---:   |     :---: |     :---: |     :---: |     :---: |     ---   |
