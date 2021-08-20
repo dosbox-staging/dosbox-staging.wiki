@@ -3,7 +3,7 @@ DOSBox Staging might not properly understand a key should specific keyboard layo
 
 Example given for Civilization with a keyboard layout set to french (`keyboardlayout = fr`):
 ```
-AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
+AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1 (to select GM/available via the "sound patch")
 ```
 
 ### Feel free to contribute
@@ -50,7 +50,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 | Realms | ![realm](https://user-images.githubusercontent.com/1557255/77862111-3f742780-71ce-11ea-9fcc-160dc5afffd0.png)  |   | 3 2 4 |
 | Red Storm Rising | ![red](https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png)  |   | n 4 4 |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ![rott](https://user-images.githubusercontent.com/8100500/89782724-1d909700-db16-11ea-9ab9-e5713124c99b.png) | Skip logos | -w 4 -p 1 enter enter enter |
-| Sid Meier's Civilization | ![civ](https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png)  |   | -w 1 -p 0.3 1 5 1 |
+| Sid Meier's Civilization | ![civ](https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png)  |   | -w 1 -p 0.3 1 5 1 (MT-32) or 1 6 1 (to select GM/available via the "sound patch")|
 | Stargunner  | ![stargun_000](https://user-images.githubusercontent.com/8100500/90399042-9c4b7e00-e09a-11ea-8a7d-8f5a400febf6.png) |   | autotype -w .5 -p .3 enter / Then in the stargunner folder, run the following command: `stargun /logo- /intro-` |
 | Street Rod 2 The Next Generation | ![street-rod-2-the-next-generation](https://user-images.githubusercontent.com/8100500/89812787-f4393080-db40-11ea-9c53-5cfec4e1ffa2.png)  |   | -w 1 3 1 |
 | Supaplex | ![supa](https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png)  |   | -w 10 0 0 0 enter |
