@@ -3,7 +3,7 @@ DOSBox Staging might not properly understand a key should specific keyboard layo
 
 Example given for Civilization with a keyboard layout set to french (`keyboardlayout = fr`):
 ```
-AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1 (to select GM/available via the "sound patch")
+AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
 
 ### Feel free to contribute
