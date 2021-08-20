@@ -211,9 +211,9 @@ In the screen above `mt32_107` is the user's selected model. The green highlight
 
 ## FluidSynth
 
-FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred soundfont. 
+FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred [soundfont](#soundfonts). 
 
-**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
+**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples, you can pick one specific soundfont per game.
 
 <details>
   <summary>Click to expand!</summary>
@@ -227,10 +227,11 @@ soundfont = /path to/soundfont.sf2
 ```
 </details>
 
-The path can be absolute or relative, if you prefer a custom location of your soundfont collection.
-You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file), in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
+The path can be absolute or relative, if you prefer a custom location of your soundfont collection. You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file), in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
 
-**In case of issues**: it might due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then compile FluidSynth and DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
+### In case of issue(s)
+
+This might be due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then rebuild DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
 
 To find FluidSynth files installed on your system, try this command and delete any files listed: 
 
