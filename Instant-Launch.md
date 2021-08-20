@@ -1,9 +1,12 @@
 - [Introduction](#introduction)
 - [Usage](#usage)
-- [References](#references)
+- FAQ
+  - [`high` startup verbosity is **default**](#high-startup-verbosity-is-default)
+  - [`auto` startup verbosity is available](#auto-startup-verbosity-is-available)
+  - [What is _pre-executable stdout_?](#what-is-pre-executable-stdout)
+  - [How are batch files handled with `quiet` startup verbosity?](#how-are-batch-files-handled-with-quiet-startup-verbosity)
 
 ---
-
 # Introduction
 
 Instant-launch would take place when DOSBox Staging is started with an executable (`.bat`, `.com`, or `.exe`) on its command-line. Instant-launch would skip all DOSBox Staging-specific visual output (logos / banners / other messages). This feature would also set the video-mode to whatever the game has requested, straight-away, without any prior video modes being set.
@@ -38,13 +41,16 @@ Graphically, this translates into:
 | Quiet | no | no | no | ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
 | Splash Only | ![](https://user-images.githubusercontent.com/1557255/86315555-3fc1fb80-bbdf-11ea-8e8d-b58518eed405.png) | no | no | ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
 
+---
+# Frequently Asked Questions
+
 ### `high` startup verbosity is **default**
 
 This guarantees the existing verbose behavior is retained for new users, while allowing experienced users to dial back the verbosity if they wish.
 
 ### `auto` startup verbosity is available
 
-`auto` is also available, which is equivalent to `high` if DOSBox Staging was not passed an executable, and `low` if it was.
+Which is equivalent to the `high` setting if DOSBox Staging was not passed an executable, and to `low` if it was.
 
 ### What is _pre-executable stdout_?
 
@@ -65,7 +71,6 @@ To make batch execution quiet, **ensure the first line in the batch file** is: `
 **Pro-tip:** inside a batch file, you can similarly hide a program text output by redirecting it's output, for example: `noisy\game.exe > NUL`, which silences its text output.
 
 ---
-
 # References
 * https://github.com/dosbox-staging/dosbox-staging/issues/139
 * https://github.com/dosbox-staging/dosbox-staging/pull/477
