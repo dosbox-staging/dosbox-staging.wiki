@@ -130,7 +130,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ✔️ |
+| Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ❌ |
 | Pro Pinball 2: Timeshock! | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
