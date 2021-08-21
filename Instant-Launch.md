@@ -5,6 +5,7 @@
   - [`auto` startup verbosity is available](#auto-startup-verbosity-is-available)
   - [What is _pre-executable stdout_?](#what-is-pre-executable-stdout)
   - [How are batch files handled with `quiet` startup verbosity?](#how-are-batch-files-handled-with-quiet-startup-verbosity)
+  - [I'm still getting _pre-executable stdout_ even with `quiet` verbosity?](#im-still-getting-pre-executable-stdout-even-with-quiet-verbosity)
 
 ---
 # Introduction
@@ -69,6 +70,10 @@ As described above, DOSBox Staging's `stdout` is suppressed prior to the first e
 To make batch execution quiet, **ensure the first line in the batch file** is: `@echo off`, which instructs DOS not to print each line in the file.
 
 **Pro-tip:** inside a batch file, you can similarly hide a program text output by redirecting it's output, for example: `noisy\game.exe > NUL`, which silences its text output.
+
+### I'm still getting _pre-executable stdout_ even with `quiet` verbosity?
+
+DOSBox Staging is unable to differentiate the startup phase from run phase. Therefore trying to silence all of the _pre-executable stdout_ will come with side effects. For example, if a batch file enters a `choice.com` menu, then it was hidden too and the user sits at a black screen. One could also argue that `quiet` is pretty strong in that the prompt itself `C:\>` is also hidden during the block phase. So overall, this approach felt like it went too far, and there were many instances where the console was simply black.
 
 ---
 # References
