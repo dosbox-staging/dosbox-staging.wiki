@@ -102,7 +102,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Little Big Adventure | ❌ | ✔️ | ✔️ | ❌ | ❌ | Falsely claims to support MT32! Alt name: Relentless |
 | Little Big Adventure 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
-| Lemmings 3 | ❌ | ❌ | ❌ | ✔️ | ❌ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
+| Lemmings 3 (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Lollypop | ❌ | ❌ | ❌ | ❌ | ✔️ | Selecting MT32 will disable sound FX. Enable SoundBlaster only. |
