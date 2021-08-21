@@ -73,7 +73,7 @@ To make batch execution quiet, **ensure the first line in the batch file** is: `
 
 ### I'm still getting _pre-executable stdout_ even with `quiet` verbosity?
 
-DOSBox Staging is unable to differentiate the startup phase from run phase. Therefore trying to silence all of the _pre-executable stdout_ will come with side effects. For example, if a batch file enters a `choice.com` menu, then it was hidden too and the user sits at a black screen. One could also argue that `quiet` is pretty strong in that the prompt itself `C:\>` is also hidden during the block phase. So overall, this approach felt like it went too far, and there were many instances where the console was simply black.
+DOSBox Staging is unable to differentiate the startup phase from run phase. Therefore trying to silence all of the _pre-executable stdout_ will come with side effects. For example, if a batch file enters a `choice.com` menu, then it was hidden too and the user sits at a black screen. One could also argue that `quiet` is pretty strong in that the prompt itself `C:\>` is also hidden during the block phase. So overall, this approach felt like it went too far, and there were many instances where the console was simply black.[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1213#issuecomment-902706927)]
 
 ---
 # References
