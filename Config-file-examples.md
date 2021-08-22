@@ -12,7 +12,7 @@
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
   - [Wolfenstein 3D](#wolfenstein-3d)
-  - [Worms](#worms)
+  - [Worms](#worms-cd)
 
 ---
 # Introduction
