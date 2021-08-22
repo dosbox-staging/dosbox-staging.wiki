@@ -12,7 +12,7 @@
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
   - [Wolfenstein 3D](#wolfenstein-3d)
-
+  - [Worms](#worms)
 
 ---
 # Introduction
@@ -544,4 +544,29 @@ EXIT
 ```
 </details>
 
+---
+## Worms (CD)
+* ensure to have a [default config file](#default-config-file)
+* create a dedicated `worms.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/WORMS`
+* `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
+* also to prevent sound issue it's best to rely on SoundBlaster.
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[cpu]
+core = normal
+cycles = 15000
+
+[autoexec]
+imgmount d /home/pi/roms/pc/isos/worms/worms.cue -t cdrom
+mount c /home/pi/roms/pc/games
+C:
+CD WORMS
+WORMS.EXE
+EXIT
+```
+</details>
 ---
