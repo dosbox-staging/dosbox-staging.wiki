@@ -550,7 +550,7 @@ EXIT
 * create a dedicated `worms.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WORMS`
 * `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
-* also to prevent sound issue it's best to rely on SoundBlaster.
+* also to prevent sound issue it's best to rely on SoundBlaster (default).
 
 <details>
   <summary>Click to expand!</summary>
