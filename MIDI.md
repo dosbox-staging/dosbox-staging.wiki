@@ -9,6 +9,7 @@
 - [Configuration](#configuration)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
+      - [Change the MT-32 model on-the-fly](#change-the-mt32-model-on-the-fly)
   - [Fluidsynth](#fluidsynth)
     - [Output Levels](#fluidsynth-output-levels)
 - [References](#references)
@@ -208,6 +209,26 @@ In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check w
 ![](https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png)
 
 In the screen above `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
+
+### Change the MT32 model on-the-fly
+
+To load a different ROM the following command comes in handy (at the DOS prompt):
+```
+config -set "mt32 model=mt32_old"
+config -set "midi mididevice=mt32"
+```
+```
+MT32: Initialized MT-32 Control v1.07 from ~/.config/dosbox/mt32-roms/
+MIXER: MT32 channel operating at 48000 Hz without resampling
+```
+```
+config -set "mt32 model=cm32l"
+config -set "midi mididevice=mt32"
+```
+```
+MT32: Initialized CM-32L/LAPC-I Control v1.02 from /usr/share//mt32-rom-data/
+MIXER: MT32 channel operating at 48000 Hz without resampling
+```
 
 ## FluidSynth
 
