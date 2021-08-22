@@ -28,9 +28,6 @@ be finalized.
 - [It Should Define the Name and Location for the Signer's Public Key](#it-should-define-the-name-and-location-for-the-signers-public-key)
 - [It Should Allow the Authentication of a Digital Signature](#it-should-allow-the-authentication-of-a-digital-signature)
 
-<details>
-  <summary>Click to expand requirements</summary>
-
 ### Preamble
 
 The requirements describe _**what's**_ needed or wanted, as opposed to _**how**_
@@ -383,8 +380,6 @@ the format should allow the verification of the two records.
 Existing 3rd party best-in-class tools shall be leveraged, and effort should be
 made to stream-line and simplify this.
 
-
-</details>
 
 ## Design
 
