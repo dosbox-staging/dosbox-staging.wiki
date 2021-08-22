@@ -393,17 +393,14 @@ other real-world constraints or issues.
 
 ### Container Format
 
-Leverage CHD plus contribute improvements upstream to both MAME and libchdr to
-meet our needs (See compression).
+Leverage SquashFS, its portable library and user-space tools to meet our
+needs (See compression).
 
-CHD is simply a read-only arbirary block format, therefore the DOS ROM format
-will standardize the filesystem (ISO-9660), layout of directories, and (for
-metadata) filenames.
 
-This standardization will transform a general `.CHD` ROM into a DOS ROM Pack, or
-`.DRP` (pronunciation: *drop*).  Although `.DRP`s will still be `.CHD`s and will
-be extractable by current genration CHD tools, their content will none-the-less
-be tailored specifically to the needs described here.
+This standardization will transform a general `.sqfs` ROM into a DOS ROM Pack.
+It will be extractable by current generation SquashFS tools, however its
+content will none-the-less be tailored specifically to the needs described
+here.
 
 ### Behaviour
 
