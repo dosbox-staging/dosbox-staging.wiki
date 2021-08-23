@@ -11,7 +11,7 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-  - [How to Add Utilities?](#how-to-add-utilities)
+  - [How to add utilities?](#how-to-add-utilities)
   - [Raspberry Pi](#raspberry-pi)
 
 ---
@@ -126,7 +126,7 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
-## How-to Add Utilities?
+## How-to add utilities?
 
 You can run your favourite command-line helper utilities with DOSBox Staging. Let's take DOSKEY as an example to illustrate this case. 
 
