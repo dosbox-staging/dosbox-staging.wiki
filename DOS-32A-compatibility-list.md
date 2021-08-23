@@ -28,6 +28,8 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Bud Tucker in Double Trouble | CD | dos4gw.exe | ✔️ |
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
+| Capitalism | CD | dos4gw.exe | ❌  | crash with DOS/32A |
+| Capitalism Plus | CD | dos4gw.exe | ❌  | crash with DOS/32A |
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
 | Chewy Esc from F5 | CD | dos4gw.exe | ✔️ | 
 | City of Lost Children | CD | cite.exe | ✔️ | Don't touch dos4gw.exe |
@@ -55,6 +57,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Earthworm Jim| GoG | ewj.exe | ✔️ |
 | Ecstatica | CD | dos4gw.exe | ❌  | crash with DOS/32A |
 | Ecstatica 2 | CD | dos4gw.exe | ✔️ |
+| Eradicator | CD | DOS4G.EXE | ❌ | crash with DOS/32A |
 | Exhumed | CD | dos4gw.exe | ✔️ |  Alt name: Powerslave |
 | Fade to Black | CD | dos4gw.exe | ✔️ |
 | Fallout | CD/GoG | dos4gw.exe | ✔️ |
@@ -116,6 +119,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Redneck Rampage | CD | dos4gw.exe / rr.exe | ❌ | crash with DOS/32A |
 | Redneck Rampage 2 | CD | dos4gw.exe / ra.exe | ❌ | Alt name: Redneck Rampage Rides Again - crash with DOS/32A |
 | Re-Loaded | CD | dos4gw.exe | ✔️ | Alt name: Reloaded |
+| Ripley's Believe It or Not!: The Riddle of Master Lu | CD | RIDDLE.EXE | ❌ | sound distorted/crash |
 | Ripper | CD | player.exe / ripper.exe | ✔️ | ok too with patch 1.05 |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | CD/GoG | rott.exe | ✔️ |
 | Roland Garros 97 | CD | dos4gw.exe | ✔️ |
@@ -133,6 +137,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | SimIsle | GoG | simisle.exe | ✔️ | Alt name: Missions in the Rainforest |
 | Space Hulk | CD | dos4gw.exe | ❌ | crash with DOS/32A |
 | Star Control 3 | CD | sc3.exe | ✔️ |
+| Star Trek: The Next Generation - A Final Unity | CD | STTNG.OVL | ❌ | black screen after intros |
 | Star Wars Dark Forces | CD | dos4gw.exe | ✔️ |
 | Star Wars Tie Fighter | CD | dos4gw.exe | ✔️ |
 | Steel Panthers | GoG | steel.exe | ✔️ |
