@@ -4,7 +4,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th Hour, The | CD | dos4gw.exe | ✔️ |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
-| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | makes the game too fast/colors get messy |
+| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | game too fast/colors get messy |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
