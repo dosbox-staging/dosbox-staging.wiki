@@ -38,7 +38,8 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | BlackThorne | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: BlackHawk |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Carmageddon | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Capitalism | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Capitalism Plus | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Chasm: The Rift | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Chex Quest | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -70,6 +71,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Epic Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Eradicator | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Extreme Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
@@ -147,6 +149,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Return to Zork | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Ripley's Believe It or Not!: The Riddle of Master Lu | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Roland Garros 97 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -169,6 +172,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Star Gunner | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Star Trek: The Next Generation - A Final Unity | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Stonekeep | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Strife | ❌ | ✔️ | ✔️ | ❌ | ❌ |
