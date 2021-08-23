@@ -6,6 +6,7 @@
 * [FAQ](FAQ)
 
 ### How-to's
+* [Add Utilities](add-utilities)
 * [Config File Examples](Config-file-examples)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
