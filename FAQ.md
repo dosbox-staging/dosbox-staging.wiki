@@ -10,8 +10,9 @@
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
-  - [Raspberry Pi](#raspberry-pi)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
+  - [How to Add Utilities?](#how-to-add-utilities)
+  - [Raspberry Pi](#raspberry-pi)
 
 ---
 # Audio
@@ -121,6 +122,33 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 ---
 # Miscellaneous
 
+## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
+
+The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
+
+## How-to Add Utilities?
+
+You can run your favourite command-line helper utilities with DOSBox Staging. Let's take DOSKEY as an example to illustrate this case. 
+
+1. First download @Wengier's enhanced DOSKEY [here](http://paulhoule.com/doskey/).
+2. Let's place it (along with any other tools) in a common utility directory (refered as `u_drive` hereafter).
+3. In your [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file)'s `[autoexec]` section mount that directory as `U:` drive and add it to your `PATH`.
+
+You should end up with:
+
+```ini
+[autoexec]
+@echo off
+mount u ~/.config/dosbox/u_drive
+set PATH=%PATH%;u:\
+LH doskey
+```
+
+Now, whenever you run DOSBox Staging, DOSKEY will be loaded in high-memory:
+
+![](https://user-images.githubusercontent.com/1557255/130299314-f1f89689-dd69-4652-8278-512ed29041ac.png)
+
+
 ## Raspberry Pi
 It's worth mentioning that prior to DOSBox Staging 0.78 it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release 0.78 a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you'll have to set a fixed amount of cycles instead. Check that [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) for some examples.
 
@@ -144,9 +172,5 @@ With DOSBox Staging prior to 0.78 on a **Pi4** without overclock (stock) it was 
 [cpu]
 cycles = 35000
 ```
-
-## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
-
-The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
 ---
