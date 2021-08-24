@@ -80,7 +80,7 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 ### Atlantis: The Lost Tales
 
-The game is unresponsive to mouse movement in DOSBox (or barely). Even after increasing the sensitivity in the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) game cursor will barely move. Thanks to @ripsaw there's a solid workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) game cursor will barely move. Thanks to @ripsaw there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
 
 ---
 ### Carmageddon
@@ -90,12 +90,12 @@ Vertical stripes/lines will appear on-screen. This is a known problem with the 6
 ---
 ### Chessmaster 3000
 
-Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. Reference [ticket](https://github.com/dosbox-staging/dosbox-staging/issues/902) for further details.
+Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/902)]
 
 ---
 ### Down in the Dumps
 
-It's actually impossible to install that game provided there's a divide-by-zero error (thrown by DOS4GW). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)
+It's actually impossible to install that game provided there's a divide-by-zero error (thrown by DOS4GW). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
 
 From there you could either:
 1. run the game straight out of the CD though you won't be able to save progress.
