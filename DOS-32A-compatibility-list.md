@@ -29,7 +29,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
 | Capitalism | CD | dos4gw.exe | ❌  | crash with DOS/32A |
-| Capitalism Plus | CD | dos4gw.exe | ❌  | crash with DOS/32A |
+| Capitalism Plus | CD | dos4gw.exe | ✔️ |
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
 | Chewy Esc from F5 | CD | dos4gw.exe | ✔️ | 
 | City of Lost Children | CD | cite.exe | ✔️ | Don't touch dos4gw.exe |
