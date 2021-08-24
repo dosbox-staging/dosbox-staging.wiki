@@ -3,6 +3,7 @@
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
 * [Documentation](Documentation)
+* [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [FAQ](FAQ)
 
 ### How-to's
@@ -37,7 +38,6 @@
 * [GUS Enhancements](Gravis-UltraSound-Enhancements)
 
 ### Misc
-* [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [DOSBox Forks](DOSBox-forks)
 * [Installing on NixOS](Installing-on-NixOS)
 * [Sourceports for Classic FPS](Sourceport-Links-for-Classic-DOS-First-Person-Shooters)
