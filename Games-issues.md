@@ -97,9 +97,9 @@ Game launches and exits just after a few seconds with a `Critical Error! Hardwar
 
 It's actually impossible to install that game provided there's a divide-by-zero error (thrown by DOS4GW). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
 
-From there you could either:
+You can either:
 1. run the game straight out of the CD though you won't be able to save progress.
-2. get a [TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program) program that adds a one second delay to the sector read function. This should result in a much lower transfer rate of around 700kb/s according to the installer. [Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)
+2. get a [TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program) program that adds a one second delay to the sector read function. This should result in a much lower transfer rate of around 700kb/s according to the installer. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
 3. copy the required folders/files from the **first CD** to the hard drive. Those are the ones you need:
 
 ```
