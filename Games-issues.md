@@ -4,6 +4,7 @@
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
 - [Specific](#specific)
+  - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Down in the Dumps](#down-in-the-dumps)
@@ -77,6 +78,11 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ---
 # Specific
 
+### Atlantis: The Lost Tales
+
+The game is unresponsive to mouse movement in DOSBox (or barely). Even after increasing the sensitivity in the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) game cursor will barely move. Thanks to @ripsaw there's a solid workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+
+---
 ### Carmageddon
 
 Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit version of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
@@ -89,9 +95,23 @@ Game launches and exits just after a few seconds with a `Critical Error! Hardwar
 ---
 ### Down in the Dumps
 
-It's actually impossible to install that game provided there's a divide-by-zero error (thrown by DOS4GW). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an iso image it's way faster than expected hence the crash. Further details at [this location](https://www.vogons.org/viewtopic.php?p=160371#p160371).
+It's actually impossible to install that game provided there's a divide-by-zero error (thrown by DOS4GW). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)
 
-The game will run just fine from the CD.
+From there you could either:
+1. run the game straight out of the CD though you won't be able to save progress.
+2. get a [TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program) program that adds a one second delay to the sector read function. This should result in a much lower transfer rate of around 700kb/s according to the installer. [Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)
+3. copy the required folders/files from the **first CD** to the hard drive. Those are the ones you need:
+
+```
+CHANGECD <= directory
+FONT     <= directory
+DID.EXE
+DOS4GW.EXE
+HMIDET.386
+HMIDRV.386
+PLAYDID.BAT
+```
+Next download and place all files from the [didsound patch](https://www.patches-scrolls.de/patch/1315/7/) into the same directory. Execute `HMISETUP.EXE` to setup sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
 
 ---
 ### Fifa 96
