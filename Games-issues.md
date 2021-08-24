@@ -120,7 +120,7 @@ Should the game refuse to install on the hard drive (claiming there's not enough
 [dos]
 ems = false
 ```
-**Note**: Fifa 96 will play just fine from the CD. It's _not required_ to install it on the hard drive. Just remember to run the game with the specific `-P<path>` parameter to tell it where to save the game parameters/replays. For instance, to run the game from CD and to save everything under the `C:\FIFA96` directory:
+**Note**: Fifa 96 will play just fine from the CD. It's _not required_ to install it on the hard drive. Just remember to run the game with the specific `-P<path>` argument to tell it where to save the game parameters/replays. For instance, to run the game from CD and to save everything under the `C:\FIFA96` directory:
 ```ini
 [autoexec]
 imgmount d /home/pi/roms/pc/isos/fifa96.cue -t cdrom
