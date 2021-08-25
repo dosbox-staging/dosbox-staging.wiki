@@ -6,8 +6,8 @@ The following list is not exhaustive hence feel free to participate in adding mo
 
 _**Ctrl+F**_ comes in handy to search for specific title(s).
 
-| Game    | [MT-32](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) | [General MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) | GUS "[UltraMID](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#ultramid-games)" | GUS "[Native](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#gus-native-games)" | CDDA | Comments |
-|     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |     :---:     |     :---:     |
+| Game         |     [MT-32]    | [General MIDI] | "[GUS UltraMID]" | "[GUS Native]" |      CDDA     |    Comments   |
+|     :---:    |     :---:      |     :---:      |     :---:        |      :---:     |     :---:     |     :---:     |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
@@ -57,13 +57,13 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
-| [Doom I](Config-file-examples#doom) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| [Doom I] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
-| [Dune 2](Config-file-examples#dune-2) | ✔️ | ❌ | ✔️ | ❌ | ❌ | `model = mt32` / GUS "MIDI" available with a patch |
+| [Dune 2] | ✔️ | ❌ | ✔️ | ❌ | ❌ | `model = mt32` / GUS "MIDI" available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -102,7 +102,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: Conspiracy |
 | Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Little Big Adventure | ❌ | ✔️ | ✔️ | ❌ | ❌ | Falsely claims to support MT32! Alt name: Relentless |
+| Little Big Adventure | ❌ | ✔️ | ✔️ | ❌ | ❌ | Falsely claims to support MT32! / Alt name: Relentless |
 | Little Big Adventure 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
 | Lemmings 3 (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
@@ -202,7 +202,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | [Under a Killing Moon] | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Utopia | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Utopia | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Vanguard | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Veil of Darkness | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -226,8 +226,14 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Zone 66 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Zork Nemesis | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 
+[MT-32]: MIDI#roland-mt-32
+[General MIDI]: MIDI#general-midi
 [GUS Native]: Gravis-Ultrasound-(GUS)#gus-native-games
+[GUS UltraMID]: Gravis-Ultrasound-(GUS)#ultramid-games
+
 [Al-Qadim]: Config-file-examples#al-qadim-the-genies-curse
+[Doom I]: Config-file-examples#doom
+[Dune 2]: Config-file-examples#dune-2
 [One Must Fall 2097]: Config-file-examples#one-must-fall-2097
 [Rise of the Triad: Dark War]: Config-file-examples#rise-of-the-triad-dark-war
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
