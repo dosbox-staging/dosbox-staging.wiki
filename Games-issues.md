@@ -53,9 +53,19 @@ sbtype = sbpro1
 ---
 # Game is acting weird
 
+### DOS/32A
+
 Should your games suffer from choppy FMVs, crashes, freezes, colors are wrong or even make your keyboard unresponsive (eg. Screamer 2) there's a chance you're relying on the [DOS/32A extender](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To). If that's the case simply revert back to the **DOS4GW extender** packaged with the game. This should do the trick.
 
 Keep an eye to the [DOS/32A compatibility list](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-compatibility-list).
+
+### `core = normal`
+
+Another option to check is the `core` type set in your config file. When you have weird or unexpected results with a game it might be wise to assign the following value:
+```
+[cpu]
+core = normal
+```
 
 ---
 # Screen flickering
