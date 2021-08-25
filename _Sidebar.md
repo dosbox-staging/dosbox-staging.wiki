@@ -1,9 +1,9 @@
 ### Overview
 ### [Build/Install](https://github.com/dosbox-staging/dosbox-staging/blob/master/BUILD.md)
-* [About](https://dosbox-staging.github.io/about/) (:earth_americas:)
-* [Changelog](https://dosbox-staging.github.io/) (:earth_americas:)
+* [About](https://dosbox-staging.github.io/about/) (:link:)
+* [Changelog](https://dosbox-staging.github.io/) (:link:)
 * [Documentation](Documentation)
-* [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html) (:earth_americas:)
+* [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html) (:link:)
 * [FAQ](FAQ)
 
 ### How-to's
