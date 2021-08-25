@@ -70,9 +70,9 @@ core = normal
 ---
 # Screen flickering
 
-If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine=` setting from the `[dosbox]` section of the conf file for `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc) but not only. 
+If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine =` setting from the `[dosbox]` section of the conf file to `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc). 
 
-If flickering still goes on, for instance on Blood 1.10+ then use `machine = svga_paradise` instead.
+Should the flickering still go on - for instance Blood v1.10+ - then try `machine = svga_paradise` instead.
 
 ### References:
 * https://sourceforge.net/p/dosbox/bugs/530/
