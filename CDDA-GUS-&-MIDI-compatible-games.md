@@ -161,7 +161,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Settlers 2 | ✔️ | ✔️ | ❌ | ❌ | ✔️ | No music if GUS selected as music card. Bug? |
 | Shadow Warrior | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ | ❌ |
-| Shellshock | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Shellshock | ❌ | ❌ | ❌ | ❌ | ✔️ | 
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | SimCity: Enhanced CD-ROM | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | SimCity 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -212,7 +212,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | [Wing Commander 2](Config-file-examples#wing-commander-2) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 | 
 | Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ | ❌ |
-| Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ | Freeze during intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
 | Wipeout | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Witchaven | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Witchaven 2 : Blood Vengeance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
