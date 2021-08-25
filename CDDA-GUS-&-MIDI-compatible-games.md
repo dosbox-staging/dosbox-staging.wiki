@@ -2,7 +2,7 @@
 
 The following list is not exhaustive hence feel free to participate in adding more games. There's a more thorough list available on _[Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games)_. 
 
-**If you're confused about the various sound options always give **General Midi** a preference to get the best audio experience.**
+**If you're unsure always give **General Midi** a preference to get the best audio experience.**
 
 _**Ctrl+F**_ comes in handy to search for specific title(s).
 
