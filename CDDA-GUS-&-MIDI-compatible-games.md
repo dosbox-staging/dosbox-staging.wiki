@@ -12,7 +12,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| [Al-Qadim](Config-file-examples#al-qadim-the-genies-curse) | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
+| [Al-Qadim] | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Alien Incident | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Alien Trilogy | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -45,13 +45,13 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | City of Lost Children, The | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: La Cité des enfants perdus |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-| Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | model = auto (or cm32l) |
+| Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
+| Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -59,11 +59,11 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | [Doom I](Config-file-examples#doom) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
-| [Dune 2](Config-file-examples#dune-2) | ✔️ | ❌ | ✔️ | ❌ | ❌ | model = mt32 / GUS "MIDI" available with a patch |
+| Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
+| [Dune 2](Config-file-examples#dune-2) | ✔️ | ❌ | ✔️ | ❌ | ❌ | `model = mt32` / GUS "MIDI" available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -74,14 +74,14 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Eradicator | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Extreme Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Whiplash |
 | FIFA (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Flying Tigers 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fun Tracks | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
 | Future Dimensions | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |  model = auto (or cm32l) / Alt name: Voyageurs du Temps |
+| Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |  `model = auto (or cm32l)` / Alt name: Voyageurs du Temps |
 | FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Genewars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -99,7 +99,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) / Alt name: Conspiracy |
+| KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: Conspiracy |
 | Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Little Big Adventure | ❌ | ✔️ | ✔️ | ❌ | ❌ | Falsely claims to support MT32! Alt name: Relentless |
@@ -115,13 +115,13 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| MechWarrior | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
+| MechWarrior | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | MechWarrior 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| Michael Jordan in Flight | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
+| Michael Jordan in Flight | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
-| [One Must Fall 2097](Config-file-examples#one-must-fall-2097) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| [One Must Fall 2097] | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Panzer General | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -129,35 +129,35 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Pinball Dreams 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Psycho Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
-| Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
+| Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ❌ |
 | Pro Pinball 2: Timeshock! | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Rampart | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Rampart | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Rayman | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) / Alt name: Realms of Arkania: Blade of Destiny |
+| Realms of Arkania I | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: Realms of Arkania: Blade of Destiny |
 | Realms of Arkania II | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Realms of Arkania: Star Trail |
 | Realms of Arkania III | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Realms of Arkania: Shadows over Riva |
 | Redneck Rampage | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Redneck Rampage 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
 | Re-Loaded | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Reloaded |
-| Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Return to Zork | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Ripley's Believe It or Not!: The Riddle of Master Lu | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| [Rise of the Triad: Dark War] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Roland Garros 97 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Screamer Rally | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Secret of Monkey Island | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Secret of Monkey Island 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Settlers | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 |
+| Settlers | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Settlers 2 | ✔️ | ✔️ | ❌ | ❌ | ✔️ | No music if GUS selected as music card. Bug? |
 | Shadow Warrior | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Shadowcaster | ❌ | ✔️ | ❌ | ❌ | ❌ |
@@ -165,12 +165,12 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | SimCity: Enhanced CD-ROM | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | SimCity 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-| Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | model = auto (or cm32l) |
-| Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / Start the game with `STARCON.EXE /S:mt32` |
+| Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
+| Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with `STARCON.EXE /S:mt32` |
 | Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Star Gunner | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Star Trek: The Next Generation - A Final Unity | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -178,11 +178,11 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Strife | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Super Frog | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Super Stardust | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Tekwar | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| Terminator 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |  model = auto (or cm32l) / Run the game with: `C:\>TERM.EXE R` |
+| Terminator 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with: `C:\>TERM.EXE R` |
 | Terminator 2029 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Terminator Future Shock | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Terminator Rampage | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -196,20 +196,20 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Turrican 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Tyrian | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Ultima VII | ✔️ | ✔️ | ✔️ | ❌ | ❌ |  model = auto (or cm32l) / GUS and General MIDI available with a patch |
-| Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Ultima VII | ✔️ | ✔️ | ✔️ | ❌ | ❌ |  `model = auto (or cm32l)` / GUS and General MIDI available with a patch |
+| Ultima VII Part 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Ultima VIII | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
-| Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Ultima Underworld | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Ultima Underworld 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| [Under a Killing Moon] | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Utopia | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
 | Vanguard | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Veil of Darkness | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
-| Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ | model = auto (or cm32l) |
+| Veil of Darkness | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Warcraft | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 | 
-| [Wing Commander 2](Config-file-examples#wing-commander-2) | ✔️ | ❌ | ❌ | ❌ | ❌ | model = mt32 | 
+| Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
+| [Wing Commander 2] | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ | Freeze during intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
@@ -227,3 +227,8 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Zork Nemesis | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 
 [GUS Native]: Gravis-Ultrasound-(GUS)#gus-native-games
+[Al-Qadim]: Config-file-examples#al-qadim-the-genies-curse
+[One Must Fall 2097]: Config-file-examples#one-must-fall-2097
+[Rise of the Triad: Dark War]: Config-file-examples#rise-of-the-triad-dark-war
+[Under a Killing Moon]: Config-file-examples#under-a-killing-moon
+[Wing Commander 2]: Config-file-examples#wing-commander-2
