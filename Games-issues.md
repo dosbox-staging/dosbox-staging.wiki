@@ -14,7 +14,6 @@
   - [MDK](#mdk)
   - [Need for Speed](#need-for-speed)
   - [Privateer 2](#privateer-2)
-  - [Theme Park (CD version)](#theme-park-cd-version)
 
 ---
 # 64-bit builds
@@ -201,10 +200,5 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 ---
 ### Privateer 2
 Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
-
----
-### Theme Park (CD version)
-
-Game was a bit of a pain to get proper sound. The best way is to start from a clean install. Then I've found out the default `sb16` driver/soundcard must be picked up on the setup/install screen to have music + sfx (be sure it's enabled in your DOSBox Staging config file).
 
 ---
