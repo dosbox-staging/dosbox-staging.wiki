@@ -1,9 +1,9 @@
 ### Overview
 ### [Build/Install](https://github.com/dosbox-staging/dosbox-staging/blob/master/BUILD.md)
-* [About](https://dosbox-staging.github.io/about/) (ext.)
-* [Changelog](https://dosbox-staging.github.io/) (ext.)
+* [About](https://dosbox-staging.github.io/about/) (ext)
+* [Changelog](https://dosbox-staging.github.io/) (ext)
 * [Documentation](Documentation)
-* [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html) (ext.)
+* [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html) (ext)
 * [FAQ](FAQ)
 
 ### How-to's
