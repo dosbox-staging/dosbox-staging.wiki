@@ -23,6 +23,7 @@
 ### Issues
 * [Games](Games-issues)
 * [Sound](Sound-issues)
+* [Controls](Controls)
 
 ### Commands
 * [AUTOTYPE](AUTOTYPE-Howto)
