@@ -145,11 +145,11 @@ EXIT
 
 NetBIOS multiplayer doesn't work. Hammer of the Gods for some reason doesn't detect loaded Novell NetBIOS driver. From the game's installation manual:
 ```
-Network play is supported solely with a NETBIOS driver loaded. Novell users can type `netbios` at the command line to
-load this driver, if their network drivers are on path and fully installed.
+Network play is supported solely with a NETBIOS driver loaded. Novell users can type `netbios` at 
+the command line to load this driver, if their network drivers are on path and fully installed.
 ```
 
-A patch as well as a more detailed explanation can be found at this [location](https://www.vogons.org/viewtopic.php?p=948712#p948712) thanks to @ripsaw8080. 
+A patch as well as a more detailed explanation can be found at this [location](https://www.vogons.org/viewtopic.php?p=948712#p948712) thanks to @ripsaw8080. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1077)]
 
 ---
 ### Hi-Octane
