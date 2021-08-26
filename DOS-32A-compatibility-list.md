@@ -4,7 +4,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th Hour, The | CD | dos4gw.exe | ✔️ |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
-| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | game too fast/colors get messy |
+| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | Game too fast/colors get messy |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
@@ -24,7 +24,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Bedlam | CD | dos4gw.exe | ✔️ |
 | Bedlam 2: Absolute Bedlam | CD | dos4gw.exe | ✔️ |
 | Big Red Racing | CD | dos4gw.exe | ✔️ |
-| Blood | CD | dos4gw.exe | ✔️ | Ok with patches 1.02+ too |
+| Blood | CD | dos4gw.exe | ✔️ | OK with patches 1.02+ too |
 | Bud Tucker in Double Trouble | CD | dos4gw.exe | ✔️ |
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
 | Callahan's Crosstime Saloon | GoG | ccs.exe | ✔️ | 
@@ -107,7 +107,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
-| Privateer 2 | CD | dos4gw.exe | ✔️ | ok with patch v17 too |
+| Privateer 2 | CD | dos4gw.exe | ✔️ | OK with patch v17 too |
 | Pro Pinball 2: Timeshock! | CD | dos4gw.exe | ✔️ |
 | [Pył] | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
@@ -115,12 +115,12 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Rama | CD | sier.exe | ❌ | Crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
 | Realms of Arkania III | CD/GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
-| Rebel Assault | CD | dos4gw.exe | ✔️ | works only after patch 1.8 |
+| Rebel Assault | CD | dos4gw.exe | ✔️ | Works after patching to version 1.8 |
 | Redneck Rampage | CD | dos4gw.exe / rr.exe | ❌ | Crash with DOS/32A |
 | Redneck Rampage 2 | CD | dos4gw.exe / ra.exe | ❌ | Crash with DOS/32A / Alt name: Redneck Rampage Rides Again |
 | Re-Loaded | CD | dos4gw.exe | ✔️ | Alt name: Reloaded |
 | Ripley's Believe It or Not!: The Riddle of Master Lu | CD | riddle.exe | ❌ | Sound distorted/crash |
-| Ripper | CD | player.exe / ripper.exe | ✔️ | ok with patch 1.05 too |
+| Ripper | CD | player.exe / ripper.exe | ✔️ | OK with patch 1.05 too |
 | [Rise of the Triad: Dark War] | CD/GoG | rott.exe | ✔️ |
 | Roland Garros 97 | CD | rg97.exe | ✔️ | Don't touch `dos4gw.exe` or intro won't play |
 | Scorched Planet | CD | dos4gw.exe | ✔️ | Don't touch `splanet.exe` |
@@ -130,7 +130,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Settlers | CD | intro.exe / sett.exe | ✔️ |
 | Settlers 2 | CD | dos4gw.exe | ✔️ |
 | Shadow Warrior | CD | sw.exe | ✔️ |
-| Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
+| Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A#Note)). |
 | Shellshock | CD | dos4gw.exe | ✔️❌ | Crash when General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
 | SimCity 2000 | CD/GoG | sc2000.exe | ✔️❌ | CD version: DOS/32A will crash after few minutes of gameplay |
@@ -165,11 +165,11 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Witchaven I | CD | dos4gw.exe | ✔️ |
 | Witchaven II | CD | wh2.exe | ✔️ |
 | World of Aden Thunderscape | GoG | main.exe | ✔️ |
-| World Rally Fever | CD/GoG | rolling.exe | ✔️ | don't touch other .exe's |
-| X-COM I | CD | dos4gw.exe | ✔️ | patch to latest version (1.4) |
+| World Rally Fever | CD/GoG | rolling.exe | ✔️ | Don't touch other .exe's |
+| X-COM I | CD | dos4gw.exe | ✔️ | Works after patching to version 1.4 |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
-| Z | CD | dos4gw.exe | ❌ | crash with DOS/32A |
+| Z | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Zone Raiders | CD | dos4gw.exe | ✔️ |
 | Zork Nemesis | CD | dos4gw.exe | ✔️ |
 
