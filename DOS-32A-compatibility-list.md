@@ -133,7 +133,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A)). |
 | Shellshock | CD | dos4gw.exe | ✔️❌ | Crash when General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
-| SimCity 2000 | CD/GoG | sc2000.exe | ✔️❌ | CD version + DOS/32A will crash after few minutes of gameplay |
+| SimCity 2000 | CD/GoG | sc2000.exe | ✔️❌ | CD version: DOS/32A will crash after few minutes of gameplay |
 | SimIsle | GoG | simisle.exe | ✔️ | Alt name: Missions in the Rainforest |
 | Space Hulk | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Star Control 3 | CD | sc3.exe | ✔️ |
