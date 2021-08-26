@@ -70,6 +70,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Great Naval Battles Vol IV Burning Steel | GoG | gnb4.exe | ✔️ |
 | GTA | CD | dos4gw.exe / gta8.exe / gta24.exe / gtafx.exe | ✔️ | 
 | GTA: London 1969 | CD | dos4gw.exe / gta8_uk.exe / gta24_uk.exe / gtafx_uk.exe | ✔️ | 
+| Hammer of the Gods | CD | hamint.exe / hamgam.exe | ✔️ |
 | Harvester | CD | dos4gw.exe | ✔️ |
 | Heretic | CD | heretic.exe | ✔️ |
 | Heroes of Might & Magic | CD | heroes.exe | ✔️ |
