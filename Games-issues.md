@@ -90,7 +90,7 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 ### Atlantis: The Lost Tales
 
-The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) game cursor will barely move. Thanks to @ripsaw there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
 
 ---
 ### Carmageddon
