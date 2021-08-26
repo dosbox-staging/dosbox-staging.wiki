@@ -112,7 +112,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | [Pył] | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
 | Quarantine 2 | CD | dos4gw.exe | ✔️ |
-| Rama | CD | sier.exe | ❌ | crash with DOS/32A |
+| Rama | CD | sier.exe | ❌ | Crash with DOS/32A |
 | Raptor Call of the Shadows | CD/GoG | rap.exe | ✔️ |
 | Realms of Arkania III | CD/GoG | riva.exe | ✔️ | Alt name: Shadows over Riva |
 | Rebel Assault | CD | dos4gw.exe | ✔️ | works only after patch 1.8 |
