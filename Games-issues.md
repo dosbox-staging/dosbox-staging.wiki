@@ -30,7 +30,7 @@ You need to install the latest Microsoft Visual C++ Redistributable for Visual S
 ---
 # Game is too fast/slow
 
-### cycles = auto
+### `cycles = auto`
 By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of `dosbox-staging.conf`. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
 
 Feel free to have a look at some [Config file examples](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples). 
