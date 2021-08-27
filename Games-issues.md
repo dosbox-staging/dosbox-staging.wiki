@@ -158,11 +158,13 @@ A patch as well as a more detailed explanation can be found at this [location](h
 Thanks to @GranMinigun it's possible to enforce 16-bit audio.
 
 Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes sequence in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A](DOS-32A-How-To) extender. In that case simply search for the bytes sequence. 
+
 Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `HEROES.EXE`._
 
 ```
 (offset) (bytes to search for) => (new bytes value)
 000D:F76B 6A 00 6A 08 E8 09 4B => 6A 01 6A 08 E8 09 4B (HEROES.EXE 1.2 English - DOS32A - 1,222,987 bytes)
+
 000E:4928 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS4GW - 1,536,391 bytes)
 000B:387C 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS32A - 1,335,515 bytes)
 ```
