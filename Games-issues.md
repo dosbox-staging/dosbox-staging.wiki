@@ -10,7 +10,7 @@
   - [Down in the Dumps](#down-in-the-dumps)
   - [Fifa 96](#fifa-96)
   - [Hammer of the Gods](#hammer-of-the-gods)
-  - [Heroes of Might and Magic](#heroes-of-might-and-magic)
+  - [Heroes of Might & Magic](#heroes-of-might-&-magic)
   - [Hi-Octane](#hi-octane)
   - [Last Express](#last-express)
   - [MDK](#mdk)
@@ -153,9 +153,9 @@ the command line to load this driver, if their network drivers are on path and f
 A patch as well as a more detailed explanation can be found at this [location](https://www.vogons.org/viewtopic.php?p=948712#p948712) thanks to @ripsaw8080. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1077)]
 
 ---
-### Heroes of Might and Magic
+### Heroes of Might & Magic
 
-Thanks to @GranMinigun it's possible to force the game to output 16-bit audio.
+Thanks to @GranMinigun it's possible to enforce 16-bit audio.
 
 Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with DOS/32A extender. In that case simply search for the bytes sequence. 
 Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `HEROES.EXE`._
