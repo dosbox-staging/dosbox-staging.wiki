@@ -155,7 +155,7 @@ A patch as well as a more detailed explanation can be found at this [location](h
 ---
 ### Heroes of Might & Magic
 
-Thanks to @GranMinigun it's possible to enforce 16-bit audio. This should eliminate any hissing sound.
+Thanks to @GranMinigun it's possible to enforce 16-bit audio which should eliminate any hissing sound. **Be sure to select 16-bit music during setup**.
 
 Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes sequence in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A](DOS-32A-How-To) extender. In that case simply search for the bytes sequence. 
 
