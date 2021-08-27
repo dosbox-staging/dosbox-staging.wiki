@@ -169,7 +169,7 @@ Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default
 000B:387C 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS32A - 1,335,515 bytes)
 ```
 
-You can check it worked well by checking DOSBox Staging's log while running the game:
+You can check it worked well by looking after DOSBox Staging's log while running the game:
 ```
 DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ```
