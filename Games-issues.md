@@ -10,7 +10,7 @@
   - [Down in the Dumps](#down-in-the-dumps)
   - [Fifa 96](#fifa-96)
   - [Hammer of the Gods](#hammer-of-the-gods)
-  - [Heroes of Might & Magic](#heroes-of-might-&-magic)
+  - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
   - [Last Express](#last-express)
   - [MDK](#mdk)
@@ -157,7 +157,7 @@ A patch as well as a more detailed explanation can be found at this [location](h
 
 Thanks to @GranMinigun it's possible to enforce 16-bit audio.
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with DOS/32A extender. In that case simply search for the bytes sequence. 
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes sequence in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A](DOS-32A-How-To) extender. In that case simply search for the bytes sequence. 
 Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `HEROES.EXE`._
 
 ```
@@ -167,7 +167,7 @@ Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default
 000B:387C 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS32A - 1,335,515 bytes)
 ```
 
-You can check if it worked well by looking at DOSBox Staging log while running the game:
+You can check it worked well by checking DOSBox Staging's log while running the game:
 ```
 DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ```
