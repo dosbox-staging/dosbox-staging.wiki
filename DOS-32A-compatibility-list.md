@@ -3,6 +3,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 |      Game    | Version(s) tested | File(s) to replace | Status |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th Hour, The | CD | dos4gw.exe | ✔️ |
+| A-IV Network$ | CD | accred.exe | ❌ | Crash with DOS/32A / Alt name: C.E.O. |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
 | Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | Game too fast/colors get messy |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
@@ -41,6 +42,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Cyberia | CD | dos4gw.exe | ✔️ |
 | Cybermage | CD | dos4gw.exe | ✔️ |
 | CyClones | CD | cyclone.exe | ✔️ | Don't touch `cyclones.exe` (mind the 's') |
+| D | CD | laura.exe | ✔️ |
 | Deadline | CD | dos4gw.exe | ✔️ |
 | Descent I | CD/GoG | descentr.exe | ✔️ |
 | Descent II | CD | descent2.exe | ✔️ |
@@ -98,6 +100,11 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
+| Mortal Kombat I | CD | mk1.exe | ✔️ |
+| Mortal Kombat II | CD | mk2.exe | ✔️ |
+| Mortal Kombat 3 | CD | dos4gw.exe / mk3.exe | ❌  | Crash with DOS/32A |
+| Mortal Kombat Trilogy | CD | dos4gw.exe / mktril.exe | ❌  | Crash with DOS/32A |
+| Motor Mash | dos4gw.exe | ✔️ |
 | Need for Speed | CD | dos4gw.exe | ❌ | Crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
 | Need for Speed: Special Edition | CD | dos4gw.exe | ❌ | Crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
 | Network Q RAC Rally Championship | CD | dos4gw.exe | ✔️ |
@@ -109,6 +116,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
 | Privateer 2 | CD | dos4gw.exe | ✔️ | OK with patch v17 too |
+| Pro Pinball: The Web | CD | dos4gw.exe | ✔️ |
 | Pro Pinball 2: Timeshock! | CD | dos4gw.exe | ✔️ |
 | [Pył] | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
@@ -143,6 +151,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Star Wars Tie Fighter | CD | dos4gw.exe | ✔️ |
 | Steel Panthers | GoG | steel.exe | ✔️ |
 | Stonekeep | CD | dos4gw.exe | ✔️ |
+| Street Racer | dos4gw.exe | ✔️ |
 | Strife | CD/GoG | strife1.exe | ✔️ |
 | Syndicate Plus | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
@@ -170,6 +179,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | X-COM I | CD | dos4gw.exe | ✔️ | Works after patching to version 1.4 |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
+| X-Men: Children of the Atom | CD | xmenpc.exe | ✔️ |
 | Z | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Zone Raiders | CD | dos4gw.exe | ✔️ |
 | Zork Nemesis | CD | dos4gw.exe | ✔️ |
