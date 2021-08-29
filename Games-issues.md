@@ -14,8 +14,10 @@
   - [Hi-Octane](#hi-octane)
   - [Last Express](#last-express)
   - [MDK](#mdk)
+  - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Privateer 2](#privateer-2)
+  - [Pro Pinball](#pro-pinball)
 
 ---
 # 64-bit builds
@@ -173,6 +175,7 @@ You can check it worked well by looking after DOSBox Staging's log while running
 ```
 DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ```
+[[Go to Top](#Games-issues)]
 
 ---
 ### Hi-Octane
@@ -200,6 +203,22 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 ### MDK
 
 Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (though manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set.
+
+---
+### Mortal Kombat Trilogy
+
+_Thanks to @GranMinigun for reporting this trick and for taking time to provide great explanation._
+
+Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265420 bytes (265396 bytes in case of NFS:SE). `DOS/32A` binary is 27504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal stuff! 
+
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `NFS.EXE` according to your version. _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `NFS.EXE`._
+
+Need for Speed v1.3:
+```
+(offset) (bytes to search for) => (new bytes value)
+000B:9D14 CC 0C 04 00 => 70 6B 00 00 // Actual value for checking
+000B:9D2C CC 0C 04 00 => 70 6B 00 00 // Value for error message; optional
+```
 
 ---
 ### Need for Speed
@@ -235,5 +254,24 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 ---
 ### Privateer 2
 Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
+
+---
+### Pro Pinball
+
+The Pro Pinball games do rely on some specific CD-check routine which might throw the following error at launch:
+```
+"WEB: Pro Pinball, The Web CD is missing. Press RETURN to continue..." 
+```
+
+The games do expect a specific ABSTRACT filename. Thanks to @ripsaw8080 a fix is [available](https://www.vogons.org/viewtopic.php?p=118149#p118149). 
+
+For instance to run **The Web** add this to your config file's `[autoexec]` section:
+```
+C:
+CD PROPINTW
+ABSTRACT.COM Pro_Pinball_1
+WEB.EXE
+EXIT
+```
 
 ---
