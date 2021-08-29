@@ -171,7 +171,7 @@ A patch as well as a more detailed explanation can be found at this [location](h
 
 Thanks to @GranMinigun it's possible to enforce 16-bit audio which should eliminate any hissing sound. **Be sure to select 16-bit music during setup**.
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes sequence in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A](DOS-32A-How-To) extender. In that case simply search for the bytes sequence. 
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A](DOS-32A-How-To) extender. In that case simply search for the bytes sequence. 
 
 Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `HEROES.EXE`._
 
@@ -227,11 +227,11 @@ Game will not properly run if it detects the device processor running DOSBox Sta
 
 _Thanks to @Silanda for reporting this trick and for sharing._
 
-The game runs at a very odd framerate by default which makes it very choppy. While Univbe is able to create a driver for DOSBox's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. Hereafter one way to prevent UniVBE from ever running again. Please note other methods exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216).
+The game runs at a very odd framerate by default which makes it very choppy. While Univbe is able to create a driver for DOSBox's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. Hereafter one way to prevent UniVBE from ever running again. If you don't feel comfortable with hex editing other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216).
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `MKTRIL.EXE`. 
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `MKTRIL.EXE`. 
 
-**Note**: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `MKTRIL.EXE`._
+**Note**: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of_ `MKTRIL.EXE`.
 
 ```
 (offset) (bytes to search for) => (new bytes value)
@@ -253,7 +253,7 @@ _Thanks to @GranMinigun for reporting this trick and for taking time to provide 
 
 Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265420 bytes (265396 bytes in case of NFS:SE). `DOS/32A` binary is 27504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal stuff! 
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `NFS.EXE` according to your version. _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `NFS.EXE`._
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `NFS.EXE` based on your version. _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `NFS.EXE`._
 
 Need for Speed v1.3:
 ```
