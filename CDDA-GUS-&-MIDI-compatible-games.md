@@ -10,6 +10,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 |     :---:    |     :---:      |     :---:      |     :---:        |      :---:     |     :---:     |     :---:     |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| A-IV Network$ | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: C.E.O. |
 | Abuse | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | [Al-Qadim] | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
@@ -57,6 +58,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| Deus | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Robinson's Requiem 2 |
 | [Doom I] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -113,6 +115,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Master of Magic | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | MechWarrior | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
@@ -120,6 +123,11 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Michael Jordan in Flight | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Moonstone | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` / `SOUND=Roland` in `MOON.CFG` | 
+| Mortal Kombat II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Mortal Kombat 3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Mortal Kombat Trilogy | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Motor Mash | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
 | [One Must Fall 2097] | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -133,10 +141,12 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ❌ |
+| Pro Pinball: The Web | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Pro Pinball 2: Timeshock! | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Railroad Tycoon Deluxe | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Rampart | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Rayman | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -175,6 +185,8 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Star Trek: The Next Generation - A Final Unity | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Star Wars: Dark Forces | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Stonekeep | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Street Fighter 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
+| Street Racer | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | 
 | Strife | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Super Frog | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Super Stardust | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -220,6 +232,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Worms | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | X-COM | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt Name: UFO |
 | X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| X-Men: Children of the Atom | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | X-Wing | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Xixit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Z | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
