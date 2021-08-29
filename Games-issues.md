@@ -175,7 +175,7 @@ You can check it worked well by looking after DOSBox Staging's log while running
 ```
 DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ```
-[[Go to Top](#Games-issues)]
+[[Top](Games-issues)]
 
 ---
 ### Hi-Octane
