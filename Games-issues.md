@@ -15,6 +15,7 @@
   - [Last Express](#last-express)
   - [MDK](#mdk)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
+  - [Motor Mash](#motor-mash)
   - [Need for Speed](#need-for-speed)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
@@ -237,6 +238,13 @@ Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replac
 (offset) (bytes to search for) => (new bytes value)
 000C:90D2 E8 A6 03 00 00 => 90 90 90 90 90
 ```
+
+[[Top](Games-issues)]
+
+---
+### Motor Mash
+
+Identical to [Carmageddon](Games-issues#carmageddon).
 
 [[Top](Games-issues)]
 
