@@ -101,7 +101,7 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 ---
 ### Carmageddon
 
-Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit version of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
+Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
 
 [[Top](Games-issues)]
 
