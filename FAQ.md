@@ -1,4 +1,5 @@
 - Audio
+  - [Are AWE32/64 soundcards emulated?](#are-awe3264-soundcards-emulated)
   - [`oplrate` and `gusrate` are gone?](#oplrate-and-gusrate-are-gone)
   - [MIDI](#midi)
     - [How can I tell what CM32 rom file version I have?](#how-can-i-tell-what-cm32-rom-file-version-i-have)
@@ -16,6 +17,18 @@
 
 ---
 # Audio
+
+## Are AWE32/64 soundcards emulated?
+
+No. According to the [README](https://github.com/dosbox-staging/dosbox-staging/blob/master/README):
+```
+- SoundBlaster 16 / SoundBlaster Pro I & II / SoundBlaster I & II
+      By default DOSBox provides SoundBlaster 16 level 16-bit stereo sound.
+      You can select a different SoundBlaster version in the configuration of
+      DOSBox. AWE32 music is not emulated as you can use MPU-401 instead.
+```
+
+Further reading and comments available in that [discussion](https://www.vogons.org/viewtopic.php?f=31&t=10705).
 
 ## `oplrate` and `gusrate` are gone?
 
