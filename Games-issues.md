@@ -95,15 +95,21 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
 
+[[Top](Games-issues)]
+
 ---
 ### Carmageddon
 
 Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit version of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
 
+[[Top](Games-issues)]
+
 ---
 ### Chessmaster 3000
 
 Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/902)]
+
+[[Top](Games-issues)]
 
 ---
 ### Down in the Dumps
@@ -126,6 +132,8 @@ PLAYDID.BAT
 ```
 Next download and place all files from the [didsound patch](https://www.patches-scrolls.de/patch/1315/7/) into the same directory. Execute `HMISETUP.EXE` to setup sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
 
+[[Top](Games-issues)]
+
 ---
 ### Fifa 96
 Should the game refuse to install on the hard drive (claiming there's not enough space or more generic error message) then make sure to **disable any EMS memory** by setting this parameter in your `.conf` file. Game will install without issue after setting that up.
@@ -143,6 +151,8 @@ FIFA96.EXE -PC:\FIFA96
 EXIT
 ```
 
+[[Top](Games-issues)]
+
 ---
 ### Hammer of the Gods
 
@@ -153,6 +163,8 @@ the command line to load this driver, if their network drivers are on path and f
 ```
 
 A patch as well as a more detailed explanation can be found at this [location](https://www.vogons.org/viewtopic.php?p=948712#p948712) thanks to @ripsaw8080. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1077)]
+
+[[Top](Games-issues)]
 
 ---
 ### Heroes of Might & Magic
@@ -182,6 +194,8 @@ DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 
 Freeze will occur right after the introduction and whenever General MIDI is selected as music card. This is due to **a game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
 
+[[Top](Games-issues)]
+
 ---
 ### Last Express
 If you receive the `Hard drive cache not found (please reinstall)` message on running `EXPRESS.EXE` then you'll have to copy a missing file to your installation folder. There are quite many different versions of the game (for Mac, Windows, MS-Dos) but the file you're looking for is named **HD.HPF** and has a size of roughly 30MB. You can find it within the `data1.cab` file from the `WINDOWS` directory of the first CD. It's possible to open that file with some specific tool but the easiest way would be to install the game normally using Windows. The **HD.HPF** file should be also available uncompressed on the Mac portion of the CD directory structure (if you have the hybrid Mac/Windows release). 
@@ -199,26 +213,32 @@ UNINSTAL.EXE
 ```
 More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
 
+[[Top](Games-issues)]
+
 ---
 ### MDK
 
 Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (though manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set.
 
+[[Top](Games-issues)]
+
 ---
 ### Mortal Kombat Trilogy
 
-_Thanks to @GranMinigun for reporting this trick and for taking time to provide great explanation._
+_Thanks to @Silanda for reporting this trick and for sharing._
 
-Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265420 bytes (265396 bytes in case of NFS:SE). `DOS/32A` binary is 27504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal stuff! 
+The game runs at a very odd framerate by default which makes it very choppy. While Univbe is able to create a driver for DOSBox's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. Hereafter one way to prevent UniVBE from ever running again. Please note other methods exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216).
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `NFS.EXE` according to your version. _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `NFS.EXE`._
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following offset and bytes in `MKTRIL.EXE`. 
 
-Need for Speed v1.3:
+**Note**: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `MKTRIL.EXE`._
+
 ```
 (offset) (bytes to search for) => (new bytes value)
-000B:9D14 CC 0C 04 00 => 70 6B 00 00 // Actual value for checking
-000B:9D2C CC 0C 04 00 => 70 6B 00 00 // Value for error message; optional
+000C:90D2 E8 A6 03 00 00 => 90 90 90 90 90
 ```
+
+[[Top](Games-issues)]
 
 ---
 ### Need for Speed
@@ -251,9 +271,13 @@ Need for Speed Special Edition:
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in that [section](DOS-32A-How-To#externally). Game will then run with `DOS/32A` as extender without crashing.
 
+[[Top](Games-issues)]
+
 ---
 ### Privateer 2
 Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
+
+[[Top](Games-issues)]
 
 ---
 ### Pro Pinball
@@ -273,5 +297,7 @@ ABSTRACT.COM Pro_Pinball_1
 WEB.EXE
 EXIT
 ```
+
+[[Top](Games-issues)]
 
 ---
