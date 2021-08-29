@@ -226,6 +226,12 @@ Game will not properly run if it detects the device processor running DOSBox Sta
 ---
 ### Mortal Kombat Trilogy
 
+**Sound setup freezing**
+
+From `MKSETUP.EXE` if you try to configure sound you may experience a freeze/crash. In that case, just go to the directory the game has been installed into and run `SETSOUND.EXE`.
+
+**Framerate issue**
+
 _Thanks to @Silanda for reporting this trick and for sharing._
 
 The game runs at a very odd framerate by default which makes it very choppy. While Univbe is able to create a driver for DOSBox's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. Hereafter one way to prevent Univbe from ever running again. Should you not feel comfortable with hex editing then other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216).
