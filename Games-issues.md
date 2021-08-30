@@ -13,7 +13,6 @@
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
   - [Last Express](#last-express)
-  - [MDK](#mdk)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Motor Mash](#motor-mash)
   - [Need for Speed](#need-for-speed)
@@ -214,13 +213,6 @@ README.TXT
 UNINSTAL.EXE
 ```
 More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
-
-[[Top](Games-issues)]
-
----
-### MDK
-
-Game will not properly run if it detects the device processor running DOSBox Staging as "too slow". The game required quite a decent machine to be playable back in the days like Pentium 133 or greater (though manual recommends Pentium 60 as a minimum). Get a faster device or ensure there are enough cpu cycles being set.
 
 [[Top](Games-issues)]
 
