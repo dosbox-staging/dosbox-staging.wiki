@@ -190,6 +190,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Strife | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Super Frog | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Super Stardust | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Super Street Fighter 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
