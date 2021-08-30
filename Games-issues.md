@@ -304,8 +304,9 @@ The Pro Pinball games do rely on some specific CD-check routine which might thro
 
 The games do expect a specific ABSTRACT filename. Thanks to @ripsaw8080 a fix is [available](https://www.vogons.org/viewtopic.php?p=118149#p118149). 
 
-For instance to run **The Web** add this to your config file's `[autoexec]` section:
+For instance to run **The Web** add this to your config file:
 ```
+[autoexec]
 C:
 CD PROPINTW
 ABSTRACT.COM Pro_Pinball_1
