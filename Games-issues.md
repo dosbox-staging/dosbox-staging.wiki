@@ -178,10 +178,10 @@ Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default
 
 ```
 (offset) (bytes to search for) => (new bytes value)
-000D:F76B 6A 00 6A 08 E8 09 4B => 6A 01 6A 08 E8 09 4B (HEROES.EXE 1.2 English - DOS32A - 1,222,987 bytes)
+DF76B(h) 6A 00 6A 08 E8 09 4B => 6A 01 6A 08 E8 09 4B (HEROES.EXE 1.2 English - DOS32A - 1,222,987 bytes)
 
-000E:4928 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS4GW - 1,536,391 bytes)
-000B:387C 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS32A - 1,335,515 bytes)
+E4928(h) 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS4GW - 1,536,391 bytes)
+B387C(h) 6A 00 6A 08 E8 => 6A 01 6A 08 E8 (HEROES.EXE 1.2 French - DOS32A - 1,335,515 bytes)
 ```
 
 You can check it worked well by looking after DOSBox Staging's log while running the game:
@@ -235,7 +235,7 @@ Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replac
 
 ```
 (offset) (bytes to search for) => (new bytes value)
-000C:90D2 E8 A6 03 00 00 => 90 90 90 90 90
+C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 ```
 
 [[Top](Games-issues)]
@@ -252,31 +252,33 @@ Identical to [Carmageddon](Games-issues#carmageddon).
 
 **Need for Speed: Special Edition FMV video glitch**
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then look for the byte at offset 607E6(h) in the `NFS.EXE` file (dated 6-17-96, size 1,254,591 bytes). After changing it from zero (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then look for the byte at offset 607E6(h) in `NFS.EXE` (dated 6-17-96, size 1,254,591 bytes). After changing it from 0 (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
 **DOS/32A compatibility**
 
 _Thanks to @GranMinigun for reporting this trick and for taking time to provide great explanation._
 
-Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265420 bytes (265396 bytes in case of NFS:SE). `DOS/32A` binary is 27504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal stuff! 
+Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265,420 bytes (265,396 bytes in case of **NFS:SE**). `DOS/32A` binary is 27,504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal editing. 
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `NFS.EXE` based on your version. _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `NFS.EXE`._
+Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `NFS.EXE` based on your version. 
+
+Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of_ `NFS.EXE`.
 
 Need for Speed v1.3:
 ```
 (offset) (bytes to search for) => (new bytes value)
-000B:9D14 CC 0C 04 00 => 70 6B 00 00 // Actual value for checking
-000B:9D2C CC 0C 04 00 => 70 6B 00 00 // Value for error message; optional
+B9D14(h) CC 0C 04 00 => 70 6B 00 00 // Actual value for checking
+B9D2C(h) CC 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 ```
 
 Need for Speed Special Edition:
 ```
 (offset) (bytes to search for) => (new bytes value)
-000B:F62E B4 0C 04 00 => 70 6B 00 00 // Actual value for checking
-000B:F654 B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
+BF62E(h) B4 0C 04 00 => 70 6B 00 00 // Actual value for checking
+BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 ```
 
-Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in that [section](DOS-32A-How-To#externally). Game will then run with `DOS/32A` as extender without crashing.
+Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in that [section](DOS-32A-How-To#externally). Game will now run with `DOS/32A` as extender without crashing.
 
 [[Top](Games-issues)]
 
