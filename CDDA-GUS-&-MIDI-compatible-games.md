@@ -191,6 +191,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Super Frog | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Super Stardust | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Super Street Fighter 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Super Street Fighter 2 Turbo | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
@@ -231,6 +232,8 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Witchaven 2 : Blood Vengeance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | World Rally Fever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Worms | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Wreckin Crew | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| WWF WrestleMania: The Arcade Game | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | X-COM | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt Name: UFO |
 | X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | X-Men: Children of the Atom | ❌ | ❌ | ❌ | ❌ | ✔️ |
