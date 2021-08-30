@@ -19,6 +19,7 @@
   - [Need for Speed](#need-for-speed)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
+  - [Screamer](#screamer)
 
 ---
 # 64-bit builds
@@ -311,6 +312,20 @@ ABSTRACT.COM Pro_Pinball_1
 WEB.EXE
 EXIT
 ```
+
+[[Top](Games-issues)]
+
+---
+### Screamer
+
+You may experience a black screen while running **Screamer 1** or **Screamer 2** setup program (`SETUP.EXE`). If that's the case, you'll have to edit your config file to add or modify the following parameters:
+```
+[cpu]
+cputype = 486_slow
+core    = normal
+```
+
+Once you're done simply revert back to any previous values you had otherwise the games won't properly run.
 
 [[Top](Games-issues)]
 
