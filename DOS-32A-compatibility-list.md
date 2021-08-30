@@ -118,6 +118,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Privateer 2 | CD | dos4gw.exe | ✔️ | OK with patch v17 too |
 | Pro Pinball: The Web | CD | dos4gw.exe | ✔️ |
 | Pro Pinball 2: Timeshock! | CD | dos4gw.exe | ✔️ |
+| Pro-Pinball 3 : Big Race USA | CD | dos4gw.exe | ✔️ |
 | [Pył] | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
 | Quarantine 2 | CD | dos4gw.exe | ✔️ |
@@ -173,10 +174,13 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Wacky Wheels | GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
 | Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
+| Wetlands | CD | wetlands.exe | ✔️ |
 | Witchaven I | CD | dos4gw.exe | ✔️ |
 | Witchaven II | CD | wh2.exe | ✔️ |
 | World of Aden Thunderscape | GoG | main.exe | ✔️ |
 | World Rally Fever | CD/GoG | rolling.exe | ✔️ | Don't touch other .exe's |
+| Wreckin Crew | CD | dos4gw.exe | ✔️ |
+| WWF WrestleMania: The Arcade Game | CD | dos4gw.exe | ✔️ |
 | X-COM I | CD | dos4gw.exe | ✔️ | Works after patching to version 1.4 |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
