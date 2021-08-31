@@ -103,6 +103,19 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
 
+**Workaround**: thanks to @arrowgent for sharing this. 
+
+On powerful devices (eg. not Raspberry Pi!) it's possible to prevent lines from showing up during the race/gameplay by running the game with the -HIRES parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
+```
+[autoexec]
+imgmount d /roms/pc/isos/carma/carma.cue -t cdrom
+mount c /roms/pc/games
+C:
+CD CARMA
+CARMA.EXE -HIRES
+EXIT
+```
+
 [[Top](Games-issues)]
 
 ---
