@@ -123,6 +123,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Michael Jordan in Flight | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| MicroCosm | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` | 
 | Moonstone | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` / `SOUND=Roland` in `MOON.CFG` | 
 | Mortal Kombat II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Mortal Kombat 3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -160,6 +161,8 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Return to Zork | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Ripley's Believe It or Not!: The Riddle of Master Lu | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Rise of the Robots (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Rise of the Robots 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Rise 2: Resurrection |
 | [Rise of the Triad: Dark War] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Roland Garros 97 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Screamer | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -234,6 +237,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Worms | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Wreckin Crew | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | WWF WrestleMania: The Arcade Game | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| WWF in Your Hosue | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | X-COM | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt Name: UFO |
 | X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | X-Men: Children of the Atom | ❌ | ❌ | ❌ | ❌ | ✔️ |
