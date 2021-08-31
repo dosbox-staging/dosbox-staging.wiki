@@ -182,7 +182,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | World Rally Fever | CD/GoG | rolling.exe | ✔️ | Don't touch other .exe's |
 | Wreckin Crew | CD | dos4gw.exe | ✔️ |
 | WWF WrestleMania: The Arcade Game | CD | dos4gw.exe | ✔️ |
-| WWF in Your House | CD | wwfiyh.exe | ❌ | Crash with DOS/32A |
+| WWF in Your House | CD | wwfiyh.exe | ✔️ |
 | X-COM I | CD | dos4gw.exe | ✔️ | Works after patching to version 1.4 |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
