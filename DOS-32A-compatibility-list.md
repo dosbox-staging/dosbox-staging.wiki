@@ -155,6 +155,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Street Racer | dos4gw.exe | ✔️ |
 | Strife | CD/GoG | strife1.exe | ✔️ |
 | Super Street Fighter 2 | CD | ssf2.exe | ✔️ |
+| Super Street Fighter 2 Turbo | CD | sf2turbo.exe | ❌ | Crash with DOS/32A |
 | Syndicate Plus | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
 | Tekwar | CD | dos4gw.exe / tekwar.exe | ✔️❌ | Choppy FMVs when General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
@@ -181,6 +182,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | World Rally Fever | CD/GoG | rolling.exe | ✔️ | Don't touch other .exe's |
 | Wreckin Crew | CD | dos4gw.exe | ✔️ |
 | WWF WrestleMania: The Arcade Game | CD | dos4gw.exe | ✔️ |
+| WWF in Your House | CD | wwfiyh.exe | ❌ | Crash with DOS/32A |
 | X-COM I | CD | dos4gw.exe | ✔️ | Works after patching to version 1.4 |
 | X-COM II Terror from the Deep | CD | dos4gw.exe | ✔️ |
 | X-COM III Apocalypse | CD/GoG | sound/player.exe / tacexe/tacp.exe / ufoexe/smkp.exe / ufoexe/ufo2p.exe | ✔️ |
