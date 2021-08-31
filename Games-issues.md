@@ -105,7 +105,7 @@ Vertical stripes/lines will appear on-screen. This is a known problem with the 6
 
 **Workaround**: thanks to @arrowgent for sharing this. 
 
-On powerful devices (eg. not Raspberry Pi!) it's possible to prevent lines from showing up during the race/gameplay by running the game with the -HIRES parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
+On powerful devices (eg. not Raspberry Pi!) it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
 ```
 [autoexec]
 imgmount d /roms/pc/isos/carma/carma.cue -t cdrom
