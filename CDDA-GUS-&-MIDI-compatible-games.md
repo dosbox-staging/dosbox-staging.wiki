@@ -237,7 +237,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Worms | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Wreckin Crew | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | WWF WrestleMania: The Arcade Game | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| WWF in Your Hosue | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| WWF in Your House | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | X-COM | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt Name: UFO |
 | X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | X-Men: Children of the Atom | ❌ | ❌ | ❌ | ❌ | ✔️ |
