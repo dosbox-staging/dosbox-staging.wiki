@@ -86,6 +86,7 @@ _**Ctrl+F**_ comes in handy to search for specific title(s).
 | Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |  `model = auto (or cm32l)` / Alt name: Voyageurs du Temps |
 | FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Genewars | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Ghostbusters II | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` (+PC speaker for SFX) |
 | GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | GTA: London 1969 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Heretic | ❌ | ✔️ | ✔️ | ❌ | ❌ |
