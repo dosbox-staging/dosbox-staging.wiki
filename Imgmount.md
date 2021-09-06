@@ -26,9 +26,7 @@ imgmount -u [driveLetter]
 ---
 # As shortcut
 
-If you want to omit having to type all these commands each time you want to run a program, create a shortcut which target is:
-
-`"[pathToDosboxExe]" -c "mount c [pathToGameDir]" -c "imgmount d [listOfPathsToDiskImages] -t [imageType]" [gameExeName] -fullscreen -exit`
+If you want to omit having to type all these commands each time you want to run a program, create a [shortcut](Shortcuts).
 
 ---
 # Changing image
