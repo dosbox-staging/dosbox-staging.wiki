@@ -1,50 +1,26 @@
-# Function
-Makes a storage image accessible within the emulator.
+- [Introduction](#introduction)
+- [Usage](#usage)
+- [Reference](#reference)
 
-For example if a game requires a CD to work, it can mount its disk image file, simulating that the disk is entered.
+---
+# Introduction
+Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The following are valid image types:
+
+* **floppy**: specifies a floppy image. DOSBox Staging will automatically identify the disk geometry (360K, 1.2MB, 720K, 1.44MB, etc).
+* **cdrom**: specifies a CD-ROM image. The geometry is automatic and set for this size. This can be an ISO or a CUE+BIN pair for instance.
+* **hdd**: specifies a harddrive image. The proper CHS geometry must be set for this to work.
 
 ---
 # Usage
 
-Inside the emulator type:
+![](https://user-images.githubusercontent.com/1557255/91782710-be70f000-ebb2-11ea-9460-e6e51a7bca91.png)
 
-### For mounting:
-imgmount [driveLetter] [imagesPaths] -t [imageType]
-
-### For unmounting:
-imgmount -u [driveLetter]
-
-
----
-# Image types
-* **floppy**
-* **cdrom**
-* **hdd**
-  * For **boot images** also type: -size [bytesPerSector,sectorsPerHead,heads,cylinders]
-  * For **blank boot images** also type: -fs none
+### Notes:
+* Currently supported image formats are: **ISO**, **CUE+BIN**, **CUE+ISO**, or **CUE+ISO+FLAC/OPUS/OGG/MP3/WAV**.
+* Image paths and filenames are _case-sensitive_ and either relative or absolute with respect to DOSBox Staging's current-working directory.
+* [CTRL+F4](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys) swaps and mounts the next CDROM-SET or IMAGEFILE, if provided.
+* `-fs none` should be used with a blank image for fdisking in DOS.
 
 ---
-# As shortcut
-
-If you want to omit having to type all these commands each time you want to run a program, create a [shortcut](Shortcuts).
-
----
-# Changing image
-Control+F4
-
----
-# Supported formats
-
-### Storage:
-* ISO
-* GOG
-* CUE+BIN
-* CUE+ISO
-* CUE+ISO+[audioFile]
-
-### Audio:
-* FLAC
-* MP3
-* OGG
-* OPUS
-* WAV
+# Reference
+* https://github.com/dosbox-staging/dosbox-staging/pull/577
