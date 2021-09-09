@@ -1,3 +1,6 @@
+- [Shortcuts](#shortcuts)
+
+---
 # Shortcuts
 
 thanks to @es20490446e for sharing!
