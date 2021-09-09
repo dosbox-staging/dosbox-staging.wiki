@@ -5,9 +5,10 @@
 * [Documentation](Documentation)
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html) :link:
 * [FAQ](FAQ)
+* [Tips & Tricks](Shortcuts)
 
 ### How-to's
-* [Shortcuts](Shortcuts)
+* Get Started
 * [Config File Examples](Config-file-examples)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
