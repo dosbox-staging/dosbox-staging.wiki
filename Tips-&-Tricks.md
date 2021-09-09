@@ -16,8 +16,7 @@ For that create a shortcut with its **target** set as:
 If the program requires **disk images** to work (.iso, .cue, .gog), set the target as this instead:
 
 ```
-"[pathToDosboxExe]" -c "mount c [pathToProgramDir]" -c "imgmount d [listOfPathsToDiskImages] 
--t iso" [programExeName] -fullscreen -exit
+"[pathToDosboxExe]" -c "mount c [pathToProgramDir]" -c "imgmount d [listOfPathsToDiskImages] -t iso" [programExeName] -fullscreen -exit
 ```
 
 [[Top](Tips-&-Tricks)]
