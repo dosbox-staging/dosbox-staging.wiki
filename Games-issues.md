@@ -1,6 +1,6 @@
 - [64-bit builds](#64-bit-builds)
 - [Game is too fast/slow](#game-is-too-fastslow)
-- [Game is acting weird](#game-is-acting-weird)
+- [Game unexpected behaviour](#games-unexpected-behaviour)
 - [Setup reports "not enough space"](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
 - [Specific](#specific)
@@ -31,6 +31,8 @@ Reinstalling the program may fix this problem.
 
 You need to install the latest Microsoft Visual C++ Redistributable for Visual Studio (**vc_redist.x64.exe**) from [here]( https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads ).
 
+[[Top](Games-issues)]
+
 ---
 # Game is too fast/slow
 
@@ -54,8 +56,10 @@ mididevice = none
 sbtype = sbpro1
 ```
 
+[[Top](Games-issues)]
+
 ---
-# Game is acting weird
+# Games unexpected behaviour
 
 ### DOS/32A
 
@@ -71,6 +75,8 @@ Another option to check is the `core` type set in your config file. When you hav
 core = normal
 ```
 
+[[Top](Games-issues)]
+
 ---
 # Screen flickering
 
@@ -82,12 +88,16 @@ Should the flickering still go on - for instance Blood v1.10+ - then try `machin
 * https://sourceforge.net/p/dosbox/bugs/530/
 * https://github.com/dosbox-staging/dosbox-staging/issues/366
 
+[[Top](Games-issues)]
+
 ---
 # Setup reports "not enough space"
 A larger `C:` drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure DOSBox Staging with a hard-drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (mind the quotes!):
 ```
 $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
+
+[[Top](Games-issues)]
 
 ---
 # Specific
