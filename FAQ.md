@@ -94,9 +94,7 @@ B
 C
 ```
 
-### References
-- https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534
-- https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315
+[[Reference1](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534)] [[Reference2](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315)]
 
 ---
 # Video
