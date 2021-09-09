@@ -19,4 +19,6 @@ If the program requires **disk images** to work (.iso, .cue, .gog), set the targ
 "[pathToDosboxExe]" -c "mount c [pathToProgramDir]" -c "imgmount d [listOfPathsToDiskImages] -t iso" [programExeName] -fullscreen -exit
 ```
 
+[[Top](Tips-&-Tricks)]
+
 ---
