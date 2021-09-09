@@ -5,7 +5,7 @@
 * [Documentation](Documentation)
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html) :link:
 * [FAQ](FAQ)
-* [Tips & Tricks](Shortcuts)
+* [Tips & Tricks](Tips-&-Tricks)
 
 ### How-to's
 * Get Started
