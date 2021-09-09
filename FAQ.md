@@ -12,7 +12,7 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-  - [How to add utilities?](#how-to-add-utilities)
+  - [How to add utilities? (eg. DOSKEY, XCOPY, etc)](#how-to-add-utilities)
   - [Raspberry Pi](#raspberry-pi)
 
 ---
