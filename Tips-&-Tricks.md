@@ -1,3 +1,8 @@
+# Shortcuts
+
+thanks to @es20490446e for sharing!
+
+
 If you want to **omit** having to enter commands into DosBox each time you run a program, you can create a shortcut that does everything automatically.
 
 For that create a shortcut with its **target** set as:
