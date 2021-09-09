@@ -9,14 +9,15 @@ If you want to **omit** having to enter commands into DosBox each time you run a
 
 For that create a shortcut with its **target** set as:
 
-```ini
+```
 "[pathToDosboxExe]" "[pathToProgramExe]" -fullscreen -exit
 ```
 
 If the program requires **disk images** to work (.iso, .cue, .gog), set the target as this instead:
 
-```ini
-"[pathToDosboxExe]" -c "mount c [pathToProgramDir]" -c "imgmount d [listOfPathsToDiskImages] -t iso" [programExeName] -fullscreen -exit
+```
+"[pathToDosboxExe]" -c "mount c [pathToProgramDir]" -c "imgmount d [listOfPathsToDiskImages] 
+-t iso" [programExeName] -fullscreen -exit
 ```
 
 [[Top](Tips-&-Tricks)]
