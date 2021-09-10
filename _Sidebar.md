@@ -1,5 +1,5 @@
 ### Overview
-### [Build/Install](https://github.com/dosbox-staging/dosbox-staging/blob/master/BUILD.md)
+### [Build/Install](https://github.com/dosbox-staging/dosbox-staging#build-instructions)
 * [About](https://dosbox-staging.github.io/about/) :link:
 * [Changelog](https://dosbox-staging.github.io/) :link:
 * [Documentation](Documentation)
