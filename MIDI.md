@@ -210,7 +210,7 @@ In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check w
 
 In the screen above `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
 
-### Change the MT32 model on-the-fly
+### Change the MT-32 model on-the-fly
 
 To load a different ROM the following command comes in handy (at the DOS prompt):
 ```
