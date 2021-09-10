@@ -184,7 +184,7 @@ EXIT
 
 To install the game you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
-Put the binary in your `utilities` drive (`U:`) and add the following lines to your default config file [dosbox-staging.conf](Config-file-examples#default-config-file) `[autoexec]` section:
+Put the binary in your `utilities` drive (`U:`) and add the following line to your default config file [dosbox-staging.conf](Config-file-examples#default-config-file) in the `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 ```
@@ -198,9 +198,9 @@ Run the installation process once again this time without issue.
 ---
 ### GTA
 
-**Grand Theft Auto & Grand Theft Auto: London 1969**
+**Grand Theft Auto** & **Grand Theft Auto: London 1969**
 
-It's likely both games will have the in-game screen overstretched or cut off somehow. Simply press `F11` to bring the resolution screen to pick one that will work just fine with your setup. The good news is the setting will be automatically saved hence no need to redo the same operation each time you play the games.
+It's likely both games will have the in-game screen overstretched or cut off somehow. Simply press `F11` to bring the resolution screen to pick one that will work just fine with your setup. The good news is the setting will be automatically saved hence no need to redo the same operation each time you run the game.
 
 **Grand Theft Auto: London 1969**
 
