@@ -212,7 +212,7 @@ In the screen above `mt32_107` is the user's selected model. The green highlight
 
 ### Change the MT-32 model on-the-fly
 
-To load a different ROM the following command comes in handy (at the DOS prompt):
+To load a different ROM the following set of commands comes in handy (at the DOS prompt):
 ```
 config -set "mt32 model=mt32_old"
 config -set "midi mididevice=mt32"
