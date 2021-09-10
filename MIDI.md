@@ -46,9 +46,9 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 ### mt32emu (LA)
 
-Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is not endorsed by or affiliated with the [Roland Corporation](https://www.roland.com/).
+Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is _not endorsed_ by or affiliated with the [Roland Corporation](https://www.roland.com/).
 
-DOSBox Staging now comes with [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) built-in. To use this feature, you will need to provide a set of ROM files dumped from the hardware. The configuration section below discussed these details.
+DOSBox Staging now comes with [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) built-in by default. Yet to use that synthesizer, you will have to provide a set of valid ROM files dumped from the hardware. The [configuration section](#mt32emu) below will help you with the details.
 
 ### FluidSynth (GM)
 
