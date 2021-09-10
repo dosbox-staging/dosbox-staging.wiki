@@ -9,6 +9,8 @@
   - [Chessmaster 3000](#chessmaster-3000)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Fifa 96](#fifa-96)
+  - [Flashback](#flashback)
+  - [GTA/GTA "London"](#gta)
   - [Hammer of the Gods](#hammer-of-the-gods)
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
@@ -174,6 +176,43 @@ D:
 FIFA96.EXE -PC:\FIFA96
 EXIT
 ```
+
+[[Top](Games-issues)]
+
+---
+### Flashback
+
+To install the game you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
+
+Put the binary in your `utilities` drive (`U:`) and add the following lines to your default config file [dosbox-staging.conf](Config-file-examples#default-config-file) `[autoexec]` section:
+```
+SET PATH=Z:;U:
+```
+
+Run the installation process once again this time without issue.
+
+**Note**: should you feel the need to, it's fine removing the utility and the above line after the installation is complete.
+
+[[Top](Games-issues)]
+
+---
+### GTA
+
+**Grand Theft Auto & Grand Theft Auto: London 1969**
+
+It's likely both games will have the in-game screen overstretched or cut off somehow. Simply press `F11` to bring the resolution screen to pick one that will work just fine with your setup. The good news is the setting will be automatically saved hence no need to redo the same operation each time you play the games.
+
+**Grand Theft Auto: London 1969**
+
+To install the addon you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Put the binary in your `utilities` drive (`U:`) and add the following lines to your default config file [dosbox-staging.conf](Config-file-examples#default-config-file) `[autoexec]` section:
+```
+SET PATH=Z:;U:
+SET COPYCMD=/Y
+```
+
+Run the installation process once again this time without further issue.
+
+**Note**: should you feel the need to, it's fine removing the utility and the above lines after the installation is over.
 
 [[Top](Games-issues)]
 
