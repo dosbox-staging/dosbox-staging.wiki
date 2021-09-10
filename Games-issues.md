@@ -189,7 +189,7 @@ Put the binary in your `utilities` drive (`U:`) and add the following line to yo
 SET PATH=Z:;U:
 ```
 
-Run the installation process once again this time without issue.
+Make sure this `U:` drive is mounted and run the installation process once again this time without issue.
 
 **Note**: should you feel the need to, it's fine removing the utility and the above line after the installation is complete.
 
@@ -210,7 +210,7 @@ SET PATH=Z:;U:
 SET COPYCMD=/Y
 ```
 
-Run the installation process once again this time without further issue.
+Make sure this `U:` drive is mounted and run the installation process once again this time without further issue.
 
 **Note**: should you feel the need to, it's fine removing the utility and the above lines after the installation is over.
 
