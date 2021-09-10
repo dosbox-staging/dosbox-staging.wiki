@@ -20,7 +20,7 @@ MIXER CDAUDIO 70
 CALL WIPEOUT.BAT
 EXIT
 ```
-[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/474)
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/474)]
 
 [[Top](Sound-issues)]
 
@@ -34,9 +34,9 @@ Open SETUP.INI and under [MIDISETTINGS] modify line with Device011 to Device011 
 0x220, 0x230, 0x240. This will add more ports to Gravis UltraSound when you pick it 
 up for MIDI in setup and set default port to 240.
 
-**Don't run ultramid.exe!**
+**Don't run ULTRAMID.EXE!**
 
-IMPORTANT! Run loadpats.exe located in game folder always before running setup or game. 
+IMPORTANT! Run LOADPATS.EXE located in game folder always before running setup or game. 
 Run setup and pick Gravis UltraSound for MIDI which should now default to port 240. 
 Test midi to see if it works.
 ```
@@ -53,7 +53,7 @@ Test midi to see if it works.
 ### Note
 Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfectly suitable without loss in quality or risking this startup 'pop' side-effect. The **only games** that need `sbtype = sb16` or `gus` are [these games](Games-that-play-16-bit-audio) that play 16-bit audio.
 
-[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)]
 
 [[Top](Sound-issues)]
 ---
