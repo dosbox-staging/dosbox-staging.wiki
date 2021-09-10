@@ -56,4 +56,5 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)]
 
 [[Top](Sound-issues)]
+
 ---
