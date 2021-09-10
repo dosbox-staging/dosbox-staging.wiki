@@ -20,8 +20,9 @@ MIXER CDAUDIO 70
 CALL WIPEOUT.BAT
 EXIT
 ```
-### Reference
-* https://github.com/dosbox-staging/dosbox-staging/issues/474
+[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/474)
+
+[[Top](Sound-issues)]
 
 ---
 
@@ -40,6 +41,8 @@ Run setup and pick Gravis UltraSound for MIDI which should now default to port 2
 Test midi to see if it works.
 ```
 
+[[Top](Sound-issues)]
+
 ---
 # Sound Blaster-specific
 
@@ -50,7 +53,7 @@ Test midi to see if it works.
 ### Note
 Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfectly suitable without loss in quality or risking this startup 'pop' side-effect. The **only games** that need `sbtype = sb16` or `gus` are [these games](Games-that-play-16-bit-audio) that play 16-bit audio.
 
-### Reference
-* https://github.com/dosbox-staging/dosbox-staging/issues/407
+[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)
 
+[[Top](Sound-issues)]
 ---
