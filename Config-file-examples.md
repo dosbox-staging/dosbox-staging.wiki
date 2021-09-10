@@ -29,6 +29,8 @@ To run a game (or a program), simply type in the following command:
 $ ./dosbox -userconf -conf <game_name>.conf
 ```
 
+[[Top](Config-file-examples)]
+
 ---
 
 # Default config file
@@ -174,6 +176,8 @@ ipx = false
 ```
 </details>
 
+[[Top](Config-file-examples)]
+
 ---
 # Game specific config files
 
@@ -201,6 +205,8 @@ CALL GENIE.BAT
 EXIT
 ```
 </details>
+
+[[Top](Config-file-examples)]
 
 ---
 ## Another World
@@ -236,6 +242,8 @@ EXIT
 ```
 </details>
 
+[[Top](Config-file-examples)]
+
 ---
 ## Doom
 * ensure to have a [default config file](#default-config-file)
@@ -263,6 +271,8 @@ DOOM.EXE
 EXIT
 ```
 </details>
+
+[[Top](Config-file-examples)]
 
 ---
 ## Dune 2
@@ -298,6 +308,8 @@ EXIT
 ```
 </details>
 
+[[Top](Config-file-examples)]
+
 ---
 ## Mad Dog II
 * ensure to have a [default config file](#default-config-file)
@@ -327,6 +339,8 @@ EXIT
 ```
 </details>
 
+[[Top](Config-file-examples)]
+
 ---
 ## One Must Fall 2097
 * ensure to have a [default config file](#default-config-file)
@@ -353,6 +367,8 @@ OMF.EXE
 EXIT
 ```
 </details>
+
+[[Top](Config-file-examples)]
 
 ---
 ## Pył
@@ -417,6 +433,8 @@ Game options:
 ```
 </details>
 
+[[Top](Config-file-examples)]
+
 ---
 ## Rise of the Triad: Dark War
 * ensure to have a [default config file](#default-config-file)
@@ -445,6 +463,8 @@ ROTT.EXE
 EXIT
 ```
 </details>
+
+[[Top](Config-file-examples)]
 
 ---
 ## Under a Killing Moon
@@ -478,6 +498,8 @@ MOON.EXE
 EXIT
 ```
 </details>
+
+[[Top](Config-file-examples)]
 
 ---
 ## Wing Commander 2
@@ -516,6 +538,8 @@ EXIT
 ```
 </details>
 
+[[Top](Config-file-examples)]
+
 ---
 ## Wolfenstein 3D
 * ensure to have a [default config file](#default-config-file)
@@ -544,6 +568,8 @@ EXIT
 ```
 </details>
 
+[[Top](Config-file-examples)]
+
 ---
 ## Worms (CD)
 * ensure to have a [default config file](#default-config-file)
@@ -569,5 +595,7 @@ WORMS.EXE
 EXIT
 ```
 </details>
+
+[[Top](Config-file-examples)]
 
 ---
