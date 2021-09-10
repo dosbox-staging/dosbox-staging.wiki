@@ -9,7 +9,7 @@
 - [Configuration](#configuration)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
-    - [Change the MT-32 model on-the-fly](#change-the-mt32-model-on-the-fly)
+    - [Change the MT-32 model on-the-fly](#change-the-mt-32-model-on-the-fly)
   - [Fluidsynth](#fluidsynth)
     - [Output Levels](#fluidsynth-output-levels)
 - [References](#references)
