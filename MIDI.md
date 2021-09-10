@@ -288,3 +288,5 @@ When you exit a MIDI game, the console output will indicate the maximum MIDI lev
 * https://github.com/dosbox-staging/dosbox-staging/issues/646
 * https://github.com/dosbox-staging/dosbox-staging/issues/257
 * https://github.com/dosbox-staging/dosbox-staging/issues/964
+
+---
