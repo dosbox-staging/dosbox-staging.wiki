@@ -138,7 +138,7 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 ---
 # Miscellaneous
 
-## Does the `ver=` setting just do the same thing as typing `VER` inside DOS?
+## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
