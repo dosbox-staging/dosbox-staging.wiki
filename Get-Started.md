@@ -1,11 +1,12 @@
 - [Introduction](#introduction)
 
 
+stub stub stub
 
 ---
 # Introduction
 
-Idea of this section is to get you there:
+Give guidance to newcomers // keep things tidy // conf files just a bunch of text lines // easy to maintain // easy to debug // easy to integrate with a frontend //
 
 ![nicedosorg](https://user-images.githubusercontent.com/8100500/132851568-f60ac1fe-20ad-47c5-9034-163087991940.png)
 
