@@ -42,6 +42,8 @@ A console message will describe the version of ROM being used, for example:
 MT32: Initialized CM-32L/LAPC-I Control v1.02
 ```
 
+[[Top](FAQ)]
+
 ---
 # Configuration
 
@@ -94,7 +96,9 @@ B
 C
 ```
 
-[[Reference1](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534)] [[Reference2](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315)]
+[[Reference #1](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534)] | [[Reference #2](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315)]
+
+[[Top](FAQ)]
 
 ---
 # Video
@@ -123,17 +127,18 @@ Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in bo
 * Yes, in that both images will be scaled to nearest neighbour.
 * No, in that `output = opengl` means the DOS output will be processed using OpenGL routines, and the selected `glshader` will be applied. Whereas `output = texture` means the DOS output will be processed using SDL's routines, so `glshaders` won't be applied.
 
-### Reference 
-* https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875871171
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875871171)]
 
 ## Is a scaler needed or ignored if using `windowresolution = large`?
 
 For standard scaling, set `scaler = none` and let it be done in hardware instead (the only remaining use for scaler is for people who still want to use things like 2xsai, super2xsai, supereagle, etc..). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875878402)]
 
+[[Top](FAQ)]
+
 ---
 # Miscellaneous
 
-## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
+## Does the `ver=` setting just do the same thing as typing `VER` inside DOS?
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
@@ -183,5 +188,7 @@ With DOSBox Staging prior to 0.78 on a **Pi4** without overclock (stock) it was 
 [cpu]
 cycles = 35000
 ```
+
+[[Top](FAQ)]
 
 ---
