@@ -215,7 +215,7 @@ In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check w
 
 In the screen above, `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
 
-Note that *both* the control and PCM ROMs need to be present for a given model. If some models could not be detected, or you're getting **Failed to find ROMs for model <model_name>** error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
+Note that *both* the control and PCM ROMs need to be present for a given model. If some model could not be detected, or you're getting **Failed to find ROMs for model <model_name>** error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
 
 
 ### Change the MT-32 model on-the-fly
