@@ -202,13 +202,21 @@ _Versioned_ ROMs are part of the [MAME](https://en.wikipedia.org/wiki/MAME) [vid
 | MT-32 v1.04 | mt32_104 | mt32_1.0.4.ic26.bin, mt32_1.0.4.ic27.bin |
 | MT-32 BlueRidge | mt32_bluer | blue_ridge__mt32a.bin, blue_ridge__mt32b.bin |
 
+| Model | PCM ROMs |
+| --- | --- |
+| MT-32 (all versions) | r15449121.ic37.bin, r15179844.ic21.bin, r15179845.ic22.bin
+| CM-32L (all versions) | r15179945.ic8.bin |
+
 </details>
 
 In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and currently used. This should translate into:
 
 ![](https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png)
 
-In the screen above `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
+In the screen above, `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
+
+Note that *both* the control and PCM ROMs need to be present for a given model. If some models could not be detected, or you're getting **Failed to find ROMs for model <model_name>** error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
+
 
 ### Change the MT-32 model on-the-fly
 
