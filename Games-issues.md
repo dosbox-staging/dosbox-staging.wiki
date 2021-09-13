@@ -145,9 +145,9 @@ Thanks to @GranMinigun and @Grounded0 for sharing.
 
 The below is valid for the Deluxe version as well. Should the game run poorly (slowdowns, delay with sound effects, etc) then try one of the following option.
 
-1. comment out the first line of `CONQUEST.BAT` (add the `#` character at the beginning of a line):
+1. comment out the first line of `CONQUEST.BAT` (in DOS it's done by adding `REM` at the beginning of a line):
 ```
-#set DOS4GVM=MAXMEM#16000000
+REM set DOS4GVM=MAXMEM#16000000
 cnwmain
 ```
 2. simply run the game with `CNWMAIN.EXE` instead.
