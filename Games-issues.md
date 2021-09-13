@@ -7,6 +7,7 @@
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
+  - [Conquest of the New World](#conquest-of-the-new-world)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
@@ -134,6 +135,22 @@ EXIT
 ### Chessmaster 3000
 
 Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/902)]
+
+[[Top](Games-issues)]
+
+---
+### Conquest of the New World
+
+Thanks to @GranMinigun and @Grounded0 for sharing.
+
+The below is valid for the Deluxe version as well. Should the game run poorly (slowdowns, delay with sound effects, etc) then try one of the following option.
+
+1. comment out the first line of `CONQUEST.BAT` (add the `#` character at the beginning of a line):
+```
+#set DOS4GVM=MAXMEM#16000000
+cnwmain
+```
+2. simply run the game with `CNWMAIN.EXE` instead.
 
 [[Top](Games-issues)]
 
