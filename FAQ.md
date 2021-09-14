@@ -12,7 +12,6 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-  - [How to add utilities? (eg. DOSKEY, XCOPY, etc)](#how-to-add-utilities)
   - [Raspberry Pi](#raspberry-pi)
 
 ---
@@ -141,28 +140,6 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 ## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
-
-## How to add utilities?
-
-You can run your favourite command-line helper utilities with DOSBox Staging. Let's take DOSKEY as an example to illustrate this case. 
-
-1. First download @Wengier's enhanced DOSKEY [here](http://paulhoule.com/doskey/).
-2. Let's place it (along with any other tools) in a common utility directory (refered as `u_drive` hereafter).
-3. In your [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file)'s `[autoexec]` section mount that directory as `U:` drive and add it to your `PATH`.
-
-You should end up with:
-
-```ini
-[autoexec]
-@echo off
-mount u ~/.config/dosbox/u_drive
-set PATH=%PATH%;u:\
-LH doskey
-```
-
-Now, whenever you run DOSBox Staging, DOSKEY will be loaded in high-memory:
-
-![](https://user-images.githubusercontent.com/1557255/130299314-f1f89689-dd69-4652-8278-512ed29041ac.png)
 
 
 ## Raspberry Pi
