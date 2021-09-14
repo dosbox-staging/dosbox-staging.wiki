@@ -80,7 +80,7 @@ dosbox-staging version 0.7x
 CONFIG: Loading primary file /home/dreamer_/.config/dosbox/dosbox-staging.conf
 ```
 
-### How is autoexec handled when using multiple config files?
+### How is `[autoexec]` handled when using multiple config files?
 
 File `a.conf` has "@echo A" inside, file `b.conf` has "@echo B" inside - when user runs:
 
