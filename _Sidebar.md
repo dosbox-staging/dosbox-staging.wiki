@@ -14,6 +14,7 @@
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
+* [Utilities](Add-Utilities)
 
 ### Lists
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
