@@ -1,4 +1,4 @@
-# How to add utilities?
+# DOSKEY
 
 You can run your favourite command-line helper utilities with DOSBox Staging. Let's take [DOSKEY](https://en.wikipedia.org/wiki/DOSKEY) as an example to illustrate our case. 
 
