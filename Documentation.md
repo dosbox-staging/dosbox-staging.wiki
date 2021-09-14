@@ -8,9 +8,6 @@ Currently one of the best source to find details about parameters and settings i
 #       fullscreen: Start directly in fullscreen.
 #                   Run INTRO and see Special Keys for window control hotkeys.
 #          display: Number of display to use; values depend on OS and user settings.
-#            vsync: Synchronize with display refresh rate if supported. This can
-#                   reduce flickering and tearing, but may also impact performance.
-#       vsync_skip: Number of microseconds to allow rendering to block before skipping the next frame.
 #   fullresolution: What resolution to use for fullscreen: 'original', 'desktop'
 #                   or a fixed size (e.g. 1024x768).
 # windowresolution: Set window size when running in windowed mode:
@@ -21,6 +18,9 @@ Currently one of the best source to find details about parameters and settings i
 #                     <custom>:  Scale the window to the given dimensions in
 #                                WxH format. For example: 1024x768.
 #                                Scaling is not performed for output=surface.
+#            vsync: Synchronize with display refresh rate if supported. This can
+#                   reduce flickering and tearing, but may also impact performance.
+#       vsync_skip: Number of microseconds to allow rendering to block before skipping the next frame.
 #           output: What video system to use for output.
 #                   Possible values: surface, texture, texturenb, texturepp, opengl, openglnb, openglpp.
 # texture_renderer: Choose a renderer driver when using a texture output mode.
@@ -53,10 +53,10 @@ Currently one of the best source to find details about parameters and settings i
 
 fullscreen       = false
 display          = 0
-vsync            = false
-vsync_skip       = 7000
 fullresolution   = desktop
 windowresolution = default
+vsync            = false
+vsync_skip       = 7000
 output           = opengl
 texture_renderer = auto
 capture_mouse    = seamless middlerelease
@@ -76,6 +76,15 @@ screensaver      = auto
 #                    This value is best left at its default to avoid problems with some games,
 #                    though few games might require a higher value.
 #                    There is generally no speed advantage when raising this value.
+#          vmemsize: Video memory in MiB (1-8) or KiB (256 to 8192). 'auto' uses the default per video adapter.
+#                    Possible values: auto, 1, 2, 4, 8, 256, 512, 1024, 2048, 4096, 8192.
+#        vesa_modes: Controls the selection of VESA 1.2 and 2.0 modes offered:
+#                      compatible   A tailored selection that maximizes game compatibility.
+#                                   This is recommended along with 4 or 8 MB of video memory.
+#                      all          Offers all modes for a given video memory size, however
+#                                   some games may not use them properly (flickering) or may need
+#                                   more system memory (mem = ) to use them.
+#                    Possible values: compatible, all.
 # startup_verbosity: Controls verbosity prior to displaying the program:
 #                    Verbosity   | Splash | Welcome | Early stdout
 #                    high        |  yes   |   yes   |    yes
@@ -90,6 +99,8 @@ language          =
 machine           = svga_s3
 captures          = capture
 memsize           = 16
+vmemsize          = auto
+vesa_modes        = compatible
 startup_verbosity = high
 
 [render]
