@@ -1,6 +1,6 @@
 # DOSKEY
 
-You can run your favourite command-line helper utilities with DOSBox Staging. Let's take [DOSKEY](https://en.wikipedia.org/wiki/DOSKEY) as an example to illustrate our case. 
+You can run your favourite command-line helper utilities with DOSBox Staging.
 
 1. First download @Wengier's enhanced [DOSKEY](http://paulhoule.com/doskey/).
 2. Let's place it (along with any other tools) in a common utility directory (refered as `u_drive` hereafter).
