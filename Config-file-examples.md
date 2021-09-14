@@ -178,6 +178,11 @@ ipx = false
 ```
 </details>
 
+<details>
+  <summary>MacOS / Windows</summary>
+The default configuration file shipped with DOSBox Staging should cover most applications/gaming scenario.
+</details>
+
 [[Top](Config-file-examples)]
 
 ---
