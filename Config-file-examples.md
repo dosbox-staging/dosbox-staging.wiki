@@ -58,10 +58,10 @@ C:\>config -wc
 [sdl]
 fullscreen       = true
 display          = 0
-vsync            = true
-vsync_skip       = 7000
 fullresolution   = desktop
 windowresolution = default
+vsync            = true
+vsync_skip       = 9000
 output           = texturenb
 texture_renderer = opengles2
 capture_mouse    = onstart middlerelease
@@ -74,9 +74,11 @@ screensaver      = auto
 
 [dosbox]
 language          = 
-machine           = vesa_nolfb
+machine           = svga_s3
 captures          = capture
 memsize           = 16
+vmemsize          = 4
+vesa_modes        = compatible
 startup_verbosity = quiet
 
 [render]
@@ -126,7 +128,7 @@ gus      = false
 gusbase  = 240
 gusirq   = 5
 gusdma   = 3
-ultradir = u:\ultrasnd
+ultradir = U:\ULTRASND
 
 [innovation]
 sidmodel   = none
@@ -142,7 +144,7 @@ zero_offset    = auto
 tandy          = off
 tandyrate      = 44100
 disney         = false
-ps1audio    = false
+ps1audio       = false
 
 [joystick]
 joysticktype  = auto
