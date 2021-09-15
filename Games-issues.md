@@ -1,7 +1,7 @@
 - [64-bit builds](#64-bit-builds)
 - [Game is too fast/slow](#game-is-too-fastslow)
 - [Game unexpected behaviour](#games-unexpected-behaviour)
-- [Setup reports "not enough space"](#setup-reports-not-enough-space)
+- [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
 - [Specific](#specific)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
@@ -95,7 +95,7 @@ Should the flickering still go on - for instance Blood v1.10+ - then try `machin
 
 ---
 # Setup reports "not enough space"
-A larger `C:` drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure DOSBox Staging with a hard-drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (mind the quotes!):
+A larger `C:` drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure DOSBox Staging with a hard-drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (**mind the quotes!**):
 ```
 $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
