@@ -32,7 +32,6 @@ Any key or combination can be changed using the keymapper (CTRL-F1).
 
 **Note to Mac users**: If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to `System Preferences > Keyboard`, going to the Keyboard area, and checking the `Use all F1, F2, etc` box. 
 
+[[Reference#1](https://github.com/dosbox-staging/dosbox-staging/pull/697)] | [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/585)]
+
 ---
-# References:
-* https://github.com/dosbox-staging/dosbox-staging/pull/697
-* https://github.com/dosbox-staging/dosbox-staging/issues/585
