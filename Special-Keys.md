@@ -1,6 +1,5 @@
 - [Keymapper](#keymapper)
 - [Default binding](#default-binding)
-- [References](#references)
 
 ---
 # Keymapper
