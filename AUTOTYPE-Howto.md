@@ -1,10 +1,4 @@
-- [Introduction](#introduction)
-- [Usage](#usage)
-- [Alternative](#alternative)
-- [References](#references)
-
----
-# Introduction
+# Descripttion
 `AUTOTYPE` performs scripted keyboard entry into the running DOS program.
 
 Some immediate uses included:
@@ -42,6 +36,6 @@ SCANCODE.COM D2.61 Escape D1.61 Enter D4.44 Enter Enter
 call CONSP.BAT
 ```
 
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/940#issuecomment-798978276)]
+
 ---
-# References
-* https://github.com/dosbox-staging/dosbox-staging/issues/940
