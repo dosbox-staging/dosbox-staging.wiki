@@ -81,7 +81,7 @@ language          =
 machine           = svga_s3
 captures          = capture
 memsize           = 16
-vmemsize          = 4
+vmemsize          = auto
 vesa_modes        = compatible
 startup_verbosity = quiet
 
