@@ -13,7 +13,7 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-  - [My files/directories are not listed/updated](#my-filesdirectories-are-not-listedupdatedi)
+  - [My files/directories are not listed/updated](#my-filesdirectories-are-not-listedupdated)
   - [Raspberry Pi](#raspberry-pi)
   - [Shortcuts](#shortcuts)
 
@@ -164,7 +164,7 @@ C:\>rescan
 ```
 
 ### `CTRL+F4`
-Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. It's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) as for cycling through mounted CD/disk images using [`IMGMOUNT`](https://github.com/dosbox-staging/dosbox-staging/wiki/Imgmount).
+Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. Note it's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) as for cycling through mounted CD/disk images using [`IMGMOUNT`](https://github.com/dosbox-staging/dosbox-staging/wiki/Imgmount).
 
 ### mount folder as floppy
 Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). Please do note there are potential drawbacks with this method.
