@@ -1,6 +1,8 @@
 - [Introduction](#introduction)
 - [Default config file](#default-config-file)
-- [Game specific config files](#game-specific-config-files)
+<details>
+  <summary>List of game-specific config files</summary>
+
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
   - [Another World/Out of This World](#another-world)
   - [Doom](#doom)
@@ -13,6 +15,8 @@
   - [Wing Commander 2](#wing-commander-2)
   - [Wolfenstein 3D](#wolfenstein-3d)
   - [Worms](#worms-cd)
+
+</details>
 
 ---
 # Introduction
