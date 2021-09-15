@@ -1,5 +1,5 @@
 - [Introduction](#introduction)
-- [LS](#LS)
+- [ls](#ls)
 
 ---
 # Introduction
@@ -7,9 +7,9 @@
 In order to facilitate the file-system navigation under DOS, some popular GNU commands have been implemented. Those should work roughly the same way as on a GNU system even if the intent is not to have a 100% match.
 
 ---
-# LS
+# ls
 
-Simply list all files, the same way [DIR](https://github.com/dosbox-staging/dosbox-staging/wiki/DIR-Command) command does, except for formatting and skipping most switches.
+List all files, the same way [DIR](DIR-Command) command does, except for formatting and skipping most switches.
 
 Use _uppercase_ for directories and _lowercase_ for files (same way Norton Commander differentiates between files and directories). Use blue colour for directories (the same way [GNU ls](https://en.wikipedia.org/wiki/Ls) does by default).
 
@@ -23,7 +23,7 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 
 ![](https://user-images.githubusercontent.com/3967/82702082-9ac41280-9c71-11ea-8b6e-44b28b5fb384.png)
 
+
+[[Reference#1](https://github.com/dosbox-staging/dosbox-staging/pull/390)] | [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/pull/505)]
+
 ---
-### References
-* https://github.com/dosbox-staging/dosbox-staging/pull/390
-* https://github.com/dosbox-staging/dosbox-staging/pull/505
