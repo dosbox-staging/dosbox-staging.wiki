@@ -26,4 +26,6 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 
 [[Reference#1](https://github.com/dosbox-staging/dosbox-staging/pull/390)] | [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/pull/505)]
 
+[[Top](GNU-Commands)]
+
 ---
