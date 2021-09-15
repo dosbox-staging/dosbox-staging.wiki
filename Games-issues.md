@@ -3,7 +3,7 @@
 - [Game unexpected behaviour](#games-unexpected-behaviour)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
-- [Specific](#specific)
+- Specific
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
