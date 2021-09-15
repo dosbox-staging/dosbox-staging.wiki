@@ -1,5 +1,5 @@
 - [Introduction](#introduction)
-- [ls](#ls)
+- [`ls`](#ls)
 
 ---
 # Introduction
@@ -7,7 +7,7 @@
 In order to facilitate the file-system navigation under DOS, some popular GNU commands have been implemented. Those should work roughly the same way as on a GNU system even if the intent is not to have a 100% match.
 
 ---
-# ls
+# `ls`
 
 List all files, the same way [DIR](DIR-Command) command does, except for formatting and skipping most switches.
 
