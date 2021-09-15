@@ -13,8 +13,8 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-    - [Raspberry Pi](#raspberry-pi)
-    - [Shortcuts](#shortcuts)
+  - [Raspberry Pi](#raspberry-pi)
+  - [Shortcuts](#shortcuts)
 
 ---
 # Audio
