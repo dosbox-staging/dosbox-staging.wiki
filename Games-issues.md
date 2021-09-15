@@ -3,7 +3,9 @@
 - [Game unexpected behaviour](#games-unexpected-behaviour)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
-- Specific
+<details>
+  <summary>List of game-specific issues</summary>
+
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
@@ -22,6 +24,8 @@
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
+
+</details>
 
 ---
 # 64-bit builds
