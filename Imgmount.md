@@ -1,8 +1,3 @@
-- [Introduction](#introduction)
-- [Usage](#usage)
-- [Reference](#reference)
-
----
 # Introduction
 Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The following are valid image types:
 
@@ -21,6 +16,6 @@ Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The followin
 * [CTRL+F4](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys) swaps and mounts the next CDROM-SET or IMAGEFILE, if provided.
 * `-fs none` should be used with a blank image for fdisking in DOS.
 
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/577)]
+
 ---
-# Reference
-* https://github.com/dosbox-staging/dosbox-staging/pull/577
