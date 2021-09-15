@@ -167,7 +167,7 @@ C:\>rescan
 Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. Note it's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) as for cycling through mounted CD/disk images using [`IMGMOUNT`](https://github.com/dosbox-staging/dosbox-staging/wiki/Imgmount).
 
 ### mount folder as floppy
-Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). Please do note there are potential drawbacks with this method.
+Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). In short the cache is not used for floppy drives. Please do note there are **potential drawbacks** with this method.
 
 
 ## Raspberry Pi
