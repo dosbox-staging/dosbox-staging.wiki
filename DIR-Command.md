@@ -1,8 +1,3 @@
-- [Introduction](#introduction)
-- [Usage](#usage)
-- [Reference](#reference)
-
----
 # Introduction
 Displays a list of files and subdirectories in a directory. It is one of the basic commands to help navigate the file system.
 
@@ -31,6 +26,6 @@ For instance you could easily list any text and batch files (filename extension 
 C:\>dir *.txt
 ```
 
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/506)]
 
-# Reference
-* https://github.com/dosbox-staging/dosbox-staging/pull/506
+---
