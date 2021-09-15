@@ -1,8 +1,8 @@
 - [64-bit builds](#64-bit-builds)
 - [Game is too fast/slow](#game-is-too-fastslow)
 - [Game unexpected behaviour](#games-unexpected-behaviour)
+- [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
-- [Setup/install process takes forever](#setupinstall-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 <details>
   <summary>List of game-specific issues</summary>
@@ -86,7 +86,7 @@ core = normal
 [[Top](Games-issues)]
 
 ---
-# Setup/install process takes forever
+# Install/Setup process takes forever
 
 Thanks to @GranMinigun and @kcgen for their help.
 
