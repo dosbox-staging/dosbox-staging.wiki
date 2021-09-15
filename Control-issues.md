@@ -10,4 +10,6 @@ Whenever you map the trigger buttons of DualShock 4 to SHIFT (for instance to lo
 key_lshift "stick_0 axis 4 1" 
 ```
 
+[[Top](Control-issues)]
+
 ---
