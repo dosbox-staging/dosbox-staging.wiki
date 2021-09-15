@@ -183,7 +183,7 @@ thanks to @es20490446e for sharing!
 
 DOSBox and DOSBox Staging in general allow for a large variety of setups in order to run DOS programs without having to type the same commands all the time. Using _shortcuts_ from your Operating System could be a solution.
 
-For instance you could try to create a shortcut with a **target** set as:
+For instance try to create a shortcut with a **target** set as:
 
 ```
 "<pathToDosboxExe>" "<pathToProgramExe>" -fullscreen -exit
