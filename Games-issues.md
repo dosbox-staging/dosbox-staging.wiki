@@ -2,6 +2,7 @@
 - [Game is too fast/slow](#game-is-too-fastslow)
 - [Game unexpected behaviour](#games-unexpected-behaviour)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
+- [Setup/install process takes forever](#setupinstall-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 <details>
   <summary>List of game-specific issues</summary>
@@ -81,6 +82,30 @@ Another option to check is the `core` type set in your config file. When you hav
 [cpu]
 core = normal
 ```
+
+[[Top](Games-issues)]
+
+---
+# Setup/install process takes forever
+
+Thanks to @GranMinigun and @kcgen for their help.
+
+Should a game take a very long time (eg. more than 30mn) to install or for a patch to apply then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) to `cycles=max`. Or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
+
+```
+C:\>cycles max
+C:\>INSTALL.EXE
+```
+
+Games impacted: **Blood**, **Conquest of the new World**, **Redneck Rampage**, **Redneck Rampage Rides Again**, etc.
+
+To dive a bit deeper, in that specific scenario having `cycles=auto` is not producing expected result given (most) installation executables do run in [real-mode](https://en.wikipedia.org/wiki/Real_mode). For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
+* Is DOS running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)? Yes > then `cycles=3000`
+* Is DOS in [protected mode](https://en.wikipedia.org/wiki/Protected_mode)? (ie. DOS32/A or DOS4/GW) then `cycles=max`
+
+Below you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set the cycles count to `3000` (the executable is running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)).
+
+![unknown](https://user-images.githubusercontent.com/8100500/133436536-29610550-a518-4c1a-beae-6bc26e17f212.png)
 
 [[Top](Games-issues)]
 
