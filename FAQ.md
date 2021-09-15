@@ -13,6 +13,7 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
+  - [My files/directories are not listed/updated](#my-filesdirectories-are-not-listedupdatedi)
   - [Raspberry Pi](#raspberry-pi)
   - [Shortcuts](#shortcuts)
 
@@ -152,26 +153,44 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
+## My files/directories are not listed/updated
+
+While working in **DOS mode** (the famous `C:\>` prompt) it's possible to add/remove files or directories from the _host_ Operating System at the same time. For instance you're installing a game which takes few minutes to complete. In parallel you decide to copy over a patch (eg. `patch.exe`) into the game directory from your Operating System. At the end of the installation if you go the game directory and type in the [`DIR`](https://github.com/dosbox-staging/dosbox-staging/wiki/DIR-Command) command `patch.exe` will not be listed there. For it to be listed you'll have **to refresh the DOS drive's cache**. You have several ways to accomplish such task.
+
+### `rescan` 
+The `rescan` command will force DOSBox to re-read the directory structure. At the DOS prompt simply enter this command:
+```
+C:\>rescan
+```
+
+### `CTRL+F4`
+Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. It's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) as for cycling through mounted CD/disk images using [`IMGMOUNT`](https://github.com/dosbox-staging/dosbox-staging/wiki/Imgmount).
+
+### mount folder as floppy
+Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). Please do note there are potential drawbacks with this method.
+
 
 ## Raspberry Pi
-It's worth mentioning that prior to DOSBox Staging 0.78 it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release 0.78 a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you'll have to set a fixed amount of cycles instead. Check that [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) for some examples.
+It's worth mentioning that prior to DOSBox Staging 0.78 it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release 0.78 a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you have no choice but to set a fixed amount of cycles instead. Check that [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) for examples.
 
 ### Pi3B+
-With DOSBox Staging on a **Pi3B+** without overclock (stock) it's possible to get up to **34000 cycles**. Meaning a solid equivalent of a 486DX2 or even Pentium 60 according to [that page](https://www.dosbox.com/wiki/Performance). Below a typical `cpu` setting working with majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
+With DOSBox Staging on a **Pi3B+** with no overclock (stock) it's possible to get up to **34000 cycles**. Meaning a rough equivalent of a 486DX2 according to [that page](https://www.dosbox.com/wiki/Performance). Below a `cpu` setting working with majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
 
 ``` ini
 [cpu]
 cycles = max 95% limit 34000
 ```
 
-Again should a game be running **too fast or too slow** you'll have to rely on a `fixed` cycle count. Good example with Wing Commander (1 and 2):
+Again should a game be running **too fast** or **too slow** you'll have to rely on a `fixed` count of cycles. Good example with Wing Commander (1 and 2):
 ``` ini
 [cpu]
 cycles = fixed 4000
 ```
 
 ### Pi4
-With DOSBox Staging prior to 0.78 on a **Pi4** without overclock (stock) it was possible to get up to **35000 cycles**. Roughly the same as Pi3 above. For most demanding games you can have relatively decent results by setting:
+Note: with DOSBox Staging 0.78 and above, performance on this device has been greatly improved. Therefore the below is no longer valid. It is left there for the record.
+
+With DOSBox Staging **prior** to release 0.78 on a Pi4 with no overclock (stock) it was only possible to get up to **35000 cycles**. Roughly the same as a Pi3 above. For most demanding games you could have relatively decent results by setting:
 ``` ini
 [cpu]
 cycles = 35000
