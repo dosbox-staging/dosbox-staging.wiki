@@ -7,12 +7,14 @@
   - [Where is the config file?](#where-is-the-config-file)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
+  - [Update the default config file](#update-the-default-config-file)
 - Video
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-  - [Raspberry Pi](#raspberry-pi)
+    - [Raspberry Pi](#raspberry-pi)
+    - [Shortcuts](#shortcuts)
 
 ---
 # Audio
@@ -97,6 +99,15 @@ C
 
 [[Reference #1](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534)] | [[Reference #2](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315)]
 
+### Update the default config file
+
+After you upgrade your DOSBox Staging binary it's wise to update your `dosbox-staging.conf` as well. Your existing settings will be retained however extraneous comments will be dropped.
+
+You have to run DOSBox Staging first then type in the following command:
+```
+C:\>config -wc
+```
+
 [[Top](FAQ)]
 
 ---
@@ -164,6 +175,24 @@ With DOSBox Staging prior to 0.78 on a **Pi4** without overclock (stock) it was 
 ``` ini
 [cpu]
 cycles = 35000
+```
+
+## Shortcuts
+
+thanks to @es20490446e for sharing!
+
+DOSBox and DOSBox Staging in general allow for a large variety of setups in order to run DOS programs without having to type the same commands all the time. Using _shortcuts_ from your Operating System could be a solution.
+
+For instance you could try to create a shortcut with a **target** set as:
+
+```
+"<pathToDosboxExe>" "<pathToProgramExe>" -fullscreen -exit
+```
+
+Should your game or application do rely on CD/disk image(s) (`.iso`, `.cue` or `.img`), try this instead - mind the quotes:
+
+```
+"<pathToDosboxExe>" -c "mount c <pathToProgramDir>" -c "imgmount d <pathToDiskImage#1> <pathToDiskImage#2...> -t cdrom" <pathToProgramExe> -fullscreen -exit
 ```
 
 [[Top](FAQ)]
