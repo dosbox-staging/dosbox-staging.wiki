@@ -1,4 +1,4 @@
-# Introduction
+# Description
 Displays a list of files and subdirectories in a directory. It is one of the basic commands to help navigate the file system.
 
 
