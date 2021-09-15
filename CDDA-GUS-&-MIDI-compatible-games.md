@@ -4,7 +4,7 @@ The following list is not exhaustive hence feel free to participate in adding mo
 
 **If you're unsure always give **General Midi** a preference to get the best audio experience.**
 
-_**Ctrl+F**_ comes in handy to search for specific title(s).
+`Ctrl+F` comes in handy to search for specific title(s).
 
 | Game         |     [MT-32]    | [General MIDI] | "[GUS UltraMID]" | "[GUS Native]" |      CDDA     |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:        |      :---:     |     :---:     |     :---:     |
