@@ -10,7 +10,7 @@
 ---
 # Introduction
 
-Instant-launchakes place when DOSBox Staging is started with an executable (`.bat`, `.com`, or `.exe`) or directory-mount path provided on its command-line, which skips the introductory logos, banners, and other messages.
+Instant-launch takes place when DOSBox Staging is started with an executable (`.bat`, `.com`, or `.exe`) or directory-mount path provided on its command-line, which skips the introductory logos, banners, and other messages.
 
 Motivations for instant-launch are to fall in-line with all other high-quality emulators that simply "_get out of the way and start your game_", such as those supported on [RetroPie](https://retropie.org.uk/). Also to match the experience in real DOS. When you launch a game from the command prompt, Microsoft does not insert pre-popup fanfare before the game starts up ;-) 
 
