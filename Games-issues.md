@@ -69,7 +69,7 @@ sbtype = sbpro1
 ---
 # Games unexpected behaviour
 
-### DOS/32A
+### [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To)
 
 Should your games suffer from choppy FMVs, crashes, freezes, messy colors, distorted sound or even make your keyboard unresponsive (eg. Screamer 2) there's a chance you're relying on the [DOS/32A extender](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To). If that's the case simply revert back to the **DOS4GW extender** packaged with the game. This should do the trick.
 
@@ -101,7 +101,7 @@ Games impacted: **Blood**, **Conquest of the new World**, **Redneck Rampage**, *
 
 To dive a bit deeper, in that specific scenario having `cycles=auto` is not producing expected result given (most) installation executables do run in [real-mode](https://en.wikipedia.org/wiki/Real_mode). For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
 * Is DOS running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)? Yes > then `cycles=3000`
-* Is DOS in [protected mode](https://en.wikipedia.org/wiki/Protected_mode)? (ie. DOS32/A or DOS4/GW) then `cycles=max`
+* Is DOS in [protected mode](https://en.wikipedia.org/wiki/Protected_mode)? (ie. [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) or DOS4/GW) then `cycles=max`
 
 Below you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set the cycles count to `3000` (the executable is running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)).
 
