@@ -18,6 +18,7 @@
   - [Hammer of the Gods](#hammer-of-the-gods)
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
+  - [Judge Dredd](#judge-dredd)
   - [Last Express](#last-express)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Motor Mash](#motor-mash)
@@ -302,6 +303,30 @@ DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ### Hi-Octane
 
 Freeze will occur right after the introduction and whenever General MIDI is selected as music card. This is due to **a game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
+
+[[Top](Games-issues)]
+
+---
+### Judge Dredd
+
+On first launch is likely you'll get the following error message: 
+
+```
+Judge Dredd needs an extended memory manager to run. See the technical documentation for more details.
+```
+
+Adding [EMS](https://en.wikipedia.org/wiki/Expanded_memory) by setting `ems=true` will not improve the situation unfortunately. You'll have to specify the extra parameter `SET DOS16M=:4M` either from the command-line or by adding it to the `[autoexec]` section. This way:
+
+```ini
+[autoexec]
+imgmount d <path_to>/jdredd.cue -t cdrom
+mount c /my/pc/games
+C:
+CD JDREDD
+SET DOS16M=:4M
+LAW.EXE
+EXIT
+```
 
 [[Top](Games-issues)]
 
