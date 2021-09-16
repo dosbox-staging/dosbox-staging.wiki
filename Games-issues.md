@@ -315,7 +315,7 @@ On first launch is likely you'll get the following error message:
 Judge Dredd needs an extended memory manager to run. See the technical documentation for more details.
 ```
 
-Adding [EMS](https://en.wikipedia.org/wiki/Expanded_memory) by setting `ems=true` will not improve the situation unfortunately. You'll have to specify the extra parameter `SET DOS16M=:4M` either from the command-line or by adding it to the `[autoexec]` section. This way:
+You'll have to specify the extra parameter `SET DOS16M=:4M` either from the command-line or by adding it to the `[autoexec]` section. This way:
 
 ```ini
 [autoexec]
@@ -327,6 +327,8 @@ SET DOS16M=:4M
 LAW.EXE
 EXIT
 ```
+
+Also having a fixed cycles count will help the game to run at proper speed. Try with `cycles=fixed 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
 
 [[Top](Games-issues)]
 
