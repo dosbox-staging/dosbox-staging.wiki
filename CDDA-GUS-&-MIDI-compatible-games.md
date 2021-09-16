@@ -65,6 +65,7 @@
 | Dune (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | [Dune 2] | ✔️ | ❌ | ✔️ | ❌ | ❌ | `model = mt32` / GUS "MIDI" available with a patch |
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Earth 2140 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -77,6 +78,7 @@
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Whiplash |
 | FIFA (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Firestorm - Thunderhawk 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Flying Tigers 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fun Tracks | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
@@ -93,6 +95,8 @@
 | Heroes of Might and Magic | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Horde | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Humans, The | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Humans 3, The | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | In Pursuit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Inherit the Earth: Quest for the Orb | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Interpose | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -100,6 +104,7 @@
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Judge Dredd | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: Conspiracy |
 | Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -113,6 +118,7 @@
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Mars 3D | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Master of Magic | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Master of Orion | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -138,6 +144,7 @@
 | Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Psycho Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Pray for Death | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ❌ |
@@ -181,7 +188,7 @@
 | Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with `STARCON.EXE /S:mt32` |
 | Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Star Gunner | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Star Gunner | ❌ | ❌ | ❌ | ✔️ | ✔️ | [GUS Native] |
 | Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Star Trek: The Next Generation - A Final Unity | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
