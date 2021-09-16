@@ -101,7 +101,7 @@ captures          = capture
 memsize           = 16
 vmemsize          = auto
 vesa_modes        = compatible
-startup_verbosity = high
+startup_verbosity = auto
 
 [render]
 #          frameskip: How many frames DOSBox skips before drawing one.
