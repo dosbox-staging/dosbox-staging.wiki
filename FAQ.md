@@ -13,7 +13,7 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-  - [My files/directories are not listed/updated](#my-filesdirectories-are-not-listedupdated)
+  - [My files/directories are not listed/refreshed](#my-filesdirectories-are-not-listedrefreshed)
   - [Raspberry Pi](#raspberry-pi)
   - [Shortcuts](#shortcuts)
 
@@ -153,7 +153,7 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
-## My files/directories are not listed/updated
+## My files/directories are not listed/refreshed
 
 While working in **DOS mode** (the famous `C:\>` prompt) it's possible to add/remove files or directories from the _host_ Operating System at the same time. For instance you're installing a game which takes few minutes to complete. In parallel you decide to copy over a patch (eg. `patch.exe`) into the game directory from your Operating System. At the end of the installation if you go the game directory and type in the [`DIR`](https://github.com/dosbox-staging/dosbox-staging/wiki/DIR-Command) command `patch.exe` will not be listed there. For it to be listed you'll have **to refresh the DOS drive's cache**. You have several ways to accomplish such task.
 
