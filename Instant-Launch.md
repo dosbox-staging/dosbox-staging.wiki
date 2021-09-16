@@ -1,7 +1,7 @@
 - [Introduction](#introduction)
 - [Usage](#usage)
 - FAQ
-  - [`auto` startup verbosity is default](#auto-startup-verbosity-is-default)
+  - [`auto` verbosity is default](#auto-verbosity-is-default)
   - [What is _pre-executable stdout_?](#what-is-pre-executable-stdout)
   - [How are batch files handled with `quiet` startup verbosity?](#how-are-batch-files-handled-with-quiet-startup-verbosity)
   - [I'm still getting _pre-executable stdout_ even with `quiet` verbosity?](#im-still-getting-pre-executable-stdout-even-with-quiet-verbosity)
@@ -44,11 +44,9 @@ Graphically, this translates into:
 ---
 # Frequently Asked Questions
 
-### `auto` startup verbosity is default
+### `auto` verbosity is default
 
-Starting with DOSBox Staging version **0.78** the value is now being set to `auto` by default.
-
-This is equivalent to the `high` setting if DOSBox Staging was not passed an executable, and to `low` if it was.
+Starting with **DOSBox Staging version 0.78** the `startup_verbosity` parameter is now being set to `auto` by default. This value will be equivalent to the `high` setting if DOSBox Staging was not passed an executable, and to `low` if it was.
 
 ### What is _pre-executable stdout_?
 
