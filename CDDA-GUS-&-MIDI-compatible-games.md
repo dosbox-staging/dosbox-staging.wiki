@@ -188,7 +188,7 @@
 | Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with `STARCON.EXE /S:mt32` |
 | Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Star Control 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Star Gunner | ❌ | ❌ | ❌ | ✔️ | ✔️ | [GUS Native] |
+| StarGunner | ❌ | ❌ | ❌ | ✔️ | ✔️ | [GUS Native] |
 | Star Trek: 25th Anniversary | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Star Trek: Judgment Rites | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Star Trek: The Next Generation - A Final Unity | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
