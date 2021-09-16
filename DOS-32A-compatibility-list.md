@@ -56,6 +56,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Dreams to Reality | CD | dos4gw.exe | ✔️ |
 | Duke Nukem 3D | CD | duke3d.exe | ✔️❌ | Crash if General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
 | Dungeon Keeper | CD/GoG | dos4gw.exe | ✔️ |
+| Earth 2140 | CD | dos4gw.exe | ✔️ |
 | Earthworm Jim | GoG | ewj.exe | ✔️ |
 | Ecstatica | CD | dos4gw.exe | ❌  | Crash with DOS/32A |
 | Ecstatica 2 | CD | dos4gw.exe | ✔️ |
@@ -66,6 +67,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Fatal Racing | CD | fatal.exe / process.exe | ❌ | Crash with DOS/32A / Alt name: Whiplash |
 | FIFA 96 | CD | fifa96.exe | ✔️ |
 | FIFA 97 | CD | fifados.exe | ✔️ | Don't touch `dos4gw.exe` |
+| Firestorm - Thunderhawk 2 | CD | dos4gw.exe | ✔️ |
 | Fun Tracks | CD | dos4gw.exe | ✔️ | Alt name: Ignition |
 | FX Fighter | CD | dos4gw.exe | ✔️ |
 | Genewars | CD | dos4gw.exe | ✔️ |
@@ -82,6 +84,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | IndyCar Series | GoG | indycar.exe | ✔️ |
 | Jagged Alliance | CD/GoG | dos4gw.exe / ja.exe | ✔️ |
 | Jagged Alliance Deadly Games | CD/GoG | dos4gw.exe / dg.exe | ✔️ |
+| Judge Dredd | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Jungle Strike | GoG | playgdv.exe | ✔️ |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
 | Lands of Lore 2 | CD | lolg.dat | ✔️❌ | Doesn't work with patch 1.30 |
@@ -92,6 +95,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Magic Carpet | CD/GoG | dos4gw.exe | ✔️ |
 | Magic Carpet 2 | CD/GoG | dos4gw.exe | ✔️ |
 | MAX | CD/GoG | dos4gw.exe | ✔️ | Alt name: Mechanized Assault & Exploration |
+| Mars 3D | CD | dos4gw.exe | ✔️ |
 | Master of Orion 2 | CD | orion2.exe | ✔️ |
 | MDK | CD/GoG | dos4gw.exe | ✔️ |
 | MechWarrior 2 | CD | dos4gw.exe | ✔️ | 
@@ -113,6 +117,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Orion Burger | CD | burger.exe | ✔️ |
 | Pandora Directive | CD | tex4.exe | ✔️ |
 | Pizza Tycoon | GoG | pt.exe | ✔️ |
+| Pray for Death | CD | dos4gw.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
 | Privateer 2 | CD | dos4gw.exe | ✔️ | OK with patch v17 too |
@@ -150,6 +155,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | Star Trek: The Next Generation - A Final Unity | CD | sttng.ovl | ❌ | Black screen after intro |
 | Star Wars Dark Forces | CD | dos4gw.exe | ✔️ |
 | Star Wars Tie Fighter | CD | dos4gw.exe | ✔️ |
+| StarGunner | CD | stargun.exe | ✔️ |
 | Steel Panthers | GoG | steel.exe | ✔️ |
 | Stonekeep | CD | dos4gw.exe | ✔️ |
 | Street Racer | dos4gw.exe | ✔️ |
