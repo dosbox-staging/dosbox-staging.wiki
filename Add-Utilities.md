@@ -1,3 +1,15 @@
+# FreeDOS Package Manager
+
+For users needing more command line tools and utilities, we recommend [downloading the FreedDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager:
+
+![fdimples](https://user-images.githubusercontent.com/1557255/133805687-528d9827-dd0f-42f8-988a-40be5011d370.png)
+
+![fdimples-sound](https://user-images.githubusercontent.com/1557255/133805691-8bae09ef-be0b-4e49-8923-edaaaaf4dfb1.png)
+
+Excellent step-by-step instructions are provided by Jim Hall, the author of FreeDOS:
+
+http://www.freedos.org/books/get-started/june10-using-fdimples.html
+
 # DOSKEY
 
 You can run your favourite command-line helper utilities with DOSBox Staging.
