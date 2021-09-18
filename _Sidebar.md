@@ -2,7 +2,7 @@
 ### [Build/Install](https://github.com/dosbox-staging/dosbox-staging#build-instructions)
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
-* [Documentation](Documentation)
+* [Documentation](https://github.com/dosbox-staging/dosbox-staging/blob/master/README)
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [FAQ](FAQ)
 
