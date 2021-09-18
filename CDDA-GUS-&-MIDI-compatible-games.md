@@ -214,6 +214,7 @@
 | Theme Hospital | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Tie Fighter | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Time Commando | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| Time Gate: Knight's Chase | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Tomb Raider | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Track Attack | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
