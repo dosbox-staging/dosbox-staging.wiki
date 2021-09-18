@@ -174,6 +174,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 | The Smurfs | GoG | smurfs.exe | ✔️ |
 | Theme Hospital | CD/GoG | dos4gw.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
+| Time Gate: Knight's Chase | CD | dos4gw.exe | ✔️ |
 | Tomb Raider I | CD/GoG | dos4gw.exe | ✔️ |
 | Track Attack | CD | go.exe / mainloop.exe / ram.exe | ❌ | Crash with DOS/32A |
 | [Under a Killing Moon] | CD | tex3.exe or tex197.exe | ✔️ |
