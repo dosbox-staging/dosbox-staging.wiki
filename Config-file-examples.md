@@ -1,5 +1,5 @@
 - [Introduction](#introduction)
-- [Default config file](#default-config-file)
+- [Global config file](#global-config-file)
 <details>
   <summary>List of game-specific config files</summary>
 
@@ -37,9 +37,9 @@ $ ./dosbox -userconf -conf <game_name>.conf
 
 ---
 
-# Default config file
+# Global config file
 
-It's generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the below path. If there's none then it's fine to create one and copy/paste the below examples straight into it. The default config file should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
+It's generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the below path. If there's none then it's fine to create one and copy/paste the below examples straight into it. The global config file should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
 
 Depending on your system, the file can be found at the following locations:
 
@@ -49,12 +49,12 @@ Depending on your system, the file can be found at the following locations:
 
 **Note**: GNU/Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
 
-If you're updating DOSBox Staging to the latest release, it would be required to also update the `dosbox-staging.conf`. This will ensure you have all new parameters added. Your _existing settings will be retained_ however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply run: 
+If you're updating DOSBox Staging to the latest release, it would be required to also update `dosbox-staging.conf`. This will ensure you have all new parameters added. Your _existing settings will be retained_ however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply type: 
 ```
 C:\>config -wc
 ```
 
-### Default config file for various systems
+### Global config files for various systems
 <details>
   <summary>Raspberry Pi (Click to expand)</summary>
  
@@ -605,7 +605,7 @@ ipx = false
 # Game specific config files
 
 ## Al-Qadim: The Genie's Curse
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `alqadim.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
 * game does make proper use of [General MIDI](MIDI)
@@ -633,7 +633,7 @@ EXIT
 
 ---
 ## Another World
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `another.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ANOTHER`
 
@@ -669,7 +669,7 @@ EXIT
 
 ---
 ## Doom
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `doom.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/DOOM`
 * game does make proper use of [General MIDI](MIDI)
@@ -699,7 +699,7 @@ EXIT
 
 ---
 ## Dune 2
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `dune2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/DUNE2`
 * game does make proper use of [MT-32](MIDI)
@@ -735,7 +735,7 @@ EXIT
 
 ---
 ## Mad Dog II
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `maddog2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/maddog2`
 
@@ -766,7 +766,7 @@ EXIT
 
 ---
 ## One Must Fall 2097
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `omf2097.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/OMF`
 * game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#gus-native-games) natively
@@ -795,7 +795,7 @@ EXIT
 
 ---
 ## Pył
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `pyl.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/PYL`
 
@@ -860,7 +860,7 @@ Game options:
 
 ---
 ## Rise of the Triad: Dark War
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
 * game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#ultramid-games) via UltraMID
@@ -891,7 +891,7 @@ EXIT
 
 ---
 ## Under a Killing Moon
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `uakm.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/UAKM`
 * game does make proper use of [General MIDI](MIDI)
@@ -926,7 +926,7 @@ EXIT
 
 ---
 ## Wing Commander 2
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `wingc2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WINGC2`
 * game does make proper use of [MT-32](MIDI)
@@ -948,9 +948,7 @@ mididevice = mt32
 model  = mt32
 
 [dos]
-xms    = true
 ems    = true
-umb    = true
 
 [autoexec]
 mount c /home/pi/roms/pc/games
@@ -965,7 +963,7 @@ EXIT
 
 ---
 ## Wolfenstein 3D
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `wolf3d.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WOLF3D`
 * `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
@@ -995,7 +993,7 @@ EXIT
 
 ---
 ## Worms (CD)
-* ensure to have a [default config file](#default-config-file)
+* ensure to have a [global config file](#global-config-file)
 * create a dedicated `worms.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WORMS`
 * `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
