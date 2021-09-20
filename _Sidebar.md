@@ -5,6 +5,7 @@
 * [Documentation](https://github.com/dosbox-staging/dosbox-staging/blob/master/README)
 * [DOSBox 0.74-3 Manual](https://www.dosbox.com/DOSBoxManual.html)
 * [FAQ](FAQ)
+* [Tips & Tricks](Tips-&-Tricks)
 
 ### How-to's
 * Get Started
