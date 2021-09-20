@@ -605,7 +605,7 @@ ipx = false
 # Game specific config files
 
 ## Al-Qadim: The Genie's Curse
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file](Config-file-examples#global-config-file)
 * create a dedicated `alqadim.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
 * game does make proper use of [General MIDI](MIDI)
