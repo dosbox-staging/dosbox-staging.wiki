@@ -1,9 +1,20 @@
 - [Introduction](#introduction)
-- [Where to get utilities](#global-config-file)
+- [Create a `U:` drive](#create-a-u-drive)
+- [How to get utilities?](#how-to-get-utilities)
 - [Examples](#examples)
 
 ---
-# Where to get utilities
+# Introduction
+
+[[Top](Add-Utilities)]
+
+---
+# Create a `U:` drive
+
+[[Top](Add-Utilities)]
+
+---
+# How to get utilities?
 
 For users needing more command-line tools and utilities, we recommend [downloading the FreeDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager:
 
