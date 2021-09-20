@@ -63,14 +63,14 @@ Linux users can customize the parent (`.config/`) location by setting the `XDG_C
 $ ./dosbox -userconf -conf A.conf -conf B.conf
 ```
 
-1. First, your default configuration (`-userconf`) file is loaded.
-1. Second, `A.conf` is loaded, overriding any settings from your default configuration.
-1. Finally, `B.conf` is loaded, further overriding settings applied by A and the default configuration.
+1. First, your global configuration file is loaded (`-userconf`).
+1. Second, `A.conf` is loaded, overriding any settings from your global configuration.
+1. Finally, `B.conf` is loaded, further overriding settings applied by A and the global configuration.
 
 Default behavior:
 - If no `-conf` parameters are passed, then `dosbox-staging.conf` from **current working directory is used** (only this file; it doesn't matter directory is loaded as drive C or not).
-- If there's no `dosbox-staging.conf` in current working directory, then default conf file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`).
-- If default file does not exist, then a new one is generated.
+- If there's no `dosbox-staging.conf` in current working directory, then global file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`).
+- If global file does not exist, then a new one is generated.
 
 You can see exactly which files were loaded on stderr/terminal output (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
 
