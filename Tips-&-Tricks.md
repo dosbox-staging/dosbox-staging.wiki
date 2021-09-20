@@ -47,6 +47,6 @@ Should your game or application do rely on CD/disk image(s) (`.iso`, `.cue` or `
 "<pathToDosboxExe>" -c "mount c <pathToProgramDir>" -c "imgmount d <pathToDiskImage#1> <pathToDiskImage#2...> -t cdrom" <pathToProgramExe> -fullscreen -exit
 ```
 
-[[Top](FAQ)]
+[[Top](Tips-&-Tricks)]
 
 ---
