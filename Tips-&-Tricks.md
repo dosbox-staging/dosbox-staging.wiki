@@ -95,7 +95,7 @@ DUKE3D.EXE
 EXIT
 ```
 
-Have a look to the [list of games](UniVBE-compatibility-list) which present issue(s) with UniVBE loaded.
+Have a look to the [list of games](UniVBE-compatibility-list) known to present issue(s) with UniVBE loaded.
 
 [[Top](Tips-&-Tricks)]
 
