@@ -22,6 +22,7 @@
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
 * [CDDA / GUS / MIDI games](CDDA-GUS-&-MIDI-compatible-games)
 * [Special Keys](Special-Keys)
+* [UniVBE Compatibility](UniVBE-compatibility-list)
 
 ### Issues
 * [Games](Games-issues)
