@@ -81,7 +81,7 @@ U:\SDD53A\UNIVBE.EXE
 
 Now every time you run a program the driver will be loaded first and you no longer have to care about it. 
 
-## Still have issues?
+## Still have issue?
 Unfortunately some games will still have issue even with the driver properly loaded. You can experience screen flickering or even crashes. The solution in that case is **to unload** the driver before your application's executable. To do that add a line to your **local config file**. Example with Duke Nukem 3D - `duke3d.conf`:
 
 ```
