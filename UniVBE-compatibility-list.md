@@ -4,6 +4,7 @@ Please read [this section](UniVBE) to learn more about UniVBE/Scitech Display Do
 
 ❌ > game is **NOT** running fine with UniVBE/SDD5.3a loaded
 
+Compatibility list for the latest DOSBox Staging 0.77.1:
 
 |      Game    | Version(s) tested |  Status |    Comments   |
 |     :---:    |        :---:      |   :---: |     :---:     |
