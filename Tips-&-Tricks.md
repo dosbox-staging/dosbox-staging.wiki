@@ -28,6 +28,8 @@ With DOSBox Staging **prior** to release 0.78 on a Pi4 with no overclock (stock)
 cycles = 35000
 ```
 
+[[Top](Tips-&-Tricks)]
+
 ---
 # Shortcuts
 
