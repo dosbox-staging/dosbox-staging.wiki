@@ -7,7 +7,7 @@
   - [Where is the config file?](#where-is-the-config-file)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
-  - [Update the default config file](#update-the-default-config-file)
+  - [Update the global config file](#update-the-global-config-file)
 - Video
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
@@ -98,7 +98,7 @@ C
 
 [[Reference #1](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625169534)] | [[Reference #2](https://github.com/dosbox-staging/dosbox-staging/issues/326#issuecomment-625270315)]
 
-### Update the default config file
+### Update the global config file
 
 After you upgrade your DOSBox Staging binary it's wise to update your `dosbox-staging.conf` as well. Your existing settings will be retained however extraneous comments will be dropped.
 
