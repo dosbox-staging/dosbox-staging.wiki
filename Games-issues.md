@@ -91,7 +91,7 @@ core = normal
 
 Thanks to @GranMinigun and @kcgen for their help.
 
-Should a game take a very long time (eg. more than 30mn) to install or for a patch to apply then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) to `cycles=max`. Or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
+Should a game take a very long time (eg. more than 30mn) to install or for a patch to apply then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the [global config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-file) to `cycles=max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
 
 ```
 C:\>cycles max
@@ -102,7 +102,7 @@ Games impacted: **Blood**, **Conquest of the new World**, **Redneck Rampage**, *
 
 To dive a bit deeper, in that specific scenario having `cycles=auto` is not producing expected result given (most) installation executables do run in [real-mode](https://en.wikipedia.org/wiki/Real_mode). For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
 * Is DOS running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)? Yes > then `cycles=3000`
-* Is DOS in [protected mode](https://en.wikipedia.org/wiki/Protected_mode)? (ie. [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) or DOS/4GW) then `cycles=max`
+* Is DOS in [protected mode](https://en.wikipedia.org/wiki/Protected_mode)? (ie. [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) or [DOS/4GW](https://en.wikipedia.org/wiki/DOS/4G)) then `cycles=max`
 
 Below you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set the cycles count to `3000` (the executable is running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)).
 
@@ -137,7 +137,7 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 ### Atlantis: The Lost Tales
 
-The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the [default config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#default-config-file) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the [global config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-file) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
 
 [[Top](Games-issues)]
 
@@ -231,7 +231,7 @@ EXIT
 
 To install the game you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
-Put the binary in your `utilities` drive (`U:`) and add the following line to your default config file [dosbox-staging.conf](Config-file-examples#default-config-file) in the `[autoexec]` section:
+Put the binary in your `utilities` drive (`U:`) and add the following line to your global config file [dosbox-staging.conf](Config-file-examples#global-config-file) in the `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 ```
@@ -251,7 +251,7 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 **Grand Theft Auto: London 1969**
 
-To install the addon you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Put the binary in your `utilities` drive (`U:`) and add the following lines to your default config file [dosbox-staging.conf](Config-file-examples#default-config-file) `[autoexec]` section:
+To install the addon you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Put the binary in your `utilities` drive (`U:`) and add the following lines to your global config file [dosbox-staging.conf](Config-file-examples#global-config-file) `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 SET COPYCMD=/Y
