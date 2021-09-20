@@ -7,7 +7,7 @@ Please read [this section](UniVBE) to learn more about UniVBE/Scitech Display Do
 
 |      Game    | Version(s) tested |  Status |    Comments   |
 |     :---:    |        :---:      |   :---: |     :---:     |
-| Duke Nukem 3D | CD | ❌ |
+| Duke Nukem 3D | CD | ✔️ |
 | GTA | CD | ✔️ |
 | [Mortal Kombat Trilogy] | CD | ✔️ | 
 | Ripper | CD | ✔️ | Mandatory on low-spec devices (eg. Pi) otherwise choppy FMVs |
