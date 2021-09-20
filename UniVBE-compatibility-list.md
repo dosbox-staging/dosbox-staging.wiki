@@ -1,7 +1,9 @@
 Please read [this section](UniVBE) to learn more about UniVBE/Scitech Display Doctor and its benefits.
 
 **Status** means:
+
 ✔️ > game is running fine with UniVBE/SDD5.3a loaded
+
 ❌ > game is **NOT** running fine with UniVBE/SDD5.3a loaded
 
 |      Game    | Version(s) tested |  Status |    Comments   |
