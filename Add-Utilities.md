@@ -1,16 +1,23 @@
-# FreeDOS Package Manager
+- [Introduction](#introduction)
+- [Where to get utilities](#global-config-file)
+- [Examples](#examples)
 
-For users needing more command line tools and utilities, we recommend [downloading the FreedDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager:
+---
+# Where to get utilities
+
+For users needing more command-line tools and utilities, we recommend [downloading the FreeDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager:
 
 ![fdimples](https://user-images.githubusercontent.com/1557255/133805687-528d9827-dd0f-42f8-988a-40be5011d370.png)
 
 ![fdimples-sound](https://user-images.githubusercontent.com/1557255/133805691-8bae09ef-be0b-4e49-8923-edaaaaf4dfb1.png)
 
-Excellent step-by-step instructions are provided by Jim Hall, the author of FreeDOS:
+Excellent step-by-step instructions are provided by Jim Hall, the author of FreeDOS on [that page](http://www.freedos.org/books/get-started/june10-using-fdimples.html).
 
-http://www.freedos.org/books/get-started/june10-using-fdimples.html
+[[Top](Add-Utilities)]
 
-# DOSKEY
+---
+# Examples
+## DOSKEY
 
 You can run your favourite command-line helper utilities with DOSBox Staging.
 
@@ -31,5 +38,7 @@ LH doskey
 Now, whenever you run DOSBox Staging, DOSKEY will be loaded in high-memory:
 
 ![](https://user-images.githubusercontent.com/1557255/130299314-f1f89689-dd69-4652-8278-512ed29041ac.png)
+
+[[Top](Add-Utilities)]
 
 ---
