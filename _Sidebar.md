@@ -15,6 +15,7 @@
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
 * [Utilities (DOSKEY, XCOPY, etc)](Add-Utilities)
+* [UniVBE](UniVBE)
 
 ### Lists
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
