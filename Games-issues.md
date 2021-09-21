@@ -354,10 +354,6 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 ---
 ### Mortal Kombat Trilogy
 
-**Sound setup freezing**
-
-From `MKSETUP.EXE` if you try to configure sound you may experience a freeze/crash. In that case, just go to the directory the game has been installed into and run `SETSOUND.EXE`.
-
 **Framerate issue**
 
 _Thanks to @Silanda for reporting this trick and for sharing._
