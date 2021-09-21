@@ -33,7 +33,7 @@ To run a game (or a program), simply type in the following command:
 $ ./dosbox -userconf -conf <game_name>.conf
 ```
 
-Starting with DOSBox Staging **0.78** the `-userconf` parameter is now considered default and should not be specified. You just need to type:
+Starting with DOSBox Staging **0.78** the `-userconf` parameter is now default and should not be specified. Just type:
 ```
 $ ./dosbox -conf <game_name>.conf
 ```
