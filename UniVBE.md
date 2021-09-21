@@ -26,8 +26,8 @@ U:\SDD53A\UNIVBE.EXE
 
 Now every time you run a program the driver will be loaded first and you no longer have to care about it. 
 
-## Still have issue?
-Unfortunately some games will still have issue even with the driver properly loaded. You can experience screen flickering or even crashes. The solution in that case is **to unload** the driver before your application's executable. To do that add a line to your **local config file**. Example with Duke Nukem 3D - `duke3d.conf`:
+## Still having issue?
+Unfortunately some games will have issue even with the driver properly loaded. You can experience screen flickering or even crashes. The solution in that case is **to unload** the driver before your application's executable. To do that add a line to your **local config file**. Example with Duke Nukem 3D - `duke3d.conf`:
 
 ```
 [autoexec]
@@ -41,6 +41,12 @@ EXIT
 ```
 
 Have a look to the [list of games](UniVBE-compatibility-list) known to present issue(s) with UniVBE loaded.
+
+Keep in mind that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do simply run this executable from the installation folder:
+
+```
+C:\>UVCONFIG.EXE
+```
 
 [[Top](UniVBE)]
 
