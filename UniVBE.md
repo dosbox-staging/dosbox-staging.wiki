@@ -45,7 +45,7 @@ Keep an eye to the [compatibility list](UniVBE-compatibility-list).
 Remember that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run this executable from the installation folder:
 
 ```
-C:\>UVCONFIG.EXE
+U:\SDD53>UVCONFIG.EXE
 ```
 
 [[Top](UniVBE)]
