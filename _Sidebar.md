@@ -14,7 +14,7 @@
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
-* [Utilities (DOSKEY, XCOPY, etc)](Add-Utilities)
+* [Utilities (`DOSKEY`, `XCOPY`, etc)](Add-Utilities)
 * [UniVBE](UniVBE)
 
 ### Lists
@@ -31,9 +31,9 @@
 * [Controls](Control-issues)
 
 ### Commands
-* [AUTOTYPE](AUTOTYPE-Howto)
-* [DIR](DIR-Command)
-* [IMGMOUNT](Imgmount)
+* [`AUTOTYPE`](AUTOTYPE-Howto)
+* [`DIR`](DIR-Command)
+* [`IMGMOUNT`](Imgmount)
 * [GNU/Linux-style](GNU-Commands)
 
 ### Dev
