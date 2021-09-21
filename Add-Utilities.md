@@ -22,7 +22,8 @@ Let's assume you followed the example detailed on [that page](https://github.com
 
 From there you will have to tell DOSBox Staging to mount the `UTILS` directory each time you need it or you can also decide to mount it all the time by adding it to your [global config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-file). In both scenario you have to mount it the same way you would for any other drive:
 
-```
+```ini
+[autoexec]
 mount u ~/.config/dosbox/utils
 set PATH=%PATH%;u:\
 ```
