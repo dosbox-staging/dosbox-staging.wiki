@@ -16,7 +16,7 @@ cycles = max 95% limit 34000
 Again should a game be running **too fast** or **too slow** you'll have to rely on a `fixed` count of cycles. Good example with Wing Commander (1 and 2):
 ``` ini
 [cpu]
-cycles = fixed 4000
+cycles = 4000
 ```
 
 ## Pi4
