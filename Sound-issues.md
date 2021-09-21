@@ -6,7 +6,7 @@
 # CD Audio too loud/can't hear sound effects
 This is likely caused by the game trying to override DOSBox Staging mixer by setting volume via Sound Blaster. This can be disabled via `sbmixer = false`. 
 
-Wipeout (Psygnosis, 1995) is a good example. Best way to configure this game is by adding the following to your `wipeout.conf` file:
+[Wipeout](https://en.wikipedia.org/wiki/Wipeout_(video_game_series)#Wipeout) (Psygnosis, 1995) is a good example. Best way to configure this game is by adding the following to your `wipeout.conf` file:
 
 ``` ini
 [sblaster]
