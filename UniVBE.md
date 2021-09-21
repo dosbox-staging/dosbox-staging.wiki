@@ -42,7 +42,7 @@ EXIT
 
 Have a look to the [list of games](UniVBE-compatibility-list) known to present issue(s) with UniVBE loaded.
 
-Keep in mind that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do simply run this executable from the installation folder:
+Keep in mind that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run this executable from the installation folder:
 
 ```
 C:\>UVCONFIG.EXE
