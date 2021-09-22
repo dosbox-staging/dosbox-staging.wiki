@@ -27,7 +27,7 @@ The below config files follow the convention detailed in the [FAQ](https://githu
 * Second, have _**one config file per game**_ (ie. `<game_name>.conf`) in order to override some values.
 * Last, add few lines in the `[autoexec]` section at the bottom of `<game_name>.conf` to tell DOSBox Staging how to launch the game.
 
-To run a game (or a program), simply type in the following command (DOSBox Staging 0.78+):
+To run a game (or a program), simply type in the following command:
 
 ```
 $ ./dosbox -conf <game_name>.conf
