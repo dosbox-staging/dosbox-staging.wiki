@@ -14,6 +14,8 @@ One objective here is to provide guidance to users by covering the basics of ins
 
 **Note**: thanks to the flexibility of DOSBox users are free to organize their DOS environment exactly the way they want. Therefore the below guide is just a recommendation.
 
+[[Top](Get-Started)]
+
 ---
 # Prepare a DOS environment
 
@@ -32,9 +34,9 @@ You can see there are directories for each type of content, detailed hereafter.
 
 On your system, find a suitable location where to create the above directories. Feel free to change any names but the guide will stick to the above for consistency's sake. 
 
-You will notice that most files/directories do have short names. This is due to the fact DOS supported only 8 characters for the filename + 3 characters for its extension. That's why this guide will stick to the [**8.3 naming convention**](https://en.wikipedia.org/wiki/8.3_filename) to prevent any issue. If you have a file or folder with more than 8 characters it should appear on the command-line this way: `LONGNA~1`.
-
 Once you're all set, let's copy some CD images into the `isos` folder. As of typing [**Command & Conquer**](https://en.wikipedia.org/wiki/Command_%26_Conquer_(1995_video_game)) has been released for free in 2007 hence let's use it as an example. Cherry on the cake, this game comes with one of the most impressive setup of that time. For now let's create a folder named `comcon` inside of `isos` and copy the 2 CD images over there.
+
+You will notice that most files/directories do have short names. This is due to the fact DOS supported only 8 characters for the filename + 3 characters for its extension. That's why this guide will stick to the [**8.3 naming convention**](https://en.wikipedia.org/wiki/8.3_filename) to prevent any issue. If you have a file or folder with more than 8 characters it should appear on the command-line this way: `LONGNA~1`.
 
 [[Top](Get-Started)]
 
