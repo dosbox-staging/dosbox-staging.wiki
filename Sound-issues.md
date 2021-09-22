@@ -63,7 +63,7 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 
 Thanks to @Akuma-Git @LowLevelMahn and @rderooy.
 
-Some older games may require specific sound drivers to properly run. Therefor if you're facing odd behaviour with a game from [that list](https://www.vogons.org/viewtopic.php?p=895132#p895132) it's likely you'll have to either provide the required driver from your `PATH` environment or by copying it over the game directory. Luckily a Sound Driver pack is also kindly provided in the [link above](https://www.vogons.org/viewtopic.php?p=895132#p895132).
+Some games do require specific sound drivers to properly run. Therefore if you're facing an odd behaviour with a game or should a game from [that list](https://www.vogons.org/viewtopic.php?p=895132#p895132) refuses to launch it's likely you'll need to rely on a specific driver. You can either provide the required driver from your `PATH` environment or by copying it over the game directory. Luckily a **Sound Driver pack** is also kindly provided from the [link above](https://www.vogons.org/viewtopic.php?p=895132#p895132).
 
 [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/613)]
 
