@@ -1,6 +1,7 @@
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loudcant-hear-sound-effects)
 - [HMI setup with GUS](#hmi-setup-with-gus)
 - [Sound Blaster-specific](#sound-blaster-specific)
+- [Sound Drivers](#sound-drivers)
 
 ---
 # CD Audio too loud/can't hear sound effects
@@ -54,6 +55,17 @@ Test midi to see if it works.
 Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfectly suitable without loss in quality or risking this startup 'pop' side-effect. The **only games** that need `sbtype = sb16` or `gus` are [these games](Games-that-play-16-bit-audio) that play 16-bit audio.
 
 [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)]
+
+[[Top](Sound-issues)]
+
+---
+# Sound Drivers
+
+Thanks to @Akuma-Git @LowLevelMahn and @rderooy.
+
+Some older games may require specific sound drivers to properly run. Therefor if you're facing odd behaviour with a game from [that list](https://www.vogons.org/viewtopic.php?p=895132#p895132) it's likely you'll have to either provide the required driver from your `PATH` environment or by copying it over the game directory. Luckily a Sound Driver pack is also kindly provided in the [link above](https://www.vogons.org/viewtopic.php?p=895132#p895132).
+
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/613)]
 
 [[Top](Sound-issues)]
 
