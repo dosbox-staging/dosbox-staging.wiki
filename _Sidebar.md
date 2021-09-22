@@ -14,7 +14,7 @@
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
-* [Utilities (`DOSKEY`, `XCOPY`, etc)](Add-Utilities)
+* [Utilities](Add-Utilities)
 * [UniVBE](UniVBE)
 
 ### Lists
