@@ -1,6 +1,6 @@
 - [Introduction](#introduction)
 - [Prepare a DOS environment](#introduction)
-  - [Install DOSBox Staging](#install-dosbox-staging)
+  - [Install DOSBox Staging](#prepare-a-dos-environment)
   - [Configure DOSBox Staging](#configure-dosbox-staging)
 
 ---
