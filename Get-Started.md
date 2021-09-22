@@ -6,7 +6,9 @@
 ---
 # Introduction
 
-[DOS](https://en.wikipedia.org/wiki/DOS) could be intimidating to new users. This Operating System is based on a command-line where you have to type in commands to execute programs. Also it was a time where applications and games asked you to provide some "IRQ" and "DMA" numbers to get your soundcard properly set up. There were also many video modes (CGA, VGA, etc.) and resolutions (320x200, 640x400, etc.) to choose from. If you have no idea about these numbers and/or you don't know what command to enter in order to install and play DOS games then this section might be helpful. 
+[DOS](https://en.wikipedia.org/wiki/DOS) could be intimidating to new users. This Operating System is based on a command-line where you have to type in commands to execute programs. Also it was a time where applications and games asked you to provide some "IRQ" and "DMA" numbers to get your soundcard properly set up. There were also many video modes (CGA, VGA, etc.) and resolutions (320x200, 640x400, etc.) to choose from. 
+
+**If you have no idea about these numbers and/or you don't know what command to enter in order to install and play DOS games then this section might be helpful.** 
 
 One objective here is to provide guidance to users by covering the basics of installing a simple game. Another objective is to ensure users keep their DOS environment as clean as possible which will be easier to maintain. In case of issue, it will be faster to get the required debug information from such environment.
 
