@@ -230,16 +230,16 @@ EXIT
 ---
 ### Flashback
 
-To install the game you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
+To install the game you will need the [`XCOPY.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
-Put the binary in your `utilities` drive (`U:`) and add the following line to your global config file [dosbox-staging.conf](Config-file-examples#global-config-file) in the `[autoexec]` section:
+Put the binary to your utilities drive (`U:`) as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive). Then add the following line to your global config file ([`dosbox-staging.conf`](Config-file-examples#global-config-file)) under the `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 ```
 
-Make sure this `U:` drive is mounted and run the installation process once again this time without issue.
+Make sure this [`U:` drive](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive) is mounted before running the installation process once again without issue this time.
 
-**Note**: should you feel the need to, it's fine removing the utility and the above line after the installation is complete.
+**Note**: it's fine to remove the utility and the added line after installation completes.
 
 [[Top](Games-issues)]
 
@@ -252,22 +252,22 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 **Grand Theft Auto: London 1969**
 
-To install the addon you'll have to get the [XCOPY.EXE](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Put the binary in your `utilities` drive (`U:`) and add the following lines to your global config file [dosbox-staging.conf](Config-file-examples#global-config-file) `[autoexec]` section:
+To install the addon you'll have to get the [`XCOPY.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Copy the binary over your utilities drive (`U:`) as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive). Then add the following lines to your global config file ([dosbox-staging.conf](Config-file-examples#global-config-file)) below the `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 SET COPYCMD=/Y
 ```
 
-Make sure this `U:` drive is mounted and run the installation process once again this time without further issue.
+Make sure this [`U:` drive](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive) is mounted before running the installation process once again without issue this time.
 
-**Note**: should you feel the need to, it's fine removing the utility and the above lines after the installation is over.
+**Note**: it's fine to delete the utility and the aforementioned lines once the installation is done.
 
 [[Top](Games-issues)]
 
 ---
 ### Hammer of the Gods
 
-NetBIOS multiplayer doesn't work. Hammer of the Gods for some reason doesn't detect loaded Novell NetBIOS driver. From the game's installation manual:
+NetBIOS multiplayer doesn't work. Hammer of the Gods for some reason doesn't detect loaded [Novell NetBIOS](https://en.wikipedia.org/wiki/NetBIOS) driver. From the game's installation manual:
 ```
 Network play is supported solely with a NETBIOS driver loaded. Novell users can type `netbios` at 
 the command line to load this driver, if their network drivers are on path and fully installed.
@@ -470,7 +470,7 @@ Content of `fix.bat` which the installer silently calls:
 debug mission\b2m4gw.tie < fix.key > fix.out
 ```
 
-**Fix**: simply get and copy the `DEBUG.EXE` utility to your environment. There's a Wiki section explaining [how to add utilities](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities).
+Simply get and copy the `DEBUG.EXE` utility to your environment as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities).
 
 [[Top](Games-issues)]
 
