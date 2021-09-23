@@ -102,11 +102,11 @@ Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The followin
 ---
 # `ls`
 
-In order to facilitate the file-system navigation under DOS, some popular [GNU](https://www.gnu.org/) commands have been implemented in DOSBox Staging. Those should work roughly the same way as on a typical GNU system even if the intent is not to have a 100% match.
+In order to facilitate the file-system navigation under DOS, some popular [GNU](https://www.gnu.org/) commands have been implemented in DOSBox Staging. Those should work roughly the same way as on a typical [GNU](https://www.gnu.org/) system even if the intent is not to have a 100% match.
 
-List all files, the same way [DIR](DIR-Command) command does, except for formatting and skipping most switches.
+List all files, same way the [DIR](#dir) command does, except for formatting and skipping most switches.
 
-Use _uppercase_ for directories and _lowercase_ for files (same way Norton Commander differentiates between files and directories). Use blue colour for directories (the same way [GNU ls](https://en.wikipedia.org/wiki/Ls) does by default).
+Use _uppercase_ for directories and _lowercase_ for files (same way Norton Commander differentiates between files and directories). Use blue colour for directories (the same way [GNU `ls`](https://en.wikipedia.org/wiki/Ls) does by default).
 
 ## Comparative example:
 
