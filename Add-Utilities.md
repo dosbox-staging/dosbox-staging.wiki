@@ -14,7 +14,7 @@ For many reasons it can be interesting to add _extra_ utilities. For instance to
 
 ---
 # `U:` drive
-To keep your DOS environment as clean as possible, it can be handy to store/install the _extra_ utilities at the same distinct location in order to have a DOS drive pointing directly at them. Hence the `U:` drive naming. You will be able to use that drive to install drivers like the ones for [Gravis Ultrasound](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#procedure) but also for storing all [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) files.
+To keep your DOS environment as clean as possible, it can be handy to store/install the _extra_ utilities at the same distinct location in order to have a DOS drive pointing directly at them. Hence the `U:` drive naming. You will be able to use that drive to install drivers like the ones for [Gravis Ultrasound](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#procedure) but also for storing [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) files.
 
 **Note**: this `U:` drive is a _recommendation_. You're free to organize your files and applications the way you want. It's just to provide guidance to new users.
 
