@@ -1,9 +1,9 @@
 - [Introduction](#introduction)
-  - [Roland MT-32](#roland-mt-32)
   - [General MIDI](#general-midi)
+  - [Roland MT-32](#roland-mt-32)
   - [Synthesizers](#synthesizers)
-    - [mt32emu (LA)](#mt32emu-la)
     - [FluidSynth (GM)](#fluidSynth-gm)
+    - [mt32emu (LA)](#mt32emu-la)
 - [Configuration](#configuration)
   - [Fluidsynth](#fluidsynth)
     - [Soundfonts](#soundfonts)
@@ -23,6 +23,16 @@ _A file format that stores and exchanges the data is also defined. Advantages of
 
 [[Top](MIDI)]
 
+## General MIDI
+
+_General MIDI (also known as GM or GM 1) is a standardized specification for electronic musical instruments that respond to MIDI messages. GM was developed by the American MIDI Manufacturers Association (MMA) and the Japan MIDI Standards Committee (JMSC) and first published in 1991. The GM 1 specification was superseded by General MIDI 2 in 1999; however, GM 1 is still commonly used._
+
+_General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._ -- [Wikipedia](https://en.wikipedia.org/wiki/General_MIDI)
+
+=> [List](CDDA-GUS-&-MIDI-compatible-games) of GM-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
+
+[[Top](MIDI)]
+
 ## Roland MT-32
 
 _The Roland MT-32 Multi-Timbre Sound Module is a [Linear Arithmetic synthesizer](https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis) first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it used proprietary MIDI specification developed by Roland prior to the release of the General MIDI standard, it is therefore not compatible with General MIDI sequences._
@@ -37,25 +47,7 @@ _The proliferation of the General MIDI standard, along with competition from les
 
 [[Top](MIDI)]
 
-## General MIDI
-
-_General MIDI (also known as GM or GM 1) is a standardized specification for electronic musical instruments that respond to MIDI messages. GM was developed by the American MIDI Manufacturers Association (MMA) and the Japan MIDI Standards Committee (JMSC) and first published in 1991. The GM 1 specification was superseded by General MIDI 2 in 1999; however, GM 1 is still commonly used._
-
-_General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._ -- [Wikipedia](https://en.wikipedia.org/wiki/General_MIDI)
-
-=> [List](CDDA-GUS-&-MIDI-compatible-games) of GM-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
-
-[[Top](MIDI)]
-
 ## Synthesizers
-
-### mt32emu (LA)
-
-Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is _not endorsed_ by or affiliated with the [Roland Corporation](https://www.roland.com/).
-
-DOSBox Staging now comes with [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) built-in by default. Yet to use that synthesizer, you will have to provide a set of valid ROM files dumped from the hardware. The [configuration section](#mt32emu) below will help you with the details.
-
-[[Top](MIDI)]
 
 ### FluidSynth (GM)
 
@@ -70,6 +62,14 @@ Compared to other FluidSynth patches, DOSBox Staging:
 * Uses a stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
 * Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
 * Removes chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
+
+[[Top](MIDI)]
+
+### mt32emu (LA)
+
+Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is _not endorsed_ by or affiliated with the [Roland Corporation](https://www.roland.com/).
+
+DOSBox Staging now comes with [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) built-in by default. Yet to use that synthesizer, you will have to provide a set of valid ROM files dumped from the hardware. The [configuration section](#mt32emu) below will help you with the details.
 
 [[Top](MIDI)]
 
