@@ -252,7 +252,7 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 **Grand Theft Auto: London 1969**
 
-To install the addon you'll have to get the [`XCOPY.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Copy the binary over your utilities drive (`U:`) as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive). Then add the following lines to your global config file ([dosbox-staging.conf](Config-file-examples#global-config-file)) below the `[autoexec]` section:
+To install the addon you'll have to get the [`XCOPY.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Copy the binary over your utilities drive (`U:`) as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive). Then add the following lines to your global config file ([`dosbox-staging.conf`](Config-file-examples#global-config-file)) below the `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 SET COPYCMD=/Y
@@ -463,14 +463,14 @@ _Thanks to @Burrito78 for reporting._
 
 The following applies to **Star Wars: TIE Fighter German Floppy** version. At least this is the only version known to us as of typing. _If you're aware of other versions impacted please raise a ticket or add it to this section._
 
-The install process will call an external utility for patching a file. The utility in question is `DEBUG.EXE`. Therefore it is required for the game to be properly installed. Even if you don't have the `DEBUG.EXE` utility in your environment the install process will complete without errors though you might end up with issues while in game.
+The install process will call an external utility for patching a file. The utility in question is [`DEBUG.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html). Therefore it is required for the game to be properly installed. Even if you don't have the `DEBUG.EXE` utility in your environment the install process will complete without errors though you might end up with issues while in game.
 
 Content of `fix.bat` which the installer silently calls:
 ```
 debug mission\b2m4gw.tie < fix.key > fix.out
 ```
 
-Simply get and copy the `DEBUG.EXE` utility to your environment as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities).
+Simply get and copy the [`DEBUG.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html) utility to your environment as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities).
 
 [[Top](Games-issues)]
 
