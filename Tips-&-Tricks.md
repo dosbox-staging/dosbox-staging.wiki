@@ -1,8 +1,9 @@
-- [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#raspberry-pi)
+- [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 
 ---
+# Don't Play the DOS Ports of MK and SF2: Use Fightcade
 ## Installing Fightcade on Your System
 
 1) Download, install [Fightcade](https://www.fightcade.com), and create a Fightcade account.
@@ -12,9 +13,9 @@
 * [Shoryuken Wiki: Fighting Game Discord Channel List](https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game)
 
 3) In your Fightcade installation, find and open the file below:
-* Fightcade\emulator\fbneo\fcadefbneo.exe
+* `Fightcade\emulator\fbneo\fcadefbneo.exe`
 
-* FcadeFBNeo.exe is your offline mode where you can play single-player mode for these games, as well as setup joysticks, controllers, etc.
+* `FcadeFBNeo.exe` is your offline mode where you can play single-player mode for these games, as well as setup joysticks, controllers, etc.
 
 * Before opening Fightcade 2 or fcadefbneo.exe, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure those peripherals within either place.  You can also play fighting games with your keyboard, though that is not recommended.
 
@@ -24,7 +25,6 @@
 
 * **Please note that Dosbox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself**.
 * **Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
-
 
 6) Open Fightcade 2 and log into your Fightcade account. Fightcade 2 has much better netcode than Fightcade 1, which is why you will be using FC2 for this purpose.
 
