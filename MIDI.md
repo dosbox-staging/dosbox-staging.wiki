@@ -4,14 +4,14 @@
   - [Synthesizers](#synthesizers)
     - [mt32emu (LA)](#mt32emu-la)
     - [FluidSynth (GM)](#fluidSynth-gm)
-  - [SoundFonts](#soundfonts)
-    - [Creative](#creative)
 - [Configuration](#configuration)
+  - [Fluidsynth](#fluidsynth)
+    - [Soundfonts](#soundfonts)
+      - [Creative](#creative)
+    - [Output Levels](#fluidsynth-output-levels)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
     - [Change the MT-32 model on-the-fly](#change-the-mt-32-model-on-the-fly)
-  - [Fluidsynth](#fluidsynth)
-    - [Output Levels](#fluidsynth-output-levels)
 - [References](#references)
 
 ---
@@ -20,6 +20,8 @@
 The digital equivalent of sheet music, MIDI (acronym for **M**usical **I**nstrument **D**igital **I**nterface) was commonly utilized by the video games of yesterday. MIDI doesn't have any sound information in it per se, therefore the quality of the samples utilized by your MIDI synthesizer determines the quality of your MIDI sound as much as the composition itself.
 
 _A file format that stores and exchanges the data is also defined. Advantages of MIDI include small file size, ease of modification and manipulation and a wide choice of electronic instruments and synthesizer or digitally-sampled sounds. A MIDI recording of a performance on a keyboard could sound like a piano or other keyboard instrument; however, since MIDI records the messages and information about their notes and not the specific sounds, this recording could be changed to many other sounds, ranging from synthesized or sampled guitar or flute to full orchestra. A MIDI recording is not an audio signal, as with a sound recording made with a microphone._ -- [Wikipedia](https://en.wikipedia.org/wiki/MIDI)
+
+[[Top](MIDI)]
 
 ## Roland MT-32
 
@@ -33,6 +35,8 @@ _The proliferation of the General MIDI standard, along with competition from les
 
 => [List](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games / Or check this one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
 
+[[Top](MIDI)]
+
 ## General MIDI
 
 _General MIDI (also known as GM or GM 1) is a standardized specification for electronic musical instruments that respond to MIDI messages. GM was developed by the American MIDI Manufacturers Association (MMA) and the Japan MIDI Standards Committee (JMSC) and first published in 1991. The GM 1 specification was superseded by General MIDI 2 in 1999; however, GM 1 is still commonly used._
@@ -41,6 +45,7 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 
 => [List](CDDA-GUS-&-MIDI-compatible-games) of GM-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
 
+[[Top](MIDI)]
 
 ## Synthesizers
 
@@ -49,6 +54,8 @@ _General MIDI is defined by a standard layout of defined instrument sounds calle
 Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is _not endorsed_ by or affiliated with the [Roland Corporation](https://www.roland.com/).
 
 DOSBox Staging now comes with [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) built-in by default. Yet to use that synthesizer, you will have to provide a set of valid ROM files dumped from the hardware. The [configuration section](#mt32emu) below will help you with the details.
+
+[[Top](MIDI)]
 
 ### FluidSynth (GM)
 
@@ -64,7 +71,42 @@ Compared to other FluidSynth patches, DOSBox Staging:
 * Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
 * Removes chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
 
-## Soundfonts
+[[Top](MIDI)]
+
+---
+# Configuration
+
+## FluidSynth
+
+FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred [soundfont](#soundfonts). 
+
+**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[midi]
+mididevice = fluidsynth
+
+[fluidsynth]
+soundfont = /path to/soundfont.sf2
+```
+</details>
+
+The path can be absolute or relative, if you prefer a custom location of your soundfont collection. You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file), in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
+
+### In case of issue(s)
+
+This might be due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then rebuild DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
+
+To find FluidSynth files installed on your system, try this command and delete any files listed: 
+
+```
+$ find /usr -name '*fluidsynth*'
+```
+
+### Soundfonts
 
 Required for General MIDI playback. To put it simply, a soundFont is a library of instrumental sound samples, instructions and parameters which, when loaded by a compatible synthesizer (either implemented in hardware or in software), will dramatically change the sound of MIDI output. It follows that your choice of soundFont can have a noticeable impact on your classic video game experience.
 
@@ -111,7 +153,7 @@ _Recommended soundfonts are with gaming in mind._
 
 For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_soundfonts.html) maintains a meta-list of download pages.
 
-## Creative
+### Creative
 
 These Creative Soundfonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your DOSBox-Staging configuration file.
 
@@ -145,8 +187,27 @@ Also available:
 - EMUAPS_2meg_version.sf2 clone of 2GMGSMT.sf2 but coming from E-mu Disc.
 - EMUAPS_8MB.sf2 clone of 8MBGM.sf2 but coming from E-mu Disc.
 
----
-# Configuration
+### FluidSynth Output Levels
+
+Two aspect control the loudness of your MIDI music:
+1. **The game**: some games provide a volume adjustment while others use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
+
+2. **The Soundfont**: some soundfonts might be louder or quieter than others. For example, [Timbres of Heaven](http://midkar.com/soundfonts/) is typically much louder than other soundfonts, all other things held equal. You can adjust your soundfont's baseline level independent of your per-game `mixer fsynth` settings. To do so, add a percentage after your soundfont's filename in DOSBox's `soundfont = ` settings.  Values can range from **1 to 500**; or 1% to 500% of the original levels. For example:
+
+``` ini
+soundfont = /path to/sweet-spot.sf2       # default, this soundfont doesn't need adjustment
+soundfont = /path to/way-too-loud.sf2  20 # attenuates to 20% of original.
+soundfont = /path to/bit-too-loud.sf2  80 # attenuates to 80% of original.
+soundfont = /path to/bit-too-soft.sf2 150 # amplifies to 150% of original.
+soundfont = /path to/way-too-soft.sf2 400 # amplifies to 400% of original.
+soundfont = /path to/soundfont.sf2 -35    # out of bounds; number is ignored.
+```
+
+When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). You can ignore this information if you're happy with the level, or it might help you further tune your soundfont levels (especially if you're trying many different soundfonts). 
+
+**Why have two settings instead of one?** If you have 50 games each with a slightly different `mixer fsynth ...` level, and you decide to a try a different soundfont and find it's twice as loud as your prior soundfont - then you can simply "dial-it-down" with `soundfont = loudfont.sf2 50` instead of adjusting all of your 50 games' levels.
+
+[[Top](MIDI)]
 
 ## mt32emu
 
@@ -217,7 +278,6 @@ In the screen above, `mt32_107` is the user's selected model. The green highligh
 
 Note that *both* the control and PCM ROMs need to be present for a given model. If some model could not be detected, or you're getting **Failed to find ROMs for model <model_name>** error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
 
-
 ### Change the MT-32 model on-the-fly
 
 To load a different ROM the following set of commands comes in handy (at the DOS prompt):
@@ -238,55 +298,7 @@ MT32: Initialized CM-32L/LAPC-I Control v1.02 from /usr/share//mt32-rom-data/
 MIXER: MT32 channel operating at 48000 Hz without resampling
 ```
 
-## FluidSynth
-
-FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred [soundfont](#soundfonts). 
-
-**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
-
-<details>
-  <summary>Click to expand!</summary>
-
-``` ini
-[midi]
-mididevice = fluidsynth
-
-[fluidsynth]
-soundfont = /path to/soundfont.sf2
-```
-</details>
-
-The path can be absolute or relative, if you prefer a custom location of your soundfont collection. You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file), in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
-
-### In case of issue(s)
-
-This might be due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then rebuild DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
-
-To find FluidSynth files installed on your system, try this command and delete any files listed: 
-
-```
-$ find /usr -name '*fluidsynth*'
-```
-
-### FluidSynth Output Levels
-
-Two aspect control the loudness of your MIDI music:
-1. **The game**: some games provide a volume adjustment while others use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
-
-2. **The Soundfont**: some soundfonts might be louder or quieter than others. For example, [Timbres of Heaven](http://midkar.com/soundfonts/) is typically much louder than other soundfonts, all other things held equal. You can adjust your soundfont's baseline level independent of your per-game `mixer fsynth` settings. To do so, add a percentage after your soundfont's filename in DOSBox's `soundfont = ` settings.  Values can range from **1 to 500**; or 1% to 500% of the original levels. For example:
-
-``` ini
-soundfont = /path to/sweet-spot.sf2       # default, this soundfont doesn't need adjustment
-soundfont = /path to/way-too-loud.sf2  20 # attenuates to 20% of original.
-soundfont = /path to/bit-too-loud.sf2  80 # attenuates to 80% of original.
-soundfont = /path to/bit-too-soft.sf2 150 # amplifies to 150% of original.
-soundfont = /path to/way-too-soft.sf2 400 # amplifies to 400% of original.
-soundfont = /path to/soundfont.sf2 -35    # out of bounds; number is ignored.
-```
-
-When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). You can ignore this information if you're happy with the level, or it might help you further tune your soundfont levels (especially if you're trying many different soundfonts). 
-
-**Why have two settings instead of one?** If you have 50 games each with a slightly different `mixer fsynth ...` level, and you decide to a try a different soundfont and find it's twice as loud as your prior soundfont - then you can simply "dial-it-down" with `soundfont = loudfont.sf2 50` instead of adjusting all of your 50 games' levels.
+[[Top](MIDI)]
 
 ---
 # References:
@@ -296,5 +308,7 @@ When you exit a MIDI game, the console output will indicate the maximum MIDI lev
 * https://github.com/dosbox-staging/dosbox-staging/issues/646
 * https://github.com/dosbox-staging/dosbox-staging/issues/257
 * https://github.com/dosbox-staging/dosbox-staging/issues/964
+
+[[Top](MIDI)]
 
 ---
