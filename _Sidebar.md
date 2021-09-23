@@ -44,6 +44,5 @@
 
 ### Misc
 * [DOSBox Forks](DOSBox-forks)
-* [Fightcade for SF2 and Mortal Kombat](Don't-Play-the-DOS-Ports-of-MK-and-SF2:-Use-Fightcade)
 * [Installing on NixOS](Installing-on-NixOS)
 * [Sourceports for Classic FPS](Sourceport-Links-for-Classic-DOS-First-Person-Shooters)
