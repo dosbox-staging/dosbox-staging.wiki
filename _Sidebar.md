@@ -12,6 +12,8 @@
 * [Config File Examples](Config-file-examples)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
+* [IBM PS/1 Audio](IBM-PS-1-Audio)
+* [Innovation SSI 2001 Audio](Innovation-SSI-2001-Audio)
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
 * [UniVBE](UniVBE)
@@ -39,7 +41,5 @@
 
 ### Misc
 * [DOSBox Forks](DOSBox-forks)
-* [IBM PS1 Audio](IBM-PS-1-Audio)
-* [Innovation SSI 2001 Audio](Innovation-SSI-2001-Audio)
 * [Installing on NixOS](Installing-on-NixOS)
 * [Sourceports for Classic FPS](Sourceport-Links-for-Classic-DOS-First-Person-Shooters)
