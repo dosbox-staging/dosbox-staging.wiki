@@ -11,7 +11,7 @@ Just create a shortcut as you will normally do, with its target set as below. Th
 ---
 ### 🐧 On Unix
 
-Create a **plain text document** named for example "RUN.SH".
+Create a **plain text document** named for example "run on dosbox.sh".
 
 **Inside it** type:
 
