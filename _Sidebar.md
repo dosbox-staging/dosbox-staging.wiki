@@ -39,5 +39,7 @@
 
 ### Misc
 * [DOSBox Forks](DOSBox-forks)
+* [IBM PS1 Audio](IBM-PS-1-Audio)
+* [Innovation SSI 2001 Audio](Innovation-SSI-2001-Audio)
 * [Installing on NixOS](Installing-on-NixOS)
 * [Sourceports for Classic FPS](Sourceport-Links-for-Classic-DOS-First-Person-Shooters)
