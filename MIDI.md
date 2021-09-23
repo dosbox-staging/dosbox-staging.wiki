@@ -27,9 +27,9 @@ _A file format that stores and exchanges the data is also defined. Advantages of
 
 _General MIDI (also known as GM or GM 1) is a standardized specification for electronic musical instruments that respond to MIDI messages. GM was developed by the American MIDI Manufacturers Association (MMA) and the Japan MIDI Standards Committee (JMSC) and first published in 1991. The GM 1 specification was superseded by General MIDI 2 in 1999; however, GM 1 is still commonly used._
 
-_General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._ -- [Wikipedia](https://en.wikipedia.org/wiki/General_MIDI)
+_General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._ -- [[Wikipedia](https://en.wikipedia.org/wiki/General_MIDI)]
 
-=> [List](CDDA-GUS-&-MIDI-compatible-games) of GM-compatible computer games / Another one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
+Have a look at the [list](CDDA-GUS-&-MIDI-compatible-games) of GM-compatible computer games or the one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
 
 [[Top](MIDI)]
 
@@ -39,11 +39,11 @@ _The Roland MT-32 Multi-Timbre Sound Module is a [Linear Arithmetic synthesizer]
 
 _Despite its original purpose as a companion to other professional MIDI equipment, the MT-32 became one of several de facto standards for PC computer game publishers. [Sierra On-Line](https://en.wikipedia.org/wiki/Sierra_Entertainment), a leading PC game publisher of the time, took an interest in the sound-design of its PC games. Sierra secured a distribution deal to sell the MT-32 in the US, and invested heavily in giving its game titles (at the time) state-of-the-art sound by hiring professional composers to write in-game music. King's Quest IV, released in 1988, was the first Sierra title with a complete musical soundtrack scored on the MT-32._
 
-_The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._ -- [Wikipedia](https://en.wikipedia.org/wiki/Roland_MT-32)
+_The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._ -- [[Wikipedia](https://en.wikipedia.org/wiki/Roland_MT-32)]
 
 [Differences](https://en.wikipedia.org/wiki/Roland_MT-32#MT-32_compatible_models) between the Roland MT-32, CM-32L, CM-32P, CM-64, LAPC-I and MT-100.
 
-=> [List](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games / Or check this one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
+Keep an eye to the [list](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games or check the one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
 
 [[Top](MIDI)]
 
@@ -61,7 +61,6 @@ Compared to other FluidSynth patches, DOSBox Staging:
 * Manages FluidSynth settings in it's own `.conf` section with better documentation and entries more in-line with rest of `.conf` file.
 * Uses a stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
 * Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
-* Removes chorus and reverb tweaks (at least for now); not convinced these should be user-selectable - both effects are enabled of course (using FluidSynth defaults).
 
 [[Top](MIDI)]
 
