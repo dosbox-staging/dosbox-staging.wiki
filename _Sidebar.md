@@ -40,7 +40,7 @@
 * [Development Tools](Development-tools)
 * [GUS Enhancements](Gravis-UltraSound-Enhancements)
 * [Intel Compiler Tips](Intel-Compiler-Tips)
-* [Maintenance & Release Notes](https://github.com/dosbox-staging/dosbox-staging/wiki/Maintenance-and-Release-Notes)
+* [Maintenance & Release Notes](Maintenance-and-Release-Notes)
 
 ### Misc
 * [DOSBox Forks](DOSBox-forks)
