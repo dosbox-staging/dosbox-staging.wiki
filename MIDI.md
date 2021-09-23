@@ -5,7 +5,7 @@
     - [FluidSynth (GM)](#fluidSynth-gm)
     - [mt32emu (LA)](#mt32emu-la)
 - [Configuration](#configuration)
-  - [Fluidsynth](#fluidsynth)
+  - [FluidSynth](#fluidsynth)
     - [Soundfonts](#soundfonts)
       - [Creative](#creative)
     - [Output Levels](#fluidsynth-output-levels)
