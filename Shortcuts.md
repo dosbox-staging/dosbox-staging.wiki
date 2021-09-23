@@ -41,9 +41,9 @@ If the game needs **disk images**:
 
  - `dosbox run.bat -fullscreen -exit`
 
- - `/my/preferred/dosbox -c "imgmount d cd/image.cue -t iso" game.exe -fullscreen -exit`
+ - `/my/preferred/dosbox -c "imgmount d cd/image.cue -t cdrom" game.exe -fullscreen -exit`
 
- - `/my/preferred/dosbox -c "mount c path/to/game/" -c "imgmount d path/to/game/cd/image.cue -t iso" -c "c:" -c "start.exe" -fullscreen -exit`
+ - `/my/preferred/dosbox -c "mount c path/to/game/" -c "imgmount d path/to/game/cd/image.cue -t cdrom" -c "c:" -c "start.exe" -fullscreen -exit`
 
 
 ---
