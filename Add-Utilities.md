@@ -16,7 +16,7 @@ For many reasons it can be interesting to add _extra_ utilities. For instance to
 # `U:` drive
 To keep your DOS environment as clean as possible, it can be handy to store/install the _extra_ utilities at the same distinct location in order to have a DOS drive pointing directly at them. Hence the `U:` drive naming. You will be able to use that drive to install drivers like the ones for [Gravis Ultrasound](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#procedure) but also for storing all [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) files.
 
-**Note**: this `U:` drive is just a recommendation. You're free to organize your files and applications the way you want. It's just to provide guidance to new users.
+**Note**: this `U:` drive is a _recommendation_. You're free to organize your files and applications the way you want. It's just to provide guidance to new users.
 
 Let's assume you followed the example detailed on [that page](https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started). You should have now created the `UTILS` directory where you will copy over the various utilities executables. If required install the utilities or drivers to that same location but create one sub-directory to keep things tidy. Below an image to better illustrate our example. Here drivers for [Gravis Ultrasound](https://github.com/dosbox-staging/dosbox-staging/wiki/Gravis-Ultrasound-(GUS)#procedure) and [UniVBE](https://github.com/dosbox-staging/dosbox-staging/wiki/UniVBE) have been installed as well as the [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) files. The extra utilities `EDIT.EXE` and `XCOPY.EXE` have been added too.
 
