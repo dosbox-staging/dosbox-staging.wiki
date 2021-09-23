@@ -8,13 +8,13 @@
 `AUTOTYPE` performs scripted keyboard entry into the running DOS program.
 
 Some immediate use-cases include:
-* Answering hardware-setup questions for games that ask on every launch ([compatible games](AUTOTYPE-Candidates)).
+* Answering hardware-setup questions for [games that ask](AUTOTYPE-Candidates) on every launch.
 * Pressing `enter` or `esc` to satisfy copy-protection bypass or intro banners.
 * Typing pre-determined answers into startup copy-protection screens.
 * Conducting a simple demo.
 
 ## Usage
-`AUTOTYPE` is typically run in a batch file immediately before the command that starts the game. Like any program, AUTOTYPE's arguments (and the key sequence) can be customized at runtime via standard batch variables. Check for some [config examples](Config-file-examples) and the list of [compatible games](AUTOTYPE-Candidates).
+`AUTOTYPE` is typically run in a batch file immediately before the command that starts the game. Like any program, `AUTOTYPE`'s arguments (and the key sequence) can be customized at runtime via standard batch variables. Check for some [config examples](Config-file-examples) and a list of [compatible games](AUTOTYPE-Candidates).
 
 It allows for delaying input by any number of fractional seconds, likewise the pacing between keystrokes can be customized. It uses the comma `,` to allow for additional delays similar to modern phone numbers.
 
@@ -104,7 +104,7 @@ Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The followin
 
 In order to facilitate the file-system navigation under DOS, some popular [GNU](https://www.gnu.org/) commands have been implemented in DOSBox Staging. Those should work roughly the same way as on a typical [GNU](https://www.gnu.org/) system even if the intent is not to have a 100% match.
 
-List all files, same way the [DIR](#dir) command does, except for formatting and skipping most switches.
+List all files, same way the [`DIR`](#dir) command does, except for formatting and skipping most switches.
 
 Use _uppercase_ for directories and _lowercase_ for files (same way Norton Commander differentiates between files and directories). Use blue colour for directories (the same way [GNU `ls`](https://en.wikipedia.org/wiki/Ls) does by default).
 
