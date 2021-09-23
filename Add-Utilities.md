@@ -54,7 +54,7 @@ Now, whenever you run DOSBox Staging, `DOSKEY` will be loaded in high-memory:
 # How to get utilities?
 
 ## Manually
-One of the quickest and easiest way to add more utilities to your DOS environment is by searching [ibiblio.org](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the [FreeDOS Base](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/group-base.html) section. Click on the name of the utility then on the _Download_ link and extract the binary for instance to your [`U:` drive](#u-drive). If you are also looking for a DOS version of the `less` command that works in Dosbox Staging, go [here](http://adoxa.altervista.org/less/index.html) and add a working `CWSDPMI.EXE` alongside it ([CWSDPMI Download Page](https://sandmann.dotster.com/cwsdpmi/)).
+One of the quickest and easiest way to add more utilities to your DOS environment is by searching [ibiblio.org](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the [FreeDOS Base](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/group-base.html) section. Click on the name of the utility then on the _Download_ link and extract the binary for instance to your [`U:` drive](#u-drive). 
 
 This is the perfect way for users to cherry-pick exactly what they need.
 
