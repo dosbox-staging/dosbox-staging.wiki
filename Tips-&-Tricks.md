@@ -4,6 +4,8 @@
 
 ---
 # Don't Play the DOS Ports of MK and SF2: Use Fightcade
+Thanks to @MasterO2 for sharing!
+
 ## Install Fightcade
 
 1) Download, install [Fightcade](https://www.fightcade.com), and create a Fightcade account.
