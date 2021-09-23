@@ -66,7 +66,7 @@ sortorder                      N  By name (alphabetic)       S  By size (smalles
                                E  By extension (alphabetic)  D  By date & time (oldest first)
 ```
 
-For instance you can list only text files (with the `.txt` extension) by typing the following command:
+For instance you can list files only with the `.txt` extension by typing the following command:
 
 ```
 C:\>dir *.txt
