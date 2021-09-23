@@ -4,7 +4,7 @@
   - [Synthesizers](#synthesizers)
     - [FluidSynth (GM)](#fluidSynth-gm)
     - [mt32emu (LA)](#mt32emu-la)
-- [Configuration](#configuration)
+- Configuration
   - [FluidSynth](#fluidsynth)
     - [Soundfonts](#soundfonts)
       - [Creative](#creative)
