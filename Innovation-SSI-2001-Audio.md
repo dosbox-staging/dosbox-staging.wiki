@@ -1,4 +1,3 @@
-**Table of Contents**
 - [Background](#background)
   - [Reproductions](#reproductions)
 - [Implementation](#implementation)
@@ -6,8 +5,8 @@
 - [Games](#games)
 - [References](#references)
 
+---
 # Background
-
 The SSI-2001 audio card was released in 1989 by the Innovation Computer Corporation. It brought Commodore's programmable sound generator chip, the Sound Interface Device (SID), to the PC. 
 
 ![](http://www.vgmpf.com/Wiki/images/5/5b/SSI_2001.jpg)
@@ -24,6 +23,7 @@ Today, several SSI-2001 cards have been reproduced, such as this circa-2019 repr
 
 ![](https://user-images.githubusercontent.com/1557255/115138611-1180a180-9fe2-11eb-94dd-2d837f15fb5f.jpg)
 
+---
 # Implementation
 
 Emulation of the SID chip exists under the [reSID](http://sidplay2.sourceforge.net/) and [derived projects](https://sourceforge.net/projects/sidplay-residfp/). Support for Innovation's SSI-2001 card in DOSBox was [authored by Vasyl](https://www.vogons.org/viewtopic.php?p=93689#p93689) in 2006, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
@@ -66,7 +66,7 @@ sidport    = 280
 
 The above settings with produce the following in Ultima 6: [:speaker: click-to-play](https://user-images.githubusercontent.com/1557255/115122354-4eaa4c80-9f6c-11eb-9660-1feffb5183b7.mp4) 
 
-
+---
 # Games
 
 Games that support the Innovation SSI-2001:
@@ -84,9 +84,11 @@ Games that support the Innovation SSI-2001:
  - Ultima VI
  - Windwalker
 
-
+---
 # References
  - https://sudonull.com/post/29180-Innovation-SSI-2001-the-story-of-one-of-the-rarest-sound-cards-for-the-IBM-PC-and-its-replica-Audiom
  - https://retronn.de/imports/hwgal/hw_sound_card_innovation_ssi_2001_front.html
  - http://www.vgmpf.com/Wiki/index.php/SSI_2001
  - https://www.vogons.org/viewtopic.php?f=62&t=27045
+
+---
