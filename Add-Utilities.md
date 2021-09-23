@@ -1,12 +1,14 @@
 - [Introduction](#introduction)
-- [`U:` drive](#create-a-u-drive)
+- [`U:` drive](#u-drive)
 - [How to get utilities?](#how-to-get-utilities)
+  - [Manually](#manually)
+  - [FreeDOS Installer My Package List Editor Software (FDIMPLES)](#how-to-get-utilities)
 
 ---
 # Introduction
 DOSBox Staging does include some basic utilities allowing you to install and run a wide range of progams. For instance, the [`DIR`](https://github.com/dosbox-staging/dosbox-staging/wiki/DIR-Command) command will allow you to list files and directories, [`IMGMOUNT`](https://github.com/dosbox-staging/dosbox-staging/wiki/Imgmount) will mount CD/floppy images, etc. Those utilities are referred to as _internal programs_ and they are all detailed in the [documentation](https://github.com/dosbox-staging/dosbox-staging/blob/master/README).
 
-For many reasons you could be interested in adding _extra_ utilities. For instance to extend DOSBox Staging capabilities or simply because a game or application won't properly run without a specific utility (eg. `XCOPY.EXE`).
+For many reasons it can be interesting to add _extra_ utilities. For instance to extend DOSBox Staging capabilities or simply because a game or application won't properly run without a specific command (eg. `XCOPY.EXE`).
 
 [[Top](Add-Utilities)]
 
@@ -51,6 +53,12 @@ Now, whenever you run DOSBox Staging, `DOSKEY` will be loaded in high-memory:
 ---
 # How to get utilities?
 
+## Manually
+One of the quickest and easiest way to add more utilities to your DOS environment is by searching [ibiblio.org](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the [FreeDOS Base](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/group-base.html) section. Click on the name of the utility then on the Download link and extract the binary to your [`U:` drive](#u-drive) as explained above. 
+
+This is the perfect way for users to cherry-pick exactly what they need.
+
+## FreeDOS Installer My Package List Editor Software (FDIMPLES)
 For users needing more command-line tools and utilities, we recommend [downloading the FreeDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager.
 
 Excellent step-by-step instructions are provided by Jim Hall, the author of FreeDOS on [that page](http://www.freedos.org/books/get-started/june10-using-fdimples.html).
