@@ -22,18 +22,13 @@
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
 * [CDDA / GUS / MIDI games](CDDA-GUS-&-MIDI-compatible-games)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
+* [DOS Commands](DOS-commands)
 * [Special Keys](Special-Keys)
 
 ### Issues
 * [Controls](Control-issues)
 * [Games](Games-issues)
 * [Sound](Sound-issues)
-
-### Commands
-* [`AUTOTYPE`](AUTOTYPE-Howto)
-* [`DIR`](DIR-Command)
-* [`IMGMOUNT`](Imgmount)
-* [GNU/Linux-style](GNU-Commands)
 
 ### Dev
 * [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
