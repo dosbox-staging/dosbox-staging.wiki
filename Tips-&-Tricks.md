@@ -4,27 +4,29 @@
 
 ---
 # Don't Play the DOS Ports of MK and SF2: Use Fightcade
-## Installing Fightcade on Your System
+## Install Fightcade
 
 1) Download, install [Fightcade](https://www.fightcade.com), and create a Fightcade account.
 
 2) Create a [Discord](https://www.discord.com) account and join the [Fightcade Discord Channel](https://discord.gg/EyERRSg). If you want some Fighting Game Discord channels to join, use this link as well:
 
-* [Shoryuken Wiki: Fighting Game Discord Channel List](https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game)
+[Shoryuken Wiki: Fighting Game Discord Channel List](https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game)
 
 3) In your Fightcade installation, find and open the file below:
-* `Fightcade\emulator\fbneo\fcadefbneo.exe`
+```
+Fightcade\emulator\fbneo\fcadefbneo.exe
+```
 
-* `FcadeFBNeo.exe` is your offline mode where you can play single-player mode for these games, as well as setup joysticks, controllers, etc.
+`FcadeFBNeo.exe` is your offline mode where you can play single-player mode for these games, as well as setup joysticks, controllers, etc.
 
-* Before opening Fightcade 2 or fcadefbneo.exe, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure those peripherals within either place.  You can also play fighting games with your keyboard, though that is not recommended.
+**Note**: before opening Fightcade 2 or `fcadefbneo.exe`, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure your peripherals. You can also play fighting games with your keyboard, though that is not recommended.
 
-4) After fcadefbneo.exe is open and running, press F6 and point the program to your ROMs folder by pressing "ROMs Dirs".  
+4) After `fcadefbneo.exe` is open and running, press `F6` and point the program to your ROMs folder by pressing `ROMs Dirs`.  
 
-5) After configuring your ROMs directory, under Options, tick the "Show Available" checkbox.  If your roms appear in this list, the games will run correctly.  If they do not, find the correct rom versions that will. Once you have made sure your roms are working and your controls are set up to your own liking by pressing F5, close FBNeo.  
+5) After configuring your ROMs directory, under `Options`, tick the `Show Available` checkbox.  If your roms appear in the list, games will run correctly.  If they do not, find the correct rom versions that will. Once you have made sure your roms are working and your controls are set up to your liking by pressing `F5`, close FBNeo.  
 
-* **Please note that Dosbox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself**.
-* **Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
+**Please note that Dosbox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself**.
+**Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
 
 6) Open Fightcade 2 and log into your Fightcade account. Fightcade 2 has much better netcode than Fightcade 1, which is why you will be using FC2 for this purpose.
 
@@ -38,11 +40,11 @@ For example:
 * *mk2* = Mortal Kombat 2
 * *umk3* = Ultimate Mortal Kombat 3
 
-## Other Important Items to Keep in Mind:
+## Important items to keep in mind:
 
 * When playing online with Fightcade 2, use a **wired** connection to your router, and **not** Wi-fi, because Wi-fi is subject to interference, and thus has high jitter.  As a result, you will have a much more stable and consistent gameplay experience using a wired connection than with Wi-fi.  Powerline Ethernet Adapters are also viable if your house / apartment / flat etc does not allow you to wire Ethernet cables to your router.
 
-* If you cannot connect to your opponent, make sure that **TCP port 7000 and UDP ports 6000-6009 on your router** are port forwarded correctly. Consult your router's documentation on port forwarding, or something like https://portforward.com/router.htm.
+* If you cannot connect to your opponent, make sure that **TCP port 7000 and UDP ports 6000-6009 on your router** are port forwarded correctly. Consult your router's documentation on port forwarding, or [that page](https://portforward.com/router.htm) for instance.
 
 * If your anti-virus and/or firewall complains about either Fightcade 1 or Fightcade 2, add them to your anti-virus' and/or firewall's exceptions list. Specifically, these files in your Fightcade installation:
 
@@ -54,7 +56,7 @@ For example:
 
 * Fightcade\emulator\fbneo\fcadefbneo.exe
 
-* If you want to use Fightcade 1, **Fightcade\emulator\ggpofba\ggpofba-ng.exe** is Fightcade 1's offline mode and you will follow the same instructions to configure it as with Fightcade 2.
+* If you want to use Fightcade 1, `Fightcade\emulator\ggpofba\ggpofba-ng.exe` is Fightcade 1's offline mode and you will follow the same instructions to configure it as with Fightcade 2.
 
 [[Top](Tips-&-Tricks)]
 
