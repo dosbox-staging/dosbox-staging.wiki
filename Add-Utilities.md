@@ -2,7 +2,7 @@
 - [`U:` drive](#u-drive)
 - [How to get utilities?](#how-to-get-utilities)
   - [Manually](#manually)
-  - [FreeDOS Installer My Package List Editor Software (FDIMPLES)](#how-to-get-utilities)
+  - [FreeDOS Installer My Package List Editor Software (FDIMPLES)](#freedos-installer-my-package-list-editor-software-fdimples)
 
 ---
 # Introduction
