@@ -30,9 +30,9 @@ _**Warning**_: "The returned name is by design not stable across platforms, e.g.
 
 Thanks to @grapeli!
 
-There's an external program called [SCANCODE](http://bretjohnson.us/index.htm) written by Bret Johnson. As `AUTOTYPE` it will automatically _type_ for you when you are in the middle of another program. It can also be used to create macros, screen savers or to _remap_ the keyboard. It supports over forty different keyboard layouts and can even work with Windows.
+There's an external program called [`SCANCODE`](http://bretjohnson.us/index.htm) written by Bret Johnson. As `AUTOTYPE` it will automatically _type_ for you when you are in the middle of another program. It can also be used to create macros, screen savers or to _remap_ the keyboard. It supports over forty different keyboard layouts and can even work with Windows.
 
-Usage of [SCANCODE](http://bretjohnson.us/index.htm) with KGB (re-released as Conspiracy) illustrated below. Just ensure to have the executable accessible in the `PATH`.
+Usage of [`SCANCODE`](http://bretjohnson.us/index.htm) with [KGB](https://en.wikipedia.org/wiki/KGB_(video_game)) (re-released as Conspiracy) illustrated below. Just ensure to have the executable accessible in the `PATH`.
 
 ```
 [autoexec]
