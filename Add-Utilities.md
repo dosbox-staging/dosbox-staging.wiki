@@ -54,12 +54,12 @@ Now, whenever you run DOSBox Staging, `DOSKEY` will be loaded in high-memory:
 # How to get utilities?
 
 ## Manually
-One of the quickest and easiest way to add more utilities to your DOS environment is by searching [ibiblio.org](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the [FreeDOS Base](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/group-base.html) section. Click on the name of the utility then on the Download link and extract the binary to your [`U:` drive](#u-drive) as explained above. 
+One of the quickest and easiest way to add more utilities to your DOS environment is by searching [ibiblio.org](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the [FreeDOS Base](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/group-base.html) section. Click on the name of the utility then on the _Download_ link and extract the binary for instance to your [`U:` drive](#u-drive). 
 
 This is the perfect way for users to cherry-pick exactly what they need.
 
 ## FreeDOS Installer My Package List Editor Software (FDIMPLES)
-For users needing more command-line tools and utilities, we recommend [downloading the FreeDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager.
+For users needing more command-line tools and utilities, we recommend downloading the [FreeDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager.
 
 Excellent step-by-step instructions are provided by Jim Hall, the author of FreeDOS on [that page](http://www.freedos.org/books/get-started/june10-using-fdimples.html).
 
