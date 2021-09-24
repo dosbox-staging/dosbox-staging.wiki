@@ -70,7 +70,9 @@ Once done let's create a simple `.conf` file that will serve as our DOS console.
 
 ---
 ## Create a DOS console
-Next to the directories created above inside your DOS environment, create a text file named `dosbox.conf`. As you will rely on this for installing your games, the DOS console has to use the most generic hardware settings as possible to be sure it will accomodate a wide range of setups. The `dosbox.conf` file is a _**local**_ config. Copy paste the following into it (adjust the path names according to your setup):
+Next to the directories created above inside your DOS environment, create a text file named `dosbox.conf`. As you will rely on this for installing your games, the DOS console has to use the most generic hardware settings as possible to be sure it will accomodate a wide range of setups. The `dosbox.conf` file is a _**local**_ config. 
+
+Copy paste the following into it (**adjust the path names according to your current setup**):
 
 <details>
   <summary>Click to expand</summary>
