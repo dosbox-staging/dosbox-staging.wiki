@@ -1,3 +1,6 @@
+**WIP**
+
+
 - [Introduction](#introduction)
 - [Prepare a DOS environment](#prepare-a-dos-environment)
   - [Install DOSBox Staging](#install-dosbox-staging)
@@ -108,7 +111,7 @@ C:
 
 The file will have DOSBox Staging to run at the maximum speed available (useful for some installation to [not take too long](Games-issues#installsetup-process-takes-forever)), enable [General MIDI](MIDI#general-midi) as well as the [Gravis Ultrasound](Gravis-Ultrasound-(GUS)), internal speaker and all types of memory are also switched on. 
 
-The `[autoexec]` section is the most interesting as it will tell DOSBox Staging how to mount your various directories as DOS drives. Such drives will then be available from the DOS console by typing the associated letter followed by a colon (`:`). Eg.: to access your CD images from the DOS console simply type at the _C:\>_ prompt:
+The `[autoexec]` section is the most interesting as it will tell DOSBox Staging how to mount your various directories as DOS drives. Such drives will then be available from the DOS console by typing the associated letter followed by a colon (`:`). Eg.: to access your CD images from the DOS console simply type at the `C:\>` prompt:
 ```
 C:\>i:
 I:\>
@@ -127,7 +130,7 @@ GNU/Linux:
 $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/dosbox.conf
 ```
 
-If everything goes well, you should be at the famous DOS prompt, `C:\>`. DOS is waiting for you to input some commands. To install a game on DOS follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important to note the hardware settings of the soundcard you intend to use. You should be fine with Sound Blaster 16 for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` for that card. The default values are set by the _**global**_ [`dosbox-staging.conf`](Config-file-examples#global-config-file) which are:
+If everything goes well, you should be at the famous DOS prompt, `C:\>`. DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with Sound Blaster 16 for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by the _**global**_ [`dosbox-staging.conf`](Config-file-examples#global-config-file) which are:
 
 ```
 sbtype  = sb16
