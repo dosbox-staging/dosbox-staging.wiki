@@ -2,6 +2,7 @@
 - [Prepare a DOS environment](#prepare-a-dos-environment)
   - [Install DOSBox Staging](#install-dosbox-staging)
   - [Configure DOSBox Staging](#configure-dosbox-staging)
+  - [Create a DOS console](#create-a-dos-console)
 - [Install a game](#install-a-game)
 
 ---
