@@ -12,7 +12,7 @@
 
 One objective here is to provide guidance to users by covering the basics of installing a simple game. Another objective is to ensure users keep their DOS environment as clean as possible which will be easier to maintain. In case of issue, it will be faster to get the required debug information from such environment.
 
-**Note**: thanks to the flexibility of DOSBox users are free to organize their DOS environment exactly the way they want. Therefore the below guide is just a recommendation.
+**Note**: thanks to the flexibility of DOSBox Staging users are free to organize their DOS environment exactly the way they want. Therefore the below guide is just a recommendation.
 
 [[Top](Get-Started)]
 
