@@ -56,7 +56,7 @@ Now, whenever you run DOSBox Staging, `DOSKEY` will be loaded in high-memory:
 # How to get utilities?
 
 ## Manually
-One of the quickest and easiest way to add more utilities to your DOS environment is by browsing the [ibiblio.org FreeDOS repository](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the _**FreeDOS Base**_ section from the top of the page. Click on the name of the utility you're interested with then on the _Download_ link. Extract the binary for instance to your [`U:` drive](#u-drive).
+One of the quickest and easiest way to add more utilities to your DOS environment is by browsing the [ibiblio.org FreeDOS repository](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the _**FreeDOS Base**_ section at the top of the page. Click on the name of the utility you're interested with then on the _Download_ link. Extract the binary for instance to your [`U:` drive](#u-drive).
 
 _**This is the perfect way for users to cherry-pick exactly what they need.**_
 
