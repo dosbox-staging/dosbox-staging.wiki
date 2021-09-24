@@ -46,8 +46,6 @@ Once you're all set, let's copy some CD images into the `isos` folder. As of typ
 
 To install DOSBox Staging you have many available options. The easiest way would be to download a binary for your system from the [official website](https://dosbox-staging.github.io/). But you can also compile the source code yourself or get a pre-compiled binary from your favourite frontend (eg. [Retropie](https://retropie.org.uk/)). The location where to install the binary is up to you. Yet the rule is to **not** place it into the DOS environment created above ( (eg. `C:\DOSBIN` or `/home/user/dosbin`).
 
-Once you're done let's move on to the next section.
-
 [[Top](Get-Started)]
 
 ---
