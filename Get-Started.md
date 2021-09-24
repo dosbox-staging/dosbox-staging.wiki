@@ -54,7 +54,7 @@ To install DOSBox Staging you have many available options. The easiest way would
 The idea here is to take advantage of the layered approach of DOSBox Staging to keep files easy to read. Also not to have to edit multiple files in many locations in case of issue(s). This guide will show users to work only with `.conf` files (_**global**_ and _**local**_). Any use of scripts (batch) or shortcuts will not be covered as more difficult to maintain.
 
 What you need in your environment to get your games and applications working:
-* one _**global**_ config file (known as [`dosbox-staging.conf`](#global-config-file).
+* one _**global**_ config file (known as [`dosbox-staging.conf`](Config-file-examples#global-config-file).
 * one _**local**_ config file **per** game (ie. `<game_name>.conf`).
 
 That's all. The _**global**_ config file will set the default values relevant for your system. The _**local**_ config file will tell DOSBox Staging how to launch the game.
@@ -64,6 +64,8 @@ That's all. The _**global**_ config file will set the default values relevant fo
 Find your _**global**_ config [`dosbox-staging.conf`](Config-file-examples#global-config-file) and use one of the examples listed on [that page](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-files-for-various-systems) as a template. Take some time to read the documentation provided in that file, it's of great help.
 
 Once done let's create a simple `.conf` file that will serve as our DOS console. It's required to install games from CD or floppies.
+
+[[Top](Get-Started)]
 
 ---
 ## Create a DOS console
@@ -111,8 +113,10 @@ I:\>
 
 **Note**: the file above modifies parameters from the _**global**_ [`dosbox-staging.conf`](Config-file-examples#global-config-file) like for instance the `max =` setting. Value(s) from the _**local**_ config will always takes precedence over the _**global**_. If a parameter is not specified in the _**local**_ config then values from the _**global**_ will be used. The Sound Blaster 16 sound card will therefore be enabled as it's being set by the _**global**_ file. No need to enable it again in the _**local**_ config.
 
+[[Top](Get-Started)]
+
 ---
-## Install a game
+# Install a game
 Let's go to our DOS console to install Command & Conquer. To do so, simply type in the following command:
 
 GNU/Linux:
