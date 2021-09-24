@@ -67,8 +67,6 @@ Excellent step-by-step instructions are provided by Jim Hall, the author of Free
 
 ![fdimples](https://user-images.githubusercontent.com/1557255/133805687-528d9827-dd0f-42f8-988a-40be5011d370.png)
 
-![fdimples-sound](https://user-images.githubusercontent.com/1557255/133805691-8bae09ef-be0b-4e49-8923-edaaaaf4dfb1.png)
-
 [[Top](Add-Utilities)]
 
 ---
