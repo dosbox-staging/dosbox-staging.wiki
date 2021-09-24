@@ -54,19 +54,18 @@ Now, whenever you run DOSBox Staging, `DOSKEY` will be loaded in high-memory:
 # How to get utilities?
 
 ## Manually
-One of the quickest and easiest way to add more utilities to your DOS environment is by searching [ibiblio.org](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the [FreeDOS Base](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/group-base.html) section. Click on the name of the utility then on the _Download_ link and extract the binary for instance to your [`U:` drive](#u-drive). 
+One of the quickest and easiest way to add more utilities to your DOS environment is by browsing the [ibiblio.org FreeDOS repository](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html). Most users will find everything they need from the _**FreeDOS Base**_ section from the top of the page. Click on the name of the utility you're interested with then on the _Download_ link. Extract the binary for instance to your [`U:` drive](#u-drive).
 
-This is the perfect way for users to cherry-pick exactly what they need.
+_**This is the perfect way for users to cherry-pick exactly what they need.**_
 
 ## FreeDOS Installer My Package List Editor Software (FDIMPLES)
-For users needing more command-line tools and utilities, we recommend downloading the [FreeDOS **BonusCD**](https://www.freedos.org/download/), mounting it, and running the `fdimples.exe` package manager.
+For users needing more command-line tools and utilities, download the [FreeDOS **BonusCD**](https://www.freedos.org/download/) which comes with the `fdimples.exe` package manager. At of writing this is not a recommended solution for new users given this package manager has to be properly configured and tuned to get a seamless experience.
 
 Excellent step-by-step instructions are provided by Jim Hall, the author of FreeDOS on [that page](http://www.freedos.org/books/get-started/june10-using-fdimples.html).
 
 ![fdimples](https://user-images.githubusercontent.com/1557255/133805687-528d9827-dd0f-42f8-988a-40be5011d370.png)
 
 ![fdimples-sound](https://user-images.githubusercontent.com/1557255/133805691-8bae09ef-be0b-4e49-8923-edaaaaf4dfb1.png)
-
 
 [[Top](Add-Utilities)]
 
