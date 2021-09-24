@@ -61,7 +61,7 @@ That's all. The _**global**_ config file will set the default values relevant fo
 
 **Note**: for some games or applications it's required to rely on specific values for the soundcard or the various memory settings. In that case and thanks to the approach described here, you will need to override the values from the _**local**_ config only. No need to touch the _**global**_ config.
 
-Find your _**global**_ config [`dosbox-staging.conf`](Config-file-examples#global-config-file) and use one of the examples listed on [that page](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-files-for-various-systems) as a template. Take some time to read the documentation provided in that file, it's of great help.
+Find your _**global**_ config [`dosbox-staging.conf`](Config-file-examples#global-config-file) and use one of the examples listed on [that page](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-files-for-various-systems) as a template according to your system. Take some time to read the documentation provided in that file, it's of great help.
 
 Once done let's create a simple `.conf` file that will serve as our DOS console. It's required to install games from CD or floppies.
 
