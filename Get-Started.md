@@ -70,7 +70,7 @@ Once done let's create a simple `.conf` file that will serve as our DOS console.
 
 ---
 ## Create a DOS console
-Next to the directories created above inside your DOS environment, create a text file named `dosbox.conf`. As you will rely on this for installing your games, the DOS console has to use the most generic hardware settings as possible to be sure it will accomodate a wide range of setups. The `dosbox.conf` file is a _**local**_ config. Copy paste the following into it:
+Next to the directories created above inside your DOS environment, create a text file named `dosbox.conf`. As you will rely on this for installing your games, the DOS console has to use the most generic hardware settings as possible to be sure it will accomodate a wide range of setups. The `dosbox.conf` file is a _**local**_ config. Copy paste the following into it (adjust the path names according to your setup):
 
 <details>
   <summary>Click to expand</summary>
@@ -104,15 +104,15 @@ C:
 
 </details>
 
-The file will have DOSBox Staging to run at the maximum speed available (useful for some installation to [not take too long](Games-issues#installsetup-process-takes-forever)), enable [General MIDI](MIDI#general-midi) as well as the [Gravis Ultrasound](Gravis-Ultrasound-(GUS)), internal speaker and all available memories are also switched on. 
+The file will have DOSBox Staging to run at the maximum speed available (useful for some installation to [not take too long](Games-issues#installsetup-process-takes-forever)), enable [General MIDI](MIDI#general-midi) as well as the [Gravis Ultrasound](Gravis-Ultrasound-(GUS)), internal speaker and all types of memory are also switched on. 
 
-The `[autoexec]` section is the most interesting as it will tell DOSBox Staging to mount your various directories as DOS drives. Such drives will then be available from the DOS console by typing the associated letter followed by a colon (`:`). Eg.: to access your CD images from the DOS console simply type at the _C:\>_ prompt:
+The `[autoexec]` section is the most interesting as it will tell DOSBox Staging how to mount your various directories as DOS drives. Such drives will then be available from the DOS console by typing the associated letter followed by a colon (`:`). Eg.: to access your CD images from the DOS console simply type at the _C:\>_ prompt:
 ```
 C:\>i:
 I:\>
 ```
 
-**Note**: the file above modifies parameters from the _**global**_ [`dosbox-staging.conf`](Config-file-examples#global-config-file) like for instance the `max =` setting. Value(s) from the _**local**_ config will always takes precedence over the _**global**_. If a parameter is not specified in the _**local**_ config then values from the _**global**_ will be used. The Sound Blaster 16 sound card will therefore be enabled as it's being set by the _**global**_ file. No need to enable it again in the _**local**_ config.
+**Note**: the file above modifies parameters from the _**global**_ [`dosbox-staging.conf`](Config-file-examples#global-config-file) like for instance the `max =` setting. Value(s) from the _**local**_ config will always takes precedence over the _**global**_. If a parameter is not specified in the _**local**_ config then values from the _**global**_ will be used instead. The Sound Blaster 16 sound card will therefore be enabled as it's being set by the _**global**_ file. No need to enable it again in the _**local**_ config.
 
 [[Top](Get-Started)]
 
