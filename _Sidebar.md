@@ -8,7 +8,7 @@
 * [Tips & Tricks](Tips-&-Tricks)
 
 ### How-to's
-* Get Started
+* [Get Started](Get-Started)
 * [Config File Examples](Config-file-examples)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Gravis UltraSound](Gravis-Ultrasound-(GUS))
