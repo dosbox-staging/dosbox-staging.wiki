@@ -61,7 +61,7 @@ One of the quickest and easiest way to add more utilities to your DOS environmen
 _**This is the perfect way for users to cherry-pick exactly what they need.**_
 
 ## FreeDOS Installer My Package List Editor Software (FDIMPLES)
-For users needing more command-line tools and utilities, download the [FreeDOS **BonusCD**](https://www.freedos.org/download/) which comes with the `fdimples.exe` package manager. At of writing this is not a recommended solution for new users given this package manager has to be properly configured and tuned to get a seamless experience.
+For users needing more command-line tools and utilities, download the [FreeDOS **BonusCD**](https://www.freedos.org/download/) which comes with the _FDIMPLES_ package manager. At of writing this is not a recommended solution for new users given this package manager has to be properly configured and tuned to get a seamless experience.
 
 Excellent step-by-step instructions are provided by Jim Hall, the author of FreeDOS on [that page](http://www.freedos.org/books/get-started/june10-using-fdimples.html).
 
