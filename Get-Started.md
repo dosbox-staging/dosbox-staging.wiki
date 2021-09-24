@@ -119,16 +119,17 @@ I:\>
 
 **Note**: the file above modifies parameters from the _**global**_ [`dosbox-staging.conf`](Config-file-examples#global-config-file) like for instance the `max =` setting. Value(s) from the _**local**_ config will always takes precedence over the _**global**_. If a parameter is not specified in the _**local**_ config then values from the _**global**_ will be used instead. The Sound Blaster 16 sound card will therefore be enabled as it's being set by the _**global**_ file. No need to enable it again in the _**local**_ config.
 
-[[Top](Get-Started)]
-
----
-# Install a game
-Let's go to our DOS console to install Command & Conquer. To do so, simply type in the following command:
+Now let's run our DOS console to install Command & Conquer. To do so, simply type in the following command:
 
 GNU/Linux:
 ```
 $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/dosbox.conf
 ```
+
+[[Top](Get-Started)]
+
+---
+# Install a game
 
 If everything goes well, you should be at the famous DOS prompt, `C:\>`. DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with Sound Blaster 16 for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by the _**global**_ [`dosbox-staging.conf`](Config-file-examples#global-config-file) which are:
 
