@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click me)</summary>
+  <summary>Table of index (click to expand)</summary>
 
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Raspberry Pi](#raspberry-pi)
@@ -15,7 +15,7 @@ Thanks to @MasterO2 for sharing!
 
 1) Download, install [Fightcade](https://www.fightcade.com), and create a Fightcade account.
 
-2) Create a [Discord](https://www.discord.com) account and join the [Fightcade Discord Channel](https://discord.gg/EyERRSg). If you want some Fighting Game Discord channels to join, use this link as well:
+2) Create a [Discord](https://www.discord.com) account and join the [Fightcade Discord Channel]. If you want some Fighting Game Discord channels to join, use this link as well:
 
 [Shoryuken Wiki: Fighting Game Discord Channel List](https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game)
 
@@ -65,7 +65,7 @@ For example:
 
 * If you want to use Fightcade 1, `Fightcade\emulator\ggpofba\ggpofba-ng.exe` is Fightcade 1's offline mode and you will follow the same instructions to configure it as with Fightcade 2.
 
-[[Top](Tips-&-Tricks)]
+[[Top]]
 
 ---
 # Raspberry Pi
@@ -94,7 +94,7 @@ With DOSBox Staging **prior** to release **0.78** on a Pi4 with no overclock (st
 cycles = 35000
 ```
 
-[[Top](Tips-&-Tricks)]
+[[Top]]
 
 ---
 # Shortcuts
@@ -115,6 +115,8 @@ Should your game or application do rely on CD/disk image(s) (`.iso`, `.cue` or `
 "<pathToDosboxExe>" -c "mount c <pathToProgramDir>" -c "imgmount d <pathToDiskImage#1> <pathToDiskImage#2...> -t cdrom" <pathToProgramExe> -fullscreen -exit
 ```
 
-[[Top](Tips-&-Tricks)]
+[[Top]]
 
 ---
+
+[Top]: Tips-&-Tricks
