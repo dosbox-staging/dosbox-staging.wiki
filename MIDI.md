@@ -1,3 +1,6 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
 - [Introduction](#introduction)
   - [General MIDI](#general-midi)
   - [Roland MT-32](#roland-mt-32)
@@ -14,6 +17,8 @@
     - [Change the MT-32 model on-the-fly](#change-the-mt-32-model-on-the-fly)
 - [References](#references)
 
+</details>
+
 ---
 # Introduction
 
@@ -21,7 +26,7 @@ The digital equivalent of sheet music, MIDI (acronym for **M**usical **I**nstrum
 
 _A file format that stores and exchanges the data is also defined. Advantages of MIDI include small file size, ease of modification and manipulation and a wide choice of electronic instruments and synthesizer or digitally-sampled sounds. A MIDI recording of a performance on a keyboard could sound like a piano or other keyboard instrument; however, since MIDI records the messages and information about their notes and not the specific sounds, this recording could be changed to many other sounds, ranging from synthesized or sampled guitar or flute to full orchestra. A MIDI recording is not an audio signal, as with a sound recording made with a microphone._ -- [[Wikipedia](https://en.wikipedia.org/wiki/MIDI)]
 
-[[Top](MIDI)]
+[[Top]]
 
 ## General MIDI
 
@@ -29,31 +34,31 @@ _General MIDI (also known as GM or GM 1) is a standardized specification for ele
 
 _General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._ -- [[Wikipedia](https://en.wikipedia.org/wiki/General_MIDI)]
 
-Have a look at the [list](CDDA-GUS-&-MIDI-compatible-games) of GM-compatible computer games or the one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
+Have a look at the list of [GM-compatible games] or the one from [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games).
 
-[[Top](MIDI)]
+[[Top]]
 
 ## Roland MT-32
 
-_The Roland MT-32 Multi-Timbre Sound Module is a [Linear Arithmetic synthesizer](https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis) first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it used proprietary MIDI specification developed by Roland prior to the release of the General MIDI standard, it is therefore not compatible with General MIDI sequences._
+_The Roland MT-32 Multi-Timbre Sound Module is a [Linear Arithmetic synthesizer] first released in 1987 by Roland Corporation. It became more famous along with its compatible modules as an early de facto standard in computer music. Since it used proprietary MIDI specification developed by Roland prior to the release of the General MIDI standard, it is therefore not compatible with General MIDI sequences._
 
-_Despite its original purpose as a companion to other professional MIDI equipment, the MT-32 became one of several de facto standards for PC computer game publishers. [Sierra On-Line](https://en.wikipedia.org/wiki/Sierra_Entertainment), a leading PC game publisher of the time, took an interest in the sound-design of its PC games. Sierra secured a distribution deal to sell the MT-32 in the US, and invested heavily in giving its game titles (at the time) state-of-the-art sound by hiring professional composers to write in-game music. King's Quest IV, released in 1988, was the first Sierra title with a complete musical soundtrack scored on the MT-32._
+_Despite its original purpose as a companion to other professional MIDI equipment, the MT-32 became one of several de facto standards for PC computer game publishers. [Sierra On-Line], a leading PC game publisher of the time, took an interest in the sound-design of its PC games. Sierra secured a distribution deal to sell the MT-32 in the US, and invested heavily in giving its game titles (at the time) state-of-the-art sound by hiring professional composers to write in-game music. King's Quest IV, released in 1988, was the first Sierra title with a complete musical soundtrack scored on the MT-32._
 
 _The proliferation of the General MIDI standard, along with competition from less expensive "wavetable" sample-based soundcards, led to the decline of musical soundtracks using the MT-32's proprietary features. Games that played General MIDI tracks on the MT-32 initialized the MT-32's sound bank to approximate the General MIDI Level 1 (GM1) specification, but avoided any of the MT-32's hallmark music-synthesis features, adhering to GM1's rather limited set of controllers._ -- [[Wikipedia](https://en.wikipedia.org/wiki/Roland_MT-32)]
 
 [Differences](https://en.wikipedia.org/wiki/Roland_MT-32#MT-32_compatible_models) between the Roland MT-32, CM-32L, CM-32P, CM-64, LAPC-I and MT-100.
 
-Keep an eye to the [list](CDDA-GUS-&-MIDI-compatible-games) of MT-32-compatible computer games or check the one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
+Keep an eye to the list of [MT-32-compatible games] or check the one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
 
-[[Top](MIDI)]
+[[Top]]
 
 ## Synthesizers
 
 ### FluidSynth (GM)
 
-[FluidSynth](http://www.fluidsynth.org/) is a real-time, high-quality, cross-platform software MIDI synthesiser based on the SoundFont 2 specification. DOSBox Staging comes with FluidSynth 2.x built-in. 
+[FluidSynth] is a real-time, high-quality, cross-platform software MIDI synthesiser based on the SoundFont 2 specification. DOSBox Staging comes with FluidSynth 2.x built-in. 
 
-Compared to other DOSBox forks, DOSBox Staging's FluidSynth audio is mixed internally allowing its sound level to be controlled via DOSBox's `mixer`. This also makes any external recording software (e.g. OBS) easier to configure.
+Compared to other DOSBox forks, DOSBox Staging's FluidSynth audio is mixed internally allowing its sound level to be controlled via DOSBox's `mixer`. This also makes any external recording software (eg. [OBS]) easier to configure.
 
 Compared to other FluidSynth patches, DOSBox Staging:
 
@@ -62,24 +67,24 @@ Compared to other FluidSynth patches, DOSBox Staging:
 * Uses a stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
 * Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
 
-[[Top](MIDI)]
+[[Top]]
 
 ### mt32emu (LA)
 
-Part of the Munt project, [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is _not endorsed_ by or affiliated with the [Roland Corporation](https://www.roland.com/).
+Part of the Munt project, [mt32emu] is a multi-platform software synthesizer emulating Roland's MT-32, CM-32L, CM-64 and LAPC-I modules. It is _not endorsed_ by or affiliated with the [Roland Corporation].
 
-DOSBox Staging now comes with [mt32emu](https://github.com/munt/munt/tree/master/mt32emu) built-in by default. Yet to use that synthesizer, you will have to provide a set of valid ROM files dumped from the hardware. The [configuration section](#mt32emu) below will help you with the details.
+DOSBox Staging now comes with [mt32emu] built-in by default. Yet to use that synthesizer, you will have to provide a set of **valid ROM files** dumped from the hardware. The [mt32emu configuration section] below will help you with the details.
 
-[[Top](MIDI)]
+[[Top]]
 
 ---
 # Configuration
 
 ## FluidSynth
 
-FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred [soundfont](#soundfonts). 
+FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred [soundfont]. 
 
-**Tip**: thanks to the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific soundfont per game.
+**Tip**: thanks to the layering approach of DOSBox [configuration files], you can pick one specific soundfont per game.
 
 <details>
   <summary>Click to expand!</summary>
@@ -93,7 +98,7 @@ soundfont = /path to/soundfont.sf2
 ```
 </details>
 
-The path can be absolute or relative, if you prefer a custom location of your soundfont collection. You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file), in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
+The path can be absolute or relative, if you prefer a custom location of your soundfont collection. You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory], in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
 
 ### In case of issue(s)
 
@@ -150,11 +155,11 @@ _Recommended soundfonts are with gaming in mind._
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
 
-For more soundfonts, the [SynthFont website](http://www.synthfont.com/links_to_soundfonts.html) maintains a meta-list of download pages.
+For more soundfonts, the [SynthFont website] maintains a meta-list of download pages.
 
 ### Creative
 
-These Creative Soundfonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your DOSBox-Staging configuration file.
+These Creative Soundfonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([dosbox-staging.conf]).
 
 The sample recordings are numbered and here is the description:
 
@@ -191,7 +196,7 @@ Also available:
 Two aspect control the loudness of your MIDI music:
 1. **The game**: some games provide a volume adjustment while others use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
 
-2. **The Soundfont**: some soundfonts might be louder or quieter than others. For example, [Timbres of Heaven](http://midkar.com/soundfonts/) is typically much louder than other soundfonts, all other things held equal. You can adjust your soundfont's baseline level independent of your per-game `mixer fsynth` settings. To do so, add a percentage after your soundfont's filename in DOSBox's `soundfont = ` settings.  Values can range from **1 to 500**; or 1% to 500% of the original levels. For example:
+2. **The Soundfont**: some soundfonts might be louder or quieter than others. For example, [Timbres of Heaven] is typically much louder than other soundfonts, all other things held equal. You can adjust your soundfont's baseline level independent of your per-game `mixer fsynth` settings. To do so, add a percentage after your soundfont's filename in DOSBox's `soundfont = ` settings.  Values can range from **1 to 500**; or 1% to 500% of the original levels. For example:
 
 ``` ini
 soundfont = /path to/sweet-spot.sf2       # default, this soundfont doesn't need adjustment
@@ -206,11 +211,11 @@ When you exit a MIDI game, the console output will indicate the maximum MIDI lev
 
 **Why have two settings instead of one?** If you have 50 games each with a slightly different `mixer fsynth ...` level, and you decide to a try a different soundfont and find it's twice as loud as your prior soundfont - then you can simply "dial-it-down" with `soundfont = loudfont.sf2 50` instead of adjusting all of your 50 games' levels.
 
-[[Top](MIDI)]
+[[Top]]
 
 ## mt32emu
 
-[mt32emu](https://github.com/munt/munt/tree/master/mt32emu) support for DOSBox Staging is now built-in by default and can be configured by editing your `dosbox-staging` file as follows:
+[mt32emu] support for DOSBox Staging is now built-in by default and can be configured by editing your [dosbox-staging.conf] file (or any local `.conf` you may have) as follows:
 
 <details>
   <summary>Click to expand!</summary>
@@ -225,17 +230,17 @@ romdir = /path/to/mt32-roms
 ```
 </details>
 
-**Tip**: using the layering approach of DOSBox [configuration files](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples), you can pick one specific MT-32 model per game.
+**Tip**: using the layering approach of DOSBox [configuration files], you can pick one specific MT-32 model per game.
 
 ### MT-32 ROMs
 
 MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not distributable.**_ The ROMs contain PCM samples and are required to get any sound out of the MT-32 device selected.
 
-These ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging [configuration folder](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#where-is-the-config-file). 
+These ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging [configuration directory]. 
 
 DOSBox Staging supports the loading of both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
 
-Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models (eg. Dune 2). Feel free to refer to the table of [MT-32-compatible games](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) as well as the list of [CDDA GUS & MIDI compatible games](CDDA-GUS-&-MIDI-compatible-games) to know which model works best.
+Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models (eg. Dune 2). Feel free to refer to the table listing the [MT-32-compatible games] as well as the list on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) to know which model works best.
 
 _Unversioned_ ROMs must be named as follows:
 
@@ -246,7 +251,7 @@ MT32_CONTROL.ROM
 MT32_PCM.ROM
 ```
 
-_Versioned_ ROMs are part of the [MAME](https://en.wikipedia.org/wiki/MAME) [video game preservation project](https://en.wikipedia.org/wiki/Video_game_preservation). Learn more by searching for _"mt32 mame roms"_ and _"cm32l mame roms"_.  These ROMs support the following models:
+_Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn more by searching for _"mt32 mame roms"_ and _"cm32l mame roms"_.  These ROMs support the following models:
 
 <details>
   <summary>Click to expand!</summary>
@@ -297,10 +302,10 @@ MT32: Initialized CM-32L/LAPC-I Control v1.02 from /usr/share//mt32-rom-data/
 MIXER: MT32 channel operating at 48000 Hz without resampling
 ```
 
-[[Top](MIDI)]
+[[Top]]
 
 ---
-# References:
+# References
 * https://github.com/dosbox-staging/dosbox-staging/issues/572
 * https://github.com/dosbox-staging/dosbox-staging/pull/539
 * https://github.com/dosbox-staging/dosbox-staging/commit/9357eebacea94bcfd1cbb668a384545409da3f03
@@ -308,6 +313,25 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 * https://github.com/dosbox-staging/dosbox-staging/issues/257
 * https://github.com/dosbox-staging/dosbox-staging/issues/964
 
-[[Top](MIDI)]
+[[Top]]
 
 ---
+
+[CDDA GUS & MIDI compatible games]: CDDA-GUS-&-MIDI-compatible-games
+[configuration files]: Config-file-examples
+[configuration directory]: FAQ#where-is-the-config-file
+[dosbox-staging.conf]: Config-file-examples#global-config-file
+[FluidSynth]: http://www.fluidsynth.org/
+[GM-compatible games]: CDDA-GUS-&-MIDI-compatible-games
+[Linear Arithmetic synthesizer]: https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis
+[MAME]: https://en.wikipedia.org/wiki/MAME
+[MT-32-compatible games]: CDDA-GUS-&-MIDI-compatible-games
+[mt32emu]: https://github.com/munt/munt/tree/master/mt32emu
+[mt32emu configuration section]: #mt32emu
+[OBS]: https://obsproject.com/
+[Roland Corporation]: https://www.roland.com/
+[Sierra On-Line]: https://en.wikipedia.org/wiki/Sierra_Entertainment
+[soundfont]: #soundfonts
+[SynthFont website]: http://www.synthfont.com/links_to_soundfonts.html
+[Top]: MIDI
+[video game preservation project]: https://en.wikipedia.org/wiki/Video_game_preservation
