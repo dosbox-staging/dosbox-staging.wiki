@@ -256,8 +256,8 @@
 
 [MT-32]: MIDI#roland-mt-32
 [General MIDI]: MIDI#general-midi
-[GUS Native]: Gravis-Ultrasound-(GUS)#gus-native-games
-[GUS UltraMID]: Gravis-Ultrasound-(GUS)#ultramid-games
+[GUS Native]: Sound-Cards#gus-native-games
+[GUS UltraMID]: Sound-Cards#ultramid-games
 
 [Al-Qadim]: Config-file-examples#al-qadim-the-genies-curse
 [Doom I]: Config-file-examples#doom
