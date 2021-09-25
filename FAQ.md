@@ -162,7 +162,7 @@ C:\>rescan
 ```
 
 ### `CTRL+F4`
-Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. Note it's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) as for cycling through mounted CD/disk images using [`IMGMOUNT`](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT).
+Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. It's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) to cycle through your mounted CD/disk images using [`IMGMOUNT`](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT). Note that some games like [Under a Killing Moon](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#under-a-killing-moon) do support multiple CD-Rom drives hence no need to swap disc each time, it will be automatic.
 
 ### mount folder as floppy
 Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). In short the cache is not used for floppy drives. Please do note there are **potential drawbacks** with this method.
