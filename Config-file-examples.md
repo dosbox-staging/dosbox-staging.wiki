@@ -1,8 +1,8 @@
+<details>
+  <summary>Table of index</summary>
+
 - [Introduction](#introduction)
 - [Global config file](#global-config-file)
-<details>
-  <summary>List of game-specific config files</summary>
-
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
   - [Another World/Out of This World](#another-world)
   - [Doom](#doom)
