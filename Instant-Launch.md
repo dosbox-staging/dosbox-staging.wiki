@@ -1,3 +1,6 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
 - [Introduction](#introduction)
 - [Usage](#usage)
 - FAQ
@@ -6,12 +9,14 @@
   - [How are batch files handled with `quiet` startup verbosity?](#how-are-batch-files-handled-with-quiet-startup-verbosity)
   - [I'm still getting _pre-executable stdout_ even with `quiet` verbosity?](#im-still-getting-pre-executable-stdout-even-with-quiet-verbosity)
 
+</details>
+
 ---
 # Introduction
 
 Instant-launch takes place when DOSBox Staging is started with an executable (`.bat`, `.com`, or `.exe`) or directory-mount path provided on its command-line, which skips the introductory logos, banners, and other messages.
 
-Motivations for instant-launch are to fall in-line with all other high-quality emulators that simply "_get out of the way and start your game_", such as those supported on [RetroPie](https://retropie.org.uk/). Also to match the experience in real DOS. When you launch a game from the command prompt, Microsoft does not insert pre-popup fanfare before the game starts up ;-) 
+Motivations for instant-launch are to fall in-line with all other high-quality emulators that simply "_get out of the way and start your game_", such as those supported on [RetroPie]. Also to match the experience in real DOS. When you launch a game from the command prompt, Microsoft does not insert pre-popup fanfare before the game starts up ;-) 
 
 This feature will eliminate visual redundancy. If the user launches multiple games in short succession, these screens act as unavoidable redundancy to the user's experience.
 
@@ -19,7 +24,7 @@ This feature will eliminate visual redundancy. If the user launches multiple gam
 
 # Usage
 
-DOSBox Staging introduces the `startup_verbosity` parameter which can be set from the [`dosbox-staging.conf`](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) file. It's designed to help users to chose a verbosity level.
+DOSBox Staging introduces the `startup_verbosity` parameter which can be set from the [dosbox-staging.conf] file. It's designed to help users to chose a verbosity level.
 
 ```
 #  Verbosity   | Splash | Welcome | Early stdout
@@ -71,6 +76,12 @@ To make batch execution quiet, **ensure the first line in the batch file** is: `
 DOSBox Staging is unable to differentiate the startup phase from run phase. Therefore trying to silence all of the _pre-executable stdout_ will come with side effects. For example, if a batch file enters a `choice.com` menu, then it was hidden too and the user sits at a black screen. One could also argue that `quiet` is pretty strong in that the prompt itself `C:\>` is also hidden during the block phase. So overall, this approach felt like it went too far, and there were many instances where the console was simply black. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1213#issuecomment-902706927)]
 
 
-[[Reference#1](https://github.com/dosbox-staging/dosbox-staging/issues/139)] | [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/pull/477)]
+[[Reference#1](https://github.com/dosbox-staging/dosbox-staging/issues/139)]  [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/pull/477)]
+
+[[Top]]
 
 ---
+
+[dosbox-staging.conf]: Config-file-examples#global-config-file
+[RetroPie]: https://retropie.org.uk/
+[Top]: Instant-Launch
