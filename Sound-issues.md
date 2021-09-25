@@ -77,6 +77,6 @@ Some games do require specific sound drivers to properly run. Therefore if you'r
 ---
 
 [games that play 16-bit audio]: Games-that-play-16-bit-audio
-[Gravis UltraSound]: Gravis-Ultrasound-(GUS)
+[Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [Top]: Sound-issues
 [Wipeout]: https://en.wikipedia.org/wiki/Wipeout_(video_game)
