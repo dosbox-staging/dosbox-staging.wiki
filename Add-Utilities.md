@@ -82,7 +82,7 @@ Excellent [step-by-step instructions] are provided by Jim Hall, the author of Fr
 [FreeDOS **BonusCD**]: https://www.freedos.org/download/
 [Get Started]: Get-Started
 [global config file]: Config-file-examples#global-config-file
-[Gravis UltraSound]: Gravis-Ultrasound-(GUS)#procedure
+[Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [step-by-step instructions]: http://www.freedos.org/books/get-started/june10-using-fdimples.html
