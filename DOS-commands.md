@@ -13,7 +13,7 @@
 `AUTOTYPE` performs scripted keyboard entry into the running DOS program.
 
 Some immediate use-cases include:
-* Answering hardware-setup questions for [games that ask](AUTOTYPE-Candidates) on every launch.
+* Answering hardware-setup questions for games that ask on every launch.
 * Pressing `enter` or `esc` to satisfy copy-protection bypass or intro banners.
 * Typing pre-determined answers into startup copy-protection screens.
 * Conducting a simple demo.
