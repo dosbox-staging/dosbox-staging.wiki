@@ -33,7 +33,7 @@ From there you will have to tell DOSBox Staging to mount the `UTILS` directory e
 ```ini
 [autoexec]
 mount u ~/.config/dosbox/utils
-set PATH=%PATH%;u:\
+set PATH=u:\;%PATH%
 ```
 
 From now on any executables/drivers stored in that `U:` drive will be available to DOSBox Staging. Let's take a final example with the `DOSKEY` utility. You can run your favourite command-line helper with DOSBox Staging this way:
@@ -46,7 +46,7 @@ From now on any executables/drivers stored in that `U:` drive will be available 
 [autoexec]
 @echo off
 mount u ~/.config/dosbox/utils
-set PATH=%PATH%;u:\
+set PATH=u:\;%PATH%
 LH doskey
 ```
 
