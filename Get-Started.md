@@ -168,7 +168,7 @@ D:\>INSTALL
 [DOSBox Staging's official website]: https://dosbox-staging.github.io/
 [General MIDI]: MIDI#general-midi
 [global config file examples]: Config-file-examples#global-config-files-for-various-systems
-[Gravis UltraSound]: Gravis-Ultrasound-(GUS)
+[Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [MIDI]: MIDI
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
