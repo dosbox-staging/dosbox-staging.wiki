@@ -12,7 +12,7 @@ _**PLEASE DO NOT CHANGE THIS PAGE'S TITLE (wiki/Add-Utilities)**_
 
 ---
 # Introduction
-DOSBox Staging does include some basic utilities allowing you to install and run a wide range of progams. For instance, the [DIR] command will allow you to list files and directories, [IMGMOUNT] will mount CD/floppy images, etc. Those utilities are referred to as _internal programs_ and they are all detailed in the [documentation].
+DOSBox Staging does include some basic utilities allowing you to install and run a wide range of progams. For instance, the [`DIR`] command will allow you to list files and directories, [`IMGMOUNT`] will mount CD/floppy images, etc. Those utilities are referred to as _internal programs_ and they are all detailed in the [documentation].
 
 For many reasons it can be interesting to add _extra_ utilities. For instance to extend DOSBox Staging capabilities or simply because a game or application won't properly run without a specific command (eg. `XCOPY.EXE`).
 
@@ -60,7 +60,7 @@ Now, whenever you run DOSBox Staging, `DOSKEY` will be loaded in high-memory:
 # How to get utilities?
 
 ## Manually
-One of the quickest and easiest way to add more utilities to your DOS environment is by browsing the [ibiblio.org FreeDOS repository]. Most users will find everything they need from the _**FreeDOS Base**_ section at the top of the page. Click on the name of the utility you're interested with then on the _Download_ link. Extract the binary for instance to your [U: drive].
+One of the quickest and easiest way to add more utilities to your DOS environment is by browsing the [ibiblio.org FreeDOS repository]. Most users will find everything they need from the _**FreeDOS Base**_ section at the top of the page. Click on the name of the utility you're interested with then on the _Download_ link. Extract the binary for instance to your [`U:` drive].
 
 _**This is the perfect way for users to cherry-pick exactly what they need.**_
 
@@ -75,7 +75,7 @@ Excellent [step-by-step instructions] are provided by Jim Hall, the author of Fr
 
 ---
 
-[DIR]: DOS-commands#dir
+[`DIR`]: DOS-commands#dir
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [DOS/32A]: DOS-32A-How-To
 [DOSKEY]: http://paulhoule.com/doskey/
@@ -84,8 +84,8 @@ Excellent [step-by-step instructions] are provided by Jim Hall, the author of Fr
 [global config file]: Config-file-examples#global-config-file
 [Gravis UltraSound]: Gravis-Ultrasound-(GUS)#procedure
 [ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html
-[IMGMOUNT]: DOS-commands#IMGMOUNT
+[`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [step-by-step instructions]: http://www.freedos.org/books/get-started/june10-using-fdimples.html
 [Top]: Add-Utilities
-[U: drive]: #u-drive
+[`U:` drive]: #u-drive
 [UniVBE]: UniVBE
