@@ -13,11 +13,11 @@ Thanks to @MasterO2 for sharing!
 
 ## Install Fightcade
 
-1) Download, install [Fightcade](https://www.fightcade.com), and create a Fightcade account.
+1) Download, install [Fightcade], and create a Fightcade account.
 
-2) Create a [Discord](https://www.discord.com) account and join the [Fightcade Discord Channel]. If you want some Fighting Game Discord channels to join, use this link as well:
+2) Create a [Discord] account and join the [Fightcade Discord Channel]. If you want some Fighting Game Discord channels to join, use this link as well:
 
-[Shoryuken Wiki: Fighting Game Discord Channel List](https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game)
+[Shoryuken Wiki: Fighting Game Discord Channel List]
 
 3) In your Fightcade installation, find and open the file below:
 ```
@@ -69,7 +69,7 @@ For example:
 
 ---
 # Raspberry Pi
-It's worth mentioning that prior to **DOSBox Staging 0.78** it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release **0.78** a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you have no choice but to set a fixed amount of cycles instead. Check that [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) for examples.
+It's worth mentioning that prior to **DOSBox Staging 0.78** it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release **0.78** a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you have no choice but to set a fixed amount of cycles instead. Check for some [config file examples].
 
 ## Pi3B+
 With DOSBox Staging on a **Pi3B+** with no overclock (stock) it's possible to get up to **34000 cycles**. Meaning a rough equivalent of a 486DX2 according to [that page](https://www.dosbox.com/wiki/Performance). Below a `cpu` setting working with majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
@@ -119,4 +119,9 @@ Should your game or application do rely on CD/disk image(s) (`.iso`, `.cue` or `
 
 ---
 
+[config file examples]: Config-file-examples
+[Discord]: https://www.discord.com
+[Fightcade]: https://www.fightcade.com
+[Fightcade Discord Channel]: https://discord.gg/EyERRSg
+[Shoryuken Wiki: Fighting Game Discord Channel List]: https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game
 [Top]: Tips-&-Tricks
