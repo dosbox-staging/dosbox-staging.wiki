@@ -159,7 +159,7 @@ For more soundfonts, the [SynthFont website] maintains a meta-list of download p
 
 ### Creative
 
-These Creative Soundfonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([dosbox-staging.conf]).
+These Creative Soundfonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([`dosbox-staging.conf`]).
 
 The sample recordings are numbered and here is the description:
 
@@ -215,7 +215,7 @@ When you exit a MIDI game, the console output will indicate the maximum MIDI lev
 
 ## mt32emu
 
-[mt32emu] support for DOSBox Staging is now built-in by default and can be configured by editing your [dosbox-staging.conf] file (or any local `.conf` you may have) as follows:
+[mt32emu] support for DOSBox Staging is now built-in by default and can be configured by editing your [`dosbox-staging.conf`] file (or any local `.conf` you may have) as follows:
 
 <details>
   <summary>Click to expand!</summary>
@@ -320,7 +320,7 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 [CDDA GUS & MIDI compatible games]: CDDA-GUS-&-MIDI-compatible-games
 [configuration files]: Config-file-examples
 [configuration directory]: FAQ#where-is-the-config-file
-[dosbox-staging.conf]: Config-file-examples#global-config-file
+[`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [FluidSynth]: http://www.fluidsynth.org/
 [GM-compatible games]: CDDA-GUS-&-MIDI-compatible-games
 [Linear Arithmetic synthesizer]: https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis
