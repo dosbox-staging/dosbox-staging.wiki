@@ -37,7 +37,7 @@ $ ./dosbox -userconf -conf <game_name>.conf
 $ ./dosbox -conf <game_name>.conf
 ```
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 
@@ -603,7 +603,7 @@ ipx = false
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 # Game specific config files
@@ -633,7 +633,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Another World
@@ -669,7 +669,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Doom
@@ -699,7 +699,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Dune 2
@@ -735,7 +735,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Mad Dog II
@@ -766,7 +766,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## One Must Fall 2097
@@ -795,7 +795,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Pył
@@ -860,7 +860,7 @@ Game options:
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Rise of the Triad: Dark War
@@ -891,7 +891,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Under a Killing Moon
@@ -926,7 +926,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Wing Commander 2
@@ -963,7 +963,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Wolfenstein 3D
@@ -993,7 +993,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 ## Worms (CD)
@@ -1021,7 +1021,7 @@ EXIT
 ```
 </details>
 
-[[Top](Config-file-examples)]
+[[Top]]
 
 ---
 
@@ -1031,3 +1031,4 @@ EXIT
 [global config file]: #global-config-file
 [Gravis UltraSound]: Gravis-Ultrasound-(GUS)#ultramid-games
 [MT-32]: MIDI#roland-mt-32
+[Top]: Config-file-examples
