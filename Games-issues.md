@@ -468,7 +468,7 @@ _Thanks to @Burrito78 for reporting._
 
 The following applies to **Star Wars: TIE Fighter German Floppy** version. At least this is the only version known to us as of typing. _If you're aware of other versions impacted please raise a ticket or add it to this section._
 
-The install process will call an external utility for patching a file. The utility in question is [`DEBUG.EXE`]. Therefore it is required for the game to be properly installed. Even if you don't have the `DEBUG.EXE` utility in your environment the install process will complete without errors though you might end up with issues while in game.
+The install process will call an external utility for patching a file. The utility in question is [`DEBUG.EXE`]. Therefore it is required for the game to be properly installed. Even if you don't have the [`DEBUG.EXE`] utility in your environment the install process will complete without errors though you might end up with issues while in game.
 
 Content of `fix.bat` which the installer silently calls:
 ```
