@@ -1,5 +1,9 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
 - [Mapping left trigger on Sony DualShock 4](#mapping-left-trigger-on-sony-dualshock-4)
 
+</details>
 
 ---
 # Mapping left trigger on Sony DualShock 4
@@ -10,6 +14,8 @@ Whenever you map the trigger buttons of DualShock 4 to SHIFT (for instance to lo
 key_lshift "stick_0 axis 4 1" 
 ```
 
-[[Top](Control-issues)]
+[[Top]]
 
 ---
+
+[Top]: Control-issues
