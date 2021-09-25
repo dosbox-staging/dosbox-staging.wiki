@@ -42,7 +42,7 @@ A console message will describe the version of ROM being used, for example:
 MT32: Initialized CM-32L/LAPC-I Control v1.02
 ```
 
-[[Top](FAQ)]
+[[Top]]
 
 ---
 # Configuration
@@ -107,7 +107,7 @@ You have to run DOSBox Staging first then type in the following command:
 C:\>config -wc
 ```
 
-[[Top](FAQ)]
+[[Top]]
 
 ---
 # Video
@@ -142,7 +142,7 @@ Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in bo
 
 For standard scaling, set `scaler = none` and let it be done in hardware instead (the only remaining use for scaler is for people who still want to use things like 2xsai, super2xsai, supereagle, etc..). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875878402)]
 
-[[Top](FAQ)]
+[[Top]]
 
 ---
 # Miscellaneous
@@ -167,7 +167,7 @@ Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same t
 ### mount folder as floppy
 Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). In short the cache is not used for floppy drives. Please do note there are **potential drawbacks** with this method.
 
-[[Top](FAQ)]
+[[Top]]
 
 ---
 
@@ -175,4 +175,5 @@ Thanks again to @ripsaw8080 for this tip. The workaround is being described [the
 [IMGMOUNT]: DOS-commands#IMGMOUNT
 [key-combination]: Special-Keys#default-binding
 [README]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
+[Top]: FAQ
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
