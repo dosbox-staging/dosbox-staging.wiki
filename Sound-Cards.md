@@ -1,7 +1,9 @@
+**WIP**
+
 <details>
   <summary>Table of index (click to expand)</summary>
 
-- [Gravis UltraSound](#introduction)
+- [Gravis UltraSound](#gravis-ultrasound)
   - [Benefits](#benefits)
   - [Types of Supported Game Audio](#types-of-supported-game-audio)
   - [Configuration](#configuration)
@@ -9,8 +11,8 @@
     - [UltraMID Games](#ultramid-games)
       - [Procedure](#procedure)
   - [HMI setup detection issue](#hmi-setup-detection-issue)
-- IBM PS/1
-- [Innovation SSI 2001](#background)
+- [IBM PS/1](#ibm-ps1)
+- [Innovation SSI 2001](#innovation-ssi-2001)
   - [Reproductions](#reproductions)
   - [Implementation](#implementation)
     - [Configuration Setting](#configuration-setting)
@@ -205,14 +207,6 @@ Note that many games claim PS/1 support, but do not include extensive music scor
 If you come across more games that have music and effects, please add them to the list. Thank you!
 
 [[Top]]
-
----
-- [Innovation SSI 2001](#background)
-  - [Reproductions](#reproductions)
-- [Implementation](#implementation)
-  - [Configuration Setting](#configuration-setting)
-- [Games](#games)
-- [References](#references)
 
 ---
 # Innovation SSI 2001
