@@ -971,7 +971,7 @@ EXIT
 * create a dedicated `wolf3d.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WOLF3D`
 * `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
-* notice the [AUTOTYPE] command to bypass setup screen automatically.
+* notice the [`AUTOTYPE`] command to bypass setup screen automatically.
 
 <details>
   <summary>Click to expand!</summary>
@@ -1025,7 +1025,7 @@ EXIT
 
 ---
 
-[AUTOTYPE]: AUTOTYPE-Howto
+[`AUTOTYPE`]: AUTOTYPE-Howto
 [FAQ]: FAQ#configuration
 [General MIDI]: MIDI#general-midi
 [global config file]: #global-config-file
