@@ -20,7 +20,7 @@
 
 ## Are AWE32/64 soundcards emulated?
 
-No. According to the [README](https://github.com/dosbox-staging/dosbox-staging/blob/master/README):
+No. According to the [README]:
 ```
 - SoundBlaster 16 / SoundBlaster Pro I & II / SoundBlaster I & II
       By default DOSBox provides SoundBlaster 16 level 16-bit stereo sound.
@@ -153,7 +153,7 @@ The `ver` setting generally functions the same as `VER SET`. The `VER` command i
 
 ## Files/directories not listed/refreshed and how to change disc
 
-While working in **DOS mode** (the famous `C:\>` prompt) it's possible to add/remove files or directories from the _host_ Operating System at the same time. For instance you're installing a game which takes few minutes to complete. In parallel you decide to copy over a patch (eg. `patch.exe`) into the game directory from your Operating System. At the end of the installation if you go the game directory and type in the [`DIR`] command `patch.exe` will not be listed there. For it to be listed you'll have **to refresh the DOS drive's cache**. You have several ways to accomplish such task.
+While working in **DOS mode** (the famous `C:\>` prompt) it's possible to add/remove files or directories from the _host_ Operating System at the same time. For instance you're installing a game which takes few minutes to complete. In parallel you decide to copy over a patch (eg. `patch.exe`) into the game directory from your Operating System. At the end of the installation if you go the game directory and type in the `[DIR]` command `patch.exe` will not be listed there. For it to be listed you'll have **to refresh the DOS drive's cache**. You have several ways to accomplish such task.
 
 ### `rescan` 
 The `rescan` command will force DOSBox to re-read the directory structure. At the DOS prompt simply enter this command:
@@ -162,7 +162,7 @@ C:\>rescan
 ```
 
 ### `CTRL+F4`
-Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. It's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) to cycle through your mounted CD/disk images when using [`IMGMOUNT`]. Some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be automatic.
+Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same time while in DOS mode to have your drive's cache refreshed. It's the same [key-combination](https://github.com/dosbox-staging/dosbox-staging/wiki/Special-Keys#default-binding) to cycle through your mounted CD/disk images when using `[IMGMOUNT]`. Some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be automatic.
 
 ### mount folder as floppy
 Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). In short the cache is not used for floppy drives. Please do note there are **potential drawbacks** with this method.
@@ -173,4 +173,5 @@ Thanks again to @ripsaw8080 for this tip. The workaround is being described [the
 
 [DIR]: DOS-commands#dir
 [IMGMOUNT]: DOS-commands#IMGMOUNT
+[README]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
