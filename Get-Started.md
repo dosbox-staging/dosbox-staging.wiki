@@ -1,7 +1,7 @@
 **WIP**
 
 <details>
-  <summary>Table of index (click me)</summary>
+  <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
 - [Prepare a DOS environment](#prepare-a-dos-environment)
