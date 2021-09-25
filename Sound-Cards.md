@@ -1,0 +1,305 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
+- [Gravis UltraSound](#introduction)
+  - [Benefits](#benefits)
+  - [Types of Supported Game Audio](#types-of-supported-game-audio)
+  - [Configuration](#configuration)
+    - [GUS-Native Games](#gus-native-games)
+    - [UltraMID Games](#ultramid-games)
+      - [Procedure](#procedure)
+  - [HMI setup detection issue](#hmi-setup-detection-issue)
+- IBM PS/1
+- [Innovation SSI 2001](#background)
+  - [Reproductions](#reproductions)
+  - [Implementation](#implementation)
+    - [Configuration Setting](#configuration-setting)
+  - [Games](#games)
+  - [References](#references)
+
+</details>
+
+---
+# Gravis UltraSound
+
+_The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by providing sample-based music playback (marketed as "wavetable") using real-world sound recordings rather than artificial computer-generated waveforms, or "FM" synthesis, as the basis of a musical instrument. Samples of pianos or trumpets, for example, sound more like their real respective instruments._ -- [Wikipedia](https://en.wikipedia.org/wiki/Gravis_Ultrasound).
+
+Up to 32 of these independent voices could be managed and mixed simultaneously in hardware, unlike the competing Sound Blaster cards that provided two (left and right) PCM playback streams, which had to be generated in software.
+
+## Benefits
+
+- **Quality**: the handful of games that took advantage of the GUS's hardware mixing capability were rewarded with greater dynamic range due to the GUS's sample interpolation or _"Interwave"_ as they called it.
+    
+    **One Must Fall 2097** and **Star Control 2** are two great examples where this quality difference is immediately apparent, with the games' 8-bit samples sounding much dirtier (or "fuzzy") when played via Sound Blaster versus Gravis UltraSound.
+
+- **Noise floor**: The GUS classic [has a -85 dB noise floor](https://www.epanorama.net/documents/soundcardtest/gus_classic.html); significantly lower than the competing Sound Blaster and SBPro cards that produced noticeable hiss at high volumes.
+
+- **Lower CPU usage**: The GUS was capable of mixing in hardware up to 32 independent voice streams at relatively high playback rates (~19 KHz at 32 voices and up to 44.1KHz at 14 voices), which was impossible for typical consumer 386 and 486 CPUs at the time. With the GUS offloading all of the playback effort, game (and demo) developers had almost the entire CPU available for other uses.
+
+    The distinction here is that dosbox's GUS "hardware" emulation and mixing is performed in native-compiled code, which also consumes significantly fewer CPU cycles versus having the original DOS emulated software perform that work inside dosbox's emulated x86 code. For example, the MOD player "Impulse Tracker" performs its voice mixing entirely in software and simply outputs a stereo stream (and requires 10-fold the CPU cycles to do so) versus the "CapaMOD" player that offloads all the voice handling to the GUS hardware. 
+
+## Types of Supported Game Audio
+
+Despite its technical superiority, the GUS struggled to gain equivalent wide-spread adoption like the Sound Blaster achieved. To bolster consumer confidence they tried to be compatible with as many game audio engines as possible:
+
+- **Gravis SBOS**: a Sound Blaster software emulator and FM translation layer; roughly 65 Sound Blaster-only games worked with it. dosbox users can entirely ignore this category, because dosbox offers excellent native Sound Blaster emulation.
+
+- **Gravis UltraMID and MegaEM**: a Roland / SC55 / and MIDI translation layer that populated the GUS with wavetable samples that sounded similar to either Roland's or the General MIDI set, respectively. Roughly 100 games worked with UltraMID and 144 games worked with MegaEM. 
+
+    DOSBox Staging users can also safely ignore this category because superior and flawless [Roland MT-32](MIDI#roland-mt-32) emulation is available via [Munt](MIDI#munt-mt-32). Also General MIDI players such as [FluidSynth](MIDI#fluidsynth-gm) or Timidity are available that offer true MIDI playback with far higher quality samples.
+    
+    There exists only a small number of games where the GUS MIDI banks offer comparable quality; see [below](#ultramid-games).
+
+- **Native Support**: Roughly 40 games were developed that leveraged the GUS's multi-voice hardware mixing capabilities; also known as "tracker music".  These are of the most interest to DOSBox users, as their music is typically unique in sound composition (being sample-based) and superior in quality versus that offered by their Sound Blaster and/or MIDI equivalents. Check the [list](CDDA-GUS-&-MIDI-compatible-games).
+
+### References:
+- https://www.mobygames.com/attribute/sheet/attributeId,20/
+- https://retronn.de/ftp/driver/Gravis/UltraSound/GAMES/GLIST.TXT
+
+---
+# Configuration
+
+The following two sections describe how to configure DOSBox Staging for GUS-Native games and for those games that use the UltraMID `midi` files and/or `UltraMID.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program.
+
+Setting up MEGAEM and SBOS configuration is not covered; please use DOSBox Staging's Sound Blaster and MIDI output for these games.
+
+## GUS-Native Games
+
+Those games support the Gravis UltraSound natively and simply need to be configured to use it. Such games do not use the `ultradir = /some/path` environment variable nor do they need the `ultramid.exe` Terminate and Stay Resident ([TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program)) program or any `midi` sound bank directory.
+
+A list of GUS-Native games is available [here](CDDA-GUS-&-MIDI-compatible-games) on the Wiki.
+
+**Note**: you might wonder why the famously touted **Crusader No Remorse** & **Crusader No Regret** games are not in the list. Similar to **Quake**, these games perform their music and effects mixing _entirely in software_, which is output to the Gravis UltraSound as a single 16-bit voice stream. Despite technically supporting the Gravis's hardware interface, they simply don't leverage any of its multi-voice capabilities - and because of that, they're not part of the [list](CDDA-GUS-&-MIDI-compatible-games) nor do they provide _any appreciable difference versus using the Sound Blaster 16_.
+
+GUS-Native games should have all other sound devices **disabled**, DOSBox Staging's master mixer rate set to 44.1 KHz, and a fixed cycle count (typically) between 6000 and 20000: 
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[cpu]
+cycles = 20000
+
+[mixer]
+rate = 44100
+
+[midi]
+mpu401 = none
+mididevice = none 
+
+[sblaster]
+sbtype = none
+oplmode = none
+
+[gus]
+gus = true
+
+[speaker]
+pcspeaker = false
+tandy = off
+disney = false
+```
+</details>
+
+## UltraMID Games
+
+The vast majority of games supporting `UltraMID` had their musical scores composed against a real MIDI player. So when these games' drivers map their MIDI instruments down to the GUS set, the resulting music sounds like a poor imitation of the real thing (ie: MIDI with a high-quality SoundFont).
+
+We've only listed the following games where their music tracks sounds equivalent or acceptable in their own right vesus real General MIDI or MT-32 output. If you are aware of more, please raise an [issue](https://github.com/dosbox-staging/dosbox-staging/issues) or edit this wiki page.
+
+- Hocus Pocus
+- Rise of the Triad
+- Turrican 2
+
+UltraMID games are similar to native games in their configuration, however additionally rely on:
+- the `ultradir` environment variable pointing to the `ultrasnd` directory,
+- the  `midi` sound bank directory being present within the  `ultrasnd` directory, and
+- the (optional) presence of the `ultramid.exe` TSR, which should be loaded prior to starting games that rely on it.
+
+### Procedure
+
+1. Start with the Native GUS configuration setup described [above](#gus-native-games).
+2. Download and extract [ultrasnd.zip](https://drive.google.com/file/d/1eKzcpKvIR4_V4jTLHu5-6IHIMMCX0o2H/view) along-side your games or even inside a specific game's directory.
+   
+    **The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.**
+
+3. Add the `ultradir` setting pointing to the mounted path of the `ULTRASND` directory, in your conf's `[gus]` section:
+
+    ```ini
+    [gus]
+    gus      = true
+    ultradir = c:\ultrasnd
+    ```
+4. Confirm your `ultradir` is setup properly, start DOSBox Staging and:
+    * Type `c:`
+    * Type `cd ultrasnd`
+    * Type `dir`, and confirm this directory contains the `ultramid.exe` TSR and `midi` the sound bank directory. 
+
+    **Note:** it's ok to move the "ULTRASND" directory to another location. Just remember to "mount" it whenever you launch the game and update the `ultradir` path accordingly.
+5. All left to do is to **configure the game with GUS as the soundcard for music and/or digital effects**. You can do that usually via `setup.exe`, `setsound.exe`, or `install.exe` located in your game's directory.
+
+Check the [config files section](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples) of that wiki for few examples.
+
+
+## HMI setup detection issue
+Refer to this [section](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#hmi-setup-with-gus).
+
+[[Top]]
+
+---
+# IBM PS/1
+
+The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 line of computers. 
+
+![PS/1 Card](http://www.pixelatedarcade.com/pictures/TechAttribute/106/picture_07c1-ibm-ps-1-audio-card.jpg)
+
+The card provided 3-voice sound along with a noise channel and an 8-bit DAC for digital sounds. The sound quality of the card was very similar to that of the IBM PCjr and Tandy 1000 computers. -- [pixelatedarcade](http://www.pixelatedarcade.com/tech_attributes/overview/ibm-ps1-audio-card)
+
+The card's Programmable Sound Generator (PSG) is identical to the Texas Instruments SN76496 used in the IBM PCjr, but with a different input clock rate. For an in-depth comparison of the different incarnations of this chip and how it was used in various machines, see Nerdy Pleasure's [thorough write-up](http://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html). 
+
+Support for the PS/1 Audio device in DOSBox was [authored](https://www.vogons.org/viewtopic.php?p=132826#p132826) by jmk in 2008, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
+
+# Configuration Setting
+
+By default, the PS/1 Audio card is disabled.  Turn it on using the following:
+
+``` ini
+[speaker]
+ps1audio = on
+```
+
+# Supported Games
+
+Game's known to have decent PS/1 Audio music and DAC sound effects include:
+
+- BattleTech: The Crescent Hawks’ Revenge
+- Castle of Dr. Brain
+- Conquests of the Longbow: The Legend of Robin Rood
+- The Dagger of Amon Ra
+- Freddy Pharkas: Frontier Pharmacist
+- Galleons of Glory: The Secret Voyage of Magellan
+- Hoyle Classic Card Games
+- King’s Quest V and VI
+- Leather Goddesses of Phobos! 2
+- Leisure Suit Larry 1, 5, and 6
+- Lost Secret of the Rainforest
+- The Manhole: New and Enhanced
+- Mixed Up Fairy Tales
+- Pepper’s Adventures in Time
+- Police Quest 3 and In Pursuit of the Death Angel
+- Prince of Persia 1 and 2
+- Quest for Glory I (1992) and 2
+- Roberta Williams’ Mixed-Up Mother Goose
+- Shanghai II: Dragon’s Eye
+- Silpheed version 3.2
+- Space Quest I (1991) and IV
+- The Treehouse
+
+## More Game Lists
+
+Note that many games claim PS/1 support, but do not include extensive music scores and effects. 
+
+ - http://www.pixelatedarcade.com/tech_attributes/ibm-ps1-audio-card
+ - https://www.mobygames.com/attribute/sheet/attributeId,86/offset,0/p,2/so,1a/
+
+If you come across more games that have music and effects, please add them to the list. Thank you!
+
+[[Top]]
+
+---
+- [Innovation SSI 2001](#background)
+  - [Reproductions](#reproductions)
+- [Implementation](#implementation)
+  - [Configuration Setting](#configuration-setting)
+- [Games](#games)
+- [References](#references)
+
+---
+# Innovation SSI 2001
+The SSI-2001 audio card was released in 1989 by the Innovation Computer Corporation. It brought Commodore's programmable sound generator chip, the Sound Interface Device (SID), to the PC. 
+
+![](http://www.vgmpf.com/Wiki/images/5/5b/SSI_2001.jpg)
+
+By this time, the SID chip had already helped initiate the demo scene and had made the Commodore 64 the best-selling home computer in history.
+
+The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous work in the synthesizer industry, but was not impressed by the current state of computer sound chips.  _"I thought the sound chips on the market, including those in the Atari computers, were primitive and obviously had been designed by people who knew nothing about music."_ — Robert Yannes, On the Edge: The Spectacular Rise and Fall of Commodore [[Ref]](https://en.wikipedia.org/wiki/MOS_Technology_6581)
+
+Unfortunately the SSI-2001 never caught on and was only supported by a handful of games. The lack of support led to a lack of production, and many of the cards that did get produced were later cannibalized for their SID chips, meaning that only a couple of working cards are known to exist today. [[Ref]](http://www.vgmpf.com/Wiki/index.php/SSI_2001)
+
+## Reproductions
+
+Today, several SSI-2001 cards have been reproduced, such as this circa-2019 reproduction card [by Fagear](https://www.vogons.org/viewtopic.php?p=759708#p759708) shared on the Vogons.org forums:
+
+![](https://user-images.githubusercontent.com/1557255/115138611-1180a180-9fe2-11eb-94dd-2d837f15fb5f.jpg)
+
+---
+# Implementation
+
+Emulation of the SID chip exists under the [reSID](http://sidplay2.sourceforge.net/) and [derived projects](https://sourceforge.net/projects/sidplay-residfp/). Support for Innovation's SSI-2001 card in DOSBox was [authored by Vasyl](https://www.vogons.org/viewtopic.php?p=93689#p93689) in 2006, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
+
+## Configuration Setting
+
+Reproduction cards are the most likely (if not only) way to experience the SSI-2001 today on a hardware platform. To produce a similar experience, Staging provides similar settings that these cards offer, namely: selecting the model of SID chip to use, its clock rate, and filtering strength.
+
+You can enable and configuring support in Staging using the following conf section:
+
+``` ini
+[innovation]
+#   sidmodel: Model of chip to emulate in the Innovation SSI-2001 card:
+#              - auto:  Selects the 6581 chip.
+#              - 6581:  The original chip, known for its bassy and rich character.
+#              - 8580:  A later revision that more closely matched the SID specification.
+#                       It fixed the 6581's DC bias and is less prone to distortion.
+#                       The 8580 is an option on reproduction cards, like the DuoSID.
+#              - none:  Disables the card.
+#             Possible values: auto, 6581, 8580, none.
+#   sidclock: The SID chip's clock frequency, which is jumperable on reproduction cards.
+#              - default: uses 0.895 MHz, per the original SSI-2001 card.
+#              - c64ntsc: uses 1.023 MHz, per NTSC Commodore PCs and the DuoSID.
+#              - c64pal:  uses 0.985 MHz, per PAL Commodore PCs and the DuoSID.
+#              - hardsid: uses 1.000 MHz, available on the DuoSID.
+#             Possible values: default, c64ntsc, c64pal, hardsid.
+#    sidport: The IO port address of the Innovation SSI-2001.
+#             Possible values: 240, 260, 280, 2a0, 2c0.
+# 6581filter: The SID's analog filtering meant that each chip was physically unique.
+#             Adjusts the 6581's filtering strength as a percent from 0 to 100.
+# 8580filter: Adjusts the 8580's filtering strength as a percent from 0 to 100.
+
+sidmodel   = auto
+sidclock   = default
+sidport    = 280
+6581filter = 50
+8580filter = 50
+
+```
+
+The above settings with produce the following in Ultima 6: [:speaker: click-to-play](https://user-images.githubusercontent.com/1557255/115122354-4eaa4c80-9f6c-11eb-9660-1feffb5183b7.mp4) 
+
+---
+# Games
+
+Games that support the Innovation SSI-2001:
+ - Airball
+ - Bad Blood
+ - Battle Chess II
+ - BattleTech: The Crescent Hawks’ Revenge
+ - F-19 Stealth Fighter
+ - Falcon A.T.
+ - Harpoon
+ - Joe Montana Football
+ - Lord of the Rings Volume 1
+ - Red Storm Rising
+ - Super Jeopardy
+ - Ultima VI
+ - Windwalker
+
+---
+# References
+ - https://sudonull.com/post/29180-Innovation-SSI-2001-the-story-of-one-of-the-rarest-sound-cards-for-the-IBM-PC-and-its-replica-Audiom
+ - https://retronn.de/imports/hwgal/hw_sound_card_innovation_ssi_2001_front.html
+ - http://www.vgmpf.com/Wiki/index.php/SSI_2001
+ - https://www.vogons.org/viewtopic.php?f=62&t=27045
+
+---
+
+[Top]: Sound-Cards
