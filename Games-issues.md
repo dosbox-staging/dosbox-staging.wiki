@@ -1,12 +1,12 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
 - [64-bit builds](#64-bit-builds)
 - [Game is too fast/slow](#game-is-too-fastslow)
 - [Game unexpected behaviour](#games-unexpected-behaviour)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
-<details>
-  <summary>List of game-specific issues</summary>
-
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
@@ -39,17 +39,17 @@ The code execution cannot proceed because VCRUNTIME140_1.dll was not found.
 Reinstalling the program may fix this problem.
 ```
 
-You need to install the latest Microsoft Visual C++ Redistributable for Visual Studio (**vc_redist.x64.exe**) from [here]( https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads ).
+You need to install the latest [Microsoft Visual C++ Redistributable] for Visual Studio (**vc_redist.x64.exe**).
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 # Game is too fast/slow
 
 ### `cycles = auto`
-By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of `dosbox-staging.conf`. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
+By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of [`dosbox-staging.conf`]. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
 
-Feel free to have a look at some [Config file examples](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples). 
+Feel free to have a look at some [config file examples].
 
 ### Soundcard
 
@@ -66,16 +66,16 @@ mididevice = none
 sbtype = sbpro1
 ```
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 # Games unexpected behaviour
 
 ### DOS/32A
 
-Should your games suffer from choppy FMVs, crashes, freezes, messy colors, distorted sound or even make your keyboard unresponsive (eg. Screamer 2) there's a chance you're relying on the [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) extender. If that's the case simply revert back to the **DOS/4GW extender** packaged with the game. This should do the trick.
+Should your games suffer from choppy FMVs, crashes, freezes, messy colors, distorted sound or even make your keyboard unresponsive (eg. Screamer 2) there's a chance you're relying on the [DOS/32A] extender. If that's the case simply revert back to the [DOS/4GW] extender packaged with the game. This should do the trick.
 
-Keep an eye to the [DOS/32A compatibility list](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-compatibility-list).
+Keep an eye to the [DOS/32A compatibility list].
 
 ### `core = normal`
 
@@ -85,14 +85,14 @@ Another option to check is the `core` type set in your config file. When you hav
 core = normal
 ```
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 # Install/Setup process takes forever
 
 Thanks to @GranMinigun and @kcgen for their help.
 
-Should a game take a very long time (eg. more than 30mn) to install or for a patch to apply then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the [global config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-file) to `cycles=max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
+Should a game take a very long time (eg. more than 30mn) to install or for a patch to apply then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the global config file ([`dosbox-staging.conf`]) to `cycles=max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
 
 ```
 C:\>cycles max
@@ -101,28 +101,29 @@ C:\>INSTALL.EXE
 
 Games impacted: **Blood**, **Conquest of the new World**, **Redneck Rampage**, **Redneck Rampage Rides Again**, etc.
 
-To dive a bit deeper, in that specific scenario having `cycles=auto` is not producing expected result given (most) installation executables do run in [real-mode](https://en.wikipedia.org/wiki/Real_mode). For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
-* Is DOS running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)? Yes > then `cycles=3000`
-* Is DOS in [protected mode](https://en.wikipedia.org/wiki/Protected_mode)? (ie. [DOS/32A](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) or [DOS/4GW](https://en.wikipedia.org/wiki/DOS/4G)) then `cycles=max`
+To dive a bit deeper, in that specific scenario having `cycles=auto` is not producing expected result given (most) installation executables do run in [real-mode]. For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
+* Is DOS running in [real-mode]? Yes > then `cycles=3000`
+* Is DOS in [protected mode]? (ie. [DOS/32A] or [DOS/4GW]) then `cycles=max`
 
-Below you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set the cycles count to `3000` (the executable is running in [real-mode](https://en.wikipedia.org/wiki/Real_mode)).
+Below you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set the cycles count to `3000` (the executable is running in [real-mode]).
 
 ![unknown](https://user-images.githubusercontent.com/8100500/133436536-29610550-a518-4c1a-beae-6bc26e17f212.png)
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 # Screen flickering
 
-**Note**: starting with DOSBox Staging **version 0.78** and above such issue should no longer occur. If that's still the case you may have to load/unload the [UniVBE](https://github.com/dosbox-staging/dosbox-staging/wiki/UniVBE) driver. There's a [compatibility list](https://github.com/dosbox-staging/dosbox-staging/wiki/UniVBE-compatibility-list) available.
+**Note**: starting with DOSBox Staging **version 0.78** and above such issue should no longer occur. If that's still the case you may have to load/unload the [UniVBE] driver.
 
 If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine =` setting from the `[dosbox]` section of the conf file to `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc). 
 
 Should the flickering still go on - for instance Blood v1.10+ - then try `machine = svga_paradise` instead.
 
-[[Reference#1](https://sourceforge.net/p/dosbox/bugs/530/)] | [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/366)]
+[[Reference#1](https://sourceforge.net/p/dosbox/bugs/530/)]  
+[[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/366)]
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 # Setup reports "not enough space"
@@ -131,16 +132,16 @@ A larger `C:` drive is required to install full/complete version of games like F
 $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 # Specific
 
 ### Atlantis: The Lost Tales
 
-The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the [global config file](https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples#global-config-file) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Carmageddon
@@ -160,14 +161,14 @@ CARMA.EXE -HIRES
 EXIT
 ```
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Chessmaster 3000
 
 Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/902)]
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Conquest of the New World
@@ -183,16 +184,16 @@ cnwmain
 ```
 2. simply run the game with `CNWMAIN.EXE` instead.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Down in the Dumps
 
-It's actually impossible to install that game provided there's a divide-by-zero error (thrown by DOS4GW). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
+It's actually impossible to install that game provided there's a divide-by-zero error (thrown by `DOS/4GW`). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
 
 You can either:
 1. run the game straight out of the CD though you won't be able to save progress.
-2. get a [TSR](https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program) program that adds a one second delay to the sector read function. This should result in a much lower transfer rate of around 700kb/s according to the installer. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
+2. get a [TSR] program that adds a one second delay to the sector read function. This should result in a much lower transfer rate of around 700kb/s according to the installer. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
 3. copy the required folders/files from the **first CD** to the hard drive. Those are the ones you need:
 
 ```
@@ -204,18 +205,22 @@ HMIDET.386
 HMIDRV.386
 PLAYDID.BAT
 ```
-Next download and place all files from the [didsound patch](https://www.patches-scrolls.de/patch/1315/7/) into the same directory. Execute `HMISETUP.EXE` to setup sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
+Next download and place all files from the [didsound patch] into the same directory. Execute `HMISETUP.EXE` to setup sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Fifa 96
+
 Should the game refuse to install on the hard drive (claiming there's not enough space or more generic error message) then make sure to **disable any EMS memory** by setting this parameter in your `.conf` file. Game will install without issue after setting that up.
+
 ```ini
 [dos]
 ems = false
 ```
+
 **Note**: Fifa 96 will play just fine from the CD. It's _not required_ to install it on the hard drive. Just remember to run the game with the specific `-P<path>` argument to tell it where to save the game parameters/replays. For instance, to run the game from CD and to save everything under the `C:\FIFA96` directory:
+
 ```ini
 [autoexec]
 imgmount d /home/pi/roms/pc/isos/fifa96.cue -t cdrom
@@ -225,23 +230,23 @@ FIFA96.EXE -PC:\FIFA96
 EXIT
 ```
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Flashback
 
-To install the game you will need the [`XCOPY.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
+To install the game you will need the [`XCOPY.EXE`] utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
-Put the binary to your utilities drive (`U:`) as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive). Then add the following line to your global config file ([`dosbox-staging.conf`](Config-file-examples#global-config-file)) under the `[autoexec]` section:
+Put the binary to your utilities drive ([`U:`]). Then add the following line to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 ```
 
-Make sure this [`U:` drive](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive) is mounted before running the installation process once again without issue this time.
+Make sure this [`U:`] drive is mounted before running the installation process once again without issue this time.
 
 **Note**: it's fine to remove the utility and the added line after installation completes.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### GTA
@@ -252,22 +257,22 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 **Grand Theft Auto: London 1969**
 
-To install the addon you'll have to get the [`XCOPY.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html) utility otherwise the install process will freeze. Copy the binary over your utilities drive (`U:`) as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive). Then add the following lines to your global config file ([`dosbox-staging.conf`](Config-file-examples#global-config-file)) below the `[autoexec]` section:
+To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. Copy the binary over your utilities drive ([`U:`]). Then add the following lines to your global config file ([`dosbox-staging.conf`]) below the `[autoexec]` section:
 ```
 SET PATH=Z:;U:
 SET COPYCMD=/Y
 ```
 
-Make sure this [`U:` drive](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities#u-drive) is mounted before running the installation process once again without issue this time.
+Make sure this [`U:`] drive is mounted before running the installation process once again without issue this time.
 
 **Note**: it's fine to delete the utility and the aforementioned lines once the installation is done.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Hammer of the Gods
 
-NetBIOS multiplayer doesn't work. Hammer of the Gods for some reason doesn't detect loaded [Novell NetBIOS](https://en.wikipedia.org/wiki/NetBIOS) driver. From the game's installation manual:
+NetBIOS multiplayer doesn't work. Hammer of the Gods for some reason doesn't detect loaded [Novell NetBIOS] driver. From the game's installation manual:
 ```
 Network play is supported solely with a NETBIOS driver loaded. Novell users can type `netbios` at 
 the command line to load this driver, if their network drivers are on path and fully installed.
@@ -275,16 +280,16 @@ the command line to load this driver, if their network drivers are on path and f
 
 A patch as well as a more detailed explanation can be found at this [location](https://www.vogons.org/viewtopic.php?p=948712#p948712) thanks to @ripsaw8080. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1077)]
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Heroes of Might & Magic
 
 Thanks to @GranMinigun it's possible to enforce 16-bit audio which should eliminate any hissing sound. **Be sure to select 16-bit music during setup**.
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A](DOS-32A-How-To) extender. In that case simply search for the bytes sequence. 
+Get a Hex editor (eg. [HxD]) then search and replace the following bytes at the specified offset in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A] extender. In that case simply search for the bytes sequence. 
 
-Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of `HEROES.EXE`._
+Note: _[HxD] will backup the edited file by default but it can't hurt to make another backup of `HEROES.EXE`._
 
 ```
 (offset) (bytes to search for) => (new bytes value)
@@ -298,14 +303,14 @@ You can check it worked well by looking after DOSBox Staging's log while running
 ```
 DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ```
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Hi-Octane
 
 Freeze will occur right after the introduction and whenever General MIDI is selected as music card. This is due to **a game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Judge Dredd
@@ -331,7 +336,7 @@ EXIT
 
 Also having a fixed cycles count will help the game to run at proper speed. Try with `cycles=fixed 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Last Express
@@ -350,7 +355,7 @@ UNINSTAL.EXE
 ```
 More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Mortal Kombat Trilogy
@@ -361,30 +366,30 @@ _Thanks to @Silanda for reporting this trick and for sharing._
 
 The game runs at a very odd framerate by default which makes it very choppy. While Univbe is able to create a driver for DOSBox's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. Hereafter one way to prevent Univbe from ever running again. Should you not feel comfortable with hex editing then other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216).
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `MKTRIL.EXE`. 
+Get a Hex editor (eg. [HxD]) then search and replace the following bytes at the specified offset in `MKTRIL.EXE`. 
 
-**Note**: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of_ `MKTRIL.EXE`.
+**Note**: _[HxD] will backup the edited file by default but it can't hurt to make another backup of_ `MKTRIL.EXE`.
 
 ```
 (offset) (bytes to search for) => (new bytes value)
 C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 ```
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Motor Mash
 
-Identical to [Carmageddon](Games-issues#carmageddon).
+Identical to [Carmageddon].
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Need for Speed
 
 **Need for Speed: Special Edition FMV video glitch**
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then look for the byte at offset 607E6(h) in `NFS.EXE` (dated 6-17-96, size 1,254,591 bytes). After changing it from 0 (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
+Get a Hex editor (eg. [HxD]) then look for the byte at offset 607E6(h) in `NFS.EXE` (dated 6-17-96, size 1,254,591 bytes). After changing it from 0 (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
 **DOS/32A compatibility**
 
@@ -392,9 +397,9 @@ _Thanks to @GranMinigun for reporting this trick and for taking time to provide 
 
 Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265,420 bytes (265,396 bytes in case of **NFS:SE**). `DOS/32A` binary is 27,504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal editing. 
 
-Get a Hex editor (eg. [HxD](https://mh-nexus.de/en/hxd/)) then search and replace the following bytes at the specified offset in `NFS.EXE` based on your version. 
+Get a Hex editor (eg. [HxD]) then search and replace the following bytes at the specified offset in `NFS.EXE` based on your version. 
 
-Note: _[HxD](https://mh-nexus.de/en/hxd/) will backup the edited file by default but it can't hurt to make another backup of_ `NFS.EXE`.
+Note: _[HxD] will backup the edited file by default but it can't hurt to make another backup of_ `NFS.EXE`.
 
 Need for Speed v1.3:
 ```
@@ -410,15 +415,15 @@ BF62E(h) B4 0C 04 00 => 70 6B 00 00 // Actual value for checking
 BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 ```
 
-Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in that [section](DOS-32A-How-To#externally). Game will now run with `DOS/32A` as extender without crashing.
+Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in the [DOS/32A] section. Game will now run with `DOS/32A` as extender without crashing.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Privateer 2
 Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Pro Pinball
@@ -440,7 +445,7 @@ WEB.EXE
 EXIT
 ```
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Screamer
@@ -454,7 +459,7 @@ core    = normal
 
 Once you're done simply revert back to any previous values you had otherwise the games won't properly run.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
 ### Tie Fighter
@@ -463,15 +468,35 @@ _Thanks to @Burrito78 for reporting._
 
 The following applies to **Star Wars: TIE Fighter German Floppy** version. At least this is the only version known to us as of typing. _If you're aware of other versions impacted please raise a ticket or add it to this section._
 
-The install process will call an external utility for patching a file. The utility in question is [`DEBUG.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html). Therefore it is required for the game to be properly installed. Even if you don't have the `DEBUG.EXE` utility in your environment the install process will complete without errors though you might end up with issues while in game.
+The install process will call an external utility for patching a file. The utility in question is [`DEBUG.EXE`]. Therefore it is required for the game to be properly installed. Even if you don't have the `DEBUG.EXE` utility in your environment the install process will complete without errors though you might end up with issues while in game.
 
 Content of `fix.bat` which the installer silently calls:
 ```
 debug mission\b2m4gw.tie < fix.key > fix.out
 ```
 
-Simply get and copy the [`DEBUG.EXE`](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html) utility to your environment as described [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Add-Utilities).
+Simply get and copy the [`DEBUG.EXE`] utility to your environment as described in the [Utilities] section of the Wiki.
 
-[[Top](Games-issues)]
+[[Top]]
 
 ---
+
+[Carmageddon]: #carmageddon
+[config file examples]: Config-file-examples
+[`DEBUG.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html
+[didsound patch]: https://www.patches-scrolls.de/patch/1315/7/
+[DOS/32A]: DOS-32A-How-To
+[DOS/32A compatibility list]: DOS-32A-compatibility-list
+[DOS/4GW]: https://en.wikipedia.org/wiki/DOS/4G
+[`dosbox-staging.conf`]: Config-file-examples#global-config-file
+[HxD]: https://mh-nexus.de/en/hxd/
+[Microsoft Visual C++ Redistributable]: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
+[Novell NetBIOS]: https://en.wikipedia.org/wiki/NetBIOS
+[protected mode]: https://en.wikipedia.org/wiki/Protected_mode
+[real-mode]: https://en.wikipedia.org/wiki/Real_mode
+[Top]: Games-issues
+[TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
+[`U:`]: Add-Utilities#u-drive
+[UniVBE]: UniVBE
+[Utilities]: Add-Utilities
+[`XCOPY.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html
