@@ -2,14 +2,14 @@
 
 thanks to @GranMinigun and @Grounded0 for their invaluable help.
 
-_[UniVBE](https://en.wikipedia.org/wiki/UniVBE) (short for Universal VESA BIOS Extensions) is a software driver that allows DOS applications written to the VESA BIOS standard to run on almost any display device made in the last 20 years or so. The [UniVBE](https://en.wikipedia.org/wiki/UniVBE) driver was written by SciTech Software and is also available in their product called SciTech Display Doctor._
+_[UniVBE] (short for Universal VESA BIOS Extensions) is a software driver that allows DOS applications written to the VESA BIOS standard to run on almost any display device made in the last 20 years or so. The [UniVBE] driver was written by SciTech Software and is also available in their product called SciTech Display Doctor._
 
-_The primary benefit is increased compatibility and performance with **DOS games**. Many video cards have sub-par implementations of the VESA standards, or no support at all. [UniVBE](https://en.wikipedia.org/wiki/UniVBE) replaces the card's built-in support. Many DOS games include a version of UniVBE because VESA issues were so widespread._ [[Wikipedia](https://en.wikipedia.org/wiki/UniVBE)]
+_The primary benefit is increased compatibility and performance with **DOS games**. Many video cards have sub-par implementations of the VESA standards, or no support at all. [UniVBE] replaces the card's built-in support. Many DOS games include a version of UniVBE because VESA issues were so widespread._ [[Wikipedia](https://en.wikipedia.org/wiki/UniVBE)]
 
-Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE](https://en.wikipedia.org/wiki/UniVBE) driver shipped with the game is either broken or bugged. Games like [Mortal Kombat Trilogy](Games-issues#mortal-kombat-trilogy) do suffer from such issue and you'll have to either completely deactivate the [UniVBE](https://en.wikipedia.org/wiki/UniVBE) driver or rely on a specifically tuned version. There's another alternative where you load the [UniVBE](https://en.wikipedia.org/wiki/UniVBE) **all the time** and before running any applications or games. This will prevent the [UniVBE](https://en.wikipedia.org/wiki/UniVBE) driver bundled with the application from loading.
+Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken or bugged. Games like [Mortal Kombat Trilogy] do suffer from such issue and you'll have to either completely deactivate the [UniVBE] driver or rely on a specifically tuned version. There's another alternative where you load the [UniVBE] **all the time** and before running any applications or games. This will prevent the [UniVBE] driver bundled with the application from loading.
 
 ## Installation
-The recommended [UniVBE](https://en.wikipedia.org/wiki/UniVBE) version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP](https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/) (including the [registration codes](https://web.archive.org/web/20080725050405/http://www.scitechsoft.com/ftp/sdd/regcodes.txt)).
+The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]).
 
 Once you have the installation package as well as registration codes, unzip files in a directory (for instance on your `U:` drive) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
 
@@ -46,6 +46,12 @@ Remember that **everytime you change the properties of the emulated video card**
 U:\SDD53>UVCONFIG.EXE
 ```
 
-[[Top](UniVBE)]
+[[Top]]
 
 ---
+
+[Mortal Kombat Trilogy]: Games-issues#mortal-kombat-trilogy
+[registration codes]: https://web.archive.org/web/20080725050405/http://www.scitechsoft.com/ftp/sdd/regcodes.txt
+[SciTech's own FTP]: https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/
+[Top]: UniVBE
+[UniVBE]: https://en.wikipedia.org/wiki/UniVBE
