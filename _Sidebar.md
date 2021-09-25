@@ -11,8 +11,12 @@
 * [Get Started](Get-Started)
 * [Config File Examples](Config-file-examples)
 * [DOS/32A Extender](DOS-32A-How-To)
+* [Gravis UltraSound](Gravis-Ultrasound-(GUS))
+* [IBM PS/1 Audio](IBM-PS-1-Audio)
+* [Innovation SSI 2001 Audio](Innovation-SSI-2001-Audio)
 * [Instant Launch](Instant-Launch)
 * [MIDI](MIDI)
+* [Sound Cards](Sound-Cards)
 * [UniVBE](UniVBE)
 * [Utilities](Add-Utilities)
 
