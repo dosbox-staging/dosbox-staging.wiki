@@ -1027,7 +1027,7 @@ EXIT
 
 [AUTOTYPE]: AUTOTYPE-Howto
 [FAQ]: FAQ#configuration
-[General MIDI]: MIDI
+[General MIDI]: MIDI#general-midi
 [global config file]: #global-config-file
 [Gravis UltraSound]: Gravis-Ultrasound-(GUS)#ultramid-games
-[MT-32]: MIDI
+[MT-32]: MIDI#roland-mt-32
