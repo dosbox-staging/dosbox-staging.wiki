@@ -21,7 +21,7 @@
 ---
 # Introduction
 
-The below config files follow the convention detailed in the [FAQ](https://github.com/dosbox-staging/dosbox-staging/wiki/FAQ#configuration) section. The idea is to take advantage of the layered approach to keep files easy to read. Also not to have to edit multiple files in various locations in case of issue.
+The below config files follow the convention detailed in the [FAQ] section. The idea is to take advantage of the layered approach to keep files easy to read. Also not to have to edit multiple files in various locations in case of issue.
 
 * First, you _**must have one global config file**_. 
 * Second, have _**one config file per game**_ (ie. `<game_name>.conf`) in order to override some values.
@@ -609,10 +609,10 @@ ipx = false
 # Game specific config files
 
 ## Al-Qadim: The Genie's Curse
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `alqadim.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ALQADIM`
-* game does make proper use of [General MIDI](MIDI)
+* game does make proper use of [General MIDI]
 * ensure to set a valid soundfont in `dosbox-staging.conf`
 
 <details>
@@ -673,10 +673,10 @@ EXIT
 
 ---
 ## Doom
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `doom.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/DOOM`
-* game does make proper use of [General MIDI](MIDI)
+* game does make proper use of [General MIDI]
 * ensure to set a valid soundfont in `dosbox-staging.conf`
 
 <details>
@@ -703,10 +703,10 @@ EXIT
 
 ---
 ## Dune 2
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `dune2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/DUNE2`
-* game does make proper use of [MT-32](MIDI)
+* game does make proper use of [MT-32]
 * ensure you do have a valid set of MT-32 roms in `dosbox-staging.conf`
 
 <details>
@@ -739,7 +739,7 @@ EXIT
 
 ---
 ## Mad Dog II
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `maddog2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/maddog2`
 
@@ -770,10 +770,10 @@ EXIT
 
 ---
 ## One Must Fall 2097
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `omf2097.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/OMF`
-* game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#gus-native-games) natively
+* game does support [Gravis UltraSound] natively
 
 <details>
   <summary>Click to expand!</summary>
@@ -799,7 +799,7 @@ EXIT
 
 ---
 ## Pył
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `pyl.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/PYL`
 
@@ -864,10 +864,10 @@ Game options:
 
 ---
 ## Rise of the Triad: Dark War
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `rott.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/ROTT`
-* game does support [Gravis Ultrasound](Gravis-Ultrasound-(GUS)#ultramid-games) via UltraMID
+* game does support [Gravis UltraSound] via `UltraMID`
 
 <details>
   <summary>Click to expand!</summary>
@@ -895,10 +895,10 @@ EXIT
 
 ---
 ## Under a Killing Moon
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `uakm.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/UAKM`
-* game does make proper use of [General MIDI](MIDI)
+* game does make proper use of [General MIDI]
 * ensure to set a valid soundfont in `dosbox-staging.conf`
 * game does support multiple CD-ROM drives
 
@@ -930,10 +930,10 @@ EXIT
 
 ---
 ## Wing Commander 2
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `wingc2.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WINGC2`
-* game does make proper use of [MT-32](MIDI)
+* game does make proper use of [MT-32]
 * ensure you do have a valid set of MT-32 roms in `dosbox-staging.conf`
 * notice the `cycles = 4000` to ensure proper game speed.
 
@@ -967,11 +967,11 @@ EXIT
 
 ---
 ## Wolfenstein 3D
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `wolf3d.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WOLF3D`
 * `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
-* notice the [`AUTOTYPE`](https://github.com/dosbox-staging/dosbox-staging/wiki/AUTOTYPE-Howto) command to bypass setup screen automatically.
+* notice the [AUTOTYPE] command to bypass setup screen automatically.
 
 <details>
   <summary>Click to expand!</summary>
@@ -997,7 +997,7 @@ EXIT
 
 ---
 ## Worms (CD)
-* ensure to have a [global config file](#global-config-file)
+* ensure to have a [global config file]
 * create a dedicated `worms.conf` and copy/paste the below
 * game has been installed on `/home/pi/roms/pc/games/WORMS`
 * `cycles = auto` could actually cause the game to run slower than expected. Let's rely on fixed cycles instead.
@@ -1024,3 +1024,10 @@ EXIT
 [[Top](Config-file-examples)]
 
 ---
+
+[AUTOTYPE]: AUTOTYPE-Howto
+[FAQ]: FAQ#configuration
+[General MIDI]: MIDI
+[global config file]: #global-config-file
+[Gravis UltraSound]: Gravis-Ultrasound-(GUS)#ultramid-games
+[MT-32]: MIDI
