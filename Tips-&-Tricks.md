@@ -1,6 +1,11 @@
+<details>
+  <summary>Table of index (click me)</summary>
+
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
+
+</details>
 
 ---
 # Don't Play the DOS Ports of MK and SF2: Use Fightcade
