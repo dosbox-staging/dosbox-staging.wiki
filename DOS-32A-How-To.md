@@ -1,7 +1,12 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
 - [Introduction](#introduction)
 - [Usage](#usage)
   - [Externally](#externally)
   - [Internally](#internally)
+
+</details>
 
 ---
 # Introduction
