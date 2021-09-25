@@ -1,3 +1,6 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
 - Audio
   - [Are AWE32/64 soundcards emulated?](#are-awe3264-soundcards-emulated)
   - [`oplrate` and `gusrate` are gone?](#oplrate-and-gusrate-are-gone)
@@ -14,6 +17,8 @@
 - Miscellaneous
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed and how to change disc](#filesdirectories-not-listedrefreshed-and-how-to-change-disc)
+
+</details>
 
 ---
 # Audio
