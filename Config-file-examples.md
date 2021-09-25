@@ -1029,6 +1029,6 @@ EXIT
 [FAQ]: FAQ#configuration
 [General MIDI]: MIDI#general-midi
 [global config file]: #global-config-file
-[Gravis UltraSound]: Gravis-Ultrasound-(GUS)#ultramid-games
+[Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [MT-32]: MIDI#roland-mt-32
 [Top]: Config-file-examples
