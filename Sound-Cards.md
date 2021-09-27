@@ -53,7 +53,7 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
 
 - **Native Support**: Roughly 40 games were developed that leveraged the GUS's multi-voice hardware mixing capabilities; also known as "tracker music".  These are of the most interest to DOSBox users, as their music is typically unique in sound composition (being sample-based) and superior in quality versus that offered by their Sound Blaster and/or MIDI equivalents. Check the list of supported [CDDA / GUS / MIDI games].
 
-Follow that link to have the list of [Gravis UltraSound supported games].
+Follow that link to have a look at the list of [Gravis UltraSound supported games].
 
 
 ## Configuration
