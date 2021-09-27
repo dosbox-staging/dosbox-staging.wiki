@@ -11,9 +11,9 @@ Users could experience issue (ranging from choppy framerate to crash) should the
 ## Installation
 The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]).
 
-Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`U:`] drive) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
+Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`U:` drive]) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
 
-**Important note**: the registration process will create a file named after `IO.IDX` at the root of your DOS `C:` drive. Therefore be sure to mount the `C:` drive first before running the driver should you have it installed into another drive (like [`U:`]).
+**Important note**: the registration process will create a file named after `IO.IDX` at the root of your DOS `C:` drive. Therefore be sure to mount the `C:` drive _first_ before running the driver should you have it installed into another location (like the [`U:` drive]).
 
 ## Usage
 The current approach is to always load the driver before any other executable. You can do that by adding the following lines to your **global configuration file** ([`dosbox-staging.conf`]) and under the `[autoexec]` section, eg.:
@@ -55,5 +55,5 @@ U:\SDD53>UVCONFIG.EXE
 [registration codes]: https://web.archive.org/web/20080725050405/http://www.scitechsoft.com/ftp/sdd/regcodes.txt
 [SciTech's own FTP]: https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/
 [Top]: UniVBE
-[`U:`]: Add-Utilities#u-drive
+[`U:` drive]: Add-Utilities#u-drive
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
