@@ -152,11 +152,11 @@ The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 lin
 
 ![PS/1 Card](http://www.pixelatedarcade.com/pictures/TechAttribute/106/picture_07c1-ibm-ps-1-audio-card.jpg)
 
-The card provided 3-voice sound along with a noise channel and an 8-bit DAC for digital sounds. The sound quality of the card was very similar to that of the IBM PCjr and Tandy 1000 computers. -- [pixelatedarcade](http://www.pixelatedarcade.com/tech_attributes/overview/ibm-ps1-audio-card)
+The card provided 3-voice sound along with a noise channel and an 8-bit DAC for digital sounds. The sound quality of the card was very similar to that of the IBM PCjr and Tandy 1000 computers. -- [[pixelatedarcade]]
 
 The card's Programmable Sound Generator (PSG) is identical to the Texas Instruments SN76496 used in the IBM PCjr, but with a different input clock rate. For an in-depth comparison of the different incarnations of this chip and how it was used in various machines, see [Nerdy Pleasure's thorough write-up]. 
 
-Support for the PS/1 Audio device in DOSBox was [authored](https://www.vogons.org/viewtopic.php?p=132826#p132826) by jmk in 2008, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
+Support for the PS/1 Audio device in DOSBox was authored [by jmk] in 2008, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
 
 ## PS/1 Configuration
 
@@ -288,9 +288,10 @@ Games that support the Innovation SSI-2001:
 
 ---
 
-[by Vasyl]: https://www.vogons.org/viewtopic.php?p=93689#p93689
 [below]: #ultramid-games
 [by Fagear]: https://www.vogons.org/viewtopic.php?p=759708#p759708
+[by jmk]: https://www.vogons.org/viewtopic.php?p=132826#p132826
+[by Vasyl]: https://www.vogons.org/viewtopic.php?p=93689#p93689
 [CDDA / GUS / MIDI games]: CDDA-GUS-&-MIDI-compatible-games
 [config files section]: Config-file-examples
 [derived projects]: https://sourceforge.net/projects/sidplay-residfp/
@@ -303,6 +304,7 @@ Games that support the Innovation SSI-2001:
 [mt32emu]: MIDI#mt32emu
 [Nerdy Pleasure's thorough write-up]: http://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html
 [On the Edge: The Spectacular Rise and Fall of Commodore]: https://en.wikipedia.org/wiki/MOS_Technology_6581
+[pixelatedarcade]: http://www.pixelatedarcade.com/tech_attributes/overview/ibm-ps1-audio-card
 [reSID]: http://sidplay2.sourceforge.net/
 [Roland MT-32]: MIDI#roland-mt-32
 [Soundfont]: MIDI#soundfonts
