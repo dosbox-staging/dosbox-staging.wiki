@@ -1,5 +1,3 @@
-**WIP**
-
 <details>
   <summary>Table of index (click to expand)</summary>
 
@@ -12,13 +10,13 @@
       - [Procedure](#procedure)
   - [HMI setup detection issue](#hmi-setup-detection-issue)
 - [IBM PS/1](#ibm-ps1)
-  - [PS/1 Configuration](#ps1-configuration)
-  - [PS/1 Supported Games](#ps1-supported-games)
+  - [Configuration](#ps1-configuration)
+  - [Supported Games](#ps1-supported-games)
 - [Innovation SSI 2001](#innovation-ssi-2001)
   - [Reproductions](#reproductions)
   - [Implementation](#implementation)
-  - [Innovation SSI 2001 Configuration](#innovation-ssi-2001-configuration)
-  - [Innovation SSI 2001 Supported Games](#innovation-ssi-2001-supported-games)
+  - [Configuration](#innovation-ssi-2001-configuration)
+  - [Supported Games](#innovation-ssi-2001-supported-games)
 
 </details>
 
