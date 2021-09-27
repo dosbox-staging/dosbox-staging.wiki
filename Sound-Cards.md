@@ -73,7 +73,7 @@ A list of GUS-Native games is available on the [CDDA / GUS / MIDI games] section
 GUS-Native games should have all other sound devices **disabled**, DOSBox Staging's master mixer rate set to 44.1 KHz, and a fixed cycle count (typically) between `6000` and `20000`: 
 
 <details>
-  <summary>Click to expand.</summary>
+  <summary>Click to expand</summary>
 
 ``` ini
 [cpu]
@@ -213,7 +213,7 @@ By this time, the SID chip had already helped initiate the demo scene and had ma
 
 The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous work in the synthesizer industry, but was not impressed by the current state of computer sound chips.  _"I thought the sound chips on the market, including those in the Atari computers, were primitive and obviously had been designed by people who knew nothing about music."_ — [Robert Yannes, [On the Edge: The Spectacular Rise and Fall of Commodore]]
 
-Unfortunately the SSI-2001 never caught on and was only supported by a handful of games. The lack of support led to a lack of production, and many of the cards that did get produced were later cannibalized for their SID chips, meaning that only a couple of working cards are known to exist today. [[Ref]](http://www.vgmpf.com/Wiki/index.php/SSI_2001)
+Unfortunately the SSI-2001 never caught on and was only supported by a handful of games. The lack of support led to a lack of production, and many of the cards that did get produced were later cannibalized for their SID chips, meaning that only a couple of working cards are known to exist today. [[Reference]](http://www.vgmpf.com/Wiki/index.php/SSI_2001)
 
 ## Reproductions
 
@@ -229,7 +229,10 @@ Emulation of the SID chip exists under the [reSID] and [derived projects]. Suppo
 
 Reproduction cards are the most likely (if not only) way to experience the SSI-2001 today on a hardware platform. To produce a similar experience, Staging provides similar settings that these cards offer, namely: selecting the model of SID chip to use, its clock rate, and filtering strength.
 
-You can enable and configure support in Staging using the following conf section:
+You can enable and configure support in Staging using the following section:
+
+<details>
+  <summary>Click to expand</summary>
 
 ``` ini
 [innovation]
@@ -258,8 +261,9 @@ sidclock   = default
 sidport    = 280
 6581filter = 50
 8580filter = 50
-
 ```
+
+</details>
 
 The above settings with produce the following in Ultima 6: [:speaker: click-to-play](https://user-images.githubusercontent.com/1557255/115122354-4eaa4c80-9f6c-11eb-9660-1feffb5183b7.mp4) 
 
@@ -280,7 +284,7 @@ Games that support the Innovation SSI-2001:
  - Ultima VI
  - Windwalker
 
-# References
+## References
  - https://sudonull.com/post/29180-Innovation-SSI-2001-the-story-of-one-of-the-rarest-sound-cards-for-the-IBM-PC-and-its-replica-Audiom
  - https://retronn.de/imports/hwgal/hw_sound_card_innovation_ssi_2001_front.html
  - http://www.vgmpf.com/Wiki/index.php/SSI_2001
