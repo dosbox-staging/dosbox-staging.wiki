@@ -237,12 +237,12 @@ EXIT
 
 To install the game you will need the [`XCOPY.EXE`] utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
-Put the binary to your utilities drive ([`U:`]). Then add the following line to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section:
+Put the binary to your utilities folder on the [`U:` drive] for instance. Then add the following line to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section:
 ```
-SET PATH=Z:;U:
+SET PATH=U:;Z:
 ```
 
-Make sure this [`U:`] drive is mounted before running the installation process once again without issue this time.
+Make sure this [`U:` drive] is mounted before running the installation process once again without issue this time.
 
 **Note**: it's fine to remove the utility and the added line after installation completes.
 
@@ -257,13 +257,13 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 **Grand Theft Auto: London 1969**
 
-To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. Copy the binary over your utilities drive ([`U:`]). Then add the following lines to your global config file ([`dosbox-staging.conf`]) below the `[autoexec]` section:
+To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. Copy the binary over to your utilities folder on the [`U:` drive] for instance. Then add the following lines to your global config file ([`dosbox-staging.conf`]) below the `[autoexec]` section:
 ```
-SET PATH=Z:;U:
+SET PATH=U:;Z:
 SET COPYCMD=/Y
 ```
 
-Make sure this [`U:`] drive is mounted before running the installation process once again without issue this time.
+Make sure this [`U:` drive] is mounted before running the installation process once again without issue this time.
 
 **Note**: it's fine to delete the utility and the aforementioned lines once the installation is done.
 
@@ -496,7 +496,7 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 [real-mode]: https://en.wikipedia.org/wiki/Real_mode
 [Top]: Games-issues
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
-[`U:`]: Add-Utilities#u-drive
+[`U:` drive]: Add-Utilities#u-drive
 [UniVBE]: UniVBE
 [Utilities]: Add-Utilities
 [`XCOPY.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html
