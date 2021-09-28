@@ -216,7 +216,7 @@ To go further you could try adding extra [utilities] or check the [DOS/32A] exte
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [mapper]: Special-Keys
-: MIDI
+[MIDI]: MIDI
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
 [Top]: Get-Started
