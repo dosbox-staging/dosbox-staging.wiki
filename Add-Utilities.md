@@ -15,7 +15,7 @@ _**PLEASE DO NOT CHANGE THIS PAGE'S TITLE (wiki/Add-Utilities)**_
 # Introduction
 DOSBox Staging does include some basic utilities allowing you to install and run a wide range of progams. For instance, the [`DIR`] command will allow you to list files and directories, [`IMGMOUNT`] will mount CD/floppy images, etc. Those utilities are referred to as _internal programs_. You can find more details about such programs in the [documentation].
 
-For many reasons it can be interesting to add _extra_ utilities. For instance to extend DOSBox Staging capabilities or simply because a game or application won't properly run without a specific command (eg. `XCOPY.EXE`).
+For many reasons it can be interesting to add _extra_ utilities. For instance to extend DOSBox Staging functionalities or simply because a game or application won't properly run without a specific command (eg. `XCOPY.EXE`).
 
 [[Top]]
 
