@@ -34,12 +34,12 @@ With DOS you have to manipulate many different files and folders. That's why it'
 
 You can see there are directories for each type of content, detailed hereafter.
 
-* `games`: where the games files will be copied over.
-* `isos`: where the CD or floppy images will be stored (`.bin/cue`, `.img`, `.iso`).
-* `maps`: where the various games mappings will be stored (used to bind keys to a controller for instance).
-* `midi`: where to store the various [MIDI]-related files.
-* `utils`: where to install or place your external [utilities] or drivers.
-* `.conf`: the `.conf` files will be created for each game/application you'd like to run.
+* `games`: to store games files. This will be the `C:` drive.
+* `isos`: to store CD or floppy images (`.bin/cue`, `.img`, `.iso`). This will be the `I:` drive.
+* `maps`: to store games "mappings" (used to bind keys to a controller for instance).
+* `midi`: to store [MIDI]-related files.
+* `utils`: to store external [utilities] or drivers. This will be the [`U:` drive].
+* `.conf`: `.conf` files will be created for each game/application you'd like to run.
 
 On your system, find a suitable location where to create the above directories (eg. `C:\DOSDATA` or `/home/user/dosdata`). Feel free to change any names but the guide will stick to the above for consistency's sake.
 
@@ -59,7 +59,7 @@ To install DOSBox Staging you have many available options. The easiest would be 
 ---
 ## Configure DOSBox Staging
 
-The idea here is to take advantage of the layered approach of DOSBox Staging to keep files easy to read. Also not to have to edit multiple files in many locations in case of issue(s). This guide will show users to work only with `.conf` files (_**global**_ and _**local**_). Any use of scripts (batch) or shortcuts will not be covered as more difficult to maintain.
+The idea here is to take advantage of the layered approach of DOSBox Staging to keep files short and easy to read. Also to not have to edit multiple files in different locations in case of issue. This guide will show users how to work with `.conf` files (_**global**_ and _**local**_) only. Any use of scripts (batch) or shortcuts will not be covered.
 
 What you need in your environment to get your games and applications working:
 * one _**global**_ config file (known as [`dosbox-staging.conf`]).
@@ -220,4 +220,5 @@ To go further you could try adding extra [utilities] or check the [DOS/32A] exte
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
 [Top]: Get-Started
+[`U:` drive]: Add-Utilities#u-drive
 [utilities]: Add-Utilities
