@@ -1,5 +1,3 @@
-**WIP**
-
 <details>
   <summary>Table of index (click to expand)</summary>
 
@@ -9,6 +7,8 @@
   - [Configure DOSBox Staging](#configure-dosbox-staging)
   - [Create a DOS console](#create-a-dos-console)
 - [Install a game](#install-a-game)
+- [`[autoexec]` section](#autoexec-section)
+- [Going further](#going-further)
 
 </details>
 
@@ -77,7 +77,7 @@ Once done let's create a simple `.conf` file that will serve as our DOS console.
 
 ---
 ## Create a DOS console
-Next to the directories created above inside your DOS environment, create a text file named `dosbox.conf`. As you will rely on this for installing your games, the DOS console has to use the most generic hardware settings as possible to be sure it will accomodate a wide range of setups. The `dosbox.conf` file is a _**local**_ config. 
+Next to the directories created above inside your DOS environment, create a text file named `+dosbox.conf`. As you will rely on this for installing your games, the DOS console has to use the most generic hardware settings as possible to be sure it will accomodate a wide range of setups. The `+dosbox.conf` file is a _**local**_ config. 
 
 Copy paste the following into it (**adjust the path names according to your current setup**):
 
@@ -107,7 +107,7 @@ umb = true
 mount c /home/user/dosdata/games -freesize 1024
 mount i /home/user/dosdata/isos
 mount u /home/user/dosdata/utils
-SET PATH=%PATH%;U:\
+SET PATH=U:\;%PATH%
 C:
 ```
 
@@ -127,7 +127,7 @@ Now let's run our DOS console to install [Command & Conquer]. To do so, simply t
 
 GNU/Linux:
 ```
-$ ./home/user/dosbin/dosbox -conf /home/user/dosdata/dosbox.conf
+$ ./home/user/dosbin/dosbox -conf /home/user/dosdata/+dosbox.conf
 ```
 
 [[Top]]
@@ -135,7 +135,7 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/dosbox.conf
 ---
 # Install a game
 
-If everything goes well, you should be at the famous DOS prompt, `C:\>` where DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with Sound Blaster 16 for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by the _**global**_ [`dosbox-staging.conf`] which are:
+If everything goes well, you should be at the famous DOS prompt, `C:\>` where DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with Sound Blaster 16 for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by [`dosbox-staging.conf`] which are:
 
 ```
 sbtype  = sb16
@@ -145,17 +145,60 @@ dma     = 1
 hdma    = 5
 ```
 
-Go to your `I:` drive where you store the various CD images and let's mount the first [Command & Conquer] CD on the `D:` drive. `D:` will act as our CD-Rom drive. Last we run the installation program.
+Go to your `I:` drive where you store the various CD images and let's mount the first [Command & Conquer] CD on the `D:` drive. `D:` will be our virtual CD-Rom drive. In this example the 2 CD images are named after `comcon1.iso` (GDI) and `comcon2.iso` (NOD). Run the installation program by typing:
 
 ```
 C:\>i:
 I:\>cd comcon
 I:\COMCON\>imgmount d comcon1.iso -t cdrom
-I:\COMCON\>D:
-D:\>INSTALL
+I:\COMCON\>d:
+D:\>install
 ```
 
-**Note**: autocompletion is available and should work most of the time hence no need to type every single letter. Just start typing and hit the `tab` key to see the available candidates.
+Autocompletion is available and should work most of the time hence no need to type every single letter. Just start typing and hit the `tab` key to see the available candidates.
+
+**Note**: MS-DOS is **not case-sensitive**. Therefore commands such as [`DIR`] can be typed as `DIR`, `Dir`, or `dir`.
+
+During installation you will have to pick a soundcard. Don't rely on the Autodetect feature and pick the Sound Blaster 16 whenever you are offered the choice. You should hear sound effects and music which confirms everything works as intended. Then you'll have to tell the installation program where to copy files over. Specify a directory under the `C:` drive like `c:\comcon` for instance. Once installation is completed exit the program.
+
+You can launch the game already if you can't wait by typing `c&c` at the `C:\>` prompt. Yet it would be wiser to go one step further to automate things a bit. This will ensure you won't have to mount or to type the same commands every time you want to play a game.
+
+[[Top]]
+
+---
+# `[autoexec]` section
+
+To run the game anytime you want without having to type anything on the DOS command-line, the `[autoexec]` section will come in handy. It will tell DOSBox Staging to execute any commands specified. A good way to automate things a bit! In our example we will use that to mount everything we need and to tell DOSBox Staging what executable to run.
+
+Create a `comcon.conf` file in your DOS environment (`dosdata/`), next to `+dosbox.conf`. Just add the following lines:
+
+```ini
+[autoexec]
+imgmount d /home/user/dosdata/isos/comcon/comcon1.iso -t cdrom
+imgmount e /home/user/dosdata/isos/comcon/comcon2.iso -t cdrom
+mount c /home/user/dosdata/games
+C:
+CD COMCON
+C&C.EXE
+EXIT
+```
+
+You can see there are two [`IMGMOUNT`] commands meaning we are telling DOSBox Staging to mount each CD image to a specific virtual CD-Rom drive (`D:` and `E:`). [Command & Conquer] does support multiple CD-Rom drives hence we are taking advantage of that. The game will never ask us to swap discs.
+
+You are all set. Now anytime you want to run this game just type:
+
+GNU/Linux:
+```
+$ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
+```
+
+[[Top]]
+
+---
+# Going further
+This tutorial covers the basics of configuring DOSBox Staging for running a game. It gives you recommendations on how to properly organize your DOS environment to keep it clean and easy-to-maintain. Should you want to add more games or applications, all you have to do is to create a new `.conf` file next to the two created above and add lines to tell DOSBox Staging how to run it. Don't forget to override any settings from the **global** config file ([`dosbox-staging.conf`]) to enforce a specific value.
+
+To go further you could try adding extra [utilities] or check the [DOS/32A] extender (which works fine with [Command & Conquer]). Also you might need to assign some keys to your controller/joystick via the [mapper] or configure a [MIDI] device.
 
 [[Top]]
 
@@ -163,13 +206,17 @@ D:\>INSTALL
 
 [8.3 naming convention]: https://en.wikipedia.org/wiki/8.3_filename
 [Command & Conquer]: https://en.wikipedia.org/wiki/Command_%26_Conquer_(1995_video_game)
+[`DIR`]: DOS-commands#dir
 [DOS]: https://en.wikipedia.org/wiki/DOS
+[DOS/32A]: DOS-32A-How-To
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [DOSBox Staging's official website]: https://dosbox-staging.github.io/
 [General MIDI]: MIDI#general-midi
 [global config file examples]: Config-file-examples#global-config-files-for-various-systems
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
-[MIDI]: MIDI
+[`IMGMOUNT`]: DOS-commands#IMGMOUNT
+[mapper]: Special-Keys
+: MIDI
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
 [Top]: Get-Started
