@@ -12,9 +12,12 @@ This Wiki is open to edits and it's really important it stays that way. Any cont
 
 Editing happened and will happen again to properly organize the articles and data. Or simply because there is a typo. Also the number of entries on the sidebar must be kept to a minimum. New entry is only for subject that really requires thorough explanations with lenghty examples, etc. The main objective is for users to find accurate information as quickly as possible.
 
-![](https://github.com/dosbox-staging/dosbox-staging/blob/master/src/dosbox_staging_splash.svg)
+Use [Discord], raise a [ticket] or start a [discussion] if you are unsure.
 
 ---
 [Code of conduct]: https://github.com/dosbox-staging/dosbox-staging/blob/master/CODE_OF_CONDUCT.md
+[Discord]: https://discord.gg/WwAg3Xf
+[discussion]: https://github.com/dosbox-staging/dosbox-staging/discussions
 [DOSBox]: https://www.dosbox.com/
 [DOSBox Staging's website]: https://dosbox-staging.github.io/
+[ticket]: https://github.com/dosbox-staging/dosbox-staging/issues
