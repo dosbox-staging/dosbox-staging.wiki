@@ -29,7 +29,7 @@ Let's assume you followed the [Get Started] tutorial. You should have a `UTILS` 
 
 ![2021-09-21 130139](https://user-images.githubusercontent.com/8100500/134159612-80ee5e7e-1d67-4f48-9d70-df94723fa6b8.png)
 
-From there you will have to tell DOSBox Staging to mount the `UTILS` directory each time you need it as `U:` drive. Or you can mount it all the time by adding it to your [global config file]. Anyhow you have to mount the `U:` drive the same way you would for any other drive:
+From there you will have to tell DOSBox Staging to mount the `UTILS` directory as `U:` drive. You can mount it all the time by adding it to your [global config file]. Anyhow you have to mount the `U:` drive the same way you would for any other drive:
 
 ```ini
 [autoexec]
