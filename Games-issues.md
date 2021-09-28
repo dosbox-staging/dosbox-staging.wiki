@@ -51,9 +51,9 @@ By default DOSBox Staging will try to "guess" how many cycles your application d
 
 Feel free to have a look at some [config file examples].
 
-### Soundcard
+### Sound card
 
-Other options to check for are the ones related to the soundcard configuration. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
+Other options to check for are the ones related to the sound card configuration. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
 ``` ini
 [mixer]
 rate = 22050
