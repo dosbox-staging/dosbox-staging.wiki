@@ -4,6 +4,7 @@ _**PLEASE DO NOT CHANGE THIS PAGE'S TITLE (wiki/Add-Utilities)**_
 
 - [Introduction](#introduction)
 - [`U:` drive](#u-drive)
+  - [`DOSKEY`](#doskey)
 - [How to get utilities?](#how-to-get-utilities)
   - [Manually](#manually)
   - [FreeDOS Installer My Package List Editor Software (FDIMPLES)](#freedos-installer-my-package-list-editor-software-fdimples)
@@ -12,7 +13,7 @@ _**PLEASE DO NOT CHANGE THIS PAGE'S TITLE (wiki/Add-Utilities)**_
 
 ---
 # Introduction
-DOSBox Staging does include some basic utilities allowing you to install and run a wide range of progams. For instance, the [`DIR`] command will allow you to list files and directories, [`IMGMOUNT`] will mount CD/floppy images, etc. Those utilities are referred to as _internal programs_ and they are all detailed in the [documentation].
+DOSBox Staging does include some basic utilities allowing you to install and run a wide range of progams. For instance, the [`DIR`] command will allow you to list files and directories, [`IMGMOUNT`] will mount CD/floppy images, etc. Those utilities are referred to as _internal programs_. You can find more details about such programs in the [documentation].
 
 For many reasons it can be interesting to add _extra_ utilities. For instance to extend DOSBox Staging capabilities or simply because a game or application won't properly run without a specific command (eg. `XCOPY.EXE`).
 
@@ -20,23 +21,27 @@ For many reasons it can be interesting to add _extra_ utilities. For instance to
 
 ---
 # `U:` drive
-To keep your DOS environment as clean as possible, it can be handy to store/install the _extra_ utilities at the same distinct location in order to have a DOS drive pointing directly at them. Hence the `U:` drive naming. You will be able to use that drive to install drivers like the ones for [Gravis UltraSound] but also for storing [DOS/32A] files.
+To keep your DOS environment as clean as possible, it can be handy to store/install _extra_ utilities at the same distinct location to have a DOS drive pointing directly at them. Hence the `U:` drive naming. You will be able to use that drive to install drivers (eg. [Gravis UltraSound]) but also for storing [DOS/32A] files.
 
-**Note**: this `U:` drive is a _recommendation_. You're free to organize your files and applications the way you want. It's just to provide guidance to new users.
+**Note**: the `U:` drive is a _recommendation_ for new users. You're free to organize your files and applications the way you want.
 
-Let's assume you followed the [Get Started] tutorial. You should have now created the `UTILS` directory where you will copy over the various utilities executables. If required install the utilities or drivers to that same location but create one sub-directory to keep things tidy. Below an image to better illustrate our example. Here drivers for [Gravis UltraSound] and [UniVBE] have been installed as well as the [DOS/32A] files. The extra utilities `EDIT.EXE` and `XCOPY.EXE` have been added too.
+Let's assume you followed the [Get Started] tutorial. You should have a `UTILS` directory where you will copy over the various utilities executables. If required install the drivers to that same location but create sub-directories to keep things tidy. Below an image to illustrate our example. Here drivers for the [Gravis UltraSound] and [UniVBE] have been installed and the [DOS/32A] files have been copied over. The _extra_ utilities `EDIT.EXE` and `XCOPY.EXE` have been added too.
 
 ![2021-09-21 130139](https://user-images.githubusercontent.com/8100500/134159612-80ee5e7e-1d67-4f48-9d70-df94723fa6b8.png)
 
-From there you will have to tell DOSBox Staging to mount the `UTILS` directory each time you need it or you can also decide to mount it all the time by adding it to your [global config file]. In both scenario you have to mount it the same way you would for any other drive:
+From there you will have to tell DOSBox Staging to mount the `UTILS` directory each time you need it as `U:` drive. Or you can mount it all the time by adding it to your [global config file]. Anyhow you have to mount the `U:` drive the same way you would for any other drive:
 
 ```ini
 [autoexec]
 mount u ~/.config/dosbox/utils
 set PATH=u:\;%PATH%
 ```
+From now on _any_ executables/drivers stored in that `U:` drive will be available to DOSBox Staging. 
 
-From now on any executables/drivers stored in that `U:` drive will be available to DOSBox Staging. Let's take a final example with the `DOSKEY` utility. You can run your favourite command-line helper with DOSBox Staging this way:
+**Note**: `PATH` tells DOS which directory(ies) should be searched for external commands _after_ DOS searches your current working directory. **DOS searches the paths in the order specified in the `PATH` command**. Therefore the leftmost location will take _precedence_ over the other locations.  If you enter the `PATH` command without options, the program will display the currently set path. You can tell DOS to search more than one path by specifying several pathnames separated by semicolons. 
+
+## `DOSKEY`
+Let's take a final example with the `DOSKEY` utility. You can run your favourite command-line helper with DOSBox Staging this way:
 
 1. Download @Wengier's enhanced [DOSKEY].
 2. Place it in the _extra_ utilities directory (`UTILS`).
