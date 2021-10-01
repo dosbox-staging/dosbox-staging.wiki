@@ -8,6 +8,8 @@
 * [Mr. Icarus Discord Channel](https://discord.gg/eHnBpgu4Dn)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
+* [Crispy Hexen (Download **crispy-doom-5.10.3_all_win64.zip**, which includes Crispy Hexen).](https://github.com/atsb/source-port-builds/releases/tag/1.0) 
+* [Doomsday Engine](https://dengine.net/)
 * [Zandronum (for multiplayer)](https://zandronum.com/download)
 * [Zandronum Discord Channel](https://discord.gg/fNW79Fm)
 * [Doomworld Forums](https://www.doomworld.com/forum)
