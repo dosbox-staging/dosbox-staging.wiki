@@ -71,8 +71,6 @@ Some good reading:
 
 ## 4.1. Pulling SVN Revisions
 
-**Note:** the import script currently supports one committer ID.  Contact @dreamer when the next upstream commit is created (so he can perform the import or can help update the script to allow other maintainers to perform the import).
-
 1. Checkout the `po/better-import-script` branch
 1. `cd ./scripts/import-from-svn`
 1. `./import-from-svn.sh`
@@ -105,8 +103,23 @@ Some good reading:
         $ git -C dosbox-git-svn-4459 push dosbox-staging svn/trunk:svn/trunk
     ```
 
-    This script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
-1. `cd dosbox-git-svn-<revision>`,
+**Sequential Sanity Check**
+
+Before proceeding, confirm that the latest SVN commit number (4459 in the example above) is still sequential before the prior merged commits, without skips. An example without skips: `[4456, 4457, 4458, 4459]`. If there are no skips, then this is a "fast-import" scenario and you can skip to the procedure below.
+
+If there are skips, ie: `[4456, 4459]`, then one of three things happened:
+
+1. A commit was made, but it was done outside of the DOSBox project portion of the repo. For example, maybe a PHP script was updated inside the "web" project portion. If you confirm this is case, then this is a "fast-import" scenario and you can skip to the procedure below.
+
+2. If the skip _can_ be attributed to a commit **inside** the project, for example due to an branch/tag/release (this can be assessed using `svn log -v https://svn.code.sf.net/p/dosbox/code-0/dosbox | less` or by browsing to https://sourceforge.net/p/dosbox/code-0/commit_browser)., New boundary commit IDs should be found after the new branch/tag/release, and those can be brought into the "fast-import" script. 
+
+3.  If SVN's properties changed (TBD: add detail on how this is determined), then run the "full import" script instead. 
+
+Fast-import scenario:
+
+**Context:** tje script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
+
+1. `cd dosbox-git-svn-<revision>`
 1. Inspect the commits, then perform the indicated push command, as provided by the import script.
 
 ## 4.2. Merging SVN commits to Staging
