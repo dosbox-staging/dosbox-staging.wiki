@@ -115,7 +115,7 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 
 3.  If SVN's properties changed (TBD: add detail on how this is determined), then run the "full import" script instead. 
 
-Fast-import scenario:
+**Fast-import Scenario**
 
 **Context:** tje script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
 
