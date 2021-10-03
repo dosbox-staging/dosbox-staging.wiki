@@ -117,7 +117,7 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 
 **Fast-import Scenario**
 
-**Context:** tje script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
+**Context:** the script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
 
 1. `cd dosbox-git-svn-<revision>`
 1. Inspect the commits, then perform the indicated push command, as provided by the import script.
