@@ -6,7 +6,7 @@ _[UniVBE] (short for Universal VESA BIOS Extensions) is a software driver that a
 
 _The primary benefit is increased compatibility and performance with **DOS games**. Many video cards have sub-par implementations of the VESA standards, or no support at all. [UniVBE] replaces the card's built-in support. Many DOS games include a version of UniVBE because VESA issues were so widespread._ [[Wikipedia](https://en.wikipedia.org/wiki/UniVBE)]
 
-Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken or bugged. Games like [Mortal Kombat Trilogy] do suffer from such issue and you'll have to either completely deactivate the [UniVBE] driver or rely on a specifically tuned version. There's another alternative where you load the [UniVBE] **all the time** and before running any applications or games. This will prevent the [UniVBE] driver bundled with the application from loading.
+Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken or bugged. Games like [Mortal Kombat Trilogy] do suffer from such issue and you'll have to either completely deactivate the [UniVBE] driver or rely on a specifically tuned version. There's another alternative where you load the [UniVBE] **before** running any applications or games. This will prevent the [UniVBE] driver bundled with the application from loading.
 
 ## Installation
 The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]).
