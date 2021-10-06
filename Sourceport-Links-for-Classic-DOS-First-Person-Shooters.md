@@ -40,7 +40,7 @@ If you are wondering what the differences are between Strife: Quest for the Sigi
 ## Quake 1:  
 
 * [Quakespasm](http://quakespasm.sourceforge.net/download.htm) 
-* [Quakespasm-Spiked](https://github.com/Shpoike/Quakespasm/tags)
+* [Quakespasm-Spiked](https://fte.triptohell.info/moodles/qss/)
 * [Darkplaces](https://icculus.org/twilight/darkplaces/download.html)
 * [FTE-QW](https://fte.triptohell.info/downloads)
 * [Nquake (Multiplayer Only)](https://www.nquake.com/)
