@@ -22,7 +22,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 ---
 # Usage
 
-Download from the [Wayback Machine](https://web.archive.org/web/20191222100014/http://download.narechk.net/dos32a-912-bin.zip)
+Download from [FreeDOS](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/dos32a.html) or the [Wayback Machine](https://web.archive.org/web/20191222100014/http://download.narechk.net/dos32a-912-bin.zip)
 
 (excerpt from [this page](https://www.dosbox.com/wiki/TOOLS:DOS32A))
 ### Externally
