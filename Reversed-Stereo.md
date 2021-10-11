@@ -1,5 +1,7 @@
 Please refer to [this section] to restore correct audio channels.
 
+Feel free to contribute by adding more games and comments.
+
 |     Game    |  Status | Driver's location | Comments |
 |    :---:    | :---:   |     :---:     |  :---:     |
 | Albion | ✔️ |  `<gamedir>/DRIVERS/` |
