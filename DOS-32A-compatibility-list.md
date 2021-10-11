@@ -1,4 +1,6 @@
-Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) to learn more about DOS/32A extender and its benefits.
+Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) to learn more about DOS/32A extender and its benefits. 
+
+Feel free to contribute by adding more games and comments.
 
 |      Game    | Version(s) tested | File(s) to replace | Status |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
