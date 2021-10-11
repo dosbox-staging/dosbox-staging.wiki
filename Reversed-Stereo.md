@@ -6,7 +6,7 @@ Feel free to contribute by adding more games and comments.
 |    :---:    | :---:   |     :---:     |  :---:     |
 | ACiD Tetris | :question: |
 | Albion | ✔️ |  `<gamedir>/DRIVERS/` |
-| Archimedean Dynasty | :question: | Alt Name: Schleichfahrt |
+| Archimedean Dynasty | :question: | | Alt Name: Schleichfahrt |
 | Dungeon Keeper | :question: |
 | Elder Scrolls Legend: Battlespire | :question: |
 | Fade to Black | :question: |
@@ -18,7 +18,7 @@ Feel free to contribute by adding more games and comments.
 | Settlers 2 | :question: |
 | System Shock | ✔️ |  `<gamedir>/SOUND/` | Game does include an option to swap stereo channels yet it will not be saved on next launch. |
 | Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
-| X-COM Apocalypse | ❌ |  `none` | Has a persistent setting to swap the channels. |
+| X-COM Apocalypse | ❌ |   | Has a persistent setting to swap the channels. |
 | X-Men: Children of the Atom | ✔️ |  `<gamedir>/` |
 
 ---
