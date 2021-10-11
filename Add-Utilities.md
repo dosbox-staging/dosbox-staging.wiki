@@ -80,7 +80,9 @@ Excellent [step-by-step instructions] are provided by Jim Hall, the author of Fr
 
 ---
 # Selection of utilities
-In addition to the [ibiblio.org FreeDOS repository] users may find the below utilities useful. Definitely not an exhaustive list hence feel free to contribute. Click on the utility's name to get access to the download page.
+In addition to the [ibiblio.org FreeDOS repository] users may find the below utilities useful. Definitely not an exhaustive list hence feel free to contribute. 
+
+Click on the utility's name to get access to the download page.
 
 | Name | Screenshot | Comments |
 |     :---:    |     :---:      |     :---:      |
