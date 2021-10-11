@@ -15,8 +15,9 @@
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
+  - [Disc swapping](#disc-swapping)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
-  - [Files/directories not listed/refreshed and how to change disc](#filesdirectories-not-listedrefreshed-and-how-to-change-disc)
+  - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
 
 </details>
 
@@ -151,6 +152,9 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 ---
 # Miscellaneous
+
+## Disc swapping
+
 
 ## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
 
