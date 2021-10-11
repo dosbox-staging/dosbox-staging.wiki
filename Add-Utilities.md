@@ -8,6 +8,7 @@ _**PLEASE DO NOT CHANGE THIS PAGE'S TITLE (wiki/Add-Utilities)**_
 - [How to get utilities?](#how-to-get-utilities)
   - [Manually](#manually)
   - [FreeDOS Installer My Package List Editor Software (FDIMPLES)](#freedos-installer-my-package-list-editor-software-fdimples)
+- [Selection of utilities](#selection-of-utilities)
 
 </details>
 
@@ -79,8 +80,22 @@ Excellent [step-by-step instructions] are provided by Jim Hall, the author of Fr
 [[Top]]
 
 ---
+# Selection of utilities
+In addition to the [ibiblio.org FreeDOS repository] users may find the below utilities useful. Definitely not an exhaustive list hence feel free to contribute. Click on the utility's name to get access to the download page.
 
-[`DIR`]: DOS-commands#dir
+| Name | Screenshot | Comments |
+|     :---:    |     :---:      |     :---:      |
+| [`LS.COM`]  | ![Screenshot_2021-09-26_at_10 51 40](https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png) | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. |
+| [MaxDIR]  | ![mdir230](https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg) | A DOS color directory program. |
+
+[`LS.COM`]: https://anttipeltola.eu/misc/LS.COM.zip
+[MaxDIR]: https://www.c-shore.com/maxdir/
+
+[[Top]]
+
+---
+
+[DIR`]: DOS-commands#dir
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [DOS/32A]: DOS-32A-How-To
 [DOSKEY]: http://paulhoule.com/doskey/
@@ -90,6 +105,7 @@ Excellent [step-by-step instructions] are provided by Jim Hall, the author of Fr
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
+[`ls`]: https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#ls
 [step-by-step instructions]: http://www.freedos.org/books/get-started/june10-using-fdimples.html
 [Top]: Add-Utilities
 [`U:` drive]: #u-drive
