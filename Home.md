@@ -4,6 +4,11 @@
 
 Check [DOSBox Staging's website] for further details.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dosbox-staging/dosbox-staging/efa0d6f7b40056ba543a62235a00dd4124daad66/contrib/icons/small-svg/dosbox-staging-src.svg">
+</p>
+
+
 This Wiki is open to edits. Therefore any contributions are welcome. Please read the [Code of conduct] and then follow these very simple rules:
 
 - content is written with new users in mind
