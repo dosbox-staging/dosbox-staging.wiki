@@ -100,7 +100,7 @@ Click on the utility's name to get access to the download page.
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [DOS/32A]: DOS-32A-How-To
 [DOSKEY]: http://paulhoule.com/doskey/
-[FAQ]: FAQ#
+[FAQ]: FAQ#path-command
 [FreeDOS **BonusCD**]: https://www.freedos.org/download/
 [Get Started]: Get-Started
 [global config file]: Config-file-examples#global-config-file
