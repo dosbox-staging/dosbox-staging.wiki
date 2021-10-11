@@ -88,9 +88,11 @@ Click on the utility's name to get access to the download page.
 |     :---:    |     :---:      |     :---:      |
 | [`LS.COM`]  | ![Screenshot_2021-09-26_at_10 51 40](https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png) | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. |
 | [MaxDIR]  | ![mdir230](https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg) | A DOS color directory program. |
+| [Wcd]  | ![wcd](https://user-images.githubusercontent.com/8100500/136801121-4027f765-aa38-48ac-98de-0e9137ed37dd.jpg) | Wcd is a command-line program to change directory fast. Search version `5.2.4 - 2013-08-28` for DOS binary. |
 
 [`LS.COM`]: https://anttipeltola.eu/misc/LS.COM.zip
 [MaxDIR]: https://www.c-shore.com/maxdir/
+[WCD]: https://waterlan.home.xs4all.nl/wcdold.htm
 
 [[Top]]
 
