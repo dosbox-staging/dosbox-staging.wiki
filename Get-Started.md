@@ -39,7 +39,7 @@ You can see there are directories for each type of content, detailed hereafter.
 * `maps`: to store games "mappings" (used to bind keys to a controller for instance).
 * `midi`: to store [MIDI]-related files.
 * `utils`: to store external [utilities] or drivers. This will be the [`U:` drive].
-* `.conf`: `.conf` files will be created for each game/application you'd like to run.
+* `.conf`: one file has to be created for each game/application.
 
 On your system, find a suitable location where to create the above directories (eg. `C:\DOSDATA` or `/home/user/dosdata`). Feel free to change any names but the guide will stick to the above for consistency's sake.
 
