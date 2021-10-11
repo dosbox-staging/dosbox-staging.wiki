@@ -3,8 +3,9 @@
 
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loudcant-hear-sound-effects)
 - [HMI setup with GUS](#hmi-setup-with-gus)
+- [Reversed stereo](#reversed-stereo)
 - [Sound Blaster-specific](#sound-blaster-specific)
-- [Sound Drivers](#sound-drivers)
+- [Sound drivers](#sound-drivers)
 
 </details>
 
@@ -50,6 +51,18 @@ Test midi to see if it works.
 [[Top]]
 
 ---
+# Reversed stereo
+
+Thanks to @ripsaw8080.
+
+You will hear in some games the stereo channels are being reversed (ie. left sound will play on the right speaker). The Sound Blaster 16 driver these specific games rely on is most likely at fault for swapping the channels. Therefore there's nothing to be done on DOSBox Staging's side. A little program named after [swapfix] will patch the driver and restore correct sound. Simply copy over the small executable inside your game's driver directory (eg. `SOUND/`) and run it from the DOS command-line. [[Reference](https://www.vogons.org/viewtopic.php?p=130269#p130269)]
+
+Check the [list of reversed stereo games].
+
+
+[[Top]]
+
+---
 # Sound Blaster-specific
 
 * Initialization using DMA transfer causes audible 'pop'.
@@ -64,7 +77,7 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 [[Top]]
 
 ---
-# Sound Drivers
+# Sound drivers
 
 Thanks to @Akuma-Git @LowLevelMahn and @rderooy.
 
@@ -78,5 +91,7 @@ Some games do require specific sound drivers to properly run. Therefore if you'r
 
 [games that play 16-bit audio]: Games-that-play-16-bit-audio
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
+[list of reversed stereo games]: Reversed-Stereo
+[swapfix]: https://www.vogons.org/viewtopic.php?p=204889#p204889
 [Top]: Sound-issues
 [Wipeout]: https://en.wikipedia.org/wiki/Wipeout_(video_game)
