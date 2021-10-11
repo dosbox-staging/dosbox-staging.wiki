@@ -10,9 +10,9 @@
 
 ---
 # Introduction
-[DOS/32A](https://web.archive.org/web/20191230061638/https://dos32a.narechk.net/index_en.html) is a free, open-source DOS Extender which can be used as a drop-in replacement for the popular [DOS/4GW](https://en.wikipedia.org/wiki/DOS/4G) DOS Extender and compatibles. Once a game relies on this extender, it is expected to _run faster_ and _better_ in DOSBox Staging. If you're facing crashes or unexpected behaviors in-game DOS/32A might be a solution.
+[DOS/32A] is a free, open-source DOS Extender which can be used as a drop-in replacement for the popular [DOS/4GW] DOS Extender and compatibles. Once a game relies on this extender, it is expected to _run faster_ and _better_ in DOSBox Staging. If you're facing crashes or unexpected behaviors in-game [DOS/32A] might be a solution.
 
-Please read [this page](https://www.dosbox.com/wiki/TOOLS:DOS32A) to get further details as well as a step-by-step guide on how to proceed. Also make sure to take a look at [the list of compatible games](DOS-32A-compatibility-list). 
+Please read [this page] to get further details as well as a step-by-step guide on how to proceed. Also make sure to take a look at the [list of compatible games]. 
 
 Once "patched" your file executable should look like this:
 ```
@@ -22,9 +22,9 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 ---
 # Usage
 
-Download from [FreeDOS](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/dos32a.html) or the [Wayback Machine](https://web.archive.org/web/20191222100014/http://download.narechk.net/dos32a-912-bin.zip)
+Download the binaries either from [ibiblio.org FreeDOS repository] or from the [archived website] (thanks to the Wayback Machine).
 
-(excerpt from [this page](https://www.dosbox.com/wiki/TOOLS:DOS32A))
+(excerpt from [this page])
 ### Externally
 
 It is much easier if games just call `DOS4GW.EXE` externally. If the game is launched by a `.BAT` file, you can edit it to call DOS32A instead of DOS4GW. This way, you do not need to back up and rename the executables. If not, all you have to do is in this case is:
@@ -72,4 +72,14 @@ C:\games\mygame>del mygame.exe
 C:\games\mygame>ren mygame.old mygame.exe
 ```
 
+[[Top]]
+
 ---
+
+[archived website]: https://web.archive.org/web/20191222100014/http://download.narechk.net/dos32a-912-bin.zip
+[DOS/32A]: https://web.archive.org/web/20191230061638/https://dos32a.narechk.net/index_en.html
+[DOS/4GW]: https://en.wikipedia.org/wiki/DOS/4G
+[ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/dos32a.html
+[list of compatible games]: DOS-32A-compatibility-list
+[this page]: https://www.dosbox.com/wiki/TOOLS:DOS32A
+[Top]: DOS-32A-How-To
