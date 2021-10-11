@@ -64,21 +64,24 @@ C:\>config -wc
  
 ``` ini
 [sdl]
-fullscreen       = true
-display          = 0
-fullresolution   = desktop
-windowresolution = default
-vsync            = true
-vsync_skip       = 9000
-output           = texturenb
-texture_renderer = opengles2
-capture_mouse    = onstart middlerelease
-sensitivity      = 100
-raw_mouse_input  = false
-waitonerror      = true
-priority         = auto,auto
-mapperfile       = mapper-sdl2-git.map
-screensaver      = auto
+fullscreen         = true
+display            = 0
+fullresolution     = desktop
+windowresolution   = default
+window_position    = auto
+window_decorations = true
+vsync              = true
+vsync_skip         = 9000
+max_resolution     = auto
+output             = texturenb
+texture_renderer   = opengles2
+capture_mouse      = onstart middlerelease
+sensitivity        = 100
+raw_mouse_input    = false
+waitonerror        = true
+priority           = auto,auto
+mapperfile         = mapper-sdl2-git.map
+screensaver        = auto
 
 [dosbox]
 language          = 
@@ -96,6 +99,15 @@ monochrome_palette = white
 scaler             = none
 glshader           = none
 
+[composite]
+composite   = auto
+era         = auto
+hue         = 0
+saturation  = 100
+contrast    = 100
+brightness  = 0
+convergence = 0
+
 [cpu]
 core      = dynamic
 cputype   = auto
@@ -106,7 +118,8 @@ cycledown = 20
 [mixer]
 nosound   = false
 rate      = 48000
-latency   = 15
+blocksize = 2048
+prebuffer = 25
 negotiate = true
 
 [midi]
@@ -116,6 +129,8 @@ mididevice = none
 
 [fluidsynth]
 soundfont = /path to/soundfont.sf2
+chorus    = auto
+reverb    = auto
 
 [mt32]
 model  = auto
@@ -155,7 +170,7 @@ disney         = false
 ps1audio       = false
 
 [joystick]
-joysticktype  = auto
+joysticktype  = hidden
 timed         = false
 autofire      = false
 swap34        = false
