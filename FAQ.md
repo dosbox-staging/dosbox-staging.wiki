@@ -167,7 +167,7 @@ CALL RAMADOS.BAT
 EXIT
 ```
 
-Please note that some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be automatic.
+Please note that some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be transparent for users.
 
 ## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
 
