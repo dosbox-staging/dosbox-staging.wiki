@@ -22,6 +22,7 @@
 * [CDDA / GUS / MIDI games](CDDA-GUS-&-MIDI-compatible-games)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
 * [DOS Commands](DOS-commands)
+* [Reversed Stereo](Reversed-Stereo)
 * [Special Keys](Special-Keys)
 
 ### Issues
