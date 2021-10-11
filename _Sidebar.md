@@ -1,4 +1,3 @@
-### Overview
 ### [Build/Install](https://github.com/dosbox-staging/dosbox-staging#get-the-source)
 * [About](https://dosbox-staging.github.io/about/)
 * [Changelog](https://dosbox-staging.github.io/)
