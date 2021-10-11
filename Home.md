@@ -4,15 +4,16 @@
 
 Check [DOSBox Staging's website] for further details.
 
-This Wiki is open to edits and it's really important it stays that way. Any contributions are welcome. Please read the [Code of conduct] and then follow these very simple rules:
+This Wiki is open to edits. Therefore any contributions are welcome. Please read the [Code of conduct] and then follow these very simple rules:
 
 - content is written with new users in mind
-- examples must be clear, detailed and backed with data or screenshots whenever possible
+- content must be accurate
+- examples must be clear and backed with data or screenshots whenever possible
 - keep things tidy (content sorted, short sentences and headlines, etc.)
 
-Editing happened and will happen again to properly organize the articles and data. Or simply because there is a typo. Also the number of entries on the sidebar must be kept to a minimum. New entry is only for subject that really requires thorough explanations with lenghty examples, etc. The main objective is for users to find accurate information as quickly as possible.
+Editing happened and will happen again to guarantee proper organization of the articles and data. Also if there is a typo. The number of entries on the sidebar must be kept to a minimum. New entry is only for subject that really requires thorough explanations with lenghty examples, etc. The main objective is for users to find information as quickly as possible.
 
-Use [Discord], raise a [ticket] or start a [discussion] if you are unsure.
+Use [Discord], raise a [ticket] or start a [discussion] if you are unsure about a modification or simply to catch up.
 
 ---
 [Code of conduct]: https://github.com/dosbox-staging/dosbox-staging/blob/master/CODE_OF_CONDUCT.md
