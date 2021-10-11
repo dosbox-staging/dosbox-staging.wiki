@@ -18,6 +18,7 @@
   - [Disc swapping](#disc-swapping)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
+  - [`PATH` command](#path-command)
 
 </details>
 
@@ -155,12 +156,24 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 ## Disc swapping
 
+Just press `CTRL` and `F4` at the same time while in DOS mode and when asked by the program to cycle through your mounted CD/disc images while relying on [`IMGMOUNT`]. All CD images must have been properly declared in your `[autoexec]` section. Example given of such section with the game [RAMA]:
+
+```
+[autoexec]
+imgmount d /home/pc/isos/rama/rama-1.iso /home/pc/isos/rama/rama-2.iso /home/pc/isos/rama/rama-3.iso -t cdrom
+C:
+CD RAMA
+CALL RAMADOS.BAT
+EXIT
+```
+
+Please note that some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be automatic.
 
 ## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
 
-## Files/directories not listed/refreshed and how to change disc
+## Files/directories not listed/refreshed
 
 While working in **DOS mode** (the famous `C:\>` prompt) it's possible to add/remove files or directories from the _host_ Operating System at the same time. For instance you're installing a game which takes few minutes to complete. In parallel you decide to copy over a patch (eg. `patch.exe`) into the game directory from your Operating System. At the end of the installation if you go the game directory and type in the [`DIR`] command `patch.exe` will not be listed there. For it to be listed you'll have **to refresh the DOS drive's cache**. You have several ways to accomplish such task.
 
@@ -176,6 +189,19 @@ Same as for the `rescan` command above. Just press `CTRL` and `F4` at the same t
 ### mount folder as floppy
 Thanks again to @ripsaw8080 for this tip. The workaround is being described [there](https://www.vogons.org/viewtopic.php?p=480023#p480023). In short the cache is not used for floppy drives. Please do note there are **potential drawbacks** with this method.
 
+## `PATH` command
+
+`PATH` tells DOS which directory(ies) should be searched for external commands _after_ DOS searches your current working directory. **DOS searches the paths in the order specified in the `PATH` command**. Therefore the leftmost location will take _precedence_ over the other locations.  If you enter the `PATH` command without options, the program will display the currently set path. You can tell DOS to search more than one path by specifying several pathnames separated by semicolons.
+
+Let's assume you added a [`U:` drive] to your environment:
+
+```
+[autoexec]
+mount u ~/.config/dosbox/utils
+set PATH=u:\;%PATH%
+```
+Binaries located in the [`U:` drive] will take precedence over any other locations.
+
 [[Top]]
 
 ---
@@ -183,6 +209,8 @@ Thanks again to @ripsaw8080 for this tip. The workaround is being described [the
 [`DIR`]: DOS-commands#dir
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [key-combination]: Special-Keys#default-binding
+[RAMA]: https://en.wikipedia.org/wiki/Rama_(video_game)
 [README]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [Top]: FAQ
+[`U:` drive]: Add-Utilities#u-drive
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
