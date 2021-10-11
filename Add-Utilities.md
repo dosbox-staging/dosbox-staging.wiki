@@ -38,7 +38,7 @@ set PATH=u:\;%PATH%
 ```
 From now on _any_ executables/drivers stored in that `U:` drive will be available to DOSBox Staging. 
 
-**Note**: `PATH` tells DOS which directory(ies) should be searched for external commands _after_ DOS searches your current working directory. **DOS searches the paths in the order specified in the `PATH` command**. Therefore the leftmost location will take _precedence_ over the other locations.  If you enter the `PATH` command without options, the program will display the currently set path. You can tell DOS to search more than one path by specifying several pathnames separated by semicolons. 
+**Note**: read the [FAQ] to know more about the `PATH` command.
 
 ## `DOSKEY`
 Let's take a final example with the `DOSKEY` utility. You can run your favourite command-line helper with DOSBox Staging this way:
@@ -100,6 +100,7 @@ Click on the utility's name to get access to the download page.
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [DOS/32A]: DOS-32A-How-To
 [DOSKEY]: http://paulhoule.com/doskey/
+[FAQ]: FAQ#
 [FreeDOS **BonusCD**]: https://www.freedos.org/download/
 [Get Started]: Get-Started
 [global config file]: Config-file-examples#global-config-file
