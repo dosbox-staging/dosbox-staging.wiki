@@ -11,7 +11,7 @@
 
 ---
 # CD Audio too loud/can't hear sound effects
-This is likely caused by the game trying to override DOSBox Staging mixer by setting volume via Sound Blaster. This can be disabled via `sbmixer = false`. 
+This is likely caused by the game trying to override DOSBox Staging mixer by setting volume via Sound Blaster. This can be disabled via `sbmixer = false`. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/474)]
 
 [Wipeout] (Psygnosis, 1995) is a good example. Best way to configure the game is by adding the following to your `wipeout.conf` file:
 
@@ -27,7 +27,6 @@ MIXER CDAUDIO 70
 CALL WIPEOUT.BAT
 EXIT
 ```
-[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/474)]
 
 [[Top]]
 
@@ -55,10 +54,11 @@ Test midi to see if it works.
 
 Thanks to @ripsaw8080.
 
-You will hear in some games the stereo channels are being reversed (ie. left sound will play on the right speaker). The Sound Blaster 16 driver these specific games rely on is most likely at fault for swapping the channels. Therefore there's nothing to be done on DOSBox Staging's side. A little program named after [swapfix] will patch the driver and restore correct sound. Simply copy over the small executable inside your game's driver directory (eg. `SOUND/`) and run it from the DOS command-line. [[Reference](https://www.vogons.org/viewtopic.php?p=130269#p130269)]
+You will hear in some games the stereo channels are being reversed (ie. left sound will play on the right speaker). The Sound Blaster 16 driver these specific games rely on is most likely at fault for swapping the channels. Therefore there's nothing to be done on DOSBox Staging's side. A little program named after [swapfix] will patch the driver and restore correct sound. 
+
+Simply copy over the small executable inside your game's driver directory (eg. `SOUND/`) and run it from the DOS command-line. [[Reference](https://www.vogons.org/viewtopic.php?p=130269#p130269)]
 
 Check the [list of reversed stereo games].
-
 
 [[Top]]
 
@@ -70,9 +70,7 @@ Check the [list of reversed stereo games].
 * Missing the low-pass filter that exists in hardware. ([discussion](https://www.vogons.org/viewtopic.php?f=32&t=49802))
 
 ### Note
-Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfectly suitable without loss in quality or risking this startup 'pop' side-effect. You only need to set `sbtype = sb16` or `gus` for [games that play 16-bit audio].
-
-[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)]
+Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfectly suitable without loss in quality or risking this startup 'pop' side-effect. You only need to set `sbtype = sb16` or `gus` for [games that play 16-bit audio]. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)]
 
 [[Top]]
 
@@ -81,9 +79,7 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 
 Thanks to @Akuma-Git @LowLevelMahn and @rderooy.
 
-Some games do require specific sound drivers to properly run. Therefore if you're facing an odd behaviour with a particular game or should a game from [that list](https://www.vogons.org/viewtopic.php?p=895132#p895132) refuses to launch it's likely you'll need to rely on a specific driver. You can either provide the required driver from your `PATH` environment or by copying it over the game directory. Luckily a **Sound Driver pack** is also kindly provided from the [link above](https://www.vogons.org/viewtopic.php?p=895132#p895132).
-
-[[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/613)]
+Some games do require specific sound drivers to properly run. Therefore if you're facing an odd behaviour with a particular game or should a game from [that list](https://www.vogons.org/viewtopic.php?p=895132#p895132) refuses to launch it's likely you'll need to rely on a specific driver. You can either provide the required driver from your `PATH` environment or by copying it over the game directory. Luckily a **Sound Driver pack** is also kindly provided from the [link above](https://www.vogons.org/viewtopic.php?p=895132#p895132). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/613)]
 
 [[Top]]
 
