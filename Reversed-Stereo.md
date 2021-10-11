@@ -10,9 +10,6 @@ Feel free to contribute by adding more games and comments.
 | Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
 | X-Men: Children of the Atom | ✔️ |  `<gamedir>/` |
 
-[[Top]]
-
 ---
 
 [this section]: Sound-issues#reversed-stereo
-[Top]: Reversed-Stereo
