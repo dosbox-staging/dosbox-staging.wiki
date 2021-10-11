@@ -2,7 +2,7 @@ Below is a list of games known to present reversed stereo channels in DOSBox Sta
 
 Feel free to contribute by adding more games and comments.
 
-|     Game    |  Status | Driver's location | Comments |
+|     Game    |  Status | `SB16.DIG` location | Comments |
 |    :---:    | :---:   |     :---:     |  :---:     |
 | ACiD Tetris | :question: |
 | Albion | ✔️ |  `<gamedir>/DRIVERS/` |
