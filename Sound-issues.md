@@ -56,7 +56,8 @@ Thanks to @ripsaw8080.
 
 You will hear in some games the stereo channels are being reversed (ie. left sound will play on the right speaker). The Sound Blaster 16 driver these specific games rely on is most likely at fault for swapping the channels. Therefore there's nothing to be done on DOSBox Staging's side. A little program named after [swapfix] will patch the driver and restore correct stereo channels. 
 
-From DOS command-line simply run the program in a folder where `SB16.DIG` is located (eg. `<gamedir>/SOUND/`). The driver file has several variations, so the program searches for the correct offset to modify. [[Reference](https://www.vogons.org/viewtopic.php?p=130269#p130269)]
+From DOS command-line simply run the program in a folder where `SB16.DIG` is located (eg. `<gamedir>/SOUND/`). The driver file has several variations, so the program searches for the correct offset to modify. Ensure your sound card has been set to `sbtype = sb16` in your `.conf` file.
+[[Reference](https://www.vogons.org/viewtopic.php?p=130269#p130269)]
 
 Check the [list of reversed stereo games].
 
