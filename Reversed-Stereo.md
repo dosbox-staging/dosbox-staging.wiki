@@ -1,4 +1,4 @@
-Please refer to [this section] to restore correct audio channels.
+Below is a list of games known to present reversed stereo channels in DOSBox Staging. Please refer to [this section] to restore correct audio channels.
 
 Feel free to contribute by adding more games and comments.
 
