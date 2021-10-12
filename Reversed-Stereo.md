@@ -7,16 +7,16 @@ Feel free to contribute by adding more games and comments.
 | ACiD Tetris | :question: |
 | Albion | ✔️ |  `<gamedir>/DRIVERS/` |
 | Archimedean Dynasty | :question: | | Alt Name: Schleichfahrt |
-| Dungeon Keeper | :question: |
+| Dungeon Keeper | ✔️ |  `<gamedir>/SOUND/` |
 | Elder Scrolls Legend: Battlespire | :question: |
-| Fade to Black | :question: |
+| Fade to Black | ✔️ |  `<gamedir>/DATA/DRIVERS/` |
 | Genewars | ✔️ |  `<gamedir>/SOUND/` |
-| GTA | :question: |
+| GTA | ✔️ |  `<gamedir>/GTADOS/` |
 | Magic Carpet 1 | :question: |
-| Magic Carpet 2 | :question: |
+| Magic Carpet 2 | ✔️ |  `<gamedir>/GTADOS/` |
 | MechWarrior 2 | :question: |
-| Mortal Kombat 3 | :question: |
-| Mortal Kombat Trilogy | :question: |
+| Mortal Kombat 3 | ✔️ |  `<gamedir>/DRIVERS/` |
+| Mortal Kombat Trilogy | ✔️ |  `<gamedir>/` |
 | Settlers 2 | :question: |
 | Star Wars Tie Fighter | :question: |
 | Star Wars X-Wing | :question: |
