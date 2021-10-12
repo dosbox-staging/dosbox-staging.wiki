@@ -15,7 +15,11 @@ Feel free to contribute by adding more games and comments.
 | Magic Carpet 1 | :question: |
 | Magic Carpet 2 | :question: |
 | MechWarrior 2 | :question: |
+| Mortal Kombat 3 | :question: |
+| Mortal Kombat Trilogy | :question: |
 | Settlers 2 | :question: |
+| Star Wars Tie Fighter | :question: |
+| Star Wars Xwing | :question: |
 | System Shock | ✔️ |  `<gamedir>/SOUND/` | Game does include an option to swap stereo channels yet it will not be saved on next launch. |
 | Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
 | X-COM Apocalypse | ❌ |   | No patching required. Has a persistent setting to swap the channels. |
