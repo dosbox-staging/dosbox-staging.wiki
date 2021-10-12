@@ -162,7 +162,7 @@ Feel free to contribute by adding more games and comments.
 | StarGunner | CD | stargun.exe | ✔️ |
 | Steel Panthers | GoG | steel.exe | ✔️ |
 | Stonekeep | CD | dos4gw.exe | ✔️ |
-| Street Racer | dos4gw.exe | ✔️ |
+| Street Racer | CD | dos4gw.exe | ✔️ |
 | Strife | CD/GoG | strife1.exe | ✔️ |
 | Super Street Fighter 2 | CD | ssf2.exe | ✔️ |
 | Super Street Fighter 2 Turbo | CD | sf2turbo.exe | ❌ | Crash with DOS/32A |
