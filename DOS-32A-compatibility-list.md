@@ -5,9 +5,9 @@ Feel free to contribute by adding more games and comments.
 |      Game    | Version(s) | File(s) to replace | Status |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th Hour, The | CD | dos4gw.exe | ✔️ |
-| A-IV Network$ | CD | accred.exe | ❌ | Crash with DOS/32A / Alt name: C.E.O. |
+| A-IV Network$ | CD | accred.exe | ✔️ | Alt name: C.E.O. |
 | Abuse | CD/GoG | abuse.exe | ✔️ |
-| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | Game too fast/colors get messy |
+| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | Messy colors |
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
@@ -39,7 +39,7 @@ Feel free to contribute by adding more games and comments.
 | Clif Danger | CD | dos4gw.exe | ✔️ |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after `game.dat` |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after `game.dat` |
-| Conquest Earth | CD | dos4gw.exe / shell.exe / recreate.exe / upinst.exe | ✔️❌ | Crash with DOS/32A on some versions (eg. fr) |
+| Conquest Earth | CD | dos4gw.exe | ✔️ |
 | Conquest of the New World | CD | dos4gw.exe | ✔️ | Then run the game with `CNWMAIN.EXE` |
 | Constructor | CD | dos4gw.exe / game.exe | ❌ | Crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe | ✔️ |
@@ -58,11 +58,11 @@ Feel free to contribute by adding more games and comments.
 | Doom 2 | CD | doom2.exe | ✔️ |
 | Down in the Dumps | CD | dos4gw.exe | ✔️ |
 | Dreams to Reality | CD | dos4gw.exe | ✔️ |
-| Duke Nukem 3D | CD | duke3d.exe | ✔️❌ | Crash if General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
+| Duke Nukem 3D | CD | duke3d.exe | ❌ | Crash if General MIDI as music card. Disable MIDI, pick SB16/GUS or don't use DOS/32A |
 | Dungeon Keeper | CD/GoG | dos4gw.exe | ✔️ |
 | Earth 2140 | CD | dos4gw.exe | ✔️ |
 | Earthworm Jim | GoG | ewj.exe | ✔️ |
-| Ecstatica | CD | dos4gw.exe | ❌  | Crash with DOS/32A |
+| Ecstatica | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Ecstatica 2 | CD | dos4gw.exe | ✔️ |
 | Eradicator | CD | dos4g.exe | ❌ | Crash with DOS/32A |
 | Exhumed | CD | dos4gw.exe | ✔️ |  Alt name: Powerslave |
@@ -168,7 +168,7 @@ Feel free to contribute by adding more games and comments.
 | Super Street Fighter 2 Turbo | CD | sf2turbo.exe | ❌ | Crash with DOS/32A |
 | Syndicate Plus | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
-| Tekwar | CD | dos4gw.exe / tekwar.exe | ✔️❌ | Choppy FMVs when General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
+| Tekwar | CD | dos4gw.exe / tekwar.exe | ✔️❌ | Choppy FMVs when General MIDI as music card. Disable MIDI, pick SB16/GUS or don't use DOS/32A |
 | Terminal Velocity | CD/GoG | game.exe | ✔️ |
 | Terminator Future Shock | CD | shock.exe | ❌  | Crash with DOS/32A |
 | Terminator Skynet | CD | dos4gw.exe / skynet.exe | ❌  | Crash with DOS/32A |
