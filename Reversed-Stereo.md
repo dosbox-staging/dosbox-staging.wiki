@@ -19,7 +19,7 @@ Feel free to contribute by adding more games and comments.
 | Mortal Kombat Trilogy | :question: |
 | Settlers 2 | :question: |
 | Star Wars Tie Fighter | :question: |
-| Star Wars Xwing | :question: |
+| Star Wars X-Wing | :question: |
 | System Shock | ✔️ |  `<gamedir>/SOUND/` | Game does include an option to swap stereo channels yet it will not be saved on next launch. |
 | Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
 | X-COM Apocalypse | ❌ |   | No patching required. Has a persistent setting to swap the channels. |
