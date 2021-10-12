@@ -15,7 +15,9 @@ This Wiki is open to edits. Therefore any contributions are welcome. Please read
 - examples must be clear and backed with data or screenshots whenever possible
 - keep things tidy (content sorted, short sentences and headlines, etc.)
 
-Editing happened and will happen again to guarantee proper organization of the articles and data. Also if there is a typo. The number of entries on the sidebar must be kept to a minimum. New entry is only for subject that really requires thorough explanations with lenghty examples, etc. The main objective is for users to find information as quickly as possible.
+The number of entries on the sidebar must be kept to a minimum. New entry is only for subject that really requires thorough explanations with lenghty examples, etc. The main objective being: for users to find information as quickly as possible.
+
+Editing happened and will happen again to guarantee proper organization of articles and data. Also if there is a typo.
 
 Use [Discord], raise a [ticket] or start a [discussion] if you are unsure about a modification or simply to catch up.
 
