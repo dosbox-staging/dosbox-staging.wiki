@@ -40,6 +40,7 @@ Feel free to contribute by adding more games and comments.
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after `game.dat` |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after `game.dat` |
 | Conquest Earth | CD | dos4gw.exe / shell.exe / recreate.exe / upinst.exe | ✔️❌ | Crash with DOS/32A on some versions (eg. fr) |
+| Conquest of the New World | CD | dos4gw.exe | ✔️ | Then run the game with `CNWMAIN.EXE` |
 | Constructor | CD | dos4gw.exe / game.exe | ❌ | Crash with DOS/32A |
 | Cyberia | CD | dos4gw.exe | ✔️ |
 | Cybermage | CD | dos4gw.exe | ✔️ |
@@ -55,6 +56,7 @@ Feel free to contribute by adding more games and comments.
 | Disney's The Lion King | GoG | lionking.exe | ✔️ |
 | [Doom I] | CD/GoG | doom.exe | ✔️ |
 | Doom 2 | CD | doom2.exe | ✔️ |
+| Down in the Dumps | CD | dos4gw.exe | ✔️ |
 | Dreams to Reality | CD | dos4gw.exe | ✔️ |
 | Duke Nukem 3D | CD | duke3d.exe | ✔️❌ | Crash if General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
 | Dungeon Keeper | CD/GoG | dos4gw.exe | ✔️ |
@@ -148,7 +150,7 @@ Feel free to contribute by adding more games and comments.
 | Settlers 2 | CD | dos4gw.exe | ✔️ |
 | Shadow Warrior | CD | sw.exe | ✔️ |
 | Shadowcaster | CD | dos4gw.exe / raven.exe | ❌ | Shadowcaster is incompatible with it because RAVEN.EXE run with DOS32A is unable to find the A32SBDG.DLL file that is in the same directory, while with DOS4GW it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A#Note)). |
-| Shellshock | CD | dos4gw.exe | ✔️❌ | Crash when General MIDI as music card. Disable MIDI/pick SB16/GUS or don't use DOS/32A |
+| Shellshock | CD | dos4gw.exe | ✔️❌ | Crash when General MIDI as music card. Disable MIDI, pick SB16/GUS or don't use DOS/32A |
 | Silent Hunter | GoG | se.exe / sh.exe | ✔️ |
 | SimCity 2000 | CD/GoG | sc2000.exe | ✔️❌ | CD version: DOS/32A will crash after few minutes of gameplay |
 | SimIsle | GoG | simisle.exe | ✔️ | Alt name: Missions in the Rainforest |
