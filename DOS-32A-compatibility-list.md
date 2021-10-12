@@ -2,7 +2,7 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 
 Feel free to contribute by adding more games and comments.
 
-|      Game    | Version(s) tested | File(s) to replace | Status |    Comments   |
+|      Game    | Version(s) | File(s) to replace | Status |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
 | 11th Hour, The | CD | dos4gw.exe | ✔️ |
 | A-IV Network$ | CD | accred.exe | ❌ | Crash with DOS/32A / Alt name: C.E.O. |
