@@ -265,7 +265,7 @@ sidport    = 280
 
 </details>
 
-The above settings with produce the following in Ultima 6: [:speaker: click-to-play](https://user-images.githubusercontent.com/1557255/115122354-4eaa4c80-9f6c-11eb-9660-1feffb5183b7.mp4) 
+The above settings will produce the following in Ultima VI: [:speaker: click-to-play](https://user-images.githubusercontent.com/1557255/115122354-4eaa4c80-9f6c-11eb-9660-1feffb5183b7.mp4) 
 
 ## Innovation SSI 2001 Supported Games
 
