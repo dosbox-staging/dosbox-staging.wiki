@@ -24,8 +24,7 @@ MS-DOS executable, LE executable for MS-DOS, DOS/32A DOS extender (embedded)
 
 Download the binaries either from [ibiblio.org FreeDOS repository] or from the [archived website] (thanks to the Wayback Machine).
 
-(excerpt from [this page])
-### Externally
+## Externally
 
 It is much easier if games just call `DOS4GW.EXE` externally. If the game is launched by a `.BAT` file, you can edit it to call DOS32A instead of DOS4GW. This way, you do not need to back up and rename the executables. If not, all you have to do is in this case is:
 1. (Optional) Back up `DOS4GW.EXE` in the game folder. For example, rename it to `DOS4GW.BAK`
@@ -47,7 +46,7 @@ C:\games\mygame>del DOS4GW.EXE
 C:\games\mygame>ren DOS4GW.BAK DOS4GW.EXE
 ```
 
-### Internally
+## Internally
 
 Some games embed `DOS4GW.EXE` inside the game's own EXE file (e.g. `mygame.exe`). It is a little more complicated in this case to make the game use DOS32A instead, but it is still well worth it. What you need to do in this case is:
 1. (Optional) Back up the file that has `DOS4GW.EXE` embedded in it. This usually means the game's main EXE. For example, copy `mygame.exe` to `mygame.old` (make sure you use _**copy**_ and _**not rename**_).
@@ -72,6 +71,8 @@ C:\games\mygame>del mygame.exe
 C:\games\mygame>ren mygame.old mygame.exe
 ```
 
+[[Reference]]
+
 [[Top]]
 
 ---
@@ -81,5 +82,5 @@ C:\games\mygame>ren mygame.old mygame.exe
 [DOS/4GW]: https://en.wikipedia.org/wiki/DOS/4G
 [ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/dos32a.html
 [list of compatible games]: DOS-32A-compatibility-list
-[this page]: https://www.dosbox.com/wiki/TOOLS:DOS32A
+[Reference]: https://www.dosbox.com/wiki/TOOLS:DOS32A
 [Top]: DOS-32A-How-To
