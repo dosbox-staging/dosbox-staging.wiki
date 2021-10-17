@@ -1,6 +1,6 @@
 # Running Windows 3.1x in high resolutions on DOSBox Staging
 
-![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres)
+![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1)
 
 ****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means maximum mode achieved will be 1600x1200 at 16-bit colours.****
 
