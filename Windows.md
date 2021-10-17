@@ -5,3 +5,5 @@
 ****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means maximum mode achieved will be 1600x1200 at 16-bit colours.****
 
 First you need to download S3 Vision964 driver for Windows 3.1x from [this link](https://anttipeltola.eu/misc/964141B5.ZIP) (.ZIP).
+
+Uncompress and copy the directory inside your DOSBox directory as C:\S3_964 for example.
