@@ -9,7 +9,7 @@ _The primary benefit is increased compatibility and performance with **DOS games
 Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken or bugged. Games like [Mortal Kombat Trilogy] do suffer from such issue and you'll have to either completely deactivate the [UniVBE] driver or rely on a specifically tuned version. There's another alternative where you load the [UniVBE] **before** running any applications or games. This will prevent the [UniVBE] driver bundled with the application from loading.
 
 ## Installation
-The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]).
+The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]). Mirror of all files also available at [Vogons Vintage Driver Library].
 
 Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`U:` drive]) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
 
@@ -54,6 +54,7 @@ U:\SDD53>UVCONFIG.EXE
 [Mortal Kombat Trilogy]: Games-issues#mortal-kombat-trilogy
 [registration codes]: https://web.archive.org/web/20080725050405/http://www.scitechsoft.com/ftp/sdd/regcodes.txt
 [SciTech's own FTP]: https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/
+[Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
 [Top]: UniVBE
 [`U:` drive]: Add-Utilities#u-drive
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
