@@ -9,3 +9,7 @@ First you need to download S3 Vision964 driver for Windows 3.1x from [this link]
 Uncompress and copy the directory inside your DOSBox directory as C:\S3_964 for example.
 
 Go into your Windows directory and type SETUP to run Windows setup program.
+
+Use arrow keys to navigate to Display section and press ENTER to continue:
+
+![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres2)
