@@ -1,3 +1,10 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
+- [Running Windows 3.1x in high resolutions on DOSBox Staging](#running)
+
+</details>
+
 # Running Windows 3.1x in high resolutions on DOSBox Staging
 
 ![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
