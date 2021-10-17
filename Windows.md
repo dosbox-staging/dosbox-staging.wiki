@@ -21,3 +21,7 @@ Scroll to the bottom of the the list with arrow keys, select Other and press ENT
 Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
 
 ![Windows driver bundle directory selection.](https://anttipeltola.eu/pics/winhighres4.png)
+
+Pick desired mode from the list using arrows keys and press ENTER to continue:
+
+![Windows driver bundle S3 driver selection.](https://anttipeltola.eu/pics/winhighres5.png)
