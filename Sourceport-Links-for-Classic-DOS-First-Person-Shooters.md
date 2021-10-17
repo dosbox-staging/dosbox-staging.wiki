@@ -36,6 +36,8 @@ Strife: Veteran Edition requires `sve.wad`, while the original Strife, known as 
 
 If you are wondering what the differences are between Strife: Quest for the Sigil and Strife: Veteran Edition, go [here](https://doomwiki.org/wiki/Strife:_Veteran_Edition).
 
+Although not FPS games, the Commander Keen series (whose title character makes a cameo in the second secret level of Doom II) also has a source port, known as [Commander Genius](https://clonekeenplus.sourceforge.io/download.php). This source port's Gitlab page can be found [here](https://gitlab.com/Dringgstein/Commander-Genius/-/releases). Both pages contain download links for the source port.
+
 
 ## Quake 1:  
 
@@ -82,6 +84,8 @@ Eduke32 and VoidSW's latest builds currently do not have multiplayer support.
 Eduke32-OldMP is the only way to do so for Duke3D. There is also currently no equivalent of Eduke32-OldMP for VoidSW.
 
 When OldMP's netcode is eventually completed, that functionality will also be added to the latest builds of both Eduke32 **and** VoidSW.
+
+Duke Nukem II, although not an FPS, has its own source port based off DN2's reverse engineered source code, known as [Rigel Engine](https://github.com/lethal-guitar/RigelEngine/tags).
 
 ## Blood, Redneck Rampage, & Exhumed / Powerslave:
 
