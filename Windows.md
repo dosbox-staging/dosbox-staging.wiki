@@ -17,3 +17,7 @@ Use arrow keys to navigate to Display section and press ENTER to continue:
 Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
 
 ![Windows setup program driver selection.](https://anttipeltola.eu/pics/winhighres3.png)
+
+Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
+
+![Windows driver bundle directory selection.](https://anttipeltola.eu/pics/winhighres4.png)
