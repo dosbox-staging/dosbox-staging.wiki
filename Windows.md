@@ -1,6 +1,6 @@
 # Running Windows 3.1x in high resolutions on DOSBox Staging
 
-![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1)
+![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
 
 ****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means maximum mode achieved will be 1600x1200 at 16-bit colours.****
 
@@ -12,8 +12,8 @@ Go into your Windows directory and type SETUP to run Windows setup program.
 
 Use arrow keys to navigate to Display section and press ENTER to continue:
 
-![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres3)
+![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres2.png)
 
 Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
 
-![Windows setup program driver selection.](https://anttipeltola.eu/pics/winhighres2)
+![Windows setup program driver selection.](https://anttipeltola.eu/pics/winhighres3.png)
