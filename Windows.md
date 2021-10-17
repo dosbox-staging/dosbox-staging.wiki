@@ -13,3 +13,7 @@ Go into your Windows directory and type SETUP to run Windows setup program.
 Use arrow keys to navigate to Display section and press ENTER to continue:
 
 ![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres2)
+
+Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
+
+![Windows setup program driver selection.](https://anttipeltola.eu/pics/winhighres2)
