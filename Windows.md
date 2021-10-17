@@ -2,7 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Running Windows 3.1x in high resolutions on DOSBox Staging](#Running Windows 3.1x in high resolutions on DOSBox Staging)
+- [Running Windows 3.1x in high resolutions on DOSBox Staging](#running-windows-3.1x-in-high resolutions-on-dosbox-staging)
 
 </details>
 
