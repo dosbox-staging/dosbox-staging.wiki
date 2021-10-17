@@ -25,3 +25,7 @@ Type in the directory where you uncompressed the driver bundle and press ENTER t
 Pick desired mode from the list using arrows keys and press ENTER to continue:
 
 ![Windows driver bundle S3 driver selection.](https://anttipeltola.eu/pics/winhighres5.png)
+
+Now exit the Windows setup program by pressing ENTER to continue:
+
+![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres6.png)
