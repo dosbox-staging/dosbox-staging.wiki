@@ -29,3 +29,9 @@ Pick desired mode from the list using arrows keys and press ENTER to continue:
 Now exit the Windows setup program by pressing ENTER to continue:
 
 ![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres6.png)
+
+Type in the directory where you uncompressed the driver bundle. Files will be copied to Windows SYSTEM directory and Setup program will quit:
+
+![Final Windows driver bundle directory selection.](https://anttipeltola.eu/pics/winhighres7.png)
+
+Run Windows by typing WIN.
