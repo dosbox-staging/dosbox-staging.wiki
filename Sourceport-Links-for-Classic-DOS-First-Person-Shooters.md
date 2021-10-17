@@ -87,6 +87,8 @@ When OldMP's netcode is eventually completed, that functionality will also be ad
 
 Duke Nukem II, although not an FPS, has its own source port based off DN2's reverse engineered source code, known as [Rigel Engine](https://github.com/lethal-guitar/RigelEngine/tags).
 
+Duke Nukem I also has its own source port, albeit a recreation of the original game, and **not** reverse engineered: [ReDuke](http://k1n9duk3.shikadi.net/reduke.html)
+
 ## Blood, Redneck Rampage, & Exhumed / Powerslave:
 
 * [Nblood, Rednukem, and PCExhumed Download Links](https://lerppu.net/wannabethesis/)
