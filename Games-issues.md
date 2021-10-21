@@ -49,7 +49,9 @@ You need to install the latest [Microsoft Visual C++ Redistributable] for Visual
 
 Should your game installation stop/crash while entering the _sound setup_ it's likely due to a buggy DOS extender, namely [CauseWay]. You should get stuck to such screen:
 
-![setsound_000](https://user-images.githubusercontent.com/8100500/138279613-d7f1761c-55c7-4cb2-b967-f7de7cb8b872.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/8100500/138279613-d7f1761c-55c7-4cb2-b967-f7de7cb8b872.png">
+</p>
 
 You can try finding reference to that buggy [CauseWay] extender simply by opening the sound setup program (ie. `SETSOUND.EXE`) in a text editor. Search for the following string:
 
@@ -127,7 +129,9 @@ To dive a bit deeper, in that specific scenario having `cycles=auto` is not prod
 
 Below you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set the cycles count to `3000` (the executable is running in [real-mode]).
 
-![unknown](https://user-images.githubusercontent.com/8100500/133436536-29610550-a518-4c1a-beae-6bc26e17f212.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/8100500/133436536-29610550-a518-4c1a-beae-6bc26e17f212.png">
+</p>
 
 [[Top]]
 
