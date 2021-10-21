@@ -47,7 +47,7 @@ You need to install the latest [Microsoft Visual C++ Redistributable] for Visual
 ---
 # Crash during setup
 
-Should your game installation stop/crash especially while entering the _sound setup_ it's likely due to a buggy DOS extender, namely [CauseWay]. You should get stuck to such screen:
+Should your game installation stop/crash while entering the _sound setup_ it's likely due to a buggy DOS extender, namely [CauseWay]. You should get stuck to such screen:
 
 ![setsound_000](https://user-images.githubusercontent.com/8100500/138279613-d7f1761c-55c7-4cb2-b967-f7de7cb8b872.png)
 
