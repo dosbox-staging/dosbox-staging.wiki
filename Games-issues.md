@@ -2,6 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [64-bit builds](#64-bit-builds)
+- [Crash during setup](#crash-during-setup)
 - [Game is too fast/slow](#game-is-too-fastslow)
 - [Game unexpected behaviour](#games-unexpected-behaviour)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
@@ -40,6 +41,19 @@ Reinstalling the program may fix this problem.
 ```
 
 You need to install the latest [Microsoft Visual C++ Redistributable] for Visual Studio (**vc_redist.x64.exe**).
+
+[[Top]]
+
+---
+# Crash during setup
+
+Should your game installation stops/crashes especially while entering the sound setup it might be related to a DOS extender, namely [CauseWay]. You should get stuck to such screen:
+
+![setsound_000](https://user-images.githubusercontent.com/8100500/138279613-d7f1761c-55c7-4cb2-b967-f7de7cb8b872.png)
+
+You can try finding reference to that [CauseWay] extender simply by opening the sound setup program (ie. `SETSOUND.EXE`) in a text editor. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) before launching the sound setup directly from the DOS prompt.
+
+Games impacted: Network Q RAC Rally Championship, Mortal Kombat Trilogy
 
 [[Top]]
 
@@ -482,6 +496,7 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 ---
 
 [Carmageddon]: #carmageddon
+[CauseWay]: https://open-watcom.github.io/open-watcom-v2-wikidocs/cw.html
 [config file examples]: Config-file-examples
 [`DEBUG.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html
 [didsound patch]: https://www.patches-scrolls.de/patch/1315/7/
@@ -491,6 +506,7 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [HxD]: https://mh-nexus.de/en/hxd/
 [Microsoft Visual C++ Redistributable]: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
+[no real fix]: https://www.vogons.org/viewtopic.php?p=299622#p299622
 [Novell NetBIOS]: https://en.wikipedia.org/wiki/NetBIOS
 [protected mode]: https://en.wikipedia.org/wiki/Protected_mode
 [real-mode]: https://en.wikipedia.org/wiki/Real_mode
