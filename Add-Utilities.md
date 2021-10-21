@@ -26,14 +26,14 @@ To keep your DOS environment as clean as possible, it can be handy to store/inst
 **Note**: the `U:` drive is a _recommendation_ for new users. You're free to organize your files and applications the way you want.
 
 <p>
-<img src="https://user-images.githubusercontent.com/8100500/134159612-80ee5e7e-1d67-4f48-9d70-df94723fa6b8.png" align="left">
+<img src="https://user-images.githubusercontent.com/8100500/134159612-80ee5e7e-1d67-4f48-9d70-df94723fa6b8.png" align="right">
 
 Let's assume you followed the [Get Started] tutorial. You should have a `UTILS` directory where you will copy over the various utilities executables. If required install the drivers to that same location but create sub-directories to keep things tidy. Below an image to illustrate our example. Here drivers for the [Gravis UltraSound] and [UniVBE] have been installed and the [DOS/32A] files have been copied over. The _extra_ utilities `EDIT.EXE` and `XCOPY.EXE` have been added too.
 
 From there you will have to tell DOSBox Staging to mount the `UTILS` directory as `U:` drive. You can mount it all the time by adding it to your [global config file].
+<br clear="right">
 </p>
 
-<br clear="left">
 Mount the `U:` drive the same way you would for any other drive:
 
 ```ini
