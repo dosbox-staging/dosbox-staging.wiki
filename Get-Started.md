@@ -30,7 +30,9 @@ One objective here is to provide guidance to users by covering the basics of ins
 
 With DOS you have to manipulate many different files and folders. That's why it's important to keep them in separate locations with a name easy to remember. The following environment is recommended:
 
-![132851568-f60ac1fe-20ad-47c5-9034-163087991940](https://user-images.githubusercontent.com/8100500/134336534-ac03d0b4-9eff-4132-8747-12de4693dada.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/8100500/134336534-ac03d0b4-9eff-4132-8747-12de4693dada.png">
+</p>
 
 You can see there are directories for each type of content, detailed hereafter.
 
