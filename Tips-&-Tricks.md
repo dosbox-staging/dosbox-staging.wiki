@@ -4,6 +4,7 @@
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
+- [Using Touch for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
 
@@ -124,12 +125,14 @@ https://www.vogons.org/viewtopic.php?p=176300#p176300
 ```
 (Courtesy of Vogons user Rogo):
 
-There actually is a solution without using unlicensed copies of the game(s). Raymond's initial idea was the right way to go. 
+There actually is a solution without using unlicensed copies of the game(s). 
+Raymond's initial idea was the right way to go. 
 The patcher looks for the date 10-15-95. Using touch the command would look like:
 
 touch -d '15 October 1995' /path/to/hexen/*.*
 
-The patcher still gives me an error using this method, but the hexen.exe and hexen.wad files were both patched successfully.
+The patcher still gives me an error using this method, 
+but the hexen.exe and hexen.wad files were both patched successfully.
 ```
 
 For further information on how to use the `touch` command's `-d` switch, go [here](https://www.man7.org/linux/man-pages/man1/touch.1.html#DATE_STRING).
