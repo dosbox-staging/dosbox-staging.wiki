@@ -25,7 +25,9 @@ It allows for delaying input by any number of fractional seconds, likewise the p
 
 It uses `key_*` names as defined by the mapper to avoid using SDL scancode, which are unstable across platforms<sup>1</sup>. It also uses the mapper names to use any custom key bindings the user's defined.
 
-![](https://user-images.githubusercontent.com/1557255/78324457-9a3cb480-7529-11ea-8098-dbef6578d9aa.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1557255/78324457-9a3cb480-7529-11ea-8098-dbef6578d9aa.png">
+</p>
 
 [1] https://wiki.libsdl.org/SDL_GetScancodeName
 
@@ -91,7 +93,9 @@ Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The followin
 
 ## Usage
 
-![](https://user-images.githubusercontent.com/1557255/91782710-be70f000-ebb2-11ea-9460-e6e51a7bca91.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1557255/91782710-be70f000-ebb2-11ea-9460-e6e51a7bca91.png">
+</p>
 
 ### Notes:
 * Currently supported image formats are: **ISO**, **CUE+BIN**, **CUE+ISO**, or **CUE+ISO+FLAC/OPUS/OGG/MP3/WAV**.
@@ -117,11 +121,15 @@ Use _uppercase_ for directories and _lowercase_ for files (same way Norton Comma
 
 Output of `dir /w /p` in a Windows 3.11 directory. There are just enough files to not fit on one screen and it's pretty hard to distinguish them (also, user must know about `/w` and `/p` switches).
 
-![](https://user-images.githubusercontent.com/3967/82701934-56387700-9c71-11ea-8279-13bbb969b2f6.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/3967/82701934-56387700-9c71-11ea-8279-13bbb969b2f6.png">
+</p>
 
 Output of `ls` in the same directory. This time there's enough screen space to spare plus it's easy to find executable files:
 
-![](https://user-images.githubusercontent.com/3967/82702082-9ac41280-9c71-11ea-8b6e-44b28b5fb384.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/3967/82702082-9ac41280-9c71-11ea-8b6e-44b28b5fb384.png">
+</p>
 
 [[Reference#1](https://github.com/dosbox-staging/dosbox-staging/pull/390)]
 [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/pull/505)]
