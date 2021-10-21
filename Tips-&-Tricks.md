@@ -127,7 +127,7 @@ https://www.vogons.org/viewtopic.php?p=176300#p176300
 
 There actually is a solution without using unlicensed copies of the game(s). 
 Raymond's initial idea was the right way to go. 
-The patcher looks for the date 10-15-95. Using touch the command would look like:
+The patcher looks for the date 10-15-95. Using touch, the command would look like:
 
 touch -d '15 October 1995' /path/to/hexen/*.*
 
