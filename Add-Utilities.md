@@ -57,7 +57,9 @@ LH doskey
 
 Now, whenever you run DOSBox Staging, `DOSKEY` will be loaded in high-memory:
 
-![](https://user-images.githubusercontent.com/1557255/130299314-f1f89689-dd69-4652-8278-512ed29041ac.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1557255/130299314-f1f89689-dd69-4652-8278-512ed29041ac.png">
+</p>
 
 [[Top]]
 
@@ -74,7 +76,9 @@ For users needing more command-line tools and utilities, download the [FreeDOS *
 
 Excellent [step-by-step instructions] are provided by Jim Hall, the author of FreeDOS.
 
-![fdimples](https://user-images.githubusercontent.com/1557255/133805687-528d9827-dd0f-42f8-988a-40be5011d370.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1557255/133805687-528d9827-dd0f-42f8-988a-40be5011d370.png">
+</p>
 
 [[Top]]
 
