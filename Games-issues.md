@@ -57,7 +57,7 @@ You can try finding reference to that buggy [CauseWay] extender simply by openin
 CauseWay DOS Extender v3.14 Copyright 1992-96 Michael Devore. All rights reserved.
 ```
 
-Apparently that **3.14** version is buggy for sure yet later versions might run just fine. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) before launching the sound setup directly from the DOS prompt. [[Reference](https://www.vogons.org/viewtopic.php?t=35656]  
+Apparently that **3.14** version is buggy for sure yet later versions might run just fine. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) before launching the sound setup directly at the DOS prompt. [[Reference](https://www.vogons.org/viewtopic.php?t=35656)]  
 
 Games impacted: Network Q RAC Rally Championship, Mortal Kombat Trilogy
 
