@@ -47,11 +47,17 @@ You need to install the latest [Microsoft Visual C++ Redistributable] for Visual
 ---
 # Crash during setup
 
-Should your game installation stops/crashes especially while entering the sound setup it might be related to a DOS extender, namely [CauseWay]. You should get stuck to such screen:
+Should your game installation stop/crash especially while entering the _sound setup_ it's likely due to a buggy DOS extender, namely [CauseWay]. You should get stuck to such screen:
 
 ![setsound_000](https://user-images.githubusercontent.com/8100500/138279613-d7f1761c-55c7-4cb2-b967-f7de7cb8b872.png)
 
-You can try finding reference to that [CauseWay] extender simply by opening the sound setup program (ie. `SETSOUND.EXE`) in a text editor. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) before launching the sound setup directly from the DOS prompt.
+You can try finding reference to that buggy [CauseWay] extender simply by opening the sound setup program (ie. `SETSOUND.EXE`) in a text editor. Search for the following string:
+
+```
+CauseWay DOS Extender v3.14 Copyright 1992-96 Michael Devore. All rights reserved.
+```
+
+Apparently that **3.14** version is buggy for sure yet later versions might run just fine. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) before launching the sound setup directly from the DOS prompt. [[Reference](https://www.vogons.org/viewtopic.php?t=35656]  
 
 Games impacted: Network Q RAC Rally Championship, Mortal Kombat Trilogy
 
