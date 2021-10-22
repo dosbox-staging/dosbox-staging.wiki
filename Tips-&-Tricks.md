@@ -9,10 +9,10 @@
 </details>
 
 ---
-# Don't Play the DOS Ports of MK and SF2: Use Fightcade
+## Don't Play the DOS Ports of MK and SF2: Use Fightcade
 Thanks to @MasterO2 for sharing!
 
-## Install Fightcade
+### Install Fightcade
 
 1) Download, install [Fightcade], and create a Fightcade account.
 
@@ -48,7 +48,7 @@ For example:
 * *mk2* = Mortal Kombat 2
 * *umk3* = Ultimate Mortal Kombat 3
 
-## In case of issue(s)
+### In case of issues
 
 * When playing online with Fightcade 2, use a **wired** connection to your router, and **not** Wi-fi, because Wi-fi is subject to interference, and thus has high jitter.  As a result, you will have a much more stable and consistent gameplay experience using a wired connection than with Wi-fi.  Powerline Ethernet Adapters are also viable if your house / apartment / flat etc does not allow you to wire Ethernet cables to your router.
 
@@ -69,10 +69,10 @@ For example:
 [[Top]]
 
 ---
-# Raspberry Pi
+## Raspberry Pi
 It's worth mentioning that prior to **DOSBox Staging 0.78** it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release **0.78** a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you have no choice but to set a fixed amount of cycles instead. Check for some [config file examples].
 
-## Pi3B+
+### Pi3B+
 With DOSBox Staging on a **Pi3B+** with no overclock (stock) it's possible to get up to **34000 cycles**. Meaning a rough equivalent of a 486DX2 according to [that page](https://www.dosbox.com/wiki/Performance). Below a `cpu` setting working with majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
 
 ``` ini
@@ -86,7 +86,7 @@ Again should a game be running **too fast** or **too slow** you'll have to rely 
 cycles = 4000
 ```
 
-## Pi4
+### Pi4
 **Note**: with DOSBox Staging **0.78** and above, performance on this device has been greatly improved. Therefore the below is no longer valid. It is left there for the record.
 
 With DOSBox Staging **prior** to release **0.78** on a Pi4 with no overclock (stock) it was only possible to get up to **35000 cycles**. Roughly the same as a Pi3 above. For most demanding games you could have relatively decent results by setting:
@@ -97,28 +97,33 @@ cycles = 35000
 
 [[Top]]
 
+
 ---
-# Shortcuts
+## Shortcuts
 
-thanks to @es20490446e for sharing!
+Shortcuts is one way to run DOS programs without having to type commands on each launch.
 
-DOSBox and DOSBox Staging in general allow for a large variety of setups in order to run DOS programs without having to type the same commands all the time. Using _shortcuts_ from your Operating System could be a solution.
-
-For instance try to create a shortcut with a **target** set as:
+For that simply create a shortcut, as you would normally do in your particular operating system, with its **target** set as:
 
 ```
 "<pathToDosboxExe>" "<pathToProgramExe>" -fullscreen -exit
 ```
 
-Should your game or application do rely on CD/disk image(s) (`.iso`, `.cue` or `.img`), try this instead - mind the quotes:
+If the program needs **disk images** (like .iso, .cue, .img, .gog) use this target instead:
 
 ```
-"<pathToDosboxExe>" -c "mount c <pathToProgramDir>" -c "imgmount d <pathToDiskImage#1> <pathToDiskImage#2...> -t cdrom" <pathToProgramExe> -fullscreen -exit
+"<pathToDosboxExe>" -c "mount c <pathToGameDir>" -c "imgmount d <pathsToDiskImages> -t cdrom" <gameExeName> -fullscreen -exit
 ```
 
-# Using `Touch` for Patchers That Require Specific Timestamps
+You can **change disk** with: Control + F4
 
-## Hexen 1.0 to 1.1
+[[Top]]
+
+
+---
+## Using `Touch` for Patchers That Require Specific Timestamps
+
+### Hexen 1.0 to 1.1
 
 https://www.vogons.org/viewtopic.php?p=176300#p176300
 
