@@ -142,6 +142,10 @@ but the hexen.exe and hexen.wad files were both patched successfully.
 
 For further information on how to use the `touch` command's `-d` switch, go [here](https://www.man7.org/linux/man-pages/man1/touch.1.html#DATE_STRING).
 
+To read the same documentation at the Bash prompt, run `man touch` or `info touch` accordingly.
+
+Windows users will need to read [this](https://www.winhelponline.com/blog/change-accessed-modified-created-file-date-timestamp-windows/#bulkfilechanger) and change all three timestamps, (Created, Modified, and Accessed), to the above date.
+
 [[Top]]
 
 ---
