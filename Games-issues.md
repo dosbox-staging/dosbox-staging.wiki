@@ -1,6 +1,7 @@
 <details>
   <summary>Table of index (click to expand)</summary>
 
+**Common Issues and Fixes:**
 - [64-bit builds](#64-bit-builds)
 - [Crash during setup](#crash-during-setup)
 - [Game is too fast/slow](#game-is-too-fastslow)
@@ -8,6 +9,8 @@
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
+
+**Game-Specific Issues and Fixes:**
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
@@ -27,6 +30,7 @@
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
+  - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Tie Fighter](#tie-fighter)
 
 </details>
