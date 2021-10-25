@@ -494,7 +494,7 @@ Once you're done simply revert back to any previous values you had otherwise the
 
 _Thanks to @brandonrobertz for reporting._
 
-Some versions might crash either in-game or during the express audio setup phase during installation. Setting the soundblaster to IRQ 5 is the main fix, and the following configuration should provide overall stable and smooth performance:
+Some versions might crash either in-game or during the express audio setup phase during installation. Setting the soundblaster to IRQ 5 is the main fix, however the following full configuration should provide stable and smooth performance:
 
 ``` ini
 [cpu]
