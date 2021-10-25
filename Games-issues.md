@@ -486,6 +486,42 @@ Once you're done simply revert back to any previous values you had otherwise the
 [[Top]]
 
 ---
+### Star Wars Dark Forces
+
+_Thanks to @brandonrobertz for reporting._
+
+Some versions might crash either in-game or during the express audio setup phase during installation. Setting the soundblaster to IRQ 5 is the main fix, and the following configuration should provide overall stable and smooth performance:
+
+``` ini
+[cpu]
+core = dynamic
+cycles = 45000
+
+[midi]
+mididevice = fluidsynth
+
+[sblaster]
+sbtype = sbpro2
+irq = 5
+
+[gus]
+gus = false
+
+[speaker]
+pcspeaker   = false
+tandy       = off
+disney      = false
+ps1audio    = false
+
+[dos]
+xms = false
+ems = false
+umb = false
+```
+
+[[Top]]
+
+---
 ### Tie Fighter
 
 _Thanks to @Burrito78 for reporting._
