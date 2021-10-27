@@ -2,6 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
+- [Game Patching](#game-patching)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Using Touch for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
@@ -67,6 +68,105 @@ For example:
 * If you want to use Fightcade 1, `Fightcade\emulator\ggpofba\ggpofba-ng.exe` is Fightcade 1's offline mode and you will follow the same instructions to configure it as with Fightcade 2.
 
 [[Top]]
+
+## Game Patching
+
+### Hexen - Deathkings of the Dark Citadel - Official DOS Patch
+
+https://doomwiki.org/wiki/Deathkings_music
+
+The DOSBox method uses the official patch released by Raven Software in 1996. 
+
+Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel,
+you will **not** have to follow these instructions, because the GOG editions of both games are already patched appropriately.
+The Physical CD and Steam releases are not patched, so these instructions apply to them only. 
+
+The instructions below assume that you installed Hexen: Beyond Heretic 1.1 in Dosbox to `c:\hexen`, because that is
+where Hexen: Deathkings of the Dark Citadel's installer assumes Hexen: Beyond Heretic has been installed. Deathkings also requires Hexen 1.1 to be installed, and the Deathkings' physical CD itself contains a patch to upgrade Hexen: Beyond Heretic from 1.0 to 1.1 for those who need it.
+
+```
+(Courtesy of https://doomwiki.org/wiki/Deathkings_music)
+
+1) Install Hexen: Deathkings of the Dark Citadel itself using DOSBox. The default folder will be C:\HEXENDK
+but you can change this to whatever you want.
+
+2) Outside of DOSBox, go to https://www.doomworld.com/idgames/idstuff/hexen/dkpatch and download dkpatch.zip
+from one of the given links on the right side of the page.
+
+3) Extract both PATCH.EXE and PATCH.RTP from dkpatch.zip into your newly created Deathkings directory. 
+If you used the default Deathkings location, you will now have C:\HEXENDK\PATCH.EXE and C:\HEXENDK\PATCH.RTP in this directory. 
+If you used another location, place these two files in the Deathkings install folder you previously designated.
+
+4) Back in DOSBox, go to the Deathkings directory the installer created, type the word "patch" without quotes or capital letters, and press enter.
+
+5) The patcher will run and update HEXDD.WAD to version 1.1 and you will now be able to play Hexen's CD music correctly within DOSBox. 
+(Now would also be a good time to back up HEXDD.WAD if you have not already done so)
+
+6) To mount Hexen's CUE file within DosBox for proper CD Music playback, use:
+
+imgmount d path\to\hexencuefile.cue -t iso
+
+7) While still in DOSBox, go to your c:\hexen folder and open setup.exe. In the setup menu that appears, select "Choose Music Sound Card"
+and then the option "CD Audio". Press Enter to accept the changes. If this option is not set, Hexen will not play
+the mounted CD audio files.
+
+8) Back at setup.exe's main menu, press Escape. When it asks "Quitting to DOS - Save Settings?", select "Yes" and press Enter. 
+If you select "Save Parameters and Run Hexen" instead of pressing Escape, setup.exe will launch the base Hexen game
+and not Deathkings of the Dark Citadel.
+
+9) Now return to your c:\hexendk folder and run hexendk.exe to play Deathkings of the Dark Citadel.
+
+To reiterate: Within DOSBox, you must mount the CD audio, set the "CD Audio" option under "Choose Music Sound Card" in setup.exe,
+and then run 'Deathkings of the Dark Citadel.' If these steps are not followed, Hexen's CD audio will not play. 
+```
+
+If you happen to run into a timestamp issue involving updating Hexen: Beyond Heretic 1.0 to 1.1 where the game refuses to patch, 
+read [this](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-%26-Tricks/_edit#using-touch-for-patchers-that-require-specific-timestamps), then install Deathkings using the above instructions.
+
+Also, for Dosbox purposes, both Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel are `cycles = max` games, so adjust that setting accordingly.
+
+### Hexen - Deathkings of the Dark Citadel - Unofficial Non-DOS Patch
+
+https://doomwiki.org/wiki/Deathkings_music
+
+This is an **unofficial** way of patching HEXDD.WAD that does not require DOSBox and can be run within Windows 7 or higher. 
+
+Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel,
+you will **not** have to follow these instructions, because the GOG editions are already patched appropriately.
+The Physical CD and Steam releases are not patched, so these instructions apply to them only.
+
+```
+(Also Courtesy of https://doomwiki.org/wiki/Deathkings_music)
+
+1) Download http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip and extract its contents.
+
+2) Open the iwadpatcher1.2-bin folder, hold down the shift key, and right click within the folder.
+
+3) Select "Open command window here" in the right click menu that just appeared.
+
+4) At the command prompt that appears, type the following command and press enter:
+
+iwadpatcher -Oanynamehere.wad -VHEXDD_11 HEXDD.WAD
+
+Make sure that your unpatched HEXDD.WAD is present within this directory first or the file will not patch. 
+Also, do not put any spaces between the -O and -V switches, since those are the instructions from the included readme.txt file. 
+
+5) After you have patched your original HEXDD.WAD, delete it and rename your new file created by the -O switch to HEXDD.WAD.
+
+6) Place HEXDD.WAD in either your DOSBox Deathkings installation directory or the directory of a source port of choice.
+```
+
+The above patcher is also helpful for fixing the [Doom 2: TNT - Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs), a bug which makes the level unfinishable if not patched. 
+
+To fix that issue, run `iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD`, delete the original unpatched TNT.WAD, and rename your new file created by the -O switch to TNT.WAD.  Place your new TNT.WAD file in your DOS installation or [your source port of choice](https://github.com/dosbox-staging/dosbox-staging/wiki/Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2), such as GZdoom or Chocolate Doom.  There is also Team TNT's official fix [here](http://teamtntmemorial.doomgate.de/bugfixes.htm) where you run the patch alongside the unpatched TNT.WAD in DOS if you so choose.
+
+Please note that GOG also addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so the above fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.
+
+Direct Download Links for Iwad Patcher 1.2:
+
+http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
+
+https://doomgate.de/files/duub/iwadpatcher12.zip
 
 ---
 ## Raspberry Pi
