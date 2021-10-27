@@ -223,7 +223,7 @@ You can **change disk** with: Control + F4
 ---
 ## Using `Touch` for Patchers That Require Specific Timestamps
 
-### Hexen 1.0 to 1.1
+### Hexen: Beyond Heretic 1.0 to 1.1
 
 https://www.vogons.org/viewtopic.php?p=176300#p176300
 
