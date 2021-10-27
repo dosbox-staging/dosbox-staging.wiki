@@ -121,7 +121,7 @@ and then run 'Deathkings of the Dark Citadel.' If these steps are not followed, 
 ```
 
 If you happen to run into a timestamp issue involving updating Hexen: Beyond Heretic 1.0 to 1.1 where the game refuses to patch, 
-read [this](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-%26-Tricks/_edit#using-touch-for-patchers-that-require-specific-timestamps), then install Deathkings using the above instructions.
+read [this](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-Tricks#using-touch-for-patchers-that-require-specific-timestamps), then install Deathkings using the above instructions.
 
 Also, for Dosbox purposes, both Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel are `cycles = max` games, so adjust that setting accordingly.
 
