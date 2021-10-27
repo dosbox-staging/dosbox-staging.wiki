@@ -168,6 +168,8 @@ http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
 
 https://doomgate.de/files/duub/iwadpatcher12.zip
 
+[[Top]]
+
 ---
 ## Raspberry Pi
 It's worth mentioning that prior to **DOSBox Staging 0.78** it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release **0.78** a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you have no choice but to set a fixed amount of cycles instead. Check for some [config file examples].
