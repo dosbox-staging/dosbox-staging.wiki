@@ -112,6 +112,14 @@ Note: GOG addressed the TNT Map 31 Yellow Key Card bug in its own release of Doo
 
 6. Place your new TNT.WAD file into your physical CD installation, Steam installation, or [your source port of choice](https://github.com/dosbox-staging/dosbox-staging/wiki/Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2), such as GZdoom or Chocolate Doom.  
 
+Direct Download Links for Iwad Patcher 1.2:
+
+http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
+
+https://doomgate.de/files/duub/iwadpatcher12.zip
+
+https://github.com/petervas/iwadpatcher/issues/2#issuecomment-952201930
+
 ### Hexen - Deathkings of the Dark Citadel - Official DOS Patch
 
 https://doomwiki.org/wiki/Deathkings_music
