@@ -6,6 +6,8 @@
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [Mr. Icarus Youtube Video: The Best DOOM Total Conversion Mods](https://youtu.be/O2Db5O5-xk0)
 * [Mr. Icarus Discord Channel](https://discord.gg/eHnBpgu4Dn)
+* [UtterSpartan Youtube Video: How to Use GZDoom on Windows in 3 Minutes](https://www.youtube.com/watch?v=y4n9QZSZk0M)
+* [UtterSpartan Youtube Video: 6 Doom Mods You Should Play Again](https://www.youtube.com/watch?v=puAVRRkYxQE)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
 * [Crispy Hexen (Download **crispy-doom-5.10.3_all_win64.zip**, which includes Crispy Hexen).](https://github.com/atsb/source-port-builds/releases/tag/1.0) 
