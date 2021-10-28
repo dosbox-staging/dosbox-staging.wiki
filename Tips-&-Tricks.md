@@ -71,6 +71,47 @@ For example:
 
 ## Game Patching
 
+### Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Official Fix from TeamTNT
+
+For those who do not know, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs).
+
+Note: GOG addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.
+
+1) Go to [Team TNT's official site](http://teamtntmemorial.doomgate.de/bugfixes.htm) and download the `tnt31fix.zip` file. This file can also be found on [IDGames](https://www.doomworld.com/idgames/themes/TeamTNT/finaldoom/tnt31fix) or http://verygame.free.fr/DooM/wad/tnt31fix.zip.
+
+2) Extract `tnt31.wad` into your physical CD's installation or Steam's Final Doom installation where your original `tnt.wad` file is located.
+
+3) Open Dosbox Staging and change directory into wherever you mounted your TNT folder. For Steam users, the file location is the `base` folder. 
+
+* [File Locations for Steam's Final Doom Release](https://steamdb.info/depot/2291/)
+
+4) Run the command, `doom2 -file tnt31.wad`, and press Enter. To avoid typing this on every startup, create a bat file that includes this command.
+
+5) On every startup that you run the above command, Doom II will display the message `This version of Doom has been modified.` Ignore the message and press Enter on your keyboard to play the game as normal.
+
+### Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Unofficial Fix
+
+For those who do not know, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs).
+
+Note: GOG addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.
+
+1. Download http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip and extract its contents.
+
+2. Open the iwadpatcher1.2-bin folder, hold down the shift key, and right click within the folder.
+
+3. Select "Open command window here" in the right click menu that just appeared.
+
+4. At the command prompt that appears, type the following command and press enter:
+
+* `iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD`
+
+* Make sure that your unpatched TNT.WAD is present within this directory first or the file will not patch. 
+* Do not put any spaces between the -O and -V switches, since those are the instructions from the included readme.txt file. 
+
+5. Delete the original unpatched TNT.WAD, and rename your new file created by the -O switch to TNT.WAD.  
+
+6. Place your new TNT.WAD file into your physical CD installation, Steam installation, or [your source port of choice](https://github.com/dosbox-staging/dosbox-staging/wiki/Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2), such as GZdoom or Chocolate Doom.  
+
 ### Hexen - Deathkings of the Dark Citadel - Official DOS Patch
 
 https://doomwiki.org/wiki/Deathkings_music
@@ -157,14 +198,6 @@ Also, do not put any spaces between the -O and -V switches, since those are the 
 
 6) Place HEXDD.WAD in either your DOSBox Deathkings installation directory or the directory of a source port of choice.
 ```
-
-The above patcher is also helpful for fixing the [Final Doom - TNT: Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs), a bug which makes the level unfinishable if not patched. 
-
-To fix that issue, run `iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD`, delete the original unpatched TNT.WAD, and rename your new file created by the -O switch to TNT.WAD.  Place your new TNT.WAD file in your DOS installation or [your source port of choice](https://github.com/dosbox-staging/dosbox-staging/wiki/Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2), such as GZdoom or Chocolate Doom.  
-
-If you so choose, there is also Team TNT's official fix [here](http://teamtntmemorial.doomgate.de/bugfixes.htm) where you run the patch alongside the unpatched TNT.WAD in Dosbox (see [patch's readme](http://teamtntmemorial.doomgate.de/other/tnt31fix.txt)).
-
-Please note that GOG also addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so the above fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.
 
 Direct Download Links for Iwad Patcher 1.2:
 
