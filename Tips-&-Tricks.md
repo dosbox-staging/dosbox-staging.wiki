@@ -85,7 +85,7 @@ Note: GOG addressed the TNT Map 31 Yellow Key Card bug in its own release of Doo
 
 * [File Locations for Steam's Final Doom Release](https://steamdb.info/depot/2291/)
 
-4) Run the command, `doom2 -file tnt31.wad`, and press Enter. To avoid typing this on every startup, create a bat file that includes this command.
+4) Run the command, `doom2 -file tnt31.wad`, and press Enter. To avoid typing this on every startup, create a bat file that includes this command. For Steam users, in your Steam installation, use a text editor (notepad, notepad++, etc) to add `-file tnt31.wad` to where it says doom2 or doom2.exe on the relevant line of your already existing `tnt.bat` file.
 
 5) On every startup that you run the above command, Doom II will display the message `This version of Doom has been modified.` Ignore the message and press Enter on your keyboard to play the game as normal.
 
