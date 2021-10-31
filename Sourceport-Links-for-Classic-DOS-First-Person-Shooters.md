@@ -9,6 +9,7 @@
 * [UtterSpartan Youtube Video: How to Use GZDoom on Windows in 3 Minutes](https://www.youtube.com/watch?v=y4n9QZSZk0M)
 * [UtterSpartan Youtube Video: 6 Doom Mods You Should Play Again](https://www.youtube.com/watch?v=puAVRRkYxQE)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
+* [Running Hexen: Deathkings of the Dark Citadel in Chocolate Hexen](https://www.gog.com/forum/heretic_hexen_collection/running_hexen_deathkings_of_the_dark_citadel_in_chocolate_hexen)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
 * [Crispy Hexen (Download **crispy-doom-5.10.3_all_win64.zip**, which includes Crispy Hexen).](https://github.com/atsb/source-port-builds/releases/tag/1.0) 
 * [Doomsday Engine](https://dengine.net/)
