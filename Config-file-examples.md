@@ -3,7 +3,7 @@
 
 - [Introduction](#introduction)
 - [Global config file](#global-config-file)
-- [Game specific config files]
+- Game specific config files
   - [Al-Qadim: The Genie's Curse](#al-qadim-the-genies-curse)
   - [Another World/Out of This World](#another-world)
   - [Doom](#doom)
