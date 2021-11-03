@@ -12,6 +12,7 @@
 * [Running Hexen: Deathkings of the Dark Citadel in Chocolate Hexen](https://www.gog.com/forum/heretic_hexen_collection/running_hexen_deathkings_of_the_dark_citadel_in_chocolate_hexen)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
 * [Crispy Hexen (Download **crispy-doom-5.10.3_all_win64.zip**, which includes Crispy Hexen).](https://github.com/atsb/source-port-builds/releases/tag/1.0) 
+* [Doomworld Forum Thread: Gibbon's / ATSB's A Collection of Doom Source Ports - Compiled and Packaged](https://www.doomworld.com/forum/topic/124318-a-collection-of-doom-source-ports-compiled-and-packaged/)
 * [Doomsday Engine](https://dengine.net/)
 * [Zandronum (for multiplayer)](https://zandronum.com/download)
 * [Zandronum Discord Channel](https://discord.gg/fNW79Fm)
