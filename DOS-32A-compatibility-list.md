@@ -35,7 +35,7 @@ Feel free to contribute by adding more games and comments.
 | Capitalism Plus | CD | dos4gw.exe | ✔️ |
 | Carmageddon | CD | dos4gw.exe | ✔️ | 
 | Chewy Esc from F5 | CD | dos4gw.exe | ✔️ | 
-| City of Lost Children | CD | cite.exe | ✔️ | Don't touch `dos4gw.exe` |
+| City of Lost Children | CD | dos4gw.exe / cite.exe | ❌ | Crash (at random) with DOS/32A |
 | Clif Danger | CD | dos4gw.exe | ✔️ |
 | Command & Conquer | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after `game.dat` |
 | Command & Conquer Red Alert | CD/GoG | game.exe or game.dat | ✔️ | CD version: file to alter is named after `game.dat` |
