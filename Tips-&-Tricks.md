@@ -202,9 +202,11 @@ The Physical CD and Steam releases are not patched, so these instructions apply 
 iwadpatcher -Oanynamehere.wad -VHEXDD_11 HEXDD.WAD
 
 Make sure that your unpatched HEXDD.WAD is present within this directory first or the file will not patch. 
-Also, do not put any spaces between the -O and -V switches, since those are the instructions from the included readme.txt file. 
+Also, do not put any spaces between the -O and -V switches, since those are the instructions
+from the included readme.txt file. 
 
-5) After you have patched your original HEXDD.WAD, delete it and rename your new file created by the -O switch to HEXDD.WAD.
+5) After you have patched your original HEXDD.WAD, delete it and rename your new file
+created by the -O switch to HEXDD.WAD.
 
 6) Place HEXDD.WAD in either your DOSBox Deathkings installation directory or the directory of a source port of choice.
 ```
