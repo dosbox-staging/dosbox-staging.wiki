@@ -130,9 +130,8 @@ https://www.doomworld.com/idgames/idstuff/hexen/dkpatch
 
 Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel,
 you will **not** have to follow these instructions, because the GOG editions of both games are already patched appropriately.
-The Physical CD and Steam releases are not patched, so these instructions apply to them only. For Steam users, the file location is the `base` folder, so mount your `base` folder in Dosbox, then run the patch in that mounted folder.
+The Physical CD and Steam releases are not patched, so these instructions apply to them only. For Steam users, the file location is the Deathkings `base` folder, so mount your Deathkings `base` folder in Dosbox, then run the patch in that mounted folder.
 
-* [File Locations for Steam's Hexen: Beyond Heretic Release](https://steamdb.info/depot/2361/)
 * [File Locations for Steam's Hexen: Deathkings of the Dark Citadel Release](https://steamdb.info/depot/2371/)
 
 The instructions below assume that you installed Hexen: Beyond Heretic 1.1 in Dosbox to `c:\hexen`, because that is
