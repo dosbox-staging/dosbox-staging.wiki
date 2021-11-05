@@ -276,7 +276,7 @@ You can **change disk** with: Control + F4
 
 ---
 
-### Using `Bchunk` to Create WAV Audio Files from a CUE - BIN File Pair
+### Using `Bchunk` to Create WAV Audio Files from a CUE BIN File Pair
 
 [Bchunk - Windows Release](https://github.com/extramaster/bchunk/releases/tag/v1.2.1_repub.1)
 
