@@ -5,6 +5,7 @@
 - [Game Patching](#game-patching)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
+- [Using Bchunk to Create WAV Audio Files from a CUE - BIN File Pair](#Using-Bchunk-to-Create-WAV-Audio-Files-from-a-CUE-BIN-File-Pair)
 - [Using Touch for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
@@ -273,6 +274,41 @@ You can **change disk** with: Control + F4
 
 [[Top]]
 
+---
+
+### Using `Bchunk` to Create WAV Audio Files from a CUE - BIN File Pair
+
+[Bchunk - Windows Release](https://github.com/extramaster/bchunk/releases/tag/v1.2.1_repub.1)
+
+**Note: The above release must be run from the Windows commandline, such as CMD or Powershell.**
+
+Linux users can simply install the `bchunk` package using their respective distros' package manager(s) or the Bash prompt. `Bchunk` itself is then run at the Bash prompt.
+
+```
+Usage: bchunk [-v] [-r] [-p (PSX)] [-w (wav)] [-s (swapaudio)] <image.bin> <image.cue> <basename>
+
+Example: bchunk foo.bin foo.cue foo
+
+  -v  Verbose mode
+  -r  Raw mode for MODE2/2352: write all 2352 bytes from offset 0 (VCD/MPEG)
+  -p  PSX mode for MODE2/2352: write 2336 bytes from offset 24
+      (default MODE2/2352 mode writes 2048 bytes from offset 24)
+  -w  Output audio files in WAV format
+  -s  swapaudio: swap byte order in audio tracks
+```
+  
+Example Usage:
+
+`bchunk -w quake1.bin quake1.cue track` creates WAV files with filenames **track02.wav** through **track11.wav**
+from the Quake 1 CUE - BIN file pair.  This command also creates an iso file called **track01.iso**, containing the game's non-audio data files. 
+
+**Important**: If your newly created WAV files sound like static noise after the command has been run, delete them. You will then have to add the `-s` switch to the above command and then re-run `bchunk` to get proper WAV files. 
+
+For further information on how to use the `bchunk` command, go [here](https://linux.die.net/man/1/bchunk).
+
+To read the same documentation at the Bash prompt, run `man bchunk` accordingly.
+
+[[Top]]
 
 ---
 ## Using `Touch` for Patchers That Require Specific Timestamps
