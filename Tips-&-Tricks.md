@@ -208,7 +208,8 @@ from the included readme.txt file.
 5) After you have patched your original HEXDD.WAD, delete it and rename your new file
 created by the -O switch to HEXDD.WAD.
 
-6) Place HEXDD.WAD in either your DOSBox Deathkings installation directory or the directory of a source port of choice.
+6) Place HEXDD.WAD in either your DOSBox Deathkings installation directory
+or the directory of a source port of choice.
 ```
 
 Direct Download Links for Iwad Patcher 1.2:
