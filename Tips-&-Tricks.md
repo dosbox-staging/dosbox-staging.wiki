@@ -20,7 +20,7 @@ Thanks to @MasterO2 for sharing!
 
 2) Create a [Discord] account and join the [Fightcade Discord Channel]. If you want some Fighting Game Discord channels to join, use this link as well:
 
-[Shoryuken Wiki: Fighting Game Discord Channel List]
+* [SuperCombo Wiki (fka Shoryuken Wiki) Fighting Game Discord Channel List](https://wiki.supercombo.gg/w/SuperCombo_Wiki:Community_portal/Discords/Game)
 
 3) In your Fightcade installation, find and open the file below:
 ```
