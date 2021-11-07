@@ -1,7 +1,7 @@
 <details>
   <summary>Table of index (click to expand)</summary>
 
-- [Corridor 7's CD Music Configuration and CD Check](#Corridor-7's-CD-Music-Configuration-and-CD-Check)
+- [Corridor 7's CD Music Configuration and CD Check](#Corridor-7s-CD-Music-Configuration-and-CD-Check)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Game Patching](#game-patching)
 - [Raspberry Pi](#raspberry-pi)
