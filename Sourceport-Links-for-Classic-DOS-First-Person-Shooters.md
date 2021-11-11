@@ -3,6 +3,7 @@
 * [GZDoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
 * [(G)ZDoom Discord Channel](https://discord.gg/tmTSDTp)
 * [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
+* [Doomworld Forum Thread: Standalone Indie Games Created Using the Doom Engine as a Base﻿](https://www.doomworld.com/forum/topic/123112-list-of-doom-engine-standalone-games/)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [Mr. Icarus Youtube Video: The Best DOOM Total Conversion Mods](https://youtu.be/O2Db5O5-xk0)
 * [Mr. Icarus Discord Channel](https://discord.gg/eHnBpgu4Dn)
