@@ -10,7 +10,7 @@
 
 Windows 3.x is a series of 16-bit operating environments produced by Microsoft for use on personal computers, released from 1990 to 1993.
 
-The series began with Windows 3.0, which was first sold during May 1990 as a successor to Windows 2.1x. Subsequent versions were released between 1992 and 1993, notably Windows 3.1, until the series was superseded by the Windows 9x series starting in 1995 with Windows 95.
+The series began with Windows 3.0, which was first sold during May 1990 as a successor to Windows 2.x. Subsequent versions were released between 1992 and 1993, notably Windows 3.1, until the series was superseded by the Windows 9x series starting in 1995 with Windows 95.
 
 The best version of Windows to run with DOSBox Staging is currently Windows for Workgroups 3.11.
 
