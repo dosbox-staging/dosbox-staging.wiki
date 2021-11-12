@@ -168,10 +168,13 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 ### Alpha Storm
 
-Should you have a black screen instead of the intro video (sound still plays fine though) you'll have to rely on a small utility to get it back. As always thanks to @ripsaw8080 for providing such fix you could get from [that page](https://www.vogons.org/viewtopic.php?p=299150#p299150).
+Should you have a black screen instead of the intro video (sound still plays fine though) you'll have to rely on a small utility to get it back. As always thanks to @ripsaw8080 for providing such fix. Get it from [that page](https://www.vogons.org/viewtopic.php?p=299150#p299150).
 
 **Note**: there's another fix available coded by a user from [old-games.ru](old-games.ru) named Werta. It's a Windows tool automatically patching a bunch of the game files addressing the black screen intro.
 
+[[Top]]
+
+---
 ### Atlantis: The Lost Tales
 
 The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
