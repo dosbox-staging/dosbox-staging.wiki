@@ -170,7 +170,7 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 Should you have a black screen instead of the intro video (sound still plays fine though) you'll have to rely on a small utility to get it back. As always thanks to @ripsaw8080 for providing such fix. Get it from [that page](https://www.vogons.org/viewtopic.php?p=299150#p299150).
 
-**Note**: there's another fix available coded by a user from [old-games.ru](old-games.ru) named Werta. It's a Windows tool automatically patching a bunch of the game files addressing the black screen intro.
+**Note**: there's another fix available coded by a user from [old-games.ru](https://www.old-games.ru) named Werta. It's a Windows tool automatically patching a bunch of the game files.
 
 [[Top]]
 
