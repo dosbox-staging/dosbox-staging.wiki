@@ -134,6 +134,8 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 1. `git checkout -b <your-initials>/merge-r<revision>`, example used in the follow)
     `git checkout -b kc/merge-4468`
 1. `git merge svn/trunk`
+1. Update the commit comment to be exactly: **"Merge 'svn/trunk' rREVISION"**
+
 
     After resolving conflicts (possibly adding new commits), use `gitk` to confirm the `svn/trunk` branch exists in parallel to Staging's main branch:
 
