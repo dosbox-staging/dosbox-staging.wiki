@@ -18,13 +18,13 @@
 
 # 2. Updating Dependencies
 
-- **PVS Studio**: [Linux .deb package](https://pvs-studio.com/en/pvs-studio/download-all/), [workflow](https://github.com/dosbox-staging/dosbox-staging/blob/master/.github/workflows/pvs-studio.yml), and [license details](https://github.com/dosbox-staging/dosbox-staging/settings/secrets/actions).
-- **Coverity**: [Linux package](https://scan.coverity.com/download), [re-packaging steps](https://github.com/dosbox-staging/dosbox-staging/blob/master/.github/workflows/coverity.md), [workflow](https://github.com/dosbox-staging/dosbox-staging/blob/master/.github/workflows/coverity.yml), and [license details](https://github.com/dosbox-staging/dosbox-staging/settings/secrets/actions).
+- **PVS Studio**: [Linux .deb package](https://pvs-studio.com/en/pvs-studio/download-all/), [workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/pvs-studio.yml), and [license details](https://github.com/dosbox-staging/dosbox-staging/settings/secrets/actions).
+- **Coverity**: [Linux package](https://scan.coverity.com/download), [re-packaging steps](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/coverity.md), [workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/coverity.yml), and [license details](https://github.com/dosbox-staging/dosbox-staging/settings/secrets/actions).
 - Track and update source dependencies:
   - [mt32emu](https://github.com/munt/munt/releases) -> update [the wrap](https://github.com/mesonbuild/mt32emu) and [request and update](https://github.com/microsoft/vcpkg/issues/17069) in vcpkg.
   - [fluidsynth](https://github.com/FluidSynth/fluidsynth/releases) -> update [the wrap](https://github.com/mesonbuild/fluidsynth) and [request and update](https://github.com/microsoft/vcpkg/issues/18521) in vcpkg.
   - [dr_libs](https://github.com/mackron/dr_libs) in `src/libs/decoders` -> update dr_wav, dr_mp3, dr_flac (every couple months)
-  - [stb_vorbis](https://github.com/nothings/stb/blob/master/stb_vorbis.c) in `src/libs/decoders` -> merge only new useful fixes individually, as our version has fixes and API changes needed for Staging.
+  - [stb_vorbis](https://github.com/nothings/stb/blob/main/stb_vorbis.c) in `src/libs/decoders` -> merge only new useful fixes individually, as our version has fixes and API changes needed for Staging.
   - [residfp](https://github.com/libsidplayfp/sidplayfp) in `src/libs/residfp` -> merge only new fixes, as our copy has many c++ warning cleanups that haven't been fixed upstream yet.
 
 # 3. Contributing and Reviewing PRs
@@ -32,7 +32,7 @@
 ## 3.1. Prerequisites
 
 - Learn about the project's [goals](https://dosbox-staging.github.io/about/)
-- Read the project's [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
+- Read the project's [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/main/CONTRIBUTING.md#coding-style)
 - Read effective C++14/17 references [link]
 - Create a GitHub account
 - Fork the project on GitHub
@@ -128,7 +128,7 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 
 1. `git checkout svn/trunk`
 1. `git reset --hard origin/svn/trunk`
-1. `git checkout master`
+1. `git checkout main`
 1. `git checkout -b <your-initials>/merge-r<revision>`
 1. `git merge svn/trunk`
     - resolve any conflicts
@@ -140,13 +140,13 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 1. Build and test
 1. `git push -u origin <your-initials>/merge-r<revision>`
 1. Address any CI issues with new commits
-1. `git checkout master`
+1. `git checkout main`
 1. `git reset --hard <commit-id-merge-commit above>`
-1. `git push origin master`
+1. `git push origin main`
     ``` text
     Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
     To github.com:dosbox-staging/dosbox-staging
-       df687daa..6d49e2b4  master -> master
+       df687daa..6d49e2b4  main -> main
     ```
 
 # 5. Updating Documentation
@@ -184,7 +184,7 @@ See scripts in `contrib/translations`.
 1. Confirm documentation is up-to-date (above)
 2. Wait until after Sunday GMT, then generate a build for testing (GitHub's CI VM's rollover weekly)
 3. Test the builds for the week and make fixes if needed.
-4. Create an annotated git-tag on the master branch `git tag -a v0.77.0 -m "DOSBox Staging 0.77.0 release"` and push it: `git push origin v0.77.0`
+4. Create an annotated git-tag on the main branch `git tag -a v0.77.0 -m "DOSBox Staging 0.77.0 release"` and push it: `git push origin v0.77.0`
 5. Create a release branch `release/0.77.x`
 6. Update version strings in some hardcoded files, find them with: `git grep '0..77..0'`
     - Update version in `src/winres.rc`
