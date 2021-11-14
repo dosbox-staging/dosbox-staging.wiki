@@ -119,35 +119,32 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 
 **Context:** the script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
 
-1. `cd dosbox-git-svn-<revision>`
-1. Inspect the commits, then perform the indicated push command, as provided by the import script.
+1. `cd dosbox-git-svn-<revision>`, Inspect the commit(s).
+1. `cd .. `
+1. Perform the indicated push command, as provided by the import script.
 
 ## 4.2. Merging SVN commits to Staging
 
 (After the new commit has been pushed per steps above)
 
+1. `git fetch`
 1. `git checkout svn/trunk`
 1. `git reset --hard origin/svn/trunk`
 1. `git checkout main`
-1. `git checkout -b <your-initials>/merge-r<revision>`
+1. `git checkout -b <your-initials>/merge-r<revision>`, example used in the follow)
+    `git checkout -b kc/merge-4468`
 1. `git merge svn/trunk`
-    - resolve any conflicts
-    - save and name the commit `Merge 'svn/trunk' r<revision>`
-    - use `gitk` to confirm the `svn/trunk` branch exists in parallel to Staging's main branch
-      ![gitk-showing-parallel-svn-trunk-branch](https://user-images.githubusercontent.com/1557255/123679575-7d5e6200-d7fc-11eb-86a2-446aaec45f2c.png)
-        
-      **Note:** :warning: the merged branch in the screenshot is missing the `r<revision>` notation. Please replace this screenshot with a better after merging r4460_
-1. Build and test
-1. `git push -u origin <your-initials>/merge-r<revision>`
-1. Address any CI issues with new commits
+
+    After resolving conflicts (possibly adding new commits), use `gitk` to confirm the `svn/trunk` branch exists in parallel to Staging's main branch:
+
+    ![gitk-showing-parallel-svn-trunk-branch](https://user-images.githubusercontent.com/1557255/141696552-9687829c-282b-412d-a686-8ee8a78180f5.png)
+
+1. `git push -u origin kc/merge-4468`
+1. Address any CI issues with new commits, and reconfirm svn/trunk still appears like in the screenshot.
 1. `git checkout main`
-1. `git reset --hard <commit-id-merge-commit above>`
-1. `git push origin main`
-    ``` text
-    Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
-    To github.com:dosbox-staging/dosbox-staging
-       df687daa..6d49e2b4  main -> main
-    ```
+1. `git reset --hard 6d49e2b492cb2978ca8c4220d703d7537d1c6465` <- where this is the last commit on `kc/merge-4468`
+1. `gitk` (to confirm that everything's ok)
+1. and if it's ok: `git push origin maain`
 
 # 5. Updating Documentation
 
