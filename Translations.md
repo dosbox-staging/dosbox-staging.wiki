@@ -4,46 +4,17 @@
 Table of index (click to expand)
 </summary>
 
-- [Translation Packs](#translation-packs)
 - [Installation](#installation)
 
 </details>
 
-# Translation Packs
-
-German [DE]:
-
-[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_de.zip)
-
-Spanish [ES]:
-
-[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_es.zip)
-
-French [FR]:
-
-[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_fr.zip)
-
-Italian [IT]:
-
-[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_it.zip)
-
-Polish [PL]:
-
-[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_pl.zip)
-
-Russian [RU]:
-
-[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_ru.zip)
-
-English (for translators) [EN]:
-
-[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_en.zip)
-
 # Installation
 
-Copy unpacked files into your `translations` directory under DOSBox Staging configuration directory.
+Copy the bundled `translations` directory into your DOSBox Staging configuration directory.
 
-After creating the directory, you will have:
+(macOS users: Right click the `dosbox-staging.app` application bundle and select "Show Package Contents". The `translations` folder is inside `Contents/resources/`.)
+
+After copying the directory, you will have:
 
 ```
 Linux: /home/username/.config/dosbox/translations/
