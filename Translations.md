@@ -39,7 +39,7 @@ If you update any of these packs contact @Grounded0 on our Discord or on Libera/
 
 # Installation
 
-French, German, Italian, Polish, Russian, and Spanish users: copy unpacked files into your `translations` directory under DOSBox Staging configuration directory.
+Copy unpacked files into your `translations` directory under DOSBox Staging configuration directory.
 
 After creating the directory, you will have:
 
