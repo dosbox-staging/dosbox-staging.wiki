@@ -13,15 +13,27 @@ Table of index (click to expand)
 
 German [DE]:
 
+[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_de.zip)
+
 Spanish [ES]:
+
+[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_es.zip)
 
 French [FR]:
 
+[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_fr.zip)
+
 Italian [IT]:
+
+[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_it.zip)
 
 Polish [PL]:
 
+[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_pl.zip)
+
 Russian [RU]:
+
+[0.77.1](https://anttipeltola.eu/misc/dosbox/0771_ru.zip)
 
 If you update any of these packs contact @Grounded0 on our Discord or on Libera/OFTC/IRCnet/EFnet and i will briefly add the updated pack to be served on a quality hosting provider.
 
