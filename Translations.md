@@ -34,7 +34,8 @@ Or via primary or local conf file:
 
 ```[dosbox]
 language = de
-# de, es, fr, it, pl, ru```
+# de, es, fr, it, pl, ru
+```
 
 Quick-tip: use dosbox -editconf to open your conf file.
 
