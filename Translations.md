@@ -15,8 +15,6 @@ Translations are currently provided for: French, German, Italian, Polish, Russia
 
 # Installation
 
-Translations are provided
-
 Copy the bundled `translations` directory into your DOSBox Staging configuration directory.
 
 (macOS users: Right click the `dosbox-staging.app` application bundle and select "Show Package Contents". The `translations` folder is inside `Contents/resources/`.)
