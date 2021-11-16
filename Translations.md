@@ -15,7 +15,7 @@ Table of index (click to expand)
 
 French, German, Italian, Polish, Russian, and Spanish users: copy unpacked `translations` directory into your DOSBox Staging configuration directory.
 
-(macOS users: Right click the `dosbox-staging.app` file and select "Show Package Contents". The `translations` folder is inside `Contents/resources/`.)
+(macOS users: Right click the `dosbox-staging.app` application bundle and select "Show Package Contents". The `translations` folder is inside `Contents/resources/`.)
 
 After the move, you will have:
 
