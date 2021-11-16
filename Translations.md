@@ -39,7 +39,7 @@ English (for translators) [EN]:
 
 [0.77.1](https://anttipeltola.eu/misc/dosbox/0771_en.zip)
 
-If you update any of these packs contact [@Grounded0] (https://github.com/Grounded0) on our Discord or on Libera/OFTC/IRCnet/EFnet and i will briefly add the updated pack to be served on a quality hosting provider.
+If you update any of these packs contact [@Grounded0](https://github.com/Grounded0) on our Discord or on Libera/OFTC/IRCnet/EFnet and i will briefly add the updated pack to be served on a quality hosting provider.
 
 # Installation
 
