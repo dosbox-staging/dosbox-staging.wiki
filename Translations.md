@@ -13,7 +13,7 @@ Table of index (click to expand)
 
 Translations are currently provided for: French, German, Italian, Polish, Russian, and Spanish.
 
-# Installation
+# Installation for 0.77.1
 
 Copy the bundled `translations` directory into your DOSBox Staging configuration directory.
 
