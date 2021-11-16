@@ -5,7 +5,7 @@ Table of index (click to expand)
 </summary>
 
 - [Introduction](#introduction)
-- [Installation](#installation)
+- [Installation for 0.77.1](#installation-for-0771)
 
 </details>
 
