@@ -4,11 +4,18 @@
 Table of index (click to expand)
 </summary>
 
+- [Introduction](#introduction)
 - [Installation](#installation)
 
 </details>
 
+# Introduction
+
+Translations are currently provided for: French, German, Italian, Polish, Russian, and Spanish.
+
 # Installation
+
+Translations are provided
 
 Copy the bundled `translations` directory into your DOSBox Staging configuration directory.
 
