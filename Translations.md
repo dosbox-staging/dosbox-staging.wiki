@@ -35,7 +35,7 @@ Russian [RU]:
 
 [0.77.1](https://anttipeltola.eu/misc/dosbox/0771_ru.zip)
 
-Base (for translators) [EN]:
+English (for translators) [EN]:
 
 [0.77.1](https://anttipeltola.eu/misc/dosbox/0771_en.zip)
 
