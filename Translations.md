@@ -23,7 +23,7 @@ Polish [PL]:
 
 Russian [RU]:
 
-If you update any of these packs contact @Grounded0 on our Discord or on Libera/OFTC/IRCnet/EFnet and i will briefly add the updated pack to be served on a quality hosting.
+If you update any of these packs contact @Grounded0 on our Discord or on Libera/OFTC/IRCnet/EFnet and i will briefly add the updated pack to be served on a quality hosting provider.
 
 # Installation
 
