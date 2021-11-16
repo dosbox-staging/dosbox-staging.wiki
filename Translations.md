@@ -11,7 +11,7 @@ Table of index (click to expand)
 
 # Translation Packs
 
-If you update any of these packs contact @Grounded0 on our Discord or on Libera/OFTC/IRCnet/EFnet and i will briefly update the pack to be served on a quality hosting.
+If you update any of these packs contact @Grounded0 on our Discord server or on Libera/OFTC/IRCnet/EFnet and i will briefly update the pack to be served on a quality hosting.
 
 # Installation
 
