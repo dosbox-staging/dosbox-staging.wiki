@@ -11,6 +11,18 @@ Table of index (click to expand)
 
 # Translation Packs
 
+German [de]:
+
+Spanish [es]:
+
+French [fr]:
+
+Italian [it]:
+
+Polish [pl]:
+
+Russian [ru]:
+
 If you update any of these packs contact @Grounded0 on our Discord or on Libera/OFTC/IRCnet/EFnet and i will briefly update the pack to be served on a quality hosting.
 
 # Installation
