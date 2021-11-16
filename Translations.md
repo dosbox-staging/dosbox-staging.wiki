@@ -11,6 +11,8 @@ Table of index (click to expand)
 
 # Translation Packs
 
+If you update any of these packs contact [@Grounded0] on GitHub or DOSBox Staging Discord and i will briefly update the pack to be served on a quality hosting.
+
 # Installation
 
 French, German, Italian, Polish, Russian, and Spanish users: copy unpacked `translations` directory into your DOSBox Staging configuration directory.
