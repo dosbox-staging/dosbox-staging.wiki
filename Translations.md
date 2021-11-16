@@ -44,4 +44,4 @@ language = de
 # de, es, fr, it, pl, ru
 ```
 
-Quick-tip: use dosbox -editconf to open your conf file.
+Quick-tip: use `dosbox -editconf` to open your conf file.
