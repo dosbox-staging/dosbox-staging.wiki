@@ -32,9 +32,9 @@ dosbox -lang pl
 dosbox -lang ru
 Or via primary or local conf file:
 
-[dosbox]
+``[dosbox]
 language = de
-# de, es, fr, it, pl, ru
+# de, es, fr, it, pl, ru``
 Quick-tip: use dosbox -editconf to open your conf file.
 
 For future reference, the above is also discussed in the README.
