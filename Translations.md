@@ -27,11 +27,9 @@ If you update any of these packs contact @Grounded0 on our Discord or on Libera/
 
 # Installation
 
-French, German, Italian, Polish, Russian, and Spanish users: copy unpacked `translations` directory into your DOSBox Staging configuration directory.
+French, German, Italian, Polish, Russian, and Spanish users: copy unpacked files into your `translations` directory under DOSBox Staging configuration directory.
 
-(macOS users: Right click the `dosbox-staging.app` application bundle and select "Show Package Contents". The `translations` folder is inside `Contents/resources/`.)
-
-After the move, you will have:
+After creating the directory, you will have:
 
 ```
 Linux: /home/username/.config/dosbox/translations/
