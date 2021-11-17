@@ -146,7 +146,7 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 1. `git checkout main`
 1. `git reset --hard 6d49e2b492cb2978ca8c4220d703d7537d1c6465` <- where this is the last commit on `kc/merge-4468`
 1. `gitk` (to confirm that everything's ok)
-1. and if it's ok: `git push origin maain`
+1. and if it's ok: `git push origin main`
 
 # 5. Updating Documentation
 
