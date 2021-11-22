@@ -5,7 +5,7 @@
 - [Problems and solutions for UniVBE issues](#problems-and-solutions-for-univbe-issues)
 - [Installation](#installation)
 - [Usage](#usage)
-- [Still having issues?](still-having-issue?)
+- [Still having issues?](still-having-issue)
 </details>
 
 # Introduction
