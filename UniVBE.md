@@ -3,6 +3,7 @@
 
 - [Introduction](#introduction)
 - [Problems and solutions for UniVBE issues](#problems-and-solutions-for-univbe-issues)
+- [Installation](#installation)
 
 </details>
 
@@ -17,11 +18,12 @@ Users could experience issue (ranging from choppy framerate to crash) should the
 There's another alternative where you load the [UniVBE] **before** running any applications or games. This will prevent the [UniVBE] driver bundled with the application from loading.
 
 # Installation
+
 The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]). Mirror of all files also available at [Vogons Vintage Driver Library].
 
-Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`U:` drive]) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
+Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`C:` drive]) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
 
-**Important note**: the registration process will create a file named after `IO.IDX` at the root of your DOS `C:` drive. Therefore be sure to mount the `C:` drive _first_ before running the driver should you have it installed into another location (like the [`U:` drive]).
+**Important note**: the registration process will create a file named after `IO.IDX` at the root of your DOS `C:` drive. Therefore be sure to mount the `C:` drive _first_ before running the driver.
 
 ## Usage
 The current approach is to always load the driver before any other executable. You can do that by adding the following lines to your **global configuration file** ([`dosbox-staging.conf`]) and under the `[autoexec]` section, eg.:
