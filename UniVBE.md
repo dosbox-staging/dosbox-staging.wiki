@@ -25,16 +25,19 @@ Once you have the installation package as well as registration codes, unzip file
 
 **Important note**: the registration process will create a file named after `IO.IDX` at the root of your DOS `C:` drive. Therefore be sure to mount the `C:` drive _first_ before running the driver.
 
-## Usage
-The current approach is to always load the driver before any other executable. You can do that by adding the following lines to your **global configuration file** ([`dosbox-staging.conf`]) and under the `[autoexec]` section, eg.:
+# Usage
+
+Fecommended usage is only to load UniVBE 5.3a if the game supplied UniVBE produces problematic behaviour described in Problems and solutions.
+
+One can load the UniVBE just by going into directory you installed it into and typing `UNIVBE` or doing a `.BAT` batch file like this:
+
 ```
-[autoexec]
-mount c /home/pi/pc/games
-mount u /home/pi/pc/utils
-U:\SDD53A\UNIVBE.EXE
+C:\SDD\UNIVBE.EXE
+MYGAME.EXE
+C:\SDD\UNIVBE.EXE -U
 ```
 
-Now every time you run a program the driver will be loaded first and you no longer have to care about it. 
+In this batch file we load from UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has terminated.
 
 ## Still having issue?
 Unfortunately some games will have issue even with the driver properly loaded. You can experience screen flickering or even crashes. The solution in that case is **to unload** the driver before your application's executable. To do that add a line to your **local config file** (eg. `mygame.conf`):
