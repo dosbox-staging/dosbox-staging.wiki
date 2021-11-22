@@ -40,24 +40,8 @@ C:\SDD\UNIVBE.EXE -U
 In this batch file we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has terminated.
 
 ## Still having issue?
-Unfortunately some games will have issue even with the driver properly loaded. You can experience screen flickering or even crashes. The solution in that case is **to unload** the driver before your application's executable. To do that add a line to your **local config file** (eg. `mygame.conf`):
 
-```
-[autoexec]
-mount c /home/pi/pc/games
-mount u /home/pi/pc/utils
-U:\SDD53A\UNIVBE.EXE -U
-C:
-CD MYGAME
-FUN.EXE
-EXIT
-```
-
-Remember that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run this executable from the installation folder:
-
-```
-U:\SDD53>UVCONFIG.EXE
-```
+Remember that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run `UVCONFIG` from the installation directory.
 
 [[Top]]
 
@@ -69,5 +53,4 @@ U:\SDD53>UVCONFIG.EXE
 [SciTech's own FTP]: https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/
 [Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
 [Top]: UniVBE
-[`U:` drive]: Add-Utilities#u-drive
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
