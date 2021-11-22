@@ -16,7 +16,7 @@
 
 Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken or bugged. Games like [Mortal Kombat Trilogy] do suffer from such issue and you'll have to either completely deactivate the [UniVBE] driver or rely on a specifically tuned version.
 
-There's another alternative where you load the [UniVBE] **before** running any applications or games. This will prevent the [UniVBE] driver bundled with the application from loading.
+There's another alternative where you load the [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the application from loading.
 
 # Installation
 
