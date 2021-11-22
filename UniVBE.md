@@ -4,7 +4,8 @@
 - [Introduction](#introduction)
 - [Problems and solutions for UniVBE issues](#problems-and-solutions-for-univbe-issues)
 - [Installation](#installation)
-
+- [Usage](#usage)
+- [Still having issues?](still-having-issues?)
 </details>
 
 # Introduction
@@ -39,7 +40,7 @@ C:\SDD\UNIVBE.EXE -U
 
 In this batch file we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has terminated.
 
-## Still having issue?
+# Still having issues?
 
 Remember that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run `UVCONFIG` from the installation directory.
 
