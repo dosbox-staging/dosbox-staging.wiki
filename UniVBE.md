@@ -2,7 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Problems and solutions for UniVBE issues](#problems-and-solutions-for-univbe-issues)
+- [Problems and solutions](#problems-and-solutions)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Still having issues?](#still-having-issues)
