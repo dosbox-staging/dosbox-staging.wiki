@@ -12,7 +12,7 @@
 
 [UniVBE] (short for Universal VESA BIOS Extensions) is a software driver that allows DOS applications written to the VESA BIOS standard to run on almost any display device made in the 1990s for PC's. The [UniVBE] driver was written by SciTech Software and is also available in their product called SciTech Display Doctor.
 
-# Problems and solutions for UniVBE issues
+# Problems and solutions
 
 Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken or bugged. Games like [Mortal Kombat Trilogy] do suffer from such issue and you'll have to either completely deactivate the [UniVBE] driver or rely on a specifically tuned version.
 
