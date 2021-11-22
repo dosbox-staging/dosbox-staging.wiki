@@ -16,7 +16,7 @@
 
 Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken, buggy or incompatible with DOSBox Staging.
 
-There's a solution where you load the [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the application from loading.
+There's a solution where you load the a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the application from loading.
 
 # Installation
 
