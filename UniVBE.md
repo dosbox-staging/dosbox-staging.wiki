@@ -27,9 +27,9 @@ Once you have the installation package as well as registration codes, unzip file
 
 # Usage
 
-Fecommended usage is only to load UniVBE 5.3a if the game supplied UniVBE produces problematic behaviour described in Problems and solutions.
+Recommended usage is only to load UniVBE 5.3a if the game supplied UniVBE produces problematic behaviour described in Problems and solutions section.
 
-One can load the UniVBE just by going into directory you installed it into and typing `UNIVBE` or doing a `.BAT` batch file like this:
+One can load UniVBE just by going into directory you installed it into and typing `UNIVBE` or doing a `.BAT` batch file like this:
 
 ```
 C:\SDD\UNIVBE.EXE
@@ -37,7 +37,7 @@ MYGAME.EXE
 C:\SDD\UNIVBE.EXE -U
 ```
 
-In this batch file we load from UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has terminated.
+In this batch file we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has terminated.
 
 ## Still having issue?
 Unfortunately some games will have issue even with the driver properly loaded. You can experience screen flickering or even crashes. The solution in that case is **to unload** the driver before your application's executable. To do that add a line to your **local config file** (eg. `mygame.conf`):
