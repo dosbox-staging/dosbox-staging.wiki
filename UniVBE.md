@@ -20,7 +20,7 @@ A solution is to load a robust version of [UniVBE] **before** running a problema
 
 # Installation
 
-The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]). Mirror of all files also available at [Vogons Vintage Driver Library].
+The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough) and starting with **5.3a**, those releases were available as freeware from [SciTech's own FTP] (including the [registration codes]). Mirrored also at [Vogons Vintage Driver Library].
 
 Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`C:` drive]) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
 
