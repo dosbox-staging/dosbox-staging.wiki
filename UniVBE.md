@@ -24,7 +24,7 @@ The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break
 
 Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`C:` drive]) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
 
-**Important note**: the registration process will create a file `IO.IDX` at the root of your DOS `C:` drive. It includes registration information and you must mount the `C:` drive _first_ before running the driver.
+**Important note**: the registration process will create a file `IO.IDX` at the root of your DOS `C:` drive. It includes registration information so you must mount the `C:` drive _first_ before running the driver.
 
 # Usage
 
