@@ -32,7 +32,11 @@ Go to NoUniVBE [Releases] page and download NoUniVBE ZIP archive. Unpack the con
 
 ## Usage
 
-https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
+Go into directory where you unpacked NoUniVBE and type `NOUNIVBE` to load NoUniVBE into memory. To unload NoUniVBE from memory type `NOUNIVBE` again.
+
+Recommended solution is to always load NoUniVBE on DOSBox Staging start-up.
+
+[Our Wiki] has a good explanation how this works
 
 # UniVBE 5.3a solution
 
@@ -75,3 +79,4 @@ Remember that **everytime you change the properties of the emulated video card**
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
 [NoUniVBE]: https://github.com/LowLevelMahn/NoUniVBE
 [Releases]: https://github.com/LowLevelMahn/NoUniVBE/releases
+[Our Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
