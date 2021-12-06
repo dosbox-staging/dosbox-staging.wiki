@@ -34,9 +34,7 @@ Go to NoUniVBE [Releases] page and download the latest NoUniVBE ZIP archive. Unp
 
 Go into directory where you unpacked NoUniVBE and type `NOUNIVBE` to load NoUniVBE into memory. To unload NoUniVBE from memory type `NOUNIVBE` again.
 
-Recommended solution is to always load NoUniVBE on DOSBox Staging start-up.
-
-[Our Wiki] has a good explanation how this works
+Recommended solution is to always load NoUniVBE on DOSBox Staging start-up. [Our Wiki] has a good explanation how this works and here is a sample `[autoexec]` to get you started:
 
 # UniVBE 5.3a solution
 
