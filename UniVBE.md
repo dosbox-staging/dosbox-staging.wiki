@@ -28,7 +28,7 @@ Another solution is to load a robust version of [UniVBE] **before** running a pr
 
 ## Installation
 
-https://github.com/LowLevelMahn/NoUniVBE/releases/tag/RELEASE-0.4
+Go to NoUniVBE [Releases] page
 
 ## Usage
 
@@ -73,3 +73,4 @@ Remember that **everytime you change the properties of the emulated video card**
 [Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
 [Top]: UniVBE
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
+[Releases]: https://github.com/LowLevelMahn/NoUniVBE/releases
