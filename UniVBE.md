@@ -4,10 +4,12 @@
 - [Introduction](#introduction)
 - [Problems and solutions](#problems-and-solutions)
 - [NoUniVBE solution](#nounivbe-solution)
+  - [Installation]
+  - [Usage]
 - [UniVBE 5.3a solution](#univbe-53a-solution)
-  - [Installation](#installation)
-  - [Usage](#usage)
-  - [Still having issues?](#still-having-issues)
+  - [Installation]
+  - [Usage]
+  - [Still having issues?]
 </details>
 
 # Introduction
@@ -23,6 +25,10 @@ Recommended solution is to load NoUniVBE during start-up which fakes UniVBE and 
 Another solution is to load a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the program from loading.
 
 # NoUniVBE solution
+
+## Installation
+
+## Usage
 
 # UniVBE 5.3a solution
 
