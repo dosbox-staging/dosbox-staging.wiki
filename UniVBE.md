@@ -4,12 +4,12 @@
 - [Introduction](#introduction)
 - [Problems and solutions](#problems-and-solutions)
 - [NoUniVBE solution](#nounivbe-solution)
-  - [Installation]
-  - [Usage]
+  - Installation
+  - Usage
 - [UniVBE 5.3a solution](#univbe-53a-solution)
-  - [Installation]
-  - [Usage]
-  - [Still having issues?]
+  - Installation
+  - Usage
+  - Still having issues?
 </details>
 
 # Introduction
