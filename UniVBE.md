@@ -3,6 +3,7 @@
 
 - [Introduction](#introduction)
 - [Problems and solutions](#problems-and-solutions)
+- [NoUniVBE solution](#nounivbe-solution)
 - [UniVBE 5.3a solution](#univbe-53a-solution)
   - [Installation](#installation)
   - [Usage](#usage)
@@ -18,6 +19,8 @@
 Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken, buggy or incompatible with DOSBox Staging.
 
 A solution is to load a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the program from loading.
+
+# NoUniVBE solution
 
 # UniVBE 5.3a solution
 
