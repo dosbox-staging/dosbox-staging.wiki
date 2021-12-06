@@ -4,6 +4,9 @@
 - [Introduction](#introduction)
 - [Problems and solutions](#problems-and-solutions)
 - [UniVBE 5.3a solution](#univbe-53a-solution)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Still having issues?](#still-having-issues)
 </details>
 
 # Introduction
