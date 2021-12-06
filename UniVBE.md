@@ -28,7 +28,7 @@ Another solution is to load a robust version of [UniVBE] **before** running a pr
 
 ## Installation
 
-Go to NoUniVBE [Releases] page
+Go to NoUniVBE [Releases] page and download NoUniVBE ZIP archive.
 
 ## Usage
 
