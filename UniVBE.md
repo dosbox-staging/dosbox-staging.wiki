@@ -20,7 +20,7 @@
 
 Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken, buggy or incompatible with DOSBox Staging.
 
-Recommended solution is to load NoUniVBE during start-up which fakes UniVBE and passes drawing commands from DOSBox Staging directly to the application without altering them.
+Recommended solution is to load [NoUniVBE] during start-up which fakes UniVBE and passes drawing commands from DOSBox Staging directly to the application without altering them.
 
 Another solution is to load a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the program from loading.
 
@@ -73,4 +73,5 @@ Remember that **everytime you change the properties of the emulated video card**
 [Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
 [Top]: UniVBE
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
+[NoUniVBE]: https://github.com/LowLevelMahn/NoUniVBE
 [Releases]: https://github.com/LowLevelMahn/NoUniVBE/releases
