@@ -18,7 +18,9 @@ Users could experience issue (ranging from choppy framerate to crash) should the
 
 A solution is to load a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the program from loading.
 
-# Installation
+# UniVBE 5.3a solution
+
+## Installation
 
 The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough). UniVBE is now freeware and can be downloaded at an archive of [SciTech's own FTP] (including the [registration codes]). Mirrored also at [Vogons Vintage Driver Library].
 
@@ -26,7 +28,7 @@ Once you have the installation package as well as registration codes, unzip file
 
 **Important note**: the registration process will create a file `IO.IDX` at the root of your DOS `C:` drive. It includes registration information so you must mount the `C:` drive _first_ before running the driver.
 
-# Usage
+## Usage
 
 Recommended usage is only to load UniVBE 5.3a if the game supplied UniVBE produces problematic behaviour described in Problems and solutions section.
 
@@ -40,7 +42,7 @@ C:\SDD\UNIVBE.EXE -U
 
 In this batch file we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has terminated.
 
-# Still having issues
+## Still having issues
 
 Remember that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run `UVCONFIG` from the installation directory.
 
