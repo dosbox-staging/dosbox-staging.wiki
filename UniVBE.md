@@ -28,7 +28,7 @@ Another solution is to load a robust version of [UniVBE] **before** running a pr
 
 ## Installation
 
-Go to NoUniVBE [Releases] page and download NoUniVBE ZIP archive.
+Go to NoUniVBE [Releases] page and download NoUniVBE ZIP archive. Unpack the contents into your DOS root directory for example `C:\NOUNIVBE\`.
 
 ## Usage
 
