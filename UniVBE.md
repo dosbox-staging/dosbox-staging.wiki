@@ -28,7 +28,11 @@ Another solution is to load a robust version of [UniVBE] **before** running a pr
 
 ## Installation
 
+https://github.com/LowLevelMahn/NoUniVBE/releases/tag/RELEASE-0.4
+
 ## Usage
+
+https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
 
 # UniVBE 5.3a solution
 
