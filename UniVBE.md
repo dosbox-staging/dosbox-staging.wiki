@@ -16,7 +16,11 @@
 
 [UniVBE] (short for Universal VESA BIOS Extensions) is a software driver that allows DOS applications written for the VESA BIOS standard to run on almost any display device made in the 1990s for PCs. The [UniVBE] driver was written by SciTech Software and is also available in their product called SciTech Display Doctor. 
 
-Many Video Cards of that time came with non, feature-missing or buggy VESA BIOS implementation, UniVBE helped with that by replacing the VESA BIOS code with its own implementation. UniVBE is available as a freestanding TSR or as a linkable library (most of the UniVBE using games come with the linked version).
+Many Video Cards in the beginning came with no, feature-missing or buggy VESA BIOS implementation, UniVBE helped with that by replacing the VESA BIOS code with its own implementation. UniVBE is available as a freestanding TSR or as a linkable library (most of the UniVBE using games come with the linked version).
+
+UniVBEs relevance vanished when the Video Card's VESA implementations improved over time, the dosbox VESA implementation is on par with the latest standards to there is nearly no need for UniVBE anymore
+
+Some UniVBE versions are known for introducing new bugs instead of fixing them
 
 # Problems and solutions
 
