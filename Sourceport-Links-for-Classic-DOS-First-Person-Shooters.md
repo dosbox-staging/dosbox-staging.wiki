@@ -16,6 +16,7 @@
 * [Running Hexen: Deathkings of the Dark Citadel in Chocolate Hexen](https://www.gog.com/forum/heretic_hexen_collection/running_hexen_deathkings_of_the_dark_citadel_in_chocolate_hexen)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
 * [Crispy Hexen (Download **crispy-doom-5.10.3_all_win64.zip**, which includes Crispy Hexen).](https://github.com/atsb/source-port-builds/releases/tag/1.0)
+* [Doomworld Forum Thread: Doomworld Community Heretic / Hexen Top WADs of All Time](https://www.doomworld.com/forum/topic/125560-doomworld-community-heretic-hexen-top-wads-of-all-time/)
 * [Mods for Heretic and Hexen](https://www.gog.com/forum/heretic_hexen_collection/mods_for_heretic_and_hexen) 
 * [Doomworld Forum Thread: Gibbon's / ATSB's A Collection of Doom Source Ports - Compiled and Packaged](https://www.doomworld.com/forum/topic/124318-a-collection-of-doom-source-ports-compiled-and-packaged/)
 * [Doomsday Engine](https://dengine.net/)
