@@ -289,13 +289,18 @@ created by the -O switch to HEXDD.WAD.
 or the directory of a source port of choice.
 ```
 
-Direct Download Links for Iwad Patcher 1.2:
+Iwad Patcher 1.2 - Direct Download Links:
 
-http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
+* http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
+* https://doomgate.de/files/duub/iwadpatcher12.zip
+* https://github.com/petervas/iwadpatcher/issues/2#issuecomment-952201930
 
-https://doomgate.de/files/duub/iwadpatcher12.zip
+Omniscient: Another Program that Can Unofficially Patch Doom, Heretic, Hexen 1, and Strife IWADs etc without Using the Command Line:
 
-https://github.com/petervas/iwadpatcher/issues/2#issuecomment-952201930
+* [Omniscient - Official Site](https://drinkybird.net/doom/omniscient)
+* [Omniscient - Official Doomworld Thread](https://www.doomworld.com/forum/topic/126465-omniscient-super-simple-iwad-patcher/)
+
+Drag your Doom Engine-based IWAD onto the running Omniscient program's window and patch accordingly.
 
 [[Top]]
 
