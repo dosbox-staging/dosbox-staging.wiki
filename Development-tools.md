@@ -1,6 +1,6 @@
 # Development Tools
 
-An inventory of tools used by the dosbox-staging team and community.
+An inventory of tools used by the DOSBox Staging Team and community.
 
 - [Development Tools](#development-tools)
 	- [Versioning](#versioning)
