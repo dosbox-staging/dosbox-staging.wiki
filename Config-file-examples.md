@@ -208,70 +208,85 @@ The default configuration file shipped with DOSBox Staging should cover most app
 
 ```
 [sdl]
-#       fullscreen: Start directly in fullscreen.
-#                   Run INTRO and see Special Keys for window control hotkeys.
-#          display: Number of display to use; values depend on OS and user settings.
-#   fullresolution: What resolution to use for fullscreen: 'original', 'desktop'
-#                   or a fixed size (e.g. 1024x768).
-# windowresolution: Set window size when running in windowed mode:
-#                     default:   Select the best option based on your
-#                                environment and other settings.
-#                     small, medium, or large (or s, m, l):
-#                                Size the window relative to the desktop.
-#                     <custom>:  Scale the window to the given dimensions in
-#                                WxH format. For example: 1024x768.
-#                                Scaling is not performed for output=surface.
-#            vsync: Synchronize with display refresh rate if supported. This can
-#                   reduce flickering and tearing, but may also impact performance.
-#       vsync_skip: Number of microseconds to allow rendering to block before skipping the next frame.
-#           output: What video system to use for output.
-#                   Possible values: surface, texture, texturenb, texturepp, opengl, openglnb, openglpp.
-# texture_renderer: Choose a renderer driver when using a texture output mode.
-#                   Use texture_renderer=auto for an automatic choice.
-#                   Possible values: auto, opengl, opengles2, software.
-#    capture_mouse: Choose a mouse control method:
-#                      onclick:        Capture the mouse when clicking inside the window.
-#                      onstart:        Capture the mouse immediately on start.
-#                      seamless:       Never cature the mouse; let it move seamlessly.
-#                      nomouse:        Hide the mouse and don't send input to the game.
-#                   Choose how middle-clicks are handled (second parameter):
-#                      middlegame:     Middle-clicks are sent to the game.
-#                      middlerelease:  Middle-click will release the captured mouse.
-#                   Defaults (if not present or incorrect): seamless middlerelease
-#                   Possible values: seamless, onclick, onstart, nomouse.
-#      sensitivity: Mouse sensitivity. The optional second parameter specifies vertical sensitivity (e.g. 100,-50).
-#  raw_mouse_input: Enable this setting to bypass your operating system's mouse
-#                   acceleration and sensitivity settings. This works in
-#                   fullscreen or when the mouse is captured in window mode.
-#      waitonerror: Wait before closing the console if dosbox has an error.
-#         priority: Priority levels for dosbox. Second entry behind the comma is for when dosbox is not focused/minimized.
-#                   pause is only valid for the second entry. auto disables priority levels and uses OS defaults
-#                   Possible values: auto, lowest, lower, normal, higher, highest, pause.
-#       mapperfile: File used to load/save the key/event mappings from.
-#                   Resetmapper only works with the default value.
-#      screensaver: Use 'allow' or 'block' to override the SDL_VIDEO_ALLOW_SCREENSAVER
-#                   environment variable (which usually blocks the OS screensaver
-#                   while the emulator is running).
-#                   Possible values: auto, allow, block.
+#         fullscreen: Start directly in fullscreen.
+#                     Run INTRO and see Special Keys for window control hotkeys.
+#            display: Number of display to use; values depend on OS and user settings.
+#     fullresolution: What resolution to use for fullscreen: 'original', 'desktop'
+#                     or a fixed size (e.g. 1024x768).
+#   windowresolution: Set window size when running in windowed mode:
+#                       default:   Select the best option based on your
+#                                  environment and other settings.
+#                       small, medium, or large (or s, m, l):
+#                                  Size the window relative to the desktop.
+#                       <custom>:  Scale the window to the given dimensions in
+#                                  WxH format. For example: 1024x768.
+#                                  Scaling is not performed for output=surface.
+#    window_position: Set initial window position when running in windowed mode:
+#                       auto:      Let the window manager decide the position.
+#                       <custom>:  Set window position in X,Y format. For example: 250,100
+#                                  0,0 is the top-left corner of the screen.
+# window_decorations: Controls whether to display window decorations in windowed mode.
+#              vsync: Synchronize with display refresh rate if supported. This can
+#                     reduce flickering and tearing, but may also impact performance.
+#         vsync_skip: Number of microseconds to allow rendering to block before skipping the next frame. 0 disables this and will always render.
+#     max_resolution: Optionally restricts the viewport resolution within the window/screen:
+#                       auto:      The viewport fills the window/screen (default).
+#                       <custom>:  Set max viewport resolution in WxH format.
+#                                  For example: 960x720
+#             output: What video system to use for output.
+#                     Possible values: surface, texture, texturenb, texturepp, opengl, openglnb, openglpp.
+#   texture_renderer: Choose a renderer driver when using a texture output mode.
+#                     Use texture_renderer=auto for an automatic choice.
+#                     Possible values: auto, direct3d, direct3d11, opengl, opengles2, software.
+#      capture_mouse: Choose a mouse control method:
+#                        onclick:        Capture the mouse when clicking any button in the window.
+#                        onstart:        Capture the mouse immediately on start.
+#                        seamless:       Let the mouse move seamlessly; captures only with middle-click or hotkey.
+#                        nomouse:        Hide the mouse and don't send input to the game.
+#                     Choose how middle-clicks are handled (second parameter):
+#                        middlegame:     Middle-clicks are sent to the game.
+#                        middlerelease:  Middle-click will release the captured mouse, and also capture when seamless.
+#                     Defaults (if not present or incorrect): seamless middlerelease
+#                     Possible values: seamless, onclick, onstart, nomouse.
+#        sensitivity: Mouse sensitivity. The optional second parameter specifies vertical sensitivity (e.g. 100,-50).
+#    raw_mouse_input: Enable this setting to bypass your operating system's mouse
+#                     acceleration and sensitivity settings. This works in
+#                     fullscreen or when the mouse is captured in window mode.
+#        waitonerror: Wait before closing the console if dosbox has an error.
+#           priority: Priority levels for dosbox. Second entry behind the comma is for when dosbox is not focused/minimized.
+#                     pause is only valid for the second entry. auto disables priority levels and uses OS defaults
+#                     Possible values: auto, lowest, lower, normal, higher, highest, pause.
+#         mapperfile: File used to load/save the key/event mappings from.
+#                     Resetmapper only works with the default value.
+#        screensaver: Use 'allow' or 'block' to override the SDL_VIDEO_ALLOW_SCREENSAVER
+#                     environment variable (which usually blocks the OS screensaver
+#                     while the emulator is running).
+#                     Possible values: auto, allow, block.
 
-fullscreen       = false
-display          = 0
-fullresolution   = desktop
-windowresolution = default
-vsync            = false
-vsync_skip       = 7000
-output           = opengl
-texture_renderer = auto
-capture_mouse    = seamless middlerelease
-sensitivity      = 100
-raw_mouse_input  = false
-waitonerror      = true
-priority         = auto,auto
-mapperfile       = mapper-sdl2-0.78.0.map
-screensaver      = auto
+fullscreen         = false
+display            = 0
+fullresolution     = desktop
+windowresolution   = default
+window_position    = auto
+window_decorations = true
+vsync              = false
+vsync_skip         = 7000
+max_resolution     = auto
+output             = opengl
+texture_renderer   = auto
+capture_mouse      = seamless middlerelease
+sensitivity        = 100
+raw_mouse_input    = false
+waitonerror        = true
+priority           = auto,auto
+mapperfile         = mapper-sdl2-0.78.1.map
+screensaver        = auto
 
 [dosbox]
-#          language: Select another language file.
+#          language: Select a language to use: de, en, es, fr, it, pl, and ru
+#                    Notes: This setting will override the 'LANG' environment, if set.
+#                           The 'translations' directory bundled with the executable holds these data
+#                           files. Please keep it along-side the executable to support this feature.
 #           machine: The type of machine DOSBox tries to emulate.
 #                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
 #          captures: Directory where things like wave, midi, screenshot get captured.
@@ -288,6 +303,10 @@ screensaver      = auto
 #                                   some games may not use them properly (flickering) or may need
 #                                   more system memory (mem = ) to use them.
 #                    Possible values: compatible, all.
+#  autoexec_section: How autoexec sections are handled from multiple config files.
+#                    join      : combines them into one big section (legacy behavior).
+#                    overwrite : use the last one encountered, like other conf settings.
+#                    Possible values: join, overwrite.
 # startup_verbosity: Controls verbosity prior to displaying the program:
 #                    Verbosity   | Splash | Welcome | Early stdout
 #                    high        |  yes   |   yes   |    yes
@@ -296,7 +315,7 @@ screensaver      = auto
 #                    quiet       |  no    |   no    |    no
 #                    splash_only |  yes   |   no    |    no
 #                    auto        | 'low' if exec or dir is passed, otherwise 'high'
-#                    Possible values: high, medium, low, splash_only, quiet, auto.
+#                    Possible values: auto, high, medium, low, splash_only, quiet.
 
 language          = 
 machine           = svga_s3
@@ -304,6 +323,7 @@ captures          = capture
 memsize           = 16
 vmemsize          = auto
 vesa_modes        = compatible
+autoexec_section  = join
 startup_verbosity = auto
 
 [render]
@@ -340,6 +360,27 @@ monochrome_palette = white
 scaler             = none
 glshader           = default
 
+[composite]
+#   composite: Enable composite mode on start. 'auto' lets the program decide.
+#              Note: Fine-tune the settings below (ie: hue) using the composite hotkeys.
+#                    Then read the new settings from your console and enter them here.
+#              Possible values: auto, on, off.
+#         era: Era of composite technology. When 'auto', PCjr uses new and CGA/Tandy use old.
+#              Possible values: auto, old, new.
+#         hue: Appearance of RGB palette. For example, adjust until sky is blue.
+#  saturation: Intensity of colors, from washed out to vivid.
+#    contrast: Ratio between the dark and light area.
+#  brightness: Luminosity of the image, from dark to light.
+# convergence: Convergence of subpixel elements, from blurry to sharp (CGA and Tandy-only).
+
+composite   = auto
+era         = auto
+hue         = 0
+saturation  = 100
+contrast    = 100
+brightness  = 0
+convergence = 0
+
 [cpu]
 #      core: CPU Core used in emulation. auto will switch to dynamic if available and
 #            appropriate.
@@ -370,13 +411,16 @@ cycledown = 20
 #   nosound: Enable silent mode, sound is still emulated though.
 #      rate: Mixer sample rate, setting any device's rate higher than this will probably lower their sound quality.
 #            Possible values: 44100, 48000, 32000, 22050, 16000, 11025, 8000, 49716.
-#   latency: Desired audio latency in milliseconds. Range is 1-100.
-# negotiate: Allow system audio driver to negotiate optimal rate and latency
+# blocksize: Mixer block size, larger blocks might help sound stuttering but sound will also be more lagged.
+#            Possible values: 1024, 2048, 4096, 8192, 512, 256, 128.
+# prebuffer: How many milliseconds of data to keep on top of the blocksize.
+# negotiate: Allow system audio driver to negotiate optimal rate and blocksize
 #            as close to the specified values as possible.
 
 nosound   = false
 rate      = 48000
-latency   = 15
+blocksize = 512
+prebuffer = 20
 negotiate = true
 
 [midi]
@@ -388,15 +432,12 @@ negotiate = true
 #                    See the [mt32] section for detailed configuration.
 #             'auto', to use the first working external MIDI player. This
 #                    might be a software synthesizer or physical device.
-#             Possible values: auto, oss, alsa, fluidsynth, mt32, none.
+#             Possible values: auto, win32, fluidsynth, mt32, none.
 # midiconfig: Configuration options for the selected MIDI interface.
 #             This is usually the id or name of the MIDI synthesizer you want
 #             to use (find the id/name with DOS command 'mixer /listmidi').
 #             - This option has no effect when using the built-in synthesizers
 #               (mididevice = fluidsynth or mt32).
-#             - When using ALSA, use Linux command 'aconnect -l' to list open
-#               MIDI ports, and select one (for example 'midiconfig=14:0'
-#               for sequencer client 14, port 0).
 #             - If you're using a physical Roland MT-32 with revision 0 PCB,
 #               the hardware may require a delay in order to prevent its
 #               buffer from overflowing. In that case, add 'delaysysex',
@@ -417,8 +458,29 @@ mpu401     = intelligent
 #            An optional percentage will scale the SoundFont's volume.
 #            For example: 'soundfont.sf2 50' will attenuate it by 50 percent.
 #            The scaling percentage can range from 1 to 500.
+#    chorus: Chorus effect: 'auto', 'on', 'off', or custom values.
+#            When using custom values:
+#              All five must be provided in-order and space-separated.
+#              They are: voice-count level speed depth modulation-wave, where:
+#              - voice-count is an integer from 0 to 99.
+#              - level is a decimal from 0.0 to 10.0
+#              - speed is a decimal, measured in Hz, from 0.1 to 5.0
+#              - depth is a decimal from 0.0 to 21.0
+#              - modulation-wave is either 'sine' or 'triangle'
+#              For example: chorus = 3 1.2 0.3 8.0 sine
+#    reverb: Reverb effect: 'auto', 'on', 'off', or custom values.
+#            When using custom values:
+#              All four must be provided in-order and space-separated.
+#              They are: room-size damping width level, where:
+#              - room-size is a decimal from 0.0 to 1.0
+#              - damping is a decimal from 0.0 to 1.0
+#              - width is a decimal from 0.0 to 100.0
+#              - level is a decimal from 0.0 to 1.0
+#              For example: reverb = 0.61 0.23 0.76 0.56
 
 soundfont = default.sf2
+chorus    = auto
+reverb    = auto
 
 [mt32]
 #  model: Model of synthesizer to use.
@@ -434,38 +496,41 @@ soundfont = default.sf2
 #           - MT32_CONTROL.ROM and MT32_PCM.ROM, for the 'mt32' model.
 #           - CM32L_CONTROL.ROM and CM32L_PCM.ROM, for the 'cm32l' model.
 #           - Unzipped MAME MT-32 and CM-32L ROMs, for the versioned models.
-#         
 
 model  = auto
 romdir = 
 
 [sblaster]
-#  sbtype: Type of Sound Blaster to emulate. 'gb' is Game Blaster.
-#          Possible values: sb1, sb2, sbpro1, sbpro2, sb16, gb, none.
-#  sbbase: The IO address of the Sound Blaster.
-#          Possible values: 220, 240, 260, 280, 2a0, 2c0, 2e0, 300.
-#     irq: The IRQ number of the Sound Blaster.
-#          Possible values: 7, 5, 3, 9, 10, 11, 12.
-#     dma: The DMA number of the Sound Blaster.
-#          Possible values: 1, 5, 0, 3, 6, 7.
-#    hdma: The High DMA number of the Sound Blaster.
-#          Possible values: 1, 5, 0, 3, 6, 7.
-# sbmixer: Allow the Sound Blaster mixer to modify the DOSBox mixer.
-# oplmode: Type of OPL emulation. On 'auto' the mode is determined by 'sbtype'.
-#          All OPL modes are AdLib-compatible, except for 'cms'.
-#          Possible values: auto, cms, opl2, dualopl2, opl3, opl3gold, none.
-#  oplemu: Provider for the OPL emulation. 'compat' provides better quality,
-#          'nuked' is the default and most accurate (but the most CPU-intensive).
-#          Possible values: default, compat, fast, mame, nuked.
+#   sbtype: Type of Sound Blaster to emulate. 'gb' is Game Blaster.
+#           Possible values: sb1, sb2, sbpro1, sbpro2, sb16, gb, none.
+#   sbbase: The IO address of the Sound Blaster.
+#           Possible values: 220, 240, 260, 280, 2a0, 2c0, 2e0, 300.
+#      irq: The IRQ number of the Sound Blaster.
+#           Possible values: 7, 5, 3, 9, 10, 11, 12.
+#      dma: The DMA number of the Sound Blaster.
+#           Possible values: 1, 5, 0, 3, 6, 7.
+#     hdma: The High DMA number of the Sound Blaster.
+#           Possible values: 1, 5, 0, 3, 6, 7.
+#  sbmixer: Allow the Sound Blaster mixer to modify the DOSBox mixer.
+# sbwarmup: Silence initial DMA audio after card power-on, in milliseconds.
+#           This mitigates pops heard when starting many SB-based games.
+#           Reduce this if you notice intial playback is missing audio.
+#  oplmode: Type of OPL emulation. On 'auto' the mode is determined by 'sbtype'.
+#           All OPL modes are AdLib-compatible, except for 'cms'.
+#           Possible values: auto, cms, opl2, dualopl2, opl3, opl3gold, none.
+#   oplemu: Provider for the OPL emulation. 'compat' provides better quality,
+#           'nuked' is the default and most accurate (but the most CPU-intensive).
+#           Possible values: default, compat, fast, mame, nuked.
 
-sbtype  = sb16
-sbbase  = 220
-irq     = 7
-dma     = 1
-hdma    = 5
-sbmixer = true
-oplmode = auto
-oplemu  = default
+sbtype   = sb16
+sbbase   = 220
+irq      = 7
+dma      = 1
+hdma     = 5
+sbmixer  = true
+sbwarmup = 100
+oplmode  = auto
+oplemu   = default
 
 [gus]
 #      gus: Enable Gravis UltraSound emulation.
@@ -537,16 +602,16 @@ ps1audio    = false
 
 [joystick]
 #  joysticktype: Type of joystick to emulate: auto (default),
-#                auto    : Detect and use any joystick(s), if possible.,
-#                2axis   : Support up to two joysticks.
-#                4axis   : Support the first joystick only.
-#                4axis_2 : support the second joystick only.
-#                fcs     : support a Thrustmaster-type joystick.
-#                ch      : support a CH Flightstick-type joystick.
-#                none    : Prevent DOS from seeing the joystick(s), but enable them for mapping.
-#                disabled: Fully disable joysticks: won't be polled, mapped, or visible in DOS.
+#                auto     : Detect and use any joystick(s), if possible.,
+#                2axis    : Support up to two joysticks.
+#                4axis    : Support the first joystick only.
+#                4axis_2  : Support the second joystick only.
+#                fcs      : Support a Thrustmaster-type joystick.
+#                ch       : Support a CH Flightstick-type joystick.
+#                hidden   : Prevent DOS from seeing the joystick(s), but enable them for mapping.
+#                disabled : Fully disable joysticks: won't be polled, mapped, or visible in DOS.
 #                (Remember to reset DOSBox's mapperfile if you saved it earlier)
-#                Possible values: auto, 2axis, 4axis, 4axis_2, fcs, ch, none, disabled.
+#                Possible values: auto, 2axis, 4axis, 4axis_2, fcs, ch, hidden, disabled.
 #         timed: enable timed intervals for axis. Experiment with this option, if your joystick drifts (away).
 #      autofire: continuously fires as long as you keep the button pressed.
 #        swap34: swap the 3rd and the 4th axis. Can be useful for certain joysticks.
@@ -570,10 +635,12 @@ deadzone      = 10
 #                parameter:value. Parameter for all types is irq (optional).
 #                for directserial: realport (required), rxdelay (optional).
 #                                 (realport:COM1 realport:ttyS0).
-#                for modem: listenport (optional).
+#                for modem: listenport sock (all optional).
 #                for nullmodem: server, rxdelay, txdelay, telnet, usedtr,
-#                               transparent, port, inhsocket (all optional).
-#                Example: serial1=modem listenport:5000
+#                               transparent, port, inhsocket, sock (all optional).
+#                SOCK parameter specifies the protocol to be used by both sides
+#                     of the conection. 0 for TCP and 1 for ENet reliable UDP.
+#                Example: serial1=modem listenport:5000 sock:1
 #                Possible values: dummy, disabled, modem, nullmodem, directserial.
 #       serial2: see serial1
 #                Possible values: dummy, disabled, modem, nullmodem, directserial.
@@ -612,6 +679,53 @@ keyboardlayout = auto
 # ipx: Enable ipx over UDP/IP emulation.
 
 ipx = false
+
+[ethernet]
+#            ne2000: Enable emulation of a Novell NE2000 network card on a software-based
+#                    network (using libslirp) with properties as follows:
+#                     - 255.255.255.0 : Subnet mask of the 10.0.2.0 virtual LAN.
+#                     - 10.0.2.2      : IP of the gateway and DHCP service.
+#                     - 10.0.2.3      : IP of the virtual DNS server.
+#                     - 10.0.2.15     : First IP provided by DHCP, your IP!
+#                    Note: Inside DOS, setting this up requires an NE2000 packet driver,
+#                          DHCP client, and TCP/IP stack. You might need port-forwarding
+#                          from the host into the DOS guest, and from your router to your
+#                          host when acting as the server for multiplayer games.
+#           nicbase: The base address of the NE2000 card.
+#                    Note: Addresses 220 and 240 might not be available as they're assigned
+#                          to the Sound Blaster and Gravis UltraSound by default.
+#                    Possible values: 200, 220, 240, 260, 280, 2c0, 300, 320, 340, 360.
+#            nicirq: The interrupt used by the NE2000 card.
+#                    Note: IRQs 3 and 5 might not be available as they're assigned
+#                          to 'serial2' and the Gravis UltraSound by default.
+#                    Possible values: 3, 4, 5, 9, 10, 11, 12, 14, 15.
+#           macaddr: The MAC address of the NE2000 card.
+# tcp_port_forwards: Forwards one or more TCP ports from the host into the DOS guest.
+#                    The format is:
+#                      port1  port2  port3 ... (e.g., 21 80 443)
+#                      This will forward FTP, HTTP, and HTTPS into the DOS guest.
+#                    If the ports are privileged on the host, a mapping can be used
+#                      host:guest  ..., (e.g., 8021:21 8080:80)
+#                      This will forward ports 8021 and 8080 to FTP and HTTP in the guest
+#                    A range of adjacent ports can be abbreviated with a dash:
+#                      start-end ... (e.g., 27910-27960)
+#                      This will forward ports 27910 to 27960 into the DOS guest.
+#                    Mappings and ranges can be combined, too:
+#                      hstart-hend:gstart-gend ..., (e.g, 8040-8080:20-60)
+#                      This forwards ports 8040 to 8080 into 20 to 60 in the guest
+#                    Notes:
+#                      - If mapped ranges differ, the shorter range is extended to fit.
+#                      - If conflicting host ports are given, only the first one is setup.
+#                      - If conflicting guest ports are given, the latter rule takes precedent.
+# udp_port_forwards: Forwards one or more UDP ports from the host into the DOS guest.
+#                    The format is the same as for TCP port forwards.
+
+ne2000            = true
+nicbase           = 300
+nicirq            = 3
+macaddr           = AC:DE:48:88:99:AA
+tcp_port_forwards = 
+udp_port_forwards = 
 
 [autoexec]
 # Lines in this section will be run at startup.
