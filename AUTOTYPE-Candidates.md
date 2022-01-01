@@ -12,7 +12,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 | 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | -w 1 -p y |
 | 688 Attack Sub | ![688](https://user-images.githubusercontent.com/85445102/124204023-63fc3500-dade-11eb-9f16-1d34144246c9.png) | Select VGA and Adlib | -w 1 4 1 |
 | AD&D Dragon Strike | ![dragon](https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png)  | Select VGA | -w 1.5 4 |
-| AD&D Legend I Eye of the Beholder | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, Mouse  | 4 1 y  |
+| Eye of the Beholder I | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, and mouse  | -w 0.1 -p 0.1 4 1 y  |
 | Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png)  | Confirm controls | n |
 | Astérix & Obelix | ![asterix-obelix_title](https://user-images.githubusercontent.com/8100500/111141214-90b62c00-8583-11eb-99e9-7666a04dc4f3.png) | Skip intro screens | -w 3 -p 2.5 enter enter enter enter , enter |
 | BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | -w 1 2 3 3 |
