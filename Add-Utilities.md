@@ -97,7 +97,7 @@ Click on the utility's name to get access to the download page.
 
 | Name | Screenshot | Comments |
 |     :---:    |     :---:      |     :---:      |
-| [`LS`]  | ![Screenshot_2021-09-26_at_10 51 40](https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png) | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. |
+| [`LS`]  | ![Screenshot_2021-09-26_at_10 51 40](https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png) | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. Type `LS /?` for help |
 | [MaxDIR]  | ![mdir230](https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg) | A DOS color directory program. |
 | [Wcd]  | ![wcd](https://user-images.githubusercontent.com/8100500/136801121-4027f765-aa38-48ac-98de-0e9137ed37dd.jpg) | Wcd is a command-line program to change directory fast. On the WDC site's main page, go down to the `DOS / Windows 95/98/ME` section, then under the `32 bit Protected Mode` header, download either the `32-bit English Version` or `32-bit International Version`. |
 
