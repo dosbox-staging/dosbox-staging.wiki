@@ -2,8 +2,6 @@
 
 * [GZDoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
 * [(G)ZDoom Discord Channel](https://discord.gg/tmTSDTp)
-* [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
-* [Doomworld Forum Thread: Standalone Indie Games Created Using the Doom Engine as a Base﻿](https://www.doomworld.com/forum/topic/123112-list-of-doom-engine-standalone-games/)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [Mr. Icarus Youtube Video: The Best DOOM Total Conversion Mods](https://youtu.be/O2Db5O5-xk0)
 * [Mr. Icarus Youtube Video: Doomed Demo Disk - Doom Mod Madness](https://www.youtube.com/watch?v=p-3eyEpwh4A)
@@ -12,6 +10,9 @@
 * [Mr. Icarus Discord Channel](https://discord.gg/eHnBpgu4Dn)
 * [UtterSpartan Youtube Video: How to Use GZDoom on Windows in 3 Minutes](https://www.youtube.com/watch?v=y4n9QZSZk0M)
 * [UtterSpartan Youtube Video: 6 Doom Mods You Should Play Again](https://www.youtube.com/watch?v=puAVRRkYxQE)
+* [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
+* [Doomworld Forum Thread - Using Soundfonts for DOOM Midi Music](https://www.doomworld.com/forum/topic/115541-tutorial-using-soundfonts-for-doom-midi-music/)
+* [Doomworld Forum Thread: Standalone Indie Games Created Using the Doom Engine as a Base﻿](https://www.doomworld.com/forum/topic/123112-list-of-doom-engine-standalone-games/)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
 * [Running Hexen: Deathkings of the Dark Citadel in Chocolate Hexen](https://www.gog.com/forum/heretic_hexen_collection/running_hexen_deathkings_of_the_dark_citadel_in_chocolate_hexen)
 * [Crispy Doom and Crispy Heretic](https://github.com/fabiangreffrath/crispy-doom/releases)
