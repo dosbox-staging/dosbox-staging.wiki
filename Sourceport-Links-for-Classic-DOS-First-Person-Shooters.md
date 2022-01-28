@@ -7,7 +7,7 @@
 * [Mr. Icarus Youtube Video: Doomed Demo Disk - Doom Mod Madness](https://www.youtube.com/watch?v=p-3eyEpwh4A)
 * [Mr. Icarus Youtube Video: Doomed Demo Disk Vol. 2 - Doom Mod Madness](https://www.youtube.com/watch?v=vFgy_aylSaw)
 * [Mr. Icarus Youtube Video: Doomed Demo Disk Vol. 3 - Doom Mod Madness](https://www.youtube.com/watch?v=Qny0qKYBGfU)
-* [Mr. Icarus Discord Channel](https://discord.gg/eHnBpgu4Dn)
+* [Mr. Icarus Discord Channel](https://discord.com/invite/9YBzY6XFg4)
 * [UtterSpartan Youtube Video: How to Use GZDoom on Windows in 3 Minutes](https://www.youtube.com/watch?v=y4n9QZSZk0M)
 * [UtterSpartan Youtube Video: 6 Doom Mods You Should Play Again](https://www.youtube.com/watch?v=puAVRRkYxQE)
 * [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
