@@ -100,6 +100,8 @@ soundfont = /path to/soundfont.sf2
 
 The path can be absolute or relative, if you prefer a custom location of your soundfont collection. You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory], in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
 
+Configure your game to use General MIDI (GM) output on **port 330** to start using it.
+
 ### In case of issue(s)
 
 This might be due to some conflict with an already installed FluidSynth package. If possible, it would be good to delete any FluidSynth files and directories you can find in `/usr` or `/usr/local`. Then rebuild DOSBox Staging as usual. It should be then safe to reinstall FluidSynth packages from your distribution.
