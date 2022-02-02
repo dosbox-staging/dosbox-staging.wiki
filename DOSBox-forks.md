@@ -31,7 +31,7 @@ List of DOSBox forks:
   - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
     - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
-    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X
+    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
       - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - (dead) [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
@@ -48,7 +48,7 @@ List of DOSBox forks:
   - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - (dead) [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) - port implementing OpenGL ES (!)
-  - (dead) DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X
+  - (dead) DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X and DOSBox Staging
   - (dead) [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
   - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
   - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
