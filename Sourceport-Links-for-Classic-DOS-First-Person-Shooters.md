@@ -76,7 +76,8 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 
 ## Duke Nukem 3D, Shadow Warrior, & Ion Fury:
 
-* [Eduke32 - Latest Build](https://dukeworld.duke4.net/eduke32/synthesis/latest)
+* [Eduke32 - Latest Builds for Windows](https://dukeworld.duke4.net/eduke32/synthesis/latest)
+* [Eduke32 - Builds for Apple Macintosh](https://dukeworld.com/eduke32/mac/)
 * [Eduke32 - Official Site](https://eduke32.com/)
 * [Eduke32 - Installation Guide for Duke 3D's Official Add-ons](https://wiki.eduke32.com/wiki/Installation_Guide_for_Official_Add-ons)
 * [Duke4 (Eduke32) Forums](https://forums.duke4.net/)
