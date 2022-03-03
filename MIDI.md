@@ -26,6 +26,8 @@ The digital equivalent of sheet music, MIDI (acronym for **M**usical **I**nstrum
 
 _A file format that stores and exchanges the data is also defined. Advantages of MIDI include small file size, ease of modification and manipulation and a wide choice of electronic instruments and synthesizer or digitally-sampled sounds. A MIDI recording of a performance on a keyboard could sound like a piano or other keyboard instrument; however, since MIDI records the messages and information about their notes and not the specific sounds, this recording could be changed to many other sounds, ranging from synthesized or sampled guitar or flute to full orchestra. A MIDI recording is not an audio signal, as with a sound recording made with a microphone._ -- [[Wikipedia](https://en.wikipedia.org/wiki/MIDI)]
 
+Comparison of software emulation to real hardware is hardly accurate and in some cases impossible to achieve.  Some software emulation can sound perfectly accurate for one MIDI track where other tracks it is completely wrong.  Soundfonts are not fully an accurate representation of the hardware it tries to replicate due to hardware having different features than the typical software emulation can currently interpret.  At best, we can appreciate the efforts by many communities to make good quality sounding comparisons.  Some software is better tuned than others in different capability, there is much research and comparison to gloss over here when talking about software MIDI emulation.
+
 [[Top]]
 
 ## General MIDI
