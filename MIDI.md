@@ -134,6 +134,7 @@ _Recommended soundfonts are with gaming in mind._
 | [HEDSound MT32/CM64L as SF2] | 494 | free for personal use |  ✔️  |              | -
 | [Patch93's SC-55]   | 45        | *legally grey area*                        | ❌ |              | -
 | [Trevor0402's SC-55] | 10       | *legally grey area*                        | ❌ |              | -
+| [Cwadge's UHD3] | 64       | missing license                        | ✔️ |              | -
 | [SGM-NicePianosGuitarsBass] | 310 | missing license                          | ❌ |   ❌         | -
 | [SGM-Sal-Guit-Bass]         | 520 | missing license                          | ❌ |   ❌         | -
 | [SGM-YamahaGrand-Guit-Bass] | 538 | missing license                          | ❌ |   ✔️         |
@@ -156,6 +157,8 @@ _Recommended soundfonts are with gaming in mind._
 [SGM-YamahaGrand-Guit-Bass]: https://sites.google.com/site/soundfonts4u/
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
+[Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
+
 
 For more soundfonts, the [SynthFont website] maintains a meta-list of download pages.
 
