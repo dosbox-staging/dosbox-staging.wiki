@@ -13,7 +13,7 @@ Any key or combination can be changed using the keymapper (CTRL-F1).
 | Key | Action |
 | --- | --- |
 | ALT-ENTER 	| Switch to full-screen (and back) |
-| ALT-PAUSE (ALT-F16 on OS X) | Pause emulation |
+| ALT-PAUSE (ALT-F16 on macOS) | Pause emulation |
 | CTRL-F1 	| Show the keymapper configuration screen |
 | **CTRL-F4** 	| Update cached information about mounted drives. Useful if you changed something on a mounted drive outside of DOSBox. **Also cycles through disk images mounted using IMGMOUNT** |
 | CTRL-F5 	| Save a screenshot (goes to capture folder) |
@@ -29,7 +29,7 @@ Any key or combination can be changed using the keymapper (CTRL-F1).
 | CTRL-F12 	| Increase DOSBox cycles (speeds up the emulation) |
 | ALT-F12 	| Unlock speed (turbo button) |
 
-**Note to Mac users**: If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to `System Preferences > Keyboard`, going to the Keyboard area, and checking the `Use all F1, F2, etc` box. 
+**Note to macOS users**: If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to `System Preferences > Keyboard`, going to the Keyboard area, and checking the `Use all F1, F2, etc` box. 
 
 [[Reference#1](https://github.com/dosbox-staging/dosbox-staging/pull/697)] | [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/585)]
 
