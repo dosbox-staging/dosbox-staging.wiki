@@ -279,6 +279,8 @@ _Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn
 | MT-32 (all versions) | r15449121.ic37.bin, r15179844.ic21.bin, r15179845.ic22.bin
 | CM-32L (all versions) | r15179945.ic8.bin |
 
+[Lord Nightmare] on wikipedia has assembled a thorough document of different types of hardware used by various models of MT-32, which is beyond this scope of wiki.
+
 </details>
 
 In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and currently used. This should translate into:
@@ -342,3 +344,4 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 [SynthFont website]: http://www.synthfont.com/links_to_soundfonts.html
 [Top]: MIDI
 [video game preservation project]: https://en.wikipedia.org/wiki/Video_game_preservation
+[Lord Nightmare]: https://en.wikipedia.org/wiki/User:Lord_Nightmare
