@@ -111,7 +111,7 @@ Mounts a CDROM, floppy or HDD _**image**_ to a drive letter in DOS. The followin
 ---
 # `ls`
 
-In order to facilitate the file-system navigation under DOS, some popular [GNU] commands have been implemented in DOSBox Staging. Those should work roughly the same way as on a typical [GNU] system even if the intent is not to have a 100% match.
+In order to facilitate the file-system navigation under DOS, the [GNU] ls command has been implemented in DOSBox Staging.
 
 List all files, same way the [`DIR`] command does, except for formatting and skipping most switches.
 
