@@ -48,6 +48,7 @@ If you are wondering what the differences are between Strife: Quest for the Sigi
 
 Although not FPS games, the Commander Keen series (whose title character makes a cameo in the second secret level of Doom II) also has a source port, known as [Commander Genius](https://clonekeenplus.sourceforge.io/download.php). This source port's Gitlab page can be found [here](https://gitlab.com/Dringgstein/Commander-Genius/-/releases). Both pages contain download links for the source port.
 
+[What to Do When a Doom Mod Doesn't Run](https://www.youtube.com/watch?v=pd1DJyxPmIE)
 
 ## Quake 1:  
 
