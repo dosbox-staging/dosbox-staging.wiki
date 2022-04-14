@@ -139,7 +139,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 ## **Wolfenstein 3D, Spear of Destiny, SOD - Return to Danger, & SOD - Ultimate Challenge**:
 
 * [ECWolf](http://maniacsvault.net/ecwolf/download.php)
-* [LZWolf](http://wolf3d.net/lzwolf/)
+* [LZWolf](https://beta.wolf3d.net/engines/LZWolf)
 * [Wolf Source: Wolfenstein 3D Discord Channel](https://discord.gg/Fee7PBY)
 * [Wolf Source: Unofficial Source for Wolf3D Modding News](http://wolf3d.net/)
 * [Wolfenvault: Custom Wolf 3D and Spear of Destiny Levels](https://www.wolfenvault.com/index.html)
