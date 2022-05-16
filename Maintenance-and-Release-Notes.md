@@ -164,7 +164,17 @@ See scripts in `contrib/translations`.
 - `encode.sh` should be run when [condition? - TBD]
 - `update-en.sh` should be run when [condition? - TBD]
 
-## 5.2. Blog Update (for releases)
+## 5.2 Update version stamps
+
+Staging stamps copyrights on files spanning the dates of actual changes: starting with creation to the last modification date.  We don't carte-blanche bump dates until the content has changes. See discussion: https://github.com/dosbox-staging/dosbox-staging/pull/1668#issuecomment-1126794872
+
+In general, `scripts/update-copyright-date.sh` should be run before year-end to catch all files that were touched but author forgot to update the copyright line.
+
+Before a release:
+ - update the dates on any metadata files and "--version" messages, which inform about copyright of whole package or binary
+ - run `scripts/update-copyright-date.sh` to update metadata and prepare for any releases in the incoming year
+
+## 5.3. Blog Update (for releases)
 
 1. Confirm in-source-repo documentation is up-to-date (readme / build / etc..)
 1. Cross-check dependency version changes (Meson/SDL/GCC/Clang/MT32/FluidSynth/etc..) against documentation (README.md, BUILD.md, PACKAGERS.md, Fedora build spec) 
