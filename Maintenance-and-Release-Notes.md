@@ -13,7 +13,8 @@
   - [4.2. Merging SVN commits to Staging](#42-merging-svn-commits-to-staging)
 - [5. Updating Documentation](#5-updating-documentation)
   - [5.1. Generating Language Files](#51-generating-language-files)
-  - [5.2. Blog Update (for releases)](#52-blog-update-for-releases)
+  - [5.2. Update Copyright Dates](#52-update-copyright-dates)
+  - [5.3. Blog Update (for releases)](#53-blog-update-for-releases)
 - [6. Releasing a New Version](#6-releasing-a-new-version)
 
 # 2. Updating Dependencies
@@ -164,7 +165,7 @@ See scripts in `contrib/translations`.
 - `encode.sh` should be run when [condition? - TBD]
 - `update-en.sh` should be run when [condition? - TBD]
 
-## 5.2 Update version stamps
+## 5.2 Update Copyright Dates
 
 Staging stamps copyrights on files spanning the dates of actual changes: starting with creation to the last modification date.  We don't carte-blanche bump dates until the content has changes. See discussion: https://github.com/dosbox-staging/dosbox-staging/pull/1668#issuecomment-1126794872
 
