@@ -13,6 +13,7 @@
 * [N-tertainment X-tended Youtube Video: The 22 best Doom wads | mods you should play](https://www.youtube.com/watch?v=tfe0Jx5CfyU)
 * [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
 * [Doomworld Forum Thread: Using Soundfonts for DOOM Midi Music](https://www.doomworld.com/forum/topic/115541-tutorial-using-soundfonts-for-doom-midi-music/)
+* [SC-55 Soundfonts](https://www.doomworld.com/forum/topic/129859-sc-55-soundfonts/?tab=comments#comment-2510134)
 * [Doomworld Forum Thread: Standalone Indie Games Created Using the Doom Engine as a Base﻿](https://www.doomworld.com/forum/topic/123112-list-of-doom-engine-standalone-games/)
 * [Chocolate Doom](https://www.chocolate-doom.org/wiki/index.php/Downloads)
 * [Running Hexen: Deathkings of the Dark Citadel in Chocolate Hexen (Also Applicable to Crispy Hexen)](https://www.gog.com/forum/heretic_hexen_collection/running_hexen_deathkings_of_the_dark_citadel_in_chocolate_hexen)
