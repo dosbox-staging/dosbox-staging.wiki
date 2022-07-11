@@ -53,7 +53,6 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 [What to Do When a Doom Mod Doesn't Run](https://www.youtube.com/watch?v=pd1DJyxPmIE)
 
 ## Quake 1:  
-
 * [Quakespasm](http://quakespasm.sourceforge.net/download.htm) 
 * [Quakespasm-Spiked](https://fte.triptohell.info/moodles/qss/)
 * [Ironwail (Fork of Quakespasm with New Rendering Code)](https://github.com/andrei-drexler/quakespasm/releases)
@@ -62,6 +61,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [Nquake (Multiplayer Only)](https://www.nquake.com/)
 * [Quakeworld Discord Channel](http://discord.quake.world/)
 * [Quaddicted: Custom Quake 1 Levels](https://www.quaddicted.com/)
+* [Quake Engines & Source Ports: A Beginners Guide](https://www.slipseer.com/index.php?threads/quake-engines-source-ports-a-beginners-guide.11/)
 * [Slipgate Sightseer - Quake 1 Forums](https://www.slipseer.com/index.php)
 
 ## Descent 1 & 2:
