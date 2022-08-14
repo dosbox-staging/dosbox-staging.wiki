@@ -26,6 +26,15 @@ DOSBox strives to emulate the original hardware as closely as possible, which ca
 
 The mouse pointer jumps two pixels at a time when moved vertically. There is no workaround for this, but luckily it doesn't affect the gameplay at all.
 
+### Bedlam
+
+TODO
+
+```ini
+[cpu]
+cycles = fixed 10000
+```
+
 ### Eric the Unready
 
 The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
@@ -67,5 +76,12 @@ It is possible to completely get rid of this behaviour by raising the mouse sens
 [sdl]
 sensitivity = 200
 ```
+
+### World of Xeen
+
+TODO
+
+
+
 
 [Top]: Control-issues
