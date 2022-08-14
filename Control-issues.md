@@ -18,4 +18,54 @@ key_lshift "stick_0 axis 4 1"
 
 ---
 
+# Mouse issues
+
+DOSBox strives to emulate the original hardware as closely as possible, which can result in replicating erratic mouse behaviour present in some games. As these issues are caused by suboptimally coded mouse handlers in the games' code, usually there's not much to do about them at the emulator level. However, in some cases there are workarounds that can make the mouse behaviour more tolerable, plus it's good to keep track of these games so we won't waste time on mouse issues that are unfixable without patching the games themselves.
+
+### Azrael's Tear
+
+The mouse pointer jumps two pixels at a time when moved vertically. There is no workaround for this, but luckily it doesn't affect the gameplay at all.
+
+### Eric the Unready
+
+The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
+
+```ini
+[sdl]
+sensitivity = 50, 100
+```
+
+### FastTracker II
+
+TODO
+
+### Knights of Xentar
+
+The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
+
+```ini
+[sdl]
+sensitivity = 50, 100
+```
+
+### Shannara
+
+The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
+
+```ini
+[sdl]
+sensitivity = 50, 100
+```
+
+### Ultima Underworld I & II
+
+The mouse needs to be moved with a certain minimum speed for the movement to be registered. You need to stay above this threshold to maintain a smooth continuous movement, otherwise you'll get a "stuck" mouse pointer or a weird "start/stop" behaviour once the speed falls below the threshold.
+
+It is possible to completely get rid of this behaviour by raising the mouse sensitivity to 200. This makes the pointer a bit too fast, which can be offset by setting the mouse speed to "slow" at the OS level, and possibly turning off mouse acceleration as well. 
+
+```ini
+[sdl]
+sensitivity = 200
+```
+
 [Top]: Control-issues
