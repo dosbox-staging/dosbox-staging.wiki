@@ -77,11 +77,13 @@ It is possible to completely get rid of this behaviour by raising the mouse sens
 sensitivity = 200
 ```
 
-### World of Xeen
+### Might & Magic 4-5, World of Xeen
 
-TODO
+The mouse pointer has a tendency to disappear in some menu screens in the upper half of the screen on fast machines. The solution is to use a low fixed cycles setting. Try 20000 and keep lowering it until the cursor is visible most of the time.
 
-
-
+```ini
+[cpu]
+cycles = fixed 20000
+```
 
 [Top]: Control-issues
