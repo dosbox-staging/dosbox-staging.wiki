@@ -28,7 +28,7 @@ The mouse pointer jumps two pixels at a time when moved vertically. There is no 
 
 ### Bedlam
 
-TODO
+The mouse pointer movement becomes very laggy and "sticky" when using a cycles setting higher than about 10000. Using a low cycles value slows down the game considerably, but at least the mouse becomes usable (the game behaves exactly like this on real hardware; it's just not coded very well).
 
 ```ini
 [cpu]
