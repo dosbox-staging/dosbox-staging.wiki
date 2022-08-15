@@ -21,7 +21,7 @@ key_lshift "stick_0 axis 4 1"
 
 # Mouse issues
 
-DOSBox strives to emulate the original hardware as closely as possible, which can result in replicating erratic mouse behaviour present in some games. As these issues are caused by suboptimally coded mouse handlers in the games' code, usually there's not much to do about them at the emulator level. However, in some cases there are workarounds that can make the mouse behaviour more tolerable, plus it's good to keep track of these games so we won't waste time on mouse issues that are unfixable without patching the games themselves.
+DOSBox strives to emulate the original hardware as closely as possible, which can result in replicating erratic mouse behaviour present in some programs. As these issues are caused by suboptimally coded mouse handlers in the programs' code, usually there's not much to do about them at the emulator level. However, in some cases there are workarounds that can make the mouse behaviour more tolerable, plus it's good to keep track of these programs so we won't waste time on investigating mouse issues that are unfixable without patching the original code.
 
 ### Azrael's Tear
 
