@@ -88,8 +88,8 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [Duke4 (Eduke32) Discord Channel](https://discord.gg/FQkMQ7r)
 * [BuildGDX: DukeGDX (Duke3D), WangGDX (Shadow Warrior)](https://m210.duke4.net/)
 * [BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel](https://discord.com/invite/kTVu6KU)
-* [Eduke32-OldMP: Multiplayer Only](https://voidpoint.io/StrikerTheHedgefox/eduke32-csrefactor/-/releases)
-* [Eduke32-OldMP: Duke4 Forum Thread](https://forums.duke4.net/topic/6523-eduke32-oldmp/)
+* [NetDuke32: Multiplayer Only](https://voidpoint.io/StrikerTheHedgefox/eduke32-csrefactor/-/releases)
+* [NetDuke32: Enhanced Duke3D Netplay - Duke4 Forum Thread](https://forums.duke4.net/topic/11826-/)
 
 Eduke32 runs Duke3D and its expansions, as well as Ion Fury. 
 
@@ -126,7 +126,7 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Raze - Official Wiki](https://raze.zdoom.org/wiki/Main_Page)
 * [Raze - GZDoom Wiki](https://zdoom.org/wiki/Raze)
 * [Raze - Official Discord Channel](https://discord.gg/tmTSDTp)
-* [Duke4 Forum Post (Scroll Down to Post No. 350) by Nightfright - Instructions for Running Build Engine Games in Raze](https://forums.duke4.net/topic/10988-graf-zahl-razes-eduke32-game-code-from-his-fork/page__st__330)
+* [Zdoom Forums: How to make Build games work with Raze](https://forum.zdoom.org/viewtopic.php?p=1186278#p1186278)
 
 ## Witchaven 1 + 2, TekWar, & Legend of the Seven Paladins:
 
