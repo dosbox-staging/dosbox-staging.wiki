@@ -46,7 +46,9 @@ sensitivity = 50, 100
 
 ### FastTracker II
 
-TODO
+The mouse needs to be moved with a certain minimum speed for the movement to be registered rightwards or downwards. You need to stay above this threshold to maintain a smooth continuous movement, otherwise you'll get a "stuck" mouse pointer or a weird "start/stop" behaviour once the speed falls below the threshold.
+
+The issue is not present when moving the pointer leftwards or upwards.
 
 ### Knights of Xentar
 
@@ -55,6 +57,15 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 ```ini
 [sdl]
 sensitivity = 50, 100
+```
+
+### Might & Magic 4-5, World of Xeen
+
+The mouse pointer has a tendency to disappear in some menu screens in the upper half of the screen on fast machines. The solution is to use a low fixed cycles setting. Try 20000 and keep lowering it until the cursor is visible most of the time.
+
+```ini
+[cpu]
+cycles = fixed 20000
 ```
 
 ### Shannara
@@ -77,13 +88,5 @@ It is possible to completely get rid of this behaviour by raising the mouse sens
 sensitivity = 200
 ```
 
-### Might & Magic 4-5, World of Xeen
-
-The mouse pointer has a tendency to disappear in some menu screens in the upper half of the screen on fast machines. The solution is to use a low fixed cycles setting. Try 20000 and keep lowering it until the cursor is visible most of the time.
-
-```ini
-[cpu]
-cycles = fixed 20000
-```
 
 [Top]: Control-issues
