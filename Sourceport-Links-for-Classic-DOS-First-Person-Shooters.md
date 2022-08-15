@@ -97,9 +97,9 @@ VoidSW, which is a separate executable included with Eduke32, runs Shadow Warrio
 
 Eduke32 and VoidSW's latest builds currently do not have multiplayer support.  
 
-Eduke32-OldMP is the only way to do so for Duke3D. There is also currently no equivalent of Eduke32-OldMP for VoidSW.
+NetDuke32 is the only way to do so for Duke3D. There is also currently no equivalent of NetDuke32 for VoidSW.
 
-When OldMP's netcode is eventually completed, that functionality will also be added to the latest builds of both Eduke32 **and** VoidSW.
+When NetDuke32's netcode is eventually completed, that functionality will also be added to the latest builds of both Eduke32 **and** VoidSW.
 
 Duke Nukem II, although not an FPS, has its own source port based off DN2's reverse engineered source code, known as [Rigel Engine](https://github.com/lethal-guitar/RigelEngine/tags).
 
