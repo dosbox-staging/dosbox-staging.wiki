@@ -57,7 +57,7 @@ Run Windows by typing WIN.
 
 Internet is full of advice how to set up native Windows 3.x networking so i won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
 
-You need to initialise and bootstrap your Windows networking subsystem first. It's not done automatically with Staging but there is a workaround for this.
+You need to initialise and start your Windows networking subsystem first. It's not done automatically with Staging but there is a workaround for this.
 
 First you need DEVICE.COM that is pulled from late DR-DOS that is available from [this link](https://anttipeltola.eu/misc/files/DEVICE.COM.zip) (.ZIP).
 
