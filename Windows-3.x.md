@@ -66,10 +66,8 @@ Make a directory for example C:\CMDTOOLS and extract DEVICE.COM there.
 Make a .BAT file for example NETSTART.BAT for example in C:\
 and paste this into it and save the file:
 
-@ECHO OFF
-
-echo Starting Windows networking subsystem...
-
-DEVICE C:\WINDOWS\IFSHLP.SYS
-C:\WINDOWS\net start
+@ECHO OFF  
+echo Starting Windows networking subsystem...  
+DEVICE C:\WINDOWS\IFSHLP.SYS  
+C:\WINDOWS\net start  
 
