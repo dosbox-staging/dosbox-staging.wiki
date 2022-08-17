@@ -71,6 +71,5 @@ and paste this into it and save the file:
 echo Starting Windows networking subsystem...
 
 DEVICE C:\WINDOWS\IFSHLP.SYS
-
 C:\WINDOWS\net start
 
