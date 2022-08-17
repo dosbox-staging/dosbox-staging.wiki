@@ -3,7 +3,7 @@
 
 - [Introduction](#introduction)
 - [Running Windows 3.1x in high resolutions](#running-windows-31x-in-high-resolutions)
-- [Setting up native Windows networking]
+- [Setting up native Windows networking](#setting-up-native-windows-networking)
 
 </details>
 
