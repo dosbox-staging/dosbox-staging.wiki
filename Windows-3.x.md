@@ -2,7 +2,8 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Running Windows 3.1x in high resolutions on DOSBox Staging](#running-windows-31x-in-high-resolutions-on-dosbox-staging)
+- [Running Windows 3.1x in high resolutions](#running-windows-31x-in-high-resolutions)
+- [Setting up native Windows networking]
 
 </details>
 
@@ -14,7 +15,7 @@ The series began with Windows 3.0, which was first sold during May 1990 as a suc
 
 The best version of Windows to run with DOSBox Staging is currently Windows for Workgroups 3.11 (as of version 0.78.0). DOSBox Staging versions prior to 0.78.0 did not support the networking feature of Windows for Workgroups 3.11 unless booted into a disk image.
 
-# Running Windows 3.1x in high resolutions on DOSBox Staging
+# Running Windows 3.1x in high resolutions
 
 ![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
 
@@ -51,3 +52,11 @@ Type in the directory where you uncompressed the driver bundle. Files will be co
 ![Final Windows driver bundle directory selection.](https://anttipeltola.eu/pics/winhighres7.png)
 
 Run Windows by typing WIN.
+
+# Setting up native Windows networking
+
+Internet is full of advice how to set up native Windows 3.x networking so i won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
+
+You need to initialise and bootstrap your Windows networking subsystem first. It's not done automatically but there is a workaround for this.
+
+First you need DEVICE.COM that is pulled from late DR-DOS that is available from [this link](https://anttipeltola.eu/misc/files/DEVICE.COM.zip) (.ZIP).
