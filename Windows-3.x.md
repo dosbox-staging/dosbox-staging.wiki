@@ -67,8 +67,8 @@ Make a .BAT file for example NETSTART.BAT in C:\CMDTOOLS
 and paste this into it and save the file:
 
 @ECHO OFF  
-echo Starting Windows networking subsystem...  
+ECHO Starting Windows networking subsystem...  
 DEVICE C:\WINDOWS\IFSHLP.SYS  
-C:\WINDOWS\net start  
+C:\WINDOWS\NET START  
 
 Now you just have to run NETSTART.BAT to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with AUTOEXEC.BAT may cause problems with games like Crusader: No Remorse for example.
