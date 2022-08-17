@@ -63,7 +63,7 @@ First you need DEVICE.COM that is pulled from late DR-DOS that is available from
 
 Make a directory for example C:\CMDTOOLS and extract DEVICE.COM there.
 
-Make a .BAT file for example NETSTART.BAT for example in C:\
+Make a .BAT file for example NETSTART.BAT in C:\CMDTOOLS
 and paste this into it and save the file:
 
 @ECHO OFF  
@@ -71,3 +71,4 @@ echo Starting Windows networking subsystem...
 DEVICE C:\WINDOWS\IFSHLP.SYS  
 C:\WINDOWS\net start  
 
+Now you just have to run NETSTART.BAT to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with AUTOEXEC.BAT may cause problems with games like Crusader: No Remorse.
