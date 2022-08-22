@@ -61,11 +61,13 @@ Feel free to contribute by adding more games and comments.
 | Duke Nukem 3D | CD | duke3d.exe | ❌ | Crash if General MIDI as music card. Disable MIDI, pick SB16/GUS or don't use DOS/32A |
 | Dungeon Keeper | CD/GoG | dos4gw.exe | ✔️ |
 | Earth 2140 | CD | dos4gw.exe | ✔️ |
-| Earthworm Jim | GoG | ewj.exe | ✔️ |
+| Earthworm Jim | CD/GoG | ewj1.exe | ✔️ |
+| Earthworm Jim 2 | CD | ewj2.exe | ✔️ |
 | Ecstatica | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Ecstatica 2 | CD | dos4gw.exe | ✔️ |
 | Eradicator | CD | dos4g.exe | ❌ | Crash with DOS/32A |
 | Exhumed | CD | dos4gw.exe | ✔️ |  Alt name: Powerslave |
+| Extreme Assault | CD | dos4gw.exe | ✔️ |
 | Fade to Black | CD | dos4gw.exe | ✔️ |
 | Fallout | CD/GoG | dos4gw.exe | ✔️ |
 | Fatal Racing | CD | fatal.exe / process.exe | ❌ | Crash with DOS/32A / Alt name: Whiplash |
@@ -113,6 +115,7 @@ Feel free to contribute by adding more games and comments.
 | Mortal Kombat 3 | CD | dos4gw.exe / mk3.exe | ❌  | Crash with DOS/32A |
 | Mortal Kombat Trilogy | CD | dos4gw.exe / mktril.exe | ❌  | Crash with DOS/32A |
 | Motor Mash | dos4gw.exe | ✔️ |
+| NBA Jam: TE | CD | dos4gw.exe | ✔️ |
 | Need for Speed | CD | dos4gw.exe | ❌ | Crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
 | Need for Speed: Special Edition | CD | dos4gw.exe | ❌ | Crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
 | Network Q RAC Rally Championship | CD | dos4gw.exe | ✔️ |
@@ -177,6 +180,7 @@ Feel free to contribute by adding more games and comments.
 | The Horde | GoG | horde.exe | ✔️ |
 | The Smurfs | GoG | smurfs.exe | ✔️ |
 | Theme Hospital | CD/GoG | dos4gw.exe | ✔️ |
+| Theme Park | Floppy | dos4gw.exe | ✔️ |
 | Time Commando | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Time Gate: Knight's Chase | CD | dos4gw.exe | ✔️ |
 | Tomb Raider I | CD/GoG | dos4gw.exe | ✔️ |
