@@ -14,7 +14,7 @@ List of DOSBox forks:
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
     - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
-  - **(active)** [DOSBox ECE](https://dosboxece.yesterplay.net/) - patch series
+  - **(active)** [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
   - (dead) [Boxer](http://boxerapp.com/)
     - **(active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
