@@ -1041,10 +1041,10 @@ EXIT
 memsize = 8
 
 [cpu]
-cputype 	= 486_slow
-cycles		= 12000
-cycleup		= 8000
-cycledown	= 8000
+cputype   = 486_slow
+cycles	  = 12000
+cycleup	  = 8000
+cycledown = 8000
 
 [midi]
 mpu401     = intelligent
