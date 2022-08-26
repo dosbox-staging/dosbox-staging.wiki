@@ -91,7 +91,7 @@ Feel free to contribute by adding more games and comments.
 | Jagged Alliance | CD/GoG | dos4gw.exe / ja.exe | ✔️ |
 | Jagged Alliance Deadly Games | CD/GoG | dos4gw.exe / dg.exe | ✔️ |
 | Judge Dredd | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
-| Jungle Strike | GoG | playgdv.exe | ✔️ |
+| Jungle Strike | CD/GoG | playgdv.exe | ✔️ |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
 | Lands of Lore 2 | CD | lolg.dat | ✔️❌ | Doesn't work with patch 1.30 |
 | Little Big Adventure | CD | dos4gw.exe | ❌ | Crash with DOS/32A / Alt name: Relentless |
