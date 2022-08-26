@@ -114,16 +114,18 @@ Feel free to contribute by adding more games and comments.
 | Mortal Kombat II | CD | mk2.exe | ✔️ |
 | Mortal Kombat 3 | CD | dos4gw.exe / mk3.exe | ❌  | Crash with DOS/32A |
 | Mortal Kombat Trilogy | CD | dos4gw.exe / mktril.exe | ❌  | Crash with DOS/32A |
-| Motor Mash | dos4gw.exe | ✔️ |
+| Motor Mash | CD | dos4gw.exe | ✔️ |
+| NBA Live 97 | CD | nba97.exe | ✔️ |
 | NBA Jam: TE | CD | dos4gw.exe | ✔️ |
 | Need for Speed | CD | dos4gw.exe | ❌ | Crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
 | Need for Speed: Special Edition | CD | dos4gw.exe | ❌ | Crash with DOS/32A. Fix [available](Games-issues#need-for-speed). |
 | Network Q RAC Rally Championship | CD | dos4gw.exe | ✔️ |
 | NHL 95 | GoG | hockey.exe | ✔️ |
+| NHL 97 | CD | dos4gw.exe | ✔️ |
 | [One Must Fall 2097] | CD | dos4gw.exe | ✔️ |
 | Orion Burger | CD | burger.exe | ✔️ |
 | Pandora Directive | CD | tex4.exe | ✔️ |
-| Pizza Tycoon | GoG | pt.exe | ✔️ |
+| Pizza Tycoon | Floppy/GoG | pt.exe | ✔️ |
 | Pray for Death | CD | dos4gw.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
