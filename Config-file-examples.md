@@ -12,6 +12,7 @@
   - [One Must Fall 2097](#one-must-fall-2097)
   - [Pył](#py%C5%82)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
+  - [Theme Park CD](#theme-park-cd)
   - [Under a Killing Moon](#under-a-killing-moon)
   - [Wing Commander 2](#wing-commander-2)
   - [Wolfenstein 3D](#wolfenstein-3d)
@@ -1017,6 +1018,44 @@ mount u /home/pi/roms/pc/utils
 C:
 CD ROTT
 ROTT.EXE
+EXIT
+```
+</details>
+
+[[Top]]
+
+---
+## Theme Park CD
+* ensure to have a [global config file]
+* create a dedicated `thpark.conf` and copy/paste the below
+* game has been installed on `/home/pi/roms/pc/games/THPARK`
+* game does make proper use of [General MIDI]
+* ensure to set a valid soundfont in `dosbox-staging.conf`
+* game will crash if you don't set exactly the following settings
+
+<details>
+  <summary>Click to expand!</summary>
+
+``` ini
+[dosbox]
+memsize = 8
+
+[cpu]
+cputype 	= 486_slow
+cycles		= 12000
+cycleup		= 8000
+cycledown	= 8000
+
+[midi]
+mpu401     = intelligent
+mididevice = fluidsynth
+
+[autoexec]
+imgmount d /home/pi/roms/pc/isos/thpark/thpark.cue -t cdrom
+mount c /home/pi/roms/pc/games
+C:
+CD THPARK
+CALL THEME.BAT
 EXIT
 ```
 </details>
