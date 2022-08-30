@@ -56,6 +56,7 @@
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| Desert Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Deus | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Robinson's Requiem 2 |
 | [Doom I] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -67,6 +68,8 @@
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earth 2140 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Earthworm Jim | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Earthworm Jim 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -105,6 +108,7 @@
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Judge Dredd | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Jungle Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: Conspiracy |
 | Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
