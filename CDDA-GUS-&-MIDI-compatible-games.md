@@ -76,6 +76,7 @@
 | Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Epic Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Eradicator | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Extreme Assault | ❌ | ✔️ | ❌ | ❌ | ✔️ |
 | Extreme Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Falcon 3.0 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -138,6 +139,7 @@
 | Mortal Kombat 3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Mortal Kombat Trilogy | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Motor Mash | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| NBA Jam: TE | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
 | [One Must Fall 2097] | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -208,6 +210,8 @@
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Teenage Mutant Ninja Turtles: The Coin-Op! | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Teenage Mutant Ninja Turtles: Manhattan Missions | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Tekwar | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Terminator 2 | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with: `C:\>TERM.EXE R` |
 | Terminator 2029 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
