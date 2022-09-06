@@ -26,6 +26,7 @@
 | Archon Ultra | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Axia | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| B.A.T. 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: The Koshan Conspiracy|
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Isle 2 | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
@@ -118,6 +119,8 @@
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Little Big Adventure | ❌ | ✔️ | ✔️ | ❌ | ❌ | Falsely claims to support MT32! / Alt name: Relentless |
 | Little Big Adventure 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Twinsen's Odyssey |
+| Lemmings (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Lemmings 2: The Tribes | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Lemmings 3 (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt names: All New World of Lemmings / The Lemmings Chronicles |
 | Lemmings 3D | ❌ | ✔️ | ✔️ | ❌ | ✔️ | Alt name: 3D Lemmings |
 | Line War 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -144,6 +147,7 @@
 | Motor Mash | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | NBA Jam: TE | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Network Q RAC Rally Championship | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Rally |
+| Oh No! More Lemmings (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | [One Must Fall 2097] | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -152,6 +156,7 @@
 | Pinball Dreams 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pit-Fighter | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Populous | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Psycho Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Pray for Death | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -160,6 +165,7 @@
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ❌ |
 | Pro Pinball: The Web | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Pro Pinball 2: Timeshock! | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Push-Over | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -194,6 +200,8 @@
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | SimCity: Enhanced CD-ROM | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | SimCity 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Simpsons, The: Bart vs. The Space Mutants | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Speedball 2: Brutal Deluxe | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with `STARCON.EXE /S:mt32` |
 | Star Control 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
