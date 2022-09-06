@@ -28,6 +28,7 @@
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Battle Isle 2 | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bedlam 2: Absolute Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
@@ -60,6 +61,7 @@
 | Deus | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Robinson's Requiem 2 |
 | [Doom I] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Double Dragon III: The Rosetta Stone | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | DragonSphere | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Dreams to Reality | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Duke Nukem 3D | ❌ | ✔️ | ✔️ | ❌ | ❌ |
@@ -110,6 +112,7 @@
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Judge Dredd | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Jungle Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Jurassic Park (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: Conspiracy |
 | Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -148,6 +151,7 @@
 | Pinball Dreams | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball Dreams 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Pit-Fighter | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Psycho Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Pray for Death | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -210,6 +214,7 @@
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| T2: The Arcade Game | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Teenage Mutant Ninja Turtles: The Coin-Op! | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Teenage Mutant Ninja Turtles: Manhattan Missions | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Tekwar | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
@@ -223,6 +228,7 @@
 | Tie Fighter | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Time Commando | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Time Gate: Knight's Chase | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Time Warriors | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Tomb Raider | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Track Attack | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Transport Tycoon Deluxe | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
