@@ -87,6 +87,7 @@ Feel free to contribute by adding more games and comments.
 | Heroes of Might & Magic 2 | CD | heroes2.exe | ✔️ |
 | Hexen | CD/GoG | hexen.exe | ✔️ |
 | Hi-Octane | CD | dos4gw.exe | ✔️ |
+| Incredible Hulk: The Pantheon Saga, The | CD | dos4gw.exe | ✔️ |
 | IndyCar Series | GoG | indycar.exe | ✔️ |
 | Jagged Alliance | CD/GoG | dos4gw.exe / ja.exe | ✔️ |
 | Jagged Alliance Deadly Games | CD/GoG | dos4gw.exe / dg.exe | ✔️ |
@@ -125,7 +126,7 @@ Feel free to contribute by adding more games and comments.
 | [One Must Fall 2097] | CD | dos4gw.exe | ✔️ |
 | Orion Burger | CD | burger.exe | ✔️ |
 | Pandora Directive | CD | tex4.exe | ✔️ |
-| Pizza Tycoon | Floppy/GoG | pt.exe | ✔️ |
+| Pizza Tycoon | Floppy/GoG | pt.exe | ✔️❌ | Alt name: Pizza Connection / Might not work on some versions (eg. 2.0) |
 | Pray for Death | CD | dos4gw.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
