@@ -25,7 +25,7 @@
   - [Hi-Octane](#hi-octane)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
-  - [Jurassic ](#jurassic-war)
+  - [Jurassic War](#jurassic-war)
   - [Last Express](#last-express)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Motor Mash](#motor-mash)
@@ -357,7 +357,7 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 ---
 ### Johnny Bazookatone
 
-At launch the game screen simply goes black. As always thanks to @ripsaw8080 for providing the following explanation and workaround. [Source](https://www.vogons.org/viewtopic.php?p=295977#p295977).
+The game screen simply goes black. As always thanks to @ripsaw8080 for providing the following explanation and workaround. [Source](https://www.vogons.org/viewtopic.php?p=295977#p295977).
 
 "The game wants to see a busy status reported for the cdrom drive, and it's prepared to wait forever for that to happen. While it's waiting, it periodically issues an init command, but I don't know if that should cause the busy status. Something that may or may not be relevant is that the game is intended to run off the cdrom without installation, so file access and playing audio tend to conflict under those conditions. As it is now, DOSBox will only report the busy status when the drive is playing audio. The "wait for busy" loop is bypassed when the device status parameters indicate raw reading is not supported and prefetch requests are supported, but I'm not confident that exploiting the exception would be a good workaround.
 
@@ -415,7 +415,7 @@ Game goes straight to a black screen/won't run. Assuming the game has been insta
 imgmount d <path_to>/jurwar.cue -t cdrom
 mount c /my/pc/games
 C:
-CD 
+CD JURWAR
 LOADHIGH PWAR.EXE
 EXIT
 ```
