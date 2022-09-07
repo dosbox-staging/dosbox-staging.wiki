@@ -169,6 +169,10 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. As per the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/8100500/131256393-151d6015-7494-47fc-b082-3afba019b652.jpg">
+</p>
+
 The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?t=24873)
 
 Games impacted: Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97
@@ -462,13 +466,6 @@ C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 [[Top]]
 
 ---
-### Motor Mash
-
-Refer to [Carmageddon].
-
-[[Top]]
-
----
 ### Need for Speed
 
 **Need for Speed: Special Edition FMV video glitch**
@@ -500,20 +497,6 @@ BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 ```
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in the [DOS/32A] section. Game will now run with `DOS/32A` as extender without crashing.
-
-[[Top]]
-
----
-### Oddworld: Abe's Oddysee
-
-Refer to [Carmageddon].
-
-[[Top]]
-
----
-### Pete Sampras Tennis 97
-
-Refer to [Carmageddon].
 
 [[Top]]
 
