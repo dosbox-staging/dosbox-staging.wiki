@@ -38,7 +38,10 @@
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bioforge | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | BlackThorne | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: BlackHawk |
+| Blam! Machinehead | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| Bram Stoker's Dracula | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Bureau 13 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Capitalism | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Capitalism Plus | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -95,6 +98,7 @@
 | FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Genewars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Ghostbusters II | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` (+PC speaker for SFX) |
+| Gods | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | GTA: London 1969 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Hell: A Cyberpunk Thriller | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -117,7 +121,9 @@
 | Judge Dredd | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Jungle Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Jurassic Park (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Jurassic War | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | KGB | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: Conspiracy |
+| Krusty's Super Fun House | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Lands of Lore | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Lands of Lore 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Little Big Adventure | ❌ | ✔️ | ✔️ | ❌ | ❌ | Falsely claims to support MT32! / Alt name: Relentless |
@@ -132,6 +138,7 @@
 | Lost Vikings 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Magic Pockets | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Mars 3D | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Master of Magic | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -274,6 +281,7 @@
 | X-COM | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt Name: UFO |
 | X-COM: Terror from the Deep | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | X-Men: Children of the Atom | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| X-Men: The Ravages of Apocalypse | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | X-Wing | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Xixit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Z | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
