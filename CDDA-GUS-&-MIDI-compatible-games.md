@@ -43,6 +43,7 @@
 | Bram Stoker's Dracula | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Bureau 13 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Cannon Fodder | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Capitalism | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Capitalism Plus | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Chasm: The Rift | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -162,6 +163,7 @@
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Panzer General | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Pete Sampras Tennis 97 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Pinball Dreams | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball Dreams 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Pinball World | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -263,8 +265,10 @@
 | Vanguard | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Veil of Darkness | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Vengeance of Excalibur | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Wacky Wheels | ❌ | ✔️ | ❌ | ❌ | ✔️ |
 | Warcraft | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Warriors | ✔️ | ❌ | ✔️ | ❌ | ✔️ | `model = auto (or cm32l)` / Alt name: Savage Warriors |
 | Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | [Wing Commander 2] | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
