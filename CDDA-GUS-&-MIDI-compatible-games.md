@@ -43,7 +43,7 @@
 | Bram Stoker's Dracula | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Bureau 13 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| Cannon Fodder | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Cannon Fodder | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Capitalism | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Capitalism Plus | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Chasm: The Rift | ❌ | ❌ | ❌ | ❌ | ✔️ |
