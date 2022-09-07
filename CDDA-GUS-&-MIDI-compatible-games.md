@@ -26,8 +26,9 @@
 | Archon Ultra | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Axia | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
-| B.A.T. 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: The Koshan Conspiracy|
+| B.A.T. 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: The Koshan Conspiracy |
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Batman Forever - The Arcade Game | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Isle 2 | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -96,11 +97,12 @@
 | Ghostbusters II | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` (+PC speaker for SFX) |
 | GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | GTA: London 1969 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Hell: A Cyberpunk Thriller | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Heretic | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Hexen | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
 | Heroes of Might and Magic | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Hexen | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
 | Horde | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Humans, The | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Humans 3, The | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
@@ -111,6 +113,7 @@
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Johnny Bazookatone | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Judge Dredd | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Jungle Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Jurassic Park (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -220,6 +223,7 @@
 | Super Street Fighter 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Super Street Fighter 2 Turbo | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Superhero League of Hoboken | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| SWIV 3D | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Syndicate Wars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | System Shock | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | T2: The Arcade Game | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
