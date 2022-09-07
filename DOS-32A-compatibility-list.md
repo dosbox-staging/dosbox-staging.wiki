@@ -24,9 +24,11 @@ Feel free to contribute by adding more games and comments.
 | Atlantis: The Lost Tales | CD | dos4gw.exe | ✔️ | Works with patch v3 too |
 | Azrael's Tear | CD | dos4gw.exe | ✔️ |  Don't touch `tm.exe` otherwise game might report low amount of "real mode" memory |
 | Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
+| Batman Forever - The Arcade Game | CD | dos4gw.exe | ✔️ |
 | Bedlam | CD | dos4gw.exe | ✔️ |
 | Bedlam 2: Absolute Bedlam | CD | dos4gw.exe | ✔️ |
 | Big Red Racing | CD | dos4gw.exe | ✔️ |
+| Blam! Machinehead | CD | dos4gw.exe | ✔️ |
 | Blood | CD | dos4gw.exe | ✔️ | OK with patches 1.02+ too |
 | Bud Tucker in Double Trouble | CD | dos4gw.exe | ✔️ |
 | Caesar II | CD/GoG | dos4gw.exe / ps.exe | ✔️ | 
@@ -172,6 +174,7 @@ Feel free to contribute by adding more games and comments.
 | Strife | CD/GoG | strife1.exe | ✔️ |
 | Super Street Fighter 2 | CD | ssf2.exe | ✔️ |
 | Super Street Fighter 2 Turbo | CD | sf2turbo.exe | ❌ | Crash with DOS/32A |
+| SWIV 3D | CD | dos4gw.exe | ✔️ |
 | Syndicate Plus | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Syndicate Wars | CD | dos4gw.exe | ✔️ |
 | Tekwar | CD | dos4gw.exe / tekwar.exe | ✔️❌ | Choppy FMVs when General MIDI as music card. Disable MIDI, pick SB16/GUS or don't use DOS/32A |
