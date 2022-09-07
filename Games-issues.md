@@ -28,6 +28,8 @@
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Motor Mash](#motor-mash)
   - [Need for Speed](#need-for-speed)
+  - [Oddworld: Abe's Oddysee](#oddworld-abe-s-oddysee)
+  - [Pete Sampras Tennis 97](#pete-sampras-tennis-97)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
@@ -418,7 +420,7 @@ C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 ---
 ### Motor Mash
 
-Identical to [Carmageddon].
+Refer to [Carmageddon].
 
 [[Top]]
 
@@ -454,6 +456,20 @@ BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 ```
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in the [DOS/32A] section. Game will now run with `DOS/32A` as extender without crashing.
+
+[[Top]]
+
+---
+### Oddworld: Abe's Oddysee
+
+Refer to [Carmageddon].
+
+[[Top]]
+
+---
+### Pete Sampras Tennis 97
+
+Refer to [Carmageddon].
 
 [[Top]]
 
