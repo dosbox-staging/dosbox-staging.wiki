@@ -95,6 +95,7 @@ Feel free to contribute by adding more games and comments.
 | Jagged Alliance Deadly Games | CD/GoG | dos4gw.exe / dg.exe | ✔️ |
 | Judge Dredd | CD | dos4gw.exe | ❌ | Crash with DOS/32A |
 | Jungle Strike | CD/GoG | playgdv.exe | ✔️ |
+| Jurassic War | CD | dos4gw.exe / pwar.exe | ❌ | Crash with DOS/32A |
 | KKND | CD/GoG | kknd.exe | ✔️ | Alt name: Krush Kill N'Destroy |
 | Lands of Lore 2 | CD | lolg.dat | ✔️❌ | Doesn't work with patch 1.30 |
 | Little Big Adventure | CD | dos4gw.exe | ❌ | Crash with DOS/32A / Alt name: Relentless |
@@ -125,6 +126,7 @@ Feel free to contribute by adding more games and comments.
 | Network Q RAC Rally Championship | CD | dos4gw.exe | ✔️ |
 | NHL 95 | GoG | hockey.exe | ✔️ |
 | NHL 97 | CD | dos4gw.exe | ✔️ |
+| Oddworld: Abe's Oddysee | CD | dos4gw.exe | ✔️ |
 | [One Must Fall 2097] | CD | dos4gw.exe | ✔️ |
 | Orion Burger | CD | burger.exe | ✔️ |
 | Pandora Directive | CD | tex4.exe | ✔️ |
