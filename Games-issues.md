@@ -7,13 +7,13 @@
 - [Game is too fast/slow](#game-is-too-fastslow)
 - [Game unexpected behaviour](#games-unexpected-behaviour)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
-- [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Screen flickering](#screen-flickering)
+- [Setup reports `not enough space`](#setup-reports-not-enough-space)
+- [Vertical stripes/lines](#vertical-stripes-lines)
 
 **Game-Specific Issues and Fixes:**
   - [Alpha Storm](#alpha-storm)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
-  - [Carmageddon](#carmageddon)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Down in the Dumps](#down-in-the-dumps)
@@ -28,10 +28,7 @@
   - [Jurassic War](#jurassic-war)
   - [Last Express](#last-express)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
-  - [Motor Mash](#motor-mash)
   - [Need for Speed](#need-for-speed)
-  - [Oddworld: Abe's Oddysee](#oddworld-abes-oddysee)
-  - [Pete Sampras Tennis 97](#pete-sampras-tennis-97)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
@@ -147,7 +144,7 @@ Below you can see that launching an installation with `cycles=auto` will have DO
 ---
 # Screen flickering
 
-**Note**: starting with DOSBox Staging **version 0.78** and above such issue should no longer occur. If that's still the case you may have to load/unload the [UniVBE] driver.
+**Note**: starting with DOSBox Staging **version 0.78 and above** such issue should no longer occur. If that's still the case you may have to load/unload the [UniVBE] driver.
 
 If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine =` setting from the `[dosbox]` section of the conf file to `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc). 
 
@@ -168,6 +165,29 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 [[Top]]
 
 ---
+# Vertical stripes/lines
+
+Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. As per the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
+
+The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?t=24873)
+
+Games impacted: Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97
+
+**Workaround for Carmageddon**: thanks to @arrowgent for sharing this. 
+
+On powerful devices (eg. not Raspberry Pi) it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
+```
+[autoexec]
+imgmount d <path_to>/carma.cue -t cdrom
+mount c /my/pc/games
+C:
+CD CARMA
+CARMA.EXE -HIRES
+EXIT
+```
+[[Top]]
+
+---
 # Specific
 
 ### Alpha Storm
@@ -182,26 +202,6 @@ Should you have a black screen instead of the intro video (sound still plays fin
 ### Atlantis: The Lost Tales
 
 The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
-
-[[Top]]
-
----
-### Carmageddon
-
-Vertical stripes/lines will appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox ([quote](https://www.vogons.org/viewtopic.php?p=188733#p188733): "on non-x86 we emulate the fpu using doubles which are 64 bit."). DOSBox's devs [claim](https://www.vogons.org/viewtopic.php?t=24873) that the solution is to use a 32-bit DOSBox build.
-
-**Workaround**: thanks to @arrowgent for sharing this. 
-
-On powerful devices (eg. not Raspberry Pi!) it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
-```
-[autoexec]
-imgmount d /roms/pc/isos/carma/carma.cue -t cdrom
-mount c /roms/pc/games
-C:
-CD CARMA
-CARMA.EXE -HIRES
-EXIT
-```
 
 [[Top]]
 
@@ -265,8 +265,8 @@ ems = false
 
 ```ini
 [autoexec]
-imgmount d /home/pi/roms/pc/isos/fifa96.cue -t cdrom
-mount c /home/pi/roms/pc/games
+imgmount d <path_to>/fifa96.cue -t cdrom
+mount c /my/pc/games
 D:
 FIFA96.EXE -PC:\FIFA96
 EXIT
@@ -615,7 +615,6 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 
 ---
 
-[Carmageddon]: #carmageddon
 [CauseWay]: https://open-watcom.github.io/open-watcom-v2-wikidocs/cw.html
 [config file examples]: Config-file-examples
 [`DEBUG.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html
