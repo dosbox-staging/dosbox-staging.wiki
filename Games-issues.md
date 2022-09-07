@@ -53,7 +53,7 @@ You need to install the latest [Microsoft Visual C++ Redistributable] for Visual
 ---
 # Crash during setup
 
-Should your game installation stop/crash while entering the _sound setup_ it's likely due to a buggy DOS extender, namely [CauseWay]. You should get stuck to such screen:
+Should your game installation stop/crash while entering the _sound setup_ it's likely due to a buggy DOS extender, namely [CauseWay]. You should get stuck to the screen:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/8100500/138279613-d7f1761c-55c7-4cb2-b967-f7de7cb8b872.png">
@@ -65,9 +65,9 @@ You can try finding reference to that buggy [CauseWay] extender simply by openin
 CauseWay DOS Extender v3.14 Copyright 1992-96 Michael Devore. All rights reserved.
 ```
 
-Apparently that **3.14** version is buggy for sure yet later versions might run just fine. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) before launching the sound setup directly at the DOS prompt. [[Reference](https://www.vogons.org/viewtopic.php?t=35656)]  
+Apparently the **3.14** version is buggy for sure although later versions may run just fine. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) first before running the sound setup directly from the DOS prompt (eg. `SETSOUND.EXE`). [[Reference](https://www.vogons.org/viewtopic.php?t=35656)]  
 
-Games impacted: Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship
+**Games impacted: Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 
 [[Top]]
 
@@ -167,15 +167,13 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ---
 # Vertical stripes/lines
 
-Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. According to the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
+Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. According to the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/8100500/131256393-151d6015-7494-47fc-b082-3afba019b652.jpg">
 </p>
 
-**The solution is to use a 32-bit DOSBox build instead.** [Source](https://www.vogons.org/viewtopic.php?t=24873)
-
-Games impacted: Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97
+**Games impacted: Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97**
 
 **Workaround for Carmageddon**: thanks to @arrowgent for sharing this. 
 
@@ -292,7 +290,7 @@ SET PATH=U:;Z:
 
 Make sure this [`U:` drive] is mounted before running the installation process once again without issue this time.
 
-**Note**: it's fine to remove the utility and the added line after installation completes.
+**Note**: it's fine to remove the utility and the aforementioned line once the installation completes.
 
 [[Top]]
 
@@ -306,7 +304,7 @@ It's likely both games will have the in-game screen overstretched or cut off som
 **Grand Theft Auto: London 1969**
 
 To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. Copy the binary over to your utilities folder on the [`U:` drive] for instance. Then add the following lines to your global config file ([`dosbox-staging.conf`]) below the `[autoexec]` section:
-```
+```ini
 SET PATH=U:;Z:
 SET COPYCMD=/Y
 ```
@@ -363,7 +361,7 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 ---
 ### Johnny Bazookatone
 
-The game screen simply goes black. As always thanks to @ripsaw8080 for providing the following explanation and workaround. [Source](https://www.vogons.org/viewtopic.php?p=295977#p295977).
+The game screen simply goes black. As always thanks to @ripsaw8080 for providing the following explanation and workaround. [Source](https://www.vogons.org/viewtopic.php?p=295977#p295977)
 
 "The game wants to see a busy status reported for the cdrom drive, and it's prepared to wait forever for that to happen. While it's waiting, it periodically issues an init command, but I don't know if that should cause the busy status. Something that may or may not be relevant is that the game is intended to run off the cdrom without installation, so file access and playing audio tend to conflict under those conditions. As it is now, DOSBox will only report the busy status when the drive is playing audio. The "wait for busy" loop is bypassed when the device status parameters indicate raw reading is not supported and prefetch requests are supported, but I'm not confident that exploiting the exception would be a good workaround.
 
@@ -534,7 +532,7 @@ EXIT
 ### Screamer
 
 You may experience a black screen while running **Screamer 1** or **Screamer 2** setup program (`SETUP.EXE`). If that's the case, you'll have to edit your config file to add or modify the following parameters:
-```
+```ini
 [cpu]
 cputype = 486_slow
 core    = normal
