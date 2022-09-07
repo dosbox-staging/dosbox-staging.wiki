@@ -9,7 +9,7 @@
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
-- [Vertical stripes/lines](#vertical-stripes-lines)
+- [Vertical stripes/lines](#vertical-stripeslines)
 
 **Game-Specific Issues and Fixes:**
   - [Alpha Storm](#alpha-storm)
@@ -167,20 +167,21 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ---
 # Vertical stripes/lines
 
-Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. As per the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
+Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. According to the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/8100500/131256393-151d6015-7494-47fc-b082-3afba019b652.jpg">
 </p>
 
-The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?t=24873)
+**The solution is to use a 32-bit DOSBox build instead.** [Source](https://www.vogons.org/viewtopic.php?t=24873)
 
 Games impacted: Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97
 
 **Workaround for Carmageddon**: thanks to @arrowgent for sharing this. 
 
 On powerful devices (eg. not Raspberry Pi) it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
-```
+
+```ini
 [autoexec]
 imgmount d <path_to>/carma.cue -t cdrom
 mount c /my/pc/games
@@ -189,6 +190,7 @@ CD CARMA
 CARMA.EXE -HIRES
 EXIT
 ```
+
 [[Top]]
 
 ---
@@ -224,7 +226,7 @@ Thanks to @GranMinigun and @Grounded0 for sharing.
 The below is valid for the Deluxe version as well. Should the game run poorly (slowdowns, delay with sound effects, etc) then try one of the following option.
 
 1. comment out the first line of `CONQUEST.BAT` (in DOS it's done by adding `REM` at the beginning of a line):
-```
+```ini
 REM set DOS4GVM=MAXMEM#16000000
 cnwmain
 ```
