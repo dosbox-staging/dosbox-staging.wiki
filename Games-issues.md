@@ -23,12 +23,14 @@
   - [Hammer of the Gods](#hammer-of-the-gods)
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
+  - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
+  - [Jurassic ](#jurassic-war)
   - [Last Express](#last-express)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Motor Mash](#motor-mash)
   - [Need for Speed](#need-for-speed)
-  - [Oddworld: Abe's Oddysee](#oddworld-abe-s-oddysee)
+  - [Oddworld: Abe's Oddysee](#oddworld-abes-oddysee)
   - [Pete Sampras Tennis 97](#pete-sampras-tennis-97)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
@@ -353,6 +355,31 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 [[Top]]
 
 ---
+### Johnny Bazookatone
+
+At launch the game screen simply goes black. As always thanks to @ripsaw8080 for providing the following explanation and workaround. [Source](https://www.vogons.org/viewtopic.php?p=295977#p295977).
+
+"The game wants to see a busy status reported for the cdrom drive, and it's prepared to wait forever for that to happen. While it's waiting, it periodically issues an init command, but I don't know if that should cause the busy status. Something that may or may not be relevant is that the game is intended to run off the cdrom without installation, so file access and playing audio tend to conflict under those conditions. As it is now, DOSBox will only report the busy status when the drive is playing audio. The "wait for busy" loop is bypassed when the device status parameters indicate raw reading is not supported and prefetch requests are supported, but I'm not confident that exploiting the exception would be a good workaround.
+
+A simple workaround for the time being is to start an audio track playing before running the game. The freeware [TRKPLAY] utility works nicely for displaying a track listing and playing tracks from the command line."
+
+The game runs straight from CD yet a file containing your sound setup is created on the `C:` drive into a specific directory after you ran `SETUP.EXE`. Below that directory is refered as `JB`. Download the [TRKPLAY] binary and copy it over `JB`. Then edit your `[autoexec]` section as follows:
+
+```ini
+[autoexec]
+imgmount d <path_to>/jbazooka.cue -t cdrom
+mount c /my/pc/games
+C:
+CD JB
+TRKPLA.EXE 8
+D:
+JOHNNY.EXE
+EXIT
+```
+
+[[Top]]
+
+---
 ### Judge Dredd
 
 On first launch is likely you'll get the following error message: 
@@ -375,6 +402,23 @@ EXIT
 ```
 
 Also having a fixed cycles count will help the game to run at proper speed. Try with `cycles=fixed 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
+
+[[Top]]
+
+---
+### Jurassic War
+
+Game goes straight to a black screen/won't run. Assuming the game has been installed to `JURWAR`, edit the `[autoexec]` section this way:
+
+```ini
+[autoexec]
+imgmount d <path_to>/jurwar.cue -t cdrom
+mount c /my/pc/games
+C:
+CD 
+LOADHIGH PWAR.EXE
+EXIT
+```
 
 [[Top]]
 
@@ -587,6 +631,7 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 [protected mode]: https://en.wikipedia.org/wiki/Protected_mode
 [real-mode]: https://en.wikipedia.org/wiki/Real_mode
 [Top]: Games-issues
+[TRKPLAY]: http://cd.textfiles.com/multimediamania/PLAYERS/TRKPLA/
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
 [`U:` drive]: Add-Utilities#u-drive
 [UniVBE]: UniVBE
