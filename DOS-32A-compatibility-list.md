@@ -130,6 +130,7 @@ Feel free to contribute by adding more games and comments.
 | [One Must Fall 2097] | CD | dos4gw.exe | ✔️ |
 | Orion Burger | CD | burger.exe | ✔️ |
 | Pandora Directive | CD | tex4.exe | ✔️ |
+| Pete Sampras Tennis 97 | CD | dos4gw.exe | ✔️ |
 | Pizza Tycoon | Floppy/GoG | pt.exe | ✔️❌ | Alt name: Pizza Connection / Might not work on some versions (eg. 2.0) |
 | Pray for Death | CD | dos4gw.exe | ✔️ |
 | Primal Rage | GoG | prage.exe | ✔️ |
@@ -195,7 +196,7 @@ Feel free to contribute by adding more games and comments.
 | Track Attack | CD | go.exe / mainloop.exe / ram.exe | ❌ | Crash with DOS/32A |
 | [Under a Killing Moon] | CD | tex3.exe or tex197.exe | ✔️ |
 | Versailles 1685 | CD | dos4gw.exe | ✔️ | Alt name: Versailles - A Game of Intrigue |
-| Wacky Wheels | GoG | ww.exe | ✔️ |
+| Wacky Wheels | CD/GoG | ww.exe | ✔️ |
 | Warcraft I | CD | dos4gw.exe | ✔️ |
 | Warcraft II Tides of Darkness | CD/GoG | war2.exe | ✔️ |
 | Wetlands | CD | wetlands.exe | ✔️ |
