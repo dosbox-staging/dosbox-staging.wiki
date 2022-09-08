@@ -607,7 +607,7 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 ---
 ### Witchaven I & II
 
-The games are infamous for being buggy. Fortunately the source code to both games has been made available to public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The files are available on [ETTiNGRiNDER's Fortress]. 
+The games are infamous for being buggy. Fortunately the source code to both games has been made available to public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The file is available on [ETTiNGRiNDER's Fortress]. 
 
 From the `README.TXT` included:
 ```txt
@@ -619,7 +619,8 @@ Install and set up Witchaven (II), if you haven't already.  You MUST set
 - Configure EGwhaven enhanced preferences using EGSETUP.EXE.  This config is
      interchangeable for both games so if you set up one, you can copy
      EGPREF.CFG over to the other.
-- Run EGWH1 for Witchaven or EGWH2 for Witchaven II.  Enjoy!
+- Run EGWH1 for Witchaven or EGWH2 for Witchaven II.  
+Enjoy!
 ```
 
 This `README.TXT` is a must-read as it also answers the question: _Why were these games so buggy?_
