@@ -13,6 +13,7 @@
 | Acid Tetris | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | [Al-Qadim] | ❌ | ✔️ | ✔️ | ❌ | ❌ | GUS "MIDI" available with a patch |
 | Albion | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Alien Breed | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Alien Incident | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Alien Trilogy | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Aliens: A Comic Book Adventure | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -84,6 +85,7 @@
 | Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Epic Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Eradicator | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Eric the Unready | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Extreme Assault | ❌ | ✔️ | ❌ | ❌ | ✔️ |
 | Extreme Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fade to Black | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -173,6 +175,7 @@
 | Pirates! Gold | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Pray for Death | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Prehistorik | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
+| Primal Rage | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Princess Maker 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Prisoner of the Ice | ❌ | ❌ | ✔️ | ❌ | ❌ |
 | Pro Pinball: The Web | ❌ | ❌ | ❌ | ❌ | ✔️ |
