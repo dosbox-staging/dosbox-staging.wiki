@@ -133,12 +133,13 @@ Feel free to contribute by adding more games and comments.
 | Pete Sampras Tennis 97 | CD | dos4gw.exe | ✔️ |
 | Pizza Tycoon | Floppy/GoG | pt.exe | ✔️❌ | Alt name: Pizza Connection / Might not work on some versions (eg. 2.0) |
 | Pray for Death | CD | dos4gw.exe | ✔️ |
-| Primal Rage | GoG | prage.exe | ✔️ |
+| Primal Rage | CD/GoG | prage.exe | ✔️ | OK with patch too |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
 | Privateer 2 | CD | dos4gw.exe | ✔️ | OK with patch v17 too |
 | Pro Pinball: The Web | CD | dos4gw.exe | ✔️ |
 | Pro Pinball 2: Timeshock! | CD | dos4gw.exe | ✔️ |
 | Pro-Pinball 3 : Big Race USA | CD | dos4gw.exe | ✔️ |
+| Psycho Pinball | CD | dos4gw.exe | ✔️ |
 | [Pył] | Demo | dos4gw.exe / pyl.exe / pyldemo.exee | ✔️ |  Alt name: Pyl, Dust. Use `memsize=48` |
 | Quarantine | CD | dos4gw.exe | ✔️ |
 | Quarantine 2 | CD | dos4gw.exe | ✔️ |
