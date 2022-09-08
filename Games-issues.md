@@ -29,11 +29,13 @@
   - [Last Express](#last-express)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
+  - [Primal Rage](#primal-rage)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Tie Fighter](#tie-fighter)
+  - [Witchaven I & II](#Witchaven-i-ii)
 
 </details>
 
@@ -501,6 +503,13 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 [[Top]]
 
 ---
+### Primal Rage
+
+The game may refuse to run after it has been properly installed. Download the patch from [The Patches Scrolls] and drop the `PRAGE.EXE` executable in your installation directory. This will replace the original hence it's usually wise to make a backup first by renaming existing file to `PRAGE.BAK` for instance. Game should now run smoothly.
+
+[[Top]]
+
+---
 ### Privateer 2
 Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
 
@@ -597,6 +606,28 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 [[Top]]
 
 ---
+### Witchaven I & II
+
+The games are infamous for being buggy. Fortunately the source code to both games has been made available to public thanks to former Capstone employee Les Bird. This allowed ETTiNGRiNDER and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The files are available on [ETTiNGRiNDER's Fortress]. 
+
+From the `README.TXT` included:
+```txt
+Install and set up Witchaven (II), if you haven't already.  You MUST set
+     sound up correctly as per the vanilla game.  Check your sound setup
+     before reporting crashes!
+- Put the EGwhaven files in the directories of their respective games.
+     EGWH1 is for the original game and EGWH2 is for Witchaven II.
+- Configure EGwhaven enhanced preferences using EGSETUP.EXE.  This config is
+     interchangeable for both games so if you set up one, you can copy
+     EGPREF.CFG over to the other.
+- Run EGWH1 for Witchaven or EGWH2 for Witchaven II.  Enjoy!
+```
+
+This `README.TXT` is a must-read as it also answers the question: _Why were these games so buggy?_
+
+[[Top]]
+
+---
 
 [CauseWay]: https://open-watcom.github.io/open-watcom-v2-wikidocs/cw.html
 [config file examples]: Config-file-examples
@@ -606,12 +637,14 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 [DOS/32A compatibility list]: DOS-32A-compatibility-list
 [DOS/4GW]: https://en.wikipedia.org/wiki/DOS/4G
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
+[ETTiNGRiNDER's Fortress]: https://ettingrinder.youfailit.net/wh-egwhaven.html
 [HxD]: https://mh-nexus.de/en/hxd/
 [Microsoft Visual C++ Redistributable]: https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
 [no real fix]: https://www.vogons.org/viewtopic.php?p=299622#p299622
 [Novell NetBIOS]: https://en.wikipedia.org/wiki/NetBIOS
 [protected mode]: https://en.wikipedia.org/wiki/Protected_mode
 [real-mode]: https://en.wikipedia.org/wiki/Real_mode
+[The Patches Scrolls]: https://www.patches-scrolls.de/patch
 [Top]: Games-issues
 [TRKPLAY]: http://cd.textfiles.com/multimediamania/PLAYERS/TRKPLA/
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
