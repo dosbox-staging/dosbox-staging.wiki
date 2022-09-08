@@ -368,6 +368,8 @@ The game screen simply goes black. As always thanks to @ripsaw8080 for providing
 
 A simple workaround for the time being is to start an audio track playing before running the game. The freeware [TRKPLAY] utility works nicely for displaying a track listing and playing tracks from the command line."
 
+Thanks to @eXo for the below trick.
+
 The game runs straight from CD yet a file containing your sound setup is created on the `C:` drive into a specific directory after you ran `SETUP.EXE`. Below that directory is refered as `JB`. Download the [TRKPLAY] binary and copy it over `JB`. Then edit your `[autoexec]` section as follows:
 
 ```ini
