@@ -35,8 +35,7 @@
   - [Screamer](#screamer)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Tie Fighter](#tie-fighter)
-  - [Witchaven I & II](#Witchaven-i-ii)
-
+  - [Witchaven I & II](#witchaven-i--ii)
 </details>
 
 ---
@@ -608,7 +607,7 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 ---
 ### Witchaven I & II
 
-The games are infamous for being buggy. Fortunately the source code to both games has been made available to public thanks to former Capstone employee Les Bird. This allowed ETTiNGRiNDER and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The files are available on [ETTiNGRiNDER's Fortress]. 
+The games are infamous for being buggy. Fortunately the source code to both games has been made available to public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The files are available on [ETTiNGRiNDER's Fortress]. 
 
 From the `README.TXT` included:
 ```txt
@@ -624,6 +623,10 @@ Install and set up Witchaven (II), if you haven't already.  You MUST set
 ```
 
 This `README.TXT` is a must-read as it also answers the question: _Why were these games so buggy?_
+
+**Witchaven II introduction FMV**
+
+If the video is playing like a slideshow you'll have to reconfigure your soundcard by running `SETUP.EXE`. When asked pick the **SoundBlaster Pro** instead of **SoundBlaster 16**. Save and exit. Video should now be smooth without any impact on the game.
 
 [[Top]]
 
