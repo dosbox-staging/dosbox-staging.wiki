@@ -11,7 +11,7 @@ Feel free to contribute by adding more games and comments.
 | AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
 | AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
 | Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
-| [Al-Qadim] | CD | genier.exe | ✔️ |
+| [Al-Qadim] | CD | genier.exe | ❌ | CD version: DOS/32A will crash after few minutes of gameplay |
 | Albion | CD | dos4gw.exe | ✔️ | **DOS/32A mandatory** |
 | Alien Incident | CD | dos4gw.exe | ✔️ |
 | Alien Rampage | GoG | rampage.exe | ✔️ |
