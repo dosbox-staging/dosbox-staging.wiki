@@ -51,7 +51,7 @@ In some games, the stereo channels are reversed probably due to a coding error i
 
 Another solution is to use a little utility called [swapfix] to patch the game's audio driver.
 
-Here is a list of games affected by the [reversed stereo games] issue.
+Here is a [list of games](Reversed-Stereo) affected by the reverse stereo issue.
 
 [[Top]]
 
@@ -68,8 +68,6 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 
 ---
 # Sound drivers
-
-Thanks to @Akuma-Git @LowLevelMahn and @rderooy.
 
 Some games do require specific sound drivers to run properly. Therefore, if you're facing an odd behaviour with a particular game or should a game from [this list](https://www.vogons.org/viewtopic.php?p=895132#p895132) refuse to launch, it's likely you'll need to rely on a specific driver. You can either put the required driver somewhere in your `PATH`, or you can copy it to the game folder, overwriting the existing driver. Luckily, a **Sound Driver pack** is also kindly provided [here](https://www.vogons.org/viewtopic.php?p=895132#p895132). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/613)]
 
