@@ -1,7 +1,7 @@
-This is a list of games that need `sbtype = sb16` or `gus = true` for 16-bit audio support.
+This is a list of games that need `sbtype = sb16` or `gus = true` to enable 16-bit audio support.
 
 | Game    | Year | Internal Sound Data | PCM Output Format | Audio Engine/Library | Comments |
-|     :---:   |     :---: |     :---: |     :---: |     :---: |     ---   |
+|:---|     :--- |     :--- |     :--- |     :--- |     :---   |
 | AH-64D Longbow | 1996 |  | 16-bit stereo @22kHz  | Miles AIL/MSS |  |
 | Blood | 1997 |  | 16-bit stereo up to 44.1kHz | Apogee Sound System | Mixing/output rate defined in BLOOD.CFG |
 | Command & Conquer | 1995 | ADPCM mono @ 22kHz | 16-bit mono @ 22kHz  | HMI SOS |  |
