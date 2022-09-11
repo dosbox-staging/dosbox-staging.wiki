@@ -17,9 +17,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 | BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | `-w 1 2 3 3` |
 | Blake Stone: Aliens of Gold | ![bs_aog_000](https://user-images.githubusercontent.com/8100500/89769181-01343080-dafd-11ea-83ae-a1a93f1b97a2.png) | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | Blake Stone: Planet Strike | ![bs_fire_001](https://user-images.githubusercontent.com/8100500/89769211-0b562f00-dafd-11ea-959d-7aaecc406e88.png) | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
-| California Games II |
-![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png)
-| Select VGA  | `-w 1 4` |
+| California Games II | ![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png) | Select VGA  | `-w 1 4` |
 | Chip's Challenge | ![chip](https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png)  | Select VGA, Roland, and Keyboard  | `-w 1 4 a k enter` |
 | Countdown | ![count](https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png)  | Select mouse, SoundBlaster, 220H, and IRQ-7 | `-w 1 1 4 2 4` |
 | Crime Wave | ![2020-03-29_14-41](https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png)  | Skip copy-protection | `-w 1 enter enter` |
