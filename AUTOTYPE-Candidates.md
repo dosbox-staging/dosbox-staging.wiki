@@ -14,7 +14,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 | Eye of the Beholder I | ![eye](https://user-images.githubusercontent.com/1557255/77862036-bd83fe80-71cd-11ea-87ad-459e87f2ca5d.png)  | Select VGA, Adlib, and mouse  | `-w 0.1 -p 0.1 4 1 y`  |
 | Arkanoid Revenge of Doh | ![ark](https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png) | Confirm controls | `-w 1n` |
 | Astérix & Obelix | ![asterix-obelix_title](https://user-images.githubusercontent.com/8100500/111141214-90b62c00-8583-11eb-99e9-7666a04dc4f3.png) | Skip intro screens | `-w 3 -p 2.5 enter enter enter enter , enter` |
-| BattleTech I The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | `-w 1 2 3 3` |
+| BattleTech I: The Crescent Hawk's Inception | ![btech](https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png)  | Select Tandy, HD, and confirm | `-w 1 2 3 3` |
 | Blake Stone: Aliens of Gold | ![bs_aog_000](https://user-images.githubusercontent.com/8100500/89769181-01343080-dafd-11ea-83ae-a1a93f1b97a2.png) | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | Blake Stone: Planet Strike | ![bs_fire_001](https://user-images.githubusercontent.com/8100500/89769211-0b562f00-dafd-11ea-959d-7aaecc406e88.png) | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | California Games II | ![cal2](https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png) | Select VGA  | `-w 1 4` |
@@ -28,7 +28,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 | Elite II Frontier | ![e2](https://user-images.githubusercontent.com/1557255/77862065-f6bc6e80-71cd-11ea-9e8b-8538b9fbd655.png)  | Skip Crack and select Roland MT-32  | `-w 3 enter 1` |
 | Elite I Plus | ![e1-2](https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png)  | Select Roland MT-32, VGA, and enter copy-protection | `-w 1 r m 1 1 enter` |
 | Epic Pinball | ![epic-pinball](https://user-images.githubusercontent.com/10419911/111160324-442a1b00-859a-11eb-802b-e683f4addd3f.png) | Skip intro screens | `-w 2.15 -p .6 enter enter` |
-| F-117A Nighthawk Stealth Fighter 20 | ![f117](https://user-images.githubusercontent.com/1557255/77862075-0340c700-71ce-11ea-80c3-b068aaf9a4d1.png)  |   | `-w 2 -p 0.5 n 3` |
+| F-117A Nighthawk Stealth Fighter 2.0 | ![f117](https://user-images.githubusercontent.com/1557255/77862075-0340c700-71ce-11ea-80c3-b068aaf9a4d1.png)  |   | `-w 2 -p 0.5 n 3` |
 | F-19 Stealth Fighter | ![f19](https://user-images.githubusercontent.com/1557255/77862078-0936a800-71ce-11ea-92dc-0339e0fbfc51.png)  |   | `-w 1 n 1` |
 | Fascination | ![fasc](https://user-images.githubusercontent.com/1557255/77862079-0d62c580-71ce-11ea-899a-07c86f5235bc.png)  |   | `-w 3 -p 1 enter enter` |
 | Fire Power | ![fire](https://user-images.githubusercontent.com/1557255/77862081-105db600-71ce-11ea-909f-69e9d6ff1c21.png)  |   | `-w 1 -p 0.5 e` |
@@ -51,7 +51,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 | [Rise of the Triad: Dark War](Config-file-examples#rise-of-the-triad-dark-war) | ![rott](https://user-images.githubusercontent.com/8100500/89782724-1d909700-db16-11ea-9ab9-e5713124c99b.png) | Skip logos | `-w 4 -p 1 enter enter enter` |
 | Sid Meier's Civilization | ![civ](https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png)  |   | `-w 1 -p 0.3 1 5 1` (MT-32) or `-w 1 1 6 1` (to select GM/available via the "sound patch")|
 | Stargunner  | ![stargun_000](https://user-images.githubusercontent.com/8100500/90399042-9c4b7e00-e09a-11ea-8a7d-8f5a400febf6.png) |   | `-w .5 -p .3 enter`, then in the Stargunner folder run the following command: `stargun /logo- /intro-` |
-| Street Rod 2 The Next Generation | ![street-rod-2-the-next-generation](https://user-images.githubusercontent.com/8100500/89812787-f4393080-db40-11ea-9c53-5cfec4e1ffa2.png)  |   | `-w 1 3 1` |
+| Street Rod 2: The Next Generation | ![street-rod-2-the-next-generation](https://user-images.githubusercontent.com/8100500/89812787-f4393080-db40-11ea-9c53-5cfec4e1ffa2.png)  |   | `-w 1 3 1` |
 | Supaplex | ![supa](https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png)  |   | `-w 10 0 0 0 enter` |
 | Super Street Fighter II Turbo | ![sf2](https://user-images.githubusercontent.com/1557255/77862129-5450bb00-71ce-11ea-96b5-f5bf1c920f15.png)  |   | `-w 4 -p 1 g e n e s i s enter` |
 | Sword of the Samurai | ![sword](https://user-images.githubusercontent.com/1557255/77862133-59156f00-71ce-11ea-8fb0-09351a384fa4.png)  |   | `-w 2 -p 1 enter n n 1 5` |
