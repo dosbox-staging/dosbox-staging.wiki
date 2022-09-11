@@ -10,10 +10,10 @@
 </details>
 
 ---
-# CD Audio too loud/can't hear sound effects
-This is likely caused by the game trying to override DOSBox Staging mixer by setting volume via Sound Blaster. This can be disabled via `sbmixer = false`. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/474)]
+# CD audio too loud / can't hear sound effects
+This is likely caused by the game overriding the Sound Blaster mixer's volume settings. This can be disabled via `sbmixer = false`. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/474)]
 
-[Wipeout] (Psygnosis, 1995) is a good example. Best way to configure the game is by adding the following to your `wipeout.conf` file:
+[Wipeout] (Psygnosis, 1995) is a good example. The best way to configure the game is as follows:
 
 ``` ini
 [sblaster]
@@ -22,10 +22,9 @@ sbmixer = false
 [autoexec]
 imgmount D ~/DOS/D/Wipeout/Wipeout.cue -t cdrom
 D:
-MIXER SB 80
-MIXER CDAUDIO 70
-CALL WIPEOUT.BAT
-EXIT
+mixer sb 80 cdaudio 70
+call WIPEOUT.BAT
+exit
 ```
 
 [[Top]]
@@ -33,33 +32,26 @@ EXIT
 ---
 
 # HMI setup with GUS
-[Thread](https://www.vogons.org/viewtopic.php?p=184969#p184969) to **fix** games relying on **Human Machines Interface/HMI setup**. Those will fail detection of [Gravis UltraSound] during setup. Games including Terminator Future Shock, Daggerfall, Ripper, Whitchaven, etc.
+Some games relying on **HMI (Human-Machine Interface)** will fail  [Gravis UltraSound] detection during setup (e.g. The Terminator: Future Shock, Daggerfall, Ripper, Witchaven, etc.) There is a fix provided for the issue in this [Vogons thread](https://www.vogons.org/viewtopic.php?p=184969#p184969):
 
-```
-Open SETUP.INI and under [MIDISETTINGS] modify line with Device011 to Device011 = 3,
-0x220, 0x230, 0x240. This will add more ports to Gravis UltraSound when you pick it 
-up for MIDI in setup and set default port to 240.
+Open `SETUP.INI` and under `[MIDISETTINGS]` change the line that contains `Device011` to `Device011 = 3,
+0x220, 0x230, 0x240`. This adds more ports to Gravis UltraSound and sets the default port to `240`.
 
-**Don't run ULTRAMID.EXE!**
-
-IMPORTANT! Run LOADPATS.EXE located in game folder always before running setup or game. 
-Run setup and pick Gravis UltraSound for MIDI which should now default to port 240. 
-Test midi to see if it works.
-```
+**Don't run ULTRAMID.EXE!** Always run `LOADPATS.EXE` located in game folder first before running the setup utility or the game. 
+After this the setup utility should automatically detect GUS at port 240.
 
 [[Top]]
 
 ---
-# Reversed stereo
+# Reverse stereo
 
-Thanks to @ripsaw8080.
+In some games, the stereo channels are reversed probably due to a coding error in the game's audio driver. The easiest way to fix this is to change the lineout mode of the affected audio channels to `reverse` with a `MIXER` command:
 
-You will hear in some games the stereo channels are being reversed (ie. left sound will play on the right speaker). The Sound Blaster 16 driver these specific games rely on is most likely at fault for swapping the channels. Therefore there's nothing to be done on DOSBox Staging's side. A little program named after [swapfix] will patch the driver and restore correct stereo channels. 
+`mixer sb reverse`
 
-From DOS command-line simply run the program in a folder where `SB16.DIG` is located (eg. `<gamedir>/SOUND/`). The driver file has several variations, so the program searches for the correct offset to modify. Ensure your sound card has been set to `sbtype = sb16` in your `.conf` file.
-[[Reference](https://www.vogons.org/viewtopic.php?p=130269#p130269)]
+Another solution is to use a little utility called [swapfix] to patch the game's audio driver.
 
-Check the [list of reversed stereo games].
+Here is a list of games affected by the [reversed stereo games] issue.
 
 [[Top]]
 
@@ -67,8 +59,7 @@ Check the [list of reversed stereo games].
 # Sound Blaster-specific
 
 * Initialization using DMA transfer causes audible 'pop'.
-* For 16-bit audio games, default volume is lower than 8-bit games.
-* Missing the low-pass filter that exists in hardware. ([discussion](https://www.vogons.org/viewtopic.php?f=32&t=49802))
+* For 16-bit audio games, default volume is lower than for 8-bit games.
 
 ### Note
 Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfectly suitable without loss in quality or risking this startup 'pop' side-effect. You only need to set `sbtype = sb16` or `gus` for [games that play 16-bit audio]. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/407)]
@@ -80,7 +71,7 @@ Over **99.5% of DOS games** use 8-bit PCM audio making `sbtype = sbpro2` perfect
 
 Thanks to @Akuma-Git @LowLevelMahn and @rderooy.
 
-Some games do require specific sound drivers to properly run. Therefore if you're facing an odd behaviour with a particular game or should a game from [that list](https://www.vogons.org/viewtopic.php?p=895132#p895132) refuses to launch it's likely you'll need to rely on a specific driver. You can either provide the required driver from your `PATH` environment or by copying it over the game directory. Luckily a **Sound Driver pack** is also kindly provided from the [link above](https://www.vogons.org/viewtopic.php?p=895132#p895132). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/613)]
+Some games do require specific sound drivers to run properly. Therefore, if you're facing an odd behaviour with a particular game or should a game from [this list](https://www.vogons.org/viewtopic.php?p=895132#p895132) refuse to launch, it's likely you'll need to rely on a specific driver. You can either put the required driver somewhere in your `PATH`, or you can copy it to the game folder, overwriting the existing driver. Luckily, a **Sound Driver pack** is also kindly provided [here](https://www.vogons.org/viewtopic.php?p=895132#p895132). [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/613)]
 
 [[Top]]
 
