@@ -6,7 +6,7 @@ Example for Civilization using French keyboard layout (`keyboardlayout = fr`):
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
 
-| Game  | Screenshot | Comments  | autotype  |
+| Game  | Screenshot | Comments  | AUTOTYPE arguments |
 |:---|---|:---|:---|
 | 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | `-w 1 -p y` |
 | 688 Attack Sub | ![688](https://user-images.githubusercontent.com/85445102/124204023-63fc3500-dade-11eb-9f16-1d34144246c9.png) | Select VGA and Adlib | `-w 1 4 1` |
