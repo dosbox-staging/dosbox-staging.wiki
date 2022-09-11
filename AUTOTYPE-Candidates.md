@@ -1,12 +1,11 @@
-## In case of issue
-DOSBox Staging might not properly understand a key should specific keyboard layout has been set up in `dosbox-staging.conf` (eg. `keyboardlayout = fr` instead of `auto`). For instance the number "1" might be wrongly interpreted as another character depending on the layout. Therefore don't forget to rely on the `capslock` or `numlock` commands. 
+Depending on the keyboard layout set up in `dosbox-staging.conf` (e.g. `keyboardlayout = fr` instead of `auto`), some keys might not be interpreted as expected. For instance, the number `1` might be wrongly interpreted as another character depending on the layout. Therefore, don't forget to use the `capslock` or `numlock` commands _(TODO: this needs some further explanation)_.
 
-Example given for Civilization with a keyboard layout set to french (`keyboardlayout = fr`):
+Example for Civilization using French keyboard layout (`keyboardlayout = fr`):
+
 ```
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
 
-## Feel free to contribute
 | Game  | Screenshot | Comments  | autotype  |
 |:---|---|:---|:---|
 | 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | `-w 1 -p y` |
