@@ -1,6 +1,4 @@
-Below is a list of games known to present reversed stereo channels in DOSBox Staging. Please refer to [this section] to restore correct audio channels.
-
-Feel free to contribute by adding more games and comments.
+Below is a list of games that reverse the stereo channels due to bugs in their sound driver implementations. These are easily fixed by setting the lineout mode of the affected channels to `reverse` via `MIXER` commands (also see [here](Sound-issues#reverse-stereo)).
 
 |     Game    |  Status | `SB16.DIG` location | Comments |
 |    :---:    | :---:   |     :---:     |  :---:     |
@@ -23,7 +21,3 @@ Feel free to contribute by adding more games and comments.
 | Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
 | X-COM Apocalypse | ❌ |   | No patching required. Has a persistent setting to swap the channels. |
 | X-Men: Children of the Atom | ✔️ |  `<gamedir>/` |
-
----
-
-[this section]: Sound-issues#reversed-stereo
