@@ -111,7 +111,7 @@ Feel free to contribute by adding more games and comments.
 | MechWarrior 2 | CD | dos4gw.exe | ✔️ | 
 | MechWarrior 2 Mercenaries | CD | dos4gw.exe | ✔️ | 
 | Mega Man X | GoG | mmxrun.exe | ✔️ |
-| Mega Race 2 | CD| dos4gw.exe / m.exe | ✔️ |
+| Mega Race 2 | CD | dos4gw.exe / m.exe | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | dos4gw.exe | ✔️ |
 | Millennia Altered Destinies | GoG | player.exe / playern.exe / _setup.exe | ✔️ |
 | Mortal Kombat I | CD | mk1.exe | ✔️ |
@@ -132,6 +132,7 @@ Feel free to contribute by adding more games and comments.
 | Pandora Directive | CD | tex4.exe | ✔️ |
 | Pete Sampras Tennis 97 | CD | dos4gw.exe | ✔️ |
 | Pizza Tycoon | Floppy/GoG | pt.exe | ✔️❌ | Alt name: Pizza Connection / Might not work on some versions (eg. 2.0) |
+| Police Quest: SWAT | CD | dos4gw.exe | ✔️ |
 | Pray for Death | CD | dos4gw.exe | ✔️ |
 | Primal Rage | CD/GoG | prage.exe | ✔️ | OK with patch too |
 | Prisoner of Ice | GoG | ice640.exe | ✔️ |
