@@ -2,6 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Mapping left trigger on Sony DualShock 4](#mapping-left-trigger-on-sony-dualshock-4)
+- [Mouse](#mouse)
 
 </details>
 
@@ -18,15 +19,16 @@ key_lshift "stick_0 axis 4 1"
 [[Top]]
 
 ---
-
-# Mouse issues
+# Mouse
 
 DOSBox strives to emulate the original hardware as closely as possible, which can result in replicating erratic mouse behaviour present in some programs. As these issues are caused by suboptimally coded mouse handlers in the programs' code, usually there's not much to do about them at the emulator level. However, in some cases there are workarounds that can make the mouse behaviour more tolerable, plus it's good to keep track of these programs so we won't waste time on investigating mouse issues that are unfixable without patching the original code.
 
+---
 ### Azrael's Tear
 
 The mouse pointer jumps two pixels at a time when moved vertically. There is no workaround for this, but luckily it doesn't affect the gameplay at all.
 
+---
 ### Bedlam
 
 The mouse pointer movement becomes very laggy and "sticky" when using a cycles setting higher than about 10000. Using a low cycles value slows down the game considerably, but at least the mouse becomes usable (the game behaves exactly like this on real hardware; it's just not coded very well).
@@ -36,6 +38,7 @@ The mouse pointer movement becomes very laggy and "sticky" when using a cycles s
 cycles = fixed 10000
 ```
 
+---
 ### Eric the Unready
 
 The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
@@ -45,12 +48,14 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 sensitivity = 50, 100
 ```
 
+---
 ### FastTracker II
 
 The mouse needs to be moved with a certain minimum speed for the movement to be registered rightwards or downwards. You need to stay above this threshold to maintain a smooth continuous movement, otherwise you'll get a "stuck" mouse pointer or a weird "start/stop" behaviour once the speed falls below the threshold.
 
 The issue is not present when moving the pointer leftwards or upwards.
 
+---
 ### Knights of Xentar
 
 The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
@@ -60,6 +65,7 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 sensitivity = 50, 100
 ```
 
+---
 ### Might & Magic 4-5, World of Xeen
 
 The mouse pointer has a tendency to disappear in some menu screens in the upper half of the screen on fast machines. The solution is to use a low fixed cycles setting. Try 20000 and keep lowering it until the cursor is visible most of the time.
@@ -69,6 +75,7 @@ The mouse pointer has a tendency to disappear in some menu screens in the upper 
 cycles = fixed 20000
 ```
 
+---
 ### Shannara
 
 The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
@@ -78,6 +85,7 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 sensitivity = 50, 100
 ```
 
+---
 ### Ultima Underworld I & II
 
 The mouse needs to be moved with a certain minimum speed for the movement to be registered. You need to stay above this threshold to maintain a smooth continuous movement, otherwise you'll get a "stuck" mouse pointer or a weird "start/stop" behaviour once the speed falls below the threshold.
@@ -89,5 +97,6 @@ It is possible to completely get rid of this behaviour by raising the mouse sens
 sensitivity = 200
 ```
 
-
+[Top]
+---
 [Top]: Control-issues
