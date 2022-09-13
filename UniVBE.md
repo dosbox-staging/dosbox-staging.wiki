@@ -23,6 +23,7 @@ UniVBEs relevance vanished when the Video Card's VESA implementations improved o
 
 Some UniVBE versions are known for introducing new bugs instead of fixing them
 
+---
 # Problems and solutions
 
 Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken, buggy or incompatible with DOSBox Staging.
@@ -31,6 +32,7 @@ Recommended solution is to load [NoUniVBE] during start-up which fakes UniVBE an
 
 Another solution is to load a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the program from loading.
 
+---
 # NoUniVBE solution
 
 ## Installation
@@ -51,6 +53,7 @@ C:\NOUNIVBE\NOUNIVBE.EXE
 
 In this `[autoexec]` section we mount our `C:` drive, change to `C:` drive and load NoUniVBE from `C:\NOUNIVBE\`.
 
+---
 # UniVBE 5.3a solution
 
 ## Installation
