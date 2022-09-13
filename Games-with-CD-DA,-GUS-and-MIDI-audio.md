@@ -43,6 +43,7 @@
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Bram Stoker's Dracula | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Bureau 13 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Cadillacs and Dinosaurs: The Second Cataclysm | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Cannon Fodder | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Capitalism | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -51,10 +52,12 @@
 | Chex Quest | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Chuck Yeager (GUS edition) | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | City of Lost Children, The | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: La Cité des enfants perdus |
+| Civilization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Covert Action | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -120,6 +123,7 @@
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Joe & Mac: Caveman Ninja | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Johnny Bazookatone | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Judge Dredd | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Jungle Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
@@ -184,6 +188,7 @@
 | Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Quarantine 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Raiden (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Railroad Tycoon Deluxe | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | Raptor: Call of the Shadows | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Rampart | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
