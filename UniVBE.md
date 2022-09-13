@@ -12,6 +12,7 @@
   - Still having issues?
 </details>
 
+---
 # Introduction
 
 [UniVBE] (short for Universal VESA BIOS Extensions) is a software driver that allows DOS applications written for the VESA BIOS standard to run on almost any display device made in the 1990s for PCs. The [UniVBE] driver was written by SciTech Software and is also available in their product called SciTech Display Doctor. 
