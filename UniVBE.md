@@ -9,7 +9,7 @@
 - [UniVBE 5.3a solution](#univbe-53a-solution)
   - [Installation](UniVBE#installation-1)
   - [Usage](UniVBE#usage-1)
-  - [Still having issues?](UniVBE#usage-1)
+  - [Still having issues?](UniVBE#still-having-issues)
 </details>
 
 ---
@@ -19,9 +19,11 @@
 
 Many Video Cards in the beginning came with no, feature-missing or buggy VESA BIOS implementation, UniVBE helped with that by replacing the VESA BIOS code with its own implementation. UniVBE is available as a freestanding TSR or as a linkable library (most of the UniVBE using games come with the linked version).
 
-UniVBEs relevance vanished when the Video Card's VESA implementations improved over time, the dosbox VESA implementation is on par with the latest standards to there is nearly no need for UniVBE anymore
+UniVBEs relevance vanished when the Video Card's VESA implementations improved over time, the DOSBox VESA implementation is on par with the latest standards to there is nearly no need for UniVBE anymore.
 
-Some UniVBE versions are known for introducing new bugs instead of fixing them
+Some UniVBE versions are known for introducing new bugs instead of fixing them.
+
+[[Top]]
 
 ---
 # Problems and solutions
@@ -31,6 +33,8 @@ Users could experience issue (ranging from choppy framerate to crash) should the
 Recommended solution is to load [NoUniVBE] during start-up which fakes UniVBE and passes drawing commands between DOSBox Staging and the application without altering them.
 
 Another solution is to load a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the program from loading.
+
+[[Top]]
 
 ---
 # NoUniVBE solution
@@ -52,6 +56,8 @@ C:\NOUNIVBE\NOUNIVBE.EXE
 ```
 
 In this `[autoexec]` section we mount our `C:` drive, change to `C:` drive and load NoUniVBE from `C:\NOUNIVBE\`.
+
+[[Top]]
 
 ---
 # UniVBE 5.3a solution
