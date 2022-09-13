@@ -19,7 +19,7 @@
 * [Windows 3.x](Windows-3.x)
 
 ### Lists
-* [16-bit Audio Games](Games-that-play-16-bit-audio)
+* [16-bit Audio Games](16-bit-Audio-Games)
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
 * [CDDA / GUS / MIDI games](Games-with-CD-DA,-GUS-and-MIDI-audio)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
