@@ -97,6 +97,8 @@ It is possible to completely get rid of this behaviour by raising the mouse sens
 sensitivity = 200
 ```
 
-[Top]
+[[Top]]
+
 ---
+
 [Top]: Control-issues
