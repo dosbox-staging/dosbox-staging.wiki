@@ -21,7 +21,7 @@
 ### Lists
 * [16-bit Audio Games](Games-that-play-16-bit-audio)
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
-* [CDDA / GUS / MIDI games](CDDA-GUS-&-MIDI-compatible-games)
+* [CDDA / GUS / MIDI games](Games-with-CD-DA,-GUS-and-MIDI-audio)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
 * [DOS Commands](DOS-commands)
 * [Reversed Stereo](Reversed-Stereo)
