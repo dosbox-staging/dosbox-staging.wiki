@@ -686,7 +686,15 @@ TODO
 
 ## Secret of Monkey Island, The (EGA)
 
-TODO
+```
+[mixer]
+reverb = medium
+chorus = normal
+crossfeed = 60
+
+[sblaster]
+oplmode = cms
+```
 
 ## Times of Lore
 
@@ -695,7 +703,6 @@ TODO
 ## EcoQuest
 
 TODO
-
 
 
 # SoundBlaster DAC 
