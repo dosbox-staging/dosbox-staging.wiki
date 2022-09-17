@@ -19,6 +19,7 @@
 * [Windows 3.x](Windows-3.x)
 
 ### Lists
+* [Audio Configuration Recommendations](Audio-configuration-recommendations)
 * [16-bit Audio Games](16-bit-Audio-Games)
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
 * [CDDA / GUS / MIDI games](Games-with-CD-DA,-GUS-and-MIDI-audio)
