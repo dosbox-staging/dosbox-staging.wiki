@@ -115,7 +115,7 @@ sbfilter = auto
 
 [mixer]
 reverb = large
-chorus = normal
+chorus = strong
 ```
 
 ## Conquest of Camelot
@@ -470,7 +470,7 @@ mixer fm 85 x50 /noshow
 machine = tandy
 
 [mixer]
-reverb = tiny
+reverb = medium
 chorus = normal
 ```
 
@@ -481,7 +481,7 @@ chorus = normal
 machine = tandy
 
 [mixer]
-reverb = tiny
+reverb = medium
 chorus = normal
 
 [autoexec]
@@ -495,8 +495,8 @@ mixer master 60 /noshow
 machine = tandy
 
 [mixer]
-reverb = tiny
-chorus = normal
+reverb = large
+chorus = strong
 ```
 
 ## Defender of the Crown
@@ -673,14 +673,11 @@ chorus = normal
 
 ```ini
 [sblaster]
-sbtype = sb2
-sbfilter = auto
 oplmode = cms
 
 [mixer]
-crossfeed = on
-reverb = large
-chorus = normal
+reverb = medium
+chorus = strong
 ```
 
 ## Laura Bow 1 — The Colonel's Bequest
