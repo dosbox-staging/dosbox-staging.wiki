@@ -6,7 +6,7 @@ Secondly, some people feel that music written for these relatively simple synthe
 
 And finally, for someone even just remotely interested in video game and synth music, experimenting with the variety of audio options and listening to different representations of the same soundtrack can be tons of fun!
 
-Taking advantage of the advanced sound enhancement features of DOSBox Staging, such as accurate analog output filter emulation, spatial effects (chorus & reverb) and stereo crossfeed can certainly elevate these synth soundtracks to a whole other level. The below sound related configuration snippets contain such settings that should serve as useful starting points, and will hopefully kickstart your imagination to come with your own custom configs for other games. All snippets assume the default configuration.
+Taking advantage of the advanced sound enhancement features of DOSBox Staging, such as accurate analog output filter emulation, spatial effects (chorus & reverb) and stereo crossfeed can certainly elevate these synth soundtracks to a whole other level. The below sound related configuration snippets contain such settings that should serve as useful starting points, and will hopefully kickstart your imagination to come up with your own custom configs for other games. All config snippets assume the default DOSBox Staging configuration.
 
 As always, have fun and experiment! 😎 
 
