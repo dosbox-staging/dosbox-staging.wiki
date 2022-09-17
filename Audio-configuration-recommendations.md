@@ -11,12 +11,6 @@ Taking advantage of the advanced sound enhancement features of DOSBox Staging, s
 
 # Table of Contents
 
-- [Creative Music System (CMS)](#creative-music-system--cms-)
-  * [Budokan: The Martial Spirit](#budokan--the-martial-spirit)
-  * [Colonel's Bequest](#colonel-s-bequest)
-  * [Secret of Monkey Island](#secret-of-monkey-island)
-  * [Times of Lore](#times-of-lore)
-  * [EcoQuest](#ecoquest)
 - [OPL2](#opl2)
   * [688 Attack Sub](#688-attack-sub)
   * [Alone in the Dark](#alone-in-the-dark)
@@ -66,42 +60,16 @@ Taking advantage of the advanced sound enhancement features of DOSBox Staging, s
   * [Space Quest I - The Sarien Encounter (EGA)](#space-quest-i---the-sarien-encounter--ega-)
   * [Space Quest II - Vohauls Revenge](#space-quest-ii---vohauls-revenge)
   * [Zak McKracken and the Alien Mindbenders Enhanced](#zak-mckracken-and-the-alien-mindbenders-enhanced)
+- [Creative Music System (CMS)](#creative-music-system--cms-)
+  * [Budokan: The Martial Spirit](#budokan--the-martial-spirit)
+  * [Colonel's Bequest](#colonel-s-bequest)
+  * [Secret of Monkey Island](#secret-of-monkey-island)
+  * [Times of Lore](#times-of-lore)
+  * [EcoQuest](#ecoquest)
 - [SoundBlaster DAC](#soundblaster-dac)
   * [Pinball Dreams](#pinball-dreams)
 - [Gravis Ultrasound](#gravis-ultrasound)
   * [Dark Sun - Shattered Lands](#dark-sun---shattered-lands)
-
-# Creative Music System (CMS)
-
-## Budokan: The Martial Spirit
-
-```ini
-[sblaster]
-sbtype = sb2
-sbfilter = auto
-oplmode = cms
-
-[mixer]
-crossfeed = on
-reverb = large
-chorus = normal
-```
-
-## Colonel's Bequest
-
-TODO
-
-## Secret of Monkey Island
-
-TODO
-
-## Times of Lore
-
-TODO
-
-## EcoQuest
-
-TODO
 
 
 # OPL2
@@ -707,6 +675,40 @@ crossfeed = on
 reverb = tiny
 chorus = normal
 ```
+
+# Creative Music System (CMS)
+
+## Budokan: The Martial Spirit
+
+```ini
+[sblaster]
+sbtype = sb2
+sbfilter = auto
+oplmode = cms
+
+[mixer]
+crossfeed = on
+reverb = large
+chorus = normal
+```
+
+## Colonel's Bequest
+
+TODO
+
+## Secret of Monkey Island
+
+TODO
+
+## Times of Lore
+
+TODO
+
+## EcoQuest
+
+TODO
+
+
 
 # SoundBlaster DAC 
 
