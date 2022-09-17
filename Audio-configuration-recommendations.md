@@ -11,7 +11,8 @@ Taking advantage of the advanced sound enhancement features of DOSBox Staging, s
 As always, have fun and experiment! 😎 
 
 # Table of Contents
-- [OPL2](#opl2)
+
+- **[OPL2](#opl2)**
   * [688 Attack Sub](#688-attack-sub)
   * [Alone in the Dark](#alone-in-the-dark)
   * [Budokan — The Martial Spirit](#budokan---the-martial-spirit)
@@ -29,7 +30,8 @@ As always, have fun and experiment! 😎
   * [Ultima VI — The False Prophet](#ultima-vi---the-false-prophet)
   * [Vinyl Goddess from Mars](#vinyl-goddess-from-mars)
   * [X-COM — UFO Defense](#x-com---ufo-defense)
-- [Dual OPL2](#dual-opl2)
+
+- **[Dual OPL2](#dual-opl2)**
   * [Dungeon Master II — The Legend of Skullkeep](#dungeon-master-ii---the-legend-of-skullkeep)
   * [Elvira — Mistress of the Dark](#elvira---mistress-of-the-dark)
   * [Knights of Xentar](#knights-of-xentar)
@@ -37,12 +39,14 @@ As always, have fun and experiment! 😎
   * [Space Quest III — The Pirates of Pestulon](#space-quest-iii---the-pirates-of-pestulon)
   * [Quest for Glory II — Trial by Fire](#quest-for-glory-ii---trial-by-fire)
   * [Ultima Underworld — The Stygian Abyss](#ultima-underworld---the-stygian-abyss)
-- [OPL3](#opl3)
+
+- **[OPL3](#opl3)**
   * [Cybersphere](#cybersphere)
   * [Darkseed II](#darkseed-ii)
   * [KGB](#kgb)
   * [WarCraft — Orcs and Humans](#warcraft---orcs-and-humans)
-- [Tandy](#tandy)
+
+- **[Tandy](#tandy)**
   * [688 Attack Sub](#688-attack-sub-1)
   * [Arkanoid](#arkanoid)
   * [Budokan — The Martial Spirit](#budokan---the-martial-spirit-1)
@@ -59,15 +63,18 @@ As always, have fun and experiment! 😎
   * [Space Quest I — The Sarien Encounter (EGA)](#space-quest-i---the-sarien-encounter--ega-)
   * [Space Quest II — Vohauls Revenge](#space-quest-ii---vohauls-revenge)
   * [Zak McKracken and the Alien Mindbenders Enhanced](#zak-mckracken-and-the-alien-mindbenders-enhanced)
-- [Creative Music System (CMS)](#creative-music-system--cms-)
+
+- **[Creative Music System (CMS)](#creative-music-system--cms-)**
   * [Budokan — The Martial Spirit](#budokan---the-martial-spirit-2)
   * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1---the-colonel-s-bequest)
   * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the--ega--1)
   * [Times of Lore](#times-of-lore)
   * [EcoQuest](#ecoquest)
-- [SoundBlaster DAC](#soundblaster-dac)
+
+- **[SoundBlaster DAC](#soundblaster-dac)**
   * [Pinball Dreams](#pinball-dreams)
-- [Gravis Ultrasound](#gravis-ultrasound)
+
+- **[Gravis Ultrasound](#gravis-ultrasound)**
   * [Dark Sun — Shattered Lands](#dark-sun---shattered-lands)
 
 # OPL2
