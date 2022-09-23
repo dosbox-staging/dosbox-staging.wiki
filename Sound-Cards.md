@@ -213,8 +213,6 @@ If you come across more games that have music and effects, please add them to th
 # Innovation SSI 2001
 The SSI-2001 audio card was released in 1989 by the Innovation Computer Corporation. It brought Commodore's programmable sound generator chip, the Sound Interface Device (SID), to the PC. 
 
-![](http://www.vgmpf.com/Wiki/images/5/5b/SSI_2001.jpg)
-
 By this time, the SID chip had already helped initiate the demo scene and had made the Commodore 64 the best-selling home computer in history.
 
 The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous work in the synthesizer industry, but was not impressed by the current state of computer sound chips.  _"I thought the sound chips on the market, including those in the Atari computers, were primitive and obviously had been designed by people who knew nothing about music."_ — [Robert Yannes, [On the Edge: The Spectacular Rise and Fall of Commodore]]
@@ -222,7 +220,7 @@ The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous
 Unfortunately the SSI-2001 never caught on and was only supported by a handful of games. The lack of support led to a lack of production, and many of the cards that did get produced were later cannibalized for their SID chips, meaning that only a couple of working cards are known to exist today. [[Reference](http://www.vgmpf.com/Wiki/index.php/SSI_2001)]
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/8100500/191916709-aebfa0e0-9f55-478f-9f6b-587f80162c51.jpg">
+  <img src="https://user-images.githubusercontent.com/8100500/191917696-f02341b0-5324-4501-a11b-04db89492d2b.jpg">
 </p>
 
 ## Reproductions
