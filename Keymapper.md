@@ -11,24 +11,27 @@
 ---
 # Introduction
 
-![](https://docs.libretro.com/image/retropad/retro_dpad_up.png)
-![](https://docs.libretro.com/image/retropad/retro_dpad_down.png)
-![](https://docs.libretro.com/image/retropad/retro_dpad_left.png)
-![](https://docs.libretro.com/image/retropad/retro_dpad_right.png)
-![](https://docs.libretro.com/image/retropad/retro_left_stick.png)
-![](https://docs.libretro.com/image/retropad/retro_right_stick.png)
-![](https://docs.libretro.com/image/retropad/retro_l3.png)
-![](https://docs.libretro.com/image/retropad/retro_r3.png)
-![](https://docs.libretro.com/image/retropad/retro_select.png)
-![](https://docs.libretro.com/image/retropad/retro_start.png)
-![](https://docs.libretro.com/image/retropad/retro_b.png)
-![](https://docs.libretro.com/image/retropad/retro_y.png)
-![](https://docs.libretro.com/image/retropad/retro_a.png)
-![](https://docs.libretro.com/image/retropad/retro_x.png)
-![](https://docs.libretro.com/image/retropad/retro_l1.png)
-![](https://docs.libretro.com/image/retropad/retro_r1.png)
-![](https://docs.libretro.com/image/retropad/retro_l2.png)
-![](https://docs.libretro.com/image/retropad/retro_r2.png)
+|      Button | Shortcut |
+|     :---:    |     :---:      |
+| ![](https://docs.libretro.com/image/retropad/retro_dpad_up.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_dpad_down.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_dpad_left.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_dpad_right.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_left_stick.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_right_stick.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_l3.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_r3.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_select.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_start.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_b.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_y.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_a.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_x.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_l1.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_r1.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_l2.png) | Up |
+| ![](https://docs.libretro.com/image/retropad/retro_r2.png) | Up |
+
 ![](https://cloud.githubusercontent.com/assets/10035308/22185415/f12ff342-e099-11e6-8adb-d18e9c638e94.png)
 ![](https://cloud.githubusercontent.com/assets/10035308/16599644/7f50121a-42c0-11e6-8ef5-50c4b5672216.png)
 ![](https://cloud.githubusercontent.com/assets/10035308/22185413/f10f27de-e099-11e6-97a4-ecbbc82c9e46.png)
