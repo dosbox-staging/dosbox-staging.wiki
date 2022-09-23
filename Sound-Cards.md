@@ -154,13 +154,15 @@ Refer to the [HMI setup with GUS] section for a solution should your GUS card no
 
 The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 line of computers. 
 
-![PS/1 Card](https://user-images.githubusercontent.com/8100500/191916709-aebfa0e0-9f55-478f-9f6b-587f80162c51.jpg)
-
 The card provided 3-voice sound along with a noise channel and an 8-bit DAC for digital sounds. The sound quality of the card was very similar to that of the IBM PCjr and Tandy 1000 computers. -- [[pixelatedarcade]]
 
 The card's Programmable Sound Generator (PSG) is identical to the Texas Instruments SN76496 used in the IBM PCjr, but with a different input clock rate. For an in-depth comparison of the different incarnations of this chip and how it was used in various machines, see [Nerdy Pleasure's thorough write-up]. 
 
 Support for the PS/1 Audio device in DOSBox was authored [by jmk] in 2008, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/8100500/191916709-aebfa0e0-9f55-478f-9f6b-587f80162c51.jpg">
+</p>
 
 ## PS/1 Configuration
 
@@ -219,11 +221,17 @@ The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous
 
 Unfortunately the SSI-2001 never caught on and was only supported by a handful of games. The lack of support led to a lack of production, and many of the cards that did get produced were later cannibalized for their SID chips, meaning that only a couple of working cards are known to exist today. [[Reference](http://www.vgmpf.com/Wiki/index.php/SSI_2001)]
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/8100500/191916709-aebfa0e0-9f55-478f-9f6b-587f80162c51.jpg">
+</p>
+
 ## Reproductions
 
 Today, several SSI-2001 cards have been reproduced, such as this circa-2019 reproduction card [by Fagear] shared on the Vogons.org forums:
 
-![](https://user-images.githubusercontent.com/1557255/115138611-1180a180-9fe2-11eb-94dd-2d837f15fb5f.jpg)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1557255/115138611-1180a180-9fe2-11eb-94dd-2d837f15fb5f.jpg">
+</p>
 
 ## Implementation
 
