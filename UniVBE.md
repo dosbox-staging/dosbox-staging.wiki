@@ -30,7 +30,8 @@ Some [UniVBE] versions are known for introducing new bugs instead of fixing them
 
 Users could experience various issues (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken, buggy or incompatible with DOSBox Staging.
 
-Recommended solution is to load [NoUniVBE] during start-up which fakes [UniVBE] and passes drawing commands between DOSBox Staging and the application without altering them.
+Recommended solution is to load [NoUniVBE] during start-up which prevent [UniVBE] from loading on game start
+just passing video mode initalization direclty to DOSBox Staging (drawing commands are not used by UniVBE)
 
 Another solution is to load a robust version of [UniVBE] **before** running a problematic application or game. This will prevent the [UniVBE] driver bundled with the program from loading.
 
