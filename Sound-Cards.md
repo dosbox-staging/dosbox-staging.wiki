@@ -28,7 +28,7 @@ _The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by provi
 Up to 32 of these independent voices could be managed and mixed simultaneously in hardware, unlike the competing Sound Blaster cards that provided two (left and right) PCM playback streams, which had to be generated in software.
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Ultrasound_classic.jpg">
+  <img src="https://user-images.githubusercontent.com/8100500/191916830-9cbe4d61-e4a3-4043-843e-d6d7eef86070.jpg">
 </p>
 
 ## Benefits
