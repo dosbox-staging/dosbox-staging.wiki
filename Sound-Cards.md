@@ -154,7 +154,7 @@ Refer to the [HMI setup with GUS] section for a solution should your GUS card no
 
 The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 line of computers. 
 
-![PS/1 Card](http://www.pixelatedarcade.com/pictures/TechAttribute/106/picture_07c1-ibm-ps-1-audio-card.jpg)
+![PS/1 Card](https://user-images.githubusercontent.com/8100500/191916709-aebfa0e0-9f55-478f-9f6b-587f80162c51.jpg)
 
 The card provided 3-voice sound along with a noise channel and an 8-bit DAC for digital sounds. The sound quality of the card was very similar to that of the IBM PCjr and Tandy 1000 computers. -- [[pixelatedarcade]]
 
