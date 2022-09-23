@@ -15,13 +15,13 @@
 ---
 # Introduction
 
-[UniVBE] (short for Universal VESA BIOS Extensions) is a software driver that allows DOS applications written for the VESA BIOS standard to run on almost any display device made in the 1990s for PCs. The [UniVBE] driver was written by SciTech Software and is also available in their product called SciTech Display Doctor. 
+[UniVBE] (short for Universal VESA BIOS Extensions) is a software driver that allows DOS applications written for the VESA BIOS standard to run on almost any display device made in the 1990's for PCs. The [UniVBE] driver was written by SciTech Software and is also available in their product called SciTech Display Doctor. 
 
-Many Video Cards in the beginning came with no, feature-missing or buggy VESA BIOS implementation, UniVBE helped with that by replacing the VESA BIOS code with its own implementation. UniVBE is available as a freestanding TSR or as a linkable library (most of the UniVBE using games come with the linked version).
+Many video cards in the beginning came with either none, feature-missing or buggy VESA BIOS implementations, [UniVBE] helped with that by replacing the VESA BIOS code with its own implementation. [UniVBE] is available as a freestanding TSR or as a linkable library (most of the UniVBE using games come with the linked version).
 
-UniVBEs relevance vanished when the Video Card's VESA implementations improved over time, the DOSBox VESA implementation is on par with the latest standards to there is nearly no need for UniVBE anymore.
+[UniVBE]'s relevance vanished when video cards' VESA implementations improved over time. DOSBox' VESA implementation is on par with the latest standards so there is nearly no need for [UniVBE] anymore.
 
-Some UniVBE versions are known for introducing new bugs instead of fixing them.
+Some [UniVBE] versions are known for introducing new bugs instead of fixing them...
 
 [[Top]]
 
@@ -64,7 +64,7 @@ In this `[autoexec]` section we mount our `C:` drive, change to `C:` drive and l
 
 ## Installation
 
-The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough). UniVBE is now freeware and can be downloaded at an archive of [SciTech's own FTP] (including the [registration codes]). Mirrored also at [Vogons Vintage Driver Library].
+The recommended [UniVBE] version is **5.3a** for DOS. Newer versions might break some features (like text mode passthrough). [UniVBE] is now freeware and can be downloaded at an archive of [SciTech's own FTP] (including the [registration codes]). Mirrored also at [Vogons Vintage Driver Library].
 
 Once you have the installation package as well as registration codes, unzip files in a directory (for instance to your [`C:` drive]) and run `INSTALL.EXE` from the DOS prompt. Follow the instructions and once done run `REGISTER.EXE` to properly register your version so that it's no longer a trial.
 
@@ -72,9 +72,9 @@ Once you have the installation package as well as registration codes, unzip file
 
 ## Usage
 
-Recommended usage is only to load UniVBE 5.3a if the game supplied UniVBE produces problematic behaviour described in Problems and solutions section.
+Recommended usage is only to load UniVBE 5.3a if the game supplied [UniVBE] produces problematic behaviour described in Problems and solutions section.
 
-One can load UniVBE just by going into directory you installed it into and typing `UNIVBE` or doing a `.BAT` batch file like this:
+One can load [UniVBE] just by going into directory you installed it into and typing `UNIVBE` or doing a `.BAT` batch file like this:
 
 ```
 C:\SDD\UNIVBE.EXE
@@ -82,7 +82,7 @@ MYGAME.EXE
 C:\SDD\UNIVBE.EXE -U
 ```
 
-In this batch file we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has terminated.
+In this batch file we load UniVBE from `C:\SDD\`, run the game and unload [UniVBE] once the game has terminated.
 
 ## Still having issues?
 
@@ -94,11 +94,11 @@ Remember that **everytime you change the properties of the emulated video card**
 
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [Mortal Kombat Trilogy]: Games-issues#mortal-kombat-trilogy
+[NoUniVBE]: https://github.com/LowLevelMahn/NoUniVBE
+[Our Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
 [registration codes]: https://web.archive.org/web/20080725050405/http://www.scitechsoft.com/ftp/sdd/regcodes.txt
+[Releases]: https://github.com/LowLevelMahn/NoUniVBE/releases
 [SciTech's own FTP]: https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/
-[Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
 [Top]: UniVBE
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
-[NoUniVBE]: https://github.com/LowLevelMahn/NoUniVBE
-[Releases]: https://github.com/LowLevelMahn/NoUniVBE/releases
-[Our Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
+[Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
