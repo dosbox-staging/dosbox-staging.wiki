@@ -28,7 +28,7 @@ Some UniVBE versions are known for introducing new bugs instead of fixing them.
 ---
 # Problems and solutions
 
-Users could experience issue (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken, buggy or incompatible with DOSBox Staging.
+Users could experience various issues (ranging from choppy framerate to crash) should the [UniVBE] driver shipped with the game is either broken, buggy or incompatible with DOSBox Staging.
 
 Recommended solution is to load [NoUniVBE] during start-up which fakes UniVBE and passes drawing commands between DOSBox Staging and the application without altering them.
 
