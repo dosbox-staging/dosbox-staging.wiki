@@ -13,29 +13,31 @@
 
 |      Button | Shortcut |
 |     :---:    |     :---:      |
-| ![](https://docs.libretro.com/image/retropad/retro_dpad_up.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_dpad_down.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_dpad_left.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_dpad_right.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_left_stick.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_right_stick.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_l3.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_r3.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_select.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_start.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_b.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_y.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_a.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_x.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_l1.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_r1.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_l2.png) | Up |
-| ![](https://docs.libretro.com/image/retropad/retro_r2.png) | Up |
+| ![dpad_up](https://user-images.githubusercontent.com/8100500/192224045-7fec67e0-b611-4282-b201-030a654defe7.png) | Up |
+| ![dpad_down](https://user-images.githubusercontent.com/8100500/192224686-8a44d03b-af63-44b7-8f63-da27d3ab808d.png) | Up |
+| ![dpad_left](https://user-images.githubusercontent.com/8100500/192224705-697ceda1-204d-4099-a765-e9e95b2140c3.png) | Up |
+| ![dpad_right](https://user-images.githubusercontent.com/8100500/192224734-75b8d392-a9e6-49f7-abce-774358fa9ec8.png) | Up |
+| ![left_stick](https://user-images.githubusercontent.com/8100500/192224840-0d3da732-13a5-4e37-92a8-87327c399bd4.png) | Up |
+| ![right_stick](https://user-images.githubusercontent.com/8100500/192224803-942fd79e-8ba4-4fc3-832f-1a6723347f6e.png) | Up |
+| ![l3](https://user-images.githubusercontent.com/8100500/192224910-8d8d860b-2a74-4cfa-9480-975a34576310.png) | Up |
+| ![r3](https://user-images.githubusercontent.com/8100500/192224947-f761d47d-cf37-4ffd-baa3-a38a4c72c608.png) | Up |
+| ![select](https://user-images.githubusercontent.com/8100500/192224968-c16a7b60-9f9c-49cd-b682-fce498d2e0af.png) | Up |
+| ![start](https://user-images.githubusercontent.com/8100500/192225003-5cee5fd6-cae3-4d17-a974-3d9b2d1f7d67.png) | Up |
+| ![b](https://user-images.githubusercontent.com/8100500/192225027-cbb6cab2-60bf-4cb0-b915-2a2fb706cf1a.png) | Up |
+| ![y](https://user-images.githubusercontent.com/8100500/192225057-39d506ea-30df-4e16-89ef-2c86df8c6185.png) | Up |
+| ![a](https://user-images.githubusercontent.com/8100500/192225094-5f03c80b-4e2e-4710-9f03-832a7b728ac6.png) | Up |
+| ![x](https://user-images.githubusercontent.com/8100500/192225117-f578b478-5c91-4e79-8e1f-662b67256d7a.png) | Up |
+| ![l1](https://user-images.githubusercontent.com/8100500/192225147-1211c5fa-9e2b-40bf-aad8-d01904676447.png) | Up |
+| ![r1](https://user-images.githubusercontent.com/8100500/192225160-91270238-4f70-4e9d-803e-e68a5dcc68a0.png) | Up |
+| ![l2](https://user-images.githubusercontent.com/8100500/192225186-7bdcbb7c-6cb4-4f62-bf87-d2d65a7f1a05.png) | Up |
+| ![r2](https://user-images.githubusercontent.com/8100500/192225206-5d81313c-7730-418e-aee3-110a1ffadbab.png) | Up |
 
-![](https://cloud.githubusercontent.com/assets/10035308/16599644/7f50121a-42c0-11e6-8ef5-50c4b5672216.png)
-![](https://cloud.githubusercontent.com/assets/10035308/22185413/f10f27de-e099-11e6-97a4-ecbbc82c9e46.png)
+![xbox_pad](https://user-images.githubusercontent.com/8100500/192225236-18cadc51-7bc7-4af1-bd69-3fd3082a0e4f.png)
+![ps3_pad](https://user-images.githubusercontent.com/8100500/192225265-9a559b05-7457-462c-a1c6-f046dd625248.png)
 
 [[Top]]
+
+
 
 ---
 What is Lorem Ipsum?
