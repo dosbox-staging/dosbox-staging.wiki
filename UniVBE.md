@@ -19,7 +19,7 @@
 
 Many video cards in the beginning came with either none, feature-missing or buggy VESA BIOS implementations, UniVBE helped with that by replacing the VESA BIOS code with its own implementation. UniVBE is available as a freestanding TSR or as a linkable library (most of the UniVBE using games come with the linked version).
 
-UniVBE's relevance vanished when video cards' VESA implementations improved over time. DOSBox' VESA implementation is on par with the latest standards so there is nearly no need for UniVBE anymore.
+UniVBE's relevance vanished when video cards' VESA implementations improved over time. DOSBox Staging's VESA implementation is on par with the latest standards so there is nearly no need for UniVBE anymore.
 
 Some UniVBE versions are known for introducing new bugs instead of fixing them... :shrug:
 
