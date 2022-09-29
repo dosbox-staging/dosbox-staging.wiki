@@ -47,9 +47,10 @@ Go to NoUniVBE [Releases] page and download the latest archive. Unpack the conte
 
 Go into directory where you unpacked NoUniVBE and type `NOUNIVBE` to load NoUniVBE into memory. To unload NoUniVBE from memory type `NOUNIVBE` again.
 
-Recommended solution is to always load NoUniVBE on DOSBox Staging start-up. [Our Wiki] has a good explanation how this works and here is a sample `[autoexec]` section to get you started:
+Recommended solution is to always load NoUniVBE on DOSBox Staging start-up. The [Wiki] has a good explanation on how this works. Hereafter a sample `[autoexec]` section to get you started:
 
-```
+```ini
+[autoexec]
 mount c /home/user/dosbox/
 C:
 C:\NOUNIVBE\NOUNIVBE.EXE
@@ -72,11 +73,12 @@ Once you have the installation package as well as registration codes, unzip file
 
 ## Usage
 
-The recommended usage is to only load UniVBE **5.3a** if the game-supplied UniVBE produces problematic behaviour as described in [Problems and Solutions](UniVBE#problems-and-solutions).
+The recommended usage is to only load UniVBE **5.3a** if the game-supplied UniVBE produces problematic behaviour as described in [Problems and solutions](UniVBE#problems-and-solutions).
 
-Users can load UniVBE just by going into directory where it's installed and by typing `UNIVBE`. Another way is to create a `.BAT` batch file with the following lines:
+Users can load UniVBE just by going into directory where it's installed and by typing `UNIVBE`. Another way is to add the following lines to your `[autoexec]` section (or create a `.BAT` batch file):
 
-```
+```ini
+[autoexec]
 C:\SDD\UNIVBE.EXE
 MYGAME.EXE
 C:\SDD\UNIVBE.EXE -U
@@ -86,16 +88,14 @@ Here we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game
 
 ## Still facing issues?
 
-Remember that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run `UVCONFIG` from the installation directory.
+Remember that **everytime** you change the properties of the emulated video card (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run `UVCONFIG` again from the installation directory.
 
 [[Top]]
 
 ---
 
-[`dosbox-staging.conf`]: Config-file-examples#global-config-file
-[Mortal Kombat Trilogy]: Games-issues#mortal-kombat-trilogy
 [NoUniVBE]: https://github.com/LowLevelMahn/NoUniVBE
-[Our Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
+[Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
 [registration codes]: https://web.archive.org/web/20080725050405/http://www.scitechsoft.com/ftp/sdd/regcodes.txt
 [Releases]: https://github.com/LowLevelMahn/NoUniVBE/releases
 [SciTech's own FTP]: https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/
