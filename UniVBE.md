@@ -101,4 +101,4 @@ Remember that **everytime** you change the properties of the emulated video card
 [Top]: UniVBE
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
 [Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
-[Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
+[Wiki]: Get-Started#autoexec-section
