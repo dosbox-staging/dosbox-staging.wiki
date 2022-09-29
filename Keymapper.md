@@ -126,23 +126,24 @@ Let's play some DOOM with a controller. Download the archive matching your setup
 
 Note: it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
 
-In your Global config file `dosbox-staging.conf`:
+In Global config file `dosbox-staging.conf`:
 ```ini
 [joystick]
 joysticktype = hidden
 timed = false
 ```
 
-In your `doom.conf`:
+In `doom.conf`:
 ```ini
 [sdl]
 mapperfile = /path/to/maps/doom.map
 capture_mouse = nomouse
 ```
-You will now be able to enjoy some DOOM with your controller.
+
+**You will now be able to enjoy some DOOM with your controller.**
 
 <p align="center">
-  <img src=[ouchface]">
+  <img src="[ouchface]">
 </p>
 
 [[Top]]
