@@ -124,7 +124,7 @@ The following archives are provided as-is for users sharing same OS/controller. 
 
 Let's play some DOOM with a controller. Download the archive matching your setup and extract `doom.map` to a specific dir as explained in the [section above](#configure-games). Then simply ensure the following parameters are set.
 
-Note: it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
+**Note**: it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
 
 In Global config file `dosbox-staging.conf`:
 ```ini
@@ -140,10 +140,10 @@ mapperfile = /path/to/maps/doom.map
 capture_mouse = nomouse
 ```
 
-**You will now be able to enjoy some DOOM with your controller.**
+**You will now be able to enjoy DOOM with your controller.**
 
 <p align="center">
-  <img src="[ouchface]">
+  <img src="https://user-images.githubusercontent.com/8100500/193007605-c6809d5c-d07f-419e-aedf-061b2bc70d89.png">
 </p>
 
 [[Top]]
@@ -156,7 +156,6 @@ capture_mouse = nomouse
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
 [DualShock3]: https://user-images.githubusercontent.com/8100500/192993662-ac5f5478-bc18-4170-b0e8-8b9010e3a9bf.png
 [FAQ]: FAQ#configuration
-[ouchface]: https://user-images.githubusercontent.com/8100500/193007605-c6809d5c-d07f-419e-aedf-061b2bc70d89.png
 [Top]: Keymapper
 [xpadneo]: https://github.com/atar-axis/xpadneo
 [xbox_maps.zip]: https://github.com/dosbox-staging/dosbox-staging/files/9673389/xobx_maps.zip
