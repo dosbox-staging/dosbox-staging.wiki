@@ -702,7 +702,7 @@ TODO
 
 ## Secret of Monkey Island, The (EGA)
 
-```
+```ini
 [mixer]
 reverb = medium
 chorus = normal
