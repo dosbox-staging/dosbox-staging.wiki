@@ -455,7 +455,7 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 
 _Thanks to @Silanda for reporting this trick and for sharing._
 
-The game runs at a very odd framerate by default which makes it very choppy. While Univbe is able to create a driver for DOSBox's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. Hereafter one way to prevent Univbe from ever running again. Should you not feel comfortable with hex editing then other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216).
+The game runs at a very odd framerate by default which makes it very choppy. While Univbe is able to create a driver for DOSBox's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. Hereafter one way to prevent Univbe from ever running again. Should you not feel comfortable with hex editing then other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216). Also the [UniVBE](#UniVBE) page on the Wiki offers two alternative solutions.
 
 Get a Hex editor (eg. [HxD]) then search and replace the following bytes at the specified offset in `MKTRIL.EXE`. 
 
