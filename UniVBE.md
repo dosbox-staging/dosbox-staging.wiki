@@ -34,6 +34,8 @@ The recommended solution is to load [NoUniVBE] during start-up which prevents Un
 
 Another solution is to load a robust version of UniVBE **before** running a problematic application or game. This will prevent the UniVBE driver bundled with the program from loading.
 
+---
+
 ## NoUniVBE solution
 
 ### Installation
