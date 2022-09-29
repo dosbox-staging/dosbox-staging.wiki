@@ -35,8 +35,8 @@
 * [Sound](Sound-issues)
 
 ### Deep Dive
-* [GUS Enhancements](Gravis-UltraSound-Enhancements)
 * [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
+* [GUS Enhancements](Gravis-UltraSound-Enhancements)
 
 ### Dev
 * [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
