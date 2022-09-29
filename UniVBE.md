@@ -36,7 +36,7 @@ Another solution is to load a robust version of UniVBE **before** running a prob
 
 ---
 
-## NoUniVBE solution
+## NoUniVBE
 
 ### Installation
 
@@ -60,7 +60,7 @@ In this `[autoexec]` section we mount our `C:` drive, change to `C:` drive and l
 [[Top]]
 
 ---
-## UniVBE 5.3a solution
+## UniVBE 5.3a
 
 ### Installation
 
