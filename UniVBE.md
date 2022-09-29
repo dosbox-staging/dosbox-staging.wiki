@@ -95,10 +95,10 @@ Remember that **everytime** you change the properties of the emulated video card
 ---
 
 [NoUniVBE]: https://github.com/LowLevelMahn/NoUniVBE
-[Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
 [registration codes]: https://web.archive.org/web/20080725050405/http://www.scitechsoft.com/ftp/sdd/regcodes.txt
 [Releases]: https://github.com/LowLevelMahn/NoUniVBE/releases
 [SciTech's own FTP]: https://web.archive.org/web/20080907115303/http://scitechsoft.com/ftp/sdd/
 [Top]: UniVBE
 [UniVBE]: https://en.wikipedia.org/wiki/UniVBE
 [Vogons Vintage Driver Library]: http://www.vogonsdrivers.com/getfile.php?fileid=346
+[Wiki]: https://github.com/dosbox-staging/dosbox-staging/wiki/Get-Started#autoexec-section
