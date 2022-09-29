@@ -32,8 +32,7 @@
 | ![l2](https://user-images.githubusercontent.com/8100500/192225186-7bdcbb7c-6cb4-4f62-bf87-d2d65a7f1a05.png) | Up |
 | ![r2](https://user-images.githubusercontent.com/8100500/192225206-5d81313c-7730-418e-aee3-110a1ffadbab.png) | Up |
 
-![xbox_pad](https://user-images.githubusercontent.com/8100500/192225236-18cadc51-7bc7-4af1-bd69-3fd3082a0e4f.png)
-![ps3_pad](https://user-images.githubusercontent.com/8100500/192225265-9a559b05-7457-462c-a1c6-f046dd625248.png)
+![360_controller svg](https://user-images.githubusercontent.com/8100500/192973272-2610be94-f176-4fd9-81a4-8a4b776495e9.png)
 
 [[Top]]
 
