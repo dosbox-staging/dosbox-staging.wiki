@@ -1,7 +1,7 @@
 <details>
   <summary>Table of contents (click to expand)</summary>
 
-- **[OPL2](#opl2)**
+- **OPL2**
   * [688 Attack Sub](#688-attack-sub)
   * [Alone in the Dark](#alone-in-the-dark)
   * [Budokan — The Martial Spirit](#budokan---the-martial-spirit)
@@ -20,7 +20,7 @@
   * [Vinyl Goddess from Mars](#vinyl-goddess-from-mars)
   * [X-COM — UFO Defense](#x-com---ufo-defense)
 
-- **[Dual OPL2](#dual-opl2)**
+- **Dual OPL2**
   * [Dungeon Master II — The Legend of Skullkeep](#dungeon-master-ii---the-legend-of-skullkeep)
   * [Elvira — Mistress of the Dark](#elvira---mistress-of-the-dark)
   * [Knights of Xentar](#knights-of-xentar)
@@ -29,13 +29,13 @@
   * [Quest for Glory II — Trial by Fire](#quest-for-glory-ii---trial-by-fire)
   * [Ultima Underworld — The Stygian Abyss](#ultima-underworld---the-stygian-abyss)
 
-- **[OPL3](#opl3)**
+- **OPL3**
   * [Cybersphere](#cybersphere)
   * [Darkseed II](#darkseed-ii)
   * [KGB](#kgb)
   * [WarCraft — Orcs and Humans](#warcraft---orcs-and-humans)
 
-- **[Tandy](#tandy)**
+- **Tandy**
   * [688 Attack Sub](#688-attack-sub-1)
   * [Arkanoid](#arkanoid)
   * [Budokan — The Martial Spirit](#budokan---the-martial-spirit-1)
@@ -53,17 +53,17 @@
   * [Space Quest II — Vohauls Revenge](#space-quest-ii---vohauls-revenge)
   * [Zak McKracken and the Alien Mindbenders Enhanced](#zak-mckracken-and-the-alien-mindbenders-enhanced)
 
-- **[Creative Music System (CMS)](#creative-music-system--cms-)**
+- **Creative Music System (CMS)**
   * [Budokan — The Martial Spirit](#budokan---the-martial-spirit-2)
   * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1---the-colonel-s-bequest)
   * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the--ega--1)
   * [Times of Lore](#times-of-lore)
   * [EcoQuest](#ecoquest)
 
-- **[SoundBlaster DAC](#soundblaster-dac)**
+- **SoundBlaster DAC**
   * [Pinball Dreams](#pinball-dreams)
 
-- **[Gravis Ultrasound](#gravis-ultrasound)**
+- **Gravis Ultrasound**
   * [Dark Sun — Shattered Lands](#dark-sun---shattered-lands)
 
 </details>
