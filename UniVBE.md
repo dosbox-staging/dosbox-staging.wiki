@@ -9,7 +9,7 @@
 - [UniVBE 5.3a solution](#univbe-53a-solution)
   - [Installation](UniVBE#installation-1)
   - [Usage](UniVBE#usage-1)
-  - [Still having issues?](UniVBE#still-having-issues)
+  - [Still facing issues?](UniVBE#still-facing-issues)
 </details>
 
 ---
@@ -72,9 +72,9 @@ Once you have the installation package as well as registration codes, unzip file
 
 ## Usage
 
-Recommended usage is only to load UniVBE 5.3a if the game-supplied UniVBE produces problematic behaviour described in Problems and solutions section.
+The recommended usage is to only load UniVBE **5.3a** if the game-supplied UniVBE produces problematic behaviour as described in [Problems and Solutions](UniVBE#problems-and-solutions).
 
-One can load UniVBE just by going into directory you installed it into and typing `UNIVBE` or doing a `.BAT` batch file like this:
+Users can load UniVBE just by going into directory where it's installed and by typing `UNIVBE`. Another way is to create a `.BAT` batch file with the following lines:
 
 ```
 C:\SDD\UNIVBE.EXE
@@ -82,9 +82,9 @@ MYGAME.EXE
 C:\SDD\UNIVBE.EXE -U
 ```
 
-In this batch file we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has ended.
+Here we load UniVBE from `C:\SDD\`, run the game and unload UniVBE once the game has ended.
 
-## Still having issues?
+## Still facing issues?
 
 Remember that **everytime you change the properties of the emulated video card** (like the VRAM size controlled by the `vmemsize` setting of the `[dosbox]` section) you will have to **update the driver**. To do so simply run `UVCONFIG` from the installation directory.
 
