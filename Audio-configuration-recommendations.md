@@ -4,7 +4,7 @@
 - **OPL2**
   * [688 Attack Sub](#688-attack-sub)
   * [Alone in the Dark](#alone-in-the-dark)
-  * [Budokan — The Martial Spirit](#budokan---the-martial-spirit)
+  * [Budokan — The Martial Spirit](#budokan--the-martial-spirit)
   * [Conquest of Camelot](#conquest-of-camelot)
   * [Darkseed](#darkseed)
   * [Drakkhen](#drakkhen)
