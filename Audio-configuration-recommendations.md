@@ -1,16 +1,5 @@
-Many people go for the "best" supported audio device when playing DOS/Windows 3.1 games, which is often the Roland MT-32 or the SC-55. While this is a perfectly valid choice and there's no arguing with taste, of course, it would be a mistake to outright dismiss all other audio options supported by these games, labelling them as "inferior".
-
-First of all, some people have fond memories of the AdLib, CMS or Tandy soundtracks as they experienced the games on these devices in their youth (remember, the Roland MT-32 was prohibitively expensive for the vast majority of home computer users for a long time, especially outside of the USA).
-
-Secondly, some people feel that music written for these relatively simple synthesizers exudes a certain charm that is missing from the much more polished MT-32, General MIDI and CD-DA soundtracks.
-
-And finally, for someone even just remotely interested in video game and synth music, experimenting with the variety of audio options and listening to different representations of the same soundtrack can be tons of fun!
-
-Taking advantage of the advanced sound enhancement features of DOSBox Staging, such as accurate analog output filter emulation, spatial effects (chorus & reverb) and stereo crossfeed can certainly elevate these synth soundtracks to a whole other level. The below sound related configuration snippets contain such settings that should serve as useful starting points, and will hopefully kickstart your imagination to come up with your own custom configs for other games. All config snippets assume the default DOSBox Staging configuration.
-
-As always, have fun and experiment! 😎 
-
-# Table of Contents
+<details>
+  <summary>Table of contents (click to expand)</summary>
 
 - **[OPL2](#opl2)**
   * [688 Attack Sub](#688-attack-sub)
@@ -77,6 +66,24 @@ As always, have fun and experiment! 😎
 - **[Gravis Ultrasound](#gravis-ultrasound)**
   * [Dark Sun — Shattered Lands](#dark-sun---shattered-lands)
 
+</details>
+
+---
+# Introduction
+
+Many people go for the "best" supported audio device when playing DOS/Windows 3.1 games, which is often the Roland MT-32 or the SC-55. While this is a perfectly valid choice and there's no arguing with taste, of course, it would be a mistake to outright dismiss all other audio options supported by these games, labelling them as "inferior".
+
+First of all, some people have fond memories of the AdLib, CMS or Tandy soundtracks as they experienced the games on these devices in their youth (remember, the Roland MT-32 was prohibitively expensive for the vast majority of home computer users for a long time, especially outside of the USA).
+
+Secondly, some people feel that music written for these relatively simple synthesizers exudes a certain charm that is missing from the much more polished MT-32, General MIDI and CD-DA soundtracks.
+
+And finally, for someone even just remotely interested in video game and synth music, experimenting with the variety of audio options and listening to different representations of the same soundtrack can be tons of fun!
+
+Taking advantage of the advanced sound enhancement features of DOSBox Staging, such as accurate analog output filter emulation, spatial effects (chorus & reverb) and stereo crossfeed can certainly elevate these synth soundtracks to a whole other level. The below sound related configuration snippets contain such settings that should serve as useful starting points, and will hopefully kickstart your imagination to come up with your own custom configs for other games. All config snippets assume the default DOSBox Staging configuration.
+
+As always, have fun and experiment! 😎 
+
+---
 # OPL2
 
 ## 688 Attack Sub 
@@ -296,8 +303,9 @@ chorus = normal
 mixer master 200 /noshow
 ```
 
+[[Top]]
 
-
+---
 # Dual OPL2
 
 ## Dungeon Master II — The Legend of Skullkeep
@@ -402,7 +410,9 @@ chorus = subtle
 mixer master 160 sb 40 /noshow
 ```
 
+[[Top]]
 
+---
 # OPL3
 
 ## Cybersphere
@@ -461,6 +471,9 @@ chorus = normal
 mixer fm 85 x50 /noshow
 ```
 
+[[Top]]
+
+---
 # Tandy
 
 ## 688 Attack Sub 
@@ -667,6 +680,9 @@ reverb = tiny
 chorus = normal
 ```
 
+[[Top]]
+
+---
 # Creative Music System (CMS)
 
 ## Budokan — The Martial Spirit
@@ -704,7 +720,9 @@ TODO
 
 TODO
 
+[[Top]]
 
+---
 # SoundBlaster DAC 
 
 ## Pinball Dreams
@@ -722,7 +740,9 @@ chorus = normal
 mixer master 60 sb x34 r54 /noshow
 ```
 
+[[Top]]
 
+---
 # Gravis Ultrasound
 
 ## Dark Sun — Shattered Lands
@@ -739,3 +759,9 @@ chorus = normal
 [autoexec]
 mixer gus r54 /noshow
 ```
+
+[[Top]]
+
+---
+
+[Top]: Audio-configuration-recommendations
