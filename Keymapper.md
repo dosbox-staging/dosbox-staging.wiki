@@ -5,6 +5,8 @@
 - [Layouts](#layouts)
   - [Xbox](#xbox)
   - [PlayStation](#playStation)
+- [Bindings](#bindings)
+  - [Xbox controller](#xbox-controller)
 - [Configuration](#configuration)
 - [Preconfigured _map_ files](#preconfigured-map-files)
   - [Example](#example)
@@ -40,14 +42,6 @@ The below layouts are shared as reference to ensure consistency across _map_ fil
 [[Top]]
 
 ---
-# Configuration
-create specific dir next to others as explained in Get started.
-copy map files there
-edit global.conf or game.conf to "hide" joystick and point to proper map
-
-[[Top]]
-
----
 # Bindings
 
 Keymapper is used to bind specific keys (or combination of keys) to buttons of a controller. To keep track of the bindings a _map_ file is created. Even if it's possible to assign everything from the Keymapper GUI (`Ctrl+F1` or `Cmd+F1` on macOS) some users will find it easier and quickier to edit _map_ files directly. You can open that file with any text editor and see that it's simply a matter of assigning a key (left) to a button (far right). For instance if you'd like to bind the **Select** button of your first Xbox controller to the **Esc** key edit the line in your _map_ file this way:
@@ -79,7 +73,7 @@ Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7: 
 Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off  **6:on**  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
 ```
 
-## Xbox controller bindings
+## Xbox controller
 Provided as reference and to help users using same OS/controller to setup their environment. _Please understand that following bindings listed are subject to change depending on your OS/driver/controller versions_.
 
 <details>
@@ -91,19 +85,19 @@ Provided as reference and to help users using same OS/controller to setup their 
 | ![dpad_down][xbox_dpad_down] | D-pad Down | `stick_0 hat 0 4` |
 | ![dpad_left][xbox_dpad_left] | D-pad Left | `stick_0 hat 0 8` |
 | ![dpad_right][xbox_dpad_right] | D-pad Right | `stick_0 hat 0 2` |
-| ![left_stick][xbox_left_stick] | Left Stick Up | `stick_0 axis 1 0` |
-| ![left_stick][xbox_left_stick] | Left Stick Down | `stick_0 axis 1 1` |
-| ![left_stick][xbox_left_stick] | Left Stick Left | `stick_0 axis 0 0` |
-| ![left_stick][xbox_left_stick] | Left Stick Right | `stick_0 axis 0 1` |
+| ![left_stick_up][xbox_left_stick_up] | Left Stick Up | `stick_0 axis 1 0` | 
+| ![left_stick][xbox_left_stick_down] | Left Stick Down | `stick_0 axis 1 1` |
+| ![left_stick][xbox_left_stick_left] | Left Stick Left | `stick_0 axis 0 0` |
+| ![left_stick][xbox_left_stick_right] | Left Stick Right | `stick_0 axis 0 1` |
 | ![right_stick][xbox_right_stick] | Right Stick Up | `stick_0 axis 4 0` |
 | ![right_stick][xbox_right_stick] | Right Stick Down | `stick_0 axis 4 1` |
 | ![right_stick][xbox_right_stick] | Right Stick Left | `stick_0 axis 3 0` |
 | ![right_stick][xbox_right_stick] | Right Stick Right | `stick_0 axis 3 1` |
 | ![l3][xbox_l3] | Left Stick button/L3 | `stick_0 button 9` |
 | ![r3][xbox_r3] | Right Stick button/R3 | `stick_0 button 10` |
-| ![select][xbox_select] | Select | `stick_0 button 6` |
-| ![start][xbox_start] | Start | `stick_0 button 5` |
-| ![a][xbox_a] | A | `stick_0 button 0` |
+| ![select][xbox_select] | Select/View | `stick_0 button 6` |
+| ![start][xbox_start] | Start/Menu | `stick_0 button 5` |
+| ![a][xbox_a]| A | `stick_0 button 0` |
 | ![b][xbox_b] | B | `stick_0 button 1` |
 | ![x][xbox_x] | X | `stick_0 button 2` |
 | ![y][xbox_y] | Y | `stick_0 button 3` |
@@ -112,6 +106,14 @@ Provided as reference and to help users using same OS/controller to setup their 
 | ![l2][xbox_l2] | L2/Left Trigger | `stick_0 axis 2 2` |
 | ![r2][xbox_r2] | R2/Right Trigger | `stick_0 axis 5 2` |
 </details>
+
+[[Top]]
+
+---
+# Configuration
+create specific dir next to others as explained in Get started.
+copy map files there
+edit global.conf or game.conf to "hide" joystick and point to proper map
 
 [[Top]]
 
@@ -161,7 +163,7 @@ To mimick Retroarch etc it might be interesting to have a default map file that 
 [[Top]]
 
 ---
-
+[ah]: https://user-images.githubusercontent.com/8100500/193018546-87e2399f-3120-47a8-b35a-bd1deb0b3b0a.png
 [360 controller]: https://user-images.githubusercontent.com/8100500/192973272-2610be94-f176-4fd9-81a4-8a4b776495e9.png
 [Config file examples]: Config-file-examples#introduction
 [DOS]: https://en.wikipedia.org/wiki/DOS
@@ -175,17 +177,23 @@ To mimick Retroarch etc it might be interesting to have a default map file that 
 [xbox_dpad_down]: https://user-images.githubusercontent.com/8100500/192224686-8a44d03b-af63-44b7-8f63-da27d3ab808d.png
 [xbox_dpad_left]: https://user-images.githubusercontent.com/8100500/192224705-697ceda1-204d-4099-a765-e9e95b2140c3.png
 [xbox_dpad_right]: https://user-images.githubusercontent.com/8100500/192224734-75b8d392-a9e6-49f7-abce-774358fa9ec8.png
-[xbox_left_stick]: https://user-images.githubusercontent.com/8100500/192224840-0d3da732-13a5-4e37-92a8-87327c399bd4.png
+[xbox_left_stick_up]: https://user-images.githubusercontent.com/8100500/193023087-9528dabd-58ed-4102-82e0-296fbe967c3c.png
+[xbox_left_stick_down]: https://user-images.githubusercontent.com/8100500/193024087-1b2e752f-ec59-4700-8139-ed36ca0c7cf2.png
+[xbox_left_stick_left]: https://user-images.githubusercontent.com/8100500/193024019-45a2fd44-4641-41c4-809d-0d03ce4ed1a2.png
+[xbox_left_stick_right]: https://user-images.githubusercontent.com/8100500/193024076-a6ca6d3d-ac10-4b97-aa74-6796a71c129a.png
 [xbox_right_stick]: https://user-images.githubusercontent.com/8100500/192224803-942fd79e-8ba4-4fc3-832f-1a6723347f6e.png
 [xbox_l3]: https://user-images.githubusercontent.com/8100500/192224910-8d8d860b-2a74-4cfa-9480-975a34576310.png
 [xbox_r3]: https://user-images.githubusercontent.com/8100500/192224947-f761d47d-cf37-4ffd-baa3-a38a4c72c608.png
-[xbox_select]: https://user-images.githubusercontent.com/8100500/192224968-c16a7b60-9f9c-49cd-b682-fce498d2e0af.png
-[xbox_start]: https://user-images.githubusercontent.com/8100500/192225003-5cee5fd6-cae3-4d17-a974-3d9b2d1f7d67.png
-[xbox_b]: https://user-images.githubusercontent.com/8100500/192225027-cbb6cab2-60bf-4cb0-b915-2a2fb706cf1a.png
-[xbox_y]: https://user-images.githubusercontent.com/8100500/192225057-39d506ea-30df-4e16-89ef-2c86df8c6185.png
-[xbox_a]: https://user-images.githubusercontent.com/8100500/192225094-5f03c80b-4e2e-4710-9f03-832a7b728ac6.png
-[xbox_x]: https://user-images.githubusercontent.com/8100500/192225117-f578b478-5c91-4e79-8e1f-662b67256d7a.png
-[xbox_l1]: https://user-images.githubusercontent.com/8100500/192225147-1211c5fa-9e2b-40bf-aad8-d01904676447.png
-[xbox_r1]: https://user-images.githubusercontent.com/8100500/192225160-91270238-4f70-4e9d-803e-e68a5dcc68a0.png
-[xbox_l2]: https://user-images.githubusercontent.com/8100500/192225186-7bdcbb7c-6cb4-4f62-bf87-d2d65a7f1a05.png
-[xbox_r2]: https://user-images.githubusercontent.com/8100500/192225206-5d81313c-7730-418e-aee3-110a1ffadbab.png
+[xbox_select]: https://user-images.githubusercontent.com/8100500/193026078-f0bf0d80-d38f-472a-a6da-9ea579778f03.png
+[xbox_start]: https://user-images.githubusercontent.com/8100500/193025934-a46d7bf1-ccbe-42bc-8c5b-725e7b3582f6.png
+[xbox_share]: https://user-images.githubusercontent.com/8100500/193026188-c29b0d2f-8e10-448b-930d-be2add24d936.png
+[xbox_back]: https://user-images.githubusercontent.com/8100500/193026439-29816c7a-8fce-4d78-8961-0db496327a7c.png
+[xbox_guide]: https://user-images.githubusercontent.com/8100500/193026549-2c4f89b8-a58c-4356-80c2-40e7f2a3e361.png
+[xbox_a]: https://user-images.githubusercontent.com/8100500/193026744-1c5f514a-a230-4a73-8f54-2d9889d893d1.png
+[xbox_b]: https://user-images.githubusercontent.com/8100500/193026753-b09c47fe-4f8a-4493-9b5a-b3514f142bf5.png
+[xbox_x]: https://user-images.githubusercontent.com/8100500/193026757-cc529ed1-bf3f-494c-be6e-d4bb32a0c47e.png
+[xbox_y]: https://user-images.githubusercontent.com/8100500/193026818-1d96284c-6e0d-4eea-8d05-e396c65e9f12.png
+[xbox_l1]: https://user-images.githubusercontent.com/8100500/193027012-f15554fd-de59-491c-a9e9-a1655911c64d.png
+[xbox_r1]: https://user-images.githubusercontent.com/8100500/193027020-5bc183d8-880a-4757-8b04-550ae5f86578.png
+[xbox_l2]: https://user-images.githubusercontent.com/8100500/193027031-2b89c3de-3092-4326-b65d-c82b29051f8e.png
+[xbox_r2]: https://user-images.githubusercontent.com/8100500/193027036-894b6619-5305-499d-be5b-93e1bc9cf6c2.png
