@@ -11,52 +11,52 @@
   * [Eye of the Beholder I](#eye-of-the-beholder-i)
   * [Eye of the Beholder II](#eye-of-the-beholder-ii)
   * [Gods](#gods)
-  * [Inca (Floppy version)](#inca--floppy-version)
-  * [Indiana Jones and the Last Crusade (EGA)](#indiana-jones-and-the-last-crusade--ega)
+  * [Inca (Floppy version)](#inca-floppy-version)
+  * [Indiana Jones and the Last Crusade (EGA)](#indiana-jones-and-the-last-crusade-ega)
   * [Laser Squad](#laser-squad)
   * [Prince of Persia](#prince-of-persia)
-  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the--ega-)
-  * [Ultima VI — The False Prophet](#ultima-vi---the-false-prophet)
+  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the-ega)
+  * [Ultima VI — The False Prophet](#ultima-vi--the-false-prophet)
   * [Vinyl Goddess from Mars](#vinyl-goddess-from-mars)
-  * [X-COM — UFO Defense](#x-com---ufo-defense)
+  * [X-COM — UFO Defense](#x-com--ufo-defense)
 
 - **Dual OPL2**
-  * [Dungeon Master II — The Legend of Skullkeep](#dungeon-master-ii---the-legend-of-skullkeep)
-  * [Elvira — Mistress of the Dark](#elvira---mistress-of-the-dark)
+  * [Dungeon Master II — The Legend of Skullkeep](#dungeon-master-ii--the-legend-of-skullkeep)
+  * [Elvira — Mistress of the Dark](#elvira--mistress-of-the-dark)
   * [Knights of Xentar](#knights-of-xentar)
   * [Legend of Kyrandia Book 1](#legend-of-kyrandia-book-1)
-  * [Space Quest III — The Pirates of Pestulon](#space-quest-iii---the-pirates-of-pestulon)
-  * [Quest for Glory II — Trial by Fire](#quest-for-glory-ii---trial-by-fire)
-  * [Ultima Underworld — The Stygian Abyss](#ultima-underworld---the-stygian-abyss)
+  * [Quest for Glory II — Trial by Fire](#quest-for-glory-ii--trial-by-fire)
+  * [Space Quest III — The Pirates of Pestulon](#space-quest-iii--the-pirates-of-pestulon)
+  * [Ultima Underworld — The Stygian Abyss](#ultima-underworld--the-stygian-abyss)
 
 - **OPL3**
   * [Cybersphere](#cybersphere)
   * [Darkseed II](#darkseed-ii)
   * [KGB](#kgb)
-  * [WarCraft — Orcs and Humans](#warcraft---orcs-and-humans)
+  * [WarCraft — Orcs and Humans](#warcraft--orcs-and-humans)
 
 - **Tandy**
   * [688 Attack Sub](#688-attack-sub-1)
   * [Arkanoid](#arkanoid)
-  * [Budokan — The Martial Spirit](#budokan---the-martial-spirit-1)
+  * [Budokan — The Martial Spirit](#budokan--the-martial-spirit-1)
   * [Defender of the Crown](#defender-of-the-crown)
-  * [King's Quest I — Quest for the Crown](#king-s-quest-i---quest-for-the-crown)
-  * [King's Quest II — Romancing the Throne](#king-s-quest-ii---romancing-the-throne)
-  * [Leisure Suit Larry 1 — Land of the Lounge Lizards](#leisure-suit-larry-1---land-of-the-lounge-lizards)
-  * [Manhunter I — New York](#manhunter-i---new-york)
+  * [King's Quest I — Quest for the Crown](#king-s-quest-i--quest-for-the-crown)
+  * [King's Quest II — Romancing the Throne](#king-s-quest-ii--romancing-the-throne)
+  * [Leisure Suit Larry 1 — Land of the Lounge Lizards](#leisure-suit-larry-1--land-of-the-lounge-lizards)
+  * [Manhunter I — New York](#manhunter-i--new-york)
   * [Maniac Mansion](#maniac-mansion)
   * [Maniac Mansion Enhanced](#maniac-mansion-enhanced)
-  * [Police Quest 1 — In Pursuit of the Death Angel](#police-quest-1---in-pursuit-of-the-death-angel)
-  * [Skate or Die!](#skate-or-die-)
-  * [Ski or Die!](#ski-or-die-)
-  * [Space Quest I — The Sarien Encounter (EGA)](#space-quest-i---the-sarien-encounter--ega-)
-  * [Space Quest II — Vohauls Revenge](#space-quest-ii---vohauls-revenge)
+  * [Police Quest 1 — In Pursuit of the Death Angel](#police-quest-1--in-pursuit-of-the-death-angel)
+  * [Skate or Die!](#skate-or-die)
+  * [Ski or Die!](#ski-or-die)
+  * [Space Quest I — The Sarien Encounter (EGA)](#space-quest-i--the-sarien-encounter-ega)
+  * [Space Quest II — Vohauls Revenge](#space-quest-ii--vohauls-revenge)
   * [Zak McKracken and the Alien Mindbenders Enhanced](#zak-mckracken-and-the-alien-mindbenders-enhanced)
 
 - **Creative Music System (CMS)**
-  * [Budokan — The Martial Spirit](#budokan---the-martial-spirit-2)
-  * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1---the-colonel-s-bequest)
-  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the--ega--1)
+  * [Budokan — The Martial Spirit](#budokan--the-martial-spirit-2)
+  * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1--the-colonel-s-bequest)
+  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the-ega-1)
   * [Times of Lore](#times-of-lore)
   * [EcoQuest](#ecoquest)
 
@@ -64,7 +64,7 @@
   * [Pinball Dreams](#pinball-dreams)
 
 - **Gravis Ultrasound**
-  * [Dark Sun — Shattered Lands](#dark-sun---shattered-lands)
+  * [Dark Sun — Shattered Lands](#dark-sun--shattered-lands)
 
 </details>
 
@@ -366,19 +366,6 @@ chorus = normal
 mixer fm 150 sb 70 /noshow
 ```
 
-## Space Quest III — The Pirates of Pestulon
-
-```ini
-[sblaster]
-sbtype = sbpro1
-sbfilter = auto
-opl_filter = off
-
-[mixer]
-reverb = small
-chorus = subtle
-```
-
 ## Quest for Glory II — Trial by Fire
 
 ```ini
@@ -390,6 +377,19 @@ sbfilter = auto
 crossfeed = on
 reverb = large
 chorus = strong
+```
+
+## Space Quest III — The Pirates of Pestulon
+
+```ini
+[sblaster]
+sbtype = sbpro1
+sbfilter = auto
+opl_filter = off
+
+[mixer]
+reverb = small
+chorus = subtle
 ```
 
 ## Ultima Underworld — The Stygian Abyss
