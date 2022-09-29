@@ -167,7 +167,7 @@ To mimick Retroarch etc it might be interesting to have a default map file that 
 [[Top]]
 
 ---
-[ah]: https://user-images.githubusercontent.com/8100500/193018546-87e2399f-3120-47a8-b35a-bd1deb0b3b0a.png
+
 [360 controller]: https://user-images.githubusercontent.com/8100500/192973272-2610be94-f176-4fd9-81a4-8a4b776495e9.png
 [Config file examples]: Config-file-examples#introduction
 [DOS]: https://en.wikipedia.org/wiki/DOS
