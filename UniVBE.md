@@ -21,7 +21,7 @@ Many video cards in the beginning came with either none, feature-missing or bugg
 
 UniVBE's relevance vanished when video cards' VESA implementations improved over time. DOSBox' VESA implementation is on par with the latest standards so there is nearly no need for UniVBE anymore.
 
-Some UniVBE versions are known for introducing new bugs instead of fixing them...
+Some UniVBE versions are known for introducing new bugs instead of fixing them... :shrug:
 
 [[Top]]
 
