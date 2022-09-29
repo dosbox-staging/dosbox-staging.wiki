@@ -138,7 +138,6 @@ In Global config file `dosbox-staging.conf`:
 ```ini
 [joystick]
 joysticktype = hidden
-timed = false
 ```
 
 In `doom.conf`:
@@ -149,10 +148,6 @@ capture_mouse = nomouse
 ```
 
 **You will now be able to enjoy DOOM with your controller.**
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/8100500/193007605-c6809d5c-d07f-419e-aedf-061b2bc70d89.png">
-</p>
 
 [[Top]]
 
