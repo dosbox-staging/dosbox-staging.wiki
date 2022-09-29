@@ -6,6 +6,7 @@
   - [Xbox](#xbox)
   - [PlayStation](#playStation)
 - [Preconfigured _map_ files](#preconfigured-map-files)
+  - [Example](#example)
 
 </details>
 
@@ -25,7 +26,7 @@ Archives containing [preconfigured _map_ files](#preconfigured-map-files) for ma
 ---
 # Layouts
 
-The below layouts are shared as reference and to ensure consistency across _map_ files and configurations.
+The below layouts are shared as reference to ensure consistency across _map_ files and configurations.
 
 ### Xbox
 
@@ -47,7 +48,7 @@ edit global.conf or game.conf to "hide" joystick and point to proper map
 ---
 # Bindings
 
-Keymapper is used to bind specific keys (or combination of keys) of the keyboard to buttons of a controller. To keep track of the bindings a _map_ file is created. Even if it's possible to assign everything from the Keymapper GUI (`Ctrl+F1` or `Cmd+F1` on macOS) some users will find it easier and quickier to edit _map_ files directly. You can open that file with any text editor and see that it's simply a matter of assigning a key (left) to a button (far right). For instance if you'd like to bind the **Select** button of your first Xbox controller to the **Esc** key edit the line in your _map_ file this way:
+Keymapper is used to bind specific keys (or combination of keys) to buttons of a controller. To keep track of the bindings a _map_ file is created. Even if it's possible to assign everything from the Keymapper GUI (`Ctrl+F1` or `Cmd+F1` on macOS) some users will find it easier and quickier to edit _map_ files directly. You can open that file with any text editor and see that it's simply a matter of assigning a key (left) to a button (far right). For instance if you'd like to bind the **Select** button of your first Xbox controller to the **Esc** key edit the line in your _map_ file this way:
 
 ```
 key_esc "key 41" "stick_0 button 6"
@@ -115,21 +116,49 @@ Provided as reference and to help users using same OS/controller to setup their 
 ---
 # Preconfigured _map_ files
 
-The following archives are provided as-is for users sharing same OS/controller. All you have to do is to extract the file(s) you're interested in, copy it over to your environment and edit your config file accordingly. Even if you don't share the same bindings those files could be handy to check which buttons are used by a specific game so that you don't need to refer to the game's manual.
+The following archives are provided as-is for users sharing same OS/controller. All you have to do is to extract the file(s) you're interested in, copy it over to your environment and edit your game's config file accordingly. Even if you don't share the same bindings those files could be handy to check which buttons are used by a specific game so that you don't need to refer to the game's manual.
 
-GNU/Linux + Xbox One controller: [xobx_maps.zip]
+* **GNU/Linux + Xbox One controller**: [xbox_maps.zip]
+
+## Example
+
+Let's play some DOOM with a controller. Download the archive matching your setup and extract `doom.map` to a specific dir as explained in the [section above](#configure-games). Then simply ensure the following parameters are set.
+
+Note: it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
+
+In your Global config file `dosbox-staging.conf`:
+```ini
+[joystick]
+joysticktype = hidden
+timed = false
+```
+
+In your `doom.conf`:
+```ini
+[sdl]
+mapperfile = /path/to/maps/doom.map
+capture_mouse = nomouse
+```
+You will now be able to enjoy some DOOM with your controller.
+
+<p align="center">
+  <img src=[ouchface]">
+</p>
 
 [[Top]]
 
 ---
 
 [360 controller]: https://user-images.githubusercontent.com/8100500/192973272-2610be94-f176-4fd9-81a4-8a4b776495e9.png
+[Config file examples]: Config-file-examples#introduction
 [DOS]: https://en.wikipedia.org/wiki/DOS
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
 [DualShock3]: https://user-images.githubusercontent.com/8100500/192993662-ac5f5478-bc18-4170-b0e8-8b9010e3a9bf.png
+[FAQ]: FAQ#configuration
+[ouchface]: https://user-images.githubusercontent.com/8100500/193007605-c6809d5c-d07f-419e-aedf-061b2bc70d89.png
 [Top]: Keymapper
 [xpadneo]: https://github.com/atar-axis/xpadneo
-[xobx_maps.zip]: https://github.com/dosbox-staging/dosbox-staging/files/9673389/xobx_maps.zip
+[xbox_maps.zip]: https://github.com/dosbox-staging/dosbox-staging/files/9673389/xobx_maps.zip
 [xbox_dpad_up]: https://user-images.githubusercontent.com/8100500/192224045-7fec67e0-b611-4282-b201-030a654defe7.png
 [xbox_dpad_down]: https://user-images.githubusercontent.com/8100500/192224686-8a44d03b-af63-44b7-8f63-da27d3ab808d.png
 [xbox_dpad_left]: https://user-images.githubusercontent.com/8100500/192224705-697ceda1-204d-4099-a765-e9e95b2140c3.png
