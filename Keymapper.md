@@ -5,6 +5,7 @@
 - [Layouts](#layouts)
   - [Xbox](#xbox)
   - [PlayStation](#playStation)
+- [Configuration](#configuration)
 - [Preconfigured _map_ files](#preconfigured-map-files)
   - [Example](#example)
 - [Default _map_ file](#default-map-file)
@@ -39,7 +40,7 @@ The below layouts are shared as reference to ensure consistency across _map_ fil
 [[Top]]
 
 ---
-# Configure games
+# Configuration
 create specific dir next to others as explained in Get started.
 copy map files there
 edit global.conf or game.conf to "hide" joystick and point to proper map
@@ -119,7 +120,7 @@ Provided as reference and to help users using same OS/controller to setup their 
 
 The following archives are provided as-is for users sharing same OS/controller. All you have to do is to extract the file(s) you're interested in, copy it over to your environment and edit your game's config file accordingly. Even if you don't share the same bindings those files could be handy to check which buttons are used by a specific game so that you don't need to refer to the game's manual.
 
-* **GNU/Linux + Xbox One controller**: [xbox_maps.zip] (those _map_ files come with **Select+Start** combo to exit mimicking **Ctrl+F9**)
+* **GNU/Linux + Xbox One controller**: [xbox_maps.zip] (_map_ files come with **Select+Start** combo mimicking **Ctrl+F9**)
 
 ## Example
 
