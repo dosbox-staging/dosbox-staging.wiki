@@ -15,7 +15,7 @@
   * [Indiana Jones and the Last Crusade (EGA)](#indiana-jones-and-the-last-crusade-ega)
   * [Laser Squad](#laser-squad)
   * [Prince of Persia](#prince-of-persia)
-  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the-ega)
+  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island-the-ega)
   * [Ultima VI — The False Prophet](#ultima-vi--the-false-prophet)
   * [Vinyl Goddess from Mars](#vinyl-goddess-from-mars)
   * [X-COM — UFO Defense](#x-com--ufo-defense)
@@ -56,7 +56,7 @@
 - **Creative Music System (CMS)**
   * [Budokan — The Martial Spirit](#budokan--the-martial-spirit-2)
   * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1--the-colonel-s-bequest)
-  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island--the-ega-1)
+  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island-the-ega-1)
   * [Times of Lore](#times-of-lore)
   * [EcoQuest](#ecoquest)
 
