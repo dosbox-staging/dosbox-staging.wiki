@@ -19,7 +19,11 @@
 
 Keymapper can be very useful for assigning buttons of your controller(s) to specific keys. A common use-case is to play some keyboard-only game with a controller. That way if you're using a frontend and/or play from a couch Keymapper allows you to have a more console-like experience. Simply start your favorite game, have fun and then close it without typing any command whatsoever or even touching a keyboard.
 
-The main issue with Keymapper is that it can be daunting at first. DOSBox Staging comes with [documentation] (refer to section 7) which explains how it works. This page is intended to assist users to setup their [DOS] games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense. 
+The main issue with Keymapper is that it can be daunting at first. DOSBox Staging comes with [documentation] (refer to section 7) which explains how it works. This page is intended to assist users to setup their [DOS] games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png">
+</p>
 
 Archives containing [preconfigured _map_ files](#preconfigured-map-files) for many games are also provided. Just copy them into your DOSBox Staging environment, edit your game's config and you're all set (assuming users have same controller as the _map_ file).
 
