@@ -24,7 +24,7 @@ On macOS, use Command+F<key> instead of Ctrl+F<key>, and the Option key instead 
 
 [[Reference#1]] | [[Reference#2]]
 
-[[Top]]
+[Top]
 ---
 
 [Keymapper]: Keymapper
