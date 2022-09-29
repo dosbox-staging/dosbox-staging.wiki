@@ -217,7 +217,7 @@ To go further you could try adding extra [utilities] or check the [DOS/32A] exte
 [global config file examples]: Config-file-examples#global-config-files-for-various-systems
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
-[mapper]: Special-Keys
+[mapper]: Keymapper
 [MIDI]: MIDI
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
