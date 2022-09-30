@@ -110,10 +110,15 @@ Provided as reference and to help users using same OS/controller to setup their 
 | Name    | A | B | X | Y |
 | Binding | `stick_0 button 0` | `stick_0 button 1` | `stick_0 button 2` | `stick_0 button 3` |
 
-| Button  | ![l1][xbox_l1] | ![r1][xbox_r1] | ![l2][xbox_l2] | ![r2][xbox_r2] | ![l3][xbox_l3] | ![r3][xbox_r3] |
-|     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |    :---:      |    :---:      |
-| Name    | L1/Left Bumper | R1/Right Bumper | L2/Left Trigger | R2/Right Trigger | L3/Left Stick button | R3/Right Stick button |
-| Binding | `stick_0 button 4` | `stick_0 button 5` | `stick_0 axis 2 2` | `stick_0 axis 5 2` | `stick_0 button 9` | `stick_0 button 10` |
+| Button  | ![l1][xbox_l1] | ![r1][xbox_r1] | ![l2][xbox_l2] | ![r2][xbox_r2] |  
+|     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
+| Name    | L1/Left Bumper | R1/Right Bumper | L2/Left Trigger | R2/Right Trigger |
+| Binding | `stick_0 button 4` | `stick_0 button 5` | `stick_0 axis 2 2` | `stick_0 axis 5 2` |
+
+| Button  | ![l3][xbox_l3] | ![r3][xbox_r3] |
+|     :---:    |     :---:      |     :---:      |
+| Name    | L3/Left Stick button |  R3/Right Stick button |
+| Binding | `stick_0 button 9` | `stick_0 button 10` |
 
 </details>
 
