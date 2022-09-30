@@ -185,7 +185,7 @@ C&C.EXE
 EXIT
 ```
 
-You can see there are two [`IMGMOUNT`] commands meaning we are telling DOSBox Staging to mount each CD image to a specific virtual CD-Rom drive (`D:` and `E:`). [Command & Conquer] does support multiple CD-Rom drives hence we are taking advantage of that. The game will never ask us to swap discs.
+You can see there are two [`IMGMOUNT`] commands meaning we are telling DOSBox Staging to mount each CD image to a dedicated virtual CD-Rom drive (`D:` and `E:`). [Command & Conquer] does support multiple CD-Rom drives hence we are taking advantage of that. The game will never ask us to swap discs.
 
 You are all set. Now anytime you want to run this game just type:
 
