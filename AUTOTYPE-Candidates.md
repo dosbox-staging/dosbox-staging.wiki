@@ -1,10 +1,15 @@
-Depending on the keyboard layout set up in `dosbox-staging.conf` (e.g. `keyboardlayout = fr` instead of `auto`), some keys might not be interpreted as expected. For instance, the number `1` might be wrongly interpreted as another character depending on the layout. Therefore, don't forget to use the `capslock` or `numlock` commands _(TODO: this needs some further explanation)_.
+# Note in case of issue
 
-Example for Civilization using French keyboard layout (`keyboardlayout = fr`):
+Keep in mind that if you decide to pick a specific keyboard layout in `dosbox-staging.conf` (e.g. `keyboardlayout = fr` instead of `auto`), keys will be interpreted as expected. Some games or applications may not like that if they expect English/QWERTY characters!
 
-```
+Meaning for instance, the number `1` or the letter `a` from a French keyboard (AZERTY) can be wrongly interpreted as other characters by some game/application working only in English (QWERTY). The `capslock` or `numlock` commands can be handy in this specific case. But in general in case of issue make sure your layout is not confusing the game/application by sending the wrong characters.
+
+Example for Sid Meier's Civilization using a French keyboard layout (`keyboardlayout = fr`):
+
+```console
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
+---
 
 | Game  | Screenshot | Comments  | AUTOTYPE arguments |
 |:---|---|:---|:---|
