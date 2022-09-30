@@ -1,5 +1,3 @@
-# Default binding
-
 | Key | Action |
 | --- | --- |
 | ALT+ENTER 	| Switch to full-screen (and back) |
@@ -22,13 +20,16 @@
 
 On macOS, use Command+F<key> instead of Ctrl+F<key>, and the Option key instead of the Alt key. If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to `System Preferences > Keyboard`, going to the Keyboard area, and checking the `Use all F1, F2, etc` box. 
 
-[[Reference#1]] | [[Reference#2]]
+## References
+
+* [[Reference #1]] 
+* [[Reference #2]]
 
 [[Top]]
 
 ---
 
 [Keymapper]: Keymapper
-[Reference#1]: https://github.com/dosbox-staging/dosbox-staging/pull/697
-[Reference#2]: https://github.com/dosbox-staging/dosbox-staging/issues/585
+[Reference #1]: https://github.com/dosbox-staging/dosbox-staging/pull/697
+[Reference #2]: https://github.com/dosbox-staging/dosbox-staging/issues/585
 [Top]: Special-Keys
