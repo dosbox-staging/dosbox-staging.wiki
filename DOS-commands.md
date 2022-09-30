@@ -23,13 +23,11 @@ Some immediate use-cases include:
 
 It allows for delaying input by any number of fractional seconds, likewise the pacing between keystrokes can be customized. It uses the comma `,` to allow for additional delays similar to modern phone numbers.
 
-It uses `key_*` names as defined by the mapper to avoid using SDL scancode, which are unstable across platforms<sup>1</sup>. It also uses the mapper names to use any custom key bindings the user's defined.
+It uses `key_*` names as defined by the [Keymapper] to avoid using [SDL scancode], which are unstable across platforms. It also uses the [Keymapper] names to use any custom key bindings the user's defined.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/1557255/78324457-9a3cb480-7529-11ea-8098-dbef6578d9aa.png">
 </p>
-
-[1] https://wiki.libsdl.org/SDL_GetScancodeName
 
 _**Warning**_: "The returned name is by design not stable across platforms, e.g. the name for `SDL_SCANCODE_LGUI` is "Left GUI" under Linux but "Left Windows" under Microsoft Windows, and some scancodes like `SDL_SCANCODE_NONUSBACKSLASH` don't have any name at all. There are even scancodes that share names, e.g. `SDL_SCANCODE_RETURN` and `SDL_SCANCODE_RETURN2` (both called "Return"). This function is therefore unsuitable for creating a stable cross-platform two-way mapping between strings and scancodes."
 
@@ -41,7 +39,7 @@ There's an external program called [`SCANCODE`] written by Bret Johnson. As `AUT
 
 Usage of [`SCANCODE`] with [KGB] (re-released as Conspiracy) illustrated below. Just ensure to have the executable accessible in the `PATH`.
 
-```
+```ini
 [autoexec]
 SCANCODE.COM D2.61 Escape D1.61 Enter D4.44 Enter Enter
 CALL CONSP.BAT
@@ -56,7 +54,7 @@ CALL CONSP.BAT
 Displays a list of files and subdirectories from a directory. It is one of the basic commands to help navigate the file system.
 
 ## Usage
-``` 
+```ini
 DIR [drive:][path][filename] [/[W|B]] [/P] [/[AD]|[A-D]] [/O[-][N|E|S|D]]
 
 [drive:][path][filename]       Specifies drive, directory, and/or files to list.
@@ -144,6 +142,8 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 [`DIR`]: #dir
 [GNU]: https://www.gnu.org/
 [GNU `ls`]: https://en.wikipedia.org/wiki/Ls
+[Keymapper]: Keymapper
 [KGB]: https://en.wikipedia.org/wiki/KGB_(video_game)
 [`SCANCODE`]: http://bretjohnson.us/index.htm
+[SDL scancode]: https://wiki.libsdl.org/SDL_GetScancodeName
 [Top]: DOS-Commands
