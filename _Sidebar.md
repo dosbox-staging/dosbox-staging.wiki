@@ -11,6 +11,7 @@
 * [Config File Examples](Config-file-examples)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Instant Launch](Instant-Launch)
+* [Keymapper](Keymapper)
 * [MIDI](MIDI)
 * [Sound Cards](Sound-Cards)
 * [UniVBE](UniVBE)
