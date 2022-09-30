@@ -11,7 +11,6 @@
 - [Configuration](#configuration)
 - [Preconfigured _mapperfiles_](#preconfigured-mapperfiles)
   - [Example](#example)
-- [Default _mapperfile_](#default-mapperfile)
 
 </details>
 
@@ -154,7 +153,7 @@ mapperfile = /path/to/maps/game.map
 capture_mouse = nomouse
 ```
 
-**Note:** mouse is completely disabled on point 3 above. This to be sure there's no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful not to touch the analog stick while in the game. The _mapperfiles_ provided take care of this case typically by assigning keys to D-Pad only.
+**Note:** mouse is completely disabled on point 3 above. This to be sure there's no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful not to touch the analog stick while in the game. The _mapperfiles_ provided take care of this case typically by assigning keys to D-Pad only and nothing to left analog stick.
 
 [[Top]]
 
@@ -166,6 +165,7 @@ DOSBox Staging bundles preconfigured _mapperfiles_ under the `resources` directo
 * **GNU/Linux + Xbox controller**: [xbox_maps.zip]
 
 **Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to **Ctrl+F9**. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no "Quit Game" as a menu option!
+
 **Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to **Esc** and **Start/Menu** bound to **Enter**. Also **L3 or R3** are usually bound to the letter "y" whenever possible. This is useful for games asking for a confirmation to quit (eg. DOOM).
 
 ## Example
@@ -187,7 +187,7 @@ mapperfile = xbox/doom.map
 capture_mouse = nomouse
 ```
 
-You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** (bound to **Esc**) will bring the main menu, **Start/Menu** (bound to **Enter**) will select any menu item. In game, the left analog stick controls the DOOM Guy, **A** to fire weapon (bound to **ctrl**), **B** to open doors/push buttons (bound to **space**), bumpers to strafe left/right (bound to **comma/period**), left trigger/L2 to bring the overhead map (bound to **tab**) and right trigger/R2 to run (bound to **shift**). Last you can select any weapon by using **D-Pad** and **right analog stick** directions. Each direction is bound to a number/weapon. When you quit the game **L3** will come in handy as it's bound to "y" allowing to close DOOM properly.
+You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** (bound to **Esc**) will bring the main menu, **Start/Menu** (bound to **Enter**) will select any menu item. In game, the left analog stick controls the DOOM Guy, **A** to fire weapon (bound to **ctrl**), **B** to open doors/push buttons (bound to **space**), **bumpers** to strafe left/right (bound to **comma/period**), **left trigger/L2** to bring the overhead map (bound to **tab**) and **right trigger/R2** to run (bound to **shift**). Last you can select any weapon by using **D-Pad** and **right analog stick** directions. Each direction is bound to a number/weapon. When you quit the game **L3** will come in handy as it's bound to "y" allowing DOOM to close properly.
 
 [[Top]]
 
