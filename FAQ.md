@@ -214,6 +214,8 @@ To setup DOSBox Staging to use a specific language simply edit your global confi
 language = de
 ```
 
+Translations files can be found under the `resources` directory.
+
 [[Top]]
 
 ---
