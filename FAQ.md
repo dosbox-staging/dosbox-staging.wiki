@@ -19,6 +19,7 @@
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
   - [`PATH` command](#path-command)
+  - [Translations](#translations)
 
 </details>
 
@@ -202,13 +203,24 @@ set PATH=u:\;%PATH%
 ```
 Binaries located in the [`U:` drive] will take precedence over any other locations.
 
+## Translations
+
+DOSBox Staging bundles the following translations: Dutch, French, German, Italian, Polish, Russian and Spanish. Thanks to the @translations team! Any help always welcome to improve the current ones or to add more.
+
+To setup DOSBox Staging to use a specific language simply edit your global config file (`dosbox-staging.conf`):
+```ini
+[dosbox]
+# de, en, es, fr, it, nl, pl, and ru
+language = de
+```
+
 [[Top]]
 
 ---
 
 [`DIR`]: DOS-commands#dir
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
-[key-combination]: Special-Keys#default-binding
+[key-combination]: Special-Keys
 [RAMA]: https://en.wikipedia.org/wiki/Rama_(video_game)
 [README]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [Top]: FAQ
