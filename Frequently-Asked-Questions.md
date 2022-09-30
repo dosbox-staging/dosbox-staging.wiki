@@ -225,6 +225,6 @@ Translations files are located under the `resources` directory.
 [key-combination]: Special-Keys
 [RAMA]: https://en.wikipedia.org/wiki/Rama_(video_game)
 [README]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
-[Top]: FAQ
+[Top]: Frequently-Asked-Questions
 [`U:` drive]: Add-Utilities#u-drive
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
