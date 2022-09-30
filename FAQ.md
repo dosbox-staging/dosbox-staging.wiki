@@ -133,13 +133,13 @@ DOS video mode > SW Scaler > HW Processing `output=` > Host output `texture_rend
 
 ### What's considered the best generic choice
 
-If you don't care about `glshaders` and prefer sharp pixels, then `output = texturenb` and `texture_renderer = auto` is universally compatible across platforms (macOS, Pi, Window, Linux, and even others). This works great on everything we've thrown at it.
+If you don't care about `glshaders` and prefer sharp pixels, then `output = texturenb` and `texture_renderer = auto` is universally compatible across platforms (macOS, RPi, Window, GNU/Linux, and even others). This works great on everything we've thrown at it.
 
 ... But if you want shaders, then use `output = openglnb` and `texture_renderer = auto`.
 
 Additionally, you can switch from `nb` to `pp`, if you want pixel perfect (in both scenarios).
 
-### Does that mean `output = texturenb` with `texture_renderer = opengl` is the same as just having `output = opengnb`?
+### Does that mean `output = texturenb` with `texture_renderer = opengl` is the same as just having `output = openglnb`?
 
 * Yes, in that both images will be scaled to nearest neighbour.
 * No, in that `output = opengl` means the DOS output will be processed using OpenGL routines, and the selected `glshader` will be applied. Whereas `output = texture` means the DOS output will be processed using SDL's routines, so `glshaders` won't be applied.
