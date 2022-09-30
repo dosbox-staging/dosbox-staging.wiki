@@ -7,7 +7,7 @@
   - [PlayStation](#playStation)
 - [Bindings](#bindings)
   - [Find buttons references](#find-buttons-references)
-  - [Xbox bindings](#xbox-bindings)
+  - [Controller bindings](#controller-bindings)
 - [Configuration](#configuration)
 - [Preconfigured _mapperfiles_](#preconfigured-mapperfiles)
   - [Example](#example)
@@ -95,7 +95,7 @@ Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7: 
 **6:on**  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
 ```
 
-## Xbox bindings
+## Controller bindings
 
 Provided as reference and to help users using same OS/controller to edit their _mapperfiles_. If you're using the same controller you shouldn't have to go through running the `jstest` utility mentioned above. It's also useful for making sure users are talking about the same buttons/names.
 
@@ -173,7 +173,7 @@ capture_mouse = nomouse
 ---
 # Preconfigured _mapperfiles_
 
-DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` directory. The following archives are also provided below. All you have to do is to edit your game's config file accordingly. Even if you don't have the same controller those files could be handy to check which keys are used by a game. Therefore no need to refer to the game's manual.
+DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` directory. The same files can be obtained from the archives below. All you have to do is to edit your game's config file accordingly. Even if you don't have the same controller those files could be handy to check which keys are used by a game. Therefore no need to refer to the game's manual.
 
 * **GNU/Linux + Xbox controller**: [xbox_maps.zip]
 
