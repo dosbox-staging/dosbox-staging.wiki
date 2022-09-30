@@ -1,4 +1,4 @@
-Below is a list of games that reverse the stereo channels due to bugs in their sound driver implementations. These are easily fixed by setting the lineout mode of the affected channels to `reverse` via `MIXER` commands (also see [here](Sound-issues#reverse-stereo)).
+Herafter a list of games that reverse the stereo channels due to bugs in their sound driver implementations. These can be easily fixed by setting the lineout mode of the affected channels to `reverse` via `MIXER` commands as described [here].
 
 |     Game    |  Status | `SB16.DIG` location | Comments |
 |    :---:    | :---:   |     :---:     |  :---:     |
@@ -23,3 +23,5 @@ Below is a list of games that reverse the stereo channels due to bugs in their s
 | X-Men: Children of the Atom | ✔️ |  `<gamedir>/` |
 
 ---
+
+[here]: Sound-issues#reverse-stereo
