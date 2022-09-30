@@ -1,7 +1,7 @@
 <details>
   <summary>Table of index (click to expand)</summary>
 
-- [CD Audio too loud/can't hear sound effects](#cd-audio-too-loudcant-hear-sound-effects)
+- [CD Audio too loud/can't hear sound effects](#cd-audio-too-loud--cant-hear-sound-effects)
 - [HMI setup with GUS](#hmi-setup-with-gus)
 - [Reverse stereo](#reverse-stereo)
 - [Sound Blaster-specific](#sound-blaster-specific)
@@ -45,7 +45,7 @@ After this the setup utility should automatically detect GUS at port 240.
 ---
 # Reverse stereo
 
-In some games, the stereo channels are reversed probably due to a coding error in the game's audio driver. The easiest way to fix this is to change the lineout mode of the affected audio channels to `reverse` with a `MIXER` command. The following can be added to any [autoexec] section for instance.
+In some games, the stereo channels are reversed probably due to a coding error in the game's audio driver. The easiest way to fix this is to change the lineout mode of the affected audio channels to `reverse` with a `MIXER` command. The following line can be added to the `[autoexec]` section of an affected game.
 
 ```ini
 mixer sb reverse
@@ -79,7 +79,7 @@ Some games do require specific sound drivers to run properly. Therefore, if you'
 
 [games that play 16-bit audio]: Games-that-play-16-bit-audio
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
-[list of reversed stereo games]: Reversed-Stereo
+[list of games]: Reverse-Stereo
 [swapfix]: https://www.vogons.org/viewtopic.php?p=204889#p204889
 [Top]: Sound-issues
 [Wipeout]: https://en.wikipedia.org/wiki/Wipeout_(video_game)
