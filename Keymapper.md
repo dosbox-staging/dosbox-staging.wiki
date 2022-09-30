@@ -168,7 +168,7 @@ DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` dire
 
 **Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to **Ctrl+F9**. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no "Quit Game" as a menu option!
 
-**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to **Esc** and **Start/Menu** bound to **Enter**. Also **L3 or R3** are usually bound to the letter "y" whenever possible. This is useful for games asking for a confirmation to quit (eg. DOOM).
+**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to **Esc** and **Start/Menu** bound to **Enter**. Also **L3 or R3** are usually bound to the letter "y" whenever possible. This is useful for games asking for a confirmation to quit (eg. Hexen).
 
 ## Example
 
