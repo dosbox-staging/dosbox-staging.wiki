@@ -6,11 +6,12 @@
   - [Xbox](#xbox)
   - [PlayStation](#playStation)
 - [Bindings](#bindings)
-  - [Xbox controller](#xbox-controller)
+  - [Find buttons references](#find-buttons-references)
+  - [Xbox bindings](#xbox-bindings)
 - [Configuration](#configuration)
-- [Preconfigured _map_ files](#preconfigured-map-files)
+- [Preconfigured _mapperfiles_](#preconfigured-mapperfiles)
   - [Example](#example)
-- [Default _map_ file](#default-map-file)
+- [Default _mapperfile_](#default-mapperfile)
 
 </details>
 
@@ -23,18 +24,18 @@ Keymapper can be very useful for assigning buttons of your controller(s) to spec
   <img src="https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png">
 </p>
 
-The main issue with Keymapper is that it can be daunting at first. DOSBox Staging comes with [documentation] (refer to section 7) which explains how it works. This page is intended to assist users to setup their [DOS] games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense.
+The main issue with Keymapper is that it can be daunting at first. DOSBox Staging's [documentation] (refer to section 7) explains how it works. In addition, this page is intended to assist users to setup their [DOS] games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense.
 
-Archives containing [preconfigured _map_ files](#preconfigured-map-files) for many games are also provided. Just copy them into your DOSBox Staging environment, edit your game's config and you're all set (assuming users have same controller as the _map_ file).
+DOSBox Staging bundles preconfigured _mapperfiles_ for many games and archives including the same content are also provided in the [section](#preconfigured-mapperfiles) below. Just edit your game's config to point to the _mapperfile_ and you are all set.
 
-**Note: feel free to participate by sharing your own _map_ files for various controllers.**
+**Note: feel free to participate by sharing your _mapperfiles_ for other controllers or by improving the existing ones.**
 
 [[Top]]
 
 ---
 # Layouts
 
-The below layouts are shared as reference to ensure consistency across _map_ files and configurations.
+The below layouts are shared as references to ensure consistency across configurations.
 
 ### Xbox
 
@@ -48,13 +49,17 @@ The below layouts are shared as reference to ensure consistency across _map_ fil
 ---
 # Bindings
 
-Keymapper is used to bind specific keys (or combination of keys) to buttons of a controller. To keep track of the bindings a _map_ file is created. Even if it's possible to assign everything from the Keymapper GUI (`Ctrl+F1` or `Cmd+F1` on macOS) some users will find it easier and quickier to edit _map_ files directly. You can open that file with any text editor and see that it's simply a matter of assigning a key (left) to a button (far right). For instance if you'd like to bind the **Select** button of your first Xbox controller to the **Esc** key edit the line in your _map_ file this way:
+Keymapper is used to bind specific keys (or combination of keys) to buttons of a controller. To keep track of the bindings a _mapperfile_ is created. Even if it's possible to assign everything from the Keymapper GUI (`Ctrl+F1` or `Cmd+F1` on macOS) some users will find it easier and quickier to edit _mapperfiles_ directly. 
+
+You can open such file with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance if you'd like to bind the **Select/View** button of your first Xbox controller to the **Esc** key edit the following line in your _mapperfile_ this way:
 
 ```
 key_esc "key 41" "stick_0 button 6"
 ```
 
-Users will have to know the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
+## Find buttons references
+
+To be able to properly edit the _mapperfiles_ users will have to find the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
 
 ```console
 $ jstest /dev/input/js0
@@ -62,10 +67,11 @@ Driver version is 2.1.0.
 Joystick (Xbox Wireless Controller) has 9 axes (X, Y, Z, Rx, Ry, Rz, Hat0X, Hat0Y, (null))
 and 15 buttons (BtnA, BtnB, BtnX, BtnY, BtnTL, BtnTR, BtnSelect, BtnStart, BtnMode, BtnThumbL, BtnThumbR, (null), (null), (null), (null)).
 Testing ... (interrupt to exit)
-Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off  6:off  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
+Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off
+6:off  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
 ```
 
-If user presses the **Select** button a line will be added showing it's bound to button 6.
+If user presses the **Select/View** button a line will be appended showing it's bound to **button 6**.
 
 ```console
 $ jstest /dev/input/js0
@@ -73,16 +79,20 @@ Driver version is 2.1.0.
 Joystick (Xbox Wireless Controller) has 9 axes (X, Y, Z, Rx, Ry, Rz, Hat0X, Hat0Y, (null))
 and 15 buttons (BtnA, BtnB, BtnX, BtnY, BtnTL, BtnTR, BtnSelect, BtnStart, BtnMode, BtnThumbL, BtnThumbR, (null), (null), (null), (null)).
 Testing ... (interrupt to exit)
-Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off  6:off  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
-Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off  **6:on**  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
+Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off
+6:off  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
+Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off
+**6:on**  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
 ```
 
-## Xbox controller
-Provided as reference and to help users using same OS/controller to setup their environment. _Please understand that following bindings listed are subject to change depending on your OS/driver/controller versions_.
+## Xbox bindings
+
+Provided as reference and to help users using same OS/controller to edit their _mapperfiles_. If you're using the same controller you shouldn't have to go through running the `jstest` utility mentioned above. It's also useful for making sure users are talking about the same buttons/names.
+
+**Please understand the following bindings listed here are subject to change depending on your OS/driver/controller versions.**
 
 <details>
   <summary>Xbox bindings (click to expand)</summary>
-
 
 | Button  | ![dpad_up][xbox_dpad_up] | ![dpad_down][xbox_dpad_down] | ![dpad_left][xbox_dpad_left] | ![dpad_right][xbox_dpad_right] |
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
@@ -100,10 +110,10 @@ Provided as reference and to help users using same OS/controller to setup their 
 | Name    |  Right Stick Up | Right Stick Down | Right Stick Left | Right Stick Right |
 | Binding | `stick_0 axis 4 0` | `stick_0 axis 4 1` | `stick_0 axis 3 0` | `stick_0 axis 3 1` |
 
-| Button  | ![select][xbox_select] | ![start][xbox_start] |
-|     :---:    |     :---:      |     :---:      |
-| Name    | Select/View |  Start/Menu | 
-| Binding | `stick_0 button 5` | `stick_0 button 6` |
+| Button  | ![select][xbox_select] | ![start][xbox_start] | ![guide][xbox_guide] |
+|     :---:    |     :---:      |     :---:      |     :---:      |
+| Name    | Back/Select/View |  Start/Menu | Guide/Xbox |
+| Binding | `stick_0 button 5` | `stick_0 button 6` | `stick_0 button 7` |
 
 | Button  | ![a][xbox_a] | ![b][xbox_b] | ![x][xbox_x] | ![y][xbox_y] |
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
@@ -126,49 +136,58 @@ Provided as reference and to help users using same OS/controller to setup their 
 
 ---
 # Configuration
-create specific dir next to others as explained in Get started.
-copy map files there
-edit global.conf or game.conf to "hide" joystick and point to proper map
+
+Provided user does have a _mapperfile_ ready or willing to try one of the many _mapperfiles_ bundled with DOSBox Staging (check under the `resources` directory) the next step is to edit a couple of config files. Objective here is to make DOS to believe user presses keys where in fact those are coming from a controller. **No longer need to go through any joystick calibration process whatsoever!**
+
+To ensure this DOSBox Staging does have a very useful parameter. It allows to _hide_ your controller from DOS. That way your games see no joystick plugged yet users are still able to use their controller. From the game's standpoint it's like user presses keys on a keyboard.
+
+1. Make sure your game is configured to use _**no**_ joystick at all. **Select _keyboard only_ whenever you can.**
+2. Edit your global config file (`dosbox-staging.conf`) or `<game>.conf` to ensure you _hide_ your controller:
+```ini
+[joystick]
+joysticktype = hidden
+```
+3. Point to a _mapperfile_:
+```ini
+[sdl]
+mapperfile = /path/to/maps/game.map
+capture_mouse = nomouse
+```
+
+**Note:** mouse is completely disabled on point 3 above. This to be sure there's no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful not to touch the analog stick while in the game. The _mapperfiles_ provided take care of this case typically by assigning keys to D-Pad only.
 
 [[Top]]
 
 ---
-# Preconfigured _map_ files
+# Preconfigured _mapperfiles_
 
-The following archives are provided as-is for users sharing same OS/controller. All you have to do is to extract the file(s) you're interested in, copy it over to your environment and edit your game's config file accordingly. Even if you don't share the same bindings those files could be handy to check which buttons are used by a specific game so that you don't need to refer to the game's manual.
+DOSBox Staging bundles preconfigured _mapperfiles_ under the `resources` directory. The following archives are also provided as-is. All you have to do is to edit your game's config file accordingly. Even if you don't share the same bindings those files could be handy to check which keys are used by a specific game. No need to refer to the game's manual.
 
-* **GNU/Linux + Xbox One controller**: [xbox_maps.zip] (_map_ files come with **Select+Start** combo mimicking **Ctrl+F9**)
+* **GNU/Linux + Xbox controller**: [xbox_maps.zip]
+
+**Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to **Ctrl+F9**. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no "Quit Game" as a menu option!
+**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to **Esc** and **Start/Menu** bound to **Enter**. Also **L3 or R3** are usually bound to the letter "y" whenever possible. This is useful for games asking for a confirmation to quit (eg. DOOM).
 
 ## Example
 
-Let's play some DOOM with a controller. Download the archive matching your setup and extract `doom.map` to a specific dir as explained in the [section above](#configure-games). Then simply ensure the following parameters are set.
+Let's play some DOOM with a controller. Given the preconfigured _mapperfile_ is bundled with DOSBox Staging as `doom.map` (found in the `resources` directory) simply ensure the following parameters are set.
 
-**Note**: it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
+**Note**: to organize your files it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
 
-In Global config file `dosbox-staging.conf`:
+1. Global config file (`dosbox-staging.conf`):
 ```ini
 [joystick]
 joysticktype = hidden
 ```
 
-In `doom.conf`:
+2. `doom.conf`:
 ```ini
 [sdl]
-mapperfile = /path/to/maps/doom.map
+mapperfile = xbox/doom.map
 capture_mouse = nomouse
 ```
 
-**You will now be able to enjoy DOOM with your controller.**
-
-[[Top]]
-
----
-
-# Default _map_ file
-
-To mimick Retroarch etc it might be interesting to have a default map file that can be used by Staging in case none other is provided. That way you'll still be able to exit a game quickly for instance or use that as a placeholder blah blah
-
-+mapper.map (with select+start combo to exit)
+You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** (bound to **Esc**) will bring the main menu, **Start/Menu** (bound to **Enter**) will select any menu item. In game, the left analog stick controls the DOOM Guy, **A** to fire weapon (bound to **ctrl**), **B** to open doors/push buttons (bound to **space**), bumpers to strafe left/right (bound to **comma/period**), left trigger/L2 to bring the overhead map (bound to **tab**) and right trigger/R2 to run (bound to **shift**). Last you can select any weapon by using **D-Pad** and **right analog stick** directions. Each direction is bound to a number/weapon. When you quit the game **L3** will come in handy as it's bound to "y" allowing to close DOOM properly.
 
 [[Top]]
 
