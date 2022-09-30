@@ -300,10 +300,14 @@
 | Zone 66 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Zork Nemesis | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 
+[[Top]]
+---
+
 [MT-32]: MIDI#roland-mt-32
 [General MIDI]: MIDI#general-midi
 [GUS Native]: Sound-Cards#gus-native-games
 [GUS UltraMID]: Sound-Cards#ultramid-games
+[Top]: Games-with-CD-DA%2C-GUS-and-MIDI-audio
 
 [Al-Qadim]: Config-file-examples#al-qadim-the-genies-curse
 [Doom I]: Config-file-examples#doom
