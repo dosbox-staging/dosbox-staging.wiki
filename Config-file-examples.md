@@ -1175,7 +1175,7 @@ EXIT
 <details>
   <summary>Click to expand!</summary>
 
-``` ini
+```ini
 [cpu]
 core = normal
 cycles = 15000
@@ -1195,7 +1195,7 @@ EXIT
 ---
 
 [`AUTOTYPE`]: AUTOTYPE-Howto
-[FAQ]: FAQ#configuration
+[FAQ]: Frequently-Asked-Questions#configuration
 [General MIDI]: MIDI#general-midi
 [global config file]: #global-config-file
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
