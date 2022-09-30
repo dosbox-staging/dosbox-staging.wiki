@@ -4,11 +4,19 @@ Keep in mind that if you decide to pick a specific keyboard layout in `dosbox-st
 
 Meaning for instance, the number `1` or the letter `a` from a French keyboard (AZERTY) can be wrongly interpreted as other characters by some game/application working only in English (QWERTY). The `capslock` or `numlock` commands can be handy in this specific case. But in general in case of issue make sure your layout is not confusing the game/application by sending the wrong characters.
 
-Example for Sid Meier's Civilization using a French keyboard layout (`keyboardlayout = fr`):
+## Example 
 
+`AUTOTYPE` can bypass the configuration screens from Sid Meier's Civilization by using the following sequence (using a QWERTY/English keyboard layout):
+
+```console
+AUTOTYPE -w 0.5 -p 0.3 1 6 1
+```
+
+The same but this time using a French keyboard layout (`keyboardlayout = fr`):
 ```console
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
+
 ---
 
 | Game  | Screenshot | Comments  | AUTOTYPE arguments |
