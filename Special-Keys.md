@@ -7,6 +7,7 @@
 | CTRL+F5 	| Save a screenshot (goes to capture folder) |
 | CTRL+F6 	| Start/Stop recording sound output to a wave file |
 | CTRL+F7 	| Start/Stop recording video output to a zmbv file |
+| CTRL+F8 	| Mute/Unmute audio |
 | **CTRL+F9** 	| **Shutdown DOSBox Staging** |
 | CTRL+F10 	| Capture/Release the mouse |
 | CTRL+F11 	| Decrease DOSBox Staging cycles (slows down the emulation) |
