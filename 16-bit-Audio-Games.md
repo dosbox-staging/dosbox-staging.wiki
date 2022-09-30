@@ -48,3 +48,5 @@ This is a list of games that need `sbtype = sb16` or `gus = true` to enable 16-b
 # References
 * https://github.com/dosbox-staging/dosbox-staging/issues/407
 * https://www.vogons.org/viewtopic.php?t=54670
+
+---
