@@ -4,7 +4,6 @@
 * [Documentation](https://github.com/dosbox-staging/dosbox-staging/blob/main/README)
 * [FAQ](FAQ)
 * [Tips & Tricks](Tips-&-Tricks)
-* [Translations](Translations)
 
 ### How-to's
 * [Get Started](Get-Started)
