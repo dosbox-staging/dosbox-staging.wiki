@@ -1,3 +1,6 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
 - [Introduction](#introduction)
   - [Motivation](#motivation)
   - [Hardware Accuracy](#hardware-accuracy)
@@ -6,6 +9,8 @@
   - [Credits](#credits)
 - [Audio Comparisons](#audio-comparisons)
   - [Waveform and Channel Comparison (Silverball)](#visual-comparison-silverball)
+
+</details>
 
 ---
 # Introduction
@@ -26,6 +31,8 @@ Addressing some of these involved deviating from the current hardware-accurate i
 _"The pieces of software that people want to enjoy are largely important works of digital art from a bygone era. Art is meant to be enjoyed. Presenting art in a format which is not acceptable in the current day and age is doing the artwork and its creators a great disservice"_ --  **@heydojo**.
 
 To that end, the dosbox-staging project strives to meet today's expectations on modern hardware. If that means not strictly matching original hardware behavior, then we will do so if it stays faithful to the game authors' intentions.
+
+[[Top]]
 
 ---
 # Development
@@ -71,7 +78,9 @@ Those who prioritize hardware complaince above other factors should continue to 
 
 ## Credits
 
-The DOSBox Staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams.  Thank you.  
+The DOSBox Staging project would not have been able to even attempt these admittedly topical adjustments without the huge technical foundation provided by the DOSBox and DOSBox-X teams. Thank you.  
+
+[[Top]]
 
 ---
 # Audio Comparisons
@@ -93,23 +102,23 @@ All tests were performed by only changing the dosbox executable. The same `dosbo
 
 ## Visual comparison (Silverball)
 
-DOSBox-X
+DOSBox-X:
 
-![2020-08-02_01-04](https://user-images.githubusercontent.com/1557255/89118706-a182b900-d45c-11ea-97fa-e8ef1fecc35b.png)
+![Silverball-DOSBox-X]
 
-DOSBox
+DOSBox:
 
-![2020-08-02_01-03_1](https://user-images.githubusercontent.com/1557255/89118704-a0ea2280-d45c-11ea-9a28-a9592f72e2dd.png)
+![Silverball-DOSBox]
 
-DOSBox Staging GUS feature branch:
+DOSBox Staging:
 
-![2020-08-02_01-03](https://user-images.githubusercontent.com/1557255/89118703-a0ea2280-d45c-11ea-8e99-3bfe09d3e9a2.png)
+![Silverball-DOSBox-Staging]
 
- 
+[[Top]]
 
+---
+[Top]: Gravis-UltraSound-Enhancements
 
-
-
-
-
-
+[Silverball-DOSBox-X]: https://user-images.githubusercontent.com/1557255/89118706-a182b900-d45c-11ea-97fa-e8ef1fecc35b.png
+[Silverball-DOSBox]: https://user-images.githubusercontent.com/1557255/89118704-a0ea2280-d45c-11ea-9a28-a9592f72e2dd.png
+[Silverball-DOSBox-Staging]: https://user-images.githubusercontent.com/1557255/89118703-a0ea2280-d45c-11ea-8e99-3bfe09d3e9a2.png
