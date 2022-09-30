@@ -1,10 +1,21 @@
-# Note in case of issue
+# Usage
+
+Please refer to DOSBox Staging [documentation] for more details. `AUTOTYPE` types the button sequence on your behalf, as if entered manually. It can be used to reliably skip intros, answer Q&A style questions that some games ask on startup, or to script a simple demo.
+
+Syntax: 
+```ini
+AUTOTYPE [-list] [-w WAIT] [-p PACE] button_1 [button_2 [...]]
+```
+
+Typing is initially delayed by the `WAIT` time, which defaults to 2 seconds. The delay between keystrokes is defined by the `PACE` time, which defaults to **0.5 second**. The comma character "," adds an extra delay similar to modern phone numbers.
+
+## Note in case of issue
 
 Keep in mind that if you decide to pick a specific keyboard layout in `dosbox-staging.conf` (e.g. `keyboardlayout = fr` instead of `auto`), keys will be interpreted as expected. Some games or applications may not like that if they expect English/QWERTY characters!
 
 Meaning for instance, the number `1` or the letter `a` from a French keyboard (AZERTY) can be wrongly interpreted as other characters by some game/application working only in English (QWERTY). The `capslock` or `numlock` commands can be handy in this specific case. But in general in case of issue make sure your layout is not confusing the game/application by sending the wrong characters.
 
-## Example 
+### Example 
 
 `AUTOTYPE` can bypass the configuration screens from Sid Meier's Civilization by using the following sequence (using a QWERTY/English keyboard layout):
 
@@ -78,4 +89,5 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 
 ---
 
+[documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
 [Top]: AUTOTYPE-Candidates
