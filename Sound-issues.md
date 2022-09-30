@@ -3,7 +3,7 @@
 
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loudcant-hear-sound-effects)
 - [HMI setup with GUS](#hmi-setup-with-gus)
-- [Reversed stereo](#reversed-stereo)
+- [Reverse stereo](#reverse-stereo)
 - [Sound Blaster-specific](#sound-blaster-specific)
 - [Sound drivers](#sound-drivers)
 
@@ -45,13 +45,15 @@ After this the setup utility should automatically detect GUS at port 240.
 ---
 # Reverse stereo
 
-In some games, the stereo channels are reversed probably due to a coding error in the game's audio driver. The easiest way to fix this is to change the lineout mode of the affected audio channels to `reverse` with a `MIXER` command:
+In some games, the stereo channels are reversed probably due to a coding error in the game's audio driver. The easiest way to fix this is to change the lineout mode of the affected audio channels to `reverse` with a `MIXER` command. The following can be added to any [autoexec] section for instance.
 
-`mixer sb reverse`
+```ini
+mixer sb reverse
+```
 
-Another solution is to use a little utility called [swapfix] to patch the game's audio driver.
+An alternative solution is to use a little utility called [swapfix] to patch the game's audio driver.
 
-Here is a [list of games](Reversed-Stereo) affected by the reverse stereo issue.
+Feel free to check the [list of games](Reverse-Stereo) affected by that reverse stereo issue.
 
 [[Top]]
 
