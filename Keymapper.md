@@ -211,7 +211,7 @@ You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** 
 [DOS]: https://en.wikipedia.org/wiki/DOS
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
 [DualShock3]: https://user-images.githubusercontent.com/8100500/192993662-ac5f5478-bc18-4170-b0e8-8b9010e3a9bf.png
-[FAQ]: FAQ#configuration
+[FAQ]: Frequently-Asked-Questions#configuration
 [Top]: Keymapper
 [xpadneo]: https://github.com/atar-axis/xpadneo
 [xbox_maps.zip]: https://github.com/dosbox-staging/dosbox-staging/files/9673389/xobx_maps.zip
