@@ -4,7 +4,7 @@ Please refer to the following Wiki [section] or DOSBox Staging [documentation] f
 
 Keep in mind that if you decide to pick a specific keyboard layout in `dosbox-staging.conf` (e.g. `keyboardlayout = fr`) instead of `auto`, keys will be interpreted as expected. Some games or applications may not like that if they do expect English/QWERTY characters.
 
-Meaning for instance, the number `1` or the letter `a` from a French keyboard (AZERTY) can be wrongly interpreted as other characters by some game/application working only in English (QWERTY). The `capslock` or `numlock` commands can be handy in this specific case. But in general in case of issue make sure your layout is not confusing the game/application by sending the wrong characters.
+For instance, the number `1` or the letter `a` from a French keyboard (AZERTY) can be wrongly interpreted as other characters by some game/application working only in English (QWERTY). The `capslock` or `numlock` commands can be handy in this specific case. But in general in case of issue make sure your layout is not confusing the game/application by sending the wrong characters.
 
 ## Example 
 
