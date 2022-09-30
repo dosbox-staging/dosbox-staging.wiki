@@ -7,6 +7,7 @@
 
 </details>
 
+---
 # Introduction
 
 Windows 3.x is a series of 16-bit operating environments produced by Microsoft for use on personal computers, released from 1990 to 1993.
@@ -15,6 +16,9 @@ The series began with Windows 3.0, which was first sold during May 1990 as a suc
 
 The best version of Windows to run with DOSBox Staging is currently Windows for Workgroups 3.11 (as of version 0.78.0). DOSBox Staging versions prior to 0.78.0 did not support the networking feature of Windows for Workgroups 3.11 unless booted into a disk image.
 
+[[Top]]
+
+---
 # Running Windows 3.1x in high resolutions
 
 ![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
@@ -59,16 +63,23 @@ Internet is full of advice how to set up native Windows 3.x networking so i won'
 
 You need to initialise and start your Windows networking subsystem first. It's not done automatically with Staging but there is a workaround for this.
 
-First you need DEVICE.COM that is pulled from late DR-DOS that is available from [this link](https://anttipeltola.eu/misc/files/DEVICE.COM.zip) (.ZIP).
+First you need `DEVICE.COM` that is pulled from late DR-DOS that is available from [this link](https://anttipeltola.eu/misc/files/DEVICE.COM.zip) (.ZIP).
 
-Make a directory for example C:\CMDTOOLS and extract DEVICE.COM there.
+Make a directory for example `C:\CMDTOOLS` and extract `DEVICE.COM` there.
 
-Make a .BAT file for example NETSTART.BAT in C:\CMDTOOLS
-and paste this into it and save the file:
+Create a `.BAT` file (eg. `NETSTART.BAT`) in `C:\CMDTOOLS` and copy/paste the following to it:
 
+```ini
 @ECHO OFF  
 ECHO Starting Windows networking subsystem...  
 DEVICE C:\WINDOWS\IFSHLP.SYS  
 C:\WINDOWS\NET START  
+```
 
-Now you just have to run NETSTART.BAT to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with AUTOEXEC.BAT may cause problems with games like Crusader: No Remorse for example.
+Now you just have to run `NETSTART.BAT` to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with `AUTOEXEC.BAT` may cause problems with games like Crusader: No Remorse for example.
+
+[[Top]]
+
+---
+
+[Top]: Windows-3.x
