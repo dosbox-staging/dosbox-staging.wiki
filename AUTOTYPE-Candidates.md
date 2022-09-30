@@ -30,6 +30,10 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 
 ---
 
+**Note**: the following list is not exhaustive hence feel free to participate by adding more games. 
+
+`Ctrl+F` comes in handy to search for specific title(s).
+
 | Game  | Screenshot | Comments  | AUTOTYPE arguments |
 |:---|---|:---|:---|
 | 4D Sports Boxing | ![4d](https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png)  | Skip crack  | `-w 1 -p y` |
