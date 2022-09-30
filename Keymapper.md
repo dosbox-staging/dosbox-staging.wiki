@@ -83,32 +83,38 @@ Provided as reference and to help users using same OS/controller to setup their 
 <details>
   <summary>Xbox bindings (click to expand)</summary>
 
-|      Button   |    Name    |    Binding    |
+
+| Button  | ![dpad_up][xbox_dpad_up] | ![dpad_down][xbox_dpad_down] | ![dpad_left][xbox_dpad_left] | ![dpad_right][xbox_dpad_right] |
+|     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
+| Name    | D-pad Up | D-pad Down | D-pad Left | D-pad Right |
+| Binding | `stick_0 hat 0 1` | `stick_0 hat 0 4` | `stick_0 hat 0 8` | `stick_0 hat 0 2` |
+
+
+| Button  | ![left_stick_up][xbox_left_stick_up] | ![left_stick][xbox_left_stick_down] | ![left_stick][xbox_left_stick_left] | ![left_stick][xbox_left_stick_right] | 
+|     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
+| Name    | Left Stick Up | Left Stick Down | Left Stick Left | Left Stick Right |
+| Binding | `stick_0 axis 1 0` | `stick_0 axis 1 1` | `stick_0 axis 0 0` | `stick_0 axis 0 1` |
+
+| Button  | ![right_stick][xbox_right_stick] | ![right_stick][xbox_right_stick] | ![right_stick][xbox_right_stick] | ![right_stick][xbox_right_stick] |
+|     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
+| Name    |  Right Stick Up | Right Stick Down | Right Stick Left | Right Stick Right |
+| Binding | `stick_0 axis 4 0` | `stick_0 axis 4 1` | `stick_0 axis 3 0` | `stick_0 axis 3 1` |
+
+| Button  | ![select][xbox_select] | ![start][xbox_start] |
 |     :---:    |     :---:      |     :---:      |
-| ![dpad_up][xbox_dpad_up] | D-pad Up | `stick_0 hat 0 1` |
-| ![dpad_down][xbox_dpad_down] | D-pad Down | `stick_0 hat 0 4` |
-| ![dpad_left][xbox_dpad_left] | D-pad Left | `stick_0 hat 0 8` |
-| ![dpad_right][xbox_dpad_right] | D-pad Right | `stick_0 hat 0 2` |
-| ![left_stick_up][xbox_left_stick_up] | Left Stick Up | `stick_0 axis 1 0` | 
-| ![left_stick][xbox_left_stick_down] | Left Stick Down | `stick_0 axis 1 1` |
-| ![left_stick][xbox_left_stick_left] | Left Stick Left | `stick_0 axis 0 0` |
-| ![left_stick][xbox_left_stick_right] | Left Stick Right | `stick_0 axis 0 1` |
-| ![right_stick][xbox_right_stick] | Right Stick Up | `stick_0 axis 4 0` |
-| ![right_stick][xbox_right_stick] | Right Stick Down | `stick_0 axis 4 1` |
-| ![right_stick][xbox_right_stick] | Right Stick Left | `stick_0 axis 3 0` |
-| ![right_stick][xbox_right_stick] | Right Stick Right | `stick_0 axis 3 1` |
-| ![l3][xbox_l3] | Left Stick button/L3 | `stick_0 button 9` |
-| ![r3][xbox_r3] | Right Stick button/R3 | `stick_0 button 10` |
-| ![select][xbox_select] | Select/View | `stick_0 button 6` |
-| ![start][xbox_start] | Start/Menu | `stick_0 button 5` |
-| ![a][xbox_a]| A | `stick_0 button 0` |
-| ![b][xbox_b] | B | `stick_0 button 1` |
-| ![x][xbox_x] | X | `stick_0 button 2` |
-| ![y][xbox_y] | Y | `stick_0 button 3` |
-| ![l1][xbox_l1] | L1/Left Bumper | `stick_0 button 4` |
-| ![r1][xbox_r1] | R1/Right Bumper | `stick_0 button 5` |
-| ![l2][xbox_l2] | L2/Left Trigger | `stick_0 axis 2 2` |
-| ![r2][xbox_r2] | R2/Right Trigger | `stick_0 axis 5 2` |
+| Name    | Select/View |  Start/Menu | 
+| Binding | `stick_0 button 5` | `stick_0 button 6` |
+
+| Button  | ![a][xbox_a] | ![b][xbox_b] | ![x][xbox_x] | ![y][xbox_y] |
+|     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
+| Name    | A | B | X | Y |
+| Binding | `stick_0 button 0` | `stick_0 button 1` | `stick_0 button 2` | `stick_0 button 3` |
+
+| Button  | ![l1][xbox_l1] | ![r1][xbox_r1] | ![l2][xbox_l2] | ![r2][xbox_r2] | ![l3][xbox_l3] | ![r3][xbox_r3] |
+|     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |    :---:      |    :---:      |
+| Name    | L1/Left Bumper | R1/Right Bumper | L2/Left Trigger | R2/Right Trigger | L3/Left Stick button | R3/Right Stick button |
+| Binding | `stick_0 button 4` | `stick_0 button 5` | `stick_0 axis 2 2` | `stick_0 axis 5 2` | `stick_0 button 9` | `stick_0 button 10` |
+
 </details>
 
 [[Top]]
