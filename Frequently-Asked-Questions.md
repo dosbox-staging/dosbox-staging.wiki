@@ -38,9 +38,9 @@ No. According to the [README]:
 
 Further reading and comments available in that [discussion](https://www.vogons.org/viewtopic.php?f=31&t=10705).
 
-## `oplrate` and `gusrate` are gone?
+## `oplrate`, `gusrate`, and `tandyrate` are gone?
 
-Means everything except `pcrate` and `tandyrate` is controlled by the mixer rate value. Eventually we will get rid of those too; but need to do the work to confirm we can and that there are no audio regressions.
+Their rates are controlled by the mixer rate, leaving only the `pcrate`, which can be adjusted to avoid harmonics, in rare cases.
 
 ## MIDI
 ### How can I tell what CM32 rom file version I have?
