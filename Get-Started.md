@@ -200,7 +200,8 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
 # Going further
 This tutorial covers the basics of configuring DOSBox Staging for running a game. It gives you recommendations on how to properly organize your DOS environment to keep it clean and easy-to-maintain. Should you want to add more games or applications, all you have to do is to create a new `.conf` file next to the two created above and add lines to tell DOSBox Staging how to run it. Don't forget to override any settings from the **global** config file ([`dosbox-staging.conf`]) to enforce a specific value.
 
-To go further you could try adding extra [utilities] or check the [DOS/32A] extender (which works fine with [Command & Conquer]). Also you might need to assign some keys to your controller/joystick via the [mapper] or configure a [MIDI] device.
+To go further you could try adding extra [utilities] or check the [DOS/32A] extender (which works fine with [Command & Conquer]). Also you might need to assign some keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device. Last be sure to check the [FAQ] which
+contains plenty of useful information.
 
 [[Top]]
 
@@ -213,11 +214,12 @@ To go further you could try adding extra [utilities] or check the [DOS/32A] exte
 [DOS/32A]: DOS-32A-How-To
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [DOSBox Staging's official website]: https://dosbox-staging.github.io/
+[FAQ]: Frequently-Asked-Questions
 [General MIDI]: MIDI#general-midi
 [global config file examples]: Config-file-examples#global-config-files-for-various-systems
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
-[mapper]: Keymapper
+[Keymapper]: Keymapper
 [MIDI]: MIDI
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
