@@ -1194,7 +1194,7 @@ EXIT
 
 ---
 
-[`AUTOTYPE`]: AUTOTYPE-Howto
+[`AUTOTYPE`]: AUTOTYPE-Candidates
 [FAQ]: Frequently-Asked-Questions#configuration
 [General MIDI]: MIDI#general-midi
 [global config file]: #global-config-file
