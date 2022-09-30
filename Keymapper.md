@@ -17,15 +17,15 @@
 ---
 # Introduction
 
-Keymapper can be very useful for assigning buttons of your controller(s) to specific keys. A common use-case is to play some keyboard-only game with a controller. That way if you're using a frontend and/or play from a couch Keymapper allows you to have a more console-like experience. Simply start your favorite game, have fun and then close it without typing any command whatsoever or even touching a keyboard.
+Keymapper can be very useful for assigning buttons of a controller to specific keys. A common use-case is to play some keyboard-only game with a controller. That way if you are using a frontend and/or play from a couch Keymapper allows you to have a console-like experience. Start your favorite game, have fun and then close it without typing any command whatsoever or even touching a keyboard.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png">
 </p>
 
-The main issue with Keymapper is that it can be daunting at first. DOSBox Staging's [documentation] (refer to section 7) explains how it works. In addition, this page is intended to assist users to setup their [DOS] games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense.
+The main issue with Keymapper is that it can be daunting at first. DOSBox Staging's [documentation] (refer to section 7) explains how it works. In addition, this page is intended to assist users to setup their [DOS] games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense. This page also details how to completely bypass any joystick calibration process as well.
 
-DOSBox Staging bundles preconfigured _mapperfiles_ for many games and archives including the same content are also provided in the [section](#preconfigured-mapperfiles) below. Just edit your game's config to point to the _mapperfile_ and you are all set.
+DOSBox Staging now bundles preconfigured _mapperfiles_ for many games and archives containing those files are also provided in the [section](#preconfigured-mapperfiles) below. Just edit your game's config to point to the _mapperfile_ and you are all set.
 
 **Note: feel free to participate by sharing your _mapperfiles_ for other controllers or by improving the existing ones.**
 
@@ -50,10 +50,21 @@ The below layouts are shared as references to ensure consistency across configur
 
 Keymapper is used to bind specific keys (or combination of keys) to buttons of a controller. To keep track of the bindings a _mapperfile_ is created. Even if it's possible to assign everything from the Keymapper GUI (`Ctrl+F1` or `Cmd+F1` on macOS) some users will find it easier and quickier to edit _mapperfiles_ directly. 
 
-You can open such file with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance if you'd like to bind the **Select/View** button of your first Xbox controller to the **Esc** key edit the following line in your _mapperfile_ this way:
+You can open such file with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance if you'd like to bind the **Back/Select/View** button of your first Xbox controller to the **Esc** key edit the following line in your _mapperfile_ this way:
 
-```
+```ini
 key_esc "key 41" "stick_0 button 6"
+```
+
+It's possible to define combination of buttons to act as if two keys are being pressed together. In the example below, the combination **Select+Start** will act as if **Ctrl+F9** are pressed making DOSBox Staging to close immediately (`hand_shutdown` event).
+
+1. Define a Modifier first. **Select** in our case. Modifiers are keys having to be pressed while pressing another to trigger an event.
+```ini
+mod_3 "stick_0 button 6"
+```
+2. Then let's bind **Start** to be pressed altogether with **Select** to trigger the `hand_shutdown` event:
+```ini
+hand_shutdown "key 66 mod1" "stick_0 button 7 mod3"
 ```
 
 ## Find buttons references
