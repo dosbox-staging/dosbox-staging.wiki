@@ -146,21 +146,23 @@ To ensure this DOSBox Staging does have a very useful parameter. It allows to _h
 [joystick]
 joysticktype = hidden
 ```
-3. Point to a _mapperfile_:
+3. Point to a preconfigured _mapperfile_:
 ```ini
 [sdl]
-mapperfile = /path/to/maps/game.map
+mapperfile = xbox/<game>.map
 capture_mouse = nomouse
 ```
 
-**Note:** mouse is completely disabled on point 3 above. This to be sure there's no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful not to touch the analog stick while in the game. The _mapperfiles_ provided take care of this case typically by assigning keys to D-Pad only and nothing to left analog stick.
+**Note #1:** you can point to any absolute path as well. Just go with `mapperfile = /path/to/<game>.map` instead.
+
+**Note #2:** mouse is completely disabled on point 3 above. This to be sure there's no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful _not to touch the analog stick_ while in the game. The _mapperfiles_ provided take care of this case by assigning keys to D-Pad only and nothing to left analog stick.
 
 [[Top]]
 
 ---
 # Preconfigured _mapperfiles_
 
-DOSBox Staging bundles preconfigured _mapperfiles_ under the `resources` directory. The following archives are also provided as-is. All you have to do is to edit your game's config file accordingly. Even if you don't share the same bindings those files could be handy to check which keys are used by a specific game. No need to refer to the game's manual.
+DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` directory. The following archives are also provided below. All you have to do is to edit your game's config file accordingly. Even if you don't have the same controller those files could be handy to check which keys are used by a game. Therefore no need to refer to the game's manual.
 
 * **GNU/Linux + Xbox controller**: [xbox_maps.zip]
 
@@ -187,7 +189,7 @@ mapperfile = xbox/doom.map
 capture_mouse = nomouse
 ```
 
-You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** (bound to **Esc**) will bring the main menu, **Start/Menu** (bound to **Enter**) will select any menu item. In game, the left analog stick controls the DOOM Guy, **A** to fire weapon (bound to **ctrl**), **B** to open doors/push buttons (bound to **space**), **bumpers** to strafe left/right (bound to **comma/period**), **left trigger/L2** to bring the overhead map (bound to **tab**) and **right trigger/R2** to run (bound to **shift**). Last you can select any weapon by using **D-Pad** and **right analog stick** directions. Each direction is bound to a number/weapon. When you quit the game **L3** will come in handy as it's bound to "y" allowing DOOM to close properly.
+You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** will bring the main menu, **Start/Menu** will select any menu item. In game, the **left analog stick** controls the DOOM Guy, **A** to fire weapon, **B** to open doors/push buttons, **bumpers** to strafe left/right, **left trigger/L2** to bring the overhead map and **right trigger/R2** to run. Select any weapon by using **D-Pad** and **right analog stick** directions. When you quit the game **L3** will come in handy as it's bound to "y" allowing DOOM to close properly.
 
 [[Top]]
 
