@@ -45,7 +45,7 @@ $ ./dosbox -conf <game_name>.conf
 
 # Global config file
 
-It's generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the below path. If there's none then it's fine to create one and copy/paste the below examples straight into it. The global config file should be named after either `dosbox-staging.conf` (release build) or `dosbox-staging-git.conf` (debug build). 
+It's generated automatically if you launch DOSBox Staging without any parameter and if no such file already exists in the below path. If there's none then it's fine to create one and copy/paste the below examples straight into it. The global config file should be named after `dosbox-staging.conf`. 
 
 Depending on your system, the file can be found at the following locations:
 
@@ -61,45 +61,57 @@ C:\>config -wc
 ```
 
 ### Global config files for various systems
+
 <details>
-  <summary>Raspberry Pi (Click to expand)</summary>
+  <summary>Raspberry Pi 3</summary>
  
-``` ini
+```ini
 [sdl]
-fullscreen         = true
-display            = 0
-fullresolution     = desktop
-windowresolution   = default
-window_position    = auto
-window_decorations = true
-vsync              = true
-vsync_skip         = 9000
-max_resolution     = auto
-output             = texturenb
-texture_renderer   = opengles2
-capture_mouse      = onstart middlerelease
-sensitivity        = 100
-raw_mouse_input    = false
-waitonerror        = true
-priority           = auto,auto
-mapperfile         = mapper-sdl2-git.map
-screensaver        = auto
+fullscreen          = true
+display             = 0
+fullresolution      = original
+windowresolution    = default
+viewport_resolution = fit
+window_position     = auto
+window_decorations  = true
+transparency        = 0
+host_rate           = auto
+vsync               = true
+vsync_skip          = 7000
+presentation_mode   = auto
+output              = texturenb
+texture_renderer    = auto
+capture_mouse       = onstart middlerelease
+sensitivity         = 100
+raw_mouse_input     = false
+waitonerror         = true
+priority            = auto,auto
+mute_when_inactive  = false
+pause_when_inactive = false
+mapperfile          = mapper-sdl2-git.map
+screensaver         = auto
 
 [dosbox]
-language          = 
-machine           = svga_s3
-captures          = capture
-memsize           = 16
-vmemsize          = auto
-vesa_modes        = compatible
-startup_verbosity = quiet
+language           = 
+machine            = svga_s3
+captures           = capture
+memsize            = 16
+mcb_fault_strategy = deny
+vmemsize           = auto
+dos_rate           = default
+vesa_modes         = compatible
+speed_mods         = true
+autoexec_section   = join
+automount          = true
+startup_verbosity  = quiet
 
 [render]
 frameskip          = 0
 aspect             = true
 monochrome_palette = white
+cga_colors         = default
 scaler             = none
-glshader           = none
+glshader           = default
 
 [composite]
 composite   = auto
@@ -118,11 +130,15 @@ cycleup   = 10
 cycledown = 20
 
 [mixer]
-nosound   = false
-rate      = 48000
-blocksize = 2048
-prebuffer = 25
-negotiate = true
+nosound    = false
+rate       = 48000
+blocksize  = 2048
+prebuffer  = 50
+negotiate  = true
+compressor = off
+crossfeed  = off
+reverb     = off
+chorus     = off
 
 [midi]
 mpu401     = none
@@ -130,55 +146,69 @@ midiconfig =
 mididevice = none
 
 [fluidsynth]
-soundfont = /path to/soundfont.sf2
-chorus    = auto
-reverb    = auto
+soundfont     = /path/to/soundfont.sf2
+fsynth_chorus = off
+fsynth_reverb = off
+fsynth_filter = off
 
 [mt32]
-model  = auto
-romdir =
+model       = auto
+romdir      = /path/to/mt32.rom
+mt32_filter = off
 
 [sblaster]
-sbtype  = sb16
-sbbase  = 220
-irq     = 7
-dma     = 1
-hdma    = 5
-sbmixer = true
-oplmode = auto
-oplemu  = default
+sbtype              = sb16
+sbbase              = 220
+irq                 = 7
+dma                 = 1
+hdma                = 5
+sbmixer             = true
+sbwarmup            = 100
+oplmode             = auto
+sb_filter           = modern
+sb_filter_always_on = off
+opl_filter          = off
+cms_filter          = off
 
 [gus]
-gus      = false
-gusbase  = 240
-gusirq   = 5
-gusdma   = 3
-ultradir = U:\ULTRASND
+gus        = off
+gusbase    = 240
+gusirq     = 5
+gusdma     = 3
+ultradir   = U:\ULTRASND
+gus_filter = off
 
 [innovation]
-sidmodel   = none
-sidclock   = default
-sidport    = 280
-6581filter = 50
-8580filter = 50
+sidmodel          = none
+sidclock          = default
+sidport           = 280
+6581filter        = 50
+8580filter        = 50
+innovation_filter = off
 
 [speaker]
-pcspeaker      = false
-pcrate         = 18939
-zero_offset    = auto
-tandy          = off
-tandyrate      = 44100
-disney         = false
-ps1audio       = false
+pcspeaker           = off
+pcspeaker_filter    = off
+tandy               = off
+tandy_filter        = off
+tandy_dac_filter    = off
+lpt_dac             = off
+lpt_dac_filter      = off
+ps1audio            = off
+ps1audio_filter     = off
+ps1audio_dac_filter = off
 
 [joystick]
-joysticktype  = hidden
-timed         = false
-autofire      = false
-swap34        = false
-buttonwrap    = false
-circularinput = false
-deadzone      = 10
+joysticktype                = hidden
+timed                       = false
+autofire                    = false
+swap34                      = false
+buttonwrap                  = false
+circularinput               = false
+deadzone                    = 10
+use_joy_calibration_hotkeys = false
+joy_x_calibration           = auto
+joy_y_calibration           = auto
 
 [serial]
 serial1       = disabled
@@ -188,14 +218,205 @@ serial4       = disabled
 phonebookfile = phonebook-git.txt
 
 [dos]
-xms            = true
-ems            = false
-umb            = true
-ver            = 5.0
-keyboardlayout = auto
+xms                   = true
+ems                   = false
+umb                   = true
+ver                   = 5.0
+country               = 0
+expand_shell_variable = false
+keyboardlayout        = auto
 
 [ipx]
 ipx = false
+
+[ethernet]
+ne2000            = false
+nicbase           = 300
+nicirq            = 3
+macaddr           = AC:DE:48:88:99:AA
+tcp_port_forwards = 
+udp_port_forwards = 
+
+[autoexec]
+# Lines in this section will be run at startup.
+# You can put your MOUNT lines here.
+```
+</details>
+
+<details>
+  <summary>Raspberry Pi 4</summary>
+ 
+```ini
+[sdl]
+fullscreen          = true
+display             = 0
+fullresolution      = original
+windowresolution    = default
+viewport_resolution = fit
+window_position     = auto
+window_decorations  = true
+transparency        = 0
+host_rate           = auto
+vsync               = true
+vsync_skip          = 7000
+presentation_mode   = auto
+output              = openglnb
+texture_renderer    = auto
+capture_mouse       = onstart middlerelease
+sensitivity         = 200
+raw_mouse_input     = true
+waitonerror         = true
+priority            = auto auto
+mute_when_inactive  = false
+pause_when_inactive = false
+mapperfile          = mapper-sdl2-git.map
+screensaver         = auto
+
+[dosbox]
+language           = 
+machine            = svga_s3
+captures           = capture
+memsize            = 16
+mcb_fault_strategy = deny
+vmemsize           = auto
+dos_rate           = default
+vesa_modes         = compatible
+speed_mods         = true
+autoexec_section   = join
+automount          = true
+startup_verbosity  = quiet
+
+[render]
+frameskip          = 0
+aspect             = true
+monochrome_palette = white
+cga_colors         = default
+scaler             = none
+glshader           = default
+
+[composite]
+composite   = auto
+era         = auto
+hue         = 0
+saturation  = 100
+contrast    = 100
+brightness  = 0
+convergence = 0
+
+[cpu]
+core      = dynamic
+cputype   = auto
+cycles    = auto
+cycleup   = 10
+cycledown = 20
+
+[mixer]
+nosound    = false
+rate       = 48000
+blocksize  = 2048
+prebuffer  = 50
+negotiate  = true
+compressor = true
+crossfeed  = off
+reverb     = off
+chorus     = off
+
+[midi]
+mpu401     = none
+midiconfig = 
+mididevice = none
+
+[fluidsynth]
+soundfont     = /path to/soundfont.sf2
+fsynth_chorus = off
+fsynth_reverb = off
+fsynth_filter = off
+
+[mt32]
+model       = auto
+romdir      = /path/to/mt32.rom
+mt32_filter = off
+
+[sblaster]
+sbtype              = sb16
+sbbase              = 220
+irq                 = 7
+dma                 = 1
+hdma                = 5
+sbmixer             = true
+sbwarmup            = 100
+oplmode             = auto
+sb_filter           = modern
+sb_filter_always_on = false
+opl_filter          = auto
+cms_filter          = on
+
+[gus]
+gus        = false
+gusbase    = 240
+gusirq     = 5
+gusdma     = 3
+ultradir   = U:\ULTRASND
+gus_filter = off
+
+[innovation]
+sidmodel          = none
+sidclock          = default
+sidport           = 280
+6581filter        = 50
+8580filter        = 50
+innovation_filter = off
+
+[speaker]
+pcspeaker           = off
+pcspeaker_filter    = on
+tandy               = off
+tandy_filter        = on
+tandy_dac_filter    = on
+lpt_dac             = off
+lpt_dac_filter      = on
+ps1audio            = off
+ps1audio_filter     = on
+ps1audio_dac_filter = on
+
+[joystick]
+joysticktype                = hidden
+timed                       = false
+autofire                    = false
+swap34                      = false
+buttonwrap                  = false
+circularinput               = false
+deadzone                    = 10
+use_joy_calibration_hotkeys = false
+joy_x_calibration           = auto
+joy_y_calibration           = auto
+
+[serial]
+serial1       = disabled
+serial2       = disabled
+serial3       = disabled
+serial4       = disabled
+phonebookfile = phonebook-git.txt
+
+[dos]
+xms                   = true
+ems                   = false
+umb                   = true
+ver                   = 5.0
+country               = 0
+expand_shell_variable = false
+keyboardlayout        = auto
+
+[ipx]
+ipx = false
+
+[ethernet]
+ne2000            = false
+nicbase           = 300
+nicirq            = 3
+macaddr           = AC:DE:48:88:99:AA
+tcp_port_forwards = 
+udp_port_forwards = 
 
 [autoexec]
 # Lines in this section will be run at startup.
@@ -207,7 +428,7 @@ ipx = false
   <summary>MacOS / Windows</summary>
 The default configuration file shipped with DOSBox Staging should cover most applications/gaming scenario for these OS.
 
-```
+```ini
 [sdl]
 #         fullscreen: Start directly in fullscreen.
 #                     Run INTRO and see Special Keys for window control hotkeys.
