@@ -55,8 +55,11 @@ Type in the directory where you uncompressed the driver bundle. Files will be co
 
 ![Final Windows driver bundle directory selection.](https://anttipeltola.eu/pics/winhighres7.png)
 
-Run Windows by typing WIN.
+Run Windows by typing `WIN`.
 
+[[Top]]
+
+---
 # Setting up native Windows networking
 
 Internet is full of advice how to set up native Windows 3.x networking so i won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
