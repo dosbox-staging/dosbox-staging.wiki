@@ -21,3 +21,5 @@ Below is a list of games that reverse the stereo channels due to bugs in their s
 | Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
 | X-COM Apocalypse | ❌ |   | No patching required. Has a persistent setting to swap the channels. |
 | X-Men: Children of the Atom | ✔️ |  `<gamedir>/` |
+
+---
