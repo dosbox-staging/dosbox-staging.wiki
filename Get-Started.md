@@ -17,9 +17,9 @@
 
 [DOS] could be intimidating to new users. This Operating System is based on a command-line where you have to type in commands to execute programs. Also it was a time where applications and games asked you to provide some "IRQ" and "DMA" numbers to get your soundcard properly set up. There were also many video modes (CGA, VGA, etc.) and resolutions (320x200, 640x400, etc.) to choose from. 
 
-**If you have no idea about these numbers and/or don't know what command to enter in order to install and play [DOS] games then this section might be helpful.** 
+**If you have no idea about these numbers and/or don't know what command to enter in order to install and play DOS games then this section might be helpful.** 
 
-One objective here is to provide guidance to users by covering the basics of installing a game. Another objective is to ensure users keep their [DOS] environment as clean as possible which will be easier to maintain. In case of issue, it will be faster to get the required debug information from such environment.
+One objective here is to provide guidance to users by covering the basics of installing a game. Another objective is to ensure users keep their DOS environment as clean as possible which will be easier to maintain. In case of issue, it will be faster to get the required debug information from such environment.
 
 **Note**: thanks to the flexibility of DOSBox Staging users are free to organize their DOS environment exactly the way they want. Therefore the below guide is just a **recommendation**.
 
@@ -128,7 +128,7 @@ I:\>
 Now let's run our DOS console to install [Command & Conquer]. To do so, simply type in the following command:
 
 GNU/Linux:
-```
+```console
 $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/+dosbox.conf
 ```
 
@@ -139,7 +139,7 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/+dosbox.conf
 
 If everything goes well, you should be at the famous DOS prompt, `C:\>` where DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with Sound Blaster 16 for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by [`dosbox-staging.conf`] which are:
 
-```
+```ini
 sbtype  = sb16
 sbbase  = 220
 irq     = 7
@@ -149,7 +149,7 @@ hdma    = 5
 
 Go to your `I:` drive where you store the various CD images and let's mount the first [Command & Conquer] CD on the `D:` drive. `D:` will be our virtual CD-Rom drive. In this example the 2 CD images are named after `comcon1.iso` (GDI) and `comcon2.iso` (NOD). Run the installation program by typing:
 
-```
+```console
 C:\>i:
 I:\>cd comcon
 I:\COMCON\>imgmount d comcon1.iso -t cdrom
@@ -190,7 +190,7 @@ You can see there are two [`IMGMOUNT`] commands meaning we are telling DOSBox St
 You are all set. Now anytime you want to run this game just type:
 
 GNU/Linux:
-```
+```console
 $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
 ```
 
@@ -200,7 +200,7 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
 # Going further
 This tutorial covers the basics of configuring DOSBox Staging for running a game. It gives you recommendations on how to properly organize your DOS environment to keep it clean and easy-to-maintain. Should you want to add more games or applications, all you have to do is to create a new `.conf` file next to the two created above and add lines to tell DOSBox Staging how to run it. Don't forget to override any settings from the **global** config file ([`dosbox-staging.conf`]) to enforce a specific value.
 
-To go further you could try adding extra [utilities] or check the [DOS/32A] extender (which works fine with [Command & Conquer]). Also you might need to assign some keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device. Last be sure to check the [FAQ] which
+To go further you could try adding extra [utilities] or check [DOS/32A] extender (which works fine with [Command & Conquer]). Also you might need to assign some keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device. Last be sure to check the [FAQ] which
 contains plenty of useful information.
 
 [[Top]]
