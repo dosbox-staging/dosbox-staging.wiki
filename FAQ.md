@@ -67,7 +67,7 @@ Linux users can customize the parent (`.config/`) location by setting the `XDG_C
 
 **Yes**. You can use the `-conf` or `-userconf` parameters to load multiple "layered" configurations, where subsequent config files override settings from the prior ones (except the `autoexec` section, which is merged and launched in sequence). For example:
 
-``` shell
+```console
 $ ./dosbox -userconf -conf A.conf -conf B.conf
 ```
 
@@ -82,9 +82,9 @@ Default behavior:
 
 You can see exactly which files were loaded on stderr/terminal output (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
 
-```
+```console
 $ ./dosbox 
-dosbox-staging version 0.7x
+dosbox-staging version 0.x
 ---
 CONFIG: Loading primary file /home/dreamer_/.config/dosbox/dosbox-staging.conf
 ```
@@ -93,7 +93,7 @@ CONFIG: Loading primary file /home/dreamer_/.config/dosbox/dosbox-staging.conf
 
 File `a.conf` has "@echo A" inside, file `b.conf` has "@echo B" inside - when user runs:
 
-```
+```console
 $ ./dosbox -c "@echo C" -conf a.conf -conf b.conf
 ```
 
@@ -159,7 +159,7 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 Just press `CTRL` and `F4` at the same time while in DOS mode and when asked by the program to cycle through your mounted CD/disc images while relying on [`IMGMOUNT`]. All CD images must have been properly declared in your `[autoexec]` section. Example given of such section with the game [RAMA]:
 
-```
+```ini
 [autoexec]
 imgmount d /home/pc/isos/rama/rama-1.iso /home/pc/isos/rama/rama-2.iso /home/pc/isos/rama/rama-3.iso -t cdrom
 C:
@@ -196,7 +196,7 @@ Thanks again to @ripsaw8080 for this tip. The workaround is being described [the
 
 Let's assume you added a [`U:` drive] to your environment:
 
-```
+```ini
 [autoexec]
 mount u ~/.config/dosbox/utils
 set PATH=u:\;%PATH%
