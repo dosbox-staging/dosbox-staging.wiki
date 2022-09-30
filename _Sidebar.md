@@ -21,7 +21,7 @@
 * [Configuration Recommendations](Audio-configuration-recommendations)
 * [16-bit Audio Games](16-bit-Audio-Games)
 * [CDDA / GUS / MIDI Games](Games-with-CD-DA,-GUS-and-MIDI-audio)
-* [Reversed Stereo](Reversed-Stereo)
+* [Reverse Stereo](Reverse-Stereo)
 
 ### Lists
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
