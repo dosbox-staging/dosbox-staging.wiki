@@ -190,17 +190,18 @@ Before a release:
 1. **Note**: Don't merge the branch to `pages` until the release files are actually available
 
 # 6. Releasing a New Version
-
-1. Confirm documentation is up-to-date (above)
-2. Wait until after Sunday GMT, then generate a build for testing (GitHub's CI VM's rollover weekly)
-3. Test the builds for the week and make fixes if needed.
-4. Create an annotated git-tag on the main branch `git tag -a v0.77.0 -m "DOSBox Staging 0.77.0 release"` and push it: `git push origin v0.77.0`
-5. Create a release branch `release/0.77.x`
-6. Update version strings in some hardcoded files, find them with: `git grep '0..77..0'`
-    - Update version in `src/winres.rc`
-7. Add a new `<release>` tag in `metainfo.xml`
-8. On the release branch, change the first instance of `--abbrev=4` (or 5) to `--abbrev=0` to keep the release artifact names free from the commit postfix.
-9. Push the branch and check that the binaries are nicely name (when running them, inspect the console output)
-10. Download and unpack the Linux and macOS binaries (which are unecessarily zipped).
-11. On GitHub, create a new release from the 'releases' area of github, using the existing tag, and drag the binaries onto the release.
-12. Merge the github IO branch to `pages`, which will automatically update the blog with the new release post.
+1. Test the tentative release for some weeks, update documentation, get translations finished up.
+1. Create a new release branch off main `release/0.80.x` or backport fixes from `main` (if doing a maintenance release)
+1. Update the blog's download URLs with the new release versions (above), but leave the `sha256 sums empty.
+1. On the release branch, update all metadata on the branch: find them with: `git grep '0..80..0'`
+    - Update the version in `src/winres.rc`
+    - Add the new `<release>` to `contrib/linux/dosbox-staging.metainfo.xml` (date cannot be in the future!)
+1. On the release branch, change the first instance of `--abbrev=4` (or 5) to `--abbrev=0` to keep the release artifact names free from the commit postfix.
+1. On the release branch, create an annotated git-tag `git tag -a v0.80.0 -m "DOSBox Staging 0.80.0 release"` and push it: `git push origin v0.80.0`
+1. Push the branch and check that the binaries are nicely name (when running them, inspect the console output)
+1. Download and unpack the Linux, macOS, and Windows setup zips (which are unnecessarily zipped).
+1. Run them and ensure the package shows the version tag without the commit behind it.
+1. Re-zip the windows portable zip with a parent directory (because the zip doesn't contain a directory; look at the 0.79.1 release zip for an example)
+1. Run `sha256sum` against all the tentative release packages, and update the blog's download sha checksums.
+1. On GitHub, create a new release from the 'releases' area of github, using the existing tag, and drag the binaries onto the release.
+1. Merge the github IO branch to `pages`, which will automatically update the blog with the new release post.
