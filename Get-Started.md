@@ -170,7 +170,7 @@ You can launch the game already if you can't wait by typing `c&c` at the `C:\>` 
 ---
 # `[autoexec]` section
 
-To run the game anytime you want without having to type anything on the DOS command-line, the `[autoexec]` section will come in handy. It will tell DOSBox Staging to execute any commands specified. A good way to automate things a bit! In our example we will use that to mount everything we need and to tell DOSBox Staging what executable to run.
+To run the game without having to type anything on the DOS command-line, the `[autoexec]` section will come in handy. It will tell DOSBox Staging to execute any commands specified. A good way to automate things a bit! In our example we will use that to mount everything we need and to tell DOSBox Staging what executable to run.
 
 Create a `comcon.conf` file in your DOS environment (`dosdata/`), next to `+dosbox.conf`. Just add the following lines:
 
