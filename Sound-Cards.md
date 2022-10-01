@@ -41,13 +41,13 @@ Up to 32 of these independent voices could be managed and mixed simultaneously i
 
 - **Lower CPU usage**: The GUS was capable of mixing in hardware up to 32 independent voice streams at relatively high playback rates (~19 KHz at 32 voices and up to 44.1KHz at 14 voices), which was impossible for typical consumer 386 and 486 CPUs at the time. With the GUS offloading all of the playback effort, game (and demo) developers had almost the entire CPU available for other uses.
 
-    The distinction here is that dosbox's GUS "hardware" emulation and mixing is performed in native-compiled code, which also consumes significantly fewer CPU cycles versus having the original DOS emulated software perform that work inside dosbox's emulated x86 code. For example, the MOD player "Impulse Tracker" performs its voice mixing entirely in software and simply outputs a stereo stream (and requires 10-fold the CPU cycles to do so) versus the "CapaMOD" player that offloads all the voice handling to the GUS hardware. 
+    The distinction here is that DOSBox Staging's GUS "hardware" emulation and mixing is performed in native-compiled code, which also consumes significantly fewer CPU cycles versus having the original DOS emulated software perform that work inside DOSBox Staging's emulated x86 code. For example, the MOD player "Impulse Tracker" performs its voice mixing entirely in software and simply outputs a stereo stream (and requires 10-fold the CPU cycles to do so) versus the "CapaMOD" player that offloads all the voice handling to the GUS hardware. 
 
 ## Types of Supported Game Audio
 
 Despite its technical superiority, the GUS struggled to gain equivalent wide-spread adoption like the Sound Blaster achieved. To bolster consumer confidence they tried to be compatible with as many game audio engines as possible:
 
-- **Gravis SBOS**: a Sound Blaster software emulator and FM translation layer; roughly 65 Sound Blaster-only games worked with it. dosbox users can entirely ignore this category, because dosbox offers excellent native Sound Blaster emulation.
+- **Gravis SBOS**: a Sound Blaster software emulator and FM translation layer; roughly 65 Sound Blaster-only games worked with it. DOSBox Staging users can entirely ignore this category, because DOSBox Staging offers excellent native Sound Blaster emulation.
 
 - **Gravis UltraMID and MegaEM**: a Roland / SC55 / and MIDI translation layer that populated the GUS with wavetable samples that sounded similar to either Roland's or the General MIDI set, respectively. Roughly 100 games worked with UltraMID and 144 games worked with MegaEM. 
 
@@ -55,7 +55,7 @@ Despite its technical superiority, the GUS struggled to gain equivalent wide-spr
     
     There exists only a small number of games where the GUS MIDI banks offer comparable quality; see [below].
 
-- **Native Support**: Roughly 40 games were developed that leveraged the GUS's multi-voice hardware mixing capabilities; also known as "tracker music".  These are of the most interest to DOSBox users, as their music is typically unique in sound composition (being sample-based) and superior in quality versus that offered by their Sound Blaster and/or MIDI equivalents. Check the list of supported [CDDA / GUS / MIDI games].
+- **Native Support**: Roughly 40 games were developed that leveraged the GUS's multi-voice hardware mixing capabilities; also known as "tracker music". These are of the most interest to DOSBox Staging users, as their music is typically unique in sound composition (being sample-based) and superior in quality versus that offered by their Sound Blaster and/or MIDI equivalents. Check the list of supported [CDDA / GUS / MIDI games].
 
 Follow that link to have a look at the list of [Gravis UltraSound supported games].
 
@@ -122,9 +122,9 @@ UltraMID games are similar to native games in their configuration, however addit
 ### Procedure
 
 1. Start with the [GUS-Native configuration] setup described above.
-2. Download and extract [ultrasnd.zip] along-side your games or even inside a specific game's directory.
+2. Download and extract [ultrasnd.zip] ([mirror]) along-side your games or even inside a specific game's directory.
    
-    **The resulting 'ULTRASND' directory needs be available inside of a dosbox-mounted drive.**
+    **The resulting `ULTRASND` directory needs be available inside of a dosbox-mounted drive.**
 
 3. Add the `ultradir` setting pointing to the mounted path of the `ULTRASND` directory, in your conf's `[gus]` section:
 
@@ -327,4 +327,5 @@ Games that support the Innovation SSI-2001:
 [Top]: Sound-Cards
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
 [`U:` drive]: Add-Utilities#u-drive
-[ultrasnd.zip]: https://drive.google.com/file/d/1eKzcpKvIR4_V4jTLHu5-6IHIMMCX0o2H/view
+[ultrasnd.zip]: https://github.com/dosbox-staging/dosbox-staging/files/9690113/ultrasnd.zip
+[mirror]: https://drive.google.com/file/d/1eKzcpKvIR4_V4jTLHu5-6IHIMMCX0o2H/view
