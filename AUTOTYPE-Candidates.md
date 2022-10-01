@@ -2,21 +2,32 @@ Please refer to the following Wiki [section] or DOSBox Staging [documentation] f
 
 # Note in case of issue
 
-Keep in mind that if you decide to pick a specific keyboard layout in `dosbox-staging.conf` (e.g. `keyboardlayout = fr`) instead of `auto`, keys will be interpreted as expected.
+Keep in mind that if you decide to pick a specific keyboard layout in `dosbox-staging.conf` (e.g. `keyboardlayout = de`) instead of `auto`, keys will be interpreted as expected in the _selected language_.
 
 For instance, the number `1` or the letter `a` from a French keyboard (AZERTY) can be wrongly interpreted as other characters by some game/application working only in English (QWERTY). The `capslock` or `numlock` commands can be handy in this specific case. But in general in case of issue make sure your layout is not confusing the game/application by sending the wrong characters.
 
-## Example 
+## Examples
 
-`AUTOTYPE` can bypass the configuration screens from Sid Meier's Civilization by using the following sequence (using a QWERTY/English keyboard layout):
+**Sid Meier's Civilization**: `AUTOTYPE` can bypass the configuration screens by using the following sequence (English keyboard):
 
 ```console
 AUTOTYPE -w 0.5 -p 0.3 1 6 1
 ```
 
-The same but this time using a French keyboard layout (`keyboardlayout = fr`):
+On a French keyboard layout (`keyboardlayout = fr`) use this sequence instead:
 ```console
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
+```
+
+**Eye of the Beholder I**: `AUTOTYPE` can automatically select VGA, Adlib and mouse with that sequence (English keyboard):
+
+```console
+AUTOTYPE -w 1.0 -p 2.0 4 1 y
+```
+
+To make the above working on a German keyboard layout (`keyboardlayout = de`) use this sequence instead (thanks @Max833):
+```console
+AUTOTYPE -w 1.0 -p 2.0 4 1 z
 ```
 
 ---
@@ -46,12 +57,12 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 | Elite I Plus | ![Elite I Plus] | Select Roland MT-32, VGA, and enter copy-protection | `-w 1 r m 1 1 enter` |
 | Elite II Frontier | ![Elite II Frontier] | Skip Crack and select Roland MT-32  | `-w 3 enter 1` |
 | Epic Pinball | ![Epic Pinball] | Skip intro screens | `-w 2.15 -p .6 enter enter` |
-| Eye of the Beholder I | ![Eye of the Beholder I] | Select VGA, Adlib, and mouse  | `-w 0.1 -p 0.1 4 1 y`  |
+| Eye of the Beholder I | ![Eye of the Beholder I] | Select VGA, Adlib and mouse  | `-w 0.1 -p 0.1 4 1 y`  |
 | F-117A Nighthawk Stealth Fighter 2.0 | ![F-117A Nighthawk Stealth Fighter 2.0] |   | `-w 2 -p 0.5 n 3` |
 | F-19 Stealth Fighter | ![F-19 Stealth Fighter] |   | `-w 1 n 1` |
 | Fascination | ![Fascination] |   | `-w 3 -p 1 enter enter` |
 | Fire Power | ![Fire Power] |   | `-w 1 -p 0.5 e` |
-| Jill of the Jungle | ![Jill of the Jungle] | Use this after you have configured the game to have the settings as shown here. You must set these for each episode's own executable: `Jill1.exe`, `Jill2.exe` and `Jill3.exe`.  | `-w 1 enter` |
+| Jill of the Jungle | ![Jill of the Jungle] | Configure the game with settings shown here. Set these for each episode: `Jill1.exe`, `Jill2.exe` and `Jill3.exe`  | `-w 1 enter` |
 | Jimmy White's Whirlwind Snooker | ![Jimmy White's Whirlwind Snooker] |   | `-w 1 2 2 2` |
 | Leisure Suit Larry II | ![Leisure Suit Larry II] |   | `-w 1 -p 0.3 0 7 2 4 enter` |
 | KGB (Conspiracy) | ![KGB] | Skip intro screens | Set `cycles=26800`<br> `-w 2.8 -p 0.8 esc , enter , , , enter enter` |
