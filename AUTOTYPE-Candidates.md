@@ -25,7 +25,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 AUTOTYPE -w 1.0 -p 2.0 4 1 y
 ```
 
-To make the above working on a German keyboard layout (`keyboardlayout = de`) use this sequence instead (thanks @Max833):
+On a German keyboard layout (`keyboardlayout = de`) use this sequence instead (thanks @Max833):
 ```console
 AUTOTYPE -w 1.0 -p 2.0 4 1 z
 ```
