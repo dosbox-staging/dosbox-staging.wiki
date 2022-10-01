@@ -42,22 +42,23 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | 688 Attack Sub | ![688 Attack Sub] | Select VGA and Adlib | `-w 1 4 1` |
 | AD&D Dragon Strike | ![AD&D Dragon Strike] | Select VGA | `-w 1.5 4` |
 | Arkanoid Revenge of Doh | ![Arkanoid Revenge of Doh] | Confirm controls | `-w 1n` |
-| Astérix & Obelix | ![Astérix & Obelix] | Skip intro screens | `-w 3 -p 2.5 enter enter enter enter , enter` |
-| BattleTech I: The Crescent Hawk's Inception | ![BattleTech I: The Crescent Hawk's Inception] | Select Tandy, HD, and confirm | `-w 1 2 3 3` |
+| Astérix & Obelix | ![Astérix & Obelix] | Skip intro | `-w 3 -p 2.5 enter enter enter enter , enter` |
+| BattleTech I: The Crescent Hawk's Inception | ![BattleTech I: The Crescent Hawk's Inception] | Select Tandy, HD and start | `-w 1 2 3 3` |
 | Blake Stone: Aliens of Gold | ![Blake Stone: Aliens of Gold] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | Blake Stone: Planet Strike | ![Blake Stone: Planet Strike] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | California Games II | ![California Games II] | Select VGA  | `-w 1 4` |
-| Chip's Challenge | ![Chip's Challenge] | Select VGA, Roland, and Keyboard  | `-w 1 4 a k enter` |
-| Countdown | ![Countdown] | Select mouse, SoundBlaster, 220H, and IRQ-7 | `-w 1 1 4 2 4` |
-| Crime Wave | ![Crime Wave] | Skip copy-protection | `-w 1 enter enter` |
-| Crusader: No Remorse | ![Crusader: No Remorse] | Skip intro screens | `-w 4 -p 2 enter enter` |
-| Disney's Aladdin | ![Disney's Aladdin] | Bypass password check  | `-w 0.5 enter` |
-| Disney's Beauty and the Beast | ![Disney's Beauty and the Beast] | Launch game  | `-w 1.5 f1` |
-| DuckTales The Quest for Gold | ![DuckTales The Quest for Gold] | Skip crack and use keyboard | `-w 1 enter n` |
+| Chip's Challenge | ![Chip's Challenge] | Select VGA, MT-32 and Keyboard  | `-w 1 4 a k enter` |
+| Countdown | ![Countdown] | Select mouse, SoundBlaster, 220H and IRQ-7 | `-w 1 1 4 2 4` |
+| Crime Wave | ![Crime Wave] | Skip copy protection | `-w 1 enter enter` |
+| Crusader: No Remorse | ![Crusader: No Remorse] | Skip intro | `-w 4 -p 2 enter enter` |
+| Disney's Aladdin | ![Disney's Aladdin] | Skip copy protection  | `-w 0.5 enter` |
+| Disney's Beauty and the Beast | ![Disney's Beauty and the Beast] | Start game  | `-w 1.5 f1` |
+| Disney's Lion King | ![Disney's Lion King] | Skip copy protection  | `-w 2.5 enter` |
+| DuckTales The Quest for Gold | ![DuckTales The Quest for Gold] | Skip crack, select keyboard | `-w 1 enter n` |
 | Earthworm Jim | ![Earthworm Jim] | Select VGA | `-w 1 2` |
-| Elite I Plus | ![Elite I Plus] | Select Roland MT-32, VGA, and enter copy-protection | `-w 1 r m 1 1 enter` |
-| Elite II Frontier | ![Elite II Frontier] | Skip Crack and select Roland MT-32  | `-w 3 enter 1` |
-| Epic Pinball | ![Epic Pinball] | Skip intro screens | `-w 2.15 -p .6 enter enter` |
+| Elite I Plus | ![Elite I Plus] | Select MT-32, VGA and skip copy protection | `-w 1 r m 1 1 enter` |
+| Elite II Frontier | ![Elite II Frontier] | Skip crack, select MT-32  | `-w 3 enter 1` |
+| Epic Pinball | ![Epic Pinball] | Skip intro | `-w 2.15 -p .6 enter enter` |
 | Eye of the Beholder I | ![Eye of the Beholder I] | Select VGA, Adlib and mouse  | `-w 0.1 -p 0.1 4 1 y`  |
 | F-117A Nighthawk Stealth Fighter 2.0 | ![F-117A Nighthawk Stealth Fighter 2.0] |   | `-w 2 -p 0.5 n 3` |
 | F-19 Stealth Fighter | ![F-19 Stealth Fighter] |   | `-w 1 n 1` |
@@ -66,12 +67,12 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Jill of the Jungle | ![Jill of the Jungle] | Set these settings for each episode: `Jill1.exe`, `Jill2.exe` and `Jill3.exe`  | `-w 1 enter` |
 | Jimmy White's Whirlwind Snooker | ![Jimmy White's Whirlwind Snooker] |   | `-w 1 2 2 2` |
 | Leisure Suit Larry II | ![Leisure Suit Larry II] |   | `-w 1 -p 0.3 0 7 2 4 enter` |
-| KGB (Conspiracy) | ![KGB] | Skip intro screens | Set `cycles=26800`<br> `-w 2.8 -p 0.8 esc , enter , , , enter enter` |
+| KGB (Conspiracy) | ![KGB] | Skip intro | Set `cycles=26800`<br> `-w 2.8 -p 0.8 esc , enter , , , enter enter` |
 | Lightspeed | ![Lightspeed] |   | `-w 1 1 5` |
 | Lost Dutchman Mine | ![Lost Dutchman Mine] |   | `-w 1 4` |
 | M1 Tank Platoon | ![M1 Tank Platoon] |   | `-w 1 5 3 2 n` |
 | Megaman | ![Megaman] | VGA, No Joystick, start game. **F10** to exit. | `-w 1 right right down down down down right down enter space` |
-| Megaman III | ![Megaman III] | EGA, No Joystick, start game. **F10** to exit. | `-w 1 right down down down down right down enter space space space space` |
+| Megaman III | ![Megaman III] | EGA, No Joystick, start. **F10** to exit. | `-w 1 right down down down down right down enter space space space space` |
 | Mystic Towers | ![Mystic Towers] |   | `-w 1.5 -p 1 1 1 1` |
 | Panza Kick Boxing | ![Panza Kick Boxing] |   | `-w 2 -p 0.5 f3 f6` |
 | Predator 2 | ![Predator 2] |   | `-w 2 -p 0.7 enter g s` |
@@ -92,7 +93,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Tyrian 2000 | ![Tyrian 2000] | Skip logos | `-w 1.8 enter enter` |
 | [Wolfenstein 3D] | ![Wolfenstein3D] | Skip logos | `-w .6 -p 1 enter enter enter enter` |
 | Wolfenstein 3D: Spear of Destiny | ![Wolfenstein 3D: Spear of Destiny] | Skip logos | `-w 5 -p 1 enter enter enter` |
-| Wolfenstein 3D: Spear of Destiny (CD) | ![Wolfenstein 3D: Spear of Destiny] | Bypass password protection | `-w 5.5 -p 0.1 j o s h u a enter` |
+| Wolfenstein 3D: Spear of Destiny (CD) | ![Wolfenstein 3D: Spear of Destiny] | Skip copy protection | `-w 5.5 -p 0.1 j o s h u a enter` |
 
 [[Top]]
 
@@ -119,6 +120,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Crusader: No Remorse]: https://user-images.githubusercontent.com/8100500/111141265-a1ff3880-8583-11eb-9fcf-9d8679cab881.jpg
 [Disney's Aladdin]: https://user-images.githubusercontent.com/8100500/193403537-bddda994-33d5-4806-b580-fa08a2c31f18.png
 [Disney's Beauty and the Beast]: https://user-images.githubusercontent.com/1557255/77862059-e99f7f80-71cd-11ea-8e6f-a59a2e6938d9.png
+[Disney's Lion King]: https://user-images.githubusercontent.com/8100500/193404375-d2763e2c-aeda-40c7-bc76-4fc3b516dc68.jpg
 [DuckTales The Quest for Gold]: https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png
 [Earthworm Jim]: https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png
 [Elite I Plus]: https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png
