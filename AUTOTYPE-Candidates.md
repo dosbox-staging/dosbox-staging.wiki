@@ -1,4 +1,4 @@
-Please refer to the following Wiki [section] or DOSBox Staging [documentation] for more details about `AUTOTYPE`.
+Please refer to the following Wiki [section] or to the [documentation] for more details about `AUTOTYPE`.
 
 # Note in case of issue
 
