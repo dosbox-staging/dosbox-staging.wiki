@@ -71,16 +71,6 @@ hand_shutdown "key 66 mod1" "stick_0 button 7 mod3"
 
 To be able to properly edit the _mapperfiles_ users will have to find the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
 
-```console
-$ jstest /dev/input/js0
-Driver version is 2.1.0.
-Joystick (Xbox Wireless Controller) has 9 axes (X, Y, Z, Rx, Ry, Rz, Hat0X, Hat0Y, (null))
-and 15 buttons (BtnA, BtnB, BtnX, BtnY, BtnTL, BtnTR, BtnSelect, BtnStart, BtnMode, BtnThumbL, BtnThumbR, (null), (null), (null), (null)).
-Testing ... (interrupt to exit)
-Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7:     0  8:     0 Buttons:  0:off  1:off  2:off  3:off  4:off  5:off
-6:off  7:off  8:off  9:off 10:off 11:off 12:off 13:off 14:off
-```
-
 If user presses the **Select/View** button a line will be appended showing it's bound to **button 6**.
 
 ```console
@@ -104,38 +94,38 @@ Provided as reference and to help users using same OS/controller to edit their _
 <details>
   <summary>Xbox bindings (click to expand)</summary>
 
-| Button  | ![dpad_up][xbox_dpad_up] | ![dpad_down][xbox_dpad_down] | ![dpad_left][xbox_dpad_left] | ![dpad_right][xbox_dpad_right] |
+| Button  | ![xbox_dpad_up] | ![xbox_dpad_down] | ![xbox_dpad_left] | ![xbox_dpad_right] |
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
 | Name    | D-pad Up | D-pad Down | D-pad Left | D-pad Right |
 | Binding | `stick_0 hat 0 1` | `stick_0 hat 0 4` | `stick_0 hat 0 8` | `stick_0 hat 0 2` |
 
 
-| Button  | ![left_stick_up][xbox_left_stick_up] | ![left_stick][xbox_left_stick_down] | ![left_stick][xbox_left_stick_left] | ![left_stick][xbox_left_stick_right] | 
+| Button  | ![xbox_left_stick_up] | ![xbox_left_stick_down] | ![xbox_left_stick_left] | ![xbox_left_stick_right] | 
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
 | Name    | Left Stick Up | Left Stick Down | Left Stick Left | Left Stick Right |
 | Binding | `stick_0 axis 1 0` | `stick_0 axis 1 1` | `stick_0 axis 0 0` | `stick_0 axis 0 1` |
 
-| Button  | ![right_stick][xbox_right_stick] | ![right_stick][xbox_right_stick] | ![right_stick][xbox_right_stick] | ![right_stick][xbox_right_stick] |
+| Button  | ![xbox_right_stick] | ![xbox_right_stick] | ![xbox_right_stick] | ![xbox_right_stick] |
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
 | Name    |  Right Stick Up | Right Stick Down | Right Stick Left | Right Stick Right |
 | Binding | `stick_0 axis 4 0` | `stick_0 axis 4 1` | `stick_0 axis 3 0` | `stick_0 axis 3 1` |
 
-| Button  | ![select][xbox_select] | ![start][xbox_start] | ![guide][xbox_guide] |
+| Button  | ![xbox_select] | ![xbox_start] | ![xbox_guide] |
 |     :---:    |     :---:      |     :---:      |     :---:      |
 | Name    | Back/Select/View |  Start/Menu | Guide/Xbox |
 | Binding | `stick_0 button 5` | `stick_0 button 6` | `stick_0 button 7` |
 
-| Button  | ![a][xbox_a] | ![b][xbox_b] | ![x][xbox_x] | ![y][xbox_y] |
+| Button  | ![xbox_a] | ![xbox_b] | ![xbox_x] | ![xbox_y] |
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
 | Name    | A | B | X | Y |
 | Binding | `stick_0 button 0` | `stick_0 button 1` | `stick_0 button 2` | `stick_0 button 3` |
 
-| Button  | ![l1][xbox_l1] | ![r1][xbox_r1] | ![l2][xbox_l2] | ![r2][xbox_r2] |  
+| Button  | ![xbox_l1] | ![xbox_r1] | ![xbox_l2] | ![xbox_r2] |  
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
 | Name    | L1/Left Bumper | R1/Right Bumper | L2/Left Trigger | R2/Right Trigger |
 | Binding | `stick_0 button 4` | `stick_0 button 5` | `stick_0 axis 2 2` | `stick_0 axis 5 2` |
 
-| Button  | ![l3][xbox_l3] | ![r3][xbox_r3] |
+| Button  | ![xbox_l3] | ![xbox_r3] |
 |     :---:    |     :---:      |     :---:      |
 | Name    | L3/Left Stick button |  R3/Right Stick button |
 | Binding | `stick_0 button 9` | `stick_0 button 10` |
