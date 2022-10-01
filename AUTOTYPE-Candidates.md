@@ -8,7 +8,7 @@ For instance, the number `1` or the letter `a` from a French keyboard (AZERTY) c
 
 ## Examples
 
-**Sid Meier's Civilization**: `AUTOTYPE` can bypass the configuration screens by using the following sequence (English keyboard):
+**Sid Meier's Civilization**: `AUTOTYPE` will select VGA, mouse and MT-32 with the following sequence (English keyboard):
 
 ```console
 AUTOTYPE -w 0.5 -p 0.3 1 6 1
@@ -19,7 +19,7 @@ On a French keyboard layout (`keyboardlayout = fr`) use this sequence instead:
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
 
-**Eye of the Beholder I**: `AUTOTYPE` can automatically select VGA, Adlib and mouse with that sequence (English keyboard):
+**Eye of the Beholder I**: for `AUTOTYPE` to select VGA, Adlib and mouse (English keyboard):
 
 ```console
 AUTOTYPE -w 1.0 -p 2.0 4 1 y
@@ -51,6 +51,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Countdown | ![Countdown] | Select mouse, SoundBlaster, 220H, and IRQ-7 | `-w 1 1 4 2 4` |
 | Crime Wave | ![Crime Wave] | Skip copy-protection | `-w 1 enter enter` |
 | Crusader: No Remorse | ![Crusader: No Remorse] | Skip intro screens | `-w 4 -p 2 enter enter` |
+| Disney's Aladdin | ![Disney's Aladdin] | Bypass password check  | `-w 0.5 enter` |
 | Disney's Beauty and the Beast | ![Disney's Beauty and the Beast] | Launch game  | `-w 1.5 f1` |
 | DuckTales The Quest for Gold | ![DuckTales The Quest for Gold] | Skip crack and use keyboard | `-w 1 enter n` |
 | Earthworm Jim | ![Earthworm Jim] | Select VGA | `-w 1 2` |
@@ -62,15 +63,15 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | F-19 Stealth Fighter | ![F-19 Stealth Fighter] |   | `-w 1 n 1` |
 | Fascination | ![Fascination] |   | `-w 3 -p 1 enter enter` |
 | Fire Power | ![Fire Power] |   | `-w 1 -p 0.5 e` |
-| Jill of the Jungle | ![Jill of the Jungle] | Configure the game with settings shown here. Set these for each episode: `Jill1.exe`, `Jill2.exe` and `Jill3.exe`  | `-w 1 enter` |
+| Jill of the Jungle | ![Jill of the Jungle] | Set these settings for each episode: `Jill1.exe`, `Jill2.exe` and `Jill3.exe`  | `-w 1 enter` |
 | Jimmy White's Whirlwind Snooker | ![Jimmy White's Whirlwind Snooker] |   | `-w 1 2 2 2` |
 | Leisure Suit Larry II | ![Leisure Suit Larry II] |   | `-w 1 -p 0.3 0 7 2 4 enter` |
 | KGB (Conspiracy) | ![KGB] | Skip intro screens | Set `cycles=26800`<br> `-w 2.8 -p 0.8 esc , enter , , , enter enter` |
 | Lightspeed | ![Lightspeed] |   | `-w 1 1 5` |
 | Lost Dutchman Mine | ![Lost Dutchman Mine] |   | `-w 1 4` |
 | M1 Tank Platoon | ![M1 Tank Platoon] |   | `-w 1 5 3 2 n` |
-| Megaman | ![Megaman] | On the config screen, the first two :arrow_right: enable VGA, pressing :arrow_down: 4 times goes to Controls, which then goes :arrow_right: once to set Joystick to "No". Press :arrow_down: again to select Start Game and then press Enter. At the title screen, press Spacebar to start the game. To exit the game entirely, press **F10**. | `-w 1 right right down down down down right down enter space` |
-| Megaman III | ![Megaman III] | On the config screen, press :arrow_right: only once to enable EGA mode, pressing :arrow_down: 4 times goes to Controls, which then goes :arrow_right: once to set Joystick to "No". Press :arrow_down: again to select Start Game and then press Enter. Press Space 4 times to get past the two intro screens and title screen. To exit the game entirely, press **F10**. | `-w 1 right down down down down right down enter space space space space` |
+| Megaman | ![Megaman] | VGA, No Joystick, start game. **F10** to exit. | `-w 1 right right down down down down right down enter space` |
+| Megaman III | ![Megaman III] | EGA, No Joystick, start game. **F10** to exit. | `-w 1 right down down down down right down enter space space space space` |
 | Mystic Towers | ![Mystic Towers] |   | `-w 1.5 -p 1 1 1 1` |
 | Panza Kick Boxing | ![Panza Kick Boxing] |   | `-w 2 -p 0.5 f3 f6` |
 | Predator 2 | ![Predator 2] |   | `-w 2 -p 0.7 enter g s` |
@@ -79,8 +80,9 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Realms | ![Realms] |   | `-w 1 3 2 4` |
 | Red Storm Rising | ![Red Storm Rising] |   | `-w 1 n 4 4` |
 | [Rise of the Triad: Dark War] | ![Rise of the Triad:Dark War] | Skip logos | `-w 4 -p 1 enter enter enter` |
-| Sid Meier's Civilization | ![Sid Meier's Civilization] | | `-w 1 -p 0.3 1 5 1` (MT-32) or `-w 1 1 6 1` (to select GM/available via the "sound patch") |
-| Stargunner | ![Stargunner] |   | `-w .5 -p .3 enter`, then in the Stargunner folder run the following command: `stargun /logo- /intro-` |
+| Sid Meier's Civilization | ![Sid Meier's Civilization] | | `-w 1 -p 0.3 1 5 1` (MT-32) or `-w 1 1 6 1` (GM/available via the "sound patch") |
+| Simpsons, The: Bart vs. the Space Mutants | ![Simpsons: Bart vs. the Space Mutants] | Before `SIMPGAME.EXE %1` | `-w 7 -p 0.1 1 enter` |
+| Stargunner | ![Stargunner] |   | `-w .5 -p .3 enter` then in the Stargunner folder run the following command: `stargun /logo- /intro-` |
 | Street Rod 2: The Next Generation | ![Street Rod 2: The Next Generation] |   | `-w 1 3 1` |
 | Supaplex | ![Supaplex] |   | `-w 10 0 0 0 enter` |
 | Super Street Fighter II Turbo | ![Super Street Fighter II Turbo] |   | `-w 4 -p 1 g e n e s i s enter` |
@@ -90,7 +92,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Tyrian 2000 | ![Tyrian 2000] | Skip logos | `-w 1.8 enter enter` |
 | [Wolfenstein 3D] | ![Wolfenstein3D] | Skip logos | `-w .6 -p 1 enter enter enter enter` |
 | Wolfenstein 3D: Spear of Destiny | ![Wolfenstein 3D: Spear of Destiny] | Skip logos | `-w 5 -p 1 enter enter enter` |
-| Wolfenstein 3D: Spear of Destiny (CD version) | ![Wolfenstein 3D: Spear of Destiny] | Bypass password protection | `-w 5.5 -p 0.1 j o s h u a enter` |
+| Wolfenstein 3D: Spear of Destiny (CD) | ![Wolfenstein 3D: Spear of Destiny] | Bypass password protection | `-w 5.5 -p 0.1 j o s h u a enter` |
 
 [[Top]]
 
@@ -115,6 +117,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Countdown]: https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png
 [Crime Wave]: https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png
 [Crusader: No Remorse]: https://user-images.githubusercontent.com/8100500/111141265-a1ff3880-8583-11eb-9fcf-9d8679cab881.jpg
+[Disney's Aladdin]: https://user-images.githubusercontent.com/8100500/193403537-bddda994-33d5-4806-b580-fa08a2c31f18.png
 [Disney's Beauty and the Beast]: https://user-images.githubusercontent.com/1557255/77862059-e99f7f80-71cd-11ea-8e6f-a59a2e6938d9.png
 [DuckTales The Quest for Gold]: https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png
 [Earthworm Jim]: https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png
@@ -144,6 +147,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Red Storm Rising]: https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png
 [Rise of the Triad:Dark War]: https://user-images.githubusercontent.com/8100500/89782724-1d909700-db16-11ea-9ab9-e5713124c99b.png
 [Sid Meier's Civilization]: https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png
+[Simpsons: Bart vs. the Space Mutants]:https://user-images.githubusercontent.com/8100500/193402863-2d046c38-1794-4301-baa5-a7cb8c081c64.gif
 [Stargunner]: https://user-images.githubusercontent.com/8100500/90399042-9c4b7e00-e09a-11ea-8a7d-8f5a400febf6.png
 [Street Rod 2: The Next Generation]: https://user-images.githubusercontent.com/8100500/89812787-f4393080-db40-11ea-9c53-5cfec4e1ffa2.png
 [Supaplex]: https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png
