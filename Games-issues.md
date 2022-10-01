@@ -145,11 +145,13 @@ Below you can see that launching an installation with `cycles=auto` will have DO
 ---
 # Screen flickering
 
-**Note**: starting with DOSBox Staging **version 0.78 and above** such issue should no longer occur. If that's still the case you may have to load/unload the [UniVBE] driver.
+**Note**: such issue should no longer occur on DOSBox Staging **version 0.78 and above**. If that's still the case you may have to load/unload the [UniVBE] driver.
 
 If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine =` setting from the `[dosbox]` section of the conf file to `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc). 
 
-Should the flickering still go on - for instance Blood v1.10+ - then try `machine = svga_paradise` instead.
+Should the flickering still be visible - for instance Blood v1.10+ - then try with `machine = svga_paradise` instead.
+
+There might be another case where flickering/jumpiness is occuring. For instance in a game like Prehistorik 2, some in-game screens will flicker quite a lot mostly due to a difference in the refresh rate expected. This is in fact normal behaviour as explained in [that thread](https://github.com/dosbox-staging/dosbox-staging/pull/1826#issuecomment-1201300080) (thanks to @johnnovak!). 
 
 [[Reference#1](https://sourceforge.net/p/dosbox/bugs/530/)]  
 [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/366)]
