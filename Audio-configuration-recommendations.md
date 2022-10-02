@@ -91,19 +91,21 @@ As always, have fun and experiment! 😎
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = medium
 chorus = normal
 ```
 
+
+
 ## Alone in the Dark
 
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = large
@@ -118,7 +120,7 @@ mixer sb 85 /noshow
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = large
@@ -130,7 +132,7 @@ chorus = strong
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = large
@@ -142,7 +144,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = medium
@@ -157,7 +159,7 @@ mixer master 150 /noshow
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = small
@@ -169,7 +171,7 @@ chorus = strong
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = small
@@ -181,7 +183,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = small
@@ -193,7 +195,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = small
@@ -205,7 +207,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sb16
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = huge
@@ -220,7 +222,7 @@ mixer master 60 sb 70 /noshow
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = medium
@@ -232,7 +234,7 @@ chorus = strong
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = large
@@ -244,7 +246,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = large
@@ -256,7 +258,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = medium
@@ -268,7 +270,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = medium
@@ -280,7 +282,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 crossfeed = on
@@ -293,7 +295,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sb16
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = huge
@@ -326,7 +328,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 crossfeed = on
@@ -339,7 +341,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 crossfeed = on
@@ -355,7 +357,7 @@ mixer sb 40 /noshow
 ```ini
 [sblaster]
 sbtype = sbpro2
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 crossfeed = on
@@ -371,7 +373,7 @@ mixer fm 150 sb 70 /noshow
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 crossfeed = on
@@ -384,7 +386,7 @@ chorus = strong
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 opl_filter = off
 
 [mixer]
@@ -397,7 +399,7 @@ chorus = subtle
 ```ini
 [sblaster]
 sbtype = sbpro1
-sbfilter = auto
+sb_filter = auto
 sbmixer = false
 opl_filter = off
 
@@ -420,7 +422,7 @@ mixer master 160 sb 40 /noshow
 ```ini
 [sblaster]
 sbtype = sb16
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 crossfeed = on
@@ -433,7 +435,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sb16
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 crossfeed = on
@@ -446,7 +448,7 @@ chorus = normal
 ```ini
 [sblaster]
 sbtype = sb16
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = small
@@ -461,7 +463,7 @@ mixer master 150 /noshow
 ```ini
 [sblaster]
 sbtype = sb16
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = huge
@@ -730,7 +732,7 @@ TODO
 ```ini
 [sblaster]
 sbtype = sb16
-sbfilter = auto
+sb_filter = auto
 
 [mixer]
 reverb = medium
