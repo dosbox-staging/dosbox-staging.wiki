@@ -17,15 +17,15 @@
 ---
 # Introduction
 
-Keymapper can be very useful for assigning buttons of a controller to specific keys. A common use-case is to play some keyboard-only game with a controller. That way if you are using a frontend and/or play from a couch Keymapper allows you to have a console-like experience. Start your favorite game, have fun and then close it without typing any command whatsoever or even touching a keyboard.
+Keymapper is a tool allowing you to bind keyboard keys to a game controller. A common use-case is to play some keyboard-only game with a controller. But you can make use of that tool with any game. That way if you are using a frontend and/or play from a couch Keymapper allows for a more console-like experience. Start your favorite game, have fun all this without typing any command whatsoever or even touching a keyboard. No more joystick calibration process as well.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png">
 </p>
 
-The main issue with Keymapper is that it can be daunting at first. DOSBox Staging's [documentation] (refer to section 7) explains how it works. In addition, this page is intended to assist users to setup their [DOS] games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense. This page also details how to completely bypass any joystick calibration process as well.
+The main issue with Keymapper is that it can be daunting at first. DOSBox Staging's [documentation] explains in details how it works (check section 7). Yet some users may find it quicker/easier to rely on another method detailed hereafter. This page is intended to assist users to setup their games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense by directly editing _mapperfile_.
 
-DOSBox Staging now bundles preconfigured _mapperfiles_ for many games and archives containing those files are also provided in the [section](#preconfigured-mapperfiles) below. Just edit your game's config to point to the _mapperfile_ and you are all set.
+DOSBox Staging now bundles preconfigured _mapperfiles_ for many games that can be used as-is. Archives containing those files are also provided in the [section](#preconfigured-mapperfiles) below. Edit your game's config file to point to the relevant _mapperfile_ and you are all set.
 
 **Note: feel free to participate by sharing your _mapperfiles_ for other controllers or by improving the existing ones.**
 
@@ -48,9 +48,16 @@ The below layouts are shared as references to ensure consistency across configur
 ---
 # Bindings
 
-Keymapper is used to bind specific keys (or combination of keys) to buttons of a controller. To keep track of the bindings a _mapperfile_ is created. Even if it's possible to assign everything from the Keymapper GUI (`Ctrl+F1` or `Cmd+F1` on macOS) some users will find it easier and quickier to edit _mapperfiles_ directly. 
+Keymapper is used to bind specific keys (or a combination of keys) to buttons of a controller. To keep track of the binding (or mapping) a _mapperfile_ is created. Even if it's possible to assign everything from the Keymapper GUI some users will find it easier and quickier to edit _mapperfiles_ directly. Keep in mind that _only keys_ can be bound to a controller. _**Mouse events/buttons can NOT be mapped**_.
 
-You can open such file with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance if you'd like to bind the **Back/Select/View** button of your first Xbox controller to the **Esc** key edit the following line in your _mapperfile_ this way:
+First you need to generate a template _mapperfile_. Open Keymapper GUI while running DOSBox Staging by pressing `Ctrl+F1` (`Cmd+F1` on MacOS) and click on the `Save` button. By default the template will be saved beside the global config file ([`dosbox-staging.conf`]). Users may store that _mapperfile_ at any other location by changing the `mapperfile =` parameter from the global config file. For instance:
+
+```ini
+[sdl]
+mapperfile = /path/to/mapper.map
+```
+
+You can open a _mapperfile_ with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance to bind the **Back/Select/View** button of the (first) Xbox controller to the **Esc** key find and edit the line:
 
 ```ini
 key_esc "key 41" "stick_0 button 6"
@@ -66,6 +73,8 @@ mod_3 "stick_0 button 6"
 ```ini
 hand_shutdown "key 66 mod1" "stick_0 button 7 mod3"
 ```
+
+Keymapper allows you to map multiple keys to one button on the same controller. This is useful if you wish to use one button in the menus and in-game even though you would use different keys on the keyboard. For instance you may decide to bind `enter` and the `y` keys to the `Start` button of a controller. Pressing `Start` in-game will then allow you to select items in menus and to answer **Yes** whenever asked if you really want to quit the game. Be careful while doing so as _binding too many keys to the same button could lead to unexpected results!_
 
 ## Find buttons references
 
@@ -190,7 +199,27 @@ mapperfile = xbox/doom.map
 capture_mouse = nomouse
 ```
 
-You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** will bring the main menu, **Start/Menu** will select any menu item. In game, the **left analog stick** controls the DOOM Guy, **A** to fire weapon, **B** to open doors/push buttons, **bumpers** to strafe left/right, **left trigger/L2** to bring the overhead map and **right trigger/R2** to run. Select any weapon by using **D-Pad** and **right analog stick** directions. When you quit the game **L3** will come in handy as it's bound to "y" allowing DOOM to close properly.
+You will now be able to enjoy DOOM with a Xbox controller! Here is the binding for that game:
+
+| Action | Key Command | Xbox Controller | Button id |
+| --- | --- | --- |  --- |
+| Movement | Arrow Keys | Left Stick | `axis 0/1` |
+| Strafe Left | , (comma) | L1/Left Bumper | `button 4` |
+| Strafe Right | . (period) | L2/Right Bumper | `button 5` |
+| Run/Fast Turn | Right Shift | R2/Right Trigger | `axis 5 2` |
+| Fire weapon | Ctrl | A | `button 0` |
+| Open doors | Space Bar | B | `button 1` |
+| Overhead Map | Tab | L2/Left Trigger | `axis 2 2` |
+| Fist | 1 | D-pad Up | `hat 0 1` |
+| Pistol | 2 | D-pad Left | `hat 0 8` |
+| Shotgun | 3 | D-pad Down | `hat 0 4` |
+| Chaingun | 4 | D-pad Right | `hat 0 2` |
+| Rocket Launcher | 5 | Right Stick Up | `axis 4 0` |
+| Plasma Rifle | 6 | Right Stick Left | `axis 3 0` |
+| BFG 9000 | 7 | Right Stick Down | `axis 4 1` |
+| Main Menu | Esc | Back/Select/View | `button 6` |
+| Select Menu Item | Enter | Start/Menu | `button 7` |
+| Yes (to exit game) | y | L3 | `button 9` |
 
 [[Top]]
 
@@ -198,8 +227,8 @@ You will now be able to enjoy DOOM with a Xbox controller! **Back/Select/View** 
 
 [360 controller]: https://user-images.githubusercontent.com/8100500/192973272-2610be94-f176-4fd9-81a4-8a4b776495e9.png
 [Config file examples]: Config-file-examples#introduction
-[DOS]: https://en.wikipedia.org/wiki/DOS
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
+[dosbox-staging.conf]: Config-file-examples#global-config-file
 [DualShock3]: https://user-images.githubusercontent.com/8100500/192993662-ac5f5478-bc18-4170-b0e8-8b9010e3a9bf.png
 [FAQ]: Frequently-Asked-Questions#configuration
 [Top]: Keymapper
