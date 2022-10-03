@@ -122,7 +122,7 @@ Provided as reference and to help users using same OS/controller to edit their _
 | Button  | ![xbox_select] | ![xbox_start] | ![xbox_guide] |
 |     :---:    |     :---:      |     :---:      |     :---:      |
 | Name    | Back/Select/View |  Start/Menu | Guide/Xbox |
-| Binding | `stick_0 button 5` | `stick_0 button 6` | `stick_0 button 7` |
+| Binding | `stick_0 button 6` | `stick_0 button 7` | `stick_0 button 8` |
 
 | Button  | ![xbox_a] | ![xbox_b] | ![xbox_x] | ![xbox_y] |
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
