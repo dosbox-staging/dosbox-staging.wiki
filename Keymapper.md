@@ -17,7 +17,7 @@
 ---
 # Introduction
 
-Keymapper is a tool allowing you to bind keyboard keys to a game controller. A common use-case is to play some keyboard-only game with a controller. But you can make use of that tool with any game. That way if you are using a frontend and/or play from a couch Keymapper allows for a more console-like experience. Start your favorite game, have fun all this without typing any command whatsoever or even touching a keyboard. No more joystick calibration process as well.
+Keymapper is a tool allowing you to bind keyboard keys to a game controller. A common use-case is to play some keyboard-only game with just a controller. But you can make use of that tool with any game. That way if you are using a frontend and/or play from a couch Keymapper allows for a more console-like experience. Start your favorite game, have fun all this without typing any command whatsoever or even touching a keyboard. No more joystick calibration process as well.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png">
