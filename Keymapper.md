@@ -50,20 +50,20 @@ The below layouts are shared as references to ensure consistency across configur
 
 Keymapper is used to bind specific keys (or a combination of keys) to buttons of a controller. To keep track of the binding (or mapping) a _mapperfile_ is created. Even if it's possible to assign everything from the Keymapper GUI some users will find it easier and quickier to edit _mapperfiles_ directly. Keep in mind that _only keys_ can be bound to a controller. _**Mouse events/buttons can NOT be mapped**_.
 
-First you need to generate a template _mapperfile_. Open Keymapper GUI while running DOSBox Staging by pressing `Ctrl+F1` (`Cmd+F1` on MacOS) and click on the `Save` button. By default the template will be saved beside the global config file ([`dosbox-staging.conf`]). Users may store that _mapperfile_ at any other location by changing the `mapperfile =` parameter from the global config file. For instance:
+First you need to generate a template _mapperfile_. Open Keymapper GUI while running DOSBox Staging by pressing **Ctrl+F1** (**Cmd+F1** on MacOS) and click on the `Save` button. By default the template will be saved beside the global config file ([`dosbox-staging.conf`]). Users may store that _mapperfile_ at any other location by changing the `mapperfile =` parameter from the global config file. For instance:
 
 ```ini
 [sdl]
 mapperfile = /path/to/mapper.map
 ```
 
-You can open a _mapperfile_ with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance to bind the **Back/Select/View** button of the (first) Xbox controller to the **Esc** key find and edit the line:
+You can open a _mapperfile_ with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance to bind the **Back/Select/View** button of the (first) Xbox controller to the `Esc` key find and edit the line:
 
 ```ini
 key_esc "key 41" "stick_0 button 6"
 ```
 
-It's possible to define combination of buttons to act as if two keys are being pressed together. In the example below, the combination **Select+Start** will act as if **Ctrl+F9** are pressed making DOSBox Staging to close immediately (`hand_shutdown` event).
+It's possible to define combination of buttons to act as if two keys are being pressed together. In the example below, the combination **Select+Start** will act as if `Ctrl+F9` are pressed making DOSBox Staging to close immediately (`hand_shutdown` event).
 
 1. Define a Modifier first. **Select** in our case. Modifiers are keys having to be pressed while pressing another to trigger an event.
 ```ini
@@ -74,13 +74,13 @@ mod_3 "stick_0 button 6"
 hand_shutdown "key 66 mod1" "stick_0 button 7 mod3"
 ```
 
-Keymapper allows you to map multiple keys to one button on the same controller. This is useful if you wish to use one button in the menus and in-game even though you would use different keys on the keyboard. For instance you may decide to bind `enter` and the `y` keys to the `Start` button of a controller. Pressing `Start` in-game will then allow you to select items in menus and to answer **Yes** whenever asked if you really want to quit the game. Be careful while doing so as _binding too many keys to the same button could lead to unexpected results!_
+Keymapper allows you to map multiple keys to one button on the same controller. This is useful if you wish to use one button in the menus and in-game even though you would use different keys on the keyboard. For instance you may decide to bind `enter` and the `y` keys to the **Start** button of a controller. Pressing **Start** in-game will then allow you to select items in menus and to answer **Yes** whenever asked if you really want to quit the game. Be careful while doing so as _binding too many keys to the same button could lead to unexpected results!_
 
 ## Find buttons references
 
 To be able to properly edit the _mapperfiles_ users will have to find the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
 
-If user presses the **Select/View** button a line will be appended showing it's bound to **button 6**.
+If user presses the **Back/Select/View** button a new line is appended showing it corresponds to **button 6**.
 
 ```console
 $ jstest /dev/input/js0
@@ -96,7 +96,7 @@ Axes:  0:   936  1:     0  2:-32767  3:     0  4:     0  5:-32767  6:     0  7: 
 
 ## Controller bindings
 
-Provided as reference and to help users using same OS/controller to edit their _mapperfiles_. If you're using the same controller you shouldn't have to go through running the `jstest` utility mentioned above. It's also useful for making sure users are talking about the same buttons/names.
+Provided as reference and to help users using same OS/controller to edit their _mapperfiles_. If you are using the same controller you shouldn't have to go through running the `jstest` utility mentioned above. Also useful to ensure users are all talking about the same buttons/names.
 
 **Please understand the following bindings listed here are subject to change depending on your OS/driver/controller versions.**
 
@@ -146,12 +146,12 @@ Provided as reference and to help users using same OS/controller to edit their _
 ---
 # Configuration
 
-Provided user does have a _mapperfile_ ready or willing to try one of the many _mapperfiles_ bundled with DOSBox Staging (check under the `resources` directory) the next step is to edit a couple of config files. Objective here is to make DOS to believe user presses keys where in fact those are coming from a controller. **No longer need to go through any joystick calibration process whatsoever!**
+Provided user does have a _mapperfile_ ready or willing to try one of the many _mapperfiles_ bundled with DOSBox Staging (check under the `resources` directory) the next step is to edit a couple of config files. Objective here is to make DOS to believe user presses keys where in fact those come from a controller. **No longer need to go through any joystick calibration process whatsoever!**
 
-To ensure this DOSBox Staging does have a very useful parameter. It allows to _hide_ your controller from DOS. That way your games see no joystick plugged yet users are still able to use their controller. From the game's standpoint it's like user presses keys on a keyboard.
+To ensure this DOSBox Staging does have a very useful parameter. It allows to _hide_ your controller from DOS. That way games see no joystick plugged in yet users are still able to use their controller. From the game's standpoint it's like user presses keys on a keyboard.
 
 1. Make sure your game is configured to use _**no**_ joystick at all. **Select _keyboard only_ whenever you can.**
-2. Edit your global config file (`dosbox-staging.conf`) or `<game>.conf` to ensure you _hide_ your controller:
+2. Edit your global config file ([`dosbox-staging.conf`]) or `<game>.conf` to ensure you _hide_ your controller:
 ```ini
 [joystick]
 joysticktype = hidden
@@ -165,28 +165,28 @@ capture_mouse = nomouse
 
 **Note #1:** you can point to any absolute path as well. Just go with `mapperfile = /path/to/<game>.map` instead.
 
-**Note #2:** mouse is completely disabled on point 3 above. This to be sure there's no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful _not to touch the analog stick_ while in the game. The _mapperfiles_ provided take care of this case by assigning keys to D-Pad only and nothing to left analog stick.
+**Note #2:** mouse is completely disabled as per item 3 above. This to be sure there is no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful _not to touch the analog stick_ during the game. The _mapperfiles_ provided take care of this case by assigning keys to the D-Pad only and nothing to the left analog stick.
 
 [[Top]]
 
 ---
 # Preconfigured _mapperfiles_
 
-DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` directory. The same files can be obtained from the archives below. All you have to do is to edit your game's config file accordingly. Even if you don't have the same controller those files could be handy to check which keys are used by a game. Therefore no need to refer to the game's manual.
+DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` directory. The same files can be obtained from the archives below. All you have to do is to edit your game's config file accordingly. Even if you don't have the same controller those files could serve as references to check which keys are used by a specific game. Therefore no need to refer to the game's manual.
 
 * **GNU/Linux + Xbox controller**: [xbox_maps.zip]
 
-**Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to **Ctrl+F9**. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no "Quit Game" as a menu option!
+**Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to `Ctrl+F9`. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no "Quit Game" as a menu option.
 
-**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to **Esc** and **Start/Menu** bound to **Enter**. Also **L3 or R3** are usually bound to the letter "y" whenever possible. This is useful for games asking for a confirmation to quit (eg. Hexen).
+**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to `Esc` and **Start/Menu** bound to `Enter`. Also **L3** or **R3** are usually bound to the letter `y` whenever possible. This is useful whenever a game requests a confirmation to quit (eg. Hexen).
 
 ## Example
 
-Let's play some DOOM with a controller. Given the preconfigured _mapperfile_ is bundled with DOSBox Staging as `doom.map` (found in the `resources` directory) simply ensure the following parameters are set.
+Let's play some DOOM with a controller. Given the preconfigured _mapperfile_ is bundled with DOSBox Staging as `doom.map` (found in the `resources` directory) let's ensure the following parameters are set.
 
 **Note**: to organize your files it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
 
-1. Global config file (`dosbox-staging.conf`):
+1. Global config file ([`dosbox-staging.conf`]):
 ```ini
 [joystick]
 joysticktype = hidden
@@ -202,7 +202,7 @@ capture_mouse = nomouse
 You will now be able to enjoy DOOM with a Xbox controller! Here is the binding for that game:
 
 | Action | Key Command | Xbox Controller | Button id |
-| --- | --- | --- |  --- |
+| :---: | :---: | :---:|  :---: |
 | Movement | Arrow Keys | Left Stick | `axis 0/1` |
 | Strafe Left | , (comma) | L1/Left Bumper | `button 4` |
 | Strafe Right | . (period) | L2/Right Bumper | `button 5` |
@@ -228,7 +228,7 @@ You will now be able to enjoy DOOM with a Xbox controller! Here is the binding f
 [360 controller]: https://user-images.githubusercontent.com/8100500/192973272-2610be94-f176-4fd9-81a4-8a4b776495e9.png
 [Config file examples]: Config-file-examples#introduction
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
-[dosbox-staging.conf]: Config-file-examples#global-config-file
+[`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [DualShock3]: https://user-images.githubusercontent.com/8100500/192993662-ac5f5478-bc18-4170-b0e8-8b9010e3a9bf.png
 [FAQ]: Frequently-Asked-Questions#configuration
 [Top]: Keymapper
