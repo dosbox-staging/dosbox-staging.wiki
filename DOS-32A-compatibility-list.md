@@ -1,4 +1,4 @@
-Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To) to learn more about DOS/32A extender and its benefits. 
+Please read the following Wiki [section] to learn more about the DOS/32A extender and its benefits. 
 
 Feel free to contribute by adding more games and comments.
 
@@ -41,7 +41,7 @@ Feel free to contribute by adding more games and comments.
 | Capitalism Plus | CD | `dos4gw.exe` | ✔️ |
 | Carmageddon | CD | `dos4gw.exe` | ✔️ | 
 | Chewy Esc from F5 | CD | `dos4gw.exe` | ✔️ | 
-| City of Lost Children | CD | `dos4gw.exe` / `cite.exe` | ❌ | Crash (at random) with DOS/32A |
+| City of Lost Children, The | CD | `dos4gw.exe` / `cite.exe` | ❌ | Crash (at random) with DOS/32A |
 | Clif Danger | CD | `dos4gw.exe` | ✔️ |
 | Command & Conquer | CD/GoG | `game.exe` or `game.dat` | ✔️ | CD version: file to alter is named after `game.dat` |
 | Command & Conquer: Red Alert | CD/GoG | `game.exe` or `game.dat` | ✔️ | CD version: file to alter is named after `game.dat` |
@@ -95,10 +95,10 @@ Feel free to contribute by adding more games and comments.
 | Hexen | CD/GoG | `hexen.exe` | ✔️ |
 | Hi-Octane | CD | `dos4gw.exe` | ✔️ |
 | Horde, The | CD/GoG | `horde.exe` | ✔️ |
-| Incredible Hulk: The Pantheon Saga, The | CD | `dos4gw.exe` | ✔️ |
+| Incredible Hulk, The: The Pantheon Saga | CD | `dos4gw.exe` | ✔️ |
 | IndyCar Series | GoG | `indycar.exe` | ✔️ |
 | Jagged Alliance | CD/GoG | `dos4gw.exe` / `ja.exe` | ✔️ |
-| Jagged Alliance Deadly Games | CD/GoG | `dos4gw.exe` / `dg.exe` | ✔️ |
+| Jagged Alliance: Deadly Games | CD/GoG | `dos4gw.exe` / `dg.exe` | ✔️ |
 | Judge Dredd | CD | `dos4gw.exe` | ❌ | Crash with DOS/32A |
 | Jungle Strike | CD/GoG | `playgdv.exe` | ✔️ |
 | Jurassic War | CD | `dos4gw.exe` / `pwar.exe` | ❌ | Crash with DOS/32A |
@@ -107,7 +107,7 @@ Feel free to contribute by adding more games and comments.
 | Little Big Adventure / Relentless | CD | `dos4gw.exe` | ❌ | Crash with DOS/32A |
 | Little Big Adventure 2 / Twinsen's Odyssey | CD | `dos4gw.exe` | ✔️  |
 | Lighthouse | CD | `dos4gw.exe` | ✔️ |
-| Lost Vikings 2 | CD | `lostv.exe` | ✔️ | Don't touch `thevoice.exe` (sound setup) |
+| Lost Vikings 2: Norse by Norsewest | CD | `lostv.exe` | ✔️ | Don't touch `thevoice.exe` (sound setup) |
 | Magic Carpet | CD/GoG | `dos4gw.exe` | ✔️ |
 | Magic Carpet 2 | CD/GoG | `dos4gw.exe` | ✔️ |
 | Mechanized Assault & Exploration (MAX) | CD/GoG | `dos4gw.exe` | ✔️ |
@@ -122,20 +122,20 @@ Feel free to contribute by adding more games and comments.
 | Millennia Altered Destinies | GoG | `player.exe` / `playern.exe` / `_setup.exe` | ✔️ |
 | Mortal Kombat I | CD | `mk1.exe` | ✔️ |
 | Mortal Kombat II | CD | `mk2.exe` | ✔️ |
-| Mortal Kombat 3 | CD | `dos4gw.exe` / `mk3.exe` | ❌  | Crash with DOS/32A |
+| Mortal Kombat III | CD | `dos4gw.exe` / `mk3.exe` | ❌  | Crash with DOS/32A |
 | Mortal Kombat Trilogy | CD | `dos4gw.exe` / `mktril.exe` | ❌  | Crash with DOS/32A |
 | Motor Mash | CD | `dos4gw.exe` | ✔️ |
 | NBA Live 97 | CD | `nba97.exe` | ✔️ |
 | NBA Jam : Tournament Edition | CD | `dos4gw.exe` | ✔️ |
-| Need for Speed | CD | `dos4gw.exe` | ✔️ | Requires that [fix](Games-issues#need-for-speed). |
-| Need for Speed: Special Edition | CD | `dos4gw.exe` | ✔️ | Requires that [fix](Games-issues#need-for-speed). |
+| Need for Speed | CD | `dos4gw.exe` | ✔️ | Requires a [fix](Games-issues#need-for-speed) |
+| Need for Speed: Special Edition | CD | `dos4gw.exe` | ✔️ | Requires a [fix](Games-issues#need-for-speed) |
 | Network Q RAC Rally Championship | CD | `dos4gw.exe` | ✔️ |
 | NHL 95 | GoG | `hockey.exe` | ✔️ |
 | NHL 97 | CD | `dos4gw.exe` | ✔️ |
 | Oddworld: Abe's Oddysee | CD | `dos4gw.exe` | ✔️ |
 | [One Must Fall 2097] | CD | `dos4gw.exe` | ✔️ |
 | Orion Burger | CD | `burger.exe` | ✔️ |
-| Pandora Directive | CD | `tex4.exe` | ✔️ |
+| Pandora Directive, The | CD | `tex4.exe` | ✔️ |
 | Pete Sampras Tennis 97 | CD | `dos4gw.exe` | ✔️ |
 | Pizza Tycoon / Pizza Connection | Floppy/GoG | `pt.exe` | ✔️❌ | Might not work on some versions (eg. 2.0) |
 | Police Quest: SWAT | CD | `dos4gw.exe` | ✔️ |
@@ -168,10 +168,10 @@ Feel free to contribute by adding more games and comments.
 | Settlers, The | CD | `intro.exe` / `sett.exe` | ✔️ |
 | Settlers 2, The | CD | `dos4gw.exe` | ✔️ |
 | Shadow Warrior | CD | `sw.exe` | ✔️ |
-| Shadowcaster | CD | `dos4gw.exe` / `raven.exe` | ❌ | Shadowcaster is incompatible with it because `RAVEN.EXE` run with DOS/32A is unable to find the `A32SBDG.DLL` file that is in the same directory, while with `DOS4GW` it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A#Note)). |
-| Shellshock | CD | `dos4gw.exe` | ✔️❌ | Crash if General MIDI selected. Disable MIDI, pick SB16/GUS or don't use DOS/32A. |
+| Shadowcaster | CD | `dos4gw.exe` / `raven.exe` | ❌ | Shadowcaster is incompatible with it because `RAVEN.EXE` running with DOS/32A is unable to find the `A32SBDG.DLL` file that is in the same directory, while with `DOS4GW` it can ([source](https://www.dosbox.com/wiki/TOOLS:DOS32A#Note)). |
+| Shellshock | CD | `dos4gw.exe` | ✔️❌ | Crash if General MIDI selected. Disable MIDI, pick SB16/GUS or don't use DOS/32A |
 | Silent Hunter | GoG | `se.exe` / `sh.exe` | ✔️ |
-| SimCity 2000 | CD/GoG | `sc2000.exe` | ✔️❌ | CD version: DOS/32A will crash after few minutes in-game. |
+| SimCity 2000 | CD/GoG | `sc2000.exe` | ✔️❌ | CD version: crash after few minutes in-game |
 | SimIsle: Missions in the Rainforest | GoG | `simisle.exe` | ✔️ |
 | Smurfs, The | GoG | `smurfs.exe` | ✔️ |
 | Space Hulk | CD | `dos4gw.exe` | ❌ | Crash with DOS/32A |
@@ -230,5 +230,6 @@ Feel free to contribute by adding more games and comments.
 [One Must Fall 2097]: Config-file-examples#one-must-fall-2097
 [Pył]: Config-file-examples#py%C5%82
 [Rise of the Triad: Dark War]: Config-file-examples#rise-of-the-triad-dark-war
+[section]: https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
 [Top]: DOS-32A-compatibility-list
