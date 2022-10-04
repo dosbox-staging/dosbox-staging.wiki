@@ -8,7 +8,7 @@
 - [Bindings](#bindings)
   - [Template](#template)
   - [Simple binding](#simple-binding)
-  - [Combination binding](#combination-binding)
+  - [Buttons Combination](#buttons-combination)
   - [To find buttons references](#to-find-buttons-references)
   - [Controller bindings](#controller-bindings)
 - [Configuration](#configuration)
@@ -70,7 +70,7 @@ You can open a _mapperfile_ with any text editor. Format is straightforward as i
 key_esc "key 41" "stick_0 button 6"
 ```
 
-## Combination binding
+## Buttons Combination
 
 It's possible to define combination of buttons to act as if two keys are being pressed together. In the example below, the combination **Select+Start** will act as if `Ctrl+F9` are pressed making DOSBox Staging to close immediately (`hand_shutdown` event).
 
