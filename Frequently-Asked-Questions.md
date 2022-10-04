@@ -20,7 +20,7 @@
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
   - [`PATH` command](#path-command)
   - [Translations](#translations)
-  - [Where to find patch for a game?](#translations)
+  - [Where to find patch for a game?](#where-to-find-patch-for-a-game)
 
 </details>
 
