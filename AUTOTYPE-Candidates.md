@@ -68,6 +68,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Fascination | 💾 | ![Fascination] |   | `-w 3 -p 1 enter enter` |
 | Fire Power | 💾 | ![Fire Power] |   | `-w 1 -p 0.5 e` |
 | Frontier: Elite II | 💾 | ![Frontier: Elite II] | Skip crack, select MT-32  | `-w 3 enter 1` |
+| Hitchhiker's Guide to the Galaxy, The | 💾 | ![The Hitchhiker's Guide to the Galaxy] | Select Color  | `-w 1 y` |
 | Jill of the Jungle | 💾 | ![Jill of the Jungle] | Set these settings for each episode: `Jill1.exe`/`Jill2.exe`/`Jill3.exe` | `-w 1 enter` |
 | Jimmy White's Whirlwind Snooker | 💾 | ![Jimmy White's Whirlwind Snooker] |   | `-w 1 2 2 2` |
 | Leisure Suit Larry II | 💾 | ![Leisure Suit Larry II] |   | `-w 1 -p 0.3 0 7 2 4 enter` |
@@ -79,21 +80,20 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Megaman III | 💾 | ![Megaman III] | EGA, No Joystick, start. **F10** to exit. | `-w 1 right down down down down right down enter space space space space` |
 | Mystic Towers | 💾 | ![Mystic Towers] |   | `-w 1.5 -p 1 1 1 1` |
 | Panza Kick Boxing | 💾 | ![Panza Kick Boxing] |   | `-w 2 -p 0.5 f3 f6` |
-| Predator 2 | 💾 | ![Predator 2] |   | `-w 2 -p 0.7 enter g s` |
+| Predator 2 | 💾 | ![Predator 2] | Select Keyboard, MT-32, start  | `-w 2 -p 0.7 enter g s` |
 | Prehistorik 2 | 💾 | ![Prehistorik 2] | Skip intro  | `-w 4 -p 3 enter enter enter enter` |
-| Quarantine | 💾 | ![Quarantine] |   | `-w 6 -p 0.3 1 1 1 enter enter` |
+| Quarantine | 💾 | ![Quarantine] | Bypass protection  | `-w 6 -p 0.3 1 1 1 enter enter` |
 | Realms | 💾 | ![Realms] |   | `-w 1 3 2 4` |
 | Red Storm Rising | 💾 | ![Red Storm Rising] |   | `-w 1 n 4 4` |
 | [Rise of the Triad: Dark War] | 💾 | ![Rise of the Triad:Dark War] | Skip logos | `-w 4 -p 1 enter enter enter` |
 | Sid Meier's Civilization | 💾 | ![Sid Meier's Civilization] | | `-w 1 -p 0.3 1 5 1` (MT-32) or `-w 1 1 6 1` (GM/available via "sound patch") |
-| Simpsons, The: Bart vs. the Space Mutants | 💾 | ![Simpsons: Bart vs. the Space Mutants] | Before `SIMPGAME.EXE %1` | `-w 7 -p 0.1 1 enter` |
+| Simpsons, The: Bart vs. the Space Mutants | 💾 | ![Bart vs Space Mutants] | Bypass protection <br> Before `SIMPGAME.EXE %1` | `-w 7 -p 0.1 1 enter` |
 | Stargunner | 💾 💿 | ![Stargunner] |   | `-w .5 -p .3 enter` then in the Stargunner folder run the following command: `stargun /logo- /intro-` |
 | Street Rod 2: The Next Generation | 💾 | ![Street Rod 2: The Next Generation] |   | `-w 1 3 1` |
 | Supaplex | 💾 | ![Supaplex] |   | `-w 10 0 0 0 enter` |
-| Super Street Fighter II Turbo | 💾 | ![Super Street Fighter II Turbo] |   | `-w 4 -p 1 g e n e s i s enter` |
+| Super Street Fighter II Turbo | 💾 | ![Super Street Fighter II Turbo] | Bypass protection | `-w 4 -p 1 g e n e s i s enter` |
 | Sword of the Samurai | 💾 | ![Sword of the Samurai] |   | `-w 2 -p 1 enter n n 1 5` |
 | Tetris Classic | 💾 | ![Tetris Classic] |   | `-w 1 1 1 0 enter` |
-| Hitchhiker's Guide to the Galaxy, The | 💾 | ![The Hitchhiker's Guide to the Galaxy] |   | `-w 1 y` |
 | Tyrian 2000 | 💿 | ![Tyrian 2000] | Skip logos | `-w 1.8 enter enter` |
 | [Wolfenstein 3D] | 💾 | ![Wolfenstein3D] | Skip logos | `-w .6 -p 1 enter enter enter enter` |
 | Wolfenstein 3D: Spear of Destiny | 💾 | ![Wolfenstein 3D: Spear of Destiny] | Skip logos | `-w 5 -p 1 enter enter enter` |
@@ -114,6 +114,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [AD&D DragonStrike]: https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png
 [Arkanoid Revenge of Doh]: https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png
 [Astérix & Obélix]: https://user-images.githubusercontent.com/8100500/111141214-90b62c00-8583-11eb-99e9-7666a04dc4f3.png
+[Bart vs Space Mutants]:https://user-images.githubusercontent.com/8100500/193402863-2d046c38-1794-4301-baa5-a7cb8c081c64.gif
 [BattleTech: The Crescent Hawk's Inception]: https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png
 [Blake Stone: Aliens of Gold]:https://user-images.githubusercontent.com/8100500/89769181-01343080-dafd-11ea-83ae-a1a93f1b97a2.png
 [Blake Stone: Planet Strike]: https://user-images.githubusercontent.com/8100500/89769211-0b562f00-dafd-11ea-959d-7aaecc406e88.png
@@ -148,12 +149,11 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Panza Kick Boxing]: https://user-images.githubusercontent.com/1557255/77862098-2ec3b180-71ce-11ea-85f0-6d795e2d48d2.png
 [Predator 2]: https://user-images.githubusercontent.com/1557255/77862105-3420fc00-71ce-11ea-92f1-d860bbe44e11.png
 [Prehistorik 2]: https://user-images.githubusercontent.com/8100500/193836599-a13db2fa-9a75-4a36-8219-d99a55786f12.jpg
-[Quarantine]: https://user-images.githubusercontent.com/1557255/77862110-3be0a080-71ce-11ea-9452-b4ced0289ea4.png
+[Quarantine]: https://user-images.githubusercontent.com/8100500/193842666-497b8576-7d76-4c3b-b3ac-acefd8aef5da.gif
 [Realms]: https://user-images.githubusercontent.com/1557255/77862111-3f742780-71ce-11ea-9fcc-160dc5afffd0.png
 [Red Storm Rising]: https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png
 [Rise of the Triad:Dark War]: https://user-images.githubusercontent.com/8100500/89782724-1d909700-db16-11ea-9ab9-e5713124c99b.png
 [Sid Meier's Civilization]: https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png
-[Simpsons: Bart vs. the Space Mutants]:https://user-images.githubusercontent.com/8100500/193402863-2d046c38-1794-4301-baa5-a7cb8c081c64.gif
 [Stargunner]: https://user-images.githubusercontent.com/8100500/90399042-9c4b7e00-e09a-11ea-8a7d-8f5a400febf6.png
 [Street Rod 2: The Next Generation]: https://user-images.githubusercontent.com/8100500/193836698-6644ea4b-b0c5-4c47-a15f-f22c847875ba.gif
 [Supaplex]: https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png
