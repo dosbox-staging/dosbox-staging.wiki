@@ -42,23 +42,23 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 
 | Game  | Version | Screenshot | Comments  | AUTOTYPE arguments <br> `keyboardlayout = auto` |
 | :---  |  :---:  |     ---    |   :---    | :--- |
-| 4D Sports Boxing | 💾 | ![4D Sports Boxing]  | Skip crack  | `-w 1 -p y` |
+| 4D Sports Boxing | 💾 | ![4D Sports Boxing] | Skip crack  | `-w 1 -p y` |
 | 688 Attack Sub | 💾 | ![688 Attack Sub] | Select VGA and Adlib | `-w 1 4 1` |
 | AD&D DragonStrike | 💾 | ![AD&D DragonStrike] | Select VGA | `-w 1.5 4` |
 | Arkanoid Revenge of Doh | 💾 | ![Arkanoid Revenge of Doh] | Confirm controls | `-w 1n` |
 | Astérix & Obélix | 💾 | ![Astérix & Obélix] | Skip intro | `-w 3 -p 2.5 enter enter enter enter , enter` |
-| BattleTech: The Crescent Hawk's Inception | 💾 | ![BattleTech: The Crescent Hawk's Inception] | Select Tandy, HDD and start | `-w 1 2 3 3` |
+| BattleTech: The Crescent Hawk's Inception | 💾 | ![BattleTech: The Crescent Hawk's Inception] | Select Tandy, HDD and Start | `-w 1 2 3 3` |
 | Blake Stone: Aliens of Gold | 💾 | ![Blake Stone: Aliens of Gold] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | Blake Stone: Planet Strike | 💾 | ![Blake Stone: Planet Strike] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | California Games II | 💾 | ![California Games II] | Select VGA  | `-w 1 4` |
 | Chip's Challenge | 💾 | ![Chip's Challenge] | Select VGA, MT-32 and Keyboard  | `-w 1 4 a k enter` |
-| Countdown | 💾 | ![Countdown] | Select mouse, SoundBlaster, 220H and IRQ-7 | `-w 1 1 4 2 4` |
+| Countdown | 💾 | ![Countdown] | Select Mouse, SoundBlaster, 220H and IRQ-7 | `-w 1 1 4 2 4` |
 | Crime Wave | 💾 | ![Crime Wave] | Bypass protection | `-w 1 enter enter` |
 | Crusader: No Remorse | 💿 | ![Crusader: No Remorse] | Skip intro | `-w 4 -p 2 enter enter` |
-| Disney's Aladdin | 💾 💿 | ![Disney's Aladdin] | Bypass protection  | `-w 0.5 enter` |
-| Disney's Beauty and the Beast | 💾 | ![Disney's Beauty and the Beast] | Start game  | `-w 1.5 f1` |
-| Disney's Lion King | 💾 💿 | ![Disney's Lion King] | Bypass protection  | `-w 2.5 enter` |
-| DuckTales The Quest for Gold | 💾 | ![DuckTales The Quest for Gold] | Skip crack, select keyboard | `-w 1 enter n` |
+| Disney's Aladdin | 💾 💿 | ![Disney's Aladdin] | Bypass protection | `-w 0.5 enter` |
+| Disney's Beauty and the Beast | 💾 | ![Disney's Beauty and the Beast] | Select Start | `-w 1.5 f1` |
+| Disney's Lion King | 💾 💿 | ![Disney's Lion King] | Bypass protection | `-w 2.5 enter` |
+| DuckTales: The Quest for Gold | 💾 | ![DuckTales: The Quest for Gold] | Skip crack, select Keyboard | `-w 1 enter n` |
 | Earthworm Jim | 💿 | ![Earthworm Jim] | Select VGA | `-w 1 2` |
 | Elite Plus | 💾 | ![Elite Plus] | Select MT-32, VGA and bypass protection | `-w 1 r m 1 1 enter` |
 | Epic Pinball | 💾 | ![Epic Pinball] | Skip intro | `-w 2.15 -p .6 enter enter` |
@@ -66,13 +66,13 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | F-117A Nighthawk Stealth Fighter 2.0 | 💾 | ![F-117A Nighthawk Stealth Fighter 2.0] |   | `-w 2 -p 0.5 n 3` |
 | F-19 Stealth Fighter | 💾 | ![F-19 Stealth Fighter] |   | `-w 1 n 1` |
 | Fascination | 💾 | ![Fascination] |   | `-w 3 -p 1 enter enter` |
-| Fire Power | 💾 | ![Fire Power] |   | `-w 1 -p 0.5 e` |
-| Frontier: Elite II | 💾 | ![Frontier: Elite II] | Skip crack, select MT-32  | `-w 3 enter 1` |
-| Hitchhiker's Guide to the Galaxy, The | 💾 | ![The Hitchhiker's Guide to the Galaxy] | Select Color  | `-w 1 y` |
-| Jill of the Jungle | 💾 | ![Jill of the Jungle] | Set these settings for each episode: `Jill1.exe`/`Jill2.exe`/`Jill3.exe` | `-w 1 enter` |
+| Fire Power | 💾 | ![Fire Power] | Select EGA | `-w 1 -p 0.5 e` |
+| Frontier: Elite II | 💾 | ![Frontier: Elite II] | Skip crack, select MT-32 | `-w 3 enter 1` |
+| Hitchhiker's Guide to the Galaxy, The | 💾 | ![The Hitchhiker's Guide to the Galaxy] | Select Color | `-w 1 y` |
+| Jill of the Jungle | 💾 | ![Jill of the Jungle] | ⬅️ settings for each episode: `Jill1.exe`/`Jill2.exe`/`Jill3.exe` | `-w 1 enter` |
 | Jimmy White's Whirlwind Snooker | 💾 | ![Jimmy White's Whirlwind Snooker] |   | `-w 1 2 2 2` |
 | Leisure Suit Larry II | 💾 | ![Leisure Suit Larry II] |   | `-w 1 -p 0.3 0 7 2 4 enter` |
-| KGB / Conspiracy | 💿 | ![KGB] | Skip intro | Set `cycles=26800` <br> `-w 2.8 -p 0.8 esc , enter , , , enter enter` |
+| KGB / Conspiracy | 💿 | ![KGB] | Set `cycles=26800` <br> Skip intro | `-w 2.8 -p 0.8 esc , enter , , , enter enter` |
 | Lightspeed | 💾 | ![Lightspeed] |   | `-w 1 1 5` |
 | Lost Dutchman Mine | 💾 | ![Lost Dutchman Mine] |   | `-w 1 4` |
 | M1 Tank Platoon | 💾 | ![M1 Tank Platoon] |   | `-w 1 5 3 2 n` |
@@ -80,21 +80,21 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Megaman III | 💾 | ![Megaman III] | EGA, No Joystick, start. **F10** to exit. | `-w 1 right down down down down right down enter space space space space` |
 | Mystic Towers | 💾 | ![Mystic Towers] |   | `-w 1.5 -p 1 1 1 1` |
 | Panza Kick Boxing | 💾 | ![Panza Kick Boxing] |   | `-w 2 -p 0.5 f3 f6` |
-| Predator 2 | 💾 | ![Predator 2] | Select Keyboard, MT-32, start  | `-w 2 -p 0.7 enter g s` |
-| Prehistorik 2 | 💾 | ![Prehistorik 2] | Skip intro  | `-w 4 -p 3 enter enter enter enter` |
-| Quarantine | 💾 | ![Quarantine] | Bypass protection  | `-w 6 -p 0.3 1 1 1 enter enter` |
+| Predator 2 | 💾 | ![Predator 2] | Select Keyboard, MT-32, English, Start | `-w 2 -p 0.7 enter g s` |
+| Prehistorik 2 | 💾 | ![Prehistorik 2] | Skip intro | `-w 4 -p 3 enter enter enter enter` |
+| Quarantine | 💾 | ![Quarantine] | Bypass protection | `-w 6 -p 0.3 1 1 1 enter enter` |
 | Realms | 💾 | ![Realms] |   | `-w 1 3 2 4` |
 | Red Storm Rising | 💾 | ![Red Storm Rising] |   | `-w 1 n 4 4` |
 | [Rise of the Triad: Dark War] | 💾 | ![Rise of the Triad:Dark War] | Skip logos | `-w 4 -p 1 enter enter enter` |
-| Sid Meier's Civilization | 💾 | ![Sid Meier's Civilization] | | `-w 1 -p 0.3 1 5 1` (MT-32) or `-w 1 1 6 1` (GM/available via "sound patch") |
+| Sid Meier's Civilization | 💾 | ![Sid Meier's Civilization] | Select MT-32 or GM (via "sound patch") | `-w 1 -p 0.3 1 5 1` or `-w 1 1 6 1` |
 | Simpsons, The: Bart vs. the Space Mutants | 💾 | ![Bart vs Space Mutants] | Bypass protection <br> Before `SIMPGAME.EXE %1` | `-w 7 -p 0.1 1 enter` |
-| Stargunner | 💾 💿 | ![Stargunner] |   | `-w .5 -p .3 enter` then in the Stargunner folder run the following command: `stargun /logo- /intro-` |
-| Street Rod 2: The Next Generation | 💾 | ![Street Rod 2: The Next Generation] |   | `-w 1 3 1` |
-| Supaplex | 💾 | ![Supaplex] |   | `-w 10 0 0 0 enter` |
+| Stargunner | 💾 💿 | ![Stargunner] | From Stargunner folder run: `stargun /logo- /intro-` | `-w .5 -p .3 enter` |
+| Street Rod 2: The Next Generation | 💾 | ![Street Rod 2: The Next Generation] |  | `-w 1 3 1` |
+| Supaplex | 💾 | ![Supaplex] |  | `-w 10 0 0 0 enter` |
 | Super Street Fighter II Turbo | 💾 | ![Super Street Fighter II Turbo] | Bypass protection | `-w 4 -p 1 g e n e s i s enter` |
 | Sword of the Samurai | 💾 | ![Sword of the Samurai] |   | `-w 2 -p 1 enter n n 1 5` |
 | Tetris Classic | 💾 | ![Tetris Classic] |   | `-w 1 1 1 0 enter` |
-| Tyrian 2000 | 💿 | ![Tyrian 2000] | Skip logos | `-w 1.8 enter enter` |
+| Tyrian 2000 | 💿 | ![Tyrian 2000] | Skip intro | `-w 1.8 enter enter` |
 | [Wolfenstein 3D] | 💾 | ![Wolfenstein3D] | Skip logos | `-w .6 -p 1 enter enter enter enter` |
 | Wolfenstein 3D: Spear of Destiny | 💾 | ![Wolfenstein 3D: Spear of Destiny] | Skip logos | `-w 5 -p 1 enter enter enter` |
 | Wolfenstein 3D: Spear of Destiny | 💿 | ![Wolfenstein 3D: Spear of Destiny] | Bypass protection | `-w 5.5 -p 0.1 j o s h u a enter` |
@@ -122,11 +122,11 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Chip's Challenge]: https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png
 [Countdown]: https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png
 [Crime Wave]: https://user-images.githubusercontent.com/1557255/77862055-e5736200-71cd-11ea-9f9c-dddcfd9c8391.png
-[Crusader: No Remorse]: https://user-images.githubusercontent.com/8100500/111141265-a1ff3880-8583-11eb-9fcf-9d8679cab881.jpg
+[Crusader: No Remorse]: https://user-images.githubusercontent.com/8100500/193846234-6526aee4-3efd-4b5e-b9cf-56a7022fa204.jpg
 [Disney's Aladdin]: https://user-images.githubusercontent.com/8100500/193403537-bddda994-33d5-4806-b580-fa08a2c31f18.png
 [Disney's Beauty and the Beast]: https://user-images.githubusercontent.com/1557255/77862059-e99f7f80-71cd-11ea-8e6f-a59a2e6938d9.png
 [Disney's Lion King]: https://user-images.githubusercontent.com/8100500/193404375-d2763e2c-aeda-40c7-bc76-4fc3b516dc68.jpg
-[DuckTales The Quest for Gold]: https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png
+[DuckTales: The Quest for Gold]: https://user-images.githubusercontent.com/1557255/77862063-ee643380-71cd-11ea-92db-ef9c752a7e34.png
 [Earthworm Jim]: https://user-images.githubusercontent.com/1557255/77862064-f328e780-71cd-11ea-9b8d-b0408f11407d.png
 [Elite Plus]: https://user-images.githubusercontent.com/1557255/77862069-fcb24f80-71cd-11ea-8041-3fb6dcdf1f08.png
 [Epic Pinball]: https://user-images.githubusercontent.com/10419911/111160324-442a1b00-859a-11eb-802b-e683f4addd3f.png
