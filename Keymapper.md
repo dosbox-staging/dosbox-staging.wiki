@@ -57,7 +57,7 @@ First you need to generate a template _mapperfile_. Open Keymapper GUI while run
 mapperfile = /path/to/mapper.map
 ```
 
-You can open a _mapperfile_ with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance to bind the **Back/Select/View** button of the (first) Xbox controller to the `Esc` key find and edit the line:
+You can open a _mapperfile_ with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance to bind the **Select** button of the (first) Xbox controller to the `esc` key find and edit the line:
 
 ```ini
 key_esc "key 41" "stick_0 button 6"
@@ -80,7 +80,7 @@ Keymapper allows you to map multiple keys to one button on the same controller. 
 
 To be able to properly edit the _mapperfiles_ users will have to find the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
 
-If user presses the **Back/Select/View** button a new line is appended showing it corresponds to **button 6**.
+If user presses the **Select** button a new line is appended showing it corresponds to **button 6**.
 
 ```console
 $ jstest /dev/input/js0
@@ -150,6 +150,8 @@ Provided user does have a _mapperfile_ ready or willing to try one of the many _
 
 To ensure this DOSBox Staging does have a very useful parameter. It allows to _hide_ your controller from DOS. That way games see no joystick plugged in yet users are still able to use their controller. From the game's standpoint it's like user presses keys on a keyboard.
 
+**Note**: to organize your files it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
+
 1. Make sure your game is configured to use _**no**_ joystick at all. **Select _keyboard only_ whenever you can.**
 2. Edit your global config file ([`dosbox-staging.conf`]) to _hide_ your controller:
 ```ini
@@ -176,13 +178,13 @@ DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` dire
 
 * **GNU/Linux + Xbox controller**: [xbox_maps.zip]
 
-**Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to `Ctrl+F9`. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no "Quit Game" as a menu option.
+**Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to `Ctrl+F9`. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no _Quit Game_ menu option.
 
-**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to `Esc` and **Start/Menu** bound to `Enter`. Also **L3** or **R3** are usually bound to the letter `y`. This is useful whenever a game requests a confirmation to quit (eg. Hexen).
+**Note #2:** preconfigured _mapperfiles_ all come with **Select** bound to `esc` and **Start** bound to `enter`. Also **L3** or **R3** are usually bound to the letter `y`. This is useful whenever a game requests a confirmation to quit (eg. Hexen).
 
 ## Example
 
-Let's play some DOOM with a controller. Given the preconfigured _mapperfile_ is bundled with DOSBox Staging as `doom.map` (found in the `resources` directory) let's ensure the following parameters are set.
+Let's play DOOM with a controller. Given the preconfigured _mapperfile_ is bundled with DOSBox Staging as `doom.map` (found in the `resources` directory) let's ensure the following parameters are set.
 
 **Note**: to organize your files it's best to follow the convention described in [Config file examples] and [FAQ] sections of this Wiki however it's not a requirement.
 
