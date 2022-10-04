@@ -6,6 +6,9 @@
   - [Xbox](#xbox)
   - [PlayStation](#playStation)
 - [Bindings](#bindings)
+  - [Template](#template)
+  - [Simple binding](#simple-binding)
+  - [Combination binding](#combination-binding)
   - [To find buttons references](#to-find-buttons-references)
   - [Controller bindings](#controller-bindings)
 - [Configuration](#configuration)
@@ -50,6 +53,8 @@ The below layouts are shared as references to ensure consistency across configur
 
 Keymapper is used to bind specific keys (or a combination of keys) to buttons of a controller. To keep track of the binding (or mapping) a _mapperfile_ is created. Even if it's possible to assign everything from the Keymapper GUI some users will find it easier and quickier to edit _mapperfiles_ directly. Keep in mind that _only keys_ can be bound to a controller. _**Mouse events/buttons can NOT be mapped**_.
 
+## Template
+
 First you need to generate a template _mapperfile_. Open Keymapper GUI while running DOSBox Staging by pressing **Ctrl+F1** (**Cmd+F1** on MacOS) and click on the `Save` button. By default the template will be saved beside the global config file ([`dosbox-staging.conf`]). Users may store that _mapperfile_ at any other location by changing the `mapperfile =` parameter from the global config file. For instance:
 
 ```ini
@@ -57,11 +62,15 @@ First you need to generate a template _mapperfile_. Open Keymapper GUI while run
 mapperfile = /path/to/mapper.map
 ```
 
+## Simple binding
+
 You can open a _mapperfile_ with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance to bind the **Select** button of the (first) Xbox controller to the `esc` key find and edit the line:
 
 ```ini
 key_esc "key 41" "stick_0 button 6"
 ```
+
+## Combination binding
 
 It's possible to define combination of buttons to act as if two keys are being pressed together. In the example below, the combination **Select+Start** will act as if `Ctrl+F9` are pressed making DOSBox Staging to close immediately (`hand_shutdown` event).
 
