@@ -151,19 +151,19 @@ Provided user does have a _mapperfile_ ready or willing to try one of the many _
 To ensure this DOSBox Staging does have a very useful parameter. It allows to _hide_ your controller from DOS. That way games see no joystick plugged in yet users are still able to use their controller. From the game's standpoint it's like user presses keys on a keyboard.
 
 1. Make sure your game is configured to use _**no**_ joystick at all. **Select _keyboard only_ whenever you can.**
-2. Edit your global config file ([`dosbox-staging.conf`]) or `<game>.conf` to ensure you _hide_ your controller:
+2. Edit your global config file ([`dosbox-staging.conf`]) to _hide_ your controller:
 ```ini
 [joystick]
 joysticktype = hidden
 ```
-3. Point to a preconfigured _mapperfile_:
+3. Edit your `<game>.conf` to point to a preconfigured _mapperfile_:
 ```ini
 [sdl]
 mapperfile = xbox/<game>.map
 capture_mouse = nomouse
 ```
 
-**Note #1:** you can point to any absolute path as well. Just go with `mapperfile = /path/to/<game>.map` instead.
+**Note #1:** you can point to any absolute path as well. Just go with `mapperfile = /path/to/<game>.map` instead to point to your own file.
 
 **Note #2:** mouse is completely disabled as per item 3 above. This to be sure there is no issue with the (left) analog stick of some controllers which acts as mouse in some cases. Problem is - as of typing - using the analog stick as mouse could have unexpected results (eg. mouse cursor going haywire). A majority of games don't require any mouse whatsoever yet if a game still requires mouse for in-game menus (eg. Actua Soccer) there's no choice but to remove the above line (`capture_mouse = nomouse`). Then be careful _not to touch the analog stick_ during the game. The _mapperfiles_ provided take care of this case by assigning keys to the D-Pad only and nothing to the left analog stick.
 
