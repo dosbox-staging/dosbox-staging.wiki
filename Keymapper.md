@@ -178,7 +178,7 @@ DOSBox Staging comes with preconfigured _mapperfiles_ under the `resources` dire
 
 **Note #1:** preconfigured _mapperfiles_ all come with the **Select+Start** combo bound to `Ctrl+F9`. By pressing those two buttons altogether users will close DOSBox Staging immediately. This is useful in case of crashes or simply when there's no "Quit Game" as a menu option.
 
-**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to `Esc` and **Start/Menu** bound to `Enter`. Also **L3** or **R3** are usually bound to the letter `y` whenever possible. This is useful whenever a game requests a confirmation to quit (eg. Hexen).
+**Note #2:** preconfigured _mapperfiles_ all come with **Select/View** bound to `Esc` and **Start/Menu** bound to `Enter`. Also **L3** or **R3** are usually bound to the letter `y`. This is useful whenever a game requests a confirmation to quit (eg. Hexen).
 
 ## Example
 
@@ -199,10 +199,10 @@ mapperfile = xbox/doom.map
 capture_mouse = nomouse
 ```
 
-You will now be able to enjoy DOOM with a Xbox controller! Here is the binding for that game:
+You will now be able to enjoy DOOM with a Xbox controller! Here is the binding:
 
 | Action | Key Command | Xbox Controller | Button id |
-| :---: | :---: | :---:|  :---: |
+| :---: | :---: | :---: |  :---: |
 | Movement | Arrow Keys | Left Stick | `axis 0/1` |
 | Strafe Left | , (comma) | L1/Left Bumper | `button 4` |
 | Strafe Right | . (period) | L2/Right Bumper | `button 5` |
