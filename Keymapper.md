@@ -23,9 +23,9 @@ Keymapper is a tool allowing you to bind keyboard keys to a game controller. A c
   <img src="https://user-images.githubusercontent.com/3967/97871969-8d797c80-1d15-11eb-9536-9c5bd6a0cf5c.png">
 </p>
 
-The main issue with Keymapper is that it can be daunting at first. DOSBox Staging's [documentation] explains in details how it works (check section 7). Yet some users may find it quicker/easier to rely on another method detailed hereafter. This page is intended to assist users to setup their games to work with a controller like Xbox 360/One/X/S or PlayStation DualShock/Sense by directly editing a _mapperfile_.
+The main issue with Keymapper is that it can be daunting at first. DOSBox Staging's [documentation] explains in details how it works (check section 7). Yet some users may find it quicker/easier to rely on another method detailed hereafter. This page is intended to assist users to setup their games to work with controllers like Xbox 360/One/X/S or PlayStation DualShock/Sense.
 
-DOSBox Staging now bundles preconfigured _mapperfiles_ for many games that can be used as-is. Archives containing those files are also provided in the [section](#preconfigured-mapperfiles) below. Edit your game's config file to point to the relevant _mapperfile_ and you are all set.
+DOSBox Staging now bundles preconfigured _mapperfiles_ for many games that can be used as-is. Edit your game's config file to point to the relevant _mapperfile_ and you are all set.
 
 **Note: feel free to participate by sharing your _mapperfiles_ for other controllers or by improving the existing ones.**
 
