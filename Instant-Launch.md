@@ -54,7 +54,7 @@ Graphically, this translates into:
 
 ### `startup_verbosity=auto` is the default value
 
-Starting with **DOSBox Staging version 0.78** the `startup_verbosity=` parameter is now being set to `auto` by default. This value will be equivalent to the `high` setting if DOSBox Staging was not passed an executable, and to `low` if it was.
+Starting with DOSBox Staging **0.78** the `startup_verbosity=` parameter is now being set to `auto` by default. This value will be equivalent to the `high` setting if DOSBox Staging was not passed an executable, and to `low` if it was.
 
 ### What is pre-executable `stdout`?
 
