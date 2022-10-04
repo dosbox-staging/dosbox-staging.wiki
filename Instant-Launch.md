@@ -46,6 +46,8 @@ Graphically, this translates into:
 | Quiet | no | no | no | ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
 | Splash Only | ![](https://user-images.githubusercontent.com/1557255/86315555-3fc1fb80-bbdf-11ea-8e8d-b58518eed405.png) | no | no | ![](https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png)|
 
+[[Top]]
+
 ---
 # Frequently Asked Questions
 
