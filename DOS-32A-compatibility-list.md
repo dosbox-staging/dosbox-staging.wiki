@@ -2,6 +2,10 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 
 Feel free to contribute by adding more games and comments.
 
+`Ctrl+F` comes in handy to search for specific title(s).
+
+---
+
 |      Game    | Version(s) | File(s) to replace | Status |    Comments   |
 |     :---:    |     :---:  |         :---:      | :---:  |     :---:     |
 | 11th Hour, The | CD | `dos4gw.exe` | ✔️ |
