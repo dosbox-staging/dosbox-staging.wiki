@@ -8,24 +8,28 @@ For instance, the number `1` or the letter `a` from a French keyboard (AZERTY) c
 
 ## Examples
 
-**Sid Meier's Civilization**: `AUTOTYPE` will select VGA, mouse and MT-32 with the following sequence (English keyboard):
+**Sid Meier's Civilization**
+
+`AUTOTYPE` will select VGA, mouse and MT-32 with the following sequence (English keyboard):
 
 ```console
 AUTOTYPE -w 0.5 -p 0.3 1 6 1
 ```
 
-On a French keyboard layout (`keyboardlayout = fr`) use this sequence instead:
+On a French keyboard layout (`keyboardlayout = fr`) use that sequence instead:
 ```console
 AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 ```
 
-**Eye of the Beholder I**: for `AUTOTYPE` to select VGA, Adlib and mouse (English keyboard):
+**Eye of the Beholder I**
+
+`AUTOTYPE` will select VGA, Adlib and mouse (English keyboard):
 
 ```console
 AUTOTYPE -w 1.0 -p 2.0 4 1 y
 ```
 
-On a German keyboard layout (`keyboardlayout = de`) use this sequence instead (thanks @Max833):
+On a German keyboard layout (`keyboardlayout = de`) use that sequence instead (thanks @Max833):
 ```console
 AUTOTYPE -w 1.0 -p 2.0 4 1 z
 ```
@@ -40,7 +44,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | :--- | --- | :--- | :--- |
 | 4D Sports Boxing | ![4D Sports Boxing]  | Skip crack  | `-w 1 -p y` |
 | 688 Attack Sub | ![688 Attack Sub] | Select VGA and Adlib | `-w 1 4 1` |
-| AD&D Dragon Strike | ![AD&D Dragon Strike] | Select VGA | `-w 1.5 4` |
+| AD&D DragonStrike | ![AD&D DragonStrike] | Select VGA | `-w 1.5 4` |
 | Arkanoid Revenge of Doh | ![Arkanoid Revenge of Doh] | Confirm controls | `-w 1n` |
 | Astérix & Obelix | ![Astérix & Obelix] | Skip intro | `-w 3 -p 2.5 enter enter enter enter , enter` |
 | BattleTech I: The Crescent Hawk's Inception | ![BattleTech I: The Crescent Hawk's Inception] | Select Tandy, HD and start | `-w 1 2 3 3` |
@@ -107,7 +111,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 
 [4D Sports Boxing]: https://user-images.githubusercontent.com/1557255/77862028-b2c96980-71cd-11ea-8661-c8de8b12162f.png
 [688 Attack Sub]: https://user-images.githubusercontent.com/85445102/124204023-63fc3500-dade-11eb-9f16-1d34144246c9.png
-[AD&D Dragon Strike]: https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png
+[AD&D DragonStrike]: https://user-images.githubusercontent.com/1557255/77862032-b78e1d80-71cd-11ea-9d94-103fd71bce80.png
 [Arkanoid Revenge of Doh]: https://user-images.githubusercontent.com/1557255/77862041-c8d72a00-71cd-11ea-8927-f863da7fbf92.png
 [Astérix & Obelix]: https://user-images.githubusercontent.com/8100500/111141214-90b62c00-8583-11eb-99e9-7666a04dc4f3.png
 [BattleTech I: The Crescent Hawk's Inception]: https://user-images.githubusercontent.com/1557255/77862043-cc6ab100-71cd-11ea-9eab-7e943df9777b.png
