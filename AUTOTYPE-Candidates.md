@@ -47,20 +47,20 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | AD&D DragonStrike | ![AD&D DragonStrike] | Select VGA | `-w 1.5 4` |
 | Arkanoid Revenge of Doh | ![Arkanoid Revenge of Doh] | Confirm controls | `-w 1n` |
 | Astérix & Obelix | ![Astérix & Obelix] | Skip intro | `-w 3 -p 2.5 enter enter enter enter , enter` |
-| BattleTech I: The Crescent Hawk's Inception | ![BattleTech I: The Crescent Hawk's Inception] | Select Tandy, HD and start | `-w 1 2 3 3` |
+| BattleTech I: The Crescent Hawk's Inception | ![BattleTech I: The Crescent Hawk's Inception] | Select Tandy, HDD and start | `-w 1 2 3 3` |
 | Blake Stone: Aliens of Gold | ![Blake Stone: Aliens of Gold] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | Blake Stone: Planet Strike | ![Blake Stone: Planet Strike] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | California Games II | ![California Games II] | Select VGA  | `-w 1 4` |
 | Chip's Challenge | ![Chip's Challenge] | Select VGA, MT-32 and Keyboard  | `-w 1 4 a k enter` |
 | Countdown | ![Countdown] | Select mouse, SoundBlaster, 220H and IRQ-7 | `-w 1 1 4 2 4` |
-| Crime Wave | ![Crime Wave] | Skip copy protection | `-w 1 enter enter` |
+| Crime Wave | ![Crime Wave] | Bypass protection | `-w 1 enter enter` |
 | Crusader: No Remorse | ![Crusader: No Remorse] | Skip intro | `-w 4 -p 2 enter enter` |
-| Disney's Aladdin | ![Disney's Aladdin] | Skip copy protection  | `-w 0.5 enter` |
+| Disney's Aladdin | ![Disney's Aladdin] | Bypass protection  | `-w 0.5 enter` |
 | Disney's Beauty and the Beast | ![Disney's Beauty and the Beast] | Start game  | `-w 1.5 f1` |
-| Disney's Lion King | ![Disney's Lion King] | Skip copy protection  | `-w 2.5 enter` |
+| Disney's Lion King | ![Disney's Lion King] | Bypass protection  | `-w 2.5 enter` |
 | DuckTales The Quest for Gold | ![DuckTales The Quest for Gold] | Skip crack, select keyboard | `-w 1 enter n` |
 | Earthworm Jim | ![Earthworm Jim] | Select VGA | `-w 1 2` |
-| Elite I Plus | ![Elite I Plus] | Select MT-32, VGA and skip copy protection | `-w 1 r m 1 1 enter` |
+| Elite I Plus | ![Elite I Plus] | Select MT-32, VGA and bypass protection | `-w 1 r m 1 1 enter` |
 | Elite II Frontier | ![Elite II Frontier] | Skip crack, select MT-32  | `-w 3 enter 1` |
 | Epic Pinball | ![Epic Pinball] | Skip intro | `-w 2.15 -p .6 enter enter` |
 | Eye of the Beholder I | ![Eye of the Beholder I] | Select VGA, Adlib and mouse  | `-w 0.1 -p 0.1 4 1 y`  |
@@ -68,7 +68,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | F-19 Stealth Fighter | ![F-19 Stealth Fighter] |   | `-w 1 n 1` |
 | Fascination | ![Fascination] |   | `-w 3 -p 1 enter enter` |
 | Fire Power | ![Fire Power] |   | `-w 1 -p 0.5 e` |
-| Jill of the Jungle | ![Jill of the Jungle] | Set these settings for each episode: `Jill1.exe`, `Jill2.exe` and `Jill3.exe`  | `-w 1 enter` |
+| Jill of the Jungle | ![Jill of the Jungle] | Set these settings for each episode: `Jill1.exe`/`Jill2.exe`/`Jill3.exe` | `-w 1 enter` |
 | Jimmy White's Whirlwind Snooker | ![Jimmy White's Whirlwind Snooker] |   | `-w 1 2 2 2` |
 | Leisure Suit Larry II | ![Leisure Suit Larry II] |   | `-w 1 -p 0.3 0 7 2 4 enter` |
 | KGB (Conspiracy) | ![KGB] | Skip intro | Set `cycles=26800`<br> `-w 2.8 -p 0.8 esc , enter , , , enter enter` |
@@ -80,7 +80,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Mystic Towers | ![Mystic Towers] |   | `-w 1.5 -p 1 1 1 1` |
 | Panza Kick Boxing | ![Panza Kick Boxing] |   | `-w 2 -p 0.5 f3 f6` |
 | Predator 2 | ![Predator 2] |   | `-w 2 -p 0.7 enter g s` |
-| Prehistorik 2 | ![Prehistorik 2] |   | `-w 4 -p 3 enter enter enter enter` |
+| Prehistorik 2 | ![Prehistorik 2] | Skip intro  | `-w 4 -p 3 enter enter enter enter` |
 | Quarantine (floppy) | ![Quarantine] |   | `-w 6 -p 0.3 1 1 1 enter enter` |
 | Realms | ![Realms] |   | `-w 1 3 2 4` |
 | Red Storm Rising | ![Red Storm Rising] |   | `-w 1 n 4 4` |
@@ -97,7 +97,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Tyrian 2000 | ![Tyrian 2000] | Skip logos | `-w 1.8 enter enter` |
 | [Wolfenstein 3D] | ![Wolfenstein3D] | Skip logos | `-w .6 -p 1 enter enter enter enter` |
 | Wolfenstein 3D: Spear of Destiny | ![Wolfenstein 3D: Spear of Destiny] | Skip logos | `-w 5 -p 1 enter enter enter` |
-| Wolfenstein 3D: Spear of Destiny (CD) | ![Wolfenstein 3D: Spear of Destiny] | Skip copy protection | `-w 5.5 -p 0.1 j o s h u a enter` |
+| Wolfenstein 3D: Spear of Destiny (CD) | ![Wolfenstein 3D: Spear of Destiny] | Bypass protection | `-w 5.5 -p 0.1 j o s h u a enter` |
 
 [[Top]]
 
@@ -147,7 +147,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Mystic Towers]: https://user-images.githubusercontent.com/1557255/77862097-2b302a80-71ce-11ea-819b-446afe1b14f3.png
 [Panza Kick Boxing]: https://user-images.githubusercontent.com/1557255/77862098-2ec3b180-71ce-11ea-85f0-6d795e2d48d2.png
 [Predator 2]: https://user-images.githubusercontent.com/1557255/77862105-3420fc00-71ce-11ea-92f1-d860bbe44e11.png
-[Prehistorik 2]: https://user-images.githubusercontent.com/1557255/77862108-384d1980-71ce-11ea-889e-2303cde4ab75.png
+[Prehistorik 2]: https://user-images.githubusercontent.com/8100500/193836599-a13db2fa-9a75-4a36-8219-d99a55786f12.jpg
 [Quarantine]: https://user-images.githubusercontent.com/1557255/77862110-3be0a080-71ce-11ea-9452-b4ced0289ea4.png
 [Realms]: https://user-images.githubusercontent.com/1557255/77862111-3f742780-71ce-11ea-9fcc-160dc5afffd0.png
 [Red Storm Rising]: https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png
@@ -155,7 +155,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Sid Meier's Civilization]: https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png
 [Simpsons: Bart vs. the Space Mutants]:https://user-images.githubusercontent.com/8100500/193402863-2d046c38-1794-4301-baa5-a7cb8c081c64.gif
 [Stargunner]: https://user-images.githubusercontent.com/8100500/90399042-9c4b7e00-e09a-11ea-8a7d-8f5a400febf6.png
-[Street Rod 2: The Next Generation]: https://user-images.githubusercontent.com/8100500/89812787-f4393080-db40-11ea-9c53-5cfec4e1ffa2.png
+[Street Rod 2: The Next Generation]: https://user-images.githubusercontent.com/8100500/193836698-6644ea4b-b0c5-4c47-a15f-f22c847875ba.gif
 [Supaplex]: https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png
 [Super Street Fighter II Turbo]: https://user-images.githubusercontent.com/1557255/77862129-5450bb00-71ce-11ea-96b5-f5bf1c920f15.png
 [Sword of the Samurai]: https://user-images.githubusercontent.com/1557255/77862133-59156f00-71ce-11ea-8fb0-09351a384fa4.png
