@@ -77,7 +77,7 @@ Some games do require specific sound drivers to run properly. Therefore, if you'
 
 ---
 
-[games that play 16-bit audio]: Games-that-play-16-bit-audio
+[games that play 16-bit audio]: 16-bit-Audio-Games
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [list of games]: Reverse-Stereo
 [swapfix]: https://www.vogons.org/viewtopic.php?p=204889#p204889
