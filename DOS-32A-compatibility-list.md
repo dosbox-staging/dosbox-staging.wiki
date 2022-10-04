@@ -3,27 +3,27 @@ Please read [this section](https://github.com/dosbox-staging/dosbox-staging/wiki
 Feel free to contribute by adding more games and comments.
 
 |      Game    | Version(s) | File(s) to replace | Status |    Comments   |
-|     :---:    |     :---:      |     :---:      |     :---:     |     :---:     |
-| 11th Hour, The | CD | dos4gw.exe | ✔️ |
-| A-IV Network$ | CD | accred.exe | ✔️ | Alt name: C.E.O. |
-| Abuse | CD/GoG | abuse.exe | ✔️ |
-| Actua Soccer | CD | dos4gw.exe / soccer.exe | ❌ | Messy colors |
-| AD&D Eye of the Beholder III | GoG | interp.exe | ✔️ | Alt name: Assault of Myth Drannor |
-| AD&D Ravenloft I | GoG | sinstall.exe | ✔️ | Alt name: Strahd's Possession |
-| Afterlife | CD/GoG | dos4gw.exe / alifedos.exe | ✔️ |
-| [Al-Qadim] | CD | genier.exe | ❌ | CD version: DOS/32A will crash after few minutes of gameplay |
-| Albion | CD | dos4gw.exe | ✔️ | **DOS/32A mandatory** |
-| Alien Incident | CD | dos4gw.exe | ✔️ |
-| Alien Rampage | GoG | rampage.exe | ✔️ |
-| Alien Trilogy | CD | dos4gw.exe | ✔️ |
-| Alpha Storm | CD | dos4gw.exe | ✔️ |
-| Anvil of Dawn | CD/GoG | anvil.exe | ✔️ | 
-| Archon Ultra | GoG | archon.exe | ✔️ | Only replace if using SB audio; leave `dos4gw.exe` for GUS audio |
-| Archimedean Dynasty | CD | dos4gw.exe | ✔️ | Alt name: Schleichfahrt |
-| Ascendancy | CD | dos4gw.exe | ✔️ |
-| Atlantis: The Lost Tales | CD | dos4gw.exe | ✔️ | Works with patch v3 too |
-| Azrael's Tear | CD | dos4gw.exe | ✔️ |  Don't touch `tm.exe` otherwise game might report low amount of "real mode" memory |
-| Batman Forever | CD | dos4gw.exe / batman.exe | ✔️ |
+|     :---:    |     :---:  |         :---:      | :---:  |     :---:     |
+| 11th Hour, The | CD | `dos4gw.exe` | ✔️ |
+| A-IV Network$ / C.E.O. | CD | `accred.exe` | ✔️ | Alt name:  |
+| Abuse | CD/GoG | `abuse.exe` | ✔️ |
+| Actua Soccer | CD | `dos4gw.exe` / `soccer.exe` | ❌ | Messy colors |
+| AD&D Eye of the Beholder III: Assault of Myth Drannor | GoG | `interp.exe` | ✔️ |
+| AD&D Ravenloft I: Strahd's Possession | GoG | `sinstall.exe` | ✔️ |
+| Afterlife | CD/GoG | `dos4gw.exe` / `alifedos.exe` | ✔️ |
+| [Al-Qadim] | CD | `genier.exe` | ❌ | Crash after few minutes in-game |
+| Albion | CD | `dos4gw.exe` | ✔️ | **DOS/32A mandatory** |
+| Alien Incident | CD | `dos4gw.exe` | ✔️ |
+| Alien Rampage | CD/GoG | `rampage.exe` | ✔️ |
+| Alien Trilogy | CD | `dos4gw.exe` | ✔️ |
+| Alpha Storm | CD | `dos4gw.exe` | ✔️ |
+| Anvil of Dawn | CD/GoG | `anvil.exe` | ✔️ | 
+| Archon Ultra | GoG | `archon.exe` | ✔️ | Only replace if using SB audio; leave `dos4gw.exe` for GUS audio |
+| Archimedean Dynasty | CD | `dos4gw.exe` | ✔️ | Alt name: Schleichfahrt |
+| Ascendancy | CD | `dos4gw.exe` | ✔️ |
+| Atlantis: The Lost Tales | CD | `dos4gw.exe` | ✔️ | Works with patch v3 too |
+| Azrael's Tear | CD | `dos4gw.exe` | ✔️ |  Don't touch `tm.exe` otherwise game will report low amount of "real mode" memory |
+| Batman Forever | CD | `dos4gw.exe` / `batman.exe` | ✔️ |
 | Batman Forever - The Arcade Game | CD | dos4gw.exe | ✔️ |
 | Bedlam | CD | dos4gw.exe | ✔️ |
 | Bedlam 2: Absolute Bedlam | CD | dos4gw.exe | ✔️ |
