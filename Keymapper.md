@@ -6,7 +6,7 @@
   - [Xbox](#xbox)
   - [PlayStation](#playStation)
 - [Bindings](#bindings)
-  - [Find buttons references](#find-buttons-references)
+  - [To find buttons references](#to-find-buttons-references)
   - [Controller bindings](#controller-bindings)
 - [Configuration](#configuration)
 - [Preconfigured _mapperfiles_](#preconfigured-mapperfiles)
@@ -76,9 +76,9 @@ hand_shutdown "key 66 mod1" "stick_0 button 7 mod3"
 
 Keymapper allows you to map multiple keys to one button on the same controller. This is useful if you wish to use one button in the menus and in-game even though you would use different keys on the keyboard. For instance you may decide to bind `enter` and the `y` keys to the **Start** button of a controller. Pressing **Start** in-game will then allow you to select items in menus and to answer **Yes** whenever asked if you really want to quit the game. Be careful while doing so as _binding too many keys to the same button could lead to unexpected results!_
 
-## Find buttons references
+## To find buttons references
 
-To be able to properly edit the _mapperfiles_ users will have to find the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
+In order to properly edit the _mapperfiles_ users will have to find the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
 
 If user presses the **Select** button a new line is appended showing it corresponds to **button 6**.
 
