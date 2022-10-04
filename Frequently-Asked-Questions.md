@@ -3,7 +3,7 @@
 
 - Audio
   - [Are AWE32/64 soundcards emulated?](#are-awe3264-soundcards-emulated)
-  - [`oplrate` and `gusrate` are gone?](#oplrate-and-gusrate-are-gone)
+  - [`oplrate`, `gusrate`, and `tandyrate` are gone?](#oplrate-gusrate-and-tandyrate-are-gone)
   - [MIDI](#midi)
     - [How can I tell what CM32 rom file version I have?](#how-can-i-tell-what-cm32-rom-file-version-i-have)
 - Configuration
