@@ -10,7 +10,7 @@ For instance, the number `1` or the letter `a` from a French keyboard (AZERTY) c
 
 **Sid Meier's Civilization**
 
-`AUTOTYPE` will select VGA, mouse and MT-32 with the following sequence (English keyboard):
+`AUTOTYPE` will select VGA, mouse and MT-32 with the following sequence (`keyboardlayout = auto`):
 
 ```console
 AUTOTYPE -w 0.5 -p 0.3 1 6 1
@@ -23,7 +23,7 @@ AUTOTYPE -w 0.5 -p 0.3 capslock 1 6 1
 
 **Eye of the Beholder I**
 
-`AUTOTYPE` will select VGA, Adlib and mouse (English keyboard):
+`AUTOTYPE` will select VGA, Adlib and mouse (`keyboardlayout = auto`):
 
 ```console
 AUTOTYPE -w 1.0 -p 2.0 4 1 y
