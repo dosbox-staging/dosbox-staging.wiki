@@ -56,11 +56,11 @@ Graphically, this translates into:
 
 Starting with **DOSBox Staging version 0.78** the `startup_verbosity=` parameter is now being set to `auto` by default. This value will be equivalent to the `high` setting if DOSBox Staging was not passed an executable, and to `low` if it was.
 
-### What is _pre-executable stdout_?
+### What is pre-executable `stdout`?
 
 This is non-executable `stdout` constructed by DOSBox Staging prior to launching an executable or batch file (`.bat`). For example, even when you give DOSBox Staging a straight executable to launch, ie: `dosbox duke1/dn1.exe`, it still generates the following `stdout` which requires setting a graphical text mode window:
 
-![stdout]
+![pre-executable stdout]
 
 Should the verbosity set to `quiet`, then this output is suppressed prior to the first executable.
 
@@ -104,5 +104,4 @@ DOSBox Staging is unable to differentiate the startup phase from the run phase. 
 [pre-executable stdout]: https://user-images.githubusercontent.com/1557255/86316012-8ebc6080-bbe0-11ea-946e-7fd17755a0ce.png
 [Program Display]: https://user-images.githubusercontent.com/1557255/86315559-40f32880-bbdf-11ea-9623-7eededf7e073.png
 [Splash Window]: https://user-images.githubusercontent.com/1557255/86315555-3fc1fb80-bbdf-11ea-8e8d-b58518eed405.png
-[stdout]: https://user-images.githubusercontent.com/1557255/86316012-8ebc6080-bbe0-11ea-946e-7fd17755a0ce.png
 [Welcome Banner]: https://user-images.githubusercontent.com/1557255/86315556-405a9200-bbdf-11ea-803e-5889b165dcfd.png
