@@ -114,7 +114,7 @@ Provided as reference and to help users using same OS/controller to edit their _
 | Name    | Left Stick Up | Left Stick Down | Left Stick Left | Left Stick Right |
 | Binding | `stick_0 axis 1 0` | `stick_0 axis 1 1` | `stick_0 axis 0 0` | `stick_0 axis 0 1` |
 
-| Button  | ![xbox_right_stick] | ![xbox_right_stick] | ![xbox_right_stick] | ![xbox_right_stick] |
+| Button  | ![xbox_right_stick_up] | ![xbox_right_stick_down] | ![xbox_right_stick_left] | ![xbox_right_stick_right] |
 |     :---:    |     :---:      |     :---:      |     :---:      |     :---:      |
 | Name    |  Right Stick Up | Right Stick Down | Right Stick Left | Right Stick Right |
 | Binding | `stick_0 axis 4 0` | `stick_0 axis 4 1` | `stick_0 axis 3 0` | `stick_0 axis 3 1` |
