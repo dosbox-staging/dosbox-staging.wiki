@@ -5,7 +5,7 @@
 - [Usage](#usage)
 - Frequently Asked Questions
   - [`startup_verbosity=auto` is the default value](#startup_verbosityauto-is-the-default-value)
-  - [What is _pre-executable stdout_?](#what-is-pre-executable-stdout)
+  - [What is pre-executable `stdout`?](#what-is-pre-executable-stdout)
   - [How are batch files handled with `quiet` startup verbosity?](#how-are-batch-files-handled-with-quiet-startup-verbosity)
   - [I'm still getting _pre-executable stdout_ even with `quiet` verbosity?](#im-still-getting-pre-executable-stdout-even-with-quiet-verbosity)
 - [References](#references)
