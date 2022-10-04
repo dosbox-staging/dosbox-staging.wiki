@@ -42,12 +42,12 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 
 | Game  | Version | Screenshot | Comments  | AUTOTYPE arguments <br> `keyboardlayout=auto` |
 | :---  |  :---:  |     ---    |   :---    | :--- |
-| 4D Sports Boxing | 💾 | ![4D Sports Boxing] | Skip crack  | `-w 1 -p y` |
+| 4D Sports Boxing | 💾 | ![4D Sports Boxing] | Skip crack  | `-w 1 y` |
 | 688 Attack Sub | 💾 | ![688 Attack Sub] | Select VGA and Adlib | `-w 1 4 1` |
 | AD&D DragonStrike | 💾 | ![AD&D DragonStrike] | Select VGA | `-w 1.5 4` |
-| Arkanoid Revenge of Doh | 💾 | ![Arkanoid Revenge of Doh] | Confirm controls | `-w 1n` |
+| Arkanoid Revenge of Doh | 💾 | ![Arkanoid Revenge of Doh] | Confirm controls | `-w 1 n` |
 | Astérix & Obélix | 💾 | ![Astérix & Obélix] | Skip intro | `-w 3 -p 2.5 enter enter enter enter , enter` |
-| BattleTech: The Crescent Hawk's Inception | 💾 | ![BattleTech: The Crescent Hawk's Inception] | Select Tandy, HDD and Start | `-w 1 2 3 3` |
+| BattleTech: The Crescent Hawk's Inception | 💾 | ![BattleTech: The Crescent Hawk's Inception] | Select Tandy, HDD, Start | `-w 1 2 3 3` |
 | Blake Stone: Aliens of Gold | 💾 | ![Blake Stone: Aliens of Gold] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | Blake Stone: Planet Strike | 💾 | ![Blake Stone: Planet Strike] | Skip logos | `-w .3 -p 2 enter enter enter enter enter enter` |
 | California Games II | 💾 | ![California Games II] | Select VGA | `-w 1 4` |
@@ -86,7 +86,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 | Realms | 💾 | ![Realms] |   | `-w 1 3 2 4` |
 | Red Storm Rising | 💾 | ![Red Storm Rising] |   | `-w 1 n 4 4` |
 | [Rise of the Triad: Dark War] | 💾 | ![Rise of the Triad:Dark War] | Skip logos | `-w 4 -p 1 enter enter enter` |
-| Sid Meier's Civilization | 💾 | ![Sid Meier's Civilization] | Select MT-32 or GM (via "sound patch") | `-w 1 -p 0.3 1 5 1` or `-w 1 1 6 1` |
+| Sid Meier's Civilization | 💾 | ![Civilization] | Select MT-32 or GM (via "sound patch") | `-w 1 -p 0.3 1 5 1` or `-w 1 -p 0.3 1 6 1` |
 | Simpsons, The: Bart vs. the Space Mutants | 💾 | ![Bart vs Space Mutants] | Bypass protection. <br> Before `SIMPGAME.EXE %1` | `-w 7 -p 0.1 1 enter` |
 | Stargunner | 💾 💿 | ![Stargunner] | From Stargunner folder run: `stargun /logo- /intro-` | `-w .5 -p .3 enter` |
 | Street Rod 2: The Next Generation | 💾 | ![Street Rod 2: The Next Generation] |  | `-w 1 3 1` |
@@ -120,6 +120,7 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Blake Stone: Planet Strike]: https://user-images.githubusercontent.com/8100500/89769211-0b562f00-dafd-11ea-959d-7aaecc406e88.png
 [California Games II]: https://user-images.githubusercontent.com/1557255/77862044-d1c7fb80-71cd-11ea-9c3a-b666464d2530.png
 [Chip's Challenge]: https://user-images.githubusercontent.com/1557255/77862045-d55b8280-71cd-11ea-9c75-cc5d5816253b.png
+[Civilization]: https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png
 [Countdown]: https://user-images.githubusercontent.com/1557255/77862050-db516380-71cd-11ea-9f14-4fa46e35c18f.png
 [Crime Wave]: https://user-images.githubusercontent.com/8100500/193849234-841bc365-b757-404b-9d3a-435ef4effa38.png
 [Crusader: No Remorse]: https://user-images.githubusercontent.com/8100500/193849141-e711877a-e9b0-4631-ba4a-3a9d703d6a04.png
@@ -154,7 +155,6 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 [Realms]: https://user-images.githubusercontent.com/1557255/77862111-3f742780-71ce-11ea-9fcc-160dc5afffd0.png
 [Red Storm Rising]: https://user-images.githubusercontent.com/1557255/77862119-43a04500-71ce-11ea-8e88-64b40ef90820.png
 [Rise of the Triad:Dark War]: https://user-images.githubusercontent.com/8100500/89782724-1d909700-db16-11ea-9ab9-e5713124c99b.png
-[Sid Meier's Civilization]: https://user-images.githubusercontent.com/1557255/77862124-49962600-71ce-11ea-84fe-5cab8afb60aa.png
 [Stargunner]: https://user-images.githubusercontent.com/8100500/90399042-9c4b7e00-e09a-11ea-8a7d-8f5a400febf6.png
 [Street Rod 2: The Next Generation]: https://user-images.githubusercontent.com/8100500/193836698-6644ea4b-b0c5-4c47-a15f-f22c847875ba.gif
 [Supaplex]: https://user-images.githubusercontent.com/1557255/77862126-4e5ada00-71ce-11ea-960e-a8dcefa5423a.png
