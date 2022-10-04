@@ -36,8 +36,8 @@ AUTOTYPE -w 1.0 -p 2.0 4 1 z
 
 `Ctrl+F` comes in handy to search for specific title(s).
 
-| Game  | Screenshot | Comments  | AUTOTYPE arguments <br> (`keyboardlayout = auto`) |
-|:---|---|:---|:---|
+| Game  | Screenshot | Comments  | AUTOTYPE arguments <br> `keyboardlayout = auto` |
+| :--- | --- | :--- | :--- |
 | 4D Sports Boxing | ![4D Sports Boxing]  | Skip crack  | `-w 1 -p y` |
 | 688 Attack Sub | ![688 Attack Sub] | Select VGA and Adlib | `-w 1 4 1` |
 | AD&D Dragon Strike | ![AD&D Dragon Strike] | Select VGA | `-w 1.5 4` |
