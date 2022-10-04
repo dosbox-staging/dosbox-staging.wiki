@@ -20,6 +20,7 @@
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
   - [`PATH` command](#path-command)
   - [Translations](#translations)
+  - [Where to find patch for a game?](#translations)
 
 </details>
 
@@ -216,6 +217,10 @@ language = de
 
 Translations files are located under the `resources` directory.
 
+## Where to find patch for a game?
+
+[The Patches Scrolls] usually is a good place to start with.
+
 [[Top]]
 
 ---
@@ -225,6 +230,7 @@ Translations files are located under the `resources` directory.
 [key-combination]: Special-Keys
 [RAMA]: https://en.wikipedia.org/wiki/Rama_(video_game)
 [README]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
+[The Patches Scrolls]: https://www.patches-scrolls.de/home
 [Top]: Frequently-Asked-Questions
 [`U:` drive]: Add-Utilities#u-drive
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
