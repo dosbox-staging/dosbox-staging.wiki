@@ -163,6 +163,7 @@ A new `[mouse]` section has been added to the [Global config file].
 
 <details>
   <summary>`[mouse]` section (click to expand)</summary>
+
 ```ini
 [mouse]
 #   mouse_sensitivity: Default mouse sensitivity. Works exponentially, add 10 to double the effect.
@@ -210,6 +211,7 @@ dos_mouse_immediate = false
 ps2_mouse_model     = intellimouse
 com_mouse_model     = wheel+msm
 ```
+
 </details>
 
 
