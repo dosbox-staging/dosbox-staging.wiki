@@ -152,7 +152,7 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 ---
 # `MOUSECTL`
 
-`MOUSECTL.COM` is a mouse configuration tool now available from the `Z:` drive. Sometimes DOS mouse drivers used to provide companion tools, allowing users to set various parameters. This tools is intended to serve a similar purpose. One benefit of using the tool is to map a single physical mouse to a given interface. Meaning _Settlers_ and _Settlers II_ can now be played by two human players on a _single_ computer, each player controlling the game with their own mouse.
+`MOUSECTL.COM` is a mouse configuration tool now available from the `Z:` drive. Sometimes DOS mouse drivers used to provide companion tools, allowing users to set various parameters. This tools is intended to serve a similar purpose. One benefit of using the tool is to map a single physical mouse to a given interface. Meaning [Settlers and Settlers II] can now be played by two human players on a _single_ computer, each player controlling the game with their own mouse.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/48332137/194546419-99e3e319-2355-464e-910d-e6f47ebf7f94.png">
@@ -232,4 +232,5 @@ com_mouse_model     = wheel+msm
 [KGB]: https://en.wikipedia.org/wiki/KGB_(video_game)
 [`SCANCODE`]: http://bretjohnson.us/index.htm
 [SDL scancode]: https://wiki.libsdl.org/SDL_GetScancodeName
+[Settlers and Settlers II]: Control-issues#settlers--settlers-ii
 [Top]: DOS-Commands
