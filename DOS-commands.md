@@ -6,6 +6,7 @@
 - [`IMGMOUNT`](#IMGMOUNT)
 - [`ls`](#ls)
 - [`MORE`](#MORE)
+- [`MOUSECTL`](#MOUSECTL)
 
 </details>
 
@@ -138,7 +139,7 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 ---
 # `MORE`
 
-`MORE.COM` is available on  Z:drive.
+`MORE.COM` is available on the `Z:` drive.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/48332137/195276956-5124a520-3324-4630-84f9-b095eb6ea5d4.png">
@@ -149,11 +150,80 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 [[Top]]
 
 ---
+# `MOUSECTL`
+
+`MOUSECTL.COM` is a mouse configuration tool now available from the `Z:` drive. Sometimes DOS mouse drivers used to provide companion tools, allowing users to set various parameters. This tools is intended to serve a similar purpose. One benefit of using the tool is to map a single physical mouse to a given interface. Meaning _Settlers_ and _Settlers II_ can now be played by two human players on a _single_ computer, each player controlling the game with their own mouse.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48332137/194546419-99e3e319-2355-464e-910d-e6f47ebf7f94.png">
+  <img src="https://user-images.githubusercontent.com/48332137/194510290-d315a113-13b2-47f7-9ed6-10a64df86ed3.png">
+</p>
+
+A new `[mouse]` section has been added to the [Global config file].
+
+<details>
+  <summary>`[mouse]` section (click to expand)</summary>
+```ini
+[mouse]
+#   mouse_sensitivity: Default mouse sensitivity. Works exponentially, add 10 to double the effect.
+#                      Negative values reverse mouse direction, 0 disables the movement completely.
+#                      The optional second parameter specifies vertical sensitivity (e.g. 30,40).
+#                      Setting can be adjusted in runtime (also per mouse interface) using internal
+#                      MOUSECTL.COM tool, available on drive Z:.
+#     mouse_raw_input: Enable to bypass your operating system's mouse acceleration and sensitivity
+#                      settings. Works in fullscreen or when the mouse is captured in window mode.
+#    dos_mouse_driver: Enable built-in DOS mouse driver.
+#                      Notes:
+#                         Disable if you intend to use original MOUSE.COM driver in emulated DOS.
+#                         When guest OS is booted, built-in driver gets disabled automatically.
+# dos_mouse_immediate: Updates mouse movement counters immediately, without waiting for interrupt.
+#                      May improve gameplay, especially in fast paced games (arcade, FPS, etc.) - as
+#                      for some games it effectively boosts the mouse sampling rate to 1000 Hz, without
+#                      increasing interrupt overhead.
+#                      Might cause compatibility issues. List of known incompatible games:
+#                         - Ultima Underworld: The Stygian Abyss
+#                         - Ultima Underworld II: Labyrinth of Worlds
+#                      Please file a bug with the project if you find another game that fails when
+#                      this is enabled, we will update this list.
+#     ps2_mouse_model: PS/2 AUX port mouse model:
+#                         standard:       3 buttons, standard PS/2 mouse.
+#                         intellimouse:   3 buttons + wheel, Microsoft IntelliMouse.
+#                      Default: intellimouse
+#                      Possible values: standard, intellimouse.
+#     com_mouse_model: COM (serial) port default mouse model:
+#                         2button:        2 buttons, Microsoft mouse.
+#                         3button:        3 buttons, Logitech mouse, mostly compatible with Microsoft mouse.
+#                         wheel:          3 buttons + wheel, mostly compatible with Microsoft mouse.
+#                         msm:            3 buttons, Mouse Systems mouse, NOT COMPATIBLE with Microsoft mouse.
+#                         2button+msm:    Automatic choice between 2button and msm.
+#                         3button+msm:    Automatic choice between 3button and msm.
+#                         wheel+msm:      Automatic choice between wheel and msm.
+#                      Default: wheel+msm
+#                      Notes:
+#                         Go to [serial] section to enable/disable COM port mice.
+#                      Possible values: 2button, 3button, wheel, msm, 2button+msm, 3button+msm, wheel+msm.
+
+mouse_sensitivity   = 50
+mouse_raw_input     = true
+dos_mouse_driver    = true
+dos_mouse_immediate = false
+ps2_mouse_model     = intellimouse
+com_mouse_model     = wheel+msm
+```
+</details>
+
+
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2000)]
+
+[[Top]]
+
+---
 
 [`AUTOTYPE` candidates]: AUTOTYPE-Candidates
 [config file examples]: Config-file-examples
 [`CTRL+F4`]: Special-Keys
 [`DIR`]: #dir
+[Global config file]: Config-file-examples#global-config-file
 [GNU]: https://www.gnu.org/
 [GNU `ls`]: https://en.wikipedia.org/wiki/Ls
 [Keymapper]: Keymapper
