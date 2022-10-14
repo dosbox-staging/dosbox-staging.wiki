@@ -139,7 +139,7 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 ---
 # `MORE`
 
-`MORE.COM` is available on the `Z:` drive.
+`MORE.COM` is available from the `Z:` drive.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/48332137/195276956-5124a520-3324-4630-84f9-b095eb6ea5d4.png">
