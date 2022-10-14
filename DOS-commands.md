@@ -5,6 +5,7 @@
 - [`DIR`](#dir)
 - [`IMGMOUNT`](#IMGMOUNT)
 - [`ls`](#ls)
+- [`MORE`](#MORE)
 
 </details>
 
@@ -131,6 +132,19 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 
 [[Reference#1](https://github.com/dosbox-staging/dosbox-staging/pull/390)]
 [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/pull/505)]
+
+[[Top]]
+
+---
+# `MORE`
+
+`MORE.COM` is available on  Z:drive.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48332137/195276956-5124a520-3324-4630-84f9-b095eb6ea5d4.png">
+</p>
+
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2020)]
 
 [[Top]]
 
