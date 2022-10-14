@@ -76,6 +76,41 @@ cycles = fixed 20000
 ```
 
 ---
+### Settlers & Settlers II
+
+_The Settlers_ and _The Settlers II: Veni, Vidi, Vici_ can now be played by two human players on a _single_ computer, each controlling the game with their own mouse. Thanks to the [`MOUSECTL.COM`] tool part of DOSBox Staging. Here's how to properly configure your environment.
+
+### The Settlers
+
+First if you don't have `serial1 = mouse` set in your [Global config file], run:
+
+```console
+C:\>SERIAL.COM 1 MOUSE
+```
+
+Next we have to tell DOSBox Staging which mouse should be bound to which interface using [`MOUSECTL.COM`]. To do this interactively, type the following (note: providing name from command line is also possible):
+
+```console
+C:\>MOUSECTL.COM DOS COM1 -map
+```
+
+Until the game is started, you have to use the mouse mapped to DOS interface to operate the menu, the second one can only be used while in-game. Secondary mouse has to be configured in-game: **OPTIONS** -> **RIGHT SIDE**. _Standard IRQ for COM1 port is 4_.
+
+With default serial mouse settings (where DOSBox Staging tries to detect what protocol the application expects) the secondary mouse has to be configured as _Mouse Systems mouse_ - game's internal Microsoft serial mouse driver uses non-standard port settings, which confuses the emulator autodetection code. Microsoft mouse setting can be used if explicitly configured. For example by running the following _before_ starting the game:
+
+```console
+C:\>SERIAL.COM 1 MOUSE model:2button 
+```
+
+### The Settlers II: Veni, Vidi, Vici
+
+Use same mapping process as above - yet the serial mouse _cannot_ be a Mouse Systems mouse, Settlers II does not support it anymore. There is no need to configure secondary mouse in-game.
+
+_Default serial mouse settings work correctly._
+
+**Note**: Make sure the game is fully patched - The Settlers II: Veni, Vidi, Vici version **1.02** does not detect secondary mouse (it is unclear if this can be worked around). The Settlers II: Gold version 1.51 (GOG release) works correctly.
+
+---
 ### Shannara
 
 The mouse movement is about twice as sensitive horizontally than vertically. The workaround is to reduce the horizontal sensitivity:
@@ -101,4 +136,6 @@ sensitivity = 200
 
 ---
 
+[Global config file]: Config-file-examples#global-config-file
+[`MOUSECTL.COM`]: DOS-commands#mousectl
 [Top]: Control-issues
