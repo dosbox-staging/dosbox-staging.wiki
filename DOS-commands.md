@@ -162,7 +162,7 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 A new `[mouse]` section has been added to the [Global config file].
 
 <details>
-  <summary>`[mouse]` section (click to expand)</summary>
+  <summary>Click to expand</summary>
 
 ```ini
 [mouse]
