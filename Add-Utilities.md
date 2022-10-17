@@ -124,7 +124,7 @@ Click on the utility's name to get to the download page.
 [MaxDIR]: https://www.c-shore.com/maxdir/
 [MaxDIR_screenshot]: https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg
 [`PATH` command]: Frequently-Asked-Questions#path-command
-[step-by-step instructions]: http://www.freedos.org/books/get-started/june10-using-fdimples.html
+[step-by-step instructions]: http://wiki.freedos.org/install/
 [Top]: Add-Utilities
 [`U:` drive]: #u-drive
 [UniVBE]: UniVBE
