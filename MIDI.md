@@ -333,6 +333,7 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 [FluidSynth]: http://www.fluidsynth.org/
 [GM-compatible games]: CDDA-GUS-&-MIDI-compatible-games
 [Linear Arithmetic synthesizer]: https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis
+[Lord Nightmare]: https://en.wikipedia.org/wiki/User:Lord_Nightmare
 [MAME]: https://en.wikipedia.org/wiki/MAME
 [MT-32-compatible games]: CDDA-GUS-&-MIDI-compatible-games
 [mt32emu]: https://github.com/munt/munt/tree/master/mt32emu
@@ -344,4 +345,3 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 [SynthFont website]: http://www.synthfont.com/links_to_soundfonts.html
 [Top]: MIDI
 [video game preservation project]: https://en.wikipedia.org/wiki/Video_game_preservation
-[Lord Nightmare]: https://en.wikipedia.org/wiki/User:Lord_Nightmare
