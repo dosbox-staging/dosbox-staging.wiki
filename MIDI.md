@@ -289,7 +289,9 @@ _Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn
 
 In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and currently used. This should translate into:
 
-![](https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png">
+</p>
 
 In the screen above, `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
 
