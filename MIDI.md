@@ -177,24 +177,21 @@ These Creative Soundfonts are considered to be the official ones distributed tog
 
 The sample recordings are numbered and here is the description:
 
-Sample 1 - Battle Isle 2 Jogrwai Map - For alot of guitar overdrive effects.
+* Sample 1: Battle Isle 2 Jogrwai Map - For alot of guitar overdrive effects.
+* Sample 2: Theme Hospital Steady - For a modern sound and some piano instruments.
+* Sample 3: Tie Fighter Title Screen - For a comparison about a very well known music.
+* Sample 4: Warcraft 2 Human 3 - For an orchestral experience.
 
-Sample 2 - Theme Hospital Steady - For a modern sound and some piano instruments.
-
-Sample 3 - Tie Fighter Title Screen - For a comparison about a very well known music.
-
-Sample 4 - Warcraft 2 Human 3 - For an orchestral experience.
-
-| Name                | Size  | Description and Source                         | Sample1 | Sample2 | Sample3 | Sample 4
-|--                   | :---: |--                                              |  :---:  |  :---:  |  :---:  |  :---:
-| 1MGM                | 1 MB  | Creative AWE32 Official ROM Dump               | [Play](https://user-images.githubusercontent.com/85445102/122560331-c82feb00-d040-11eb-80c4-cf67981d756d.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560396-da118e00-d040-11eb-803e-ac5b65b4c42b.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560464-edbcf480-d040-11eb-8fd4-0778b6dbc9cf.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560495-f57c9900-d040-11eb-91f1-284f2e9f1e27.mp4)
-| 2GMGSMT             | 2 MB  | Creative AWE64 Install Disc                    | [Play](https://user-images.githubusercontent.com/85445102/122560344-cb2adb80-d040-11eb-8ebe-f61b902801ec.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560407-dc73e800-d040-11eb-9a4b-4c8014df457b.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560467-eeee2180-d040-11eb-82dd-a8ba72054112.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560504-f7465c80-d040-11eb-9f08-1641d1b7f621.mp4)
-| 2MBGMGS             | 2 MB  | E-mu General MIDI Collection Disc              | [Play](https://user-images.githubusercontent.com/85445102/122560351-ccf49f00-d040-11eb-9bf5-168118242472.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560416-ded64200-d040-11eb-8a18-3a42501eec06.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560472-ef86b800-d040-11eb-92e5-370db0aa122d.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560513-f9a8b680-d040-11eb-93e6-b2d30d55cfab.mp4)
-| GM35REVC            | 3 MB  | Creative AWE64 Install Disc                    | [Play](https://user-images.githubusercontent.com/85445102/122560392-d7af3400-d040-11eb-8560-20f6dbcebf0c.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560458-eb5a9a80-d040-11eb-992c-f18e006981b2.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560492-f44b6c00-d040-11eb-81b0-f251ea1a077c.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560545-03321e80-d041-11eb-8799-d99e41a77763.mp4)
-| 4GMGSMT             | 4 MB  | Creative AWE64 Install Disc                    | [Play](https://user-images.githubusercontent.com/85445102/122560357-cf56f900-d040-11eb-8619-3bd1fb185c89.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560426-e1389c00-d040-11eb-8eeb-13bb9523b1a2.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560475-f0b7e500-d040-11eb-9a94-7f682217d476.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560521-fc0b1080-d040-11eb-9933-c800004939df.mp4)
-| 4MBGM               | 4 MB  | E-mu General MIDI Collection Disc              | [Play](https://user-images.githubusercontent.com/85445102/122560366-d120bc80-d040-11eb-8c0b-099140fcebb7.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560436-e39af600-d040-11eb-9889-5c5762c83f04.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560479-f1e91200-d040-11eb-8910-67084cf61df3.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560524-fdd4d400-d040-11eb-8fab-0473807408f3.mp4)
-| 8MBGM               | 8 MB  | E-mu General MIDI Collection Disc              | [Play](https://user-images.githubusercontent.com/85445102/122560374-d3831680-d040-11eb-88b2-1db0c8a619b8.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560443-e5fd5000-d040-11eb-86fc-b4dc82116231.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560484-f281a880-d040-11eb-95e4-c30c50f9e120.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560532-ff9e9780-d040-11eb-9773-fd6f4d223dca.mp4)
-| 28MBGM              | 28 MB | Creative X-Fi Vista Installation Disc          | [Play](https://user-images.githubusercontent.com/85445102/122560381-d5e57080-d040-11eb-87df-71159cedbdf0.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560448-e8f84080-d040-11eb-92b1-2dba6a0d884a.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560487-f3b2d580-d040-11eb-94ec-af5b566ddddf.mp4) | [Play](https://user-images.githubusercontent.com/85445102/122560539-01685b00-d041-11eb-9374-5c274caafefb.mp4)
+| Name                | Size  | Description and Source                         | Sample1 | Sample2 | Sample3 | Sample 4 |
+| ---                 | :---: | ---                                            |  :---:  |  :---:  |  :---:  |  :---:   |
+| 1MGM                | 1 MB  | Creative AWE32 Official ROM Dump               | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560331-c82feb00-d040-11eb-80c4-cf67981d756d.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560396-da118e00-d040-11eb-803e-ac5b65b4c42b.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560464-edbcf480-d040-11eb-8fd4-0778b6dbc9cf.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560495-f57c9900-d040-11eb-91f1-284f2e9f1e27.mp4) |
+| 2GMGSMT             | 2 MB  | Creative AWE64 Install Disc                    | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560344-cb2adb80-d040-11eb-8ebe-f61b902801ec.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560407-dc73e800-d040-11eb-9a4b-4c8014df457b.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560467-eeee2180-d040-11eb-82dd-a8ba72054112.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560504-f7465c80-d040-11eb-9f08-1641d1b7f621.mp4)
+| 2MBGMGS             | 2 MB  | E-mu General MIDI Collection Disc              | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560351-ccf49f00-d040-11eb-9bf5-168118242472.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560416-ded64200-d040-11eb-8a18-3a42501eec06.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560472-ef86b800-d040-11eb-92e5-370db0aa122d.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560513-f9a8b680-d040-11eb-93e6-b2d30d55cfab.mp4)
+| GM35REVC            | 3 MB  | Creative AWE64 Install Disc                    | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560392-d7af3400-d040-11eb-8560-20f6dbcebf0c.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560458-eb5a9a80-d040-11eb-992c-f18e006981b2.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560492-f44b6c00-d040-11eb-81b0-f251ea1a077c.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560545-03321e80-d041-11eb-8799-d99e41a77763.mp4)
+| 4GMGSMT             | 4 MB  | Creative AWE64 Install Disc                    | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560357-cf56f900-d040-11eb-8619-3bd1fb185c89.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560426-e1389c00-d040-11eb-8eeb-13bb9523b1a2.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560475-f0b7e500-d040-11eb-9a94-7f682217d476.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560521-fc0b1080-d040-11eb-9933-c800004939df.mp4)
+| 4MBGM               | 4 MB  | E-mu General MIDI Collection Disc              | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560366-d120bc80-d040-11eb-8c0b-099140fcebb7.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560436-e39af600-d040-11eb-9889-5c5762c83f04.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560479-f1e91200-d040-11eb-8910-67084cf61df3.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560524-fdd4d400-d040-11eb-8fab-0473807408f3.mp4)
+| 8MBGM               | 8 MB  | E-mu General MIDI Collection Disc              | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560374-d3831680-d040-11eb-88b2-1db0c8a619b8.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560443-e5fd5000-d040-11eb-86fc-b4dc82116231.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560484-f281a880-d040-11eb-95e4-c30c50f9e120.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560532-ff9e9780-d040-11eb-9773-fd6f4d223dca.mp4)
+| 28MBGM              | 28 MB | Creative X-Fi Vista Installation Disc          | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560381-d5e57080-d040-11eb-87df-71159cedbdf0.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560448-e8f84080-d040-11eb-92b1-2dba6a0d884a.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560487-f3b2d580-d040-11eb-94ec-af5b566ddddf.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560539-01685b00-d041-11eb-9374-5c274caafefb.mp4)
 
 Also available:
 - 4MBGMSFX.sf2 clone of 4MBGM.sf2 but with SFX set.
@@ -271,22 +268,22 @@ _Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn
   <summary>Click to expand!</summary>
 
 | Model | `model = ...` | Control ROMs |
-| --- | --- | --- |
-| CM-32L/LAPC-I v1.02 | cm32l_102 | cm32l_control.rom |
-| CM-32L/LAPC-I  1.00 | cm32l_100 | lapc-i.v1.0.0.ic3.bin |
-| MT-32 v2.04 ("new") | mt32_204 or mt32_new | mt32_2.0.4.ic28.bin |
+|  ---  |      ---      |      ---     |
+| CM-32L/LAPC-I v1.02 | cm32l_102            | cm32l_control.rom     |
+| CM-32L/LAPC-I  1.00 | cm32l_100            | lapc-i.v1.0.0.ic3.bin |
+| MT-32 v2.04 ("new") | mt32_204 or mt32_new | mt32_2.0.4.ic28.bin   |
 | MT-32 v1.07 ("old") | mt32_107 or mt32_old | mt32_1.0.7.ic26.bin, mt32_1.0.7.ic27.bin |
-| MT-32 v1.06 | mt32_106 | mt32_1.0.6.ic26.bin, mt32_1.0.6.ic27.bin |
-| MT-32 v1.05 | mt32_105 | mt32_1.0.5.ic26.bin, mt32_1.0.5.ic27.bin |
-| MT-32 v1.04 | mt32_104 | mt32_1.0.4.ic26.bin, mt32_1.0.4.ic27.bin |
-| MT-32 BlueRidge | mt32_bluer | blue_ridge__mt32a.bin, blue_ridge__mt32b.bin |
+| MT-32 v1.06         | mt32_106             | mt32_1.0.6.ic26.bin, mt32_1.0.6.ic27.bin |
+| MT-32 v1.05         | mt32_105             | mt32_1.0.5.ic26.bin, mt32_1.0.5.ic27.bin |
+| MT-32 v1.04         | mt32_104             | mt32_1.0.4.ic26.bin, mt32_1.0.4.ic27.bin |
+| MT-32 BlueRidge     | mt32_bluer           | blue_ridge__mt32a.bin, blue_ridge__mt32b.bin |
 
 | Model | PCM ROMs |
-| --- | --- |
-| MT-32 (all versions) | r15449121.ic37.bin, r15179844.ic21.bin, r15179845.ic22.bin
+|  -- - |    ---   |
+| MT-32 (all versions)  | r15449121.ic37.bin, r15179844.ic21.bin, r15179845.ic22.bin |
 | CM-32L (all versions) | r15179945.ic8.bin |
 
-[Lord Nightmare] on wikipedia has assembled a thorough document of different types of hardware used by various models of MT-32, which is beyond this scope of wiki.
+[Lord Nightmare] on Wikipedia has assembled a thorough document of different types of hardware used by various models of MT-32, which is beyond the scope of this wiki.
 
 </details>
 
@@ -296,7 +293,7 @@ In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check w
 
 In the screen above, `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
 
-Note that *both* the control and PCM ROMs need to be present for a given model. If some model could not be detected, or you're getting **Failed to find ROMs for model <model_name>** error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
+Note that *both* the control and PCM ROMs need to be present for a given model. If some model could not be detected, or you're getting `Failed to find ROMs for model <model_name>` error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
 
 ### Change the MT-32 model on-the-fly
 
