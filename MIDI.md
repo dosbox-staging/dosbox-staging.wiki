@@ -126,7 +126,7 @@ _Recommended soundfonts are with gaming in mind._
 |--                   | :---:     |--                                          | :---: |    :---:    |--
 | FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [![Packaging status](https://repology.org/badge/tiny-repos/fluid-soundfont.svg)](https://repology.org/project/fluid-soundfont/versions)
 | [GeneralUser]       | 31        | custom license                             | ✔️ |              | [![Packaging status](https://repology.org/badge/tiny-repos/generaluser-soundfont.svg)](https://repology.org/project/generaluser-soundfont/versions)
-| [FatBoy]            | 316       | "free" for non-commercial use, share-alike | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-fatboy.svg)](https://repology.org/project/soundfont-fatboy/versions)
+| [FatBoy] [FatBoy mirror] | 316       | "free" for non-commercial use, share-alike | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-fatboy.svg)](https://repology.org/project/soundfont-fatboy/versions)
 | [Arachno]           | 155       | "free" for non-commercial use              | ❌ |  ✔️          | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-arachno.svg)](https://repology.org/project/soundfont-arachno/versions)
 | [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-toh.svg)](https://repology.org/project/soundfont-toh/versions)
 | [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-titanic.svg)](https://repology.org/project/soundfont-titanic/versions)
@@ -146,6 +146,7 @@ _Recommended soundfonts are with gaming in mind._
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
 [FatBoy]: https://fatboy.site/
+[FatBoy mirror]: https://web.archive.org/web/20220124174028/https://dl.fatboy.site/FatBoy-latest.7z
 [GeneralUser]: http://schristiancollins.com/generaluser.php
 [HEDSound MT32/CM64L as SF2]: https://www.hedsound.com/2019/06/mt32-cm64l-sf2-for-everyone.html
 [Musyng Kite]: https://www.kvraudio.com/forum/viewtopic.php?t=351893
