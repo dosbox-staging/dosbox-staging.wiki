@@ -124,28 +124,34 @@ _Recommended soundfonts are with gaming in mind._
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Packages
 |--                   | :---:     |--                                          | :---: |    :---:    |--
-| FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [![fluid-soundfont status]](https://repology.org/project/fluid-soundfont/versions)
-| [GeneralUser]       | 31        | custom license                             | ✔️ |              | [![Packaging status](https://repology.org/badge/tiny-repos/generaluser-soundfont.svg)](https://repology.org/project/generaluser-soundfont/versions)
-| [FatBoy] ([FatBoy mirror]) | 316       | "free" for non-commercial use, share-alike | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-fatboy.svg)](https://repology.org/project/soundfont-fatboy/versions)
-| [Arachno]           | 155       | "free" for non-commercial use              | ❌ |  ✔️          | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-arachno.svg)](https://repology.org/project/soundfont-arachno/versions)
-| [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-toh.svg)](https://repology.org/project/soundfont-toh/versions)
-| [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-titanic.svg)](https://repology.org/project/soundfont-titanic/versions)
-| [Musyng Kite]       | 990       | [CC BY-SA 3.0]                             | ✔️ |              | ?
-| [Crisis GM]         | 1570      | "free" for home use, paid otherwise        | ❌ |              | -
-| [OmegaGMGS2]        | 278       | "free" to download                         | ❌ |              | -
-| [HEDSound MT32/CM64L as SF2] | 494 | free for personal use |  ✔️  |              | -
-| [Patch93's SC-55]   | 45        | *legally grey area*                        | ❌ |              | -
-| [Trevor0402's SC-55] | 10       | *legally grey area*                        | ❌ |              | -
-| [Cwadge's UHD3] | 64       | missing license                        | ✔️ |              | -
-| [SGM-NicePianosGuitarsBass] | 310 | missing license                          | ❌ |   ❌         | -
-| [SGM-Sal-Guit-Bass]         | 520 | missing license                          | ❌ |   ❌         | -
-| [SGM-YamahaGrand-Guit-Bass] | 538 | missing license                          | ❌ |   ✔️         |
+| FluidR3        | 148 | custom (MIT-like) | ✔️ | ✔️ | [![fluidr3 status]](https://repology.org/project/fluid-soundfont/versions)
+| [GeneralUser]  | 31  | custom license    | ✔️ |  | [![generaluser status]](https://repology.org/project/generaluser-soundfont/versions)
+| [FatBoy] ([FatBoy mirror]) | 316 | "free" for non-commercial use, share-alike | ❌ |  | [![fatboy status]](https://repology.org/project/soundfont-fatboy/versions)
+| [Arachno] | 155 | "free" for non-commercial use | ❌ | ✔️ | [![arachno status]](https://repology.org/project/soundfont-arachno/versions)
+| [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | [![toh status]](https://repology.org/project/soundfont-toh/versions)
+| [Titanic] | 288 | missing license; "not for commercial use" | ❌ |  | [![titanic status]](https://repology.org/project/soundfont-titanic/versions)
+| [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | ?
+| [Crisis GM]                  | 1570 | "free" for home use, paid otherwise | ❌ |  | -
+| [OmegaGMGS2]                 | 278  | "free" to download     | ❌ |  | -
+| [HEDSound MT32/CM64L as SF2] | 494  | free for personal use  | ✔️ |  | -
+| [Patch93's SC-55]            | 45   | *legally grey area*    | ❌ |  | -
+| [Trevor0402's SC-55]         | 10   | *legally grey area*    | ❌ |  | -
+| [Cwadge's UHD3]              | 64   | missing license        | ✔️ |  | -
+| [SGM-NicePianosGuitarsBass]  | 310  | missing license        | ❌ | ❌ | -
+| [SGM-Sal-Guit-Bass]          | 520  | missing license        | ❌ | ❌ | -
+| [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ |
 
-[fluid-soundfont status]: https://repology.org/badge/tiny-repos/fluid-soundfont.svg
+[arachno status]: https://repology.org/badge/tiny-repos/soundfont-arachno.svg
+[fatboy status]: https://repology.org/badge/tiny-repos/soundfont-fatboy.svg
+[fluidr3 status]: https://repology.org/badge/tiny-repos/fluid-soundfont.svg
+[generaluser status]: https://repology.org/badge/tiny-repos/generaluser-soundfont.svg
+[titanic status]: https://repology.org/badge/tiny-repos/soundfont-titanic.svg
+[toh status]: https://repology.org/badge/tiny-repos/soundfont-toh.svg
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
+[Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
 [FatBoy]: https://fatboy.site/
 [FatBoy mirror]: https://web.archive.org/web/20220124174028/https://dl.fatboy.site/FatBoy-latest.7z
 [GeneralUser]: http://schristiancollins.com/generaluser.php
@@ -153,17 +159,14 @@ _Recommended soundfonts are with gaming in mind._
 [Musyng Kite]: https://www.kvraudio.com/forum/viewtopic.php?t=351893
 [OmegaGMGS2]: https://musescore.org/en/node/109371
 [Patch93's SC-55]: https://musical-artifacts.com/artifacts/1228
-[Trevor0402's SC-55]: https://www.doomworld.com/forum/topic/118828-the-most-accurate-sc-55-soundfont-out-now/
 [repology: fluid]: https://repology.org/project/fluid-soundfont/versions
 [repology: generaluser]: https://repology.org/project/generaluser-soundfont/versions
-[SGM-NicePianosGuitarsBass]: https://drive.google.com/file/d/1WJuNdjHXUF7n9D7jPykZOOvIsU3q6i3g/view?usp=sharing
-[SGM-Sal-Guit-Bass]: https://drive.google.com/file/d/1HV8L5FdX5xZDqpJ83UCaoWPaHFQrLKHj/view?usp=sharing
+[SGM-NicePianosGuitarsBass]: https://sites.google.com/site/soundfonts4u/#h.p_biJ8J359lC5W
+[SGM-Sal-Guit-Bass]: https://sites.google.com/site/soundfonts4u/#h.p_biJ8J359lC5W
 [SGM-YamahaGrand-Guit-Bass]: https://sites.google.com/site/soundfonts4u/
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
-[Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
-
-
+[Trevor0402's SC-55]: https://www.doomworld.com/forum/topic/118828-the-most-accurate-sc-55-soundfont-out-now/
 
 
 For more soundfonts, the [SynthFont website] maintains a meta-list of download pages.
