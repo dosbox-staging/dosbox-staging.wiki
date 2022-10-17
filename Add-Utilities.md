@@ -98,8 +98,8 @@ In addition to the [ibiblio.org FreeDOS repository] users may find the below uti
 Click on the utility's name to get to the download page.
 
 | Name | Screenshot | Comments |
-|     :---:    |     :---:      |     :---     |
-| [Antti Peltola's `LS`] | ![ls_screenshot] | DOSBox Staging includes its own [`ls`] yet some users might find this useful. `LS /?` for help. |
+| :--- |    :---:   |   :---   |
+| [Antti Peltola's `LS`] ([mirror]) | ![ls_screenshot] | DOSBox Staging includes its own [`ls`] yet some users might find this useful. `LS /?` for help. |
 | [MaxDIR] | ![MaxDIR_screenshot] | DOS color directory program. |
 | [wcd] | ![wcd_screenshot] | `wcd` is a program to quickly change directory. |
 
@@ -121,6 +121,7 @@ Click on the utility's name to get to the download page.
 [`ls`]: DOS-commands#ls
 [ls_screenshot]: https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png
 [Antti Peltola's `LS`]: https://anttipeltola.eu/misc/LS.zip
+[mirror]: https://github.com/dosbox-staging/dosbox-staging/files/9798254/LS.zip
 [MaxDIR]: https://www.c-shore.com/maxdir/
 [MaxDIR_screenshot]: https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg
 [`PATH` command]: Frequently-Asked-Questions#path-command
