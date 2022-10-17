@@ -335,7 +335,7 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 [Linear Arithmetic synthesizer]: https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis
 [Lord Nightmare]: https://en.wikipedia.org/wiki/User:Lord_Nightmare
 [MAME]: https://en.wikipedia.org/wiki/MAME
-[MT-32-compatible games]: CDDA-GUS-&-MIDI-compatible-games
+[MT-32-compatible games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [mt32emu]: https://github.com/munt/munt/tree/master/mt32emu
 [mt32emu configuration section]: #mt32emu
 [OBS]: https://obsproject.com/
