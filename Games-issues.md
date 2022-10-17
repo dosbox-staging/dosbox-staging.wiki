@@ -286,6 +286,8 @@ EXIT
 
 To install the game you will need the [`XCOPY.EXE`] utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
+**Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in the Wiki. The files stored on `Y:` can be found under the `resources` directory.
+
 Put the binary to your utilities folder on the [`U:` drive] for instance. Then add the following line to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section:
 ```
 SET PATH=U:;Z:
@@ -293,7 +295,7 @@ SET PATH=U:;Z:
 
 Make sure this [`U:` drive] is mounted before running the installation process once again without issue this time.
 
-**Note**: it's fine to remove the utility and the aforementioned line once the installation completes.
+**Note #2**: it's fine to remove the utility and the aforementioned line once the installation completes.
 
 [[Top]]
 
@@ -306,7 +308,11 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 **Grand Theft Auto: London 1969**
 
-To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. Copy the binary over to your utilities folder on the [`U:` drive] for instance. Then add the following lines to your global config file ([`dosbox-staging.conf`]) below the `[autoexec]` section:
+To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. 
+
+**Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in the Wiki. The files stored on `Y:` can be found under the `resources` directory.
+
+Copy the binary to your utilities folder on the [`U:` drive] for instance. Then add the following lines to your global config file ([`dosbox-staging.conf`]) below the `[autoexec]` section:
 ```ini
 SET PATH=U:;Z:
 SET COPYCMD=/Y
@@ -314,7 +320,7 @@ SET COPYCMD=/Y
 
 Make sure this [`U:` drive] is mounted before running the installation process once again without issue this time.
 
-**Note**: it's fine to delete the utility and the aforementioned lines once the installation is done.
+**Note #2**: it's fine to delete the utility and the aforementioned lines once the installation is done.
 
 [[Top]]
 
@@ -641,7 +647,7 @@ If the video is playing like a slideshow you'll have to reconfigure your soundca
 
 [CauseWay]: https://open-watcom.github.io/open-watcom-v2-wikidocs/cw.html
 [config file examples]: Config-file-examples
-[`DEBUG.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/debug.html
+[`DEBUG.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/debug.html
 [didsound patch]: https://www.patches-scrolls.de/patch/1315/7/
 [DOS/32A]: DOS-32A-How-To
 [DOS/32A compatibility list]: DOS-32A-compatibility-list
@@ -654,11 +660,11 @@ If the video is playing like a slideshow you'll have to reconfigure your soundca
 [Novell NetBIOS]: https://en.wikipedia.org/wiki/NetBIOS
 [protected mode]: https://en.wikipedia.org/wiki/Protected_mode
 [real-mode]: https://en.wikipedia.org/wiki/Real_mode
-[The Patches Scrolls]: https://www.patches-scrolls.de/patch
+[The Patches Scrolls]: https://www.patches-scrolls.de/
 [Top]: Games-issues
 [TRKPLAY]: http://cd.textfiles.com/multimediamania/PLAYERS/TRKPLA/
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
 [`U:` drive]: Add-Utilities#u-drive
 [UniVBE]: UniVBE
 [Utilities]: Add-Utilities
-[`XCOPY.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/xcopy.html
+[`XCOPY.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/xcopy.html
