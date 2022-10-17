@@ -124,9 +124,9 @@ _Recommended soundfonts are with gaming in mind._
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Packages
 |--                   | :---:     |--                                          | :---: |    :---:    |--
-| FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [![Packaging status](https://repology.org/badge/tiny-repos/fluid-soundfont.svg)](https://repology.org/project/fluid-soundfont/versions)
+| FluidR3             | 148       | custom (MIT-like)                          | ✔️ |   ✔️         | [![fluid-soundfont status]](https://repology.org/project/fluid-soundfont/versions)
 | [GeneralUser]       | 31        | custom license                             | ✔️ |              | [![Packaging status](https://repology.org/badge/tiny-repos/generaluser-soundfont.svg)](https://repology.org/project/generaluser-soundfont/versions)
-| [FatBoy] [FatBoy mirror] | 316       | "free" for non-commercial use, share-alike | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-fatboy.svg)](https://repology.org/project/soundfont-fatboy/versions)
+| [FatBoy] ([FatBoy mirror]) | 316       | "free" for non-commercial use, share-alike | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-fatboy.svg)](https://repology.org/project/soundfont-fatboy/versions)
 | [Arachno]           | 155       | "free" for non-commercial use              | ❌ |  ✔️          | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-arachno.svg)](https://repology.org/project/soundfont-arachno/versions)
 | [Timbres of Heaven] | 436       | several contradicting license statements   | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-toh.svg)](https://repology.org/project/soundfont-toh/versions)
 | [Titanic]           | 288       | missing license; "not for commercial use"  | ❌ |              | [![Packaging status](https://repology.org/badge/tiny-repos/soundfont-titanic.svg)](https://repology.org/project/soundfont-titanic/versions)
@@ -141,6 +141,7 @@ _Recommended soundfonts are with gaming in mind._
 | [SGM-Sal-Guit-Bass]         | 520 | missing license                          | ❌ |   ❌         | -
 | [SGM-YamahaGrand-Guit-Bass] | 538 | missing license                          | ❌ |   ✔️         |
 
+[fluid-soundfont status]: https://repology.org/badge/tiny-repos/fluid-soundfont.svg
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
@@ -161,6 +162,8 @@ _Recommended soundfonts are with gaming in mind._
 [Timbres of Heaven]: http://midkar.com/soundfonts/
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
 [Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
+
+
 
 
 For more soundfonts, the [SynthFont website] maintains a meta-list of download pages.
