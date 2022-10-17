@@ -23,9 +23,9 @@ For many reasons it can be interesting to add _extra_ utilities. For instance to
 # `U:` drive
 To keep your DOS environment as clean as possible, it can be handy to store/install _extra_ utilities at the same distinct location to have a DOS drive pointing directly at them. Hence the `U:` drive naming. You will be able to use that drive to install drivers (eg. [Gravis UltraSound]) but also for storing [DOS/32A] files.
 
-**Note #1**: the `U:` drive is a _recommendation_ for new users. You're free to organize your files and applications the way you want.
-**Note #2**: since **DOSBox Staging 0.79**, a new drive `Y:` is available, _automounted_ by default. It plays the same role as the `U:` drive described in that documentation. The files stored on `Y:` can be found under the `resources` directory. Depending on your setup it may be easier to
-add files to that drive instead.
+* **Note #1**: the `U:` drive is a _recommendation_ for new users. You're free to organize your files and applications the way you want.
+* **Note #2**: with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the `U:` drive described in that documentation. The files stored on `Y:` can be found under the `resources` directory. Depending on your setup it may be easier to
+add files to that drive instead. Make sure to read about the [`PATH` command].
 
 <p>
 <img src="https://user-images.githubusercontent.com/8100500/134159612-80ee5e7e-1d67-4f48-9d70-df94723fa6b8.png" align="right">
@@ -38,16 +38,16 @@ From there you will have to tell DOSBox Staging to mount the `UTILS` directory a
 <br clear="right">
 </p>
 
-Mount the `U:` drive the same way you would for any other drive:
+Mount the `U:` drive the same way you would with any other drive:
 
 ```ini
 [autoexec]
 mount u ~/.config/dosbox/utils
 set PATH=u:\;%PATH%
 ```
-From now on _any_ executables/drivers stored in that `U:` drive will be available to DOSBox Staging. 
+From now on _any_ executables/drivers stored in the `U:` drive will be available to DOSBox Staging. 
 
-**Note**: read the [FAQ] to know more about the `PATH` command.
+**Note**: read the [FAQ] to know more about the [`PATH` command].
 
 ## `DOSKEY`
 Let's take a final example with the `DOSKEY` utility. You can run your favourite command-line helper with DOSBox Staging this way:
@@ -83,7 +83,7 @@ _**This is the perfect way for users to cherry-pick exactly what they need.**_
 ## FreeDOS Installer My Package List Editor Software (FDIMPLES)
 For users needing more command-line tools and utilities, download the [FreeDOS **BonusCD**] which comes with the _FDIMPLES_ package manager. At of writing this is not a recommended solution for new users given this package manager has to be properly configured and tuned to get a seamless experience.
 
-Excellent [step-by-step instructions] are provided by Jim Hall, the author of FreeDOS.
+Excellent [step-by-step instructions] are provided by **Jim Hall**, the author of FreeDOS.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/1557255/133805687-528d9827-dd0f-42f8-988a-40be5011d370.png">
@@ -98,14 +98,11 @@ In addition to the [ibiblio.org FreeDOS repository] users may find the below uti
 Click on the utility's name to get access to the download page.
 
 | Name | Screenshot | Comments |
-|     :---:    |     :---:      |     :---:      |
-| [`LS`]  | ![Screenshot_2021-09-26_at_10 51 40](https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png) | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. Type `LS /?` for help. |
-| [MaxDIR]  | ![mdir230](https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg) | A DOS color directory program. |
-| [Wcd]  | ![wcd](https://user-images.githubusercontent.com/8100500/136801121-4027f765-aa38-48ac-98de-0e9137ed37dd.jpg) | Wcd is a command-line program to change directory fast. On the WDC site's main page, go down to the `DOS / Windows 95/98/ME` section, then under the `32 bit Protected Mode` header, download either the `32-bit English Version` or `32-bit International Version`. |
+|     :---:    |     :---:      |     :---     |
+| [`LS`] | ![ls_screenshot] | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. Type `LS /?` for help. |
+| [MaxDIR] | ![MaxDIR_screenshot] | DOS color directory program. |
+| [Wcd] | ![wcd_screenshot] | `wcd` is a program to quickly change directory. On WDC site's, go to the `DOS / Windows 95/98/ME` section, then under the `32 bit Protected Mode` header, download either the `32-bit English Version` or `32-bit International Version`. |
 
-[`LS`]: https://anttipeltola.eu/misc/LS.zip
-[MaxDIR]: https://www.c-shore.com/maxdir/
-[WCD]: https://waterlan.home.xs4all.nl/
 
 [[Top]]
 
@@ -115,15 +112,22 @@ Click on the utility's name to get access to the download page.
 [documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
 [DOS/32A]: DOS-32A-How-To
 [DOSKEY]: http://paulhoule.com/doskey/
-[FAQ]: Frequently-Asked-Questions#path-command
+[FAQ]: Frequently-Asked-Questions
 [FreeDOS **BonusCD**]: https://www.freedos.org/download/
 [Get Started]: Get-Started
 [global config file]: Config-file-examples#global-config-file
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
-[`ls`]: https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#ls
+[`ls`]: DOS-commands#ls
+[ls_screenshot]: https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png
+[`LS`]: https://anttipeltola.eu/misc/LS.zip
+[MaxDIR]: https://www.c-shore.com/maxdir/
+[MaxDIR_screenshot]: https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg
+[`PATH` command]: Frequently-Asked-Questions#path-command
 [step-by-step instructions]: http://www.freedos.org/books/get-started/june10-using-fdimples.html
 [Top]: Add-Utilities
 [`U:` drive]: #u-drive
 [UniVBE]: UniVBE
+[WCD]: https://waterlan.home.xs4all.nl/
+[wcd_screenshot]: https://user-images.githubusercontent.com/8100500/136801121-4027f765-aa38-48ac-98de-0e9137ed37dd.jpg
