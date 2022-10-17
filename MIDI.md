@@ -326,12 +326,12 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 
 ---
 
-[CDDA GUS & MIDI compatible games]: CDDA-GUS-&-MIDI-compatible-games
+[CDDA GUS & MIDI compatible games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [configuration files]: Config-file-examples
 [configuration directory]: FAQ#where-is-the-config-file
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [FluidSynth]: http://www.fluidsynth.org/
-[GM-compatible games]: CDDA-GUS-&-MIDI-compatible-games
+[GM-compatible games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [Linear Arithmetic synthesizer]: https://en.wikipedia.org/wiki/Linear_arithmetic_synthesis
 [Lord Nightmare]: https://en.wikipedia.org/wiki/User:Lord_Nightmare
 [MAME]: https://en.wikipedia.org/wiki/MAME
