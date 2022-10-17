@@ -308,7 +308,7 @@ Games that support the Innovation SSI-2001:
 [by Fagear]: https://www.vogons.org/viewtopic.php?p=759708#p759708
 [by jmk]: https://www.vogons.org/viewtopic.php?p=132826#p132826
 [by Vasyl]: https://www.vogons.org/viewtopic.php?p=93689#p93689
-[CDDA / GUS / MIDI games]: CDDA-GUS-&-MIDI-compatible-games
+[CDDA / GUS / MIDI games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [config files section]: Config-file-examples
 [derived projects]: https://sourceforge.net/projects/sidplay-residfp/
 [FluidSynth]: MIDI#fluidsynth-gm
