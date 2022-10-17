@@ -286,7 +286,7 @@ EXIT
 
 To install the game you will need the [`XCOPY.EXE`] utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
-**Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in the Wiki. The files stored on `Y:` can be found under the `resources` directory.
+**Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in this Wiki and comes with several utilities including `XCOPY.EXE`. The files stored on `Y:` can be found under the `resources` directory. 
 
 Put the binary to your utilities folder on the [`U:` drive] for instance. Then add the following line to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section:
 ```
@@ -310,7 +310,7 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. 
 
-**Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in the Wiki. The files stored on `Y:` can be found under the `resources` directory.
+**Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in this Wiki and comes with several utilities including `XCOPY.EXE`. The files stored on `Y:` can be found under the `resources` directory.
 
 Copy the binary to your utilities folder on the [`U:` drive] for instance. Then add the following lines to your global config file ([`dosbox-staging.conf`]) below the `[autoexec]` section:
 ```ini
