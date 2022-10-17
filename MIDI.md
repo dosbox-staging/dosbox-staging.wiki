@@ -328,7 +328,7 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 
 [CDDA GUS & MIDI compatible games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [configuration files]: Config-file-examples
-[configuration directory]: FAQ#where-is-the-config-file
+[configuration directory]: Frequently-Asked-Questions#where-is-the-config-file
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [FluidSynth]: http://www.fluidsynth.org/
 [GM-compatible games]: Games-with-CD-DA,-GUS-and-MIDI-audio
