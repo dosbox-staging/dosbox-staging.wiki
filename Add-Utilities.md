@@ -116,7 +116,7 @@ Click on the utility's name to get to the download page.
 [Get Started]: Get-Started
 [global config file]: Config-file-examples#global-config-file
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
-[ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/index.html
+[ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [`ls`]: DOS-commands#ls
 [ls_screenshot]: https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png
