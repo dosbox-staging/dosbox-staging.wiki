@@ -81,7 +81,7 @@ One of the quickest and easiest way to add more utilities to your DOS environmen
 _**This is the perfect way for users to cherry-pick exactly what they need.**_
 
 ## FreeDOS Installer My Package List Editor Software (FDIMPLES)
-For users needing more command-line tools and utilities, download the [FreeDOS **BonusCD**] which comes with the _FDIMPLES_ package manager. At of writing this is not a recommended solution for new users given this package manager has to be properly configured and tuned to get a seamless experience.
+For users needing more command-line tools and utilities, download the [FreeDOS **BonusCD**] which comes with the _FDIMPLES_ package manager. As of writing this is _not_ a recommended solution for new users given this package manager has to be properly configured and fine-tuned to get a seamless experience.
 
 Excellent [step-by-step instructions] are provided by **Jim Hall**, the author of FreeDOS.
 
@@ -99,10 +99,9 @@ Click on the utility's name to get access to the download page.
 
 | Name | Screenshot | Comments |
 |     :---:    |     :---:      |     :---     |
-| [`LS`] | ![ls_screenshot] | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. Type `LS /?` for help. |
+| [Antti Peltola `LS`] | ![ls_screenshot] | Even though DOSBox Staging includes its own [`ls`] some users might find this useful. Type `LS /?` for help. |
 | [MaxDIR] | ![MaxDIR_screenshot] | DOS color directory program. |
-| [Wcd] | ![wcd_screenshot] | `wcd` is a program to quickly change directory. On WDC site's, go to the `DOS / Windows 95/98/ME` section, then under the `32 bit Protected Mode` header, download either the `32-bit English Version` or `32-bit International Version`. |
-
+| [wcd] | ![wcd_screenshot] | `wcd` is a program to quickly change directory. |
 
 [[Top]]
 
@@ -121,7 +120,7 @@ Click on the utility's name to get access to the download page.
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [`ls`]: DOS-commands#ls
 [ls_screenshot]: https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png
-[`LS`]: https://anttipeltola.eu/misc/LS.zip
+[Antti Peltola `LS`]: https://anttipeltola.eu/misc/LS.zip
 [MaxDIR]: https://www.c-shore.com/maxdir/
 [MaxDIR_screenshot]: https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg
 [`PATH` command]: Frequently-Asked-Questions#path-command
