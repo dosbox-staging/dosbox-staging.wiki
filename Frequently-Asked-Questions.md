@@ -229,8 +229,8 @@ Translations files are located under the `resources` directory.
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [key-combination]: Special-Keys
 [RAMA]: https://en.wikipedia.org/wiki/Rama_(video_game)
-[README]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
-[The Patches Scrolls]: https://www.patches-scrolls.de/home
+[README]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
+[The Patches Scrolls]: https://www.patches-scrolls.de/
 [Top]: Frequently-Asked-Questions
 [`U:` drive]: Add-Utilities#u-drive
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
