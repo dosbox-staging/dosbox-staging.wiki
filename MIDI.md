@@ -267,21 +267,21 @@ _Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn
 <details>
   <summary>Click to expand!</summary>
 
-| Model | `model = ...` | Control ROMs |
-|  ---  |      ---      |      ---     |
-| CM-32L/LAPC-I v1.02 | cm32l_102            | cm32l_control.rom     |
-| CM-32L/LAPC-I  1.00 | cm32l_100            | lapc-i.v1.0.0.ic3.bin |
-| MT-32 v2.04 ("new") | mt32_204 or mt32_new | mt32_2.0.4.ic28.bin   |
-| MT-32 v1.07 ("old") | mt32_107 or mt32_old | mt32_1.0.7.ic26.bin, mt32_1.0.7.ic27.bin |
-| MT-32 v1.06         | mt32_106             | mt32_1.0.6.ic26.bin, mt32_1.0.6.ic27.bin |
-| MT-32 v1.05         | mt32_105             | mt32_1.0.5.ic26.bin, mt32_1.0.5.ic27.bin |
-| MT-32 v1.04         | mt32_104             | mt32_1.0.4.ic26.bin, mt32_1.0.4.ic27.bin |
-| MT-32 BlueRidge     | mt32_bluer           | blue_ridge__mt32a.bin, blue_ridge__mt32b.bin |
+|        Model        |       `model = ...`      |       Control ROMs      |
+|         ---         |          ---             |           ---           |
+| CM-32L/LAPC-I v1.02 | `cm32l_102`              | `cm32l_control.rom`     |
+| CM-32L/LAPC-I  1.00 | `cm32l_100`              | `lapc-i.v1.0.0.ic3.bin` |
+| MT-32 v2.04 ("new") | `mt32_204` or `mt32_new` | `mt32_2.0.4.ic28.bin`   |
+| MT-32 v1.07 ("old") | `mt32_107` or `mt32_old` | `mt32_1.0.7.ic26.bin`,` mt32_1.0.7.ic27.bin` |
+| MT-32 v1.06         | `mt32_106`               | `mt32_1.0.6.ic26.bin`, `mt32_1.0.6.ic27.bin` |
+| MT-32 v1.05         | `mt32_105`               | `mt32_1.0.5.ic26.bin`, `mt32_1.0.5.ic27.bin` |
+| MT-32 v1.04         | `mt32_104`               | `mt32_1.0.4.ic26.bin`, `mt32_1.0.4.ic27.bin` |
+| MT-32 BlueRidge     | `mt32_bluer`             | `blue_ridge__mt32a.bin`, `blue_ridge__mt32b.bin` |
 
 | Model | PCM ROMs |
-|  -- - |    ---   |
-| MT-32 (all versions)  | r15449121.ic37.bin, r15179844.ic21.bin, r15179845.ic22.bin |
-| CM-32L (all versions) | r15179945.ic8.bin |
+|  ---  |    ---   |
+| MT-32 (all versions)  | `r15449121.ic37.bin`, `r15179844.ic21.bin`, `r15179845.ic22.bin` |
+| CM-32L (all versions) | `r15179945.ic8.bin` |
 
 [Lord Nightmare] on Wikipedia has assembled a thorough document of different types of hardware used by various models of MT-32, which is beyond the scope of this wiki.
 
