@@ -108,7 +108,7 @@ Click on the utility's name to get to the download page.
 ---
 
 [DIR`]: DOS-commands#dir
-[documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/master/README
+[documentation]: https://github.com/dosbox-staging/dosbox-staging/blob/main/README
 [DOS/32A]: DOS-32A-How-To
 [DOSKEY]: http://paulhoule.com/doskey/
 [FAQ]: Frequently-Asked-Questions
