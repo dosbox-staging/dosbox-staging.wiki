@@ -4,7 +4,7 @@
 - [Introduction](#introduction)
 - [`U:` drive](#u-drive)
   - [`DOSKEY`](#doskey)
-- [How to get utilities?](#how-to-get-utilities)
+- How to get utilities?
   - [Manually](#manually)
   - [FreeDOS Installer My Package List Editor Software (FDIMPLES)](#freedos-installer-my-package-list-editor-software-fdimples)
 - [Selection of utilities](#selection-of-utilities)
