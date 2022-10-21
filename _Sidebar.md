@@ -18,9 +18,9 @@
 * [Windows 3.x](Windows-3.x)
 
 ### Audio
-* [Configuration Recommendations](Audio-configuration-recommendations)
 * [16-bit Audio Games](16-bit-Audio-Games)
 * [CDDA / GUS / MIDI Games](Games-with-CD-DA,-GUS-and-MIDI-audio)
+* [Configuration Recommendations](Audio-configuration-recommendations)
 * [Reverse Stereo](Reverse-Stereo)
 
 ### Lists
