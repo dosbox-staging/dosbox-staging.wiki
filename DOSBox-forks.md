@@ -19,7 +19,7 @@ List of DOSBox forks:
   - (dead) [Boxer](http://boxerapp.com/)
     - **(active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
   - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
-  - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - source on demand, but they don't respond to requests
+  - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: sources are not available and don't respond to requests
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - **(active)** [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi
   - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
