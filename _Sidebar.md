@@ -11,7 +11,7 @@
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Instant Launch](Instant-Launch)
 * [Keymapper](Keymapper)
-* [Dual-Mouse Gaming (0.80.0-alpha)](DualMouse)
+* [Dual-Mouse Gaming](Dual-Mouse-Gaming)
 * [MIDI](MIDI)
 * [Sound Cards](Sound-Cards)
 * [UniVBE](UniVBE)
