@@ -328,7 +328,7 @@ C:\>doom2 -file tnt31.wad
 
 For those unaware, here is some background about [Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug].
 
-**Note: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evolution.**
+**Note**: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evolution.
 
 1. Download Iwad Patcher: [iwadpatcher-1.2-bin.zip] ([mirror #1](https://doomgate.de/files/duub/iwadpatcher12.zip)) and extract its contents.
 
@@ -342,7 +342,8 @@ For those unaware, here is some background about [Final Doom: TNT - Evolution, M
 iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD
 ```
 
-Note #1: make sure that your _unpatched_ `TNT.WAD` is present within this directory first otherwise the file will not patch. 
+Note #1: make sure that your _unpatched_ `TNT.WAD` is present within this directory first otherwise the file will not patch.
+
 Note #2: do not put any spaces between `-O` and `-V` switches, since those are the instructions from the included `readme.txt` file. 
 
 5. Delete the _original unpatched_ `TNT.WAD`, and rename the new file created by the `-O` switch to `TNT.WAD`.  
@@ -368,34 +369,37 @@ but you can change this to whatever you want.
 from one of the given links on the right side of the page.
 
 3) Extract both PATCH.EXE and PATCH.RTP from dkpatch.zip into your newly created Deathkings directory. 
-If you used the default Deathkings location, you will now have C:\HEXENDK\PATCH.EXE and C:\HEXENDK\PATCH.RTP in this directory. 
-If you used another location, place these two files in the Deathkings install folder you previously designated.
+If you used the default Deathkings location, you will now have C:\HEXENDK\PATCH.EXE and C:\HEXENDK\PATCH.RTP
+ in this directory. If you used another location, place these two files in the Deathkings install folder you 
+previously designated.
 
-4) Back in DOSBox, go to the Deathkings directory the installer created, type the word "patch" without quotes or capital letters, and press enter.
+4) Back in DOSBox, go to the Deathkings directory the installer created, type the word "patch" without quotes 
+or capital letters, and press enter.
 
-5) The patcher will run and update HEXDD.WAD to version 1.1 and you will now be able to play Hexen's CD music correctly within DOSBox. 
-(Now would also be a good time to back up HEXDD.WAD if you have not already done so)
+5) The patcher will run and update HEXDD.WAD to version 1.1 and you will now be able to play Hexen's CD music 
+correctly within DOSBox. (Now would also be a good time to back up HEXDD.WAD if you have not already done so)
 
 6) To mount Hexen's CUE file within DosBox for proper CD Music playback, use:
 
 imgmount d path\to\hexencuefile.cue -t iso
 
-7) While still in DOSBox, go to your c:\hexen folder and open setup.exe. In the setup menu that appears, select "Choose Music Sound Card"
-and then the option "CD Audio". Press Enter to accept the changes. If this option is not set, Hexen will not play
-the mounted CD audio files.
+7) While still in DOSBox, go to your c:\hexen folder and open setup.exe. In the setup menu that appears, select
+ "Choose Music Sound Card" and then the option "CD Audio". Press Enter to accept the changes. If this option is
+ not set, Hexen will not play the mounted CD audio files.
 
-8) Back at setup.exe's main menu, press Escape. When it asks "Quitting to DOS - Save Settings?", select "Yes" and press Enter. 
-If you select "Save Parameters and Run Hexen" instead of pressing Escape, setup.exe will launch the base Hexen game
-and not Deathkings of the Dark Citadel.
+8) Back at setup.exe's main menu, press Escape. When it asks "Quitting to DOS - Save Settings?", select "Yes" 
+and press Enter. If you select "Save Parameters and Run Hexen" instead of pressing Escape, setup.exe will 
+launch the base Hexen game and not Deathkings of the Dark Citadel.
 
 9) Now return to your c:\hexendk folder and run hexendk.exe to play Deathkings of the Dark Citadel.
 
-To reiterate: Within DOSBox, you must mount the CD audio, set the "CD Audio" option under "Choose Music Sound Card" in setup.exe,
-and then run 'Deathkings of the Dark Citadel.' If these steps are not followed, Hexen's CD audio will not play. 
+To reiterate: within DOSBox, you must mount the CD audio, set the "CD Audio" option under "Choose Music Sound
+ Card" in setup.exe and then run 'Deathkings of the Dark Citadel.' If these steps are not followed, Hexen's 
+CD audio will not play. 
 ```
 
 If you face a timestamp issue involving updating Hexen: Beyond Heretic **1.0** to **1.1** where the game refuses to patch, 
-read [this](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-Tricks#using-touch-for-patchers-that-require-specific-timestamps), then install Deathkings using the above instructions.
+read [this](Tips-&-Tricks#using-touch-for-patchers-that-require-specific-timestamps), then install Deathkings using the above instructions.
 
 Also, for Dosbox purposes, both Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel are `cycles = max` games, so adjust that setting accordingly.
 
@@ -428,11 +432,7 @@ created by the -O switch to HEXDD.WAD.
 or the directory of a source port of choice.
 ```
 
-Iwad Patcher 1.2 - Direct Download Links:
-
-* http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
-* https://doomgate.de/files/duub/iwadpatcher12.zip
-* https://github.com/petervas/iwadpatcher/issues/2#issuecomment-952201930
+Iwad Patcher 1.2 - Direct Download Links: [iwadpatcher-1.2-bin.zip] ([mirror #1](https://doomgate.de/files/duub/iwadpatcher12.zip))
 
 Omniscient: Another Program that Can Unofficially Patch Doom, Heretic, Hexen 1, and Strife IWADs etc without Using the Command Line:
 
