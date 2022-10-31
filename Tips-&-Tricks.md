@@ -3,11 +3,11 @@
 
 - [Bring your own CD-DA](#Bring-your-own-CD-DA)
 - [Corridor 7's CD Music Configuration and CD Check](#Corridor-7s-CD-Music-Configuration-and-CD-Check)
+- [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-Bchunk)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Patching Games](#patching-games)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
-- [Using `Bchunk` to Create WAV Audio Files from a CUE/BIN pair](#Using-Bchunk-to-Create-WAV-Audio-Files-from-a-CUEBIN-pair)
 - [Using Touch for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
@@ -38,7 +38,7 @@ Screamer.bin
 Screamer.cue
 ```
 
-* Now we will have to split that CD image into `.iso` (data) and `.wav` (audio tracks). This is where the little utility [`bchunk`](#Using-Bchunk-to-Create-WAV-Audio-Files-from-a-CUEBIN-pair) proves itself useful. Type in:
+* Now we will have to split that CD image into `.iso` (data) and `.wav` (audio tracks). This is where the little utility [`bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-Bchunk) proves itself useful. Type in:
 
 ```console
 # bchunk -w Screamer.bin Screamer.cue track
@@ -239,6 +239,41 @@ CORR7.BAT
 [[Top]]
 
 ---
+# Create WAV Audio Files from a CUE/BIN pair with `Bchunk`
+
+[Bchunk - Windows Release](https://github.com/extramaster/bchunk/releases/tag/v1.2.1_repub.1)
+
+**Note: The above release must be run from the Windows commandline, such as CMD or Powershell.**
+
+Linux users can simply install the `bchunk` package using their respective distros' package manager(s) or the Bash prompt. `Bchunk` itself is then run at the Bash prompt.
+
+```
+Usage: bchunk [-v] [-r] [-p (PSX)] [-w (wav)] [-s (swapaudio)] <image.bin> <image.cue> <basename>
+
+Example: bchunk foo.bin foo.cue foo
+
+  -v  Verbose mode
+  -r  Raw mode for MODE2/2352: write all 2352 bytes from offset 0 (VCD/MPEG)
+  -p  PSX mode for MODE2/2352: write 2336 bytes from offset 24
+      (default MODE2/2352 mode writes 2048 bytes from offset 24)
+  -w  Output audio files in WAV format
+  -s  swapaudio: swap byte order in audio tracks
+```
+  
+Example:
+
+`bchunk -w quake1.bin quake1.cue track` creates WAV files with filenames **track02.wav** through **track11.wav**
+from the Quake 1 CUE - BIN file pair.  This command also creates an iso file called **track01.iso**, containing the game's non-audio data files. 
+
+**Important**: If your newly created WAV files sound like static noise after the command has been run, delete them. You will then have to add the `-s` switch to the above command and then re-run `bchunk` to get proper WAV files. 
+
+For further information on how to use the `bchunk` command, go [here](https://linux.die.net/man/1/bchunk).
+
+To read the same documentation at the Bash prompt, run `man bchunk` accordingly.
+
+[[Top]]
+
+---
 # Don't Play the DOS Ports of MK and SF2: Use Fightcade
 
 Thanks to **@MasterO2** for sharing!
@@ -285,15 +320,14 @@ For example:
 
 * If you cannot connect to your opponent, make sure that **TCP port 7000 and UDP ports 6000-6009 on your router** are port forwarded correctly. Consult your router's documentation on port forwarding, or [that page](https://portforward.com/router.htm) for instance.
 
-* If your anti-virus and/or firewall complains about either Fightcade 1 or Fightcade 2, add them to your anti-virus' and/or firewall's exceptions list. Specifically, these files in your Fightcade installation:
+* If your anti-virus and/or firewall complain about either Fightcade 1 or Fightcade 2, add them to your anti-virus' and/or firewall's exceptions list. Specifically, these files from your Fightcade installation:
 
-* Fightcade\Fightcade1.exe 
-
-* Fightcade\Fightcade2.exe
-
-* Fightcade\emulator\ggpofba\ggpofba-ng.exe
-
-* Fightcade\emulator\fbneo\fcadefbneo.exe
+```
+Fightcade\Fightcade1.exe 
+Fightcade\Fightcade2.exe
+Fightcade\emulator\ggpofba\ggpofba-ng.exe
+Fightcade\emulator\fbneo\fcadefbneo.exe
+```
 
 * If you want to use Fightcade 1, `Fightcade\emulator\ggpofba\ggpofba-ng.exe` is Fightcade 1's offline mode and you will follow the same instructions to configure it as with Fightcade 2.
 
@@ -342,9 +376,9 @@ For those unaware, here is some background about [Final Doom: TNT - Evolution, M
 iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD
 ```
 
-Note #1: make sure that your _unpatched_ `TNT.WAD` is present within this directory first otherwise the file will not patch.
+**Note #1**: make sure that your _unpatched_ `TNT.WAD` is present within this directory first otherwise the file will not patch.
 
-Note #2: do not put any spaces between `-O` and `-V` switches, since those are the instructions from the included `readme.txt` file. 
+**Note #2**: do not put any spaces between `-O` and `-V` switches, since those are the instructions from the included `readme.txt` file. 
 
 5. Delete the _original unpatched_ `TNT.WAD`, and rename the new file created by the `-O` switch to `TNT.WAD`.  
 
@@ -383,9 +417,9 @@ correctly within DOSBox. (Now would also be a good time to back up HEXDD.WAD if 
 
 imgmount d path\to\hexencuefile.cue -t iso
 
-7) While still in DOSBox, go to your c:\hexen folder and open setup.exe. In the setup menu that appears, select
- "Choose Music Sound Card" and then the option "CD Audio". Press Enter to accept the changes. If this option is
- not set, Hexen will not play the mounted CD audio files.
+7) While still in DOSBox, go to your c:\hexen folder and open setup.exe. In the setup menu that appears, 
+select "Choose Music Sound Card" and then the option "CD Audio". Press Enter to accept the changes. If 
+this option is not set, Hexen will not play the mounted CD audio files.
 
 8) Back at setup.exe's main menu, press Escape. When it asks "Quitting to DOS - Save Settings?", select "Yes" 
 and press Enter. If you select "Save Parameters and Run Hexen" instead of pressing Escape, setup.exe will 
@@ -490,41 +524,6 @@ If the program needs **disk images** (like .iso, .cue, .img, .gog) use this targ
 ```
 
 You can **change disk** with: Control + F4
-
-[[Top]]
-
----
-# Using `Bchunk` to Create WAV Audio Files from a CUE/BIN pair
-
-[Bchunk - Windows Release](https://github.com/extramaster/bchunk/releases/tag/v1.2.1_repub.1)
-
-**Note: The above release must be run from the Windows commandline, such as CMD or Powershell.**
-
-Linux users can simply install the `bchunk` package using their respective distros' package manager(s) or the Bash prompt. `Bchunk` itself is then run at the Bash prompt.
-
-```
-Usage: bchunk [-v] [-r] [-p (PSX)] [-w (wav)] [-s (swapaudio)] <image.bin> <image.cue> <basename>
-
-Example: bchunk foo.bin foo.cue foo
-
-  -v  Verbose mode
-  -r  Raw mode for MODE2/2352: write all 2352 bytes from offset 0 (VCD/MPEG)
-  -p  PSX mode for MODE2/2352: write 2336 bytes from offset 24
-      (default MODE2/2352 mode writes 2048 bytes from offset 24)
-  -w  Output audio files in WAV format
-  -s  swapaudio: swap byte order in audio tracks
-```
-  
-Example:
-
-`bchunk -w quake1.bin quake1.cue track` creates WAV files with filenames **track02.wav** through **track11.wav**
-from the Quake 1 CUE - BIN file pair.  This command also creates an iso file called **track01.iso**, containing the game's non-audio data files. 
-
-**Important**: If your newly created WAV files sound like static noise after the command has been run, delete them. You will then have to add the `-s` switch to the above command and then re-run `bchunk` to get proper WAV files. 
-
-For further information on how to use the `bchunk` command, go [here](https://linux.die.net/man/1/bchunk).
-
-To read the same documentation at the Bash prompt, run `man bchunk` accordingly.
 
 [[Top]]
 
