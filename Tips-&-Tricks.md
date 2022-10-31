@@ -139,7 +139,7 @@ track01.iso
 15-Marvel83_-_Westlake_High_85.opus
 ```
 
-Let's try it in Screamer! Edit your Screamer's config file that way (**Note**: line starting with `#` will be ignored):
+* Let's try it in Screamer! Edit your Screamer's config file that way (**Note**: line starting with `#` will be ignored):
 
 ```ini
 [autoexec]
@@ -206,9 +206,8 @@ Keep in mind that instead of passing the full URL to the scripts, you can also u
 
 10) At Corridor 7's main menu, go to `Adjust Audio` --> `CD Music Volume` and adjust to your liking.
 
+(Courtesy of the Corridor 7 file `README.1ST`)
 ```
-(Courtesy of the Corridor 7 file "README.1ST")
-
 CD Controls will then be available from the "Adjust Audio"
 menu off the games Main Menu screen.  They operate like
 standard "PLAY" "SKIP" and "STOP" buttons on a CD player.
@@ -303,75 +302,65 @@ For example:
 ---
 # Patching Games
 
-## Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Official Fix from TeamTNT
+## Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug - **Official Fix from TeamTNT**
 
-For those who do not know, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs).
+For those unaware, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug].
 
-Note: GOG addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.
+**Note: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evolution.**
 
-1) Go to [Team TNT's official site](http://teamtntmemorial.doomgate.de/bugfixes.htm) and download the `tnt31fix.zip` file. This file can also be found on [IDGames](https://www.doomworld.com/idgames/themes/TeamTNT/finaldoom/tnt31fix) or http://verygame.free.fr/DooM/wad/tnt31fix.zip.
+1) Go to [Team TNT's official site] to download the file `tnt31fix.zip`. That same file can also be found at [IDGames] or at this [address](http://verygame.free.fr/DooM/wad/tnt31fix.zip) as well.
 
 2) Extract `tnt31.wad` into your physical CD's installation or Steam's Final Doom installation where your original `tnt.wad` file is located.
 
-3) Open Dosbox Staging and change directory into wherever you mounted your TNT folder. For Steam users, the file location is the `base` folder. 
+3) Open DOSBox Staging and change to the directory where you mounted your `TNT` folder. For Steam users, the file location is the `base` folder as detailed [here](https://steamdb.info/depot/2291/).
 
-* [File Locations for Steam's Final Doom Release](https://steamdb.info/depot/2291/)
+4) Run the following command from the DOS prompt:
 
-4) Run the command, `doom2 -file tnt31.wad`, and press Enter. To avoid typing this on every startup, create a bat file that includes this command. For Steam users, in your Steam installation, use a text editor (notepad, notepad++, etc) to add `-file tnt31.wad` to where it says doom2 or doom2.exe on the relevant line of your already existing `tnt.bat` file.
-
-5) On every startup that you run the above command, Doom II will display the message `This version of Doom has been modified.` Ignore the message and press Enter on your keyboard to play the game as normal.
-
-## Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Unofficial Fix
-
-For those who do not know, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs).
-
-Note: GOG addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.
-
-1. Download http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip and extract its contents.
-
-2. Open the iwadpatcher1.2-bin folder, hold down the shift key, and right click within the folder.
-
-3. Select "Open command window here" in the right click menu that just appeared.
-
-4. At the command prompt that appears, type the following command and press enter:
-
-* `iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD`
-
-* Make sure that your unpatched TNT.WAD is present within this directory first or the file will not patch. 
-* Do not put any spaces between the -O and -V switches, since those are the instructions from the included readme.txt file. 
-
-5. Delete the original unpatched TNT.WAD, and rename your new file created by the -O switch to TNT.WAD.  
-
-6. Place your new TNT.WAD file into your physical CD installation, Steam installation, or [your source port of choice](https://github.com/dosbox-staging/dosbox-staging/wiki/Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2), such as GZdoom or Chocolate Doom.  
-
-Direct Download Links for Iwad Patcher 1.2:
-
-http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
-
-https://doomgate.de/files/duub/iwadpatcher12.zip
-
-https://github.com/petervas/iwadpatcher/issues/2#issuecomment-952201930
-
-### Hexen - Deathkings of the Dark Citadel - Official DOS Patch
-
-https://doomwiki.org/wiki/Deathkings_music
-
-The DOSBox method uses the official patch released by Raven Software in 1996: 
-
-https://www.doomworld.com/idgames/idstuff/hexen/dkpatch
-
-Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel,
-you will **not** have to follow these instructions, because the GOG editions of both games are already patched appropriately.
-The Physical CD and Steam releases are not patched, so these instructions apply to them only. For Steam users, the file location is the Deathkings `base` folder, so mount your Deathkings `base` folder in Dosbox, then run the patch in that mounted folder.
-
-* [File Locations for Steam's Hexen: Deathkings of the Dark Citadel Release](https://steamdb.info/depot/2371/)
-
-The instructions below assume that you installed Hexen: Beyond Heretic 1.1 in Dosbox to `c:\hexen`, because that is
-where Hexen: Deathkings of the Dark Citadel's installer assumes Hexen: Beyond Heretic has been installed. Deathkings also requires Hexen 1.1 to be installed, and the Deathkings' physical CD itself contains a patch to upgrade Hexen: Beyond Heretic from 1.0 to 1.1 for those who need it.
-
+```console
+C:\>doom2 -file tnt31.wad
 ```
-(Courtesy of https://doomwiki.org/wiki/Deathkings_music)
 
+**Note:** for not typing this on every startup, create a `.bat` file with the above command. For Steam users, in your Steam installation, use a text editor (notepad, notepad++, etc.) to add `-file tnt31.wad` to the line mentioning `doom2` or `doom2.exe` of your existing `tnt.bat` file.
+
+5) From now on, **Doom II** will display a message `This version of Doom has been modified.` Ignore it and press `Enter` to play the game.
+
+## Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug - **Unofficial Fix**
+
+For those unaware, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug].
+
+**Note: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evolution.**
+
+1. Download Iwad Patcher: [iwadpatcher-1.2-bin.zip] ([mirror #1](https://doomgate.de/files/duub/iwadpatcher12.zip), [mirror #2](https://github.com/petervas/iwadpatcher/issues/2#issuecomment-952201930)) and extract its contents.
+
+2. Open the `iwadpatcher1.2-bin` folder, hold down the `shift` key and right-click within the folder.
+
+3. Select `Open command window here`.
+
+4. At the command prompt, type the following command in followed by `Enter`:
+
+```console
+iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD
+```
+
+Note #1: make sure that your _unpatched_ `TNT.WAD` is present within this directory first otherwise the file will not patch. 
+Note #2: do not put any spaces between `-O` and `-V` switches, since those are the instructions from the included `readme.txt` file. 
+
+5. Delete the _original unpatched_ `TNT.WAD`, and rename the new file created by the `-O` switch to `TNT.WAD`.  
+
+6. Place your new `TNT.WAD` file into your physical CD installation, Steam installation or source port of choice such as GZdoom or Chocolate Doom ([list of ports]).  
+
+## Hexen: Deathkings of the Dark Citadel - Official DOS Patch
+
+DOSBox' method uses the [official patch](https://www.doomworld.com/idgames/idstuff/hexen/dkpatch) released by Raven Software in 1996. 
+
+Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because GOG editions of both games are already patched. The physical CD and Steam releases are not patched, therefore these instructions apply to them _**only**_. For Steam users, the file location is the Deathkings `base` folder. Simply mount your Deathkings `base` folder in DOSBox Staging then run the patch from that mounted folder.
+
+* [Files Location](https://steamdb.info/depot/2371/) for Steam's Hexen: Deathkings of the Dark Citadel Release
+
+The instructions below assume that you installed **Hexen: Beyond Heretic 1.1** in `c:\hexen`, because that is where Hexen: Deathkings of the Dark Citadel's installer assumes Hexen: Beyond Heretic has been installed. Deathkings also requires **Hexen 1.1** to be installed, and the Deathkings' physical CD itself contains a patch to upgrade Hexen: Beyond Heretic from **1.0** to **1.1** (in case you need it).
+
+Courtesy of https://doomwiki.org/wiki/Deathkings_music:
+```
 1) Install Hexen: Deathkings of the Dark Citadel itself using DOSBox. The default folder will be C:\HEXENDK
 but you can change this to whatever you want.
 
@@ -405,24 +394,19 @@ To reiterate: Within DOSBox, you must mount the CD audio, set the "CD Audio" opt
 and then run 'Deathkings of the Dark Citadel.' If these steps are not followed, Hexen's CD audio will not play. 
 ```
 
-If you happen to run into a timestamp issue involving updating Hexen: Beyond Heretic 1.0 to 1.1 where the game refuses to patch, 
+If you face a timestamp issue involving updating Hexen: Beyond Heretic **1.0** to **1.1** where the game refuses to patch, 
 read [this](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-Tricks#using-touch-for-patchers-that-require-specific-timestamps), then install Deathkings using the above instructions.
 
 Also, for Dosbox purposes, both Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel are `cycles = max` games, so adjust that setting accordingly.
 
 ## Hexen - Deathkings of the Dark Citadel - Unofficial Non-DOS Patch
 
-https://doomwiki.org/wiki/Deathkings_music
+This is the **unofficial** way of patching `HEXDD.WAD` that does not require DOSBox and can be run within Windows 7 or higher. 
 
-This is an **unofficial** way of patching HEXDD.WAD that does not require DOSBox and can be run within Windows 7 or higher. 
+Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because the GOG editions are already patched appropriately. The physical CD and Steam releases are not patched, so these instructions apply to them only.
 
-Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel,
-you will **not** have to follow these instructions, because the GOG editions are already patched appropriately.
-The Physical CD and Steam releases are not patched, so these instructions apply to them only.
-
+Courtesy of https://doomwiki.org/wiki/Deathkings_music:
 ```
-(Also Courtesy of https://doomwiki.org/wiki/Deathkings_music)
-
 1) Download http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip and extract its contents.
 
 2) Open the iwadpatcher1.2-bin folder, hold down the shift key, and right click within the folder.
@@ -452,8 +436,8 @@ Iwad Patcher 1.2 - Direct Download Links:
 
 Omniscient: Another Program that Can Unofficially Patch Doom, Heretic, Hexen 1, and Strife IWADs etc without Using the Command Line:
 
-* [Omniscient - Official Site](https://drinkybird.net/doom/omniscient)
-* [Omniscient - Official Doomworld Thread](https://www.doomworld.com/forum/topic/126465-omniscient-super-simple-iwad-patcher/)
+* [Omniscient - Official Site]
+* [Omniscient - Official Doomworld Thread]
 
 Drag your Doom Engine-based IWAD onto the running Omniscient program's window and patch accordingly.
 
@@ -580,8 +564,15 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 [Discord]: https://www.discord.com
 [Fightcade]: https://www.fightcade.com
 [Fightcade Discord Channel]: https://discord.gg/EyERRSg
+[Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug]: https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs
+[IDGames]: https://www.doomworld.com/idgames/themes/TeamTNT/finaldoom/tnt31fix
+[iwadpatcher-1.2-bin.zip]: http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
 [`IMGMOUNT`]: DOS-commands#imgmount
+[list of ports]: Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2
+[Omniscient - Official Site]: https://drinkybird.net/doom/omniscient
+[Omniscient - Official Doomworld Thread]: https://www.doomworld.com/forum/topic/126465-omniscient-super-simple-iwad-patcher/
 [Screamer]: https://en.wikipedia.org/wiki/Screamer_(video_game)
 [Shoryuken Wiki: Fighting Game Discord Channel List]: https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game
+[Team TNT's official site]: http://teamtntmemorial.doomgate.de/bugfixes.htm
 [Top]: Tips-&-Tricks
 [YouTube's TOS]: https://www.youtube.com/static?template=terms
