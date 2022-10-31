@@ -337,11 +337,11 @@ Fightcade\emulator\fbneo\fcadefbneo.exe
 ---
 # Patching Games
 
-## Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug - **Official Fix from TeamTNT**
+## Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - **Official Fix from TeamTNT**
 
-For those unaware, here is some background about [Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug].
+For those unaware, here is some background about [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug].
 
-**Note: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evolution.**
+**Note: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.**
 
 1) Go to [Team TNT's official site] to download the file `tnt31fix.zip`. That same file can also be found at [IDGames] or at this [address](http://verygame.free.fr/DooM/wad/tnt31fix.zip) as well.
 
@@ -359,11 +359,11 @@ C:\>doom2 -file tnt31.wad
 
 5) From now on, **Doom II** will display a message `This version of Doom has been modified.` Ignore it and press `Enter` to play the game.
 
-## Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug - **Unofficial Fix**
+## Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - **Unofficial Fix**
 
-For those unaware, here is some background about [Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug].
+For those unaware, here is some background about [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug].
 
-**Note**: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evolution.
+**Note**: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.
 
 1. Download Iwad Patcher: [iwadpatcher-1.2-bin.zip] ([mirror #1](https://doomgate.de/files/duub/iwadpatcher12.zip)) and extract its contents.
 
@@ -571,7 +571,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 [Discord]: https://www.discord.com
 [Fightcade]: https://www.fightcade.com
 [Fightcade Discord Channel]: https://discord.gg/EyERRSg
-[Final Doom: TNT - Evolution, Map 31 Yellow Key Card Bug]: https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs
+[Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug]: https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs
 [IDGames]: https://www.doomworld.com/idgames/themes/TeamTNT/finaldoom/tnt31fix
 [iwadpatcher-1.2-bin.zip]: http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
 [`IMGMOUNT`]: DOS-commands#imgmount
