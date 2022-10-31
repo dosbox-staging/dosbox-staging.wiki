@@ -1,19 +1,150 @@
 <details>
   <summary>Table of index (click to expand)</summary>
 
+- [Bring your own CD-DA](#Bring-your-own-CD-DA)
 - [Corridor 7's CD Music Configuration and CD Check](#Corridor-7s-CD-Music-Configuration-and-CD-Check)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
-- [Game Patching](#game-patching)
+- [Patching Games](#patching-games)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
-- [Using Bchunk to Create WAV Audio Files from a CUE - BIN File Pair](#Using-Bchunk-to-Create-WAV-Audio-Files-from-a-CUE-BIN-File-Pair)
+- [Using `Bchunk` to Create WAV Audio Files from a CUE/BIN pair](#Using-Bchunk-to-Create-WAV-Audio-Files-from-a-CUEBIN-pair)
 - [Using Touch for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
 
 ---
+# Bring your own CD-DA
 
-### Corridor 7's CD Music Configuration and CD Check
+Thanks to **@kcgen** for implementing this feature and the great documentation!
+
+DOSBox Staging bundles a handy script to simplify the task of generating DOSBox mountable CD-DA content from **public domain** or **[Creative Commons]**-licensed YouTube chapters. This might be for listening with a DOS CD-DA player or perhaps using remastered/remixed tracks that can be swapped in for a games' original CD-DA tracks.
+
+This script can be found under `./contrib/scripts/` directory (not part of `resources`). Check for `yt-chapters-to-cdda.sh`.
+
+Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-step guide to use our own CD-DA tracks in that game.
+
+* First, let's install some dependencies (GNU/Linux):
+```console
+# sudo apt-get install bchunk ffmpeg parallel
+# pip3 install yt-dlp
+```
+
+* Then get a copy of Screamer in the typical `.bin`/`.cue` pair format ([GOG.com](https://www.gog.com/en/game/screamer) has it):
+
+```
+Screamer.bin
+Screamer.cue
+```
+
+* The first step here will be to split that CD image into ISO (data) and audio tracks. This is where the little utility [`bchunk`](#Using-Bchunk-to-Create-WAV-Audio-Files-from-a-CUEBIN-pair) proves itself useful. Type in:
+
+```console
+# bchunk -w Screamer.bin Screamer.cue track
+```
+
+This will produce the following set of files:
+
+```
+track01.iso
+track02.wav
+track03.wav
+track04.wav
+track05.wav
+track06.wav
+track07.wav
+track08.wav
+```
+
+To keep things tidy let's put these in a directory called `original` for safe-keeping:
+
+mkdir original
+mv track0* original/
+
+ 
+And while we're at it, lets compress the WAVs to FLACs and generate a CUE for them:
+
+parallel flac --delete-input-file -8 {} ::: original/*.wav
+/usr/src/dosbox-staging/contrib/scripts/tracks-to-cues.sh original/
+
+The original/ directory now contains:
+
+cdrom.cue
+track01.iso
+track02.flac
+track03.flac
+track04.flac
+track05.flac
+track06.flac
+track07.flac
+track08.flac
+
+
+And we can mount it using imgmount d original/cdrom.cue -t cdrom
+---
+Now let's try using custom audio tracks from this 80s Synthwave Mix, https://www.youtube.com/watch?v=0QKQlf8r7ls 
+If you open that YouTube video in your browser, you'll notice that each song is a chapter inside the video.   So we'll use the chapters-to-tracks.sh script. 
+Simply pass the URL to the script:
+/usr/src/dosbox-staging/contrib/scripts/chapters-to-tracks.sh "https://www.youtube.com/watch?v=0QKQlf8r7ls" 
+This creates a directory named after the video name, with each track (as an .opus) inside.
+So we now have a directory and opus tracks.
+Let's rename the directory to something more manageable:
+mv "Back_To_The_80_s_Marvel83_Edition_Best_of_Synthwave_And_Retro_Electro_Music_Mix" synthwave 
+Lets copy our Screamer ISO into this synthwave directory:
+cp -l original/track01.iso synthwave/
+(I'm using the -l flag, which creates a hard-link, so no extra disk space is used) 
+Now we can generate the cue for this just like we did "original": 
+/usr/src/dosbox-staging/contrib/scripts/tracks-to-cues.sh synthwave
+Here's what synthwave/ contains:
+
+cdrom.cue
+track01.iso
+01-Marvel83_-_Synthetic_Nights.opus
+02-Marvel83_-_Lost_Highway.opus
+03-Marvel83_-_Roller_Coaster.opus
+04-Marvel83_-_In_Between.opus
+05-Marvel83_-_Venice_Beach.opus
+06-Marvel83_-_Laguna_Hills.opus
+07-Marvel83_-_West_Side_Story.opus
+08-Marvel83_-_Flowers_of_Edinburgh.opus
+09-Marvel83_-_Every_Evening.opus
+10-Marvel83_-_Genesis.opus
+11-Marvel83_-_NYC_Sunrise.opus
+12-Marvel83_-_Closer_To_The_Sky.opus
+13-Marvel83_-_East_Side_Highway.opus
+14-Marvel83_-_2049.opus
+15-Marvel83_-_Westlake_High_85.opus
+
+Now let's try it in Screamer. 
+I add the imgmount line to Screamer's dosbox.conf:
+
+[autoexec]
+# imgmount d original/cdrom.cue -t cdrom
+imgmount d synthwave/cdrom.cue -t cdrom
+mount c .
+c:
+cd screamer
+screamer.bat
+
+ 
+
+ — 
+29/10/2022
+And the results (be sure to enable & turn up audio inside the inline widget):
+https://user-images.githubusercontent.com/1557255/198817224-d627629a-b423-4ec8-8980-c9ae43c9e318.mp4 
+---
+If the songs you want to try are in a playlist (the URL will contain list=...), then you would pass that URL to the playlist-to-tracks.sh instead of the chapters-to-tracks.sh.
+The results are the same: it creates a directory with each song as an .opus file.
+Another tip:, instead of passing the full URL to the scripts, you can also use the YouTube identifier instead. 
+So instead of passing "https://www.youtube.com/watch?v=0QKQlf8r7ls" you could just pass it 0QKQlf8r7ls.
+ The same goes for playlists. Instead of passing "https://www.youtube.com/watch?list=RDA4YeAdyYq4M"  you could just pass RDA4YeAdyYq4M. 
+---
+Be sure that you're not breaking national copyright laws or youtube's TOS. (Canada permits time-shifting copyrighted YouTube content to local files for personal use under bill C-11 https://openparliament.ca/bills/41-1/C-11/?singlepage=1 , similar to how recording radio stations to media is also permitted for personal use.) 
+
+
+
+
+---
+# Corridor 7's CD Music Configuration and CD Check
 
 1) Using a commandline program called `Inno-Extract`, extract the two files **Corridor7.cue** and **Corridor7.bin** from your Corridor 7 GOG offline installer with the following commands:
 
@@ -75,7 +206,7 @@ ALT-S : Stop.
 
 * A batch file that imgmounts **Corridor7.cue** then runs **CORR7.BAT** is the easiest way to prevent the above situation from happening. For example:
 
-```
+```ini
 z:
 imgmount d "path\to\Corridor7.cue" -t iso
 c:
@@ -85,12 +216,12 @@ CORR7.BAT
 
 [[Top]]
 
+---
+# Don't Play the DOS Ports of MK and SF2: Use Fightcade
 
+Thanks to **@MasterO2** for sharing!
 
-## Don't Play the DOS Ports of MK and SF2: Use Fightcade
-Thanks to @MasterO2 for sharing!
-
-### Install Fightcade
+## Install Fightcade
 
 1) Download, install [Fightcade], and create a Fightcade account.
 
@@ -126,7 +257,7 @@ For example:
 * *mk2* = Mortal Kombat 2
 * *umk3* = Ultimate Mortal Kombat 3
 
-### In case of issues
+## In case of issues
 
 * When playing online with Fightcade 2, use a **wired** connection to your router, and **not** Wi-fi, because Wi-fi is subject to interference, and thus has high jitter.  As a result, you will have a much more stable and consistent gameplay experience using a wired connection than with Wi-fi.  Powerline Ethernet Adapters are also viable if your house / apartment / flat etc does not allow you to wire Ethernet cables to your router.
 
@@ -146,9 +277,10 @@ For example:
 
 [[Top]]
 
-## Game Patching
+---
+# Patching Games
 
-### Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Official Fix from TeamTNT
+## Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Official Fix from TeamTNT
 
 For those who do not know, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs).
 
@@ -166,7 +298,7 @@ Note: GOG addressed the TNT Map 31 Yellow Key Card bug in its own release of Doo
 
 5) On every startup that you run the above command, Doom II will display the message `This version of Doom has been modified.` Ignore the message and press Enter on your keyboard to play the game as normal.
 
-### Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Unofficial Fix
+## Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug - Unofficial Fix
 
 For those who do not know, here is some background on the [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug](https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs).
 
@@ -255,7 +387,7 @@ read [this](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-Tricks#
 
 Also, for Dosbox purposes, both Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel are `cycles = max` games, so adjust that setting accordingly.
 
-### Hexen - Deathkings of the Dark Citadel - Unofficial Non-DOS Patch
+## Hexen - Deathkings of the Dark Citadel - Unofficial Non-DOS Patch
 
 https://doomwiki.org/wiki/Deathkings_music
 
@@ -305,10 +437,10 @@ Drag your Doom Engine-based IWAD onto the running Omniscient program's window an
 [[Top]]
 
 ---
-## Raspberry Pi
+# Raspberry Pi
 It's worth mentioning that prior to **DOSBox Staging 0.78** it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application. Starting with release **0.78** a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you have no choice but to set a fixed amount of cycles instead. Check for some [config file examples].
 
-### Pi3B+
+## Pi3B+
 With DOSBox Staging on a **Pi3B+** with no overclock (stock) it's possible to get up to **34000 cycles**. Meaning a rough equivalent of a 486DX2 according to [that page](https://www.dosbox.com/wiki/Performance). Below a `cpu` setting working with majority of games. Feel free to look at the [DOSbox' documentation](https://www.dosbox.com/wiki/Configuration:CPU) for further details.
 
 ``` ini
@@ -322,7 +454,7 @@ Again should a game be running **too fast** or **too slow** you'll have to rely 
 cycles = 4000
 ```
 
-### Pi4
+## Pi4
 **Note**: with DOSBox Staging **0.78** and above, performance on this device has been greatly improved. Therefore the below is no longer valid. It is left there for the record.
 
 With DOSBox Staging **prior** to release **0.78** on a Pi4 with no overclock (stock) it was only possible to get up to **35000 cycles**. Roughly the same as a Pi3 above. For most demanding games you could have relatively decent results by setting:
@@ -333,9 +465,8 @@ cycles = 35000
 
 [[Top]]
 
-
 ---
-## Shortcuts
+# Shortcuts
 
 Shortcuts is one way to run DOS programs without having to type commands on each launch.
 
@@ -356,8 +487,7 @@ You can **change disk** with: Control + F4
 [[Top]]
 
 ---
-
-## Using `Bchunk` to Create WAV Audio Files from a CUE BIN File Pair
+# Using `Bchunk` to Create WAV Audio Files from a CUE/BIN pair
 
 [Bchunk - Windows Release](https://github.com/extramaster/bchunk/releases/tag/v1.2.1_repub.1)
 
@@ -378,7 +508,7 @@ Example: bchunk foo.bin foo.cue foo
   -s  swapaudio: swap byte order in audio tracks
 ```
   
-Example Usage:
+Example:
 
 `bchunk -w quake1.bin quake1.cue track` creates WAV files with filenames **track02.wav** through **track11.wav**
 from the Quake 1 CUE - BIN file pair.  This command also creates an iso file called **track01.iso**, containing the game's non-audio data files. 
@@ -392,9 +522,9 @@ To read the same documentation at the Bash prompt, run `man bchunk` accordingly.
 [[Top]]
 
 ---
-## Using `Touch` for Patchers That Require Specific Timestamps
+# Using `Touch` for Patchers That Require Specific Timestamps
 
-### Hexen: Beyond Heretic 1.0 to 1.1
+## Hexen: Beyond Heretic 1.0 to 1.1
 
 https://www.vogons.org/viewtopic.php?p=176300#p176300
 
@@ -422,8 +552,10 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 ---
 
 [config file examples]: Config-file-examples
+[Creative Commons]: https://creativecommons.org/licenses/?lang=en
 [Discord]: https://www.discord.com
 [Fightcade]: https://www.fightcade.com
 [Fightcade Discord Channel]: https://discord.gg/EyERRSg
+[Screamer]: https://en.wikipedia.org/wiki/Screamer_(video_game)
 [Shoryuken Wiki: Fighting Game Discord Channel List]: https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game
 [Top]: Tips-&-Tricks
