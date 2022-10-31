@@ -78,7 +78,7 @@ cycles = fixed 20000
 ---
 ### Settlers & Settlers II
 
-_The Settlers_ and _The Settlers II: Gold_ can now be played by two human players on a _single_ computer, each controlling the game with their own mouse. See [here](Dual-Mouse Gaming) for details.
+_The Settlers_ and _The Settlers II: Gold_ can now be played by two human players on a _single_ computer, each controlling the game with their own mouse. See [here](#Dual-Mouse Gaming) for details.
 
 ---
 ### Shannara
