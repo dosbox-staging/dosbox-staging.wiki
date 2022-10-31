@@ -21,9 +21,9 @@ DOSBox Staging bundles a handy script to simplify the task of generating DOSBox 
 
 This script can be found under `./contrib/scripts/` directory (not part of `resources`). Check for `yt-chapters-to-cdda.sh`.
 
-**Disclaimer: _please ensure you're not breaking any national copyright laws or_ [YouTube's TOS]. Canada permits time-shifting copyrighted YouTube content to local files for personal use under [bill C-11], similar to how recording radio stations to media is also permitted for personal use.**
-
 Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-step guide to use our own CD-DA tracks with that game.
+
+**Disclaimer: _please ensure you're not breaking any national copyright laws or_ [YouTube's TOS]. Canada permits time-shifting copyrighted YouTube content to local files for personal use under [bill C-11], similar to how recording radio stations to media is also permitted for personal use.**
 
 * First, let's install some dependencies (GNU/Linux):
 ```console
