@@ -30,12 +30,12 @@ The below config files follow the convention detailed in the [FAQ] section. The 
 * Last, add few lines in the `[autoexec]` section at the bottom of `<game_name>.conf` to tell DOSBox Staging how to launch the game.
 
 To run a game (or a program), simply type in the following command:
-```
+```console
 $ ./dosbox -userconf -conf <game_name>.conf
 ```
 
 **DOSBox Staging 0.78 and above**:
-```
+```console
 $ ./dosbox -conf <game_name>.conf
 ```
 
