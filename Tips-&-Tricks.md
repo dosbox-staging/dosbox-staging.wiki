@@ -9,6 +9,7 @@
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Using Touch for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
+- [Windows 9x](#Windows-9x)
 
 </details>
 
@@ -552,6 +553,13 @@ For further information on how to use the `touch` command's `-d` switch, go [her
 To read the same documentation at the Bash prompt, run `man touch` or `info touch` accordingly.
 
 Windows users will need to read [this](https://www.winhelponline.com/blog/change-accessed-modified-created-file-date-timestamp-windows/) and change all three timestamps, (Created, Modified, and Accessed), to the above date.
+
+[[Top]]
+
+---
+# Windows 9x
+
+
 
 [[Top]]
 
