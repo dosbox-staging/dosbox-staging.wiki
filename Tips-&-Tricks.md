@@ -21,9 +21,9 @@ DOSBox Staging bundles a handy script to simplify the task of generating DOSBox 
 
 This script can be found under `./contrib/scripts/` directory (not part of `resources`). Check for `yt-chapters-to-cdda.sh`.
 
-**Disclaimer**: _please ensure you're not breaking any national copyright laws or_ [YouTube's TOS]. Canada permits time-shifting copyrighted YouTube content to local files for personal use under [bill C-11], similar to how recording radio stations to media is also permitted for personal use.
+**Disclaimer: _please ensure you're not breaking any national copyright laws or_ [YouTube's TOS]. Canada permits time-shifting copyrighted YouTube content to local files for personal use under [bill C-11], similar to how recording radio stations to media is also permitted for personal use.**
 
-Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-step guide to use our own CD-DA tracks in that game.
+Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-step guide to use our own CD-DA tracks with that game.
 
 * First, let's install some dependencies (GNU/Linux):
 ```console
@@ -161,6 +161,8 @@ Enjoy your own CD-DA tracks with the game! Click on the below image for a video 
 If the songs you want to try are in a playlist (URL will contain `list=...`), then you would pass that URL to the `playlist-to-tracks.sh` instead of `chapters-to-tracks.sh`. The results are the same: it creates a directory with each song as an `.opus` file.
 
 Keep in mind that instead of passing the full URL to the scripts, you can also use _YouTube identifier_. So instead of passing `"https://www.youtube.com/watch?v=0QKQlf8r7ls"` just pass `0QKQlf8r7ls`. The same applies to playlists: instead of passing `"https://www.youtube.com/watch?list=RDA4YeAdyYq4M"` just pass `RDA4YeAdyYq4M`. 
+
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2037)] (contains further details and example)
 
 [[Top]]
 
