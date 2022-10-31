@@ -21,6 +21,8 @@ DOSBox Staging bundles a handy script to simplify the task of generating DOSBox 
 
 This script can be found under `./contrib/scripts/` directory (not part of `resources`). Check for `yt-chapters-to-cdda.sh`.
 
+**Disclaimer**: _please ensure you're not breaking any national copyright laws or_ [YouTube's TOS]. Canada permits time-shifting copyrighted YouTube content to local files for personal use under [bill C-11], similar to how recording radio stations to media is also permitted for personal use.
+
 Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-step guide to use our own CD-DA tracks in that game.
 
 * First, let's install some dependencies (GNU/Linux):
@@ -149,27 +151,18 @@ cd screamer
 screamer.bat
 ``` 
 
-Enjoy your own CD-DA tracks with the game!
+Enjoy your own CD-DA tracks with the game! Click on the below image for a video demonstration:
 
-<video src="https://user-images.githubusercontent.com/1557255/198817224-d627629a-b423-4ec8-8980-c9ae43c9e318.mp4">
-</video>
-
-
-![video](https://user-images.githubusercontent.com/1557255/198817224-d627629a-b423-4ec8-8980-c9ae43c9e318.mp4)
+[![Screamer Video](https://user-images.githubusercontent.com/8100500/198983224-84bf0fb0-9d80-43ee-b28c-4405b3ca7dd4.jpg)](https://user-images.githubusercontent.com/1557255/198817224-d627629a-b423-4ec8-8980-c9ae43c9e318.mp4)
 
 **Note**: Screamer does have an internal CD player allowing you to change tracks at will during a race. Press the `ESC` key anytime to open it.
 
-### Extra notes
-If the songs you want to try are in a playlist (the URL will contain `list=...`), then you would pass that URL to the `playlist-to-tracks.sh` instead of `chapters-to-tracks.sh`. The results are the same: it creates a directory with each song as an `.opus` file.
+## Extra notes
+If the songs you want to try are in a playlist (URL will contain `list=...`), then you would pass that URL to the `playlist-to-tracks.sh` instead of `chapters-to-tracks.sh`. The results are the same: it creates a directory with each song as an `.opus` file.
 
-Another tip: instead of passing the full URL to the scripts, you can also use the _YouTube identifier_ instead. 
-So instead of passing "https://www.youtube.com/watch?v=0QKQlf8r7ls" you could just pass it 0QKQlf8r7ls.
-The same goes for playlists. Instead of passing "https://www.youtube.com/watch?list=RDA4YeAdyYq4M"  you could just pass RDA4YeAdyYq4M. 
----
-Be sure that you're not breaking national copyright laws or youtube's TOS. (Canada permits time-shifting copyrighted YouTube content to local files for personal use under bill C-11 https://openparliament.ca/bills/41-1/C-11/?singlepage=1 , similar to how recording radio stations to media is also permitted for personal use.) 
+Keep in mind that instead of passing the full URL to the scripts, you can also use _YouTube identifier_. So instead of passing `"https://www.youtube.com/watch?v=0QKQlf8r7ls"` just pass `0QKQlf8r7ls`. The same applies to playlists: instead of passing `"https://www.youtube.com/watch?list=RDA4YeAdyYq4M"` just pass `RDA4YeAdyYq4M`. 
 
-
-
+[[Top]]
 
 ---
 # Corridor 7's CD Music Configuration and CD Check
@@ -579,6 +572,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 
 ---
 [80s Synthwave Mix]: https://www.youtube.com/watch?v=0QKQlf8r7ls
+[bill C-11]: https://openparliament.ca/bills/41-1/C-11/?singlepage=1
 [config file examples]: Config-file-examples
 [Creative Commons]: https://creativecommons.org/licenses/?lang=en
 [Discord]: https://www.discord.com
@@ -588,3 +582,4 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 [Screamer]: https://en.wikipedia.org/wiki/Screamer_(video_game)
 [Shoryuken Wiki: Fighting Game Discord Channel List]: https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game
 [Top]: Tips-&-Tricks
+[YouTube's TOS]: https://www.youtube.com/static?template=terms
