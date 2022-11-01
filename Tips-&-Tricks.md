@@ -229,7 +229,7 @@ Be aware that the CD music only starts once you are playing the game. You will n
 
 Lastly, on future playthroughs of Corridor 7 and **before** you start playing the game, make sure the game's `.cue` file is properly mounted as the `D:` drive. If you do not do this before running `CORR7.BAT` the game will not properly detect the CD from the `D:` drive. Should the CD be not detected, the following error message will be thrown `Corridor 7 CD Not Found in Drive or MSCDEX Not Installed`.
 
-A batch file or few lines added to an [`[autoexec]` section] will do the trick. To mount `Corridor7.cue` then to run `CORR7.BAT` is the easiest way to prevent the above situation from happening. For example:
+A batch file or few lines added to an [`autoexec` section] will do the trick. To mount `Corridor7.cue` then to run `CORR7.BAT` is the easiest way to prevent the above situation from happening. For example:
 
 ```ini
 [autoexec]
@@ -568,7 +568,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 
 ---
 [80s Synthwave Mix]: https://www.youtube.com/watch?v=0QKQlf8r7ls
-[`\[autoexec\]` section]: Get-Started#autoexec-section
+[`autoexec` section]: Get-Started#autoexec-section
 [Bchunk - Windows Release]: https://github.com/extramaster/bchunk/releases
 [bill C-11]: https://openparliament.ca/bills/41-1/C-11/?singlepage=1
 [config file examples]: Config-file-examples
