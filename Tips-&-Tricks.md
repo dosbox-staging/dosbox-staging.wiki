@@ -152,7 +152,7 @@ cd screamer
 screamer.bat
 ``` 
 
-Enjoy your own CD-DA tracks with the game! Click on the below image for a video demonstration:
+Enjoy your own CD-DA tracks in the game!
 
 <p align="center">
   <a href="https://user-images.githubusercontent.com/1557255/198817224-d627629a-b423-4ec8-8980-c9ae43c9e318.mp4">
@@ -227,15 +227,17 @@ ALT-F : Skip (advances to the next track).
 ALT-S : Stop.
 ```
 
-* Be aware that the CD music only starts once you are playing the game. You will not hear the CD music in the main menu unless you return to the main menu by pressing escape while you are in-game.
+## Extra notes
 
-* Lastly, on future playthroughs of Corridor 7 and **before** you start playing the game, make sure that the game's CUE File is properly imgmounted as the D drive. If you do not do this beforehand, when **CORR7.BAT** is run, the game will check if the CD is in the D drive. If the game does not detect the disc, it will then display the error message `Corridor 7 CD Not Found in Drive or MSCDEX Not Installed`. 
+Be aware that the CD music only starts once you are playing the game. You will not hear the CD music in the main menu unless you return to the main menu by pressing escape while you are in-game.
 
-* A batch file that imgmounts **Corridor7.cue** then runs **CORR7.BAT** is the easiest way to prevent the above situation from happening. For example:
+Lastly, on future playthroughs of Corridor 7 and **before** you start playing the game, make sure that the game's `.cue` File is properly imgmounted as the `D` drive. If you do not do this beforehand, when **CORR7.BAT** is run, the game will check if the CD is in the `D` drive. If the game does not detect the disc, it will then display the error message `Corridor 7 CD Not Found in Drive or MSCDEX Not Installed`. 
+
+A batch file or few lines added to an [`[autoexec]` section](Get-Started#autoexec-section) will take care of that for you. To mount **Corridor7.cue** then to run **CORR7.BAT** is the easiest way to prevent the above situation from happening. For example:
 
 ```ini
-z:
-imgmount d "path\to\Corridor7.cue" -t iso
+[autoexec]
+imgmount d "path\to\Corridor7.cue" -t cdrom
 c:
 cd CORR7CD
 CORR7.BAT
@@ -250,7 +252,7 @@ Download page: [bchunk - Windows Release]
 
 **Note: The above release must be run from the Windows commandline, such as CMD or Powershell.**
 
-GNU/Linux users can simply install the `bchunk` package using their respective distros' package manager(s). `bchunk` itself is then run at the Bash prompt.
+GNU/Linux users can simply install the `bchunk` package using their respective distros' package manager(s). `bchunk` itself can be run from the Bash prompt.
 
 ```
 Usage: bchunk [-v] [-r] [-p (PSX)] [-w (wav)] [-s (swapaudio)] <image.bin> <image.cue> <basename>
