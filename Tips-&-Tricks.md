@@ -174,44 +174,42 @@ Keep in mind that instead of passing the full URL to the scripts, you can also u
 ---
 # Corridor 7's CD Music Configuration and CD Check
 
-1) Using a commandline program called `Inno-Extract`, extract the two files **Corridor7.cue** and **Corridor7.bin** from your Corridor 7 GOG offline installer with the following commands:
+1) Using a commandline program called [`innoextract`] ([`innoextract` Man Page]), extract the two files **Corridor7.cue** and **Corridor7.bin** from your Corridor 7 GOG offline installer with the following commands:
 
-* `inno-extract -I Corridor7.cue "\path\to\corridor7-GOG-offline-installer-here"`
+```console
+# innoextract -I Corridor7.cue "\path\to\corridor7-GOG-offline-installer-here"
+# innoextract -I Corridor7.bin "\path\to\corridor7-GOG-offline-installer-here"
+```
 
-* `inno-extract -I Corridor7.bin "\path\to\corridor7-GOG-offline-installer-here"`
+**Note**: The `-I` switch only extracts the file specified after it and not everything contained in the GOG offline installer.
 
-* The `-I` switch only extracts the file specified after it and not everything contained in the GOG offline installer.
+2) Once you have extracted the `.bin`/`.cue` pair, mount `Corridor7.cue` in DOSBox Staging thanks to [`IMGMOUNT`] command:
 
-* [Inno-Extract Download Links for Windows and Linux](https://constexpr.org/innoextract/#download)
-* [Inno-Extract Man Page](https://constexpr.org/innoextract/innoextract.1)
+```console
+# imgmount d "\path\to\Corridor7.cue" -t cdrom
+```
 
-2) Once you have extracted the CUE - BIN file pair, imgmount **Corridor7.cue** in Dosbox Staging:
+Make sure that both `Corridor7.cue` and `Corridor7.bin` are in the same directory when the `.cue` file is mounted.
 
-* `imgmount d "\path\to\Corridor7.cue" -t iso`
+3) Change to your `D` drive and run `INSTALL.BAT`.
 
-* Also make sure that both **Corridor7.cue** and **Corridor7.bin** are in the same directory when the cue file is imgmounted.
+4) At the Install screen, go to `Change Install Type` and select `Full Install (6 megs)`. Leave `Installing to Drive` and `Installing to Path` at their defaults.
 
-3) Change to your D drive and run **install.bat**.
+5) Press `F10` to install the game.  Keep `Corridor7.cue` mounted as well.
 
-4) At the Install screen that appears, go down to `Change Install Type` and select `Full Install (6 megs)`.
+6) After the game has been successfully installed, change the drive and directory to `c:\corr7cd` and run `SETUP.EXE`.
 
-* Leave `Installing to Drive` and `Installing to Path` at their defaults.
+7) Open `Music Configuration` and select `CD Music`. Configure your sound and controls to your liking.  
 
-5) Press **F10** to install the game.  Keep **Corridor7.cue** imgmounted as well.
+8) Press `F10` to save all changes. You will now find yourself back at the DOS prompt.
 
-6) After the game is successfully installed, change drive and directory to `c:\corr7cd` and run `setup.exe`.
+9) After ensuring you're still in the game's directory, run `CORR7.BAT` _instead of_ `CORR7CD.EXE`. 
 
-7) In Setup, open `Music Configuration` and select `CD Music`.  Also configure your sound and controls to your liking.  
-
-8) Press **F10** to save all changes you make in this Setup program. You will now find yourself back at the DOS prompt.
-
-9) Back in DOS in the same folder as the game's `setup.exe`, run **CORR7.BAT**, _instead of_ CORR7CD.EXE by itself. 
-
-* **Important**: Do not run CORR7CD.EXE by itself, or the CD Audio will not play at all. In addition, the in-game HUD will look wrong.
+**Important**: Do not run `CORR7CD.EXE` otherwise the CD Audio will not play at all. In addition, the in-game HUD will look wrong.
 
 10) At Corridor 7's main menu, go to `Adjust Audio` --> `CD Music Volume` and adjust to your liking.
 
-(Courtesy of the Corridor 7 file `README.1ST`)
+Courtesy of the Corridor 7's `README.1ST` file:
 ```
 CD Controls will then be available from the "Adjust Audio"
 menu off the games Main Menu screen.  They operate like
@@ -229,17 +227,17 @@ ALT-S : Stop.
 
 ## Extra notes
 
-Be aware that the CD music only starts once you are playing the game. You will not hear the CD music in the main menu unless you return to the main menu by pressing escape while you are in-game.
+Be aware that the CD music only starts once you are playing the game. You will not hear the CD music in the main menu unless you return to the main menu by pressing `ESC` while you are in-game.
 
-Lastly, on future playthroughs of Corridor 7 and **before** you start playing the game, make sure that the game's `.cue` File is properly imgmounted as the `D` drive. If you do not do this beforehand, when **CORR7.BAT** is run, the game will check if the CD is in the `D` drive. If the game does not detect the disc, it will then display the error message `Corridor 7 CD Not Found in Drive or MSCDEX Not Installed`. 
+Lastly, on future playthroughs of Corridor 7 and **before** you start playing the game, make sure that the game's `.cue` File is properly mounted as the `D` drive. If you do not do this beforehand when `CORR7.BAT` is run the game will check if the CD is in the `D` drive. If the game does not detect the disc, it will display the error message `Corridor 7 CD Not Found in Drive or MSCDEX Not Installed`. 
 
-A batch file or few lines added to an [`[autoexec]` section](Get-Started#autoexec-section) will take care of that for you. To mount **Corridor7.cue** then to run **CORR7.BAT** is the easiest way to prevent the above situation from happening. For example:
+A batch file or few lines added to an [`[autoexec]` section](Get-Started#autoexec-section) will take care of that for you. To mount `Corridor7.cue` then to run `CORR7.BAT` is the easiest way to prevent the above situation from happening. For example:
 
 ```ini
 [autoexec]
-imgmount d "path\to\Corridor7.cue" -t cdrom
-c:
-cd CORR7CD
+imgmount d path\to\Corridor7.cue -t cdrom
+C:
+CD CORR7CD
 CORR7.BAT
 ```
 
@@ -581,6 +579,8 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 [Fightcade Discord Channel]: https://discord.gg/EyERRSg
 [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug]: https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs
 [IDGames]: https://www.doomworld.com/idgames/themes/TeamTNT/finaldoom/tnt31fix
+[`innoextract`]: https://constexpr.org/innoextract/#download
+[`innoextract` Man Page]: https://constexpr.org/innoextract/innoextract.1
 [iwadpatcher-1.2-bin.zip]: http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
 [`IMGMOUNT`]: DOS-commands#imgmount
 [list of ports]: Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2
