@@ -3,12 +3,12 @@
 
 - [Bring your own CD-DA](#Bring-your-own-CD-DA)
 - [Corridor 7's CD Music Configuration and CD Check](#Corridor-7s-CD-Music-Configuration-and-CD-Check)
-- [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-Bchunk)
+- [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Patching Games](#patching-games)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
-- [Using Touch for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
+- [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 - [Windows 9x](#Windows-9x)
 
 </details>
@@ -32,14 +32,14 @@ Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-s
 # pip3 install yt-dlp
 ```
 
-* Grab a copy of Screamer in the typical `.bin`/`.cue` pair format ([GOG.com](https://www.gog.com/en/game/screamer) has it):
+* Grab a copy of Screamer in the typical `.bin`/`.cue` pair format (check on [GOG.com](https://www.gog.com/en/game/screamer) or Steam):
 
 ```
 Screamer.bin
 Screamer.cue
 ```
 
-* Now we will have to split that CD image into `.iso` (data) and `.wav` (audio tracks). This is where the little utility [`bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-Bchunk) proves itself useful. Type in:
+* Now we will have to split that CD image into `.iso` (data) and `.wav` (audio tracks). This is where the little utility [`bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk) proves itself useful. Type in:
 
 ```console
 # bchunk -w Screamer.bin Screamer.cue track
@@ -240,13 +240,13 @@ CORR7.BAT
 [[Top]]
 
 ---
-# Create WAV Audio Files from a CUE/BIN pair with `Bchunk`
+# Create WAV Audio Files from a CUE/BIN pair with `bchunk`
 
-[Bchunk - Windows Release](https://github.com/extramaster/bchunk/releases/tag/v1.2.1_repub.1)
+Download page: [bchunk - Windows Release]
 
 **Note: The above release must be run from the Windows commandline, such as CMD or Powershell.**
 
-Linux users can simply install the `bchunk` package using their respective distros' package manager(s) or the Bash prompt. `Bchunk` itself is then run at the Bash prompt.
+GNU/Linux users can simply install the `bchunk` package using their respective distros' package manager(s). `bchunk` itself is then run at the Bash prompt.
 
 ```
 Usage: bchunk [-v] [-r] [-p (PSX)] [-w (wav)] [-s (swapaudio)] <image.bin> <image.cue> <basename>
@@ -261,16 +261,17 @@ Example: bchunk foo.bin foo.cue foo
   -s  swapaudio: swap byte order in audio tracks
 ```
   
-Example:
+## Usage
 
-`bchunk -w quake1.bin quake1.cue track` creates WAV files with filenames **track02.wav** through **track11.wav**
-from the Quake 1 CUE - BIN file pair.  This command also creates an iso file called **track01.iso**, containing the game's non-audio data files. 
+```console
+# bchunk -w quake1.bin quake1.cue track
+```
 
-**Important**: If your newly created WAV files sound like static noise after the command has been run, delete them. You will then have to add the `-s` switch to the above command and then re-run `bchunk` to get proper WAV files. 
+The above command will generate multiple WAV files (audio) with filenames **track02.wav** through **track11.wav** from the provided Quake `.bin`/`.cue` pair. One WAV file per audio track. Also an `.iso` file named after **track01.iso** containing the game's data will be created altogether. 
 
-For further information on how to use the `bchunk` command, go [here](https://linux.die.net/man/1/bchunk).
+**Important**: should your newly created WAV files sound like static noise, delete them. You will have to add the `-s` switch to the above command to get proper WAV files.
 
-To read the same documentation at the Bash prompt, run `man bchunk` accordingly.
+For further information on how to use the `bchunk` command, check the online [man page](https://linux.die.net/man/1/bchunk) or simply type `man bchunk` from command prompt.
 
 [[Top]]
 
@@ -529,7 +530,7 @@ You can **change disk** with: Control + F4
 [[Top]]
 
 ---
-# Using `Touch` for Patchers That Require Specific Timestamps
+# Using `touch` for Patchers That Require Specific Timestamps
 
 ## Hexen: Beyond Heretic 1.0 to 1.1
 
@@ -565,6 +566,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 
 ---
 [80s Synthwave Mix]: https://www.youtube.com/watch?v=0QKQlf8r7ls
+[Bchunk - Windows Release]: https://github.com/extramaster/bchunk/releases
 [bill C-11]: https://openparliament.ca/bills/41-1/C-11/?singlepage=1
 [config file examples]: Config-file-examples
 [Creative Commons]: https://creativecommons.org/licenses/?lang=en
