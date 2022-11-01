@@ -140,7 +140,7 @@ track01.iso
 15-Marvel83_-_Westlake_High_85.opus
 ```
 
-* Let's try it in Screamer! Edit your Screamer's config file that way (**Note**: line starting with `#` will be ignored):
+* Let's try it in Screamer! Edit your Screamer's config file that way (**Note**: lines starting with `#` will be ignored):
 
 ```ini
 [autoexec]
