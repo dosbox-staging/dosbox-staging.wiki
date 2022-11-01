@@ -562,7 +562,16 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 ---
 # Windows 9x
 
+As stated in [DOSBox Staging's Vision], supporting Win9x is a **non-goal** and **outside the current scope of the project**. This doesn't prevent some adventurous users from trying their luck!
 
+Thanks to @ThomasEricB for listing and detailing some steps for running Windows 98 on DOSBox Staging. Feel free to read the [discussion](https://github.com/dosbox-staging/dosbox-staging/discussions/2054). As of writing the system specs were as follows (don't think about running Win9x on Raspberry Pi or low-spec devices!):
+
+```
+Windows 10
+CPU: Intel (R) Core (TM) i7-7700k CPU @ 4.2GHz
+RAM: 32,00 GB
+GPU: GeForce GTX 1080ti 11GB
+```
 
 [[Top]]
 
@@ -574,6 +583,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 [config file examples]: Config-file-examples
 [Creative Commons]: https://creativecommons.org/licenses/?lang=en
 [Discord]: https://www.discord.com
+[DOSBox Staging's Vision]: https://dosbox-staging.github.io/about/
 [Fightcade]: https://www.fightcade.com
 [Fightcade Discord Channel]: https://discord.gg/EyERRSg
 [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug]: https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs
