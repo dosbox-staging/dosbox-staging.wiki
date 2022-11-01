@@ -174,7 +174,7 @@ Keep in mind that instead of passing the full URL to the scripts, you can also u
 ---
 # Corridor 7's CD Music Configuration and CD Check
 
-1) Using a commandline program called [`innoextract`] ([`innoextract` Man Page]), extract the two files **Corridor7.cue** and **Corridor7.bin** from your Corridor 7 GOG offline installer with the following commands:
+1) Using the command-line program called [`innoextract`] ([`innoextract` Man Page]), extract the two files `Corridor7.cue` and `Corridor7.bin` from your Corridor 7 GOG offline installer with the following commands:
 
 ```console
 # innoextract -I Corridor7.cue "\path\to\corridor7-GOG-offline-installer-here"
@@ -183,19 +183,17 @@ Keep in mind that instead of passing the full URL to the scripts, you can also u
 
 **Note**: The `-I` switch only extracts the file specified after it and not everything contained in the GOG offline installer.
 
-2) Once you have extracted the `.bin`/`.cue` pair, mount `Corridor7.cue` in DOSBox Staging thanks to [`IMGMOUNT`] command:
+2) Once extracted the `.bin`/`.cue` pair, mount `Corridor7.cue` thanks to [`IMGMOUNT`] command after ensuring that both `Corridor7.cue` and `Corridor7.bin` are in the same directory:
 
 ```console
 # imgmount d "\path\to\Corridor7.cue" -t cdrom
 ```
 
-Make sure that both `Corridor7.cue` and `Corridor7.bin` are in the same directory when the `.cue` file is mounted.
+3) Change to your `D:` drive and run `INSTALL.BAT`.
 
-3) Change to your `D` drive and run `INSTALL.BAT`.
+4) At the Install screen, go to `Change Install Type` and select `Full Install (6 megs)`. Leave `Installing to Drive` and `Installing to Path` to default values.
 
-4) At the Install screen, go to `Change Install Type` and select `Full Install (6 megs)`. Leave `Installing to Drive` and `Installing to Path` at their defaults.
-
-5) Press `F10` to install the game.  Keep `Corridor7.cue` mounted as well.
+5) Press `F10` to install the game.
 
 6) After the game has been successfully installed, change the drive and directory to `c:\corr7cd` and run `SETUP.EXE`.
 
@@ -229,7 +227,7 @@ ALT-S : Stop.
 
 Be aware that the CD music only starts once you are playing the game. You will not hear the CD music in the main menu unless you return to the main menu by pressing `ESC` while you are in-game.
 
-Lastly, on future playthroughs of Corridor 7 and **before** you start playing the game, make sure that the game's `.cue` File is properly mounted as the `D` drive. If you do not do this beforehand when `CORR7.BAT` is run the game will check if the CD is in the `D` drive. If the game does not detect the disc, it will display the error message `Corridor 7 CD Not Found in Drive or MSCDEX Not Installed`. 
+Lastly, on future playthroughs of Corridor 7 and **before** you start playing the game, make sure that the game's `.cue` File is properly mounted as the `D:` drive. If you do not do this beforehand when `CORR7.BAT` is run the game will check if the CD is in the `D:` drive. If the game does not detect the disc, it will display the error message `Corridor 7 CD Not Found in Drive or MSCDEX Not Installed`. 
 
 A batch file or few lines added to an [`[autoexec]` section](Get-Started#autoexec-section) will take care of that for you. To mount `Corridor7.cue` then to run `CORR7.BAT` is the easiest way to prevent the above situation from happening. For example:
 
