@@ -3,8 +3,8 @@
 
 - [Introduction](#introduction)
 - [Configuration](#configuration)
-  - [The Settlers](#settlers1)
-  - [The Settlers II](#settlers2)
+  - [The Settlers](#The-Settlers)
+  - [The Settlers II](#The-Settlers-ii)
 
 </details>
 
@@ -103,9 +103,10 @@ Make sure the game is fully patched - _The Settlers II: Veni, Vidi, Vici_ versio
   <img src="https://user-images.githubusercontent.com/48332137/198618666-fbe2b93a-30f8-4597-8ff5-5211d88e8319.png" width="640">
 </p>
 
-[[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2000)]
-
 [[Top]]
+
+---
+[[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2000)]
 
 ---
 [Top]: Dual-Mouse-Gaming
