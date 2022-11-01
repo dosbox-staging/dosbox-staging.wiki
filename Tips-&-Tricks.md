@@ -154,7 +154,11 @@ screamer.bat
 
 Enjoy your own CD-DA tracks with the game! Click on the below image for a video demonstration:
 
-[![Screamer Video](https://user-images.githubusercontent.com/8100500/198983224-84bf0fb0-9d80-43ee-b28c-4405b3ca7dd4.jpg)](https://user-images.githubusercontent.com/1557255/198817224-d627629a-b423-4ec8-8980-c9ae43c9e318.mp4)
+<p align="center">
+  <a href="https://user-images.githubusercontent.com/1557255/198817224-d627629a-b423-4ec8-8980-c9ae43c9e318.mp4">
+    <img src="https://user-images.githubusercontent.com/8100500/199210737-738c059a-7ff6-4a05-b83b-cfb5cfa665b9.png" width="640">
+  </a>
+</p>
 
 **Note**: Screamer does have an internal CD player allowing you to change tracks at will during a race. Press the `ESC` key anytime to open it.
 
