@@ -17,6 +17,7 @@
 * [UniVBE](UniVBE)
 * [Utilities](Add-Utilities)
 * [Windows 3.x](Windows-3.x)
+* [(Unsupported) Windows 9x]((Unsupported)-Windows-9x)
 
 ### Audio
 * [16-bit Audio Games](16-bit-Audio-Games)
