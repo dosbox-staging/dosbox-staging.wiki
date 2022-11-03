@@ -26,9 +26,9 @@
 
 Before you boot Windows 9x in DOSBox Staging for the first time, here are some of the tools you might need:
 
-1. You will need a 2gb FAT 32 .img to run Windows 98 on. In case you don't want to go through the entire installation, [grab this working setup from internet archive (found by @ThomasEricB)](https://archive.org/details/windows-98_202207). If you want to install it yourself, do it on DOSBox-X.
+1. You will need a 2gb FAT 32 .img to run Windows 98 on. In case you don't want to go through the entire windows installation, [grab this working setup from internet archive (found by @ThomasEricB)](https://archive.org/details/windows-98_202207). If you want to install it yourself, do it on DOSBox-X.
 
-2. [DOSBox-X](https://github.com/joncampbell123/dosbox-x) — You may need DOSBox-X to be able to install some programs (like .NET Framework 2.0 for Win98) or to simply setup settings (if for some reason running on DOSBox Staging won't allow you to do so). You may also need to use it to disable your startup programs, by either removing them inside the startup folder or inside the individual programs themselves. In case you need to change your display settings on Windows 98 inside DOSBox-X, for instance, go to the Start Menu > Settings > Control Panel > Display > Settings. Then is recommended for you to set your resolution at `640 by 480 pixels` and `True Color (32 bit)`. Like this:
+2. [DOSBox-X](https://github.com/joncampbell123/dosbox-x) — Besides installing Windows, you may also need DOSBox-X to be able to install some programs (like .NET Framework 2.0 for Win98) or to simply setup settings (if for some reason running on DOSBox Staging won't allow you to do so). You may also need to use it to disable your startup programs, by either removing them inside the startup folder or inside the individual programs themselves. In case you need to change your display settings on Windows 98 inside DOSBox-X, for instance, go to the Start Menu > Settings > Control Panel > Display > Settings. Then is recommended for you to set your resolution at `640 by 480 pixels` and `True Color (32 bit)`. Like this:
 
 >> <img src="https://user-images.githubusercontent.com/9662095/199598219-9d39a303-cda6-4e3d-8e88-2f7ad73e3e9b.png" height="300">
 
