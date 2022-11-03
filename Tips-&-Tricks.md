@@ -17,7 +17,7 @@
 
 Thanks to **@kcgen** for implementing this feature and for the great documentation!
 
-DOSBox Staging bundles a handy script to simplify the task of generating DOSBox mountable CD-DA content from **public domain** or **[Creative Commons]**-licensed YouTube chapters. This might be for listening with a DOS CD-DA player or perhaps using remastered/remixed tracks that can be swapped in for a games' original CD-DA tracks.
+DOSBox Staging bundles a handy script to simplify the task of generating DOSBox mountable CD-DA content from **public domain** or **[Creative Commons]**-licensed YouTube chapters and playlists. This might be for listening with a DOS CD-DA player or perhaps using remastered/remixed tracks that can be swapped in for a games' original CD-DA tracks.
 
 This script can be found under `./contrib/scripts/` directory (not part of `resources`). Check for `yt-chapters-to-cdda.sh`.
 
