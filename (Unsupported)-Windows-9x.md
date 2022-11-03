@@ -14,7 +14,7 @@
 ---
 # Disclaimer
 
-**Running Windows 9x and any other unsupported systems on DOSBox Staging may cause file corruption inside your .img file. This is for advanced users only. Always backup your data.**
+**As stated in [DOSBox Staging's Vision](https://dosbox-staging.github.io/about/), supporting Win9x is a non-goal and outside the current scope of the project. Running Windows 9x and any other unsupported systems on DOSBox Staging may cause file corruption inside your .img file. This is for advanced users only. Always backup your data. **
 
 ---
 # Introduction
