@@ -25,7 +25,7 @@ Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-s
 
 **Disclaimer: _please ensure you're not breaking any national copyright laws or_ [YouTube's TOS]. Canada permits time-shifting copyrighted YouTube content to local files for personal use under [bill C-11], similar to how recording radio stations to media is also permitted for personal use.**
 
-* First, let's install some dependencies (GNU/Linux):
+* First, let's install some dependencies. This example is using GNU/Linux, however HomeBrew and macPorts have these under macOS, ports have then on the BSDs, and pacman has these for MSYS2 on Windows:
 ```console
 # sudo apt-get install bchunk ffmpeg parallel
 # pip3 install yt-dlp
