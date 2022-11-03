@@ -9,7 +9,6 @@
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
-- [Windows 9x](#Windows-9x)
 
 </details>
 
@@ -556,22 +555,6 @@ For further information on how to use the `touch` command's `-d` switch, go [her
 To read the same documentation at the Bash prompt, run `man touch` or `info touch` accordingly.
 
 Windows users will need to read [this](https://www.winhelponline.com/blog/change-accessed-modified-created-file-date-timestamp-windows/) and change all three timestamps, (Created, Modified, and Accessed), to the above date.
-
-[[Top]]
-
----
-# Windows 9x
-
-As stated in [DOSBox Staging's Vision], supporting Win9x is a **non-goal** and **outside the current scope of the project**. This doesn't prevent some adventurous users from trying their luck!
-
-Thanks to @ThomasEricB for listing and detailing some steps for running Windows 98 on DOSBox Staging. Feel free to read the [wiki page](https://github.com/dosbox-staging/dosbox-staging/wiki/(Unsupported)-Windows-9x) and join the discussion [here](https://github.com/dosbox-staging/dosbox-staging/discussions/2054). As of writing the system specs were as follows (don't think about running Win9x on Raspberry Pi or low-spec devices!):
-
-```
-Windows 10
-CPU: Intel (R) Core (TM) i7-7700k CPU @ 4.2GHz
-RAM: 32,00 GB
-GPU: GeForce GTX 1080ti 11GB
-```
 
 [[Top]]
 
