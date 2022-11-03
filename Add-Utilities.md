@@ -17,15 +17,17 @@ DOSBox Staging does include some basic utilities allowing you to install and run
 
 For many reasons it can be interesting to add _extra_ utilities. For instance to extend DOSBox Staging functionalities or simply because a [game](Games-issues#flashback) or application won't properly run without a specific command (eg. `XCOPY.EXE`).
 
+**Note**: starting with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the `U:` drive described in that documentation. The files stored on `Y:` can be found under the `resources` directory. Depending on your setup it may be easier to
+add files to that drive instead. Make sure to read about the [`PATH` command].
+
+
 [[Top]]
 
 ---
 # `U:` drive
 To keep your DOS environment as clean as possible, it can be handy to store/install _extra_ utilities at the same distinct location to have a DOS drive pointing directly at them. Hence the `U:` drive naming. You will be able to use that drive to install drivers (eg. [Gravis UltraSound]) but also for storing [DOS/32A] files.
 
-* **Note #1**: the `U:` drive is a _recommendation_ for new users. You're free to organize your files and applications the way you want.
-* **Note #2**: with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the `U:` drive described in that documentation. The files stored on `Y:` can be found under the `resources` directory. Depending on your setup it may be easier to
-add files to that drive instead. Make sure to read about the [`PATH` command].
+**Note**: the `U:` drive is a _recommendation_ for new users. You're free to organize your files and applications the way you want.
 
 <p>
 <img src="https://user-images.githubusercontent.com/8100500/134159612-80ee5e7e-1d67-4f48-9d70-df94723fa6b8.png" align="right">
