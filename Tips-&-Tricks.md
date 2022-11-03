@@ -564,7 +564,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 
 As stated in [DOSBox Staging's Vision], supporting Win9x is a **non-goal** and **outside the current scope of the project**. This doesn't prevent some adventurous users from trying their luck!
 
-Thanks to @ThomasEricB for listing and detailing some steps for running Windows 98 on DOSBox Staging. Feel free to read the [discussion](https://github.com/dosbox-staging/dosbox-staging/discussions/2054). As of writing the system specs were as follows (don't think about running Win9x on Raspberry Pi or low-spec devices!):
+Thanks to @ThomasEricB for listing and detailing some steps for running Windows 98 on DOSBox Staging. Feel free to read the [wiki page](https://github.com/dosbox-staging/dosbox-staging/wiki/(Unsupported)-Windows-9x). As of writing the system specs were as follows (don't think about running Win9x on Raspberry Pi or low-spec devices!):
 
 ```
 Windows 10
