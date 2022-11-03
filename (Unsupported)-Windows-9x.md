@@ -26,7 +26,7 @@
 
 Before you boot Windows 9x in DOSBox Staging for the first time, here are some of the tools you might need:
 
-1. [DOSBox-X](https://github.com/joncampbell123/dosbox-x) — Either if you want to install Windows yourself or [with a pre-made setup from internet archive (like this one)](https://archive.org/details/windows-98_202207), you may need DOSBox-X to be able to setup some settings (if for some reason running on DOSBox Staging won't allow you to do so). You may also use it to disable your startup programs, either in the startup folder or inside the program itself. To change your display settings on Windows 98, go to the Start Menu > Settings > Control Panel > Display > Settings. Then is recommended for you to set your resolution at `640 by 480 pixels` and `True Color (32 bit)`. Like this:
+1. [DOSBox-X](https://github.com/joncampbell123/dosbox-x) — Either if you want to install Windows yourself or [with a pre-made setup from internet archive (like this one)](https://archive.org/details/windows-98_202207), you may need DOSBox-X to be able to setup some settings (if for some reason running on DOSBox Staging won't allow you to do so). You may also use it to disable your startup programs, either in the startup folder or inside the program itself. In case you need to change your display settings on Windows 98 inside DOSBox-X, for instance, go to the Start Menu > Settings > Control Panel > Display > Settings. Then is recommended for you to set your resolution at `640 by 480 pixels` and `True Color (32 bit)`. Like this:
 
 >> <img src="https://user-images.githubusercontent.com/9662095/199598219-9d39a303-cda6-4e3d-8e88-2f7ad73e3e9b.png" height="300">
 
