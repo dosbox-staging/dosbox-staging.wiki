@@ -7,7 +7,7 @@
 
 - [Getting Started](#getting-started)
 
-- [Recommended dosbox-staging.conf settings](#recommended-dosbox-stagingconf-settings)
+- [Recommended dosbox-staging.conf Settings](#recommended-dosbox-stagingconf-settings)
 
 </details>
 
@@ -35,7 +35,7 @@ Before you boot Windows 9x in DOSBox Staging for the first time, here are some o
 >> <img src="https://user-images.githubusercontent.com/9662095/199603090-8a875b13-986c-41f2-92a1-933856eb8597.png" height="300">
 
 ---
-# Recommended dosbox-staging.conf settings
+# Recommended dosbox-staging.conf Settings
 
 Here are some settings that are recommended to run Windows 98:
 
