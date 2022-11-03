@@ -19,7 +19,7 @@ Thanks to **@kcgen** for implementing this feature and for the great documentati
 
 DOSBox Staging bundles a handy script to simplify the task of generating DOSBox mountable CD-DA content from **public domain** or **[Creative Commons]**-licensed YouTube chapters and playlists. This might be for listening with a DOS CD-DA player or perhaps using remastered/remixed tracks that can be swapped in for a games' original CD-DA tracks.
 
-This script can be found under `./contrib/scripts/` directory (not part of `resources`). Check for `yt-chapters-to-cdda.sh`.
+This script can be found under `./contrib/scripts/` directory (not part of `resources`). Check for the `chapters-to-tracks.sh` and `playlist-to-tracks.sh` scripts.
 
 Hereafter a fun little example for [Screamer]. Simply follow this easy step-by-step guide to use our own CD-DA tracks with that game.
 
