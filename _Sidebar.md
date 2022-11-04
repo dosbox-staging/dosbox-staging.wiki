@@ -19,19 +19,19 @@
 * [Windows 3.x](Windows-3.x)
 * [(Unsupported) Windows 9x]((Unsupported)-Windows-9x)
 
-### Audio
-* [16-bit Audio Games](16-bit-Audio-Games)
-* [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
-* [Configuration Recommendations](Audio-configuration-recommendations)
-* [GUS Enhancements](Gravis-UltraSound-Enhancements)
-* [Reverse Stereo](Reverse-Stereo)
-
 ### Lists
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
 * [CDDA / GUS / MIDI Games](Games-with-CD-DA,-GUS-and-MIDI-audio)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
 * [DOS Commands](DOS-commands)
 * [Special Keys](Special-Keys)
+
+### Audio
+* [16-bit Audio Games](16-bit-Audio-Games)
+* [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
+* [Configuration Recommendations](Audio-configuration-recommendations)
+* [GUS Enhancements](Gravis-UltraSound-Enhancements)
+* [Reverse Stereo](Reverse-Stereo)
 
 ### Issues
 * [Controls](Control-issues)
