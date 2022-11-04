@@ -21,12 +21,14 @@
 
 ### Audio
 * [16-bit Audio Games](16-bit-Audio-Games)
-* [CDDA / GUS / MIDI Games](Games-with-CD-DA,-GUS-and-MIDI-audio)
+* [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
 * [Configuration Recommendations](Audio-configuration-recommendations)
+* [GUS Enhancements](Gravis-UltraSound-Enhancements)
 * [Reverse Stereo](Reverse-Stereo)
 
 ### Lists
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
+* [CDDA / GUS / MIDI Games](Games-with-CD-DA,-GUS-and-MIDI-audio)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
 * [DOS Commands](DOS-commands)
 * [Special Keys](Special-Keys)
@@ -35,10 +37,6 @@
 * [Controls](Control-issues)
 * [Games](Games-issues)
 * [Sound](Sound-issues)
-
-### Deep Dive
-* [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
-* [GUS Enhancements](Gravis-UltraSound-Enhancements)
 
 ### Dev
 * [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
