@@ -10,6 +10,7 @@ This Wiki is open to edits. Therefore any contributions are welcome. Please read
 - content must be accurate
 - examples must be clear and backed with data or screenshots whenever possible
 - keep things tidy (content sorted, short sentences and headlines, etc.)
+- no link to copyrighted materials
 
 The number of entries on the sidebar must be kept to a minimum. New entry is only for subject that really requires thorough explanations with lenghty examples, etc. The main objective being: for users to find information as quickly as possible.
 
