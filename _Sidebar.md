@@ -1,5 +1,5 @@
-### [Build/Install](https://tracker.iplocation.net/iigl/)
 * [About](https://dosbox-staging.github.io/about/)
+* [Build/Install](https://tracker.iplocation.net/iigl/)
 * [Changelog](https://dosbox-staging.github.io/)
 * [Documentation](https://github.com/dosbox-staging/dosbox-staging/blob/main/README)
 * [FAQ](Frequently-Asked-Questions)
