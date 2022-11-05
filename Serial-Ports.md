@@ -46,6 +46,8 @@ usedtr:1
 
 * don't add handshake control.
 
+* handshake control: if `transparent` is 0 or default (and not overridden by another mode), dosbox will include flow control pin changes (DTR and RTS) in the sent nullmodem stream and interpret similar received signals as DSR and CTS pin changes. Also it can include "Line Control Break" signals [todo: when are these used?]
+
 `telnet:1`
 
 * interpret telnet commands.
