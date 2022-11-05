@@ -5,11 +5,11 @@ device can be: `directserial` | `modem` | `nullmodem` | `mouse` |`dummy`
 
 parameters:
 
-* for directserial: `irq`, `realport` (required), `rxdelay` (optional).
+* for directserial: `irq`, `realport` (required), `rxdelay`
 
-* for modem: `irq`, `listenport` `sock` (all optional)
+* for modem: `irq`, `listenport`, `sock` (all optional)
 
-* for nullmodem: `irq`, `server` `rxdelay` `txdelay` `telnet` `usedtr` `transparent` `port` `inhsocket` `sock` (all optional).
+* for nullmodem: `irq`, `server` `rxdelay` `txdelay` `telnet` `usedtr` `transparent` `port` `inhsocket` `sock` (all optional)
 
 * for mouse: `irq`, `rate` (NORMAL or SMOOTH), `type` (2BTN, 3BTN, WHEEL, MSM, 2BTN+MSM, 3BTN+MSM, or WHEEL+MSM)
 
@@ -25,11 +25,12 @@ serial4=disabled
 ```
 
 Default IRQs (COM1 to COM4): 4, 3, 4, 3
+
 Base memory addresses (COM1 to COM4): 0x3f8, 0x2f8, 0x3e8, 0x2e8
 
 ## Examples
 
-An example of how to configure an actual serial port for I/O use:
+An example of how to configure an actual serial port for I/O use (Windows):
 ```
 serial1=directserial realport:com1
 ```
