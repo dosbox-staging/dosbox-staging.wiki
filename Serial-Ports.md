@@ -1,17 +1,19 @@
 
 `serialX = device [parameter:value]`
 
-device can be: `dummy` | `modem` | `nullmodem` | `directserial`
-
-parameter is: `irq`
+device can be: `directserial` | `modem` | `nullmodem` | `mouse` |`dummy`
 
 parameters:
 
-for directserial: `realport` (required), `rxdelay` (optional).
+* for directserial: `irq`, `realport` (required), `rxdelay` (optional).
 
-for modem: `listenport` `sock` (all optional)
+* for modem: `irq`, `listenport` `sock` (all optional)
 
-for nullmodem: `server` `rxdelay` `txdelay` `telnet` `usedtr` `transparent` `port` `inhsocket` `sock` (all optional).
+* for nullmodem: `irq`, `server` `rxdelay` `txdelay` `telnet` `usedtr` `transparent` `port` `inhsocket` `sock` (all optional).
+
+* for mouse: `irq`, `rate` (NORMAL or SMOOTH), `type` (2BTN, 3BTN, WHEEL, MSM, 2BTN+MSM, 3BTN+MSM, or WHEEL+MSM)
+
+* for dummy: `irq`
 
 ## Defaults
 
@@ -22,6 +24,9 @@ serial3=disabled
 serial4=disabled
 ```
 
+Default IRQs (COM1 to COM4): 4, 3, 4, 3
+Base memory addresses (COM1 to COM4): 0x3f8, 0x2f8, 0x3e8, 0x2e8
+
 ## Examples
 
 An example of how to configure an actual serial port for I/O use:
@@ -29,7 +34,33 @@ An example of how to configure an actual serial port for I/O use:
 serial1=directserial realport:com1
 ```
 
-## nullmodem options 
+Listen on TCP:1250 as server
+```
+SERIAL 1 NULLMODEM PORT:1250 
+```
+
+Connect to TCP:1250 as client
+```
+SERIAL 2 NULLMODEM SERVER:10.0.0.6 PORT:1250 
+```
+
+Listen on UDP:5000 as server
+```
+SERIAL 3 MODEM LISTENPORT:5000 SOCK:1
+```
+
+Use a physical port on Linux
+```
+SERIAL 4 DIRECT REALPORT:ttyUSB0
+```
+
+Mouse Systems mouse:
+```
+SERIAL 1 MOUSE TYPE:MSM
+```
+
+
+## Nullmodem options 
 
 `sock:1`
 
@@ -55,8 +86,8 @@ serial1=directserial realport:com1
 `rxdelay:`
 
 * How many milliseconds to wait before causing an overflow when the application is unresponsive.
-* default: rxdelay:50
-* max value: rxdelay:10000
+* default: `rxdelay:50`
+* max value: `rxdelay:10000`
 
 `txdelay:`
 
@@ -64,7 +95,7 @@ serial1=directserial realport:com1
 * default: `txdelay:12`
 * max value: `txdelay:500`
 
-`port`
+`port:`
 
 * port is for both server and client
 * 1 to 65535
@@ -73,3 +104,4 @@ serial1=directserial realport:com1
 `inhsocket:1`
 
 * socket inheritance (client-alike)
+
