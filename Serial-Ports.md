@@ -31,11 +31,11 @@ serial1=directserial realport:com1
 
 ## nullmodem options 
 
-sock:1
+`sock:1`
 
 * Setting to 1 enables enet on the port, otherwise TCP.
 
-usedtr:1
+`usedtr:1`
 
 * The nullmodem will
 
