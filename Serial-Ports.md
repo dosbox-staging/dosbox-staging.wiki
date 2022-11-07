@@ -111,3 +111,7 @@ SERIAL 1 MOUSE TYPE:MSM
 
 * socket inheritance (client-alike)
 
+# See also
+
+* [serial port source code](https://github.com/dosbox-staging/dosbox-staging/tree/main/src/hardware/serialport) — dosbox-stage github
+* Device Library: [Simple IO cards](https://www.vogonswiki.com/index.php/IO), [Modems](https://www.vogonswiki.com/index.php/Modem) — Vogons wiki
