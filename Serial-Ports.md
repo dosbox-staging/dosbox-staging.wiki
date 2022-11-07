@@ -111,6 +111,21 @@ SERIAL 1 MOUSE TYPE:MSM
 
 * socket inheritance (client-alike)
 
+## Nullmodem escape characters
+
+Information for developers.
+
+DOSBox's nullmodem stream inserts the DTR/CTS pin changes into the stream with a two-byte escape sequence. It does this unless unless `transparent:1`, or other modes such as telnet are used.
+
+The protocol is not formally described and may change in future, but for developers who wish to connect to the nullmodem stream directly as it is, the escape sequences appear as follows:
+
+* First byte: 0xFF
+* Second byte: 0xFF — for a literal 0xFF
+* or second byte: 0x00 
+  * +1 for RTS high (sent with CTS pin)
+  * +2 for DTR high (sent with DSR pin)
+  * +4 for Line Control Break [todo: when is this used?]
+
 # See also
 
 * [serial port source code](https://github.com/dosbox-staging/dosbox-staging/tree/main/src/hardware/serialport) — dosbox-stage github
