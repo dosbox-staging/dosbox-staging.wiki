@@ -1,5 +1,10 @@
+Serial ports can be configured in the config file:
 
 `serialX = device [parameter:value]`
+
+Or on the DOS command line:
+
+`serial X device [parameter:value]`
 
 device can be: `directserial` | `modem` | `nullmodem` | `mouse` |`dummy`
 
