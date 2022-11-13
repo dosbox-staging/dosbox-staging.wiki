@@ -26,10 +26,10 @@ Download the binaries either from [ibiblio.org FreeDOS repository] or from the [
 
 ## Externally
 
-It is much easier if games just call [`DOS4GW.EXE`](https://iplogger.com/2FB6R4) externally. If the game is launched by a `.BAT` file, you can edit it to call DOS32A instead of DOS4GW. This way, you do not need to back up and rename the executables. If not, all you have to do is in this case is:
-1. (Optional) Back up [`DOS4GW.EXE`](https://iplogger.com/2FB6R4) in the game folder. For example, rename it to `DOS4GW.BAK`
-2. Copy over `dos32a\binw\dos32a.exe` to the game's folder in which [`DOS4GW.EXE`](https://iplogger.com/2FB6R4) was located
-3. Rename that local copy of dos32a.exe to [`DOS4GW.EXE`](https://iplogger.com/2FB6R4)
+It is much easier if games just call `DOS4GW.EXE` externally. If the game is launched by a `.BAT` file, you can edit it to call DOS32A instead of DOS4GW. This way, you do not need to back up and rename the executables. If not, all you have to do is in this case is:
+1. (Optional) Back up `DOS4GW.EXE` in the game folder. For example, rename it to `DOS4GW.BAK`
+2. Copy over `dos32a\binw\dos32a.exe` to the game's folder in which `DOS4GW.EXE` was located
+3. Rename that local copy of dos32a.exe to `DOS4GW.EXE`
 
 That's it! The game will run it instead. If something goes wrong, just rename `DOS4GW.BAK` back to `DOS4GW.EXE`.
 
