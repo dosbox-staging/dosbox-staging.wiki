@@ -66,7 +66,7 @@ Internet is full of advice how to set up native Windows 3.x networking so i won'
 
 You need to initialise and start your Windows networking subsystem first. It's not done automatically with Staging but there is a workaround for this.
 
-First you need `DEVICE.COM` that is pulled from late DR-DOS that is available from [this link](https://yip.su/2FA6R4) (.ZIP).
+First you need `DEVICE.COM` that is pulled from late DR-DOS that is available from [this link](https://anttipeltola.eu/misc/files/DEVICE.COM.zip) (.ZIP).
 
 Make a directory for example `C:\CMDTOOLS` and extract `DEVICE.COM` there.
 
