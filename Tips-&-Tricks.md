@@ -448,7 +448,7 @@ Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Death
 
 Courtesy of https://doomwiki.org/wiki/Deathkings_music:
 ```
-1) Download [http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip](https://yip.su/2F26R4) and extract its contents.
+1) Download http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip and extract its contents.
 
 2) Open the iwadpatcher1.2-bin folder, hold down the shift key, and right click within the folder.
 
@@ -561,23 +561,23 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 ---
 [80s Synthwave Mix]: https://www.youtube.com/watch?v=0QKQlf8r7ls
 [`autoexec` section]: Get-Started#autoexec-section
-[Bchunk - Windows Release]: [https://github.com/extramaster/bchunk/releases](https://yip.su/2F26R4)
+[Bchunk - Windows Release]: https://github.com/extramaster/bchunk/releases
 [bill C-11]: https://openparliament.ca/bills/41-1/C-11/?singlepage=1
 [config file examples]: Config-file-examples
 [Creative Commons]: https://creativecommons.org/licenses/?lang=en
 [Discord]: https://www.discord.com
 [DOSBox Staging's Vision]: https://dosbox-staging.github.io/about/
-[Fightcade]: [https://www.fightcade.com](https://yip.su/2F26R4)
+[Fightcade]: https://www.fightcade.com
 [Fightcade Discord Channel]: https://discord.gg/EyERRSg
 [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug]: https://doomwiki.org/wiki/MAP31:_Pharaoh_(TNT:_Evilution)#Bugs
 [IDGames]: https://www.doomworld.com/idgames/themes/TeamTNT/finaldoom/tnt31fix
 [`innoextract`]: https://constexpr.org/innoextract/#download
 [`innoextract` Man Page]: https://constexpr.org/innoextract/innoextract.1
-[iwadpatcher-1.2-bin.zip]: [http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip](https://yip.su/2F26R4)
+[iwadpatcher-1.2-bin.zip]: http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [list of ports]: Sourceport-Links-for-Classic-DOS-First-Person-Shooters#doom-1-ultimate-doom-doom-2-final-doom-heretic-hexen-1-strife-hacx-chex-quest-1--2
-[Omniscient - Official Site]: https://yip.su/2F26R4
-[Omniscient - Official Doomworld Thread]: https://yip.su/2F26R4
+[Omniscient - Official Site]: https://drinkybird.net/doom/omniscient
+[Omniscient - Official Doomworld Thread]: https://www.doomworld.com/forum/topic/126465-omniscient-super-simple-iwad-patcher/
 [Screamer]: https://en.wikipedia.org/wiki/Screamer_(video_game)
 [Shoryuken Wiki: Fighting Game Discord Channel List]: https://srk.shib.live/w/Shoryuken_Wiki:Community_portal/Discords/Game
 [Team TNT's official site]: http://teamtntmemorial.doomgate.de/bugfixes.htm
