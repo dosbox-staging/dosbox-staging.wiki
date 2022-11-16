@@ -12,7 +12,7 @@
 - [3DFX](#3dfx)
   - [Configuration](#ps1-configuration)
   - [Supported Games](#ps1-supported-games)
-- [Innovation SSI 2001](#innovation-ssi-2001)
+- [CGA](#cga)
   - [Reproductions](#reproductions)
   - [Implementation](#implementation)
   - [Configuration](#innovation-ssi-2001-configuration)
@@ -30,6 +30,14 @@ https://github.com/dosbox-staging/dosbox-staging/issues/1112
 https://en.wikipedia.org/wiki/RealMagic
 
 https://www.vogons.org/viewtopic.php?p=775327#p775327
+
+[[Top]]
+---
+# CGA
+
+https://github.com/dosbox-staging/dosbox-staging/pull/1794
+
+https://github.com/dosbox-staging/dosbox-staging/pull/1122
 
 [[Top]]
 
