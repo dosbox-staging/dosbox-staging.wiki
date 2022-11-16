@@ -1,7 +1,7 @@
 <details>
   <summary>Table of index (click to expand)</summary>
 
-- [RealMagic/ReelMagic](#realmagic-reelmagic)
+- [RealMagic/ReelMagic](#realmagicreelmagic)
   - [Benefits](#benefits)
   - [Types of Supported Game Audio](#types-of-supported-game-audio)
   - [Configuration](#configuration)
