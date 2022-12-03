@@ -18,6 +18,7 @@ There are two known DOS games that can utilize a dual-mouse setup for split scre
 
 Since dual mouse gaming is _very uncommon_, the DOS operating system does not have a good support for such configuration. Therefore, don't use mouse mapping described hereafter unless truly required. Also do note the following:
 
+- we are using [ManyMouse](https://github.com/icculus/manymouse) library for accessing individual mice; it should be able to handle USB mice, but (depending on your operating system and concrete device) it might be unable to support Bluetooth mice, certain touchpads, etc.
 - do not unplug the physical mouse which is mapped to emulated interface; there is no reconnect detection. You will have to quit the game and repeat the mapping process.
 - when a mouse is mapped to the emulated interface, re-scanning for newly connected mice is not performed.
 - if a physical mouse is mapped to the emulated interface, only its first 3 buttons can be used.
