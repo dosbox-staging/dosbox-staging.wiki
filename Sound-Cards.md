@@ -308,7 +308,7 @@ Games that support the Innovation SSI-2001:
 [[Top]]
 
 # Parallel-Port DAC
-This is an adaptor which can be attached to the parallel port (aka LPT port) of a PC. Various adaptors were made, including clones. They were comparatively cheap and did not require the user to open the PC to install a sound card.
+This is an adaptor which can be attached to the parallel printer port (aka LPT port) of a PC. Various adaptors were made, including clones. They were comparatively cheap and did not require the user to open the PC to install a sound card.
 
 They only feature a DAC for playing (mostly short) sound samples and speech, and were as such not suited for background music in games.
 
