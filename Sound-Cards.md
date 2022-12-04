@@ -326,6 +326,8 @@ One clone that you may find mentioned in the configuration options of some Frenc
 
 Released in 1990, this is mostly a clone of the Covox Speech Thing. Unlike the Covox, it is however limited to 7kHz. But it does add a 16-byte FIFO buffer, making it less timing and CPU sensitive.
 
+Games developed for the Covox Speech Thing typically work on a Disney Sound Source, but not the other way around.
+
 ## Stereo-on-1 DAC
 This is a more modern Covox clone, but with stereo support.
 
