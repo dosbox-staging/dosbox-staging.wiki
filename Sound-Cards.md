@@ -315,11 +315,11 @@ They only feature a DAC for playing (mostly short) sound samples and speech, and
 ## Covox Speech Thing
 ![image](https://user-images.githubusercontent.com/17701098/205502563-93502994-ab7a-489e-bae4-8711695b788c.png)
 
-This parallel port dongle was released in 1987. It features a 8-bit mono DAC. Although it could in theory do CD quality sound, the sampling rate is limited by a combination of the parallel-port speed and the speed of the CPU. There is no DMA support or buffering, so high sampling rates will require a high-speed CPU, and use a lot of CPU cycles which can not be used by the game for other purposes.
+This parallel port dongle was released in 1987. It features a 8-bit mono DAC. Although it can in theory do CD quality sound, the sampling rate is limited by a combination of the parallel-port speed and the speed of the CPU. There is no DMA support or buffering, so high sampling rates will require a high-speed CPU, and use a lot of CPU cycles which can not be used by the game for other purposes.
 
 Various clones were produced, and magazines even featured schematics such that people could make their own.
 
-One clone that you may find mentioned in the configuration options of some French games is the **Intersound MDO**.
+One clone that you may find mentioned in the configuration options of some French produced games is the **Intersound MDO**.
 
 ## Disney Sound Source
 ![image](https://user-images.githubusercontent.com/17701098/205502926-cfebf763-4801-4db7-932d-24a1eae94beb.png)
@@ -330,7 +330,8 @@ Released in 1990, this is mostly a clone of the Covox Speech Thing. Unlike the C
 This is a more modern Covox clone, but with stereo support.
 
 ## Parallel-Port DAC Configuration
-By default, the Parallel-Port DAC emulation is disabled. Set it to the desired type using the `lpt_dac` setting as follows:
+By default, the Parallel-Port DAC emulation is disabled. Set it to the desired type using the `lpt_dac` setting.
+The DAC will be connected to a virtual LPT1 port provided by DOSBox Staging.
 ``` ini
 [speaker]
 #             lpt_dac: Type of DAC plugged into the parallel port:
@@ -351,6 +352,9 @@ lpt_dac_filter      = on
  - https://en.wikipedia.org/wiki/Covox_Speech_Thing
  - http://dosdays.co.uk/topics/parallel_port_soundcards.php
  - http://nerdlypleasures.blogspot.com/2014/09/the-mysterious-covox-pc-sound-devices.html
+ - [Mobygames : Covox Speech Thing](https://www.mobygames.com/attribute/sheet/attributeId,43/p,2/)
+ - [Mobygames : Intersound MDO](https://www.mobygames.com/attribute/sheet/attributeId,1860/p)
+ - [Mobygames : Disney Sound Source](https://www.mobygames.com/attribute/sheet/attributeId,44/p,2/)
 ---
 
 [below]: #ultramid-games
