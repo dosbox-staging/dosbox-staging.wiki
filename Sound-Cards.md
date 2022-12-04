@@ -17,6 +17,11 @@
   - [Implementation](#implementation)
   - [Configuration](#innovation-ssi-2001-configuration)
   - [Supported Games](#innovation-ssi-2001-supported-games)
+- [Parallel-Port DAC](#parallel-port-dac)
+  - [Covox Speech Thing](#covox-speech-thing)
+  - [Disney Sound Source](#disney-sound-source)
+  - [Stereo-on-1 DAC](#stereo-on-1-dac)
+  - [Parallel-Port DAC Configuration](#parallel-port-dac-configuration)
 
 </details>
 
@@ -302,6 +307,50 @@ Games that support the Innovation SSI-2001:
 
 [[Top]]
 
+# Parallel-Port DAC
+This is an adaptor which can be attached to the parallel port (aka LPT port) of a PC. Various adaptors were made, including clones. They were comparatively cheap and did not require the user to open the PC to install a sound card.
+
+They only feature a DAC for playing (mostly short) sound samples and speech, and were as such not suited for background music in games.
+
+## Covox Speech Thing
+![image](https://user-images.githubusercontent.com/17701098/205502563-93502994-ab7a-489e-bae4-8711695b788c.png)
+
+This parallel port dongle was released in 1987. It features a 8-bit mono DAC. Although it could in theory do CD quality sound, the sampling rate is limited by a combination of the parallel-port speed and the speed of the CPU. There is no DMA support or buffering, so high sampling rates would require a high-speed CPU, and use a lot of CPU cycles which can not be used by the game for other purposes.
+
+Various clones were produced, and magazines even features schematics such that people could make their own.
+
+One clone that you may find mentioned in the configuration options of some French games is the **Intersound MDO**.
+
+## Disney Sound Source
+![image](https://user-images.githubusercontent.com/17701098/205502926-cfebf763-4801-4db7-932d-24a1eae94beb.png)
+
+Released in 1990, this is mostly a clone of the Covox Speech Thing. Unlike the Covox, it is however limited to 7kHz. But it does add a 16-byte FIFO buffer, making it less timing and CPU sensitive.
+
+## Stereo-on-1 DAC
+This is a more modern Covox clone, but with stereo support.
+
+## Parallel-Port DAC Configuration
+By default, the Parallel-Port DAC emulation is disabled. Set it to the desired type using the `lpt_dac` setting as follows:
+``` ini
+[speaker]
+#             lpt_dac: Type of DAC plugged into the parallel port:
+#                        disney:    Disney Sound Source.
+#                        covox:     Covox Speech Thing.
+#                        ston1:     Stereo-on-1 DAC, in stereo up to 30 kHz.
+#                        none/off:  Don't use a parallel port DAC (default).
+#                      Possible values: none, disney, covox, ston1, off.
+#      lpt_dac_filter: Filter for the LPT DAC audio device(s):
+#                        on:        Filter the output (default).
+#                        off:       Don't filter the output.
+#                        <custom>:  Custom filter definition; see 'sb_filter' for details.
+lpt_dac             = none
+lpt_dac_filter      = on
+```
+
+## References
+ - https://en.wikipedia.org/wiki/Covox_Speech_Thing
+ - http://dosdays.co.uk/topics/parallel_port_soundcards.php
+ - http://nerdlypleasures.blogspot.com/2014/09/the-mysterious-covox-pc-sound-devices.html
 ---
 
 [below]: #ultramid-games
