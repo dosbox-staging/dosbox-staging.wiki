@@ -331,6 +331,8 @@ Games developed for the Covox Speech Thing typically work on a Disney Sound Sour
 ## Stereo-on-1 DAC
 This is a more modern Covox clone, but with stereo support.
 
+It is supported by [ModPlay v2.19b](https://awe.com/mark/dev/modplay.html), an Amiga MOD file player.
+
 ## Parallel-Port DAC Configuration
 By default, the Parallel-Port DAC emulation is disabled. Set it to the desired type using the `lpt_dac` setting.
 The DAC will be connected to a virtual LPT1 port provided by DOSBox Staging.
