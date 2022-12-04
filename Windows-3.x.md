@@ -24,9 +24,19 @@ The best version of Windows to run with DOSBox Staging is currently Windows for 
 
 ![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
 
-****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means maximum mode achieved will be 1600x1200 at 16-bit colours.****
+****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means maximum mode achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
 
-First you need to download S3 Vision964 driver for Windows 3.1x from [this link](https://anttipeltola.eu/misc/964141B5.ZIP) (.ZIP).
+First you need to make sure the DOSBox Staging is configured for emulating the S3 graphics adapter - the configuration file should contain:
+
+```ini
+[dosbox]
+machine  = svga_s3
+vmemsize = 4
+```
+
+Do not set `vmemsize` above 4, or else the Windows driver will malfunction.
+
+Download S3 Vision964 driver for Windows 3.1x from [this link](https://anttipeltola.eu/misc/964141B5.ZIP) (.ZIP).
 
 Uncompress and copy the directory inside your DOSBox directory as `C:\S3_964` for example.
 
@@ -34,27 +44,23 @@ Go into your Windows directory and type SETUP to run Windows setup program.
 
 Use arrow keys to navigate to Display section and press ENTER to continue:
 
-![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres2.png)
+![Windows setup program main screen.](https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png)
 
 Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
 
-![Windows setup program driver selection.](https://anttipeltola.eu/pics/winhighres3.png)
+![Windows setup program driver selection.](https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png)
 
 Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
 
-![Windows driver bundle directory selection.](https://anttipeltola.eu/pics/winhighres4.png)
+![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205486068-452beae5-968c-4e67-9f12-05d3aca27862.png)
 
 Pick desired mode from the list using arrows keys and press ENTER to continue:
 
-![Windows driver bundle S3 driver selection.](https://anttipeltola.eu/pics/winhighres5.png)
+![Windows driver bundle display mode selection.](https://user-images.githubusercontent.com/48332137/205486077-80145c5e-940f-472d-8103-8025f523fdaa.png)
 
-Now exit the Windows setup program by pressing ENTER to continue:
+Now complete the installation and exit the Windows setup program by pressing ENTER:
 
-![Windows setup program main screen.](https://anttipeltola.eu/pics/winhighres6.png)
-
-Type in the directory where you uncompressed the driver bundle. Files will be copied to Windows SYSTEM directory and Setup program will quit:
-
-![Final Windows driver bundle directory selection.](https://anttipeltola.eu/pics/winhighres7.png)
+![Windows setup program final confirmation.](https://user-images.githubusercontent.com/48332137/205486084-9221937e-017b-475b-a38f-5c33b83b780a.png)
 
 Run Windows by typing `WIN`.
 
@@ -79,23 +85,25 @@ Go into your Windows directory and type SETUP to run Windows setup program.
 
 Use arrow keys to navigate to Mouse section and press ENTER to continue:
 
-![win3x-int33-mouse-1](https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png)
+![Windows setup program driver selection.](https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png)
 
 Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
 
-![win3x-int33-mouse-2](https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png)
+![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png)
 
 Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
 
-![win3x-int33-mouse-3](https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png)
+![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png)
 
 Pick the driver from the list using arrows keys and press ENTER to continue:
 
-![win3x-int33-mouse-4](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
+![[Windows driver bundle mouse driver selection.](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
 
-Now complete the installation and exit the Windows setup program by pressing ENTER to continue:
+Now complete the installation and exit the Windows setup program by pressing ENTER:
 
-![win3x-int33-mouse-5](https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png)
+![Windows setup program final confirmation.](https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png)
+
+Run Windows by typing `WIN`.
 
 [[Top]]
 
