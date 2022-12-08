@@ -97,7 +97,7 @@ Type in the directory where you uncompressed the driver bundle and press ENTER t
 
 Pick the driver from the list using arrows keys and press ENTER to continue:
 
-![[Windows driver bundle mouse driver selection.](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
+![Windows driver bundle mouse driver selection.](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
 
 Now complete the installation and exit the Windows setup program by pressing ENTER:
 
