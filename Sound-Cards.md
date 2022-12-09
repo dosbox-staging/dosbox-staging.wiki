@@ -78,6 +78,19 @@ Release in June 1992. Backward compatible with the **Sound Blaster Pro 2**. It u
 This is the default sound card emulated by DOSBox Staging.
 
 ## SB Configuration
+DOSBox defaults to the following default settings, regardless of Sound Blaster card emulated:
+- IO Base             = 220
+- IRQ                 = 7
+- DMA                 = 1
+- High DMA            = 5
+
+This is important, as some games will ask for one or more of these settings during installation or startup, and providing the wrong values can result in no-sound, hanging sounds or crashes.
+
+Some games also require a driver or library to be present. See the [Sound Driver pack](https://www.vogons.org/viewtopic.php?f=33&t=76607p) for more details.
+
+<details>
+  <summary>Click to expand</summary>
+
 ```
 [sblaster]
 #              sbtype: Type of Sound Blaster to emulate. 'gb' is Game Blaster.
@@ -138,6 +151,13 @@ sb_filter_always_on = false
 opl_filter          = auto
 cms_filter          = on
 ```
+
+</details>
+
+## References
+- https://en.wikipedia.org/wiki/Sound_Blaster
+- http://dosdays.co.uk/topics/sb_sbpro.php
+- http://nerdlypleasures.blogspot.com/2010/06/issues-with-sound-blasters.html
 
 ---
 # Gravis UltraSound
