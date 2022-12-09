@@ -295,7 +295,7 @@ Refer to the [HMI setup with GUS] section for a solution should your GUS card no
 
 ---
 # IBM PCjr
-Released in March 1984, the IBM PCjr featured a TI SN76496 sound chip with 3 channels, plus one noise channel of mono FM sound.
+Released in March 1984, the IBM PCjr features a TI SN76496 sound chip with 3 channels, plus one noise channel of mono FM sound.
 
 The PCjr was only on the market for roughly a year, before it was discontinued due to poor sales.
 
