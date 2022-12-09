@@ -62,16 +62,23 @@ Released in October 1991, it upgrades the DAC to support up-to 44kHz samples, an
 This card can be emulated, including Game Blaster emulation, by setting `sbtype=sb2` in the DOSBox config file.
 
 ## Sound Blaster Pro
-Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0), and software mixer support. The main feature though was that it provided dual Yamaha OPL2 chips for Stereo FM sound.
+Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0), and software mixer support. 
 
-NOTE: Backward compatibility with the Game Blaster was dropped from this point forwards.
+One of its main feature though was that it provided dual Yamaha OPL2 chips for Stereo FM sound. Some games known to support it:
+
+- [Formula 1 Grand Prix (aka World Circuit)](https://www.mobygames.com/game/dos/world-circuit)
+- [F-15 Strike Eagle III](https://www.mobygames.com/game/dos/f-15-strike-eagle-iii)
+- [Hi-Octane](https://www.mobygames.com/game/dos/hi-octane)
+- [Ultima Underworld](https://www.mobygames.com/game/dos/ultima-underworld-the-stygian-abyss)
+
+NOTE: Backward compatibility with the Game Blaster was dropped from this point onwards.
 
 This card can be emulated by setting `sbtype=sbpro1` in the DOSBox config file.
 
 ## Sound Blaster Pro 2
 Released in late 1991. It is functionally the same as the earlier Sound Blaster Pro with one key difference. Instead of dual Yamaha OPL2 chips for stereo FM sound, it used a single Yamaha OPL3 chip for equivalent functionality.
 
-However, software written for the dual OPL2 chips of the SB Pro 1 will not sound properly on a SB Pro 2 (or vice-versa).
+NOTE: Software written for the dual OPL chips of the SB Pro 1 will not sound properly on a SB Pro 2 (or vice-versa). As such it is important that the right SB Pro card is emulated for the game.
 
 This card can be emulated by setting `sbtype=sbpro2` in the DOSBox config file.
 
