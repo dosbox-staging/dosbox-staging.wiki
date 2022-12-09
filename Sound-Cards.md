@@ -1,6 +1,14 @@
 <details>
   <summary>Table of index (click to expand)</summary>
 
+- [Creative Labs](#creative-labs)
+  - [Game Blaster](#game-blaster)
+  - [Sound Blaster 1.x](#sound-blaster-1.x)
+  - [Sound Blaster 2.0](#sound-blaster-2.0)
+  - [Sound Blaster Pro](#sound-blaster-Pro)
+  - [Sound Blaster Pro 2](#sound-blaster-Pro-2)
+  - [Sound Blaster 16](#sound-blaster-16)
+  - [Configuration](#sb-configuration)
 - [Gravis UltraSound](#gravis-ultrasound)
   - [Benefits](#benefits)
   - [Types of Supported Game Audio](#types-of-supported-game-audio)
@@ -21,9 +29,119 @@
   - [Covox Speech Thing](#covox-speech-thing)
   - [Disney Sound Source](#disney-sound-source)
   - [Stereo-on-1 DAC](#stereo-on-1-dac)
-  - [Parallel-Port DAC Configuration](#parallel-port-dac-configuration)
+  - [Configuration](#parallel-port-dac-configuration)
 
 </details>
+
+---
+# Creative Labs
+
+## Game Blaster
+Released in 1987 as the **Creative Music System** or CMS, and subsequently re-branded as the Game Blaster.
+
+It features dual Philips SAA-1099 sound chips allowing for 6-channels of FM stereo sound.
+
+This card can be emulated by setting `sbtype=gb` in the config file.
+
+## Sound Blaster 1.x
+Released in 1989 as the **Sound Blaster**, it features full backward compatibility with both the **AdLib Music Synthesizer Card** (with its 9-channel FM mono sound) and the **Game Blaster**. In addition, it adds an 8bit DAC up-to 22kHz for sound effect and speech samples.
+
+A year later, a cost-reduced **Sound Blaster 1.5** was released, which made the Game Blaster compatibility optional (the customer could purchase a upgrade kit to restore the functionality).
+
+This card became very popular and is therefore supported by many DOS games of the era.
+
+This card can be emulated by setting `sbtype=sb1` in the DOSBox config file.
+
+NOTE: Game Blaster emulation is always present when emulating a SB 1.5
+
+
+## Sound Blaster 2.0
+Released in October 1991, it upgrades the DAC to support up-to 44kHz samples, but otherwise is basically the same as the earlier Sound Blaster 1.5 card.
+
+This card can be emulated by setting `sbtype=sb2` in the DOSBox config file.
+
+NOTE: Game Blaster emulation is always present when emulating a SB 2.0
+
+## Sound Blaster Pro
+Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0). The main feature though was that it provided dual Yamaha OPL2 chips for Stereo FM sound.
+
+NOTE: Backward compatibility with the Game Blaster was dropped from this point forwards.
+
+This card can be emulated by setting `sbtype=sbpro1` in the DOSBox config file.
+
+## Sound Blaster Pro 2
+Released in late 1991. It is mostly the same as the earlier Sound Blaster Pro with one key difference. Instead of dual Yamaha OPL2 chips for stereo FM sound, it used a single Yamaha OPL3 chip for the same functionality.
+
+However, software written for the dual OPL2 chips of the SB Pro 1 will not sound properly on a SB Pro 2 (or vice-versa).
+
+This card can be emulated by setting `sbtype=sbpro2` in the DOSBox config file.
+
+## Sound Blaster 16
+Release in June 1992. Backward compatible with the **Sound Blaster Pro 2**. It upgrades the DAC from 8bit to 16bit, allowing for true CD quality samples.
+
+This is the default sound card emulated by DOSBox Staging.
+
+## SB Configuration
+```
+[sblaster]
+#              sbtype: Type of Sound Blaster to emulate. 'gb' is Game Blaster.
+#                      Possible values: sb1, sb2, sbpro1, sbpro2, sb16, gb, none.
+#              sbbase: The IO address of the Sound Blaster.
+#                      Possible values: 220, 240, 260, 280, 2a0, 2c0, 2e0, 300.
+#                 irq: The IRQ number of the Sound Blaster.
+#                      Possible values: 7, 5, 3, 9, 10, 11, 12.
+#                 dma: The DMA number of the Sound Blaster.
+#                      Possible values: 1, 5, 0, 3, 6, 7.
+#                hdma: The High DMA number of the Sound Blaster.
+#                      Possible values: 1, 5, 0, 3, 6, 7.
+#             sbmixer: Allow the Sound Blaster mixer to modify the DOSBox mixer.
+#            sbwarmup: Silence initial DMA audio after card power-on, in milliseconds.
+#                      This mitigates pops heard when starting many SB-based games.
+#                      Reduce this if you notice intial playback is missing audio.
+#             oplmode: Type of OPL emulation. On 'auto' the mode is determined by 'sbtype'.
+#                      All OPL modes are AdLib-compatible, except for 'cms'.
+#                      Possible values: auto, cms, opl2, dualopl2, opl3, opl3gold, none.
+#           sb_filter: Type of filter to emulate for the Sound Blaster digital sound output:
+#                        auto:      Use the appropriate filter determined by 'sbtype'.
+#                        sb1, sb2, sbpro1, sbpro2, sb16:
+#                                   Use the filter of this Sound Blaster model.
+#                        modern:    Use linear interpolation upsampling that acts as a low-pass
+#                                   filter; this is the legacy DOSBox behaviour (default).
+#                        off:       Don't filter the output.
+#                        <custom>:  One or two custom filters in the following format:
+#                                     TYPE ORDER FREQ
+#                                   Where TYPE can be 'hpf' (high-pass) or 'lpf' (low-pass),
+#                                   ORDER is the order of the filter from 1 to 16
+#                                   (1st order = 6dB/oct slope, 2nd order = 12dB/oct, etc.),
+#                                   and FREQ is the cutoff frequency in Hz. Examples:
+#                                      lpf 2 12000
+#                                      hpf 3 120 lfp 1 6500
+# sb_filter_always_on: Force the Sound Blaster filter to be always on
+#                      (disallow programs from turning the filter off).
+#          opl_filter: Type of filter to emulate for the Sound Blaster OPL output:
+#                        auto:      Use the appropriate filter determined by 'sbtype' (default).
+#                        sb1, sb2, sbpro1, sbpro2, sb16:
+#                                   Use the filter of this Sound Blaster model.
+#                        off:       Don't filter the output.
+#                        <custom>:  Custom filter definition; see 'sb_filter' for details.
+#          cms_filter: Filter for the Sound Blaster CMS output:
+#                        on:        Filter the output (default).
+#                        off:       Don't filter the output.
+#                        <custom>:  Custom filter definition; see 'sb_filter' for details.
+
+sbtype              = sb16
+sbbase              = 220
+irq                 = 7
+dma                 = 1
+hdma                = 5
+sbmixer             = true
+sbwarmup            = 100
+oplmode             = auto
+sb_filter           = modern
+sb_filter_always_on = false
+opl_filter          = auto
+cms_filter          = on
+```
 
 ---
 # Gravis UltraSound
@@ -307,6 +425,7 @@ Games that support the Innovation SSI-2001:
 
 [[Top]]
 
+---
 # Parallel-Port DAC
 This is an adaptor which can be attached to the parallel printer port (aka LPT port) of a PC. Various adaptors were made, including clones. They were comparatively cheap and did not require the user to open the PC to install a sound card.
 
