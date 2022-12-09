@@ -61,6 +61,8 @@ Released in October 1991, it upgrades the DAC to support up-to 44kHz samples, an
 
 This card can be emulated, including Game Blaster emulation, by setting `sbtype=sb2` in the DOSBox config file.
 
+NOTE: This was the last Sound Blaster card to provide backward compatibility with the Game Blaster.
+
 ## Sound Blaster Pro
 Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0), and software mixer support. 
 
@@ -70,8 +72,6 @@ One of its main feature though was that it provided dual Yamaha OPL2 chips for S
 - [F-15 Strike Eagle III](https://www.mobygames.com/game/dos/f-15-strike-eagle-iii)
 - [Hi-Octane](https://www.mobygames.com/game/dos/hi-octane)
 - [Ultima Underworld](https://www.mobygames.com/game/dos/ultima-underworld-the-stygian-abyss)
-
-NOTE: Backward compatibility with the Game Blaster was dropped from this point onwards.
 
 This card can be emulated by setting `sbtype=sbpro1` in the DOSBox config file.
 
