@@ -358,7 +358,7 @@ Games known to have decent PS/1 Audio music and DAC sound effects include:
 - Hoyle Classic Card Games
 - King’s Quest V and VI
 - Leather Goddesses of Phobos! 2
-- Leisure Suit Larry 1, 5, and 6
+- Leisure Suit Larry 1 (1991), 5, and 6
 - Lost Secret of the Rainforest
 - The Manhole: New and Enhanced
 - Mixed Up Fairy Tales
