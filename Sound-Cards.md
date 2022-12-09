@@ -88,6 +88,8 @@ This is important, as some games will ask for one or more of these settings duri
 
 Some games also require a driver or library to be present. See the [Sound Driver pack](https://www.vogons.org/viewtopic.php?f=33&t=76607p) for more details.
 
+DOSBox Staging allows you to set the mixer levels before starting a game using the `mixer` command. However, starting with the SB Pro 1 and SB 2.0 cards, a software controlled mixer was added. Meaning that games can alter the various levels themselves. In some cases that may not produce the desired effect (e.g. voice samples too low compared to background music). If you want to disable this, set `sbmixer=false` in the dosbox config file.
+
 <details>
   <summary>Click to expand</summary>
 
