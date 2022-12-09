@@ -80,7 +80,7 @@ NOTE: Tandy sold an OEM version of this card as the **Tandy Sound Blaster Pro 16
 This card can be emulated by setting `sbtype=sbpro1` in the DOSBox config file.
 
 ## Sound Blaster Pro 2
-Released in late 1991. It is functionally the same as the earlier Sound Blaster Pro with one key difference. Instead of dual Yamaha OPL2 chips for stereo FM sound, it used a single Yamaha OPL3 chip for equivalent functionality.
+Released in late 1991. It is functionally the same as the earlier Sound Blaster Pro with one key difference. Instead of dual Yamaha OPL2 chips for stereo FM sound, it uses a single Yamaha OPL3 chip for equivalent functionality.
 
 NOTE: Software written for the dual OPL chips of the SB Pro 1 will not sound properly on a SB Pro 2 (or vice-versa). As such it is important that the right SB Pro card is emulated for the game.
 
