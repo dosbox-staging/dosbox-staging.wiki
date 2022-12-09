@@ -66,7 +66,7 @@ NOTE: This was the last Sound Blaster card to provide backward compatibility wit
 ## Sound Blaster Pro
 Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0), and software mixer support. 
 
-One of its main feature though was that it provided dual Yamaha OPL2 chips for Stereo FM sound. Some games known to support it:
+One of its main feature though is that it provided dual Yamaha OPL2 chips for Stereo FM sound. Some games known to support it:
 
 - [Formula 1 Grand Prix (aka World Circuit)](https://www.mobygames.com/game/dos/world-circuit)
 - [F-15 Strike Eagle III](https://www.mobygames.com/game/dos/f-15-strike-eagle-iii)
