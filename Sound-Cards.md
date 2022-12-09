@@ -17,9 +17,10 @@
     - [UltraMID Games](#ultramid-games)
       - [Procedure](#procedure)
   - [HMI setup detection issue](#hmi-setup-detection-issue)
+- [IBM PCjr](#ibm-pcjr)
+  - [Configuration](#pcjr-configuration)
 - [IBM PS/1](#ibm-ps1)
   - [Configuration](#ps1-configuration)
-  - [Supported Games](#ps1-supported-games)
 - [Innovation SSI 2001](#innovation-ssi-2001)
   - [Reproductions](#reproductions)
   - [Implementation](#implementation)
@@ -30,6 +31,8 @@
   - [Disney Sound Source](#disney-sound-source)
   - [Stereo-on-1 DAC](#stereo-on-1-dac)
   - [Configuration](#parallel-port-dac-configuration)
+- [Tandy 1000](#tandy-1000)
+  - [Configuration](#tandy-configuration)
 
 </details>
 
@@ -291,6 +294,19 @@ Refer to the [HMI setup with GUS] section for a solution should your GUS card no
 [[Top]]
 
 ---
+# IBM PCjr
+Released in March 1984, the IBM PCjr featured a TI SN76496 sound chip with 3 channels, plus one noise channel of mono FM sound.
+
+The PCjr was only on the market for roughly a year, before it was discontinued due to poor sales.
+
+## PCjr Configuration
+PCjr emulation is enabled by setting `machine=pcjr` in the dosbox config file. This will simultaneously also enable PCjr video emulation.
+
+## References
+- https://en.wikipedia.org/wiki/IBM_PCjr
+- https://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html
+- [MobyGames - Games with PCjr and Tandy sound support](https://www.mobygames.com/attribute/sheet/attributeId,32/)
+---
 # IBM PS/1
 
 The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 line of computers. 
@@ -496,8 +512,27 @@ lpt_dac_filter      = on
  - [Mobygames : Covox Speech Thing](https://www.mobygames.com/attribute/sheet/attributeId,43/p,2/)
  - [Mobygames : Intersound MDO](https://www.mobygames.com/attribute/sheet/attributeId,1860/p)
  - [Mobygames : Disney Sound Source](https://www.mobygames.com/attribute/sheet/attributeId,44/p,2/)
----
 
+---
+# Tandy 1000
+Released in November 1984, the Tandy 1000 began as a clone of the IBM PCjr. It featured a similar TI SN76489 sound chip with 3 channels, plus one noise channel of mono FM sound.
+
+Although there are some incompatibilities, many games supporting the IBM PCjr sound and video, also work on the Tandy 1000.
+
+Tandy released many revisions of the Tandy 1000. Later revisions, like the Tandy 1000 SL, TL, TLX, RL and RLX models added an 8bit DAC, up-to 22kHz for digital sample sounds. Few games however support the Tandy DAC.
+
+## Tandy Configuration
+Tandy emulation is enabled by setting `machine=tandy` in the dosbox config file. This will simultaneously also enable Tandy video emulation.
+
+NOTE: Emulation of the Tandy DAC is only enabled if `sbtype=none` in the dosbox config file, due to resource conflicts.
+
+## References
+- https://en.wikipedia.org/wiki/Tandy_1000
+- https://www.dosdays.co.uk/computers/Tandy%201000/tandy1000.php
+- [MobyGames - Games with Tandy FM support](https://www.mobygames.com/attribute/sheet/attributeId,32/)
+- [MobyGames - Games with Tandy DAC support](https://www.mobygames.com/attribute/sheet/attributeId,33/)
+
+---
 [below]: #ultramid-games
 [by Fagear]: https://www.vogons.org/viewtopic.php?p=759708#p759708
 [by jmk]: https://www.vogons.org/viewtopic.php?p=132826#p132826
