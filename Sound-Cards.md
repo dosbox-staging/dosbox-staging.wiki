@@ -524,7 +524,28 @@ Tandy released many revisions of the Tandy 1000. Later revisions, like the Tandy
 ## Tandy Configuration
 Tandy emulation is enabled by setting `machine=tandy` in the dosbox config file. This will simultaneously also enable Tandy video emulation.
 
+Alternatively, Tandy sound emulation can be enabled for other `machine=` options using the `tandy=on` setting. But this only works for games that do not try to auto-detect a Tandy 1000 machine.
+
 NOTE: Emulation of the Tandy DAC is only enabled if `sbtype=none` in the dosbox config file, due to resource conflicts.
+
+```
+[speaker]
+#               tandy: Enable Tandy Sound System emulation.
+#                      For 'auto', emulation is present only if machine is set to 'tandy'.
+#                      Possible values: auto, on, off.
+#        tandy_filter: Filter for the Tandy synth output:
+#                        on:        Filter the output (default).
+#                        off:       Don't filter the output.
+#                        <custom>:  Custom filter definition; see 'sb_filter' for details.
+#    tandy_dac_filter: Filter for the Tandy DAC output:
+#                        on:        Filter the output (default).
+#                        off:       Don't filter the output.
+#                        <custom>:  Custom filter definition; see 'sb_filter' for details.
+
+tandy               = auto
+tandy_filter        = on
+tandy_dac_filter    = on
+```
 
 ## References
 - https://en.wikipedia.org/wiki/Tandy_1000
