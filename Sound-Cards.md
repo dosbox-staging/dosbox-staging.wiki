@@ -37,9 +37,9 @@
 # Creative Labs
 
 ## Game Blaster
-Released in 1987 as the **Creative Music System** or CMS, and subsequently re-branded as the Game Blaster.
+Released in August 1987 as the **Creative Music System** or **C/MS**, and subsequently re-branded as the Game Blaster.
 
-It features dual Philips SAA-1099 sound chips allowing for 6-channels of FM stereo sound.
+It features dual Philips SAA-1099 sound chips allowing for 6-channels, plus one noise channel of FM stereo sound.
 
 This card can be emulated by setting `sbtype=gb` in the config file.
 
