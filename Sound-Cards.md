@@ -73,7 +73,7 @@ One of its main feature though is that it provided dual Yamaha OPL2 chips for St
 - [Hi-Octane](https://www.mobygames.com/game/dos/hi-octane)
 - [Ultima Underworld](https://www.mobygames.com/game/dos/ultima-underworld-the-stygian-abyss)
 
-This is also the only card supported by **Microsoft Windows 3.0a with Multimedia Extensions**.
+This is also the only card supported by the known OEM releases of **Microsoft Windows 3.0a with Multimedia Extensions**.
 
 This card can be emulated by setting `sbtype=sbpro1` in the DOSBox config file.
 
