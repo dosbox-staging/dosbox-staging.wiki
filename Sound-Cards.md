@@ -50,17 +50,13 @@ A year later, a cost-reduced **Sound Blaster 1.5** was released, which made the 
 
 This card became very popular and is therefore supported by many DOS games of the era.
 
-This card can be emulated by setting `sbtype=sb1` in the DOSBox config file.
-
-NOTE: Game Blaster emulation is always present when emulating a SB 1.5
+This card can be emulated, including Game Blaster emulation, by setting `sbtype=sb1` in the DOSBox config file.
 
 
 ## Sound Blaster 2.0
 Released in October 1991, it upgrades the DAC to support up-to 44kHz samples, but otherwise is basically the same as the earlier Sound Blaster 1.5 card.
 
-This card can be emulated by setting `sbtype=sb2` in the DOSBox config file.
-
-NOTE: Game Blaster emulation is always present when emulating a SB 2.0
+This card can be emulated, including Game Blaster emulation, by setting `sbtype=sb2` in the DOSBox config file.
 
 ## Sound Blaster Pro
 Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0). The main feature though was that it provided dual Yamaha OPL2 chips for Stereo FM sound.
@@ -70,7 +66,7 @@ NOTE: Backward compatibility with the Game Blaster was dropped from this point f
 This card can be emulated by setting `sbtype=sbpro1` in the DOSBox config file.
 
 ## Sound Blaster Pro 2
-Released in late 1991. It is mostly the same as the earlier Sound Blaster Pro with one key difference. Instead of dual Yamaha OPL2 chips for stereo FM sound, it used a single Yamaha OPL3 chip for the same functionality.
+Released in late 1991. It is mostly the same as the earlier Sound Blaster Pro with one key difference. Instead of dual Yamaha OPL2 chips for stereo FM sound, it used a single Yamaha OPL3 chip for equivalent functionality.
 
 However, software written for the dual OPL2 chips of the SB Pro 1 will not sound properly on a SB Pro 2 (or vice-versa).
 
