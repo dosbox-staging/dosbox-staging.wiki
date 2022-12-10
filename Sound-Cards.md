@@ -1,4 +1,4 @@
-DOSBox supports a wide range of sound cards that could be found in PCs of the era. DOSBox defaults to the **Sound Blaster 16**, which is (mostly) backward compatible with earlier Sound Blaster models, as well as the popular AdLib sound card.
+DOSBox Staging supports a wide range of sound cards that could be found in PCs of the era. DOSBox defaults to the **Sound Blaster 16**, which is (mostly) backward compatible with earlier Sound Blaster models, as well as the popular AdLib sound card.
 
 NOTE: DOSBox only supports sound output. Any sound input capabilities these sound cards have, are not supported.
 
@@ -50,7 +50,7 @@ NOTE: DOSBox only supports sound output. Any sound input capabilities these soun
 ## AdLib Music Synthesizer Card
 Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono FM sound.
 
-It was the first successful PC sound card and is supported by many games of the era. Part of it's success was that it is a simple design that was easy to clone, as demonstrated by the Creative Labs Sound Blaster cards which quickly took over the market.
+Often referred to simply as 'adlib'. It was the first successful PC sound card, and is supported by many games of the era. Part of it's success was that it is a simple design that was easy to clone, as demonstrated by the Creative Labs Sound Blaster cards which quickly took over the market.
 
 NOTE: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound Driver pack](https://www.vogons.org/viewtopic.php?f=33&t=76607p) for details.
 
