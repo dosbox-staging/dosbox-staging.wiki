@@ -50,7 +50,7 @@ NOTE: DOSBox only supports sound output. Any sound input capabilities these soun
 ## AdLib Music Synthesizer Card
 Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono FM sound.
 
-It was the first successful PC sound card and is supported by many games of the era. Part of it's success was that it was a simple design that was easy to clone, as demonstrated by the Creative Labs Sound Blaster cards which quickly took over the market.
+It was the first successful PC sound card and is supported by many games of the era. Part of it's success was that it is a simple design that was easy to clone, as demonstrated by the Creative Labs Sound Blaster cards which quickly took over the market.
 
 NOTE: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound Driver pack](https://www.vogons.org/viewtopic.php?f=33&t=76607p) for details.
 
