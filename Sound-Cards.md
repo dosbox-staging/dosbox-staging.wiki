@@ -139,6 +139,8 @@ Release in June 1992. Backward compatible with the **Sound Blaster Pro 2**. It u
 
 This is the default sound card emulated by DOSBox Staging.
 
+NOTE: There are also variations of the SB16 with an ASP (Advanced Signal Processor), also known as the CSP (Creative Signal Processor). Only a subset of the ASP functionality is implemented in DOSBox Staging. In general, you should not expect programs using the ASP to work properly.
+
 ## SB Configuration
 DOSBox defaults to the following default settings, regardless of Sound Blaster card emulated:
 - IO Base             = 220
