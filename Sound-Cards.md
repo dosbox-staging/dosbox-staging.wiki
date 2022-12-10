@@ -56,8 +56,9 @@ NOTE: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound 
 
 ## AdLib Gold 1000
 Released in late 1992, and based on the Yamaha OPL3 chip, providing 18 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
+It only provides backward compatibility with the original AdLib card, not with the popular Sound Blasters.
 
-While an excellent card at the time, it was beaten by the popular Sound Blaster cards. Ad Lib filed for bankruptcy shortly after. The SB16 provides backward compatibility with previous Sound Blaster cards, in addition to the original AdLib. While the AdLib Gold only has original AdLib backward compatibility.
+While an excellent card at the time, it was beaten by the popular Sound Blaster cards and their clones. Ad Lib filed for bankruptcy shortly after.
 
 ## Configuration
 DOSBox does not provide true Adlib modes at this time, but as the original **AdLib Music Synthesizer Card** is very simple, it can be emulated using the following config settings:
@@ -68,7 +69,7 @@ sbtype=none
 oplmode=opl2
 ```
 
-Emulation of the **AdLib Gold 1000** is currently very limited, right now only the special OPL3 configuration it used is emulated. No support for either the DAC or it's add-modules like the surround-sound DSP.
+Emulation of the **AdLib Gold 1000** is currently very limited, right now only the special OPL3 configuration it used is emulated. No support for either the DAC or it's add-on modules like the surround-sound DSP.
 
 ```ini
 [sblaster]
