@@ -61,7 +61,7 @@ It only provides backward compatibility with the original AdLib card, not with t
 While an excellent card at the time, it was beaten by the popular Sound Blaster cards and their clones. Ad Lib filed for bankruptcy shortly after.
 
 ## Configuration
-DOSBox does not provide true Adlib modes at this time, but as the original **AdLib Music Synthesizer Card** is very simple, it can be emulated using the following config settings:
+DOSBox does not provide true AdLib modes at this time, but as the original **AdLib Music Synthesizer Card** is very simple, it can be emulated using the following config settings:
 
 ```ini
 [sblaster]
