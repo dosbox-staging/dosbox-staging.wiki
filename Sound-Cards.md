@@ -5,6 +5,10 @@ NOTE: DOSBox only supports sound output. Any sound input capabilities these soun
 <details>
   <summary>Table of index (click to expand)</summary>
 
+- [Ad Lib](#ad-lib)
+  - [AdLib Music Synthesizer Card](#adlib-music-synthesizer-card)
+  - [AdLib Gold 1000](#adlib-gold-1000)
+  - [Configuration](#adlib-configuration)
 - [Creative Labs](#creative-labs)
   - [Game Blaster](#game-blaster)
   - [Sound Blaster 1.x](#sound-blaster-1.x)
@@ -39,6 +43,45 @@ NOTE: DOSBox only supports sound output. Any sound input capabilities these soun
   - [Configuration](#tandy-configuration)
 
 </details>
+
+---
+# Ad Lib
+
+## AdLib Music Synthesizer Card
+Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono FM sound.
+
+It was the first successful PC sound card and is supported by many games of the era. Part of it's success was that it was a simple design that was easy to clone, as demonstrated by the Creative Labs Sound Blaster cards which quickly took over the market.
+
+NOTE: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound Driver pack](https://www.vogons.org/viewtopic.php?f=33&t=76607p) for details.
+
+## AdLib Gold 1000
+Released in late 1992, and based on the Yamaha OPL3 chip, providing 18 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
+
+While an excellent card at the time, it was beaten by the popular Sound Blaster cards. Ad Lib filed for bankruptcy shortly after. The SB16 provides backward compatibility with previous Sound Blaster cards, in addition to the original AdLib. While the AdLib Gold only has original AdLib backward compatibility.
+
+## Configuration
+DOSBox does not provide true Adlib modes at this time, but as the original **AdLib Music Synthesizer Card** is very simple, it can be emulated using the following config settings:
+
+```ini
+[sblaster]
+sbtype=none
+oplmode=opl2
+```
+
+Emulation of the **AdLib Gold 1000** is currently very limited, right now only the special OPL3 configuration it used is emulated. No support for either the DAC or it's add-modules like the surround-sound DSP.
+
+```ini
+[sblaster]
+sbtype=none
+oplmode=opl3gold
+```
+## References
+- https://en.wikipedia.org/wiki/Ad_Lib,_Inc.
+- https://www.dosdays.co.uk/topics/Manufacturers/adlib.php
+- http://www.vgmpf.com/Wiki/index.php/AdLib_Gold_1000
+- https://168-168-never.blogspot.com/2021/03/the-adlib-gold-experience.html
+- [MobyGames - Games with AdLib sound support](https://www.mobygames.com/attribute/sheet/attributeId,21/)
+- [MobyGames - Games with AdLib Gold sound support](https://www.mobygames.com/attribute/sheet/attributeId,76/p,2/)
 
 ---
 # Creative Labs
@@ -111,7 +154,7 @@ DOSBox Staging allows you to set the mixer levels before starting a game using t
 <details>
   <summary>Click to expand</summary>
 
-```
+```ini
 [sblaster]
 #              sbtype: Type of Sound Blaster to emulate. 'gb' is Game Blaster.
 #                      Possible values: sb1, sb2, sbpro1, sbpro2, sb16, gb, none.
@@ -499,11 +542,12 @@ Games developed for the Covox Speech Thing typically work on a Disney Sound Sour
 ## Stereo-on-1 DAC
 This is a more modern Covox clone, but with stereo support.
 
-It is supported by [ModPlay v2.19b](https://awe.com/mark/dev/modplay.html), an Amiga MOD file player.
+It is supported by [ModPlay v2](https://awe.com/mark/dev/modplay.html), an Amiga MOD file player.
 
 ## Parallel-Port DAC Configuration
 By default, the Parallel-Port DAC emulation is disabled. Set it to the desired type using the `lpt_dac` setting.
 The DAC will be connected to a virtual LPT1 port provided by DOSBox Staging.
+
 ``` ini
 [speaker]
 #             lpt_dac: Type of DAC plugged into the parallel port:
@@ -543,7 +587,7 @@ Alternatively, Tandy sound emulation can be enabled for other `machine=` options
 
 NOTE: Emulation of the Tandy DAC is only enabled if `sbtype=none` in the dosbox config file, due to resource conflicts.
 
-```
+```ini
 [speaker]
 #               tandy: Enable Tandy Sound System emulation.
 #                      For 'auto', emulation is present only if machine is set to 'tandy'.
