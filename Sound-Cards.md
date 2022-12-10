@@ -69,7 +69,7 @@ sbtype=none
 oplmode=opl2
 ```
 
-Emulation of the **AdLib Gold 1000** is currently very limited, right now only the special OPL3 configuration it used is emulated. No support for either the DAC or it's add-on modules like the surround-sound DSP.
+Emulation of the **AdLib Gold 1000** is currently very limited, right now only the special OPL3 configuration it uses is emulated. No support for either the DAC or it's add-on modules like the surround-sound DSP.
 
 ```ini
 [sblaster]
