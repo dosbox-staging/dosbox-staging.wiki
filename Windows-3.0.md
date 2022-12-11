@@ -19,7 +19,7 @@ A minor **Windows 3.0a** update was released in December 1990 which fixed some i
 ## Windows 3.0 Multimedia Edition
 In October 1991, Microsoft made an **OEM only** release of **Windows 3.0a with Multimedia Extensions**, also known as Windows 3.0a Multimedia Edition. It was not available as a stand-alone release.
 
-The Multimedia Edition, in addition to any OEM customisations feature:
+The Multimedia Edition, in addition to any OEM customisation features:
 - Support for digital audio files
 - Support for MIDI devices
 - Support for screensavers
