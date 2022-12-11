@@ -5,6 +5,7 @@
 - [Running Windows 3.1x in high resolutions](#running-windows-31x-in-high-resolutions)
 - [Improved Windows 3.1x mouse driver](#improved-windows-31x-mouse-driver)
 - [Setting up native Windows networking](#setting-up-native-windows-networking)
+- [Localization and Windows 3.1x](#localization-and-windows-31x)
 
 </details>
 
@@ -128,6 +129,35 @@ C:\WINDOWS\NET START
 ```
 
 Now you just have to run `NETSTART.BAT` to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with `AUTOEXEC.BAT` may cause problems with games like Crusader: No Remorse for example.
+
+[[Top]]
+
+---
+# Localization and Windows 3.1x
+
+## Code page mismatch
+
+Sometimes you might want to use DOSBox Staging using a different code page than expected by your version of Windows. It might cause issues with the installer:
+
+![Windows installer complaining about code page mismatch.](https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png)
+
+In such case, you can use the `KEYB` command to set the proper code page before running the installer, for example:
+
+```
+keyb us 437
+```
+
+You can find the list of supported keyboard layout and code pages in the documentation:
+- [list of code pages](https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT)
+- [list of keyboard layouts](https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-keyboard/DOC/LAYOUTS.TXT)
+
+Another possible issue (often happens in localized Windows versions, Windows for Central and Eastern Europe, and possibly others) is Windows trying to upgrade the DOS to add support for missing code page:
+
+![Windows trying to add support for missing code page.](https://user-images.githubusercontent.com/48332137/206917358-0a6c1821-5c02-4021-9d08-979c7aafb9d3.png)
+
+Do not allow this to proceed, it won't work correctly with DOSBox Staging built-in DOS. Click the Exit button (or whatever it is called in your localized version), afterwards remove this tool from the StartUp (might have different name in localized Windows) group:
+
+![Removal of unnecessary tool from the StartUp group.](https://user-images.githubusercontent.com/48332137/206917477-cbac693f-5052-437b-a34c-198a274ff9d5.png)
 
 [[Top]]
 
