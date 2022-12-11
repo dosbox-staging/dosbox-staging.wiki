@@ -54,7 +54,7 @@ Windows 3.0 does not really support sound. It only supports the PC Speaker, and 
 
 Some early Windows games will directly access the PC Speaker, without a driver, to get more complex sounds.
 
-In addition, it is possible to install early versions of [Sound Blaster software for Windows 3.0](http://files.mpoli.fi/hardware/SOUND/CLABS/WIN30.ZIP), which provides its own proprietary sound API, to allow the included Jukebox and Mixer to access the hardware.
+In addition, it is possible to install early versions of [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP), which provides its own proprietary sound API, to allow the included Jukebox and Mixer to access the hardware.
 
 ## Multimedia Edition
 The known editions only work properly with a **Sound Blaster Pro**, so be sure to set-up your dosbox config with `sbtype=sbpro1`. There are no known drivers for other sound cards, and this edition is incompatible with Sound Blaster drivers for other Windows versions.
