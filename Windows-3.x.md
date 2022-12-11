@@ -41,6 +41,8 @@ Download S3 Vision964 driver for Windows 3.1x from [this link](https://anttipelt
 
 Uncompress and copy the directory inside your DOSBox directory as `C:\S3_964` for example.
 
+If you are using a localized version of Windows, check the [Driver installation overriding fonts](#driver-installation-overriding-fonts) chapter now.
+
 Go into your Windows directory and type SETUP to run Windows setup program.
 
 Use arrow keys to navigate to Display section and press ENTER to continue:
@@ -158,6 +160,14 @@ Another possible issue (often happens in localized Windows versions, Windows for
 Do not allow this to proceed, it won't work correctly with DOSBox Staging built-in DOS. Click the Exit button (or whatever it is called in your localized version), afterwards remove this tool from the StartUp (might have different name in localized Windows) group:
 
 ![Removal of unnecessary tool from the StartUp group.](https://user-images.githubusercontent.com/48332137/206917477-cbac693f-5052-437b-a34c-198a274ff9d5.png)
+
+## Driver installation overriding fonts
+
+Graphics card driver installation often overrides Windows fonts and startup logo, leading to issues with localized Windows versions:
+
+![Polish Windows with font issue after driver installation.](https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png)
+
+The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from the `C:\WINDOWS\SYSTEM` directory before attempting to install the driver and restore them afterwards.
 
 [[Top]]
 
