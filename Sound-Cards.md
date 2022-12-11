@@ -39,6 +39,8 @@ NOTE: DOSBox only supports sound output. Any sound input capabilities (Mic, Line
   - [Disney Sound Source](#disney-sound-source)
   - [Stereo-on-1 DAC](#stereo-on-1-dac)
   - [Configuration](#parallel-port-dac-configuration)
+- [PC Speaker](#pc-speaker)
+  - [Configuration](#pc-speaker-configuration)
 - [Tandy 1000](#tandy-1000)
   - [Configuration](#tandy-configuration)
 
@@ -575,6 +577,40 @@ lpt_dac_filter      = on
  - [Mobygames : Covox Speech Thing](https://www.mobygames.com/attribute/sheet/attributeId,43/p,2/)
  - [Mobygames : Intersound MDO](https://www.mobygames.com/attribute/sheet/attributeId,1860/p)
  - [Mobygames : Disney Sound Source](https://www.mobygames.com/attribute/sheet/attributeId,44/p,2/)
+
+---
+# PC Speaker
+While not actually a sound card, the PC Speaker was the integrated mono speaker from the earliest IBM PC’s. It was really only meant for simple beeps, but ended up widely used by PC games as it was the lowest common-denominator for PC sound, despite its very limited capabilities.
+
+It is effectively a single-channel square-wave generator, and with considerable CPU overhead it was possible to get some half-decent sound out of it as demonstrated by RealSound.
+
+Sound quality was heavily dependent on the type of speaker and the placement and PC case it was built into. Originally a dynamic speaker was used, but later model PCs used a tiny moving iron speaker instead which further reduced sound quality and volume.
+
+PC Speaker emulation is enabled by default, but can be disabled by setting pcspeaker=false in the [speaker] section of the DOSBox-X config file.
+
+## PC Speaker Configuration
+
+```ini
+[speaker]
+#           pcspeaker: PC speaker emulation model:
+#                        discrete: Waveform is created using discrete steps (default).
+#                                  Works well for games that use RealSound-type effects.
+#                        impulse:  Waveform is created using sinc impulses.
+#                                  Recommended for square-wave games, like Commander Keen.
+#                                  While improving accuracy, it is more CPU intensive.
+#                        none/off: Don't use the PC Speaker.
+#                      Possible values: discrete, impulse, none, off.
+#    pcspeaker_filter: Filter for the PC Speaker output:
+#                        on:        Filter the output (default).
+#                        off:       Don't filter the output.
+#                        <custom>:  Custom filter definition; see 'sb_filter' for details.
+pcspeaker           = discrete
+pcspeaker_filter    = on
+```
+
+## References
+- https://en.wikipedia.org/wiki/PC_speaker
+- https://en.wikipedia.org/wiki/RealSound
 
 ---
 # Tandy 1000
