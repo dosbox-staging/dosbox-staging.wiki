@@ -16,6 +16,7 @@
 * [Sound Cards](Sound-Cards)
 * [UniVBE](UniVBE)
 * [Utilities](Add-Utilities)
+* [Windows 3.0](Windows-3.0)
 * [Windows 3.x](Windows-3.x)
 * [(Unsupported) Windows 9x]((Unsupported)-Windows-9x)
 
