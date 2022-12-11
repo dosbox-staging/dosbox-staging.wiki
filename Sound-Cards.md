@@ -58,7 +58,7 @@ NOTE: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound 
 Released in late 1992, and based on the Yamaha OPL3 chip, providing 18 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
 It only provides backward compatibility with the original AdLib card, not with the popular Sound Blasters.
 
-While an excellent card at the time, it was beaten by the popular Sound Blaster cards and their clones. AdLib filed for bankruptcy shortly after.
+While an excellent card at the time, it was beaten by the popular Sound Blaster cards and their clones. Ad Lib filed for bankruptcy shortly after.
 
 ## Configuration
 
