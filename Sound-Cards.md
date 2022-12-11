@@ -1,6 +1,6 @@
 DOSBox Staging supports a wide range of sound cards that could be found in PCs of the era. DOSBox defaults to the **Sound Blaster 16**, which is (mostly) backward compatible with earlier Sound Blaster models, as well as the popular AdLib sound card.
 
-NOTE: DOSBox only supports sound output. Any sound input capabilities these sound cards have, are not supported.
+NOTE: DOSBox only supports sound output. Any sound input capabilities (Mic, Line-In) these sound cards have, are not supported.
 
 <details>
   <summary>Table of index (click to expand)</summary>
