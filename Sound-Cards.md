@@ -586,7 +586,7 @@ It is effectively a single-channel square-wave generator, and with considerable 
 
 Sound quality is heavily dependent on the type of speaker and the placement and PC case it is built into. Originally a dynamic speaker was used, but later model PCs use a tiny moving iron speaker instead which further reduces sound quality and volume.
 
-PC Speaker emulation is enabled by default, but can be disabled by setting pcspeaker=false in the [speaker] section of the DOSBox-X config file.
+PC Speaker emulation is enabled by default, but can be disabled by setting `pcspeaker=off` in the DOSBox config file.
 
 ## PC Speaker Configuration
 
