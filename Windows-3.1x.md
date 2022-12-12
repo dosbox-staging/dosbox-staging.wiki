@@ -4,8 +4,8 @@
 - [Introduction](#introduction)
 - [Running Windows in high resolutions](#running-windows-in-high-resolutions)
 - [Improved mouse driver](#improved-mouse-driver)
-- [Setting up native networking](#setting-up-native-windows-networking)
-- [Localization remarks](#localization-issues)
+- [Setting up native networking](#setting-up-native-networking)
+- [Localization remarks](#localization-remarks)
 
 </details>
 
