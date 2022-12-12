@@ -119,10 +119,10 @@ Make sure the DOSBox Staging is configured for emulating the Sound Blaster 16 ca
 ```ini
 [sblaster]
 sbtype  = sb16
-oplmode = auto
+oplmode = opl3gold
 ```
 
-It is also OK to set `oplmode` to `opl3` or `opl3gold`.
+It is also OK to set `oplmode` to `auto` or `opl3`.
 
 It is recommended to setup a FluidSynth compatible SoundFont - see [MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) guide.
 
