@@ -4,6 +4,7 @@
 - [Introduction](#introduction)
 - [Running Windows in high resolutions](#running-windows-in-high-resolutions)
 - [Improved mouse driver](#improved-mouse-driver)
+- [Sound card driver installation](#sound-card-driver-installation)
 - [Setting up native networking](#setting-up-native-networking)
 - [Localization remarks](#localization-remarks)
 
@@ -105,6 +106,91 @@ Now complete the installation and exit the Windows setup program by pressing ENT
 ![Windows setup program final confirmation.](https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png)
 
 Run Windows by typing `WIN`.
+
+[[Top]]
+
+---
+# Sound card driver installation
+
+## Sound Blaster 16
+
+Make sure the DOSBox Staging is configured for emulating the Sound Blaster 16 card - the configuration file should contain:
+
+```ini
+[sblaster]
+sbtype  = sb16
+oplmode = auto
+```
+
+It is also OK to set `oplmode` to `opl3` or `opl3gold`.
+
+It is recommended to setup a FluidSynth compatible SoundFont - see [MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) guide.
+
+Get the Sound Blaster 16 driver for Windows 3.1x.
+
+Uncompress and copy all the files inside your DOSBox directory as `C:\SB16INST` for example.
+
+Go into the driver directory and type INSTALL to run driver setup program.
+
+Press ENTER to continue.
+
+![Sound Blaster 16 driver installer welcome screen](https://user-images.githubusercontent.com/48332137/207125569-a5f48fd5-bb64-4849-86fd-5e56040519bb.png)
+
+This guide shows step-by-step installation using Full Installation mode:
+
+![Sound Blaster 16 driver installer mode selection](https://user-images.githubusercontent.com/48332137/207125937-4aa8fcaf-3008-4b13-b593-3c8640dd5eca.png)
+
+Press ENTER (if Windows directory is not correct, select it using arrow keys, press enter, and type correct directory):
+
+![Sound Blaster 16 driver installer directories selection](https://user-images.githubusercontent.com/48332137/207126366-adcb3712-13c9-44f0-ae37-1844c1fe5db9.png)
+
+Default DOSBox setting for the Sound Blaster is IRQ 7, not 5 - select the interrupt setting using arrow keys and press ENTER:
+
+![Sound Blaster 16 driver installer card settings](https://user-images.githubusercontent.com/48332137/207126502-c6e53408-cb81-4157-b8cd-b51c0dd60792.png)
+
+If using default DOSBox settings, select 7 using arrow keys, press ENTER:
+
+![Sound Blaster 16 driver IRQ selection](https://user-images.githubusercontent.com/48332137/207126824-f6ddd3cf-e0fb-4d2c-84f3-d1b0a863d8a2.png)
+
+If using custom card settings, change other parameters too. If everything is correct, press ENTER:
+
+![Sound Blaster 16 driver installer card settings](https://user-images.githubusercontent.com/48332137/207127122-11b2e86d-c59b-4ae2-acd8-7b2f4233174d.png)
+
+Best select Backup here, but Proceed is also OK:
+
+![Sound Blaster 16 driver installer file overwrite](https://user-images.githubusercontent.com/48332137/207127384-2ebf3d86-12ee-4de4-8e34-661ca852b605.png)
+
+Press ENTER here:
+
+![Sound Blaster 16 driver installer summary](https://user-images.githubusercontent.com/48332137/207127653-b1b2d9f8-fa89-40cf-8c78-249e05c7c9d2.png)
+
+The `C:\CONFIG.SYS` and `C:\AUTOEXEC.BAT`, which were created, are not needed in DOSBox Staging. It is best to move them (together with all the `*.B~K` files the installer created) to some backup/storage directory and keep the installation clean.
+
+You don't have to restart DOSBox at this point - you can start Windows now, and you should hear the welcome sound.
+
+![Program Manager after Sound Blaster 16 driver installation](https://user-images.githubusercontent.com/48332137/207128829-a1a7edaa-8e6f-4b38-8c90-91e45b585b2c.png)
+
+Test the MIDI playback using the Media Player application:
+
+![Program Manager showing Media Player location](https://user-images.githubusercontent.com/48332137/207128651-ad861db3-7b36-4396-a688-00da2a9c2757.png)
+
+Open the `C:\WINDOWS\CANYON.MID` file and play it:
+
+![Media Player showing CANYON.MID location](https://user-images.githubusercontent.com/48332137/207129015-f02ddb75-2097-4062-a175-76b982c05e6b.png)
+
+If you have a FluidSynth compatible SoundFont set up, you can tell Windows to use it instead of OPL3 MIDI synthesis. Go to Control Panel:
+
+![Program Manager showing Control Panel location](https://user-images.githubusercontent.com/48332137/207129568-e7464bf6-0042-441e-b17c-3c7c2bc8c685.png)
+
+Open the MIDI Mapper:
+
+![Control Panel showing MIDI Mapper location](https://user-images.githubusercontent.com/48332137/207129639-04a22bc0-9729-401f-9cc9-90398356a645.png)
+
+And select SB16 All MIDI:
+
+![MIDI Mapper showing SB16 All MIDI](https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png)
+
+Play the CANYON.MID file again to test the FluidSynth synthesis.
 
 [[Top]]
 
