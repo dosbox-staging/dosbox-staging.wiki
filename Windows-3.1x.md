@@ -2,10 +2,10 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Running Windows 3.1x in high resolutions](#running-windows-31x-in-high-resolutions)
-- [Improved Windows 3.1x mouse driver](#improved-windows-31x-mouse-driver)
-- [Setting up native Windows networking](#setting-up-native-windows-networking)
-- [Localization and Windows 3.1x](#localization-and-windows-31x)
+- [Running Windows in high resolutions](#running-windows-in-high-resolutions)
+- [Improved mouse driver](#improved-mouse-driver)
+- [Setting up native networking](#setting-up-native-windows-networking)
+- [Localization remarks](#localization-issues)
 
 </details>
 
@@ -19,7 +19,7 @@ The best version of Windows to run with DOSBox Staging is currently Windows for 
 [[Top]]
 
 ---
-# Running Windows 3.1x in high resolutions
+# Running Windows in high resolutions
 
 ![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
 
@@ -68,7 +68,7 @@ Run Windows by typing `WIN`.
 [[Top]]
 
 ---
-# Improved Windows 3.1x mouse driver
+# Improved mouse driver
 
 **Note: full support of this driver is implemented from DOSBox Staging 0.80.0-alpha onward.**
 
@@ -109,7 +109,7 @@ Run Windows by typing `WIN`.
 [[Top]]
 
 ---
-# Setting up native Windows networking
+# Setting up native networking
 
 Internet is full of advice how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
 
@@ -133,7 +133,7 @@ Now you just have to run `NETSTART.BAT` to start the Windows networking subsyste
 [[Top]]
 
 ---
-# Localization and Windows 3.1x
+# Localization remarks
 
 ## Code page mismatch
 
