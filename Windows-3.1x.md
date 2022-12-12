@@ -156,6 +156,7 @@ If using custom card settings, change other parameters too. If everything is cor
 
 ![Sound Blaster 16 driver installer card settings](https://user-images.githubusercontent.com/48332137/207127122-11b2e86d-c59b-4ae2-acd8-7b2f4233174d.png)
 
+Installer will start copying files and making configuration changes. At some point it should ask about MIDIMAP.CFG file.
 Best select Backup here, but Proceed is also OK:
 
 ![Sound Blaster 16 driver installer file overwrite](https://user-images.githubusercontent.com/48332137/207127384-2ebf3d86-12ee-4de4-8e34-661ca852b605.png)
