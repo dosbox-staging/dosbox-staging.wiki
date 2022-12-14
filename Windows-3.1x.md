@@ -189,9 +189,115 @@ Open the MIDI Mapper:
 
 And select SB16 All MIDI:
 
-![MIDI Mapper showing SB16 All MIDI](https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png)
+![MIDI Mapper showing SB16 All MIDI setting](https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png)
 
 Play the CANYON.MID file again to test the FluidSynth synthesis.
+
+## Gravis UltraSound
+
+If you prefer Gravis Ultrasound, it is also possible to use it with Windows 3.1x. To avoid possible detection problems, it is best to disable the Sound Blaster card, at least for the duration of driver setup - 
+
+Make sure the DOSBox Staging is configured for emulating the Sound Blaster 16 card - the configuration file should contain:
+
+```ini
+[sblaster]
+sbtype  = none
+oplmode = none
+```
+
+You also need to enable Gravis UltraSound emulation, as it is disabled by default:
+
+```ini
+[gus]
+gus = true
+```
+Get the Gravis UltraSound driver for Windows 3.1x.
+
+Uncompress and copy all the files inside your DOSBox directory as C:\GUSINST for example.
+
+Go into the driver directory and type INSTALL to run driver setup program.
+
+Press ENTER to continue.
+
+![Gravis UltraSound driver installer welcome screen](https://user-images.githubusercontent.com/48332137/207701193-3a02cf9b-58ae-4bd6-ab67-f8f00434206a.png)
+
+Select drive (should match `ultradir` values from `[gus]` section), press ENTER to continue.
+
+![Gravis UltraSound driver installer disc selection](https://user-images.githubusercontent.com/48332137/207701436-8c3d7532-a293-4971-92cb-b4f9d12b94ef.png)
+
+Make sure the directory name is the same as `ultradir`, press ENTER.
+
+![Gravis UltraSound driver installer directory selection](https://user-images.githubusercontent.com/48332137/207701508-fa2db5a9-7244-408d-b864-7b74ff1d3426.png)
+
+Select Custom Setup, press ENTER.
+
+![Gravis UltraSound driver install type selection](https://user-images.githubusercontent.com/48332137/207701938-908e76b8-12f2-4b3d-a7d8-6f71916fea51.png)
+
+Press ENTER to continue.
+
+![Gravis UltraSound card search](https://user-images.githubusercontent.com/48332137/207702077-6db3f711-ab39-4fba-b40f-c099f949145b.png)
+
+Change values to match `gusirq` (here 5) and `gusdma` (here 3) values from configuration file, press Test and Continue..
+
+![Gravis UltraSound driver installer card parameters selection](https://user-images.githubusercontent.com/48332137/207702269-cc8ab1d9-8638-4fbf-898d-37c9e17e93ce.png)
+
+Installer will perform card test, it should succeed. Press ENTER.
+
+![Gravis UltraSound driver installer success](https://user-images.githubusercontent.com/48332137/207702746-364ad757-a2a7-4a62-bc11-5c58d3f58724.png)
+
+Press ENTER to start final test.
+
+![Gravis UltraSound driver installer final test](https://user-images.githubusercontent.com/48332137/207702932-64f05b38-1e6f-47f3-b03e-205ce346f5a5.png)
+
+In case of NMI failure, choose Ignore.
+
+![Gravis UltraSound driver installer NMI failure](https://user-images.githubusercontent.com/48332137/207703028-f0d0bf82-81c4-49f1-b9b4-88ee591ae488.png)
+
+Confirm you want to ignore the warning.
+
+![Gravis UltraSound driver installer warning](https://user-images.githubusercontent.com/48332137/207703184-0791c20c-8033-406c-85ac-f8b8a3fa1077.png)
+
+Correct Windows directory if needed, select Update.
+
+![Gravis UltraSound driver installer Windows directory selection](https://user-images.githubusercontent.com/48332137/207703278-01b5ec7b-a211-49d5-9569-c98ee90ff6c1.png)
+
+Select No to skip joystick setup.
+
+![Gravis UltraSound driver installer joystick setup](https://user-images.githubusercontent.com/48332137/207703513-b9231b0c-0729-4be8-9316-78401947fbfe.png)
+
+Press Update again.
+
+![Gravis UltraSound driver installer configuration selection](https://user-images.githubusercontent.com/48332137/207703657-9c68c469-c72e-44c8-9e9b-e0f8bf4b32b7.png)
+
+Select Return to DOS.
+
+![Gravis UltraSound driver installer finished](https://user-images.githubusercontent.com/48332137/207703784-07e0b6aa-ebc5-45fc-af04-8b570df0dcc7.png)
+
+Start Windows now, you should now hear startup sound. Confirm creating Program Manager group (select Yes).
+
+![Gravis UltraSound driver first Windows startup](https://user-images.githubusercontent.com/48332137/207704013-fcc0185e-6c9c-412a-85e0-571f24be4b29.png)
+
+The Program Manager group should be now available:
+
+![Program Manager showing Gravis UltraSound group](https://user-images.githubusercontent.com/48332137/207704142-2bb09208-461c-437c-a6bc-b7c199e1ca8b.png)
+
+Go to Control Panel:
+
+![Program Manager showing Control Panel location](https://user-images.githubusercontent.com/48332137/207704352-09dbc397-a331-4f43-a5c4-f7fd630c831d.png)
+
+Open the MIDI Mapper:
+
+![Control Panel showing MIDI mapper location](https://user-images.githubusercontent.com/48332137/207704511-be53d08a-0735-4023-8c84-fa581e357026.png)
+
+And select Ultra 1024K:
+
+![MIDI Mapper showing Ultra 1024K setting](https://user-images.githubusercontent.com/48332137/207704522-786ef0a7-c16d-4198-bb57-460cf5026e95.png)
+
+You can now test the MIDI sound.
+
+The installer creates `AUTOEXEC.BAT` file - it is not necessary and can be removed. But the `@C:\ULTRASND\ULTRINIT.EXE -dj` line might be needed by DOS games - add it to `[autoexec]` section of the DOSBox Staging configuration file.
+
+If you intend to use Sound Blaster and Gravis UltraSound cards at the same time, you might encounter problems with `ULTRINIT.EXE` unable to locate the card. If this happens, search for ultrinit226a.zip, and use older `ULTRINIT.EXE` from this archive.
 
 [[Top]]
 
