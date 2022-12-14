@@ -293,7 +293,7 @@ And select Ultra 1024K:
 
 ![MIDI Mapper showing Ultra 1024K setting](https://user-images.githubusercontent.com/48332137/207704522-786ef0a7-c16d-4198-bb57-460cf5026e95.png)
 
-You can now test the MIDI sound.
+You can now test the MIDI sound by playing CANYON.MID from your Windows directory.
 
 The installer creates `AUTOEXEC.BAT` file - it is not necessary and can be removed. But the `@C:\ULTRASND\ULTRINIT.EXE -dj` line might be needed by DOS games - add it to `[autoexec]` section of the DOSBox Staging configuration file.
 
