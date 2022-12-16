@@ -153,6 +153,8 @@ GOTO END
 :END
 ```
 
+[[Top]]
+
 ---
 # Installation
 The installation steps provided are for installing Windows 3.0 in a folder mount, as that is the recommended way of running Windows 3.0. It is also possible to boot real DOS in DOSBox and run Windows 3.0 from there, but this is not covered by these instructions.
