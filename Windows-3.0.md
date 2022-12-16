@@ -4,6 +4,10 @@
 - [Introduction](#introduction)
   - [Windows 3.0](#windows-30)
   - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition)
+- [DOSBox Config](#dosbox-config)
+- [Installation](#installation)
+  - [Windows 3.0](#windows-30-installation)
+  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-installation)
 - [Video Driver](#video-driver)
 - [Sound](#sound)
   - [Windows 3.0](#Windows-30-sound)
@@ -11,10 +15,6 @@
     - [MIDI](#midi)
 - [Mouse](#mouse)
 - [Printing](#printing)
-- [DOSBox Config](#dosbox-config)
-- [Installation](#installation)
-  - [Windows 3.0](#windows-30-installation)
-  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-installation)
 - [Resources](#resources)
 
 </details>
@@ -52,119 +52,6 @@ Two OEM Multimedia Editions are known to exist:
 Both Multimedia upgrade kits shipped with a CD-ROM drive and **Sound Blaster Pro**, although in the Tandy edition it was re-branded as either the **Tandy Sound Blaster Pro 16** or **Tandy Sound Blaster (16 bit)**.
 
 Unlike a regular Windows 3.0 edition, which only came on floppy disks, these Multimedia editions came on CD-ROM.
-
-[[Top]]
-
----
-# Video driver
-The best supported video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. For this set `machine=svga_et4000` in your dosbox config file. The latest Windows 3.0 compatible drivers, released Jan 15, 1992 are available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
-
-Alternatively you can use one of the following:
-- **Tseng Labs ET3000** using `machine=svga_et3000` and the drivers dated [Jan 15, 1992](https://ftp.zx.net.nz/pub/archive/files.mpoli.fi/pub/hardware/DISPLAY/TSENG/ET3-W31.ZIP)
-- **Paradise Systems PVGA1A** using `machine=svga_paradise` using the drivers dated [Dec 19, 1990](http://vogonsdrivers.com/getfile.php?fileid=243&menustate=0)
-
-When selecting a colour depth, keep in mind that some 3rd party Windows software will not work, or work properly, at colour depths greater than 256 colours.
-
-[[Top]]
-
----
-# Sound
-
-## Windows 3.0 Sound
-Windows 3.0 does not really support sound. It only supports the PC Speaker, and even then is limited to a simple "beep" sound.
-
-Some early Windows games will directly access the PC Speaker, without a driver, to get more complex sounds.
-
-In addition, it is possible to install early versions of [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP), which provides its own proprietary sound API, to allow the included Jukebox and Mixer to access the hardware.
-
-## Windows 3.0 Multimedia Edition Sound
-The known editions only work properly with a **Sound Blaster Pro**, so be sure to set-up your dosbox config with `sbtype=sbpro1`. There are no known drivers for other sound cards, and this edition is incompatible with Sound Blaster drivers for other Windows versions.
-
-The Creative Labs edition during installation will ask for base IO port, IRQ and DMA for the Sound Blaster Pro. But the Tandy edition will only ask for the base IO port. The Tandy edition defaults to a rather uncommon IRQ 10 and DMA 3. As such you either need to set those in your dosbox config file as `irq=10` and `dma=3`, or alternatively, after finishing the installation edit `C:\MWINDOWS\SYSTEM.INI` to set the IRQ to 7 and DMA to 1. Failing to do so can cause Windows to crash when playing sounds.
-
-Apart from the included software from Microsoft or the OEM there is little 3rd party software that supports this edition. Be sure to look on the game box for both support for Windows 3.0 and the "Multimedia Windows" or "Windows MPC" logo.
-
-Some known titles:
-- Early Sierra Online Windows editions such as:
-  - [Mixed Up Mother Goose](https://www.mobygames.com/game/win3x/roberta-williams-mixed-up-mother-goose_)
-  - [King’s Quest V](https://www.mobygames.com/game/win3x/kings-quest-v-absence-makes-the-heart-go-yonder)
-  - [King's Quest VI](https://www.mobygames.com/game/win3x/kings-quest-vi-heir-today-gone-tomorrow)
-  - [Space Quest IV](https://www.mobygames.com/game/win3x/space-quest-iv-roger-wilco-and-the-time-rippers)
-  - [Laura Bow 2](https://www.mobygames.com/game/win3x/dagger-of-amon-ra)
-  - [Freddy Pharkas](https://www.mobygames.com/game/win3x/freddy-pharkas-frontier-pharmacist)
-  - [EcoQuest 1](https://www.mobygames.com/game/lost-secret-of-the-rainforest) (original CD-ROM edition)
-- [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
-
-### MIDI
-By default the Sound Blaster Pro OPL2 chips will be used to play back MIDI files when using the Multimedia edition "Media Player" application. But if DOSBox-Staging is properly set-up for MIDI playback using for instance the integrated FluidSynth or an external (to DOSBox) MIDI synthesizer, this can be used with the Multimedia Edition.
-
-To use the DOSBox-Staging integrated FluidSynth, add the following config section to your `dosbox.conf` config file:
-```ini
-[midi]
-mididevice = fluidsynth
-
-[fluidsynth]
-soundfont = default.sf2
-```
-If this worked, running the `MIXER` command from the DOSBox prompt should show an "FSYNTH" channel. If not, you will have to change the `soundfont =` setting to point to a valid MIDI sound font file on the host. See [MIDI sound fonts](../MIDI#soundfonts) for examples.
-
-To set-up MIDI in Windows 3.0 Multimedia Edition, go to "Control Panel" and open "MIDI Mapper".
-
-In the "MIDI Mapper" dialogue box click on the "New…​" button. You will be asked for a name and description. You can name it anything you like, for instance "SBPro Ext MIDI", and click the "OK" button. You do not have to enter anything for the Description.
-
-![image](https://user-images.githubusercontent.com/17701098/208109295-666ed1a0-84ef-4836-ac18-78885b9ce4f3.png)
-
-You will then get a "MIDI Setup" window. The only thing you want to change here is the "Port Name" to "SB MIDI Out" for all 16 lines. You may also notice that for each line the active checkbox gets checked, this is correct. Once finished click the "OK" button and confirm the save.
-
-![image](https://user-images.githubusercontent.com/17701098/208109335-b9f2b346-7466-4788-8ce7-62c4806bef00.png)
-
-You should now be able to open the Windows 3.0 "Media Player" application and playback something like `C:\MWINDOWS\MMDATA\CANYON.MID`.
-
-[[Top]]
-
----
-# Mouse
-An alternative mouse driver can optionally be installed, which when running Windows 3.0 in windowed mode, will allow the mouse to move-in and out without locking the mouse to the window.
-
-Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mouse-driver) section for more details.
-
-[[Top]]
-
----
-# Printing
-DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
-As such you cannot print directly from Windows 3.0 to a real printer.
-
-But there is a work-around.
-
-In Windows 3.0, open the "Control Panel" followed by the "Printers" control panel.
-In the list of printers, select the "QMS ColorScript 100" (a 300 dpi colour PostScript printer) and click the "Install..." button.
-
-![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
-
-When it prompts you for a Windows setup disk, point it to the location where you unpacked the Windows 3.0 installation disks. e.g., `C:\INSTALL`.
-
-![Printer driver disk](https://user-images.githubusercontent.com/17701098/208148430-f515f020-feda-45b0-88e0-c3622bf449f3.png)
-
-Make sure the newly installed printer is highlighted, and press the "Configure..." button.
-From the ports, select "FILE:" and press the "Setup..." button.
-
-![Printer port setup](https://user-images.githubusercontent.com/17701098/208148801-4f08c8aa-bd32-44aa-a9de-a8a772442bb0.png)
-
-Now make sure the Printer is again set to "QMS ColorScript 100", and the Paper Size is set to something appropriate, and click on "OK".
-
-![Printer configuration](https://user-images.githubusercontent.com/17701098/208149311-f98d722d-1e80-4098-a0bb-3afdd2b72de8.png)
-
-Close all the dialog's, by pressing "OK" until your back at the "Control Panel".
-
-Now when you print in a Windows application, it will open a "Print To File" dialog where you can enter a path and filename.
-It is recommended to use the file extension `.ps` as it will be a PostScript file.
-
-![Printing to FILE](https://user-images.githubusercontent.com/17701098/208149797-3e953989-62b4-4f64-9651-75e9dceb1247.png)
-
-You can now open the file on the host and either print it, or convert it to PDF.
-This is easiest on Linux and macOS, as they normally have the necessary tools installed.
-For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/)
 
 [[Top]]
 
@@ -294,6 +181,119 @@ SETUP.EXE
 ![Windows 3.0MM - Tandy OEM](https://user-images.githubusercontent.com/17701098/208112970-0ebae86b-a8b4-4d77-9bb1-b01c99a589f9.png)
 
 NOTE: If during installation you get prompted that setup needs "mouse.SYS", press the "Cancel" button followed by "Ignore". It is looking for the DOS driver for the Microsoft Mouse, which is not actually needed unless you are running real DOS in DOSBox, and want mouse support when running DOS applications from Windows 3.0.
+
+[[Top]]
+
+---
+# Video driver
+The best supported video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. For this set `machine=svga_et4000` in your dosbox config file. The latest Windows 3.0 compatible drivers, released Jan 15, 1992 are available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+
+Alternatively you can use one of the following:
+- **Tseng Labs ET3000** using `machine=svga_et3000` and the drivers dated [Jan 15, 1992](https://ftp.zx.net.nz/pub/archive/files.mpoli.fi/pub/hardware/DISPLAY/TSENG/ET3-W31.ZIP)
+- **Paradise Systems PVGA1A** using `machine=svga_paradise` using the drivers dated [Dec 19, 1990](http://vogonsdrivers.com/getfile.php?fileid=243&menustate=0)
+
+When selecting a colour depth, keep in mind that some 3rd party Windows software will not work, or work properly, at colour depths greater than 256 colours.
+
+[[Top]]
+
+---
+# Sound
+
+## Windows 3.0 Sound
+Windows 3.0 does not really support sound. It only supports the PC Speaker, and even then is limited to a simple "beep" sound.
+
+Some early Windows games will directly access the PC Speaker, without a driver, to get more complex sounds.
+
+In addition, it is possible to install early versions of [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP), which provides its own proprietary sound API, to allow the included Jukebox and Mixer to access the hardware.
+
+## Windows 3.0 Multimedia Edition Sound
+The known editions only work properly with a **Sound Blaster Pro**, so be sure to set-up your dosbox config with `sbtype=sbpro1`. There are no known drivers for other sound cards, and this edition is incompatible with Sound Blaster drivers for other Windows versions.
+
+The Creative Labs edition during installation will ask for base IO port, IRQ and DMA for the Sound Blaster Pro. But the Tandy edition will only ask for the base IO port. The Tandy edition defaults to a rather uncommon IRQ 10 and DMA 3. As such you either need to set those in your dosbox config file as `irq=10` and `dma=3`, or alternatively, after finishing the installation edit `C:\MWINDOWS\SYSTEM.INI` to set the IRQ to 7 and DMA to 1. Failing to do so can cause Windows to crash when playing sounds.
+
+Apart from the included software from Microsoft or the OEM there is little 3rd party software that supports this edition. Be sure to look on the game box for both support for Windows 3.0 and the "Multimedia Windows" or "Windows MPC" logo.
+
+Some known titles:
+- Early Sierra Online Windows editions such as:
+  - [Mixed Up Mother Goose](https://www.mobygames.com/game/win3x/roberta-williams-mixed-up-mother-goose_)
+  - [King’s Quest V](https://www.mobygames.com/game/win3x/kings-quest-v-absence-makes-the-heart-go-yonder)
+  - [King's Quest VI](https://www.mobygames.com/game/win3x/kings-quest-vi-heir-today-gone-tomorrow)
+  - [Space Quest IV](https://www.mobygames.com/game/win3x/space-quest-iv-roger-wilco-and-the-time-rippers)
+  - [Laura Bow 2](https://www.mobygames.com/game/win3x/dagger-of-amon-ra)
+  - [Freddy Pharkas](https://www.mobygames.com/game/win3x/freddy-pharkas-frontier-pharmacist)
+  - [EcoQuest 1](https://www.mobygames.com/game/lost-secret-of-the-rainforest) (original CD-ROM edition)
+- [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
+
+### MIDI
+By default the Sound Blaster Pro OPL2 chips will be used to play back MIDI files when using the Multimedia edition "Media Player" application. But if DOSBox-Staging is properly set-up for MIDI playback using for instance the integrated FluidSynth or an external (to DOSBox) MIDI synthesizer, this can be used with the Multimedia Edition.
+
+To use the DOSBox-Staging integrated FluidSynth, add the following config section to your `dosbox.conf` config file:
+```ini
+[midi]
+mididevice = fluidsynth
+
+[fluidsynth]
+soundfont = default.sf2
+```
+If this worked, running the `MIXER` command from the DOSBox prompt should show an "FSYNTH" channel. If not, you will have to change the `soundfont =` setting to point to a valid MIDI sound font file on the host. See [MIDI sound fonts](../MIDI#soundfonts) for examples.
+
+To set-up MIDI in Windows 3.0 Multimedia Edition, go to "Control Panel" and open "MIDI Mapper".
+
+In the "MIDI Mapper" dialogue box click on the "New…​" button. You will be asked for a name and description. You can name it anything you like, for instance "SBPro Ext MIDI", and click the "OK" button. You do not have to enter anything for the Description.
+
+![image](https://user-images.githubusercontent.com/17701098/208109295-666ed1a0-84ef-4836-ac18-78885b9ce4f3.png)
+
+You will then get a "MIDI Setup" window. The only thing you want to change here is the "Port Name" to "SB MIDI Out" for all 16 lines. You may also notice that for each line the active checkbox gets checked, this is correct. Once finished click the "OK" button and confirm the save.
+
+![image](https://user-images.githubusercontent.com/17701098/208109335-b9f2b346-7466-4788-8ce7-62c4806bef00.png)
+
+You should now be able to open the Windows 3.0 "Media Player" application and playback something like `C:\MWINDOWS\MMDATA\CANYON.MID`.
+
+[[Top]]
+
+---
+# Mouse
+An alternative mouse driver can optionally be installed, which when running Windows 3.0 in windowed mode, will allow the mouse to move-in and out without locking the mouse to the window.
+
+Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mouse-driver) section for more details.
+
+[[Top]]
+
+---
+# Printing
+DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
+As such you cannot print directly from Windows 3.0 to a real printer.
+
+But there is a work-around.
+
+In Windows 3.0, open the "Control Panel" followed by the "Printers" control panel.
+In the list of printers, select the "QMS ColorScript 100" (a 300 dpi colour PostScript printer) and click the "Install..." button.
+
+![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
+
+When it prompts you for a Windows setup disk, point it to the location where you unpacked the Windows 3.0 installation disks. e.g., `C:\INSTALL`.
+
+![Printer driver disk](https://user-images.githubusercontent.com/17701098/208148430-f515f020-feda-45b0-88e0-c3622bf449f3.png)
+
+Make sure the newly installed printer is highlighted, and press the "Configure..." button.
+From the ports, select "FILE:" and press the "Setup..." button.
+
+![Printer port setup](https://user-images.githubusercontent.com/17701098/208148801-4f08c8aa-bd32-44aa-a9de-a8a772442bb0.png)
+
+Now make sure the Printer is again set to "QMS ColorScript 100", and the Paper Size is set to something appropriate, and click on "OK".
+
+![Printer configuration](https://user-images.githubusercontent.com/17701098/208149311-f98d722d-1e80-4098-a0bb-3afdd2b72de8.png)
+
+Close all the dialog's, by pressing "OK" until your back at the "Control Panel".
+
+Now when you print in a Windows application, it will open a "Print To File" dialog where you can enter a path and filename.
+It is recommended to use the file extension `.ps` as it will be a PostScript file.
+
+![Printing to FILE](https://user-images.githubusercontent.com/17701098/208149797-3e953989-62b4-4f64-9651-75e9dceb1247.png)
+
+You can now open the file on the host and either print it, or convert it to PDF.
+This is easiest on Linux and macOS, as they normally have the necessary tools installed.
+For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/)
 
 [[Top]]
 
