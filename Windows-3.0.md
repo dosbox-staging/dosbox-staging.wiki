@@ -90,9 +90,9 @@ Some known titles:
 - [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
 
 ### MIDI
-By default the Sound Blaster Pro OPL2 chips will be used to play back MIDI files when using the Multimedia edition "Media Player" application. But if DOSBox Staging is properly set-up for MIDI playback using for instance the integrated FluidSynth or an external (to DOSBox) MIDI synthesizer, this can be used with Windows.
+By default the Sound Blaster Pro OPL2 chips will be used to play back MIDI files when using the Multimedia edition "Media Player" application. But if DOSBox-Staging is properly set-up for MIDI playback using for instance the integrated FluidSynth or an external (to DOSBox) MIDI synthesizer, this can be used with the Multimedia Edition.
 
-To use the integrated FluidSynth, add the following config section to your `dosbox.conf` config file:
+To use the DOSBox-Staging integrated FluidSynth, add the following config section to your `dosbox.conf` config file:
 ```ini
 [midi]
 mididevice = fluidsynth
