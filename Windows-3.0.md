@@ -132,7 +132,7 @@ Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mou
 
 ---
 # Printing
-DOSBox-Staging has no support for either emulating a printer, or even for emulating a parallel printer port.
+DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
 As such you cannot print directly from Windows 3.0 to a real printer.
 
 But there is a work-around.
