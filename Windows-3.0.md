@@ -8,6 +8,7 @@
 - [Sound](#sound)
   - [Windows 3.0](#Windows-30-sound)
   - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-sound)
+    - [MIDI](#midi)
 - [DOSBox Config](#dosbox-config)
 - [Installation](#installation)
   - [Windows 3.0](#windows-30-installation)
@@ -87,6 +88,27 @@ Some known titles:
   - [Freddy Pharkas](https://www.mobygames.com/game/win3x/freddy-pharkas-frontier-pharmacist)
   - [EcoQuest 1](https://www.mobygames.com/game/lost-secret-of-the-rainforest) (original CD-ROM edition)
 - [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
+
+### MIDI
+By default the Sound Blaster Pro OPL2 chips will be used to play back MIDI files when using the Multimedia edition "Media Player" application. But if DOSBox Staging is properly set-up for MIDI playback using for instance the integrated FluidSynth or an external (to DOSBox) MIDI synthesizer, this can be used with Windows.
+
+To use the integrated FluidSynth, add the following config section to your `dosbox.conf` config file:
+```ini
+[midi]
+mididevice = fluidsynth
+
+[fluidsynth]
+soundfont = default.sf2
+```
+If this worked, running the `MIXER` command from the DOSBox prompt should show an "FSYNTH" channel. If not, you will have to change the `soundfont =` setting to point to a valid MIDI sound font file on the host. See [MIDI sound fonts](../MIDI#soundfonts) for examples.
+
+To set-up MIDI in Windows 3.0 Multimedia Edition, go to "Control Panel" and open "MIDI Mapper".
+
+In the "MIDI Mapper" dialogue box click on the "New…​" button. You will be asked for a name and description. You can name it anything you like, for instance "SBPro Ext MIDI", and click the "OK" button. You do not have to enter anything for the Description.
+
+You will then get a "MIDI Setup" window. The only thing you want to change here is the "Port Name" to "SB MIDI Out" for all 16 lines. You may also notice that for each line the active checkbox gets checked, this is correct. Once finished click the "OK" button and confirm the save.
+
+You should now be able to open the Windows 3.0 "Media Player" application and playback something like `C:\MWINDOWS\MMDATA\CANYON.MID`.
 
 [[Top]]
 
