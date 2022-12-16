@@ -105,9 +105,11 @@ If this worked, running the `MIXER` command from the DOSBox prompt should show a
 To set-up MIDI in Windows 3.0 Multimedia Edition, go to "Control Panel" and open "MIDI Mapper".
 
 In the "MIDI Mapper" dialogue box click on the "New…​" button. You will be asked for a name and description. You can name it anything you like, for instance "SBPro Ext MIDI", and click the "OK" button. You do not have to enter anything for the Description.
+
 ![image](https://user-images.githubusercontent.com/17701098/208109295-666ed1a0-84ef-4836-ac18-78885b9ce4f3.png)
 
 You will then get a "MIDI Setup" window. The only thing you want to change here is the "Port Name" to "SB MIDI Out" for all 16 lines. You may also notice that for each line the active checkbox gets checked, this is correct. Once finished click the "OK" button and confirm the save.
+
 ![image](https://user-images.githubusercontent.com/17701098/208109335-b9f2b346-7466-4788-8ce7-62c4806bef00.png)
 
 You should now be able to open the Windows 3.0 "Media Player" application and playback something like `C:\MWINDOWS\MMDATA\CANYON.MID`.
