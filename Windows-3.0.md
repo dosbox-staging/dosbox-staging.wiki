@@ -130,6 +130,45 @@ Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mou
 [[Top]]
 
 ---
+# Printing
+Can you print from Windows 3.0 running in DOSBox-Staging? Yes and No.
+
+DOSBox-Staging has no support for either emulating a printer, or even for emulating a parallel printer port.
+As such you cannot print directly from Windows 3.0 to a real printer.
+
+But there is a work-around.
+
+Open the "Control Panel" and open the "Printers" control panel. In the list of printers, select the "QMS ColorScript 100" and click the "Install" button.
+
+![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
+
+When it prompts you for a Windows setup disk, point it to the location where you unpacked the Windows 3.0 installation disks. e.g., `C:\INSTALL`.
+
+![Printer driver disk](https://user-images.githubusercontent.com/17701098/208148430-f515f020-feda-45b0-88e0-c3622bf449f3.png)
+
+Make sure the newly installed printer is highlighted, and press the "Configure..." button.
+From the ports, select "FILE:" and press the "Setup..." button.
+
+![Printer port setup](https://user-images.githubusercontent.com/17701098/208148801-4f08c8aa-bd32-44aa-a9de-a8a772442bb0.png)
+
+Now make sure the Printer is again set to "QMS ColorScript 100", and the Paper Size is set to something appropriate, and click on "OK".
+
+![Printer configuration](https://user-images.githubusercontent.com/17701098/208149311-f98d722d-1e80-4098-a0bb-3afdd2b72de8.png)
+
+Close all the dialog's, by pressing "OK" until your back at the "Control Panel".
+
+Now when you print in a Windows application, it will open a "Print To File" dialog where you can enter a path and filename.
+It is recommended to use the file extension `.ps` as it will be a PostScript file.
+
+![Printing to FILE](https://user-images.githubusercontent.com/17701098/208149797-3e953989-62b4-4f64-9651-75e9dceb1247.png)
+
+You can now open the file on the host and either print it, or convert it to PDF.
+This is easiest on Linux and macOS, as they normally have the necessary tools installed.
+For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/)
+
+[[Top]]
+
+---
 # DOSBox config
 Here is an example dosbox config for use with Windows 3.0. Save this as `dosbox.conf` in the root of the directory where you will install Windows 3.0.
 ```ini
