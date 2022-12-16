@@ -52,7 +52,7 @@ The best supported video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. F
 
 Alternatively you can use one of the following:
 - **Tseng Labs ET3000** using `machine=svga_et3000` and the drivers dated [Jan 15, 1992](https://ftp.zx.net.nz/pub/archive/files.mpoli.fi/pub/hardware/DISPLAY/TSENG/ET3-W31.ZIP)
-- **Paradise Systems PVGA1A** using `machine=svg_paradise` using the drivers dated [Dec 19, 1990](http://vogonsdrivers.com/getfile.php?fileid=243&menustate=0)
+- **Paradise Systems PVGA1A** using `machine=svga_paradise` using the drivers dated [Dec 19, 1990](http://vogonsdrivers.com/getfile.php?fileid=243&menustate=0)
 
 When selecting a colour depth, keep in mind that some 3rd party Windows software will not work, or work properly, at colour depths greater than 256 colours.
 
