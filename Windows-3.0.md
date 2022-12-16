@@ -9,6 +9,7 @@
   - [Windows 3.0](#Windows-30-sound)
   - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-sound)
     - [MIDI](#midi)
+- [Mouse](#mouse)
 - [DOSBox Config](#dosbox-config)
 - [Installation](#installation)
   - [Windows 3.0](#windows-30-installation)
@@ -117,6 +118,14 @@ You will then get a "MIDI Setup" window. The only thing you want to change here 
 ![image](https://user-images.githubusercontent.com/17701098/208109335-b9f2b346-7466-4788-8ce7-62c4806bef00.png)
 
 You should now be able to open the Windows 3.0 "Media Player" application and playback something like `C:\MWINDOWS\MMDATA\CANYON.MID`.
+
+[[Top]]
+
+---
+# Mouse
+An alternative mouse driver can optionally be installed, which when running Windows 3.0 in windowed mode, will allow the mouse to move-in and out without locking the mouse to the window.
+
+Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mouse-driver) section for more details.
 
 [[Top]]
 
