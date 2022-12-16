@@ -48,7 +48,7 @@ Two OEM Multimedia Editions are known to exist:
 - Creative Labs edition, shipped with a Multimedia upgrade kit
 - Tandy edition, shipped with a Multimedia upgrade kit
 
-Both Multimedia upgrade kits shipped with a CD-ROM and **Sound Blaster Pro**, although in the Tandy edition it was re-branded as either the **Tandy Sound Blaster Pro 16** or **Tandy Sound Blaster (16 bit)**.
+Both Multimedia upgrade kits shipped with a CD-ROM drive and **Sound Blaster Pro**, although in the Tandy edition it was re-branded as either the **Tandy Sound Blaster Pro 16** or **Tandy Sound Blaster (16 bit)**.
 
 Unlike a regular Windows 3.0 edition, which only came on floppy disks, these Multimedia editions came on CD-ROM.
 
