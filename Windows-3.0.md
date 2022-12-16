@@ -111,6 +111,8 @@ MOUNT C .
 C:
 ```
 
+NOTE: If during installation you get prompted that setup needs "mouse.SYS", press the "Cancel" button followed by "Ignore". It is looking for the DOS driver for the Microsoft Mouse, which is not actually needed unless you are running real DOS in DOSBox, and want mouse support when running DOS applications from Windows 3.0.
+
 ## Windows 3.0 Installation
 Windows 3.0 shipped on five to fifteen floppy disks, depending on media type. It is possible to mount them all and swap between them with the CTRL-F4 hot-key when prompted by the Windows installer to swap the disk. But this is a laborious process, and DOSBox provides no feedback that the disk has been swapped or which disk is the current one (other then looking at the LOG output).
 
@@ -179,8 +181,6 @@ SETUP.EXE
 ```
 
 ![Windows 3.0MM - Tandy OEM](https://user-images.githubusercontent.com/17701098/208112970-0ebae86b-a8b4-4d77-9bb1-b01c99a589f9.png)
-
-NOTE: If during installation you get prompted that setup needs "mouse.SYS", press the "Cancel" button followed by "Ignore". It is looking for the DOS driver for the Microsoft Mouse, which is not actually needed unless you are running real DOS in DOSBox, and want mouse support when running DOS applications from Windows 3.0.
 
 [[Top]]
 
