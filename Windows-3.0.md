@@ -20,6 +20,8 @@
 ---
 # Introduction
 ## Windows 3.0
+![windows 3.0](https://user-images.githubusercontent.com/17701098/208112526-2ed45afa-a191-4962-bc36-e1d75f3cea63.png)
+
 Windows 3.0 is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released May 22, 1990.
 
 It is a successor to Windows 2.x, and provides the following new or updated features:
@@ -30,6 +32,8 @@ It is a successor to Windows 2.x, and provides the following new or updated feat
 A minor **Windows 3.0a** update was released in December 1990 which fixed some installer problems, and allows programs to call into real-mode when started in standard mode.
 
 ## Windows 3.0 Multimedia Edition
+![Windows 3.0 Multimedia Edition](https://user-images.githubusercontent.com/17701098/208112672-2d6c62e0-1a3f-470f-bf92-9d9514763a68.png)
+
 In October 1991, Microsoft made an **OEM only** release of **Windows 3.0a with Multimedia Extensions**, also known as Windows 3.0a Multimedia Edition. It was not available as a stand-alone release.
 
 The Multimedia Edition, in addition to any OEM customisation features:
@@ -43,9 +47,9 @@ Two OEM Multimedia Editions are known to exist:
 - Creative Labs edition, shipped with a Multimedia upgrade kit
 - Tandy edition, shipped with a Multimedia upgrade kit
 
-Both Multimedia upgrade kits shipped with a **Sound Blaster Pro**, although in the Tandy edition it was re-branded as the **Tandy Sound Blaster Pro 16**.
+Both Multimedia upgrade kits shipped with a **Sound Blaster Pro**, although in the Tandy edition it was re-branded as either the **Tandy Sound Blaster Pro 16** or **Tandy Sound Blaster (16 bit)**.
 
-Unlike a regular Windows 3.0 edition, these Multimedia editions came on CD-ROM and install by default into `C:\MWINDOWS`.
+Unlike a regular Windows 3.0 edition, which only came on floppy disks, these Multimedia editions came on CD-ROM.
 
 [[Top]]
 
@@ -221,6 +225,8 @@ CD INSTALL
 SETUP
 ```
 
+![Windows 3.0 setup](https://user-images.githubusercontent.com/17701098/208112875-ce27b48a-149d-4447-8a45-fc8714984aac.png)
+
 ## Windows 3.0 Multimedia Edition installation
 The Multimedia Editions shipped on CD-ROM, which makes the installation a lot easier.
 
@@ -236,6 +242,10 @@ D:
 CD MWIN
 SETUP.EXE
 ```
+
+![Windows 3.0MM - Tandy OEM](https://user-images.githubusercontent.com/17701098/208112970-0ebae86b-a8b4-4d77-9bb1-b01c99a589f9.png)
+
+NOTE: If during installation you get prompted that setup needs "mouse.SYS", press the "Cancel" button followed by "Ignore". It is looking for the DOS driver for the Microsoft Mouse, which is not actually needed unless you are running real DOS in DOSBox, and want mouse support when running DOS applications from Windows 3.0.
 
 [[Top]]
 
