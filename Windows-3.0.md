@@ -6,8 +6,8 @@
   - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition)
 - [Video Driver](#video-driver)
 - [Sound](#sound)
-  - [Windows 3.0](#standard-edition)
-  - [Windows 3.0 Multimedia Edition](#multimedia-edition)
+  - [Windows 3.0](#Windows-30-sound)
+  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-sound)
 - [DOSBox Config](#dosbox-config)
 - [Installation](#installation)
   - [Windows 3.0](#windows-30-installation)
@@ -63,14 +63,14 @@ When selecting a colour depth, keep in mind that some 3rd party Windows software
 ---
 # Sound
 
-## Standard Edition
+## Windows 3.0 Sound
 Windows 3.0 does not really support sound. It only supports the PC Speaker, and even then is limited to a simple "beep" sound.
 
 Some early Windows games will directly access the PC Speaker, without a driver, to get more complex sounds.
 
 In addition, it is possible to install early versions of [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP), which provides its own proprietary sound API, to allow the included Jukebox and Mixer to access the hardware.
 
-## Multimedia Edition
+## Windows 3.0 Multimedia Edition Sound
 The known editions only work properly with a **Sound Blaster Pro**, so be sure to set-up your dosbox config with `sbtype=sbpro1`. There are no known drivers for other sound cards, and this edition is incompatible with Sound Blaster drivers for other Windows versions.
 
 The Creative Labs edition during installation will ask for base IO port, IRQ and DMA for the Sound Blaster Pro. But the Tandy edition will only ask for the base IO port. The Tandy edition defaults to a rather uncommon IRQ 10 and DMA 3. As such you either need to set those in your dosbox config file as `irq=10` and `dma=3`, or alternatively, after finishing the installation edit `C:\MWINDOWS\SYSTEM.INI` to set the IRQ to 7 and DMA to 1. Failing to do so can cause Windows to crash when playing sounds.
