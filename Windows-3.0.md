@@ -138,7 +138,7 @@ As such you cannot print directly from Windows 3.0 to a real printer.
 But there is a work-around.
 
 In Windows 3.0, open the "Control Panel" followed by the "Printers" control panel.
-In the list of printers, select the "QMS ColorScript 100" (a 300 dpi colour PostScript printer) and click the "Install" button.
+In the list of printers, select the "QMS ColorScript 100" (a 300 dpi colour PostScript printer) and click the "Install..." button.
 
 ![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
 
