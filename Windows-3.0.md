@@ -132,14 +132,13 @@ Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mou
 
 ---
 # Printing
-Can you print from Windows 3.0 running in DOSBox-Staging? Yes and No.
-
 DOSBox-Staging has no support for either emulating a printer, or even for emulating a parallel printer port.
 As such you cannot print directly from Windows 3.0 to a real printer.
 
 But there is a work-around.
 
-Open the "Control Panel" and open the "Printers" control panel. In the list of printers, select the "QMS ColorScript 100" and click the "Install" button.
+In Windows 3.0, open the "Control Panel" followed by the "Printers" control panel.
+In the list of printers, select the "QMS ColorScript 100" (a 300 dpi colour PostScript printer) and click the "Install" button.
 
 ![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
 
