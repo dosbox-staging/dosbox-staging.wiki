@@ -2,14 +2,16 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
+  - [Windows 3.0](#windows-30)
+  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition)
 - [Video Driver](#video-driver)
 - [Sound](#sound)
   - [Windows 3.0](#standard-edition)
   - [Windows 3.0 Multimedia Edition](#multimedia-edition)
 - [DOSBox Config](#dosbox-config)
 - [Installation](#installation)
-  - [Windows 3.0](#windows-3.0-installation)
-  - [Windows 3.0 Multimedia Edition](#windows-3.0-multimedia-edition-installation)
+  - [Windows 3.0](#windows-30-installation)
+  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-installation)
 - [Resources](#resources)
 
 </details>
