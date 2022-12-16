@@ -10,6 +10,7 @@
   - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-sound)
     - [MIDI](#midi)
 - [Mouse](#mouse)
+- [Printing](#printing)
 - [DOSBox Config](#dosbox-config)
 - [Installation](#installation)
   - [Windows 3.0](#windows-30-installation)
