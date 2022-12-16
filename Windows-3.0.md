@@ -216,7 +216,7 @@ What you are doing here, in order is
 2. mount a floppy disk image on the DOSBox virtual A: drive
 3. copy the contents of the floppy disk to the `INSTALL` folder
 4. unmount the floppy disk
-5. repeat 2-4 until all disks have been copied.
+5. repeat steps 2-4 until all disks have been copied.
 
 After this, you can start the Windows installation simply from the `C:\INSTALL` folder, and the installer will not prompt for disk changes.
 
