@@ -6,6 +6,11 @@
 - [Sound](#sound)
   - [Standard Edition](#standard-edition)
   - [Multimedia Edition](#multimedia-edition)
+- [DOSBox Config](#dosbox-config)
+- [Installation](#installation)
+  - [Windows 3.0](#windows-3.0-installation)
+  - [Windows 3.0 Multimedia Edition](#windows-3.0-multimedia-edition-installation)
+- [Resources](#resources)
 
 </details>
 
@@ -86,7 +91,7 @@ Some known titles:
 ---
 # DOSBox config
 Here is an example dosbox config for use with Windows 3.0. Save this as `dosbox.conf` in the root of the directory where you will install Windows 3.0.
-```
+```ini
 [dosbox]
 memsize=16
 machine=svga_et4000
@@ -124,6 +129,85 @@ GOTO END
 :END
 ```
 
+---
+# Installation
+The installation steps provided are for installing Windows 3.0 in a folder mount, as that is the recommended way of running Windows 3.0. It is also possible to boot real DOS in DOSBox and run Windows 3.0 from there, but this is not covered by these instructions.
+
+Start DOSBox with the above config file, and mount the DOSBox virtual C: drive to a folder:
+
+e.g. to mount the current host directory (`.`) as the virtual DOSBox C: drive, and make it the current drive:
+
+```bat
+MOUNT C .
+C:
+```
+
+## Windows 3.0 Installation
+Windows 3.0 shipped on five to fifteen floppy disks, depending on media type. It is possible to mount them all and swap between them with the CTRL-F4 hot-key when prompted by the Windows installer to swap the disk. But this is a laborious process, and DOSBox provides no feedback that the disk has been swapped or which disk is the current one (other then looking at the LOG output).
+
+If you want to use this process, it is recommended to use high-density media types such as 1.2MB disk images.
+
+e.g., when using a 5 disk version (1.2MB media type):
+
+```bat
+IMGMOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG DISK05.IMG
+A:
+SETUP
+```
+
+Another way is to extract the contents of all the disk images and place it in a single folder, such as `INSTALL`. This is also useful if in the future you ever need to re-install Windows 3.0. You can use any program that can open the disk image files to extract them, including DOSBox itself!
+
+e.g., from DOSBox when using a 5 disk version (1.2MB media type):
+
+```bat
+MKDIR INSTALL
+IMGMOUNT -T FLOPPY A DISK01.IMG
+COPY A:\*.* C:\INSTALL
+IMGMOUNT -U A
+IMGMOUNT -T FLOPPY A DISK02.IMG
+COPY A:\*.* C:\INSTALL
+IMGMOUNT -U A
+IMGMOUNT -T FLOPPY A DISK03.IMG
+COPY A:\*.* C:\INSTALL
+IMGMOUNT -U A
+IMGMOUNT -T FLOPPY A DISK04.IMG
+COPY A:\*.* C:\INSTALL
+IMGMOUNT -U A
+IMGMOUNT -T FLOPPY A DISK05.IMG
+COPY A:\*.* C:\INSTALL
+IMGMOUNT -U A
+```
+What you are doing here, in order is
+1. create an `INSTALL` directory
+2. mount a floppy disk image on the DOSBox virtual A: drive
+3. copy the contents of the floppy disk to the `INSTALL` folder
+4. unmount the floppy disk
+5. repeat 2-4 until all disks have been copied.
+
+After this, you can start the Windows installation simply from the `C:\INSTALL` folder, and the installer will not prompt for disk changes.
+
+```bat
+CD INSTALL
+SETUP
+```
+
+## Windows 3.0 Multimedia Edition installation
+The Multimedia Editions shipped on CD-ROM, which makes the installation a lot easier.
+
+The process is as follows:
+1. mount the CD image file on a virtual drive letter in DOSBox
+2. go to the virtual drive and enter the `MWIN` directory
+3. start the `SETUP` program.
+
+e.g.,
+```bat
+IMGMOUNT -T CDROM D WIN30ME.ISO
+D:
+CD MWIN
+SETUP.EXE
+```
+
+[[Top]]
 ---
 
 # Resources
