@@ -14,6 +14,11 @@
 ## Windows 3.0
 Windows 3.0 is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released May 22, 1990.
 
+It is a successor to Windows 2.x, and provides the following new or updated features:
+- Revamped UI
+- Supports up to 16MB RAM
+- Supports virtual memory (swap)
+
 A minor **Windows 3.0a** update was released in December 1990 which fixed some installer problems, and allows programs to call into real-mode when started in standard mode.
 
 ## Windows 3.0 Multimedia Edition
@@ -38,7 +43,11 @@ Unlike a regular Windows 3.0 edition, these Multimedia editions came on CD-ROM a
 
 ---
 # Video driver
-The best video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. For this set `machine=svga_et4000` in your dosbox config file. The latest Windows 3.0 compatible drivers, released Jan 15, 1992 are available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+The best supported video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. For this set `machine=svga_et4000` in your dosbox config file. The latest Windows 3.0 compatible drivers, released Jan 15, 1992 are available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+
+Alternatively you can use one of the following:
+- **Tseng Labs ET3000** using `machine=svga_et3000` and the drivers dated [Jan 15, 1992](https://ftp.zx.net.nz/pub/archive/files.mpoli.fi/pub/hardware/DISPLAY/TSENG/ET3-W31.ZIP)
+- **Paradise Systems PVGA1A** using `machine=svg_paradise` using the drivers dated [Dec 19, 1990](http://vogonsdrivers.com/getfile.php?fileid=243&menustate=0)
 
 When selecting a colour depth, keep in mind that some 3rd party Windows software will not work, or work properly, at colour depths greater than 256 colours.
 
@@ -46,8 +55,6 @@ When selecting a colour depth, keep in mind that some 3rd party Windows software
 
 ---
 # Sound
-
-[[Top]]
 
 ## Standard Edition
 Windows 3.0 does not really support sound. It only supports the PC Speaker, and even then is limited to a simple "beep" sound.
@@ -74,6 +81,57 @@ Some known titles:
   - [EcoQuest 1](https://www.mobygames.com/game/lost-secret-of-the-rainforest) (original CD-ROM edition)
 - [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
 
+[[Top]]
+
 ---
+# DOSBox config
+Here is an example dosbox config for use with Windows 3.0. Save this as `dosbox.conf` in the root of the directory where you will install Windows 3.0.
+```
+[dosbox]
+memsize=16
+machine=svga_et4000
+
+[sblaster]
+sbtype=sbpro1
+# For the Tandy Windows 3.0 Multimedia Edition,
+# you may want to un-comment the following settings
+# irq=10
+# dma=3
+
+[autoexec]
+@ECHO OFF
+MOUNT C .
+C:
+IF EXIST C:\MWINDOWS\WIN.COM GOTO MWINDOWS
+IF EXIST C:\WINDOWS\WIN.COM GOTO WINDOWS
+ECHO No Windows installation found
+GOTO END
+
+:MWINDOWS
+echo Starting Windows 3.0a with Multimedia Extensions
+SET PATH=%PATH%;C:\MWINDOWS;
+SET TEMP=C:\MWINDOWS\TEMP
+C:\MWINDOWS\WIN.COM
+GOTO END
+
+:WINDOWS
+echo Starting Windows 3.0
+SET PATH=%PATH%;C:\WINDOWS;
+SET TEMP=C:\WINDOWS\TEMP
+C:\WINDOWS\WIN.COM
+GOTO END
+
+:END
+```
+
+---
+
+# Resources
+- https://en.wikipedia.org/wiki/Windows_3.0
+- https://betawiki.net/wiki/Windows_3.0
+- https://betawiki.net/wiki/Windows_3.00a_Multimedia_Edition
+- https://nerdlypleasures.blogspot.com/2016/12/windows-30-multimedia-edition-early.html
+
+[[Top]]
 
 [Top]: Windows-3.0
