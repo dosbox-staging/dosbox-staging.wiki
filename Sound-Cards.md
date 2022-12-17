@@ -98,7 +98,7 @@ It features dual Philips SAA-1099 sound chips allowing for 6-channels, plus one 
 This card can be emulated by setting `sbtype=gb` in the config file.
 
 ## Sound Blaster 1.x
-Released in late 1989 as the **Sound Blaster**, it features full backward compatibility with both the **AdLib Music Synthesizer Card** (with its 9-channel FM mono sound) and the **Game Blaster**. In addition, it adds an 8bit DAC up-to 22kHz for sound effect and speech samples.
+Released in late 1989 as the **Sound Blaster**, it features full backward compatibility with both the **AdLib Music Synthesizer Card** and the **Game Blaster**. In addition, it adds an 8bit DAC up-to 22kHz for sound effect and speech samples.
 
 A year later, a cost-reduced **Sound Blaster 1.5** was released, which made the Game Blaster compatibility optional (the customer could purchase a upgrade kit to restore the functionality).
 
