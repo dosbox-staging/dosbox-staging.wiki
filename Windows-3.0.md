@@ -264,10 +264,10 @@ Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mou
 DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
 As such you cannot print directly from Windows 3.0 to a real printer.
 
-But there is a work-around.
+But there is a work-around. To use the ability of Windows 3.0 to print to a file, which can then be opened on the host with an application able to handle PostScript files, for printing or saving as PDF.
 
 In Windows 3.0, open the "Control Panel" followed by the "Printers" control panel.
-In the list of printers, select the "QMS ColorScript 100" (a 300 dpi colour PostScript printer) and click the "Install..." button.
+In the list of printers, select the "QMS ColorScript 100" (a 300 dpi PostScript Level 2 colour printer) and click the "Install..." button.
 
 ![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
 
@@ -286,8 +286,8 @@ Now make sure the Printer is again set to "QMS ColorScript 100", and the Paper S
 
 Close all the dialog's, by pressing "OK" until your back at the "Control Panel".
 
-Now when you print in a Windows application, it will open a "Print To File" dialog where you can enter a path and filename.
-It is recommended to use the file extension `.ps` as it will be a PostScript file.
+Now when you print in a Windows application, it will open a "Print To File" dialog where you can enter a path and filename (if a path is not specified, the file will be saved in either `C:\WINDOWS`, or for the multimedia edition in C:\MWINDOWS`).
+It is recommended to use the file extension `.ps` as it will be saved as a PostScript file.
 
 ![Printing to FILE](https://user-images.githubusercontent.com/17701098/208149797-3e953989-62b4-4f64-9651-75e9dceb1247.png)
 
