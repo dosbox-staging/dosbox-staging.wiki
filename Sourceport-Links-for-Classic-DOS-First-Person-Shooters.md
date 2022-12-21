@@ -182,9 +182,12 @@ The above xGreed download links can also be found on the xGreed Github page.
 
 Note: xGreed's project status is currently **alpha**. A lot of things are not tested or not working yet. Direct all questions, comments, or concerns to **jval** in the above doomworld thread or xGreed Github page.
 
+## Star Wars: Dark Forces
+
+* [The Force Engine](https://theforceengine.github.io/downloads.html)
+* [Doomworld Thread: The Force Engine Version 1.0 Release](https://www.doomworld.com/forum/topic/133030-the-force-engine-version-10-release/)
 
 ***
-
 
 ## Purchasing Games DRM-Free from GOG.COM
 
