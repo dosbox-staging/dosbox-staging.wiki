@@ -284,7 +284,7 @@ Now make sure the Printer is again set to "QMS ColorScript 100", and the Paper S
 
 ![Printer configuration](https://user-images.githubusercontent.com/17701098/208149311-f98d722d-1e80-4098-a0bb-3afdd2b72de8.png)
 
-Close all the dialog's, by pressing "OK" until your back at the "Control Panel".
+Close all the dialog's, by pressing "OK" until you're back at the "Control Panel".
 
 Now when you print in a Windows application, it will open a "Print To File" dialog where you can enter a path and filename (if a path is not specified, the file will be saved in either `C:\WINDOWS`, or for the multimedia edition in `C:\MWINDOWS`).
 It is recommended to use the file extension `.ps` as it will be saved as a PostScript file.
