@@ -1,4 +1,4 @@
-Click on the Windows version you're interested about to get to the page:
+Click on the Windows version you're interested about:
 
 - [Windows 3.0](Windows-3.0)
 - [Windows 3.1x](Windows-3.1x)
