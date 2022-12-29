@@ -2,18 +2,8 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [RealMagic/ReelMagic](#realmagicreelmagic)
-  - [Benefits](#benefits)
-  - [Types of Supported Game Audio](#types-of-supported-game-audio)
-  - [Configuration](#configuration)
-    - [GUS-Native Games](#gus-native-games)
-    - [UltraMID Games](#ultramid-games)
-      - [Procedure](#procedure)
-  - [HMI setup detection issue](#hmi-setup-detection-issue)
-- [3DFX](#3dfx)
-  - [Configuration](#ps1-configuration)
-  - [Supported Games](#ps1-supported-games)
 - [CGA](#cga)
+- [RealMagic/ReelMagic](#realmagicreelmagic)
 - [S3 Trio](#s3-trio)
 
 </details>
@@ -58,7 +48,7 @@ DOSBox Staging default is set to `svga_s3` which emulates an [S3 Trio64]. Consid
 [[Top]]
 
 ---
-[config files]: #Config-file-examples
+[config files]: Config-file-examples
 [MPEG]: https://en.wikipedia.org/wiki/MPEG
 [S3 Trio64]: https://www.vgamuseum.info/index.php/component/k2/item/357-s3-trio64
 [S3trio64_img]: https://user-images.githubusercontent.com/8100500/209938889-6304be34-3ce4-4e7c-ad71-004e3ded105b.jpg
