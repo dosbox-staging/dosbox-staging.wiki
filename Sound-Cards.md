@@ -1,10 +1,7 @@
-DOSBox Staging supports a wide range of sound cards that could be found in PCs of the era. DOSBox defaults to the **Sound Blaster 16**, which is (mostly) backward compatible with earlier Sound Blaster models, as well as the popular AdLib sound card.
-
-NOTE: DOSBox only supports sound output. Any sound input capabilities (Mic, Line-In) these sound cards have, are not supported.
-
 <details>
   <summary>Table of index (click to expand)</summary>
 
+- [Introduction](#introduction)
 - [Ad Lib](#ad-lib)
   - [AdLib Music Synthesizer Card](#adlib-music-synthesizer-card)
   - [AdLib Gold 1000](#adlib-gold-1000)
@@ -47,38 +44,50 @@ NOTE: DOSBox only supports sound output. Any sound input capabilities (Mic, Line
 </details>
 
 ---
+# Introduction
+
+DOSBox Staging supports a wide range of sound cards that could be found in PCs of the era. DOSBox Staging defaults to the **Sound Blaster 16**, which is (mostly) backward compatible with earlier Sound Blaster models, as well as the popular AdLib sound card.
+
+**Note**: DOSBox Staging only supports sound output. Any sound input capabilities (Mic, Line-In) these sound cards have, are not supported.
+
+---
 # Ad Lib
 
 ## AdLib Music Synthesizer Card
-Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono FM sound.
 
-Often referred to simply as 'AdLib'. It was the first successful PC sound card, and is supported by many games of the era. Part of it's success was that it is a simple design that was easy to clone, as demonstrated by the Creative Labs Sound Blaster cards which quickly took over the market.
+Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono FM sound. Often referred to simply as 'AdLib'. It was the first successful PC sound card, and is supported by many games of the era. Part of it's success was that it is a simple design that was easy to clone, as demonstrated by the Creative Labs Sound Blaster cards which quickly took over the market.
 
-NOTE: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound Driver pack](https://www.vogons.org/viewtopic.php?f=33&t=76607p) for details.
+**Note**: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound Driver pack] for details.
+
+![AdLib_Music_Synthesizer_Card]
 
 ## AdLib Gold 1000
-Released in late 1992, and based on the Yamaha OPL3 chip, providing 18 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
+
+Released in late 1992, based on the Yamaha OPL3 chip, providing 18 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
 It only provides backward compatibility with the original AdLib card, not with the popular Sound Blasters.
 
 While an excellent card at the time, it was beaten by the popular Sound Blaster cards and their clones. Ad Lib filed for bankruptcy shortly after.
 
+![Adlib_Gold_1000]
+
 ## Configuration
 
-DOSBox does not provide true AdLib modes at this time, but as the original **AdLib Music Synthesizer Card** is very simple, it can be emulated using the following config settings:
+DOSBox Staging does not provide true AdLib modes at this time, but as the original **AdLib Music Synthesizer Card** is very simple, it can be emulated using the following config settings:
 
 ```ini
 [sblaster]
-sbtype=none
-oplmode=opl2
+sbtype = none
+oplmode = opl2
 ```
 
 The OPL part of the **AdLib Gold 1000** is fully emulated, including the surround add-on module. There is no support for the DAC currently, which is not a problem as the only game that uses AdLib Gold is Dune, which doesn't use the DAC (it needs a Sound Blaster for digitised sounds).
 
 ```ini
 [sblaster]
-sbtype=none
-oplmode=opl3gold
+sbtype = none
+oplmode = opl3gold
 ```
+
 ## References
 - https://en.wikipedia.org/wiki/Ad_Lib,_Inc.
 - https://www.dosdays.co.uk/topics/Manufacturers/adlib.php
@@ -91,30 +100,52 @@ oplmode=opl3gold
 # Creative Labs
 
 ## Game Blaster
-Released in August 1987 as the **Creative Music System** or **C/MS**, and subsequently re-branded as the Game Blaster.
 
-It features dual Philips SAA-1099 sound chips allowing for 6-channels, plus one noise channel of FM stereo sound.
+Released in August 1987 as the **Creative Music System** or **C/MS**, and subsequently re-branded as the Game Blaster. It features dual Philips SAA-1099 sound chips allowing for 6-channels, plus one noise channel of FM stereo sound.
 
-This card can be emulated by setting `sbtype=gb` in the config file.
+This card can be emulated via the following setting:
+
+```ini
+[sblaster]
+sbtype = gb
+```
+
+![ct1300b]
 
 ## Sound Blaster 1.x
+
 Released in late 1989 as the **Sound Blaster**, it features full backward compatibility with both the **AdLib Music Synthesizer Card** and the **Game Blaster**. In addition, it adds an 8bit DAC up-to 22kHz for sound effect and speech samples.
 
-A year later, a cost-reduced **Sound Blaster 1.5** was released, which made the Game Blaster compatibility optional (the customer could purchase a upgrade kit to restore the functionality).
+![Soundblaster-1 0-ct1320]
 
-This card became very popular and is therefore supported by many DOS games of the era.
+A year later, a cost-reduced **Sound Blaster 1.5** was released, which made the Game Blaster compatibility optional (the customer could purchase an upgrade kit to restore the functionality). This card became _very popular_ and is therefore _supported by many DOS games of the era_.
 
-This card can be emulated, including Game Blaster emulation, by setting `sbtype=sb1` in the DOSBox config file.
+This card can be emulated via the following setting (including Game Blaster emulation):
 
+```ini
+[sblaster]
+sbtype = sb1
+```
+
+![Sound_Blaster_8bit]
 
 ## Sound Blaster 2.0
+
 Released in October 1991, it upgrades the DAC to support up-to 44kHz samples, and adds software mixer support, but otherwise is functionally the same as the earlier Sound Blaster 1.5 card.
 
-This card can be emulated, including Game Blaster emulation, by setting `sbtype=sb2` in the DOSBox config file.
+**Note**: This was the last Sound Blaster card to provide backward compatibility with the Game Blaster.
 
-NOTE: This was the last Sound Blaster card to provide backward compatibility with the Game Blaster.
+This card can be emulated via the following setting (including Game Blaster emulation):
+
+```ini
+[sblaster]
+sbtype = sb2
+```
+
+![Soundblaster_2 0_CT1350B]
 
 ## Sound Blaster Pro
+
 Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0), and software mixer support. 
 
 One of its main feature though is that it provided dual Yamaha OPL2 chips for Stereo FM sound. Some games known to support it:
@@ -126,26 +157,44 @@ One of its main feature though is that it provided dual Yamaha OPL2 chips for St
 
 This is also the only card supported by the known OEM releases of **Microsoft Windows 3.0a with Multimedia Extensions**.
 
-NOTE: Tandy sold an OEM version of this card as the **Tandy Sound Blaster Pro 16**. This is a SB Pro 1 card, and not an SB16.
+**Note**: Tandy sold an OEM version of this card as the **Tandy Sound Blaster Pro 16**. This is a SB Pro 1 card, and not an SB16.
 
-This card can be emulated by setting `sbtype=sbpro1` in the DOSBox config file.
+This card can be emulated via the following setting:
+
+```ini
+[sblaster]
+sbtype = sbpro1
+```
+
+![Sound Blaster Pro]
 
 ## Sound Blaster Pro 2
+
 Released in late 1991. It is functionally the same as the earlier Sound Blaster Pro with one key difference. Instead of dual Yamaha OPL2 chips for stereo FM sound, it uses a single Yamaha OPL3 chip for equivalent functionality.
 
-NOTE: Software written for the dual OPL chips of the SB Pro 1 will not sound properly on a SB Pro 2 (or vice-versa). As such it is important that the right SB Pro card is emulated for the game.
+**Note**: Software written for the dual OPL chips of the Sound Blaster Pro 1 will not sound properly on a Sound Blaster Pro 2 (or vice-versa). As such it is important that the _right Sound Blaster Pro card_ is emulated for the game.
 
-This card can be emulated by setting `sbtype=sbpro2` in the DOSBox config file.
+This card can be emulated via the following setting:
+
+```ini
+[sblaster]
+sbtype = sbpro2
+```
+
+![Sound Blaster Pro 2]
 
 ## Sound Blaster 16
+
 Release in June 1992. Backward compatible with the **Sound Blaster Pro 2**. It upgrades the DAC from 8bit to 16bit, allowing for true CD quality samples.
 
-This is the default sound card emulated by DOSBox Staging.
+**This is the default sound card emulated by DOSBox Staging.**
 
-NOTE: There are variations of the SB16 with an ASP (Advanced Signal Processor), also known as the CSP (Creative Signal Processor). Only a subset of the ASP functionality is implemented in DOSBox Staging. In general, you should not expect programs using the ASP to work properly.
+**Note**: There are variations of the Sound Blaster 16 with an ASP (Advanced Signal Processor), also known as the CSP (Creative Signal Processor). Only a subset of the ASP functionality is implemented in DOSBox Staging. In general, you should not expect programs using the ASP to work properly.
 
-## SB Configuration
-DOSBox defaults to the following default settings, regardless of Sound Blaster card emulated:
+## Sound Blaster Configuration
+
+DOSBox Staging defaults to the following settings, regardless of Sound Blaster card emulated:
+
 - IO Base             = 220
 - IRQ                 = 7
 - DMA                 = 1
@@ -153,9 +202,9 @@ DOSBox defaults to the following default settings, regardless of Sound Blaster c
 
 This is important, as some games will ask for one or more of these settings during installation or startup, and providing the wrong values can result in no-sound, hanging sounds or crashes.
 
-Some games also require a driver or library to be present. See the [Sound Driver pack](https://www.vogons.org/viewtopic.php?f=33&t=76607p) for more details.
+Some games also require a driver or library to be present. See the [Sound Driver pack] for more details.
 
-DOSBox Staging allows you to set the mixer levels before starting a game using the `mixer` command. However, starting with the SB Pro 1 and SB 2.0 cards, a software controlled mixer was added. Meaning that games can alter the various levels themselves. In some cases that may not produce the desired effect (e.g. voice samples too low compared to background music). If you want to disable this, set `sbmixer=false` in the dosbox config file.
+DOSBox Staging allows you to set the mixer levels before starting a game using the `mixer` command. However, starting with the Sound Blaster Pro 1 and Sound Blaster 2.0 cards, a software controlled mixer was added. Meaning that games can alter the various levels themselves. In some cases that may not produce the desired effect (e.g. voice samples too low compared to background music). If you want to disable this, set `sbmixer = false` in the config file.
 
 <details>
   <summary>Click to expand</summary>
@@ -222,6 +271,8 @@ cms_filter          = on
 ```
 
 </details>
+
+![Soundblaster_16_CT2230]
 
 ## References
 - https://en.wikipedia.org/wiki/Sound_Blaster
@@ -525,32 +576,31 @@ Games that support the Innovation SSI-2001:
 
 ---
 # Parallel-Port DAC
+
 This is an adaptor which can be attached to the parallel printer port (aka LPT port) of a PC. Various adaptors were made, including clones. They were comparatively cheap and did not require the user to open the PC to install a sound card.
 
 They only feature a DAC for playing (mostly short) sound samples and speech, and were as such not suited for background music in games.
 
 ## Covox Speech Thing
-![image](https://user-images.githubusercontent.com/17701098/205502563-93502994-ab7a-489e-bae4-8711695b788c.png)
 
 This parallel port dongle was released in 1987. It features a 8-bit mono DAC. Although it can in theory do CD quality sound, the sampling rate is limited by a combination of the parallel-port speed and the speed of the CPU. There is no DMA support or buffering, so high sampling rates will require a high-speed CPU, and use a lot of CPU cycles which can not be used by the game for other purposes.
 
-Various clones were produced, and magazines even featured schematics such that people could make their own.
+Various clones were produced, and magazines even featured schematics such that people could make their own. One clone that you may find mentioned in the configuration options of some French produced games is the **Intersound MDO**.
 
-One clone that you may find mentioned in the configuration options of some French produced games is the **Intersound MDO**.
+![Covox Speech Thing]
 
 ## Disney Sound Source
-![image](https://user-images.githubusercontent.com/17701098/205502926-cfebf763-4801-4db7-932d-24a1eae94beb.png)
 
-Released in 1990, this is mostly a clone of the Covox Speech Thing. Unlike the Covox, it is however limited to 7kHz. But it does add a 16-byte FIFO buffer, making it less timing and CPU sensitive.
+Released in 1990, this is mostly a clone of the Covox Speech Thing. Unlike the Covox, it is however limited to 7kHz. But it does add a 16-byte FIFO buffer, making it less timing and CPU sensitive. Games developed for the Covox Speech Thing typically work on a Disney Sound Source, but not the other way around.
 
-Games developed for the Covox Speech Thing typically work on a Disney Sound Source, but not the other way around.
+![Disney Sound Source]
 
 ## Stereo-on-1 DAC
-This is a more modern Covox clone, but with stereo support.
 
-It is supported by [ModPlay v2](https://awe.com/mark/dev/modplay.html), an Amiga MOD file player.
+This is a more modern Covox clone, but with stereo support. It is supported by [ModPlay v2], an Amiga MOD file player.
 
 ## Parallel-Port DAC Configuration
+
 By default, the Parallel-Port DAC emulation is disabled. Set it to the desired type using the `lpt_dac` setting.
 The DAC will be connected to a virtual LPT1 port provided by DOSBox Staging.
 
@@ -653,25 +703,38 @@ tandy_dac_filter    = on
 - [MobyGames - Games with Tandy DAC support](https://www.mobygames.com/attribute/sheet/attributeId,33/)
 
 ---
+[Adlib_Gold_1000]: https://user-images.githubusercontent.com/8100500/209944906-eb4a3b23-709c-4cbd-b717-755ce184677c.jpg
+[AdLib_Music_Synthesizer_Card]: https://user-images.githubusercontent.com/8100500/209944191-27908b46-2366-4fa3-b455-040f865cd858.jpg
 [below]: #ultramid-games
 [by Fagear]: https://www.vogons.org/viewtopic.php?p=759708#p759708
 [by jmk]: https://www.vogons.org/viewtopic.php?p=132826#p132826
 [by Vasyl]: https://www.vogons.org/viewtopic.php?p=93689#p93689
 [CDDA / GUS / MIDI games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [config files section]: Config-file-examples
+[Covox Speech Thing]: https://user-images.githubusercontent.com/17701098/205502563-93502994-ab7a-489e-bae4-8711695b788c.png
+[ct1300b]: https://user-images.githubusercontent.com/8100500/209944575-5ab2efdf-6ba6-4d9b-a40d-8fcfb6baab97.jpg
 [derived projects]: https://sourceforge.net/projects/sidplay-residfp/
+[Disney Sound Source]: https://user-images.githubusercontent.com/17701098/205502926-cfebf763-4801-4db7-932d-24a1eae94beb.png
 [FluidSynth]: MIDI#fluidsynth-gm
 [Gravis UltraSound supported games]: https://www.mobygames.com/attribute/sheet/attributeId,20/
 [GUS-Native configuration]: #gus-native-games
 [has a -85 dB noise floor]: https://www.epanorama.net/documents/soundcardtest/gus_classic.html
 [HMI setup with GUS]: Sound-issues#hmi-setup-with-gus
 [issue]: https://github.com/dosbox-staging/dosbox-staging/issues
+[ModPlay v2]: https://awe.com/mark/dev/modplay.html
 [mt32emu]: MIDI#mt32emu
 [Nerdy Pleasure's thorough write-up]: http://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html
 [On the Edge: The Spectacular Rise and Fall of Commodore]: https://en.wikipedia.org/wiki/MOS_Technology_6581
 [pixelatedarcade]: http://www.pixelatedarcade.com/tech_attributes/overview/ibm-ps1-audio-card
 [reSID]: http://sidplay2.sourceforge.net/
 [Roland MT-32]: MIDI#roland-mt-32
+[Soundblaster-1 0-ct1320]: https://user-images.githubusercontent.com/8100500/209944621-e9c5f89a-ca24-4f5b-a4ac-f4bf84f76be0.jpg
+[Sound_Blaster_8bit]: https://user-images.githubusercontent.com/8100500/209945261-c731c59a-d93a-40b3-bbc8-a834af0ad0af.JPG
+[Soundblaster_2 0_CT1350B]: https://user-images.githubusercontent.com/8100500/209945507-2a188126-f686-4f4c-9443-ecba122e947e.jpg
+[Sound Blaster Pro]: https://user-images.githubusercontent.com/8100500/209945713-0d83d877-ea52-4f58-8ee8-49872e5e55d5.jpg
+[Sound Blaster Pro 2]: https://user-images.githubusercontent.com/8100500/209946279-3467a774-3fc7-4d8a-9948-ef350588c56d.jpg
+[Soundblaster_16_CT2230]: https://user-images.githubusercontent.com/8100500/209946654-9f246401-44bc-4158-bd6a-b102016b9621.jpg
+[Sound Driver pack]: https://www.vogons.org/viewtopic.php?f=33&t=76607p
 [Soundfont]: MIDI#soundfonts
 [Top]: Sound-Cards
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
