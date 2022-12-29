@@ -6,6 +6,9 @@ Keep in mind that if you decide to pick a specific keyboard layout (e.g. `keyboa
 
 For instance, the number `1` or the letter `a` from a French keyboard (AZERTY) can be wrongly interpreted as other characters by some game/application working only in English (QWERTY). The `capslock` or `numlock` commands can be handy in this specific case. But in general in case of issue make sure your layout is not confusing the game/application by sending the wrong characters.
 
+<details>
+  <summary>Click for examples</summary>
+
 ## Examples
 
 **Sid Meier's Civilization**
@@ -33,6 +36,8 @@ On a German keyboard layout (`keyboardlayout = de`) use that sequence instead (t
 ```console
 AUTOTYPE -w 1.0 -p 2.0 4 1 z
 ```
+
+</details>
 
 ---
 
