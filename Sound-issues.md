@@ -53,7 +53,29 @@ mixer sb reverse
 
 An alternative solution is to use a little utility called [swapfix] to patch the game's audio driver.
 
-Feel free to check the [list of games](Reverse-Stereo) affected by that reverse stereo issue.
+List of games that reverse the stereo channels due to bugs in their sound driver implementations:
+
+|     Game    |  Status | `SB16.DIG` location | Comments |
+|    :---:    | :---:   |     :---:     |  :---:     |
+| ACiD Tetris | :question: |
+| Albion | ✔️ |  `<gamedir>/DRIVERS/` |
+| Archimedean Dynasty | ✔️ | `<gamedir>/SFX/DRV/` | Alt Name: Schleichfahrt |
+| Dungeon Keeper | ✔️ |  `<gamedir>/SOUND/` |
+| Elder Scrolls Legend: Battlespire | :question: |
+| Fade to Black | ✔️ |  `<gamedir>/DATA/DRIVERS/` |
+| Genewars | ✔️ |  `<gamedir>/SOUND/` |
+| GTA | ✔️ |  `<gamedir>/GTADOS/` |
+| Magic Carpet 1 | :question: |
+| Magic Carpet 2 | ✔️ |  `<gamedir>/GTADOS/` |
+| MechWarrior 2 | ✔️ |  `<gamedir>/SND/` |
+| Mortal Kombat 3 | ✔️ |  `<gamedir>/DRIVERS/` |
+| Mortal Kombat Trilogy | ✔️ |  `<gamedir>/` |
+| Settlers 2 | ✔️ |  `<gamedir>/DRIVERS/` |
+| Star Wars Tie Fighter | ❌ |   | No patching required. Got a persistent setting to swap channels (run `imuse.exe`). |
+| System Shock | ✔️ |  `<gamedir>/SOUND/` | Game does include an option to swap stereo channels yet it will not be saved for next launch. |
+| Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
+| X-COM Apocalypse | ❌ |   | No patching required. Got a persistent setting to swap channels. |
+| X-Men: Children of the Atom | ✔️ |  `<gamedir>/` |
 
 [[Top]]
 
