@@ -96,6 +96,8 @@ oplmode = opl3gold
 - [MobyGames - Games with AdLib sound support](https://www.mobygames.com/attribute/sheet/attributeId,21/)
 - [MobyGames - Games with AdLib Gold sound support](https://www.mobygames.com/attribute/sheet/attributeId,76/p,2/)
 
+[[Top]]
+
 ---
 # Creative Labs
 
@@ -278,6 +280,8 @@ cms_filter          = on
 - https://en.wikipedia.org/wiki/Sound_Blaster
 - http://dosdays.co.uk/topics/sb_sbpro.php
 - http://nerdlypleasures.blogspot.com/2010/06/issues-with-sound-blasters.html
+
+[[Top]]
 
 ---
 # Gravis UltraSound
@@ -701,6 +705,8 @@ tandy_dac_filter    = on
 - https://www.dosdays.co.uk/computers/Tandy%201000/tandy1000.php
 - [MobyGames - Games with Tandy FM support](https://www.mobygames.com/attribute/sheet/attributeId,32/)
 - [MobyGames - Games with Tandy DAC support](https://www.mobygames.com/attribute/sheet/attributeId,33/)
+
+[[Top]]
 
 ---
 [Adlib_Gold_1000]: https://user-images.githubusercontent.com/8100500/209944906-eb4a3b23-709c-4cbd-b717-755ce184677c.jpg
