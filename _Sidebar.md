@@ -30,7 +30,7 @@
 * [MIDI](MIDI)
 * [Sound Cards](Sound-Cards)
 
-### Audio
+### Video
 * [UniVBE](UniVBE)
 * [Video Cards](Video-Cards)
 
