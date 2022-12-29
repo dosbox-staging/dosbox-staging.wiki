@@ -4,6 +4,8 @@
 - [Introduction](#introduction)
 - [CGA](#cga)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
+  - [Configuration](#configuration)
+  - [Supported games](#supported-games)
 - [S3 Trio](#s3-trio)
 
 </details>
@@ -16,6 +18,16 @@ DOSBox Staging supports a wide range of video cards that could be found in PCs o
 New users should be covered with the default setting though (refer to [S3 Trio](#s3-trio) below). Enabling specific cards can be done on a game by game basis thanks to the layered approach of DOSBox Staging [config files].
 
 That page will also cover some other cards or graphic mode as those could be tricky to properly setup or to reproduce rather accurately their colors.
+
+[[Top]]
+
+---
+# CGA
+
+## References
+
+* https://github.com/dosbox-staging/dosbox-staging/pull/1794
+* https://github.com/dosbox-staging/dosbox-staging/pull/1122
 
 [[Top]]
 
@@ -84,16 +96,6 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 * https://github.com/dosbox-staging/dosbox-staging/issues/1112
 * https://en.wikipedia.org/wiki/RealMagic
 * https://www.vogons.org/viewtopic.php?p=775327#p775327
-
-[[Top]]
-
----
-# CGA
-
-### References
-
-* https://github.com/dosbox-staging/dosbox-staging/pull/1794
-* https://github.com/dosbox-staging/dosbox-staging/pull/1122
 
 [[Top]]
 
