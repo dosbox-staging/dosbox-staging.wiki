@@ -29,7 +29,6 @@
 * [Configuration Recommendations](Audio-configuration-recommendations)
 * [GUS Enhancements](Gravis-UltraSound-Enhancements)
 * [MIDI](MIDI)
-* [Reverse Stereo](Reverse-Stereo)
 * [Sound Cards](Sound-Cards)
 
 ### Issues
