@@ -12,7 +12,6 @@
 * [Instant Launch](Instant-Launch)
 * [Keymapper](Keymapper)
 * [Dual-Mouse Gaming](Dual-Mouse-Gaming)
-* [UniVBE](UniVBE)
 * [Utilities](Add-Utilities)
 * [Windows](Windows)
 
@@ -30,6 +29,10 @@
 * [GUS Enhancements](Gravis-UltraSound-Enhancements)
 * [MIDI](MIDI)
 * [Sound Cards](Sound-Cards)
+
+### Audio
+* [UniVBE](UniVBE)
+* [Video Cards](Video-Cards)
 
 ### Issues
 * [Controls](Control-issues)
