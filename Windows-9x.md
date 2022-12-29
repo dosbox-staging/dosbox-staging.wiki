@@ -2,11 +2,8 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Disclaimer](#disclaimer)
-
 - [Introduction](#introduction)
-
 - [Getting Started](#getting-started)
-
 - [Recommended dosbox-staging.conf Settings](#recommended-dosbox-stagingconf-settings)
 
 </details>
