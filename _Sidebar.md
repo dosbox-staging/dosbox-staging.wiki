@@ -14,6 +14,7 @@
 * [Dual-Mouse Gaming](Dual-Mouse-Gaming)
 * [UniVBE](UniVBE)
 * [Utilities](Add-Utilities)
+* [Windows](Windows)
 * [Windows 3.0](Windows-3.0)
 * [Windows 3.1x](Windows-3.1x)
 * [(Unsupported) Windows 9x]((Unsupported)-Windows-9x)
