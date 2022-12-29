@@ -12,8 +12,6 @@
 * [Instant Launch](Instant-Launch)
 * [Keymapper](Keymapper)
 * [Dual-Mouse Gaming](Dual-Mouse-Gaming)
-* [MIDI](MIDI)
-* [Sound Cards](Sound-Cards)
 * [UniVBE](UniVBE)
 * [Utilities](Add-Utilities)
 * [Windows 3.0](Windows-3.0)
@@ -32,7 +30,9 @@
 * [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
 * [Configuration Recommendations](Audio-configuration-recommendations)
 * [GUS Enhancements](Gravis-UltraSound-Enhancements)
+* [MIDI](MIDI)
 * [Reverse Stereo](Reverse-Stereo)
+* [Sound Cards](Sound-Cards)
 
 ### Issues
 * [Controls](Control-issues)
