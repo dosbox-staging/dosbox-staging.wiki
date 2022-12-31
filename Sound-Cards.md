@@ -63,7 +63,7 @@ Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono F
 
 ## AdLib Gold 1000
 
-Released in late 1992, based on the Yamaha OPL3 chip, providing 18 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
+Released in late 1992, based on the Yamaha OPL3 chip, providing 9 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
 It only provides backward compatibility with the original AdLib card, not with the popular Sound Blasters.
 
 While an excellent card at the time, it was beaten by the popular Sound Blaster cards and their clones. Ad Lib filed for bankruptcy shortly after.
@@ -104,6 +104,8 @@ oplmode = opl3gold
 ## Game Blaster
 
 Released in August 1987 as the **Creative Music System** or **C/MS**, and subsequently re-branded as the Game Blaster. It features dual Philips SAA-1099 sound chips allowing for 6-channels, plus one noise channel of FM stereo sound.
+
+Fewer than 100 games support this card.
 
 This card can be emulated via the following setting:
 
