@@ -64,7 +64,9 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [Nquake (Multiplayer Only)](https://www.nquake.com/)
 * [Quakeworld Discord Channel](http://discord.quake.world/)
 * [Quaddicted: Custom Quake 1 Levels](https://www.quaddicted.com/)
+* [New to Quake? Start Here](https://www.slipseer.com/index.php?forums/new-to-quake-start-here.17/)
 * [Quake Engines & Source Ports: A Beginners Guide](https://www.slipseer.com/index.php?threads/quake-engines-source-ports-a-beginners-guide.11/)
+* [Understanding Your Quake Directory & Installing Custom Content](https://www.slipseer.com/index.php?threads/understanding-your-quake-directory-installing-custom-content.174/)
 * [Slipgate Sightseer - Quake 1 Forums](https://www.slipseer.com/index.php)
 
 ## Descent 1 & 2:
