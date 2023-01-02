@@ -14,7 +14,7 @@
 
 Provided the versatility of the IBM PC thanks to its user-expandable nature, users could plug in just about any expansion cards. This allowed for easy customization. Many cards for serial or parallel ports, graphics or audio were available. Some cards were very popular (eg. [Sound Blaster 16], [S3 Trio](#s3-trio)). 
 
-DOSBox Staging comes with default settings allowing most games and softwares of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too. That page covers configuration of such cards.
+DOSBox Staging comes with default settings allowing most games and softwares of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too.
 
 **Note**: enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
 
