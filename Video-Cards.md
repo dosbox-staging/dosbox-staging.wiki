@@ -13,21 +13,11 @@
 ---
 # Introduction
 
-DOSBox Staging supports a wide range of video cards that could be found in PCs of the era. The goal is to provide a compatible set of cards which should just work with a majority of DOS games and softwares. Yet some games do support cards allowing for specific processing like hardware-accelerated [MPEG] decoder or hardware-accelerated 3D rendering. 
+Provided the versatility of the IBM PC thanks to its user-expandable nature, users could plug in just about any expansion cards. This allowed for easy customization. Many cards for serial or parallel ports, graphics or audio were available. Some cards were very popular (eg. [Sound Blaster 16], [S3 Trio](#s3-trio)). 
 
-New users should be covered with the default setting though (refer to [S3 Trio](#s3-trio) below). Keep in mind that enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
+DOSBox Staging comes with default settings allowing most games and softwares of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too. That page covers configuration of such cards.
 
-That page will also cover other video cards as those could be tricky to properly setup or to reproduce rather accurately their colors.
-
-[[Top]]
-
----
-# CGA
-
-## References
-
-* https://github.com/dosbox-staging/dosbox-staging/pull/1794
-* https://github.com/dosbox-staging/dosbox-staging/pull/1122
+Keep in mind that enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
 
 [[Top]]
 
@@ -45,7 +35,7 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 <details>
   <summary>Thanks to @kcgen for sharing this video showing off the capabilities of the card. (click to see).</summary>
 
-  <a target="_blank" rel="noopener noreferrer" href="https://user-images.githubusercontent.com/1557255/201304952-7bfdcb94-db38-4ccb-a04e-7c70b384f673.mp4">
+  <a href="https://user-images.githubusercontent.com/1557255/201304952-7bfdcb94-db38-4ccb-a04e-7c70b384f673.mp4">
     <img src="https://user-images.githubusercontent.com/8100500/209943074-d4682102-da51-4261-b11b-904f7f2580cd.jpg" width="640">
   </a>
 
@@ -128,5 +118,6 @@ DOSBox Staging default is set to `svga_s3` which emulates an [S3 Trio64]. Consid
 [S3trio64_img]: https://user-images.githubusercontent.com/8100500/209938889-6304be34-3ce4-4e7c-ad71-004e3ded105b.jpg
 [Sigma Designs]: https://en.wikipedia.org/wiki/Sigma_Designs
 [Sound Blaster]: Sound-Cards#sound-blaster-pro
+[Sound Blaster 16]: Sound-Cards#sound-blaster-16
 [Top]: Video-Cards
 [VLC]: https://www.videolan.org/vlc/index.html
