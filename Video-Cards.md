@@ -52,7 +52,12 @@ Thanks to @kcgen for sharing the following video showing off the capabilities of
 
 Hereafter an advertisement for the ReelMagic Lite:
 
+<details>
+  <summary>Click to see.</summary>
+
 ![ReelMagic_Ad]
+
+</details>
 
 ## Configuration
 
