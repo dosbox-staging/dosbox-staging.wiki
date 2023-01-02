@@ -478,7 +478,7 @@ Games known to have decent PS/1 Audio music and DAC sound effects include:
 
 Note that many games claim PS/1 support although not including extensive music scores and effects: 
 
- - http://www.pixelatedarcade.com/tech_attributes/ibm-ps1-audio-card
+ - [pixelatedarcade]
  - https://www.mobygames.com/attribute/sheet/attributeId,86/offset,0/p,2/so,1a/
 
 If you come across more games that have music and effects, please add them to the list.
