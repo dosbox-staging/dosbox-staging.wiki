@@ -202,9 +202,9 @@ DOSBox Staging defaults to the following settings, regardless of Sound Blaster c
 - IO Base             = 220
 - IRQ                 = 7
 - DMA                 = 1
-- High DMA            = 5
+- High DMA            = 5 (SB16 only)
 
-This is important, as some games will ask for one or more of these settings during installation or startup, and providing the wrong values can result in no-sound, hanging sounds or crashes.
+This is important, as some games will ask for one or more of these settings during installation or startup, and providing the wrong values can result in no-sound, hanging sounds or crashes. In particular, early Sound Blaster cards defaulted to IRQ7, while starting with the SB Pro the default changed to IRQ5. This may cause some games to pre-select IRQ5 when you select a SB Pro or SB16, while DOSBox defaults to IRQ7 instead for all emulated Sound Blaster models.
 
 Some games also require a driver or library to be present. See the [Sound Driver pack] for more details.
 
