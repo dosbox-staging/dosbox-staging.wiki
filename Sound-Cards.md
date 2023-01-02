@@ -13,7 +13,7 @@
   - [Sound Blaster Pro](#sound-blaster-Pro)
   - [Sound Blaster Pro 2](#sound-blaster-Pro-2)
   - [Sound Blaster 16](#sound-blaster-16)
-  - [Configuration](#sb-configuration)
+  - [Configuration](#sound-blaster-configuration)
 - [Gravis UltraSound](#gravis-ultrasound)
   - [Benefits](#benefits)
   - [Types of Supported Game Audio](#types-of-supported-game-audio)
