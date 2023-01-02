@@ -31,6 +31,7 @@
 * [Sound Cards](Sound-Cards)
 
 ### Video
+* [Graphics Modes](Graphics-Modes)
 * [UniVBE](UniVBE)
 * [Video Cards](Video-Cards)
 
