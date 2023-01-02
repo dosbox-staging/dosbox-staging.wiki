@@ -208,7 +208,7 @@ This is important, as some games will ask for one or more of these settings duri
 
 Some games also require a driver or library to be present. See the [Sound Driver pack] for more details.
 
-DOSBox Staging allows you to set the mixer levels before starting a game using the `mixer` command. However, starting with the Sound Blaster Pro 1 and Sound Blaster 2.0 cards, a software controlled mixer was added. Meaning that games can alter the various levels themselves. In some cases that may not produce the desired effect (e.g. voice samples too low compared to background music). If you want to disable this, set `sbmixer = false` in the config file.
+DOSBox Staging allows you to set the mixer levels before starting a game using the `mixer` command. However, starting with the Sound Blaster Pro 1 and Sound Blaster 2.0 cards, a software controlled mixer was added. Meaning that games can alter the various levels themselves. In some cases that may not produce the desired effect (e.g. voice samples too low compared to background music). If you want to disable the ability of games to modify the mixer, set `sbmixer = false` in the config file.
 
 <details>
   <summary>Click to expand</summary>
