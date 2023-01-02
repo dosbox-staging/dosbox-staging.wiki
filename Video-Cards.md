@@ -42,13 +42,17 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 
 ![RealMagic_ISA_MPEG_decoder_card]
 
-Thanks to @kcgen for sharing the following video showing the capabilities of such card.
+Thanks to @kcgen for sharing the following video showing off the capabilities of such card.
 
 <p align="center">
   <a href="https://user-images.githubusercontent.com/1557255/201304952-7bfdcb94-db38-4ccb-a04e-7c70b384f673.mp4">
     <img src="https://user-images.githubusercontent.com/8100500/209943074-d4682102-da51-4261-b11b-904f7f2580cd.jpg" width="640">
   </a>
 </p>
+
+Hereafter an advertisement for the ReelMagic Lite:
+
+![ReelMagic_Ad]
 
 ## Configuration
 
@@ -63,32 +67,34 @@ reelmagic = on
 
 Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for providing such list.
 
-1. Dragon's Lair
-2. Space Ace
-3. Return to Zork
-4. The Horde
-5. The Psychotron
-6. Entity
-7. Conspiracy
-8. Flash Traffic
-9. Silent Steel
-10. Prince Interactive
-
-11. 11th Hour
-12. Brain Dead at 13
-13. Cowboy Casino
-14. Crime Patrol
-15. Dragon's Lair II
-16. Dune
-17. Gabriel Knight: Sins of the Fathers
-18. King's Quest VI
-19. Lord of the Rings
-20. Man Enough
-21. Police Quest 4
-22. Return to Cyber City
-23. Space Pirates
-24. Under a Killing Moon
-25. Video Cube - Space
+| Game         | 'ReelMagic' special edition | `reelmagic_key` |    Comments   |
+|     :---:    |            :---:            |      :---:      |     :---:     |
+| 11th Hour, The | ? | ? | Requires testing |
+| Brain Dead at 13 | ? | ? | Requires testing |
+| Cowboy Casino | ? | ? | Requires testing |
+| Conspiracy | ✔️ | `auto` | Known as KGB |
+| Crime Patrol | ✔️ | `auto` |
+| Crime Patrol 2: Drug Wars | ✔️ | `auto` | Known as Drug Wars |
+| Dragon's Lair | ✔️ | `auto` |
+| Dragon's Lair II | ? | ? | Requires testing |
+| Dune | ? | ? | Requires testing |
+| Entity | ✔️ | `auto` |
+| Flash Traffic | ✔️ | `auto` |
+| Gabriel Knight: Sins of the Fathers | ? | ? | Requires testing |
+| Horde, The | ✔️ | `thehorde` |
+| King's Quest VI | ? | ? | Requires testing |
+| Lord of the Rings, Volume 1 | ✔️ | `auto` |
+| Man Enough | ✔️ | `auto` |
+| Police Quest 4 | ? | ? | Requires testing |
+| Prince Interactive | ✔️ | `auto` |
+| Psychotron, The | ✔️ | `auto` |
+| Return to Cyber City | ? | ? | Requires testing |
+| Return to Zork | ✔️ | `auto` |
+| Silent Steel | ❌ | `auto` |
+| Space Ace | ✔️ | `auto` |
+| Space Pirates | ? | ? | Requires testing |
+| Under a Killing Moon | ? | ? | Requires testing |
+| Video Cube - Space | ? | ? | Requires testing |
 
 ## References
 
@@ -113,6 +119,7 @@ DOSBox Staging default is set to `svga_s3` which emulates an [S3 Trio64]. Consid
 [Jon Dennis' repository]: https://github.com/jrdennisoss/dosboxrm
 [MPEG]: https://en.wikipedia.org/wiki/MPEG
 [RealMagic_ISA_MPEG_decoder_card]: https://user-images.githubusercontent.com/8100500/209941950-35321820-ec50-4fb0-994e-d054545a24a0.jpg
+[ReelMagic_Ad]: https://user-images.githubusercontent.com/8100500/210218440-972e2dd2-c423-464a-9a6e-7d5a87df746b.jpg
 [S3 Trio64]: https://www.vgamuseum.info/index.php/component/k2/item/357-s3-trio64
 [S3trio64_img]: https://user-images.githubusercontent.com/8100500/209938889-6304be34-3ce4-4e7c-ad71-004e3ded105b.jpg
 [Sigma Designs]: https://en.wikipedia.org/wiki/Sigma_Designs
