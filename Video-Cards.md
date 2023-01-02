@@ -15,9 +15,9 @@
 
 DOSBox Staging supports a wide range of video cards that could be found in PCs of the era. The goal is to provide a compatible set of cards which should just work with a majority of DOS games and softwares. Yet some games do support cards allowing for specific processing like hardware-accelerated [MPEG] decoder or hardware-accelerated 3D rendering. 
 
-New users should be covered with the default setting though (refer to [S3 Trio](#s3-trio) below). Enabling specific cards can be done on a game by game basis thanks to the layered approach of DOSBox Staging [config files].
+New users should be covered with the default setting though (refer to [S3 Trio](#s3-trio) below). Keep in mind that enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
 
-That page will also cover some other cards or graphic mode as those could be tricky to properly setup or to reproduce rather accurately their colors.
+That page will also cover other video cards as those could be tricky to properly setup or to reproduce rather accurately their colors.
 
 [[Top]]
 
@@ -36,19 +36,22 @@ That page will also cover some other cards or graphic mode as those could be tri
 
 RealMagic (or ReelMagic), from [Sigma Designs], was one of the first fully compliant [MPEG] playback boards on the market in the mid-1990s. RealMagic is a hardware-accelerated MPEG decoder that mixes its video stream into a computer video card's output through the video card's feature connector. It is also a [Sound Blaster]-compatible sound card. [[Wikipedia](https://en.wikipedia.org/wiki/RealMagic)]
 
-**Note**: most ReelMagic MPEG file assets have been encoded in a non-standard way which prevents them from playing in a standard MPEG media player such as [VLC]. In order to get things properly working in DOSBox, a few changes to the MPEG decoder have been introduced.
+**Note**: most ReelMagic MPEG file assets have been encoded in a non-standard way which prevents them from playing in a standard MPEG media player such as [VLC]. In order to get things properly working in DOSBox Staging, a few changes to the MPEG decoder have been introduced.
 
 Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be simply enabled in DOSBox Staging. Feel free to have a look to [Jon Dennis' repository].
 
 ![RealMagic_ISA_MPEG_decoder_card]
 
-Thanks to @kcgen for sharing the following video showing off the capabilities of such card.
+<details>
+  <summary>Thanks to @kcgen for sharing the following video showing off the capabilities of such card. (click to see).</summary>
 
 <p align="center">
   <a href="https://user-images.githubusercontent.com/1557255/201304952-7bfdcb94-db38-4ccb-a04e-7c70b384f673.mp4">
     <img src="https://user-images.githubusercontent.com/8100500/209943074-d4682102-da51-4261-b11b-904f7f2580cd.jpg" width="640">
   </a>
 </p>
+
+</details>
 
 <details>
   <summary>Hereafter an advertisement for the ReelMagic Lite (click to see).</summary>
