@@ -43,10 +43,10 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 ![RealMagic_ISA_MPEG_decoder_card]
 
 <details>
-  <summary>Thanks to @kcgen for sharing the following video showing off the capabilities of such card. (click to see).</summary>
+  <summary>Thanks to @kcgen for sharing this video showing off the capabilities of the card. (click to see).</summary>
 
 <p align="center">
-  <a href="https://user-images.githubusercontent.com/1557255/201304952-7bfdcb94-db38-4ccb-a04e-7c70b384f673.mp4">
+  <a href="https://user-images.githubusercontent.com/1557255/201304952-7bfdcb94-db38-4ccb-a04e-7c70b384f673.mp4" target="_blank">
     <img src="https://user-images.githubusercontent.com/8100500/209943074-d4682102-da51-4261-b11b-904f7f2580cd.jpg" width="640">
   </a>
 </p>
@@ -54,7 +54,7 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 </details>
 
 <details>
-  <summary>Hereafter an advertisement for the ReelMagic Lite (click to see).</summary>
+  <summary>Advertisement for the ReelMagic Lite (click to see).</summary>
 
 ![ReelMagic_Ad]
 
