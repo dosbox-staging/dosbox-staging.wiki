@@ -24,6 +24,7 @@ New users are covered thanks to the default settings (refer to [S3 Trio]). That 
 
 * https://github.com/dosbox-staging/dosbox-staging/pull/1794
 * https://github.com/dosbox-staging/dosbox-staging/pull/1122
+* https://devtidbits.com/2008/03/16/dosbox-graphic-and-machine-emulation-cga-vga-tandy-pcjr-hercules/
 
 [[Top]]
 
