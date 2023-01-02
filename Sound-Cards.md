@@ -438,9 +438,7 @@ The card's Programmable Sound Generator (PSG) is identical to the Texas Instrume
 
 Support for the PS/1 Audio device in DOSBox was authored [by jmk] in 2008, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/8100500/191916709-aebfa0e0-9f55-478f-9f6b-587f80162c51.jpg">
-</p>
+![ps1_audio_card1]
 
 ## PS/1 Configuration
 
@@ -733,7 +731,8 @@ tandy_dac_filter    = on
 [mt32emu]: MIDI#mt32emu
 [Nerdy Pleasure's thorough write-up]: http://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html
 [On the Edge: The Spectacular Rise and Fall of Commodore]: https://en.wikipedia.org/wiki/MOS_Technology_6581
-[pixelatedarcade]: http://www.pixelatedarcade.com/tech_attributes/overview/ibm-ps1-audio-card
+[pixelatedarcade]: https://www.pixelatedarcade.com/tech_attributes/overview/ibm-ps-1-audio-card
+[ps1_audio_card1]: https://user-images.githubusercontent.com/8100500/210225224-aec2c284-f573-425c-842f-872a9d01dfd9.jpg
 [reSID]: http://sidplay2.sourceforge.net/
 [Roland MT-32]: MIDI#roland-mt-32
 [Soundblaster-1 0-ct1320]: https://user-images.githubusercontent.com/8100500/209944621-e9c5f89a-ca24-4f5b-a4ac-f4bf84f76be0.jpg
