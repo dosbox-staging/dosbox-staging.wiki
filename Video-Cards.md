@@ -50,10 +50,8 @@ Thanks to @kcgen for sharing the following video showing off the capabilities of
   </a>
 </p>
 
-Hereafter an advertisement for the ReelMagic Lite:
-
 <details>
-  <summary>Click to see.</summary>
+  <summary>Hereafter an advertisement for the ReelMagic Lite (click to see).</summary>
 
 ![ReelMagic_Ad]
 
