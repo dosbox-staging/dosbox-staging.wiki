@@ -2,7 +2,6 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [CGA](#cga)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
   - [Configuration](#configuration)
   - [Supported games](#supported-games)
@@ -17,7 +16,7 @@ Provided the versatility of the IBM PC thanks to its user-expandable nature, use
 
 DOSBox Staging comes with default settings allowing most games and softwares of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too. That page covers configuration of such cards.
 
-Keep in mind that enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
+**Note**: enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
 
 [[Top]]
 
