@@ -45,11 +45,9 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 <details>
   <summary>Thanks to @kcgen for sharing this video showing off the capabilities of the card. (click to see).</summary>
 
-<p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://user-images.githubusercontent.com/1557255/201304952-7bfdcb94-db38-4ccb-a04e-7c70b384f673.mp4">
     <img src="https://user-images.githubusercontent.com/8100500/209943074-d4682102-da51-4261-b11b-904f7f2580cd.jpg" width="640">
   </a>
-</p>
 
 </details>
 
