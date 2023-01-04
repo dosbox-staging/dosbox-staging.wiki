@@ -280,7 +280,8 @@ cms_filter          = on
 
 ## References
 - https://en.wikipedia.org/wiki/Sound_Blaster
-- http://dosdays.co.uk/topics/sb_sbpro.php
+- https://dosdays.co.uk/topics/sb_sbpro.php
+- https://dosdays.co.uk/topics/sb16.php
 - http://nerdlypleasures.blogspot.com/2010/06/issues-with-sound-blasters.html
 
 [[Top]]
@@ -626,7 +627,7 @@ lpt_dac_filter      = on
 
 ## References
  - https://en.wikipedia.org/wiki/Covox_Speech_Thing
- - http://dosdays.co.uk/topics/parallel_port_soundcards.php
+ - https://dosdays.co.uk/topics/parallel_port_soundcards.php
  - http://nerdlypleasures.blogspot.com/2014/09/the-mysterious-covox-pc-sound-devices.html
  - [Mobygames : Covox Speech Thing](https://www.mobygames.com/attribute/sheet/attributeId,43/p,2/)
  - [Mobygames : Intersound MDO](https://www.mobygames.com/attribute/sheet/attributeId,1860/p)
