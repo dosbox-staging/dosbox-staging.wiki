@@ -13,6 +13,7 @@
 * [N-tertainment X-tended Youtube Video: The 22 best Doom wads | mods you should play](https://www.youtube.com/watch?v=tfe0Jx5CfyU)
 * [Doomworld Forums](https://www.doomworld.com/forum)
 * [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
+* [Doomworld Forum Thread: How to play DOOM Multiplayer - Tutorial & Info!](https://www.doomworld.com/forum/topic/69270-how-to-play-doom-multiplayer-tutorial-info/)
 * [Doomworld Forum Thread: Using Soundfonts for DOOM Midi Music](https://www.doomworld.com/forum/topic/115541-tutorial-using-soundfonts-for-doom-midi-music/)
 * [Doomworld Forum Thread: SC-55 Soundfonts](https://www.doomworld.com/forum/topic/129859-sc-55-soundfonts/?tab=comments#comment-2510134)
 * [Doomworld Forum Thread: Standalone Indie Games Created Using the Doom Engine as a Base﻿](https://www.doomworld.com/forum/topic/123112-list-of-doom-engine-standalone-games/)
