@@ -60,7 +60,7 @@ monochrome_palette = white
 
 ## Hercules References
 * https://en.wikipedia.org/wiki/Hercules_Graphics_Card
-* [Mobygames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
+* [MobyGames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
 
 [[Top]]
 
@@ -77,7 +77,7 @@ This adapter is not emulated by DOSBox Staging. But MDA is supported by the Herc
 
 ### MDA References
 * https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
-* [Mobygames: Games featuring 80x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,9/)
+* [MobyGames: Games featuring 80x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,9/)
 
 ## IBM CGA
 CGA stands for Color Graphics Adapter, and like MDA was introduced by IBM alongside the original IBM PC in 1981.
@@ -123,19 +123,17 @@ monochrome_palette = white
 * https://en.wikipedia.org/wiki/Color_Graphics_Adapter
 * https://www.reenigne.org/blog/comparison-of-cga-card-versions/
 * http://nerdlypleasures.blogspot.com/2013/11/ibm-pc-color-composite-graphics.html
-* [Mobygames: Games featuring CGA support](https://www.mobygames.com/attribute/sheet/attributeId,1)
-* [Mobygames: Games featuring CGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,5)
-* [Mobygames: Games featuring 40x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,8/)
+* [MobyGames: Games featuring CGA support](https://www.mobygames.com/attribute/sheet/attributeId,1)
+* [MobyGames: Games featuring CGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,5)
+* [MobyGames: Games featuring 40x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,8/)
 
 ## IBM PCjr
-The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with CGA, but adds a few new modes:
+The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with CGA, but adds a few additional modes:
 * 160x200 at 16 colours
 * 320x200 at 16 colours
 * 640x200 at 4 colours
 
 The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
-
-This mode can be set using machine=pcjr in your DOSBox-X config file. It supports composite mode and the same keyboard shortcuts as CGA emulation. Video memory is fixed to 128KiB and cannot be changed.
 
 ### PCjr config settings
 **NOTE**: Enabling PCjr mode, also enables PCjr sound emulation
@@ -147,7 +145,7 @@ machine           = pcjr
 ```
 ### PCjr References
 * https://en.wikipedia.org/wiki/IBM_PCjr#Video
-* [Mobygames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
+* [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 ## IBM EGA
 EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to CGA. It still only supports up to 16 colours on-screen, but out of a pallet of 64 colours and at a higher resolution.
@@ -177,8 +175,8 @@ machine           = ega
 ```
 ### EGA References
 * https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter
-* [Mobygames: Games featuring EGA support](https://www.mobygames.com/attribute/sheet/attributeId,3)
-* [Mobygames: Games featuring EGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,6)
+* [MobyGames: Games featuring EGA support](https://www.mobygames.com/attribute/sheet/attributeId,3)
+* [MobyGames: Games featuring EGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,6)
 
 ## IBM MCGA
 MCGA stands for **Multi-Color Graphics Array** and was introduced by IBM in 1987 as integrated in the IBM PS/2 Model 30 and a bit later the Model 25. No stand-alone MCGA cards were ever produced.
@@ -194,7 +192,7 @@ DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the so
 ### MCGA references
 * https://en.wikipedia.org/wiki/Multi-Color_Graphics_Array
 * [PCGamingWiki: Workaround for Thexder MCGA on VGA](https://www.pcgamingwiki.com/wiki/Thexder)
-* [Mobygames: Games featuring MCGA support](https://www.mobygames.com/attribute/sheet/attributeId,36/)
+* [MobyGames: Games featuring MCGA support](https://www.mobygames.com/attribute/sheet/attributeId,36/)
 
 ## IBM VGA
 VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One of the stand-out features was that it could display up to 256 colours from a palette of 262,144.
@@ -210,8 +208,8 @@ machine           = vgaonly
 ```
 ### VGA References
 * https://en.wikipedia.org/wiki/Video_Graphics_Array
-* [Mobygames: Games featuring VGA support](https://www.mobygames.com/attribute/sheet/attributeId,2/)
-* [Mobygames: Games featuring VGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,7/)
+* [MobyGames: Games featuring VGA support](https://www.mobygames.com/attribute/sheet/attributeId,2/)
+* [MobyGames: Games featuring VGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,7/)
 
 [[Top]]
 
@@ -342,7 +340,7 @@ machine           = tandy
 ## Tandy references
 * https://en.wikipedia.org/wiki/Tandy_Graphics_Adapter
 * https://www.dosdays.co.uk/computers/Tandy%201000/tandy1000.php
-* [Mobygames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
+* [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 [[Top]]
 
