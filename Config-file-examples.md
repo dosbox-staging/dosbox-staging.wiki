@@ -81,11 +81,8 @@ vsync_skip          = 7000
 presentation_mode   = auto
 output              = texturenb
 texture_renderer    = auto
-capture_mouse       = onstart middlerelease
-sensitivity         = 100
-raw_mouse_input     = false
 waitonerror         = true
-priority            = auto,auto
+priority            = auto auto
 mute_when_inactive  = false
 pause_when_inactive = false
 mapperfile          = mapper-sdl2-git.map
@@ -106,11 +103,9 @@ automount          = true
 startup_verbosity  = quiet
 
 [render]
-frameskip          = 0
 aspect             = true
 monochrome_palette = white
 cga_colors         = default
-scaler             = none
 glshader           = default
 
 [composite]
@@ -128,6 +123,16 @@ cputype   = auto
 cycles    = auto
 cycleup   = 10
 cycledown = 20
+
+[mouse]
+mouse_capture        = onstart
+mouse_middle_release = true
+mouse_sensitivity    = 200
+mouse_raw_input      = true
+dos_mouse_driver     = true
+dos_mouse_immediate  = false
+ps2_mouse_model      = intellimouse
+com_mouse_model      = wheel+msm
 
 [mixer]
 nosound    = false
@@ -198,6 +203,11 @@ ps1audio            = off
 ps1audio_filter     = off
 ps1audio_dac_filter = off
 
+[reelmagic]
+reelmagic       = off
+reelmagic_key   = auto
+reelmagic_fcode = 0
+
 [joystick]
 joysticktype                = hidden
 timed                       = false
@@ -262,9 +272,6 @@ vsync_skip          = 7000
 presentation_mode   = auto
 output              = openglnb
 texture_renderer    = auto
-capture_mouse       = onstart middlerelease
-sensitivity         = 200
-raw_mouse_input     = true
 waitonerror         = true
 priority            = auto auto
 mute_when_inactive  = false
@@ -287,11 +294,9 @@ automount          = true
 startup_verbosity  = quiet
 
 [render]
-frameskip          = 0
 aspect             = true
 monochrome_palette = white
 cga_colors         = default
-scaler             = none
 glshader           = default
 
 [composite]
@@ -309,6 +314,16 @@ cputype   = auto
 cycles    = auto
 cycleup   = 10
 cycledown = 20
+
+[mouse]
+mouse_capture        = onstart
+mouse_middle_release = true
+mouse_sensitivity    = 200
+mouse_raw_input      = true
+dos_mouse_driver     = true
+dos_mouse_immediate  = false
+ps2_mouse_model      = intellimouse
+com_mouse_model      = wheel+msm
 
 [mixer]
 nosound    = false
@@ -378,6 +393,11 @@ lpt_dac_filter      = on
 ps1audio            = off
 ps1audio_filter     = on
 ps1audio_dac_filter = on
+
+[reelmagic]
+reelmagic       = off
+reelmagic_key   = auto
+reelmagic_fcode = 0
 
 [joystick]
 joysticktype                = hidden
