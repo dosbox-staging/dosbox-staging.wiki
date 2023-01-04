@@ -2,10 +2,22 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
+- [IBM](#ibm)
+  - [IBM MDA](#ibm_mda)
+  - [IBM CGA](#ibm_cga)
+  - [IBM PCjr](#ibm_pcjr)
+  - [IBM EGA](#ibm_ega)
+  - [IBM MCGA](#ibm_mcga)
+  - [IBM VGA](#ibm_vga)
+- [Paradise Systems](#paradise-systems)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
   - [Configuration](#configuration)
   - [Supported games](#supported-games)
-- [S3 Trio](#s3-trio)
+- [S3 Trio64](#s3-trio64)
+- [Tandy 1000](#tandy-1000)
+- [Tseng Labs](#tseng-labs)
+  - [ET3000](#et3000)
+  - [ET4000](#et4000)
 
 </details>
 
@@ -17,6 +29,206 @@ Provided the versatility of the IBM PC thanks to its user-expandable nature, use
 DOSBox Staging comes with default settings allowing most games and softwares of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too.
 
 **Note**: enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
+
+---
+# Hercules Graphics Adapter
+The Hercules Graphics Card was released in 1982 by Hercules Computer Technology.
+
+It is a monochrome card that is backward compatible with MDA, with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
+
+**NOTE**: Some software like CheckIt and QBasic may detect a Hercules adapter as MDA, unless a TSR like `MSHERC.COM` is loaded into memory.
+
+### Hercules keyboard shortcuts
+Keyboard shortcuts:
+
+* CTRL-F11 cycles between monochrome palettes (white, paperwhite, green, amber)
+
+### Hercules config settings
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = hercules
+
+[render]
+# monochrome_palette: Select default palette for monochrome display.
+#                     Works only when emulating hercules or cga_mono.
+#                     You can also cycle through available colours using F11.
+#                     Possible values: white, paperwhite, green, amber.
+monochrome_palette = white
+```
+
+## Hercules References
+* https://en.wikipedia.org/wiki/Hercules_Graphics_Card
+* [Mobygames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
+
+[[Top]]
+
+---
+# IBM
+## IBM MDA
+MDA stands for **Monochrome Display Adapter**, and it was introduced by IBM alongside the original IBM PC in 1981.
+
+As the name implies it is monochrome. It was normally used in combination with a green or amber display. Moreover, it can only display text and characters from the built-in font in 80 columns and 25 lines with a font size of 7x11 (in a 9x14 'box'). The only extras that it has are underlined text, bright text and inverse. The vertical refresh of MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
+
+The main selling feature of this adaptor, compared to CGA, was its clarity as it uses effectively a 720x350 resolution, which made it very popular for business software. For games, you’re going to be limited to text mode games, like text adventures.
+
+This adapter is not emulated by DOSBox Staging. But MDA is supported by the Hercules Graphics Card emulation option.
+
+### MDA References
+* https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
+* [Mobygames: Games featuring 80x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,9/)
+
+## IBM CGA
+CGA stands for Color Graphics Adapter, and like MDA was introduced by IBM alongside the original IBM PC in 1981.
+
+As the name implies, it supports colour, and unlike MDA, it supports drawing to the screen which made it popular for games. Due to the higher price of the adapter and monitor, and the lower resolution, it was less popular for business use than MDA and later Hercules. Also note that CGA is not backward compatible with MDA. The vertical refresh of CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
+
+### RGBI vs Composite mode
+One of the features, at least of the IBM CGA adapters, is that they support two types of monitors. Either a digital RGBI monitor, or an analogue composite monitor (or NTSC TV) connected via RCA.
+
+The composite connection suffers from a lower quality picture with colour bleeding. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor would be limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
+
+When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine=cga`. The workaround is to use a later model video card like EGA or VGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
+
+### CGA keyboard shortcuts
+Keyboard shortcuts:
+By default, the following keyboard shortcuts, specific to CGA are available:
+
+* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
+* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
+
+When using `machine=cga_mono`, this shortcut is available:
+
+* CTRL-F11 cycles between CGA monochrome palettes (white, paperwhite, green, amber)
+
+### CGA config settings
+There are two CGA modes provided by DOSBox, `cga` and `cga_mono`. As the name implies, the later will be in monochrome, and the monochrome colour can be set with the `monochrome_palette` option.
+
+In addition, except for Hercules, all the other DOSBox Staging emulated video adapters are backwards compatible with CGA RGBI mode.
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = cga
+
+[render]
+# monochrome_palette: Select default palette for monochrome display.
+#                     Works only when emulating hercules or cga_mono.
+#                     You can also cycle through available colours using F11.
+#                     Possible values: white, paperwhite, green, amber.
+monochrome_palette = white
+```
+### CGA References
+* https://en.wikipedia.org/wiki/Color_Graphics_Adapter
+* https://www.reenigne.org/blog/comparison-of-cga-card-versions/
+* http://nerdlypleasures.blogspot.com/2013/11/ibm-pc-color-composite-graphics.html
+* [Mobygames: Games featuring CGA support](https://www.mobygames.com/attribute/sheet/attributeId,1)
+* [Mobygames: Games featuring CGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,5)
+* [Mobygames: Games featuring 40x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,8/)
+
+## IBM PCjr
+The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with CGA, but adds a few new modes:
+* 160x200 at 16 colours
+* 320x200 at 16 colours
+* 640x200 at 4 colours
+
+The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
+
+This mode can be set using machine=pcjr in your DOSBox-X config file. It supports composite mode and the same keyboard shortcuts as CGA emulation. Video memory is fixed to 128KiB and cannot be changed.
+
+### PCjr config settings
+**NOTE**: Enabling PCjr mode, also enables PCjr sound emulation
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = pcjr
+```
+### PCjr References
+* https://en.wikipedia.org/wiki/IBM_PCjr#Video
+* [Mobygames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
+
+## IBM EGA
+EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to CGA. It still only supports up to 16 colours on-screen, but out of a pallet of 64 colours and at a higher resolution.
+
+The original IBM adapters came with just 64KiB video RAM, but could be upgraded to 128 or 192KiB. The EGA emulation provided by DOSBox is however fixed at 256KiB.
+
+EGA is backward compatible with CGA (RGBI only), but not with MDA.
+It provides the follow additional video modes (with EGA monitor):
+- 320x200 with 16 colours
+- 640x200 with 16 colours
+- 640x350 with 16 colours
+
+The vertical refresh of EGA like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
+
+### EGA monitor type
+DOSBox Staging emulates the EGA card with an EGA monitor.
+But with a real IBM EGA card it is also possible to use an MDA or CGA monitor.
+
+Although rare, some software depends on this, such as the [IBM Fantasy Land Demo](https://www.os2museum.com/wp/fantasyland-on-vga/), which expects a CGA monitor with 200-line text mode and 8x8 characters, and will not work properly with a regular EGA monitor with 350-line text mode and 8x14 characters.
+
+### EGA config settings
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = ega
+```
+### EGA References
+* https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter
+* [Mobygames: Games featuring EGA support](https://www.mobygames.com/attribute/sheet/attributeId,3)
+* [Mobygames: Games featuring EGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,6)
+
+## IBM MCGA
+MCGA stands for **Multi-Color Graphics Array** and was introduced by IBM in 1987 as integrated in the IBM PS/2 Model 30 and a bit later the Model 25. No stand-alone MCGA cards were ever produced.
+
+MCGA supports all CGA display modes (RGBI only) plus 640×480 monochrome at a refresh rate of 60 Hz, and 320×200 with 256 colours (out of a palette of 262,144) at 70 Hz. It does not however provide backwards compatibility with EGA. In effect, MCGA can be thought of as either an enhanced CGA card, or a cost-reduced VGA card.
+
+As the high-colour mode is near identical to the one offered by VGA, many games have a combined "MCGA/VGA" video option, and selecting MCGA with a VGA adapter normally also works.
+
+One rare example of a game that offers an MCGA option, but does not work on VGA is [Thexder](https://www.mobygames.com/game/dos/thexder). This is not because the game could not have worked on VGA, but rather because it looks for specific machine settings that are only true on the above PS/2 Models.
+
+DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the software, select VGA or one of the emulated SVGA adapters in DOSBox Staging.
+
+### MCGA references
+* https://en.wikipedia.org/wiki/Multi-Color_Graphics_Array
+* [PCGamingWiki: Workaround for Thexder MCGA on VGA](https://www.pcgamingwiki.com/wiki/Thexder)
+* [Mobygames: Games featuring MCGA support](https://www.mobygames.com/attribute/sheet/attributeId,36/)
+
+## IBM VGA
+VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One of the stand-out features was that it could display up to 256 colours from a palette of 262,144.
+
+It originally featured 256KiB of video RAM, and is backward compatible with CGA (RGBI only), EGA and MCGA.
+
+### VGA config settings
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = vgaonly
+```
+### VGA References
+* https://en.wikipedia.org/wiki/Video_Graphics_Array
+* [Mobygames: Games featuring VGA support](https://www.mobygames.com/attribute/sheet/attributeId,2/)
+* [Mobygames: Games featuring VGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,7/)
+
+[[Top]]
+
+---
+# Paradise Systems
+The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988.
+It is backward compatible with CGA (RGBI only), EGA, MCGA and VGA.
+
+It features 512KiB video memory and therefore allows for 640x480 in 256 colours, although this requires that the program or game specifically supports the card.
+
+### Paradise Systems config settings
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = svga_paradise
+```
 
 [[Top]]
 
@@ -99,11 +311,76 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 [[Top]]
 
 ---
-# S3 Trio
+# S3 Trio64
 
 DOSBox Staging default is set to `svga_s3` which emulates an [S3 Trio64]. Considered one of the most compatible SVGA card, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
 
 ![S3trio64_img]
+
+[[Top]]
+
+---
+# Tandy 1000
+Tandy graphics, sometimes abbreviated to TGA, was introduced with the Tandy 1000 in 1984, which began as a clone of the IBM PCjr.
+
+It has all the CGA and PCjr video modes, but some differences exist, such as how the video memory is mapped, which can cause incompatibilities. Later Tandy 1000 models added a video mode, called "Tandy Video II" or ETGA for 640x200 at 16 colours.
+
+Tandy computers with Tandy Graphics were available on the market for much longer than the IBM PCjr, resulting in many games that supported it. Tandy computers were also made available with faster 286 and 386SX processors, while the original IBM PCjr was only ever available with a 4.77MHz 8088.
+
+The vertical refresh of the Tandy 1000 like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
+
+Tandy (and PCjr) graphics in games often looks identical to EGA. In fact it seems that game developers typically used the same graphics assets for both.
+
+### Tandy config settings
+**NOTE**: Enabling Tandy mode, also enables Tandy sound emulation.
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = tandy
+```
+## Tandy references
+* https://en.wikipedia.org/wiki/Tandy_Graphics_Adapter
+* https://www.dosdays.co.uk/computers/Tandy%201000/tandy1000.php
+* [Mobygames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
+
+[[Top]]
+
+---
+# Tseng Labs
+## ET3000
+The Tseng Labs ET3000 is a SuperVGA (SVGA) card introduced in 1987.
+The emulated adapter features 512KiB video memory.
+
+In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right drivers:
+- 640x480 with 256 colours
+- 800x600 with 16 colours
+- 1024x768 with 16 colours
+
+### ET3000 config settings
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = svga_et3000
+```
+
+## ET4000
+The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated adapter features 1MiB video memory. Its SVGA modes are supported by various games.
+
+In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right drivers:
+* 640x480 with 256, 32768, 65535 or 16.7M colours
+* 800x600 with 16, 256, 32768 or 65535 colours
+* 1024x768 with 16 or 256 colours
+* 1280x1024 with 16 colours
+
+### ET4000 config settings
+```ini
+[dosbox]
+#           machine: The type of machine DOSBox tries to emulate.
+#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
+machine           = svga_et4000
+```
 
 [[Top]]
 
