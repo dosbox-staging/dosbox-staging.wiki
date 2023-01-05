@@ -442,6 +442,12 @@ machine            = svga_et4000
 vmemsize           = auto
 ```
 
+### ET4000 references
+* https://en.wikipedia.org/wiki/Tseng_Labs_ET4000
+* https://archive.org/embed/tseng-labs-et4000-vga-manual
+* https://www.dosdays.co.uk/topics/Manufacturers/tseng_labs.php#ET4000
+* https://www.computer.org/publications/tech-news/chasing-pixels/1990-tseng-et4000
+
 [[Top]]
 
 ---
