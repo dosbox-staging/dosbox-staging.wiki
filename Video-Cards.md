@@ -31,7 +31,7 @@ DOSBox Staging comes with default settings allowing most games and software of t
 **Note**: enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
 
 ---
-# Hercules Graphics Adapter
+# Hercules Graphics Card
 The Hercules Graphics Card was released in 1982 by Hercules Computer Technology.
 
 It is a monochrome card that is backward compatible with MDA, with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
