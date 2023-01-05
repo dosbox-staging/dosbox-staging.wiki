@@ -340,9 +340,7 @@ _The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by provi
 
 Up to 32 of these independent voices could be managed and mixed simultaneously in hardware, unlike the competing Sound Blaster cards that provided two (left and right) PCM playback streams, which had to be generated in software.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/8100500/191916830-9cbe4d61-e4a3-4043-843e-d6d7eef86070.jpg">
-</p>
+![Gravis_Ultrasound_256K]
 
 ## Benefits
 
@@ -456,9 +454,12 @@ UltraMID games are similar to native games in their configuration, however addit
 
 Check the [config files section] for examples.
 
-
 ## HMI setup detection issue
 Refer to the [HMI setup with GUS] section for a solution should your GUS card not being detected properly by the HMI middleware.
+
+## References
+- https://en.wikipedia.org/wiki/Gravis_UltraSound
+- https://dosdays.co.uk/topics/Manufacturers/gravis.php
 
 [[Top]]
 
@@ -779,6 +780,7 @@ tandy_dac_filter    = on
 [derived projects]: https://sourceforge.net/projects/sidplay-residfp/
 [Disney Sound Source]: https://user-images.githubusercontent.com/17701098/205502926-cfebf763-4801-4db7-932d-24a1eae94beb.png
 [FluidSynth]: MIDI#fluidsynth-gm
+[Gravis_Ultrasound_256K]: https://user-images.githubusercontent.com/8100500/210821446-fbda1a4f-4eda-4202-b4f5-632308a52d62.png
 [Gravis UltraSound supported games]: https://www.mobygames.com/attribute/sheet/attributeId,20/
 [GUS-Native configuration]: #gus-native-games
 [has a -85 dB noise floor]: https://www.epanorama.net/documents/soundcardtest/gus_classic.html
