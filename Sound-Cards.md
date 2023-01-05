@@ -33,8 +33,8 @@
 - [Innovation SSI 2001](#innovation-ssi-2001)
   - [Reproductions](#reproductions)
   - [Implementation](#implementation)
-  - [Configuration](#innovation-ssi-2001-configuration)
   - [Supported Games](#innovation-ssi-2001-supported-games)
+  - [Configuration](#innovation-ssi-2001-configuration)
 - [Parallel-Port DAC](#parallel-port-dac)
   - [Covox Speech Thing](#covox-speech-thing)
   - [Disney Sound Source](#disney-sound-source)
@@ -559,6 +559,23 @@ Today, several SSI-2001 cards have been reproduced, such as this circa-2019 repr
 
 Emulation of the SID chip exists under the [reSID] and [derived projects]. Support for Innovation's SSI-2001 card in DOSBox was authored [by Vasyl] in 2006, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
 
+## Innovation SSI 2001 Supported Games
+
+Games that support the Innovation SSI-2001:
+ - Airball
+ - Bad Blood
+ - Battle Chess II
+ - BattleTech: The Crescent Hawks’ Revenge
+ - F-19 Stealth Fighter
+ - Falcon A.T.
+ - Harpoon
+ - Joe Montana Football
+ - Lord of the Rings Volume 1
+ - Red Storm Rising
+ - Super Jeopardy
+ - Ultima VI
+ - Windwalker
+
 ## Innovation SSI 2001 Configuration
 
 Reproduction cards are the most likely (if not only) way to experience the SSI-2001 today on a hardware platform. To produce a similar experience, Staging provides similar settings that these cards offer, namely: selecting the model of SID chip to use, its clock rate, and filtering strength.
@@ -600,23 +617,6 @@ sidport    = 280
 </details>
 
 The above settings will produce the following in Ultima VI: [:speaker: click-to-play](https://user-images.githubusercontent.com/1557255/115122354-4eaa4c80-9f6c-11eb-9660-1feffb5183b7.mp4) 
-
-## Innovation SSI 2001 Supported Games
-
-Games that support the Innovation SSI-2001:
- - Airball
- - Bad Blood
- - Battle Chess II
- - BattleTech: The Crescent Hawks’ Revenge
- - F-19 Stealth Fighter
- - Falcon A.T.
- - Harpoon
- - Joe Montana Football
- - Lord of the Rings Volume 1
- - Red Storm Rising
- - Super Jeopardy
- - Ultima VI
- - Windwalker
 
 ## References
  - https://sudonull.com/post/29180-Innovation-SSI-2001-the-story-of-one-of-the-rarest-sound-cards-for-the-IBM-PC-and-its-replica-Audiom
