@@ -246,7 +246,7 @@ Release in June 1992. Backward compatible with the **Sound Blaster Pro 2**. It u
 
 DOSBox Staging defaults to the following settings, regardless of Sound Blaster card emulated:
 
-- IO Base             = 220
+- I/O Base            = 220
 - IRQ                 = 7
 - DMA                 = 1
 - High DMA            = 5 (SB16 only)
@@ -475,6 +475,9 @@ PCjr emulation is enabled by setting `machine=pcjr` in the dosbox config file. T
 - https://en.wikipedia.org/wiki/IBM_PCjr
 - https://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html
 - [MobyGames - Games with PCjr and Tandy sound support](https://www.mobygames.com/attribute/sheet/attributeId,32/)
+
+[[Top]]
+
 ---
 # IBM PS/1
 
@@ -680,8 +683,11 @@ lpt_dac_filter      = on
  - [Mobygames : Intersound MDO](https://www.mobygames.com/attribute/sheet/attributeId,1860/p)
  - [Mobygames : Disney Sound Source](https://www.mobygames.com/attribute/sheet/attributeId,44/p,2/)
 
+[[Top]]
+
 ---
 # PC Speaker
+
 While not actually a sound card, the PC Speaker is the integrated mono speaker starting with the earliest IBM PC’s. It was really only meant for simple beeps, but ended up widely used by PC games as it was the lowest common-denominator for PC sound, despite its very limited capabilities.
 
 It is effectively a single-channel square-wave generator, and with considerable CPU overhead, and some tricks, it is possible to get some half-decent sound out of it as demonstrated by RealSound.
@@ -714,8 +720,11 @@ pcspeaker_filter    = on
 - https://en.wikipedia.org/wiki/PC_speaker
 - https://en.wikipedia.org/wiki/RealSound
 
+[[Top]]
+
 ---
 # Tandy 1000
+
 Released in November 1984, the Tandy 1000 began as a clone of the IBM PCjr. It featured a similar TI SN76489 sound chip with 3 channels, plus one noise channel of mono FM sound.
 
 Although there are some incompatibilities, many games supporting the IBM PCjr sound and video, also work on the Tandy 1000.
