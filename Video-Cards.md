@@ -319,7 +319,11 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 
 ---
 # S3 Trio64
-SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. DOSBox Staging defaults to this adapter with 2MiB video RAM, but can be configured with up to 8MiB. Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
+SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics.
+
+Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
+
+DOSBox Staging defaults to this adapter with 2MiB video RAM, but also be configured with 512KiB, 1MiB, 4MiB or 8MiB. Note that official S3 Trio64 drivers only support up to 4MiB video RAM. The 8MiB video RAM option is only useful for programs supporting the VBE mode.
 
 ![S3trio64_img]
 
