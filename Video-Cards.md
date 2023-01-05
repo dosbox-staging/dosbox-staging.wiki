@@ -225,14 +225,16 @@ machine           = vgaonly
 The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988.
 It is backward compatible with CGA (RGBI only), EGA, MCGA and VGA.
 
-It features 512KiB video memory and therefore allows for 640x480 in 256 colours, although this requires that the program or game specifically supports the card.
+The emulated adapter defaults to 512KiB video memory, but using the `vmemsize=` option can also be set to 256KiB or 1MiB.
 
 ### Paradise Systems config settings
 ```ini
-[dosbox]
-#           machine: The type of machine DOSBox tries to emulate.
-#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
-machine           = svga_paradise
+#            machine: The type of machine DOSBox tries to emulate.
+#                     Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.vesa_nolfb, vesa_oldvbe.
+#           vmemsize: Video memory in MiB (1-8) or KiB (256 to 8192). 'auto' uses the default per video adapter.
+#                     Possible values: auto, 1, 2, 4, 8, 256, 512, 1024, 2048, 4096, 8192.
+machine            = svga_paradise
+vmemsize           = auto
 ```
 
 [[Top]]
@@ -386,7 +388,7 @@ machine           = tandy
 # Tseng Labs
 ## ET3000
 The Tseng Labs ET3000 is a SuperVGA (SVGA) card introduced in 1987.
-The emulated adapter features 512KiB video memory.
+The emulated adapter features 512KiB video memory, and cannot be changed.
 
 In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right drivers:
 - 640x480 with 256 colours
@@ -402,7 +404,7 @@ machine           = svga_et3000
 ```
 
 ## ET4000
-The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated adapter features 1MiB video memory. Its SVGA modes are supported by various games.
+The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000 adapter defaults to 1MiB video memory, but can optionally be reduced to 256KiB or 512KiB. Its SVGA modes are supported by various games.
 
 In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right drivers:
 * 640x480 with 256, 32768, 65535 or 16.7M colours
@@ -412,10 +414,12 @@ In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card suppor
 
 ### ET4000 config settings
 ```ini
-[dosbox]
-#           machine: The type of machine DOSBox tries to emulate.
-#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
-machine           = svga_et4000
+#            machine: The type of machine DOSBox tries to emulate.
+#                     Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.vesa_nolfb, vesa_oldvbe.
+#           vmemsize: Video memory in MiB (1-8) or KiB (256 to 8192). 'auto' uses the default per video adapter.
+#                     Possible values: auto, 1, 2, 4, 8, 256, 512, 1024, 2048, 4096, 8192.
+machine            = svga_et4000
+vmemsize           = auto
 ```
 
 [[Top]]
