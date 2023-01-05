@@ -60,6 +60,7 @@ monochrome_palette = white
 
 ## Hercules References
 * https://en.wikipedia.org/wiki/Hercules_Graphics_Card
+* https://dosdays.co.uk/topics/graphics.php#HGC
 * [MobyGames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
 
 [[Top]]
