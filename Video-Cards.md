@@ -317,7 +317,7 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 
 ---
 # S3 Trio64
-SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. DOSBox Staging defaults to this adapter with 2MiB video RAM. Considered one of the most compatible SVGA card, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
+SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. DOSBox Staging defaults to this adapter with 2MiB video RAM. Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
 
 ## VESA BIOS Extensions
 The emulated S3 Trio64 adapter supports VESA BIOS Extensions (VBE) 2.0 by default.
@@ -331,9 +331,19 @@ By setting `machine=vesa_nolfb` instead, a S3 Trio64 with VBE 2.0 will be emulat
 ### S3 Trio64 config settings
 ```ini
 [dosbox]
-#           machine: The type of machine DOSBox tries to emulate.
-#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
-machine           = svga_s3
+#            machine: The type of machine DOSBox tries to emulate.
+#                     Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.vesa_nolfb, vesa_oldvbe.
+#         vesa_modes: Controls the selection of VESA 1.2 and 2.0 modes offered:
+#                       compatible   A tailored selection that maximizes game compatibility.
+#                                    This is recommended along with 4 or 8 MB of video memory.
+#                       halfline     Supports the low-resolution halfline VESA 2.0 mode used by
+#                                    Extreme Assault. Use only if needed, as it's not S3 compatible.
+#                       all          Offers all modes for a given video memory size, however
+#                                    some games may not use them properly (flickering) or may need
+#                                    more system memory (mem = ) to use them.
+#                     Possible values: compatible, all, halfline.
+machine            = svga_s3
+vesa_modes         = compatible
 ```
 ## S3 Trio64 references
 * https://en.wikipedia.org/wiki/S3_Trio
