@@ -319,14 +319,14 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 # S3 Trio64
 SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. DOSBox Staging defaults to this adapter with 2MiB video RAM, but can be configured with up to 8MiB. Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
 
+![S3trio64_img]
+
 ## VESA BIOS Extensions
 The emulated S3 Trio64 adapter supports VESA BIOS Extensions (VBE) 2.0 by default.
 
 By setting `machine=vesa_oldvbe` instead, a S3 Trio64 with VBE 1.2 will be emulated. This is necessary for some older VESA VBE programs that are incompatible with VBE 2.0.
 
 By setting `machine=vesa_nolfb` instead, a S3 Trio64 with VBE 2.0 will be emulated, but with a no-linear frame buffer hack. This can sometimes be faster than the regular `svga_s3` option. Only needed for a few games due to either a bug in DOSBox or in the linear-frame buffer mode of the game.
-
-![S3trio64_img]
 
 ### S3 Trio64 config settings
 ```ini
