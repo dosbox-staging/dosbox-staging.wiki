@@ -184,7 +184,7 @@ machine           = ega
 * [MobyGames: Games featuring EGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,6)
 
 ## IBM MCGA
-MCGA stands for **Multi-Color Graphics Array** and was introduced by IBM on April 2, 1987 as integrated in the IBM PS/2 Model 30 and a bit later that year on the Model 25. No stand-alone MCGA cards were ever produced.
+MCGA stands for **Multi-Color Graphics Array** and was introduced by IBM on April 2, 1987 as integrated in the IBM PS/2 Model 30 and a bit later that year on the Model 25. It features 64KiB video RAM. No stand-alone MCGA cards were ever produced.
 
 MCGA supports all CGA display modes (RGBI only) plus 640×480 monochrome at a refresh rate of 60 Hz, and 320×200 with 256 colours (out of a palette of 262,144) at 70 Hz. It does not however provide backwards compatibility with EGA. In effect, MCGA can be thought of as either an enhanced CGA card, or a cost-reduced VGA card.
 
@@ -203,7 +203,7 @@ DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the so
 ## IBM VGA
 VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One of the stand-out features was that it could display up to 256 colours from a palette of 262,144.
 
-It originally featured 256KiB of video RAM, and is backward compatible with CGA (RGBI only), EGA and MCGA.
+It features 256KiB of video RAM (fixed), and is backward compatible with CGA (RGBI only), EGA and MCGA.
 
 ### VGA config settings
 ```ini
