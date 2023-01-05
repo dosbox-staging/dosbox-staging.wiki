@@ -328,7 +328,7 @@ By setting `machine=vesa_oldvbe` instead, a S3 Trio64 with VBE 1.2 will be emula
 
 By setting `machine=vesa_nolfb` instead, a S3 Trio64 with VBE 2.0 will be emulated, but with a no-linear frame buffer hack. This can sometimes be faster than the regular `svga_s3` option. Only needed for a few games due to either a bug in DOSBox or in the linear-frame buffer mode of the game.
 
-### S3 Trio64 config settings
+## S3 Trio64 config settings
 ```ini
 [dosbox]
 #            machine: The type of machine DOSBox tries to emulate.
