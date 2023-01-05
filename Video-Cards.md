@@ -267,7 +267,7 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 </details>
 
 <details>
-  <summary>Advertisement for the ReelMagic **Lite **(click to see).</summary>
+  <summary>Advertisement for the ReelMagic **Lite** (click to see).</summary>
 
 ![ReelMagic_Lite_Ad]
 
