@@ -417,11 +417,20 @@ machine           = svga_et3000
 ## ET4000
 The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000 adapter defaults to 1MiB video memory, but can optionally be reduced to 256KiB or 512KiB. Its SVGA modes are supported by various games.
 
-In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right drivers:
-* 640x480 with 256, 32768, 65535 or 16.7M colours
-* 800x600 with 16, 256, 32768 or 65535 colours
-* 1024x768 with 16 or 256 colours
-* 1280x1024 with 16 colours
+### ET4000 Video modes
+In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports various additional modes, such as those listed below.
+
+Supported video modes also depends on the application and the amount of video RAM.
+
+|           | 256KiB      | 512KiB      | 1024KiB                 |
+|-----------|-------------|-------------|-------------------------|
+| 320x480   | 256 colours |             |                         |
+| 640x200   |             | 256 colours |                         |
+| 640x350   | 16 colours  |             |                         |
+| 640x480   | 16 colours  | 256 colours | 32K, 64K, 16.7M colours |
+| 800x600   | 16 colours  | 256 colours | 32K, 64K colours        |
+| 1024x768  |             | 16 colours  | 256 colours             |
+| 1280x1024 |             |             | 16 colours              |
 
 ### ET4000 config settings
 ```ini
