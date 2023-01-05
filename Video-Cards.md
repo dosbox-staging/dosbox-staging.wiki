@@ -154,7 +154,7 @@ machine           = pcjr
 ## IBM EGA
 EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to CGA. It still only supports up to 16 colours on-screen, but out of a pallet of 64 colours and at a higher resolution.
 
-The original IBM adapters came with just 64KiB video RAM, but could be upgraded to 128 or 192KiB. The EGA emulation provided by DOSBox is however fixed at 256KiB.
+The original IBM adapters came with just 64KiB video RAM, but could be upgraded to 128 or 192KiB. The EGA emulation provided by DOSBox is however fixed at 256 KiB.
 
 EGA is backward compatible with CGA (RGBI only), but not with MDA.
 It provides the follow additional video modes (with EGA monitor):
@@ -203,7 +203,7 @@ DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the so
 ## IBM VGA
 VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One of the stand-out features was that it could display up to 256 colours from a palette of 262,144.
 
-It features 256KiB of video RAM (fixed), and is backward compatible with CGA (RGBI only), EGA and MCGA.
+It features 256 KiB of video RAM (fixed), and is backward compatible with CGA (RGBI only), EGA and MCGA.
 
 ### VGA config settings
 ```ini
@@ -225,7 +225,7 @@ machine           = vgaonly
 The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988.
 It is backward compatible with CGA (RGBI only), EGA, MCGA and VGA.
 
-The emulated adapter defaults to 512KiB video memory, but using the `vmemsize=` option can also be set to 256KiB or 1MiB.
+The emulated adapter defaults to 512 KiB video memory, but using the `vmemsize=` option can also be set to 256 KiB or 1 MiB.
 
 ### Paradise Systems config settings
 ```ini
@@ -330,7 +330,7 @@ SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics.
 
 Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
 
-DOSBox Staging defaults to this adapter with 4 MiB video RAM, but also be configured with 512KiB, 1MiB, 4MiB or 8MiB. Note that official S3 Trio64 drivers only support up to 4MiB video RAM. The 8MiB video RAM option is only useful for programs supporting the VBE mode.
+DOSBox Staging defaults to this adapter with 4 MiB video RAM, but also be configured with 512 KiB, 1 MiB, 2 MiB, or 8 MiB. Note that official S3 Trio64 drivers only support up to 4 MiB video RAM. The 8 MiB video RAM option is only useful for programs supporting the VBE mode.
 
 ![S3trio64_img]
 
@@ -399,7 +399,7 @@ machine           = tandy
 # Tseng Labs
 ## ET3000
 The Tseng Labs ET3000 is a SuperVGA (SVGA) card introduced in 1987.
-The emulated adapter features 512KiB video memory, and cannot be changed.
+The emulated adapter features 512 KiB video memory, and cannot be changed.
 
 In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right drivers:
 - 640x480 with 256 colours
@@ -415,14 +415,14 @@ machine           = svga_et3000
 ```
 
 ## ET4000
-The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000 adapter defaults to 1MiB video memory, but can optionally be reduced to 256KiB or 512KiB. Its SVGA modes are supported by various games.
+The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000 adapter defaults to 1 MiB video memory, but can optionally be reduced to 256 KiB or 512 KiB. Its SVGA modes are supported by various games.
 
 ### ET4000 Video modes
 In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports various additional modes, such as those listed below.
 
 Supported video modes also depends on the application and the amount of video RAM.
 
-|           | 256KiB      | 512KiB      | 1024KiB                 |
+|           | 256 KiB     | 512 KiB     | 1024 KiB                |
 |-----------|-------------|-------------|-------------------------|
 | 320x480   | 256 colours |             |                         |
 | 640x200   |             | 256 colours |                         |
