@@ -260,9 +260,16 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 </details>
 
 <details>
-  <summary>Advertisement for the ReelMagic Lite (click to see).</summary>
+  <summary>Advertisement for the ReelMagic (click to see).</summary>
 
 ![ReelMagic_Ad]
+
+</details>
+
+<details>
+  <summary>Advertisement for the ReelMagic **Lite **(click to see).</summary>
+
+![ReelMagic_Lite_Ad]
 
 </details>
 
@@ -433,7 +440,8 @@ vmemsize           = auto
 [Jon Dennis' repository]: https://github.com/jrdennisoss/dosboxrm
 [MPEG]: https://en.wikipedia.org/wiki/MPEG
 [RealMagic_ISA_MPEG_decoder_card]: https://user-images.githubusercontent.com/8100500/209941950-35321820-ec50-4fb0-994e-d054545a24a0.jpg
-[ReelMagic_Ad]: https://user-images.githubusercontent.com/8100500/210218440-972e2dd2-c423-464a-9a6e-7d5a87df746b.jpg
+[ReelMagic_Ad]: https://user-images.githubusercontent.com/8100500/210815797-35de31da-8498-428e-8844-8cecb8e62aeb.png
+[ReelMagic_Lite_Ad]: https://user-images.githubusercontent.com/8100500/210218440-972e2dd2-c423-464a-9a6e-7d5a87df746b.jpg
 [S3 Trio64]: https://www.vgamuseum.info/index.php/component/k2/item/357-s3-trio64
 [S3trio64_img]: https://user-images.githubusercontent.com/8100500/209938889-6304be34-3ce4-4e7c-ad71-004e3ded105b.jpg
 [Sigma Designs]: https://en.wikipedia.org/wiki/Sigma_Designs
