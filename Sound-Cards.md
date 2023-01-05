@@ -64,6 +64,9 @@ rebooting clears IRQ7 for the sound card's use.
 
 Here's a list of IRQs and what uses them. Note that network cards and other special purpose cards generally take an IRQ and certain software emulations will grab IRQs as well. This list is by no means all-inclusive.
 
+<details>
+  <summary>Click to expand</summary>
+
 ```
 IRQ0 - Timer                       Raised 18.2 times a second.
 IRQ1 - Keyboard                    Each time a key is hit
@@ -84,6 +87,8 @@ IRQ13- Math coprocessor exception  Floating point error divide/0
 IRQ14- Hard disk controller        A lot of systems use it...
 IRQ15- Reserved/Not in use
 ```
+
+</details>
 
 ### What is a `DMA`?
 
