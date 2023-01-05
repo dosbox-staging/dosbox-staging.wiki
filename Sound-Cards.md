@@ -3,9 +3,9 @@
 
 - [Introduction](#introduction)
   - Definitions
-  - What is an `IRQ`?
-  - What is an `DMA`?
-  - What is an `I/O ADDRESS`?
+  - [What is an `IRQ`?](#what-is-an-irq)
+  - [What is an `DMA`?](#what-is-a-dma)
+  - [What is an `I/O ADDRESS`?](#what-is-an-io-address)
 - [Ad Lib](#ad-lib)
   - [AdLib Music Synthesizer Card](#adlib-music-synthesizer-card)
   - [AdLib Gold 1000](#adlib-gold-1000)
