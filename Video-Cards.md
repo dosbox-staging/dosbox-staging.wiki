@@ -398,10 +398,12 @@ machine           = tandy
 ---
 # Tseng Labs
 ## ET3000
-The Tseng Labs ET3000 is a SuperVGA (SVGA) card introduced in 1987.
+The Tseng Labs ET3000 is an early SuperVGA (SVGA) card introduced in 1987.
 The emulated adapter features 512 KiB video memory, and cannot be changed.
 
-In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right drivers:
+### ET3000 video modes
+In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right applications and drivers:
+
 - 640x480 with 256 colours
 - 800x600 with 16 colours
 - 1024x768 with 16 colours
@@ -413,11 +415,13 @@ In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card suppor
 #                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
 machine           = svga_et3000
 ```
+### ET3000 references
+* https://www.dosdays.co.uk/topics/Manufacturers/tseng_labs.php#ET3000
 
 ## ET4000
 The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000 adapter defaults to 1 MiB video memory, but can optionally be reduced to 256 KiB or 512 KiB. Its SVGA modes are supported by various games.
 
-### ET4000 Video modes
+### ET4000 video modes
 In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports various additional modes, such as those listed below.
 
 Supported video modes also depends on the application and the amount of video RAM.
