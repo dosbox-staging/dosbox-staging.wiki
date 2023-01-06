@@ -184,7 +184,7 @@ machine           = ega
 * [MobyGames: Games featuring EGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,6)
 
 ## IBM MCGA
-MCGA stands for **Multi-Color Graphics Array** and was introduced by IBM on April 2, 1987 as integrated in the IBM PS/2 Model 30 and a bit later that year on the Model 25. It features 64KiB video RAM. No stand-alone MCGA cards were ever produced.
+MCGA stands for **Multi-Color Graphics Array** and was introduced by IBM on April 2, 1987 as integrated in the IBM PS/2 Model 30 and a bit later that year on the Model 25. It features 64 KiB video RAM, and cannot be changed. No stand-alone MCGA cards were ever produced.
 
 MCGA supports all CGA display modes (RGBI only) plus 640×480 monochrome at a refresh rate of 60 Hz, and 320×200 with 256 colours (out of a palette of 262,144) at 70 Hz. It does not however provide backwards compatibility with EGA. In effect, MCGA can be thought of as either an enhanced CGA card, or a cost-reduced VGA card.
 
@@ -205,9 +205,11 @@ VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One o
 
 It features 256 KiB of video RAM (fixed), and is backward compatible with CGA (RGBI only), EGA and MCGA.
 
-### vgaonly
-For normal use it is recommended to use the default `svga_s3` which is backward compatible with VGA.
-The `vgaonly` option has some changes to improve VGA compatibility which make it slower for the common use-case.
+### VGA config settings
+DOSBox Staging does not have a true VGA emulation mode.
+For normal use it is recommended to use the default `machine=svga_s3` which is backward compatible with VGA.
+
+The provided `machine=vgaonly` option has some changes to improve VGA compatibility which make it slower for the common use-case.
 
 * Disables non-VGA modes
 * Default 80x25 text mode of 720x400 with a 9x16 font, instead of the 640x400 with 8x16 font for the svga_* options.
@@ -220,7 +222,6 @@ The `vgaonly` option has some changes to improve VGA compatibility which make it
   * Alien Carnage
   * Halloween Harry
 
-### VGA config settings
 ```ini
 [dosbox]
 #           machine: The type of machine DOSBox tries to emulate.
