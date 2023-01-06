@@ -126,6 +126,7 @@ monochrome_palette = white
 * https://www.reenigne.org/blog/comparison-of-cga-card-versions/
 * https://nerdlypleasures.blogspot.com/2013/11/ibm-pc-color-composite-graphics.html
 * https://dosdays.co.uk/topics/graphics.php#CGA
+* https://www.seasip.info/VintagePC/cga.html
 * [MobyGames: Games featuring CGA support](https://www.mobygames.com/attribute/sheet/attributeId,1)
 * [MobyGames: Games featuring CGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,5)
 * [MobyGames: Games featuring 40x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,8/)
