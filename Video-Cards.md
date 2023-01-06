@@ -78,8 +78,9 @@ This adapter is not emulated by DOSBox Staging. But MDA is supported by the Herc
 
 ### MDA References
 * https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
-* [MobyGames: Games featuring 80x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,9/)
 * https://dosdays.co.uk/topics/graphics.php#MDA
+* https://www.seasip.info/VintagePC/mda.html
+* [MobyGames: Games featuring 80x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,9/)
 
 ## IBM CGA
 CGA stands for Color Graphics Adapter, and like MDA was introduced by IBM alongside the original IBM PC in 1981.
