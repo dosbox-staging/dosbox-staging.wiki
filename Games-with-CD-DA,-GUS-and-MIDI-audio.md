@@ -96,6 +96,7 @@
 | Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Whiplash |
 | FIFA (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Firestorm - Thunderhawk 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Flash Traffic: City of Angels | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Flying Tigers 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fun Tracks | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
@@ -120,6 +121,7 @@
 | Inherit the Earth: Quest for the Orb | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Interpose | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Iron Seed | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| J.R.R. Tolkien's The Lord of the Rings, Vol. I | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Jagged Alliance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jagged Alliance: Deadly Games | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Jazz Jackrabbit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -146,6 +148,7 @@
 | Magic Carpet | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Magic Pockets | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Man Enough | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Mars 3D | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Master of Magic | ✔️ | ✔️ | ❌ | ❌ | ❌ |
@@ -157,6 +160,7 @@
 | Michael Jordan in Flight | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Micro Machines 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | MicroCosm | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` | 
+| Monster Trucks | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Moonstone | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` / `SOUND=Roland` in `MOON.CFG` | 
 | Mortal Kombat II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Mortal Kombat 3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
