@@ -208,7 +208,7 @@ Binaries located in the [`U:` drive] will take precedence over any other locatio
 
 DOSBox Staging bundles the following translations: Dutch, French, German, Italian, Polish, Russian and Spanish. Thanks to the @translations team! Any help always welcome to improve the current ones or to add more.
 
-DOSBox Staging defaults to using the same language as the host OS (if available), or to English otherwise. On Linux this can also be controlled by appropriately setting the `LANG` environment variable.
+DOSBox Staging defaults to using the same language as the host OS (if available), or to English otherwise. This can be overruled by manually setting the appropriately `LANG` environment variable, or by starting DOSBox Staging with the `-lang` option. e.g., `dosbox -lang fr` for French.
 
 Alternatively the language can be specified by simply editing your global config file (`dosbox-staging.conf`):
 ```ini
