@@ -324,7 +324,7 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | Psychotron, The | ✔️ | `auto` |
 | Return to Cyber City | ? | ? | Requires testing |
 | Return to Zork | ✔️ | `auto` |
-| Silent Steel | ❌ | `auto` |
+| Silent Steel | ? | ? | Requires testing |
 | Space Ace | ✔️ | `auto` |
 | Space Pirates | ? | ? | Requires testing |
 | Under a Killing Moon | ? | ? | Requires testing |
