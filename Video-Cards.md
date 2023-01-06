@@ -316,8 +316,8 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | Flash Traffic | ✔️ | `auto` |
 | Gabriel Knight: Sins of the Fathers | ? | ? | Requires testing |
 | Horde, The | ✔️ | `thehorde` |
+| J.R.R. Tolkien's The Lord of the Rings, Vol. I | ✔️ | `auto` |
 | King's Quest VI | ? | ? | Requires testing |
-| Lord of the Rings, Volume 1 | ✔️ | `auto` |
 | Man Enough | ✔️ | `auto` |
 | Police Quest 4 | ? | ? | Requires testing |
 | Prince Interactive | ✔️ | `auto` |
