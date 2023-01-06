@@ -52,6 +52,7 @@ Feel free to contribute by adding more games and comments.
 | Cybermage | CD | `dos4gw.exe` | ✔️ |
 | CyClones | CD | `cyclone.exe` | ✔️ | Don't touch `cyclones.exe` (**mind the 's'**) |
 | D | CD | `laura.exe` | ✔️ |
+| Dame Was Loaded, The | CD | | ❌ |
 | Deadline | CD | `dos4gw.exe` | ✔️ |
 | Descent I | CD/GoG | `descentr.exe` | ✔️ |
 | Descent II | CD | `descent2.exe` | ✔️ |
@@ -81,6 +82,7 @@ Feel free to contribute by adding more games and comments.
 | FIFA 96 | CD | `fifa96.exe` | ✔️ |
 | FIFA 97 | CD | `fifados.exe` | ✔️ | Don't touch `dos4gw.exe` |
 | Firestorm: Thunderhawk 2 | CD | `dos4gw.exe` | ✔️ |
+| Flash Traffic: City of Angels | CD | `dos4gw.exe` | ✔️ |
 | Fun Tracks / Ignition | CD | `dos4gw.exe` | ✔️ |
 | FX Fighter | CD | `dos4gw.exe` | ✔️ |
 | Genewars | CD | `dos4gw.exe` | ✔️ |
@@ -120,6 +122,7 @@ Feel free to contribute by adding more games and comments.
 | Mega Race 2 | CD | `dos4gw.exe` / `m.exe` | ✔️ |
 | Micro Machines 2: Turbo Tournament | CD/GoG | `dos4gw.exe` | ✔️ |
 | Millennia Altered Destinies | GoG | `player.exe` / `playern.exe` / `_setup.exe` | ✔️ |
+| Monster Trucks | CD | `dos4gw.exe` | ✔️ | 
 | Mortal Kombat I | CD | `mk1.exe` | ✔️ |
 | Mortal Kombat II | CD | `mk2.exe` | ✔️ |
 | Mortal Kombat III | CD | `dos4gw.exe` / `mk3.exe` | ❌  | Crash with DOS/32A |
