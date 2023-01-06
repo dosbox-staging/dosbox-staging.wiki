@@ -168,7 +168,7 @@ The vertical refresh of EGA like CGA is 60Hz, which matches up well with the maj
 DOSBox Staging emulates the EGA card with an EGA monitor.
 But with a real IBM EGA card it is also possible to use an MDA or CGA monitor.
 
-Although rare, some software depends on this, such as the [IBM Fantasy Land Demo](https://www.os2museum.com/wp/fantasyland-on-vga/), which expects a CGA monitor with 200-line text mode and 8x8 characters, and will not work properly with a regular EGA monitor with 350-line text mode and 8x14 characters.
+Although rare, some software depends on this, such as the [IBM Fantasy Land Demo](https://www.os2museum.com/wp/fantasyland-on-vga/), which expects a CGA monitor with 200-line text mode and 8x8 font, and will not work properly with a regular EGA monitor with 350-line text mode and 8x14 font.
 
 ### EGA config settings
 ```ini
@@ -209,16 +209,16 @@ It features 256 KiB of video RAM (fixed), and is backward compatible with CGA (R
 DOSBox Staging does not have a true VGA emulation mode.
 For normal use it is recommended to use the default `machine=svga_s3` which is backward compatible with VGA.
 
-The provided `machine=vgaonly` option has some changes to improve VGA compatibility which make it slower for the common use-case.
+The provided `machine=vgaonly` option has some changes to improve VGA compatibility, but which make it slower for the common use-case.
 
 * Disables non-VGA modes
 * Default 80x25 text mode of 720x400 with a 9x16 font, instead of the 640x400 with 8x16 font for the svga_* options.
 * Colour depth is [reduced](https://www.vogons.org/viewtopic.php?f=32&t=67379&p=761632)
-* Needed for games that change display parameters by scanline
+* Support for changing display parameters by scanline, needed by some games. e.g.,
   * Lemmings
   * Oh No More Lemmings
   * Pinball Fantasies
-* Needed for games that use video blanking
+* Support for video blanking tricks, needed by some games. e.g.,
   * Alien Carnage
   * Halloween Harry
 
