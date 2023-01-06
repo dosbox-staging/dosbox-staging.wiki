@@ -140,6 +140,12 @@ The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales
 
 The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
+### PCjr keyboard shortcuts
+The PCjr config has the same keyboard shortcuts as those of CGA:
+
+* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
+* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
+
 ### PCjr config settings
 **NOTE**: Enabling PCjr mode, also enables PCjr sound emulation
 ```ini
@@ -396,6 +402,12 @@ Tandy computers with Tandy Graphics were available on the market for much longer
 The vertical refresh of the Tandy 1000 like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
 Tandy (and PCjr) graphics in games often looks identical to EGA. In fact it seems that game developers typically used the same graphics assets for both.
+
+### Tandy keyboard shortcuts
+The Tandy config has the same keyboard shortcuts as those of CGA:
+
+* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
+* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
 
 ### Tandy config settings
 **NOTE**: Enabling Tandy mode, also enables Tandy sound emulation.
