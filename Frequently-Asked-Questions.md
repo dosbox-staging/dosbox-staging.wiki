@@ -210,7 +210,7 @@ DOSBox Staging bundles the following translations: Dutch, French, German, Italia
 
 DOSBox Staging defaults to using the same language as the host OS (if available), or to English otherwise. On Linux this can also be controlled by appropriately setting the `LANG` environment variable.
 
-Alternatively the language can be specific by simply editing your global config file (`dosbox-staging.conf`):
+Alternatively the language can be specified by simply editing your global config file (`dosbox-staging.conf`):
 ```ini
 [dosbox]
 # de, en, es, fr, it, nl, pl, and ru
