@@ -58,6 +58,10 @@ The composite connection suffers from a lower quality picture with colour bleedi
 
 When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine = cga`. The workaround is to use the keyboard shortcut to switch to RGBI output, or to a later model video card like EGA or VGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
 
+![Color_Graphics_Adapter]
+|-----------|-------------|
+| ![Cga_p0] | ![Cga_p1]   |
+
 ## CGA keyboard shortcuts
 
 By default, the following keyboard shortcuts, specific to CGA are available:
@@ -197,6 +201,9 @@ machine = vgaonly
 [[Top]]
 
 ---
+[Color_Graphics_Adapter]: https://user-images.githubusercontent.com/8100500/211146935-98215d28-0d6d-48e1-8bff-a1f898f72b22.jpg
+[Cga_p0]: https://user-images.githubusercontent.com/8100500/211146936-e5d25a57-2a14-430d-bbcf-20111f0e1c6b.png
+[Cga_p1]: https://user-images.githubusercontent.com/8100500/211146937-3279d0df-622e-447f-9023-f1e2950b12b5.png
 [config files]: Config-file-examples
 [Hercules Graphics Card]: Video-Cards#hercules-graphics-card
 [IBM_PC_Original_MDA]: https://user-images.githubusercontent.com/8100500/211146776-06ea0c08-91c2-44ff-87a2-4fb15cfc5ec1.jpg
