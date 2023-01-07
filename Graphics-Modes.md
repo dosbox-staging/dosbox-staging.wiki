@@ -15,7 +15,7 @@
 
 DOSBox Staging supports a wide range of video cards and video modes that could be found in PCs of the era. The goal is to provide a set of cards which should just work with a majority of DOS games and softwares. 
 
-New users are covered thanks to the default settings (refer to [S3 Trio]). The page covers cards with associated famous PC graphics modes specifically as those can be tricky to setup to get an accurate picture. This should help on determining best settings for early DOS games and softwares.
+New users are covered thanks to the default settings (refer to [S3 Trio]). The page covers cards with associated famous PC graphics modes specifically. Those can be tricky to setup in order to get an accurate picture. This should help on determining best settings for early DOS games and softwares. DOSBox Staging also provides a range of settings to tweak the image however you like.
 
 **Note**: enabling a specific mode can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
 
