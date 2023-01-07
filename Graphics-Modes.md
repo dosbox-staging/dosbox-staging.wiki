@@ -15,7 +15,7 @@
 
 DOSBox Staging supports a wide range of video cards and video modes that could be found in PCs of the era. The goal is to provide a set of cards which should just work with a majority of DOS games and softwares. 
 
-New users are covered thanks to the default settings (refer to [S3 Trio]). That page covers graphics modes specifically as those can be tricky to setup to get an accurate emulation. This should help on determining best settings for early DOS games and softwares.
+New users are covered thanks to the default settings (refer to [S3 Trio]). The page covers cards with associated famous PC graphics modes specifically as those can be tricky to setup to get an accurate picture. This should help on determining best settings for early DOS games and softwares.
 
 **Note**: enabling a specific mode can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
 
@@ -59,7 +59,7 @@ The composite connection suffers from a lower quality picture with colour bleedi
 When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine = cga`. The workaround is to use the keyboard shortcut to switch to RGBI output, or to a later model video card like EGA or VGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
 
 ![Color_Graphics_Adapter]
-| CGA 1st palette | CGA 2nd palette |
+| CGA palette 0 | CGA palette 1 |
 |-----------|-------------|
 | ![Cga_p0] | ![Cga_p1]   |
 
