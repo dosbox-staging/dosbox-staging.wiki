@@ -2,13 +2,13 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
+- [Hercules Graphics Card](#hercules-graphics-card)
+- [IBM PCjr](#ibm-pcjr)
 - [Paradise Systems](#paradise-systems)
-  - [Paradise Systems configuration](#paradise-systems-configuration)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
   - [RealMagic/ReelMagic supported games](#realmagicreelmagic-supported-games)
-  - [RealMagic/ReelMagic configuration](#realmagicreelmagic-configuration)
 - [S3 Trio64](#s3-trio64)
-- [Tandy 1000](#tandy-1000)
+- [Tandy](#tandy)
 - [Tseng Labs](#tseng-labs)
   - [ET3000](#et3000)
   - [ET4000](#et4000)
@@ -27,7 +27,7 @@ DOSBox Staging comes with default settings allowing most games and software of t
 ---
 # Hercules Graphics Card
 
-The Hercules Graphics Card was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with MDA, with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
+The Hercules Graphics Card was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with [MDA] with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
 
 **Note**: Some software like CheckIt and QBasic may detect a Hercules adapter as MDA, unless a TSR like `MSHERC.COM` is loaded into memory.
 
@@ -59,9 +59,46 @@ monochrome_palette = white
 [[Top]]
 
 ---
+# IBM PCjr
+
+The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with CGA, but adds a few additional modes:
+
+* 160x200 at 16 colours
+* 320x200 at 16 colours
+* 640x200 at 4 colours
+
+The vertical refresh of the PCjr like [CGA] is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
+
+## PCjr keyboard shortcuts
+
+The PCjr config has the same keyboard shortcuts as those of CGA:
+
+* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
+* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
+
+## PCjr configuration
+
+**Note**: Enabling PCjr mode, also enables PCjr sound emulation
+
+```ini
+[dosbox]
+machine = pcjr
+```
+
+## References
+
+* https://en.wikipedia.org/wiki/IBM_PCjr#Video
+* https://dosdays.co.uk/topics/graphics.php#Tandy
+* [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
+
+[[Top]]
+
+---
 # Paradise Systems
 
-The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988. It is backward compatible with CGA (RGBI only), EGA, MCGA and VGA. The emulated adapter defaults to 512 KiB video memory, but using the `vmemsize=` option can also be set to 256 KiB or 1 MiB.
+The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988. It is backward compatible with [CGA] (RGBI only), [EGA], [MCGA] and [VGA]. The emulated adapter defaults to 512 KiB video memory, but using the `vmemsize =` option can also be set to 256 KiB or 1 MiB.
+
+![paradise_pvga1a]
 
 ### Paradise Systems configuration
 
@@ -162,7 +199,7 @@ reelmagic = on
 ---
 # S3 Trio64
 
-SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with VGA, and thus backwards compatible with CGA and EGA (except 16-color composite mode). It is not backwards compatible with special Tandy, PCjr or Hercules Monochrome graphics modes.
+SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with [VGA], and thus backwards compatible with [CGA] and [EGA] (except 16-color composite mode). It is not backwards compatible with special [Tandy], [PCjr] or [Hercules Monochrome] graphics modes.
 
 DOSBox Staging defaults to this adapter with 4 MiB video RAM, but also be configured with 512 KiB, 1 MiB, 2 MiB, or 8 MiB. Note that official S3 Trio64 drivers only support up to 4 MiB video RAM. The 8 MiB video RAM option is only useful for programs supporting the VBE mode.
 
@@ -202,15 +239,15 @@ vesa_modes = compatible
 [[Top]]
 
 ---
-# Tandy 1000
+# Tandy
 
-Tandy graphics, sometimes abbreviated to TGA, was introduced with the Tandy 1000 in 1984, which began as a clone of the IBM PCjr. It has all the CGA and PCjr video modes, but some differences exist, such as how the video memory is mapped, which can cause incompatibilities. Later Tandy 1000 models added a video mode, called "Tandy Video II" or ETGA for 640x200 at 16 colours.
+Tandy graphics, sometimes abbreviated to **TGA**, was introduced with the Tandy 1000 in 1984, which began as a clone of the IBM [PCjr]. It has all the CGA and PCjr video modes, but some differences exist, such as how the video memory is mapped, which can cause incompatibilities. Later Tandy 1000 models added a video mode, called "Tandy Video II" or ETGA for 640x200 at 16 colours.
 
 Tandy computers with Tandy Graphics were available on the market for much longer than the IBM PCjr, resulting in many games that supported it. Tandy computers were also made available with faster 286 and 386SX processors, while the original IBM PCjr was only ever available with a 4.77MHz 8088.
 
-The vertical refresh of the Tandy 1000 like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
+The vertical refresh of the Tandy 1000 like [CGA] is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
-Tandy (and PCjr) graphics in games often looks identical to EGA. In fact it seems that game developers typically used the same graphics assets for both.
+Tandy (and PCjr) graphics in games often looks identical to [EGA]. In fact it seems that game developers typically used the same graphics assets for both.
 
 ## Tandy keyboard shortcuts
 
@@ -246,11 +283,13 @@ The Tseng Labs ET3000 is an early SuperVGA (SVGA) card introduced in 1987. The e
 
 ### ET3000 video modes
 
-In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports the following display modes with the right applications and drivers:
+In addition to standard [CGA] (RGBI mode only), [EGA], [MCGA] and [VGA] this card supports the following display modes with the right applications and drivers:
 
 - 640x480 with 256 colours
 - 800x600 with 16 colours
 - 1024x768 with 16 colours
+
+![tseng_labs_et3000ax]
 
 ### ET3000 configuration
 
@@ -269,7 +308,7 @@ The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fa
 
 ### ET4000 video modes
 
-In addition to standard CGA (RGBI mode only), EGA, MCGA and VGA this card supports various additional modes, such as those listed below.
+In addition to standard [CGA] (RGBI mode only), [EGA], [MCGA] and [VGA] this card supports various additional modes, such as those listed below.
 
 Supported video modes also depends on the application and the amount of video RAM.
 
@@ -282,6 +321,8 @@ Supported video modes also depends on the application and the amount of video RA
 | 800x600   | 16 colours  | 256 colours | 32K, 64K colours        |
 | 1024x768  |             | 16 colours  | 256 colours             |
 | 1280x1024 |             |             | 16 colours              |
+
+![tseng_et4000]
 
 ### ET4000 configuration
 
@@ -303,8 +344,16 @@ vmemsize = auto
 ---
 [config files]: Config-file-examples
 [Hercules_HGC]: https://user-images.githubusercontent.com/8100500/211145402-278378f5-b372-4dc5-ba82-91dc4fdf52b8.png
+[Hercules Monochrome]: #hercules-graphics-card
+[MDA]: Graphics-Modes#ibm-mda
+[CGA]: Graphics-Modes#ibm-cga
+[EGA]: Graphics-Modes#ibm-ega
+[MCGA]: Graphics-Modes#ibm-mcga
+[VGA]: Graphics-Modes#ibm-vga
 [Jon Dennis' repository]: https://github.com/jrdennisoss/dosboxrm
 [MPEG]: https://en.wikipedia.org/wiki/MPEG
+[paradise_pvga1a]: https://user-images.githubusercontent.com/8100500/211145937-704c2832-7109-43cf-8bc9-58f034725147.jpg
+[PCjr]: #ibm-pcjr
 [RealMagic_ISA_MPEG_decoder_card]: https://user-images.githubusercontent.com/8100500/209941950-35321820-ec50-4fb0-994e-d054545a24a0.jpg
 [ReelMagic_Ad]: https://user-images.githubusercontent.com/8100500/210815797-35de31da-8498-428e-8844-8cecb8e62aeb.png
 [ReelMagic_Lite_Ad]: https://user-images.githubusercontent.com/8100500/210218440-972e2dd2-c423-464a-9a6e-7d5a87df746b.jpg
@@ -313,5 +362,8 @@ vmemsize = auto
 [Sigma Designs]: https://en.wikipedia.org/wiki/Sigma_Designs
 [Sound Blaster]: Sound-Cards#sound-blaster-pro
 [Sound Blaster 16]: Sound-Cards#sound-blaster-16
+[Tandy]: #tandy
 [Top]: Video-Cards
+[tseng_labs_et3000ax]: https://user-images.githubusercontent.com/8100500/211145964-1651ac5a-c846-4713-bdd7-a43e73e578c9.jpg
+[tseng_et4000]: https://user-images.githubusercontent.com/8100500/211145987-cd8012f9-c404-4921-a93b-4dcdc77ec1ac.png
 [VLC]: https://www.videolan.org/vlc/index.html
