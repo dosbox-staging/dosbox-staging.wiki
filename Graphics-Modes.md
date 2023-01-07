@@ -32,12 +32,10 @@ The main selling feature of this adaptor, compared to CGA, was its clarity as it
 
 This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules Graphics Card] emulation option.
 
-![IBM_PC_Original_MDA]
+![MDA_IBM_PC_Original]
 | Image rendered in MDA | Display on a 5150 monitor |
 |-----------|-------------|
-| ![Image_rendered_in_MDA_text_mode] | ![ibm_5150_text]  |
-
-
+| ![MDA_Image_rendered_in_text_mode] | ![MDA_ibm_5150_text]  |
 
 ## References
 * https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
@@ -62,7 +60,7 @@ The composite connection suffers from a lower quality picture with colour bleedi
 
 When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine = cga`. The workaround is to use the keyboard shortcut to switch to RGBI output, or to a later model video card like EGA or VGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
 
-![Color_Graphics_Adapter]
+![CGA_card]
 | CGA palette 0 | CGA palette 1 |
 |-----------|-------------|
 | ![Cga_p0] | ![Cga_p1]   |
@@ -131,6 +129,11 @@ The vertical refresh of EGA like CGA is 60Hz, which matches up well with the maj
 DOSBox Staging emulates the EGA card with an EGA monitor. But with a real IBM EGA card it is also possible to use an MDA or CGA monitor.
 
 Although rare, some software depends on this, such as the [IBM Fantasy Land Demo], which expects a CGA monitor with 200-line text mode and 8x8 font, and will not work properly with a regular EGA monitor with 350-line text mode and 8x14 font.
+
+![EGA_card]
+| EGA with CGA palette | EGA with EGA palette |
+|-----------|-------------|
+| ![EGA_CGA_palette] | ![EGA_EGA_palette]  |
 
 ## EGA configuration
 
@@ -206,14 +209,17 @@ machine = vgaonly
 [[Top]]
 
 ---
-[Color_Graphics_Adapter]: https://user-images.githubusercontent.com/8100500/211146935-98215d28-0d6d-48e1-8bff-a1f898f72b22.jpg
+[CGA_card]: https://user-images.githubusercontent.com/8100500/211146935-98215d28-0d6d-48e1-8bff-a1f898f72b22.jpg
 [Cga_p0]: https://user-images.githubusercontent.com/8100500/211146936-e5d25a57-2a14-430d-bbcf-20111f0e1c6b.png
 [Cga_p1]: https://user-images.githubusercontent.com/8100500/211146937-3279d0df-622e-447f-9023-f1e2950b12b5.png
 [config files]: Config-file-examples
+[EGA_card]: https://user-images.githubusercontent.com/8100500/211147577-0530b6c7-b779-4b5a-996d-81a7677325df.jpg
+[EGA_CGA_palette]: https://user-images.githubusercontent.com/8100500/211147579-03756c81-33e3-4e6a-9fdb-7e859e4fb2d8.png
+[EGA_EGA_palette]: https://user-images.githubusercontent.com/8100500/211147582-692eb34c-d8d1-4c48-8b55-e9db27cdb9ba.png
 [Hercules Graphics Card]: Video-Cards#hercules-graphics-card
-[IBM_PC_Original_MDA]: https://user-images.githubusercontent.com/8100500/211146776-06ea0c08-91c2-44ff-87a2-4fb15cfc5ec1.jpg
-[Image_rendered_in_MDA_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
-[ibm_5150_text]: https://user-images.githubusercontent.com/8100500/211147392-6cb6d957-2888-43d0-9921-de0e32d139f5.jpg
+[MDA_IBM_PC_Original]: https://user-images.githubusercontent.com/8100500/211146776-06ea0c08-91c2-44ff-87a2-4fb15cfc5ec1.jpg
+[MDA_Image_rendered_in_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
+[MDA_ibm_5150_text]: https://user-images.githubusercontent.com/8100500/211147392-6cb6d957-2888-43d0-9921-de0e32d139f5.jpg
 [IBM Fantasy Land Demo]: https://www.os2museum.com/wp/fantasyland-on-vga/
 [S3 Trio]: Video-Cards#s3-trio64
 [Thexder]: https://www.mobygames.com/game/dos/thexder
