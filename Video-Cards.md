@@ -2,7 +2,6 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Hercules Graphics Card](#hercules-graphics-card)
 - [IBM PCjr](#ibm-pcjr)
 - [Paradise Systems](#paradise-systems)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
@@ -23,43 +22,6 @@ Provided the versatility of the IBM PC thanks to its user-expandable nature, use
 DOSBox Staging comes with default settings allowing most games and software of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too.
 
 **Note**: enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
-
----
-# Hercules Graphics Card
-
-The Hercules Graphics Card was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with [MDA] with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
-
-**Note**: Some software like CheckIt and QBasic may detect a Hercules adapter as MDA, unless a TSR like `MSHERC.COM` is loaded into memory.
-
-![Hercules_HGC]
-| Simulated Hercules image | Maniac Mansion 'Hercules' |
-|-----------|-------------|
-| ![Hercules_image] | ![Hercules_maniac]  |
-
-## Hercules keyboard shortcuts
-
-* CTRL-F11 cycles between monochrome palettes (white, paperwhite, green, amber)
-
-## Hercules configuration
-
-```ini
-[dosbox]
-machine = hercules
-
-[render]
-# monochrome_palette: Select default palette for monochrome display.
-#                     Works only when emulating hercules or cga_mono.
-#                     Possible values: white, paperwhite, green, amber.
-monochrome_palette = white
-```
-
-## References
-
-* https://en.wikipedia.org/wiki/Hercules_Graphics_Card
-* https://dosdays.co.uk/topics/graphics.php#HGC
-* [MobyGames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
-
-[[Top]]
 
 ---
 # IBM PCjr
@@ -346,10 +308,7 @@ vmemsize = auto
 
 ---
 [config files]: Config-file-examples
-[Hercules_HGC]: https://user-images.githubusercontent.com/8100500/211145402-278378f5-b372-4dc5-ba82-91dc4fdf52b8.png
-[Hercules Monochrome]: #hercules-graphics-card
-[Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
-[Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211148535-10448d07-916d-48ba-af0e-b993f4f354e0.png
+[Hercules Monochrome]: Graphics-Modes#hercules-graphics-card
 [MDA]: Graphics-Modes#ibm-mda
 [CGA]: Graphics-Modes#ibm-cga
 [EGA]: Graphics-Modes#ibm-ega
