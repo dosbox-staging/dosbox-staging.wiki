@@ -31,7 +31,7 @@ As the name implies it is monochrome. It was normally used in combination with a
 
 The main selling feature of this adaptor, compared to CGA, was its clarity as it uses effectively a 720x350 resolution, which made it very popular for business software. For games, you’re going to be limited to text mode games, like text adventures.
 
-This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the Hercules Graphics Card emulation option.
+This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules Graphics Card] emulation option.
 
 ### References
 * https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
@@ -231,6 +231,7 @@ machine = vgaonly
 
 ---
 [config files]: Config-file-examples
+[Hercules Graphics Card]: Video-Cards#hercules-graphics-card
 [IBM Fantasy Land Demo]: https://www.os2museum.com/wp/fantasyland-on-vga/
 [S3 Trio]: Video-Cards#s3-trio64
 [Thexder]: https://www.mobygames.com/game/dos/thexder
