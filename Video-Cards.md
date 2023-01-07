@@ -34,7 +34,7 @@ The Hercules Graphics Card was released in 1982 by Hercules Computer Technology.
 ![Hercules_HGC]
 | Simulated Hercules image | Display on a monitor |
 |-----------|-------------|
-| ![Hercules_image] | [Hercules_maniac]  |
+| ![Hercules_image] | ![Hercules_maniac]  |
 
 ## Hercules keyboard shortcuts
 
