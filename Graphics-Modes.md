@@ -30,5 +30,5 @@ New users are covered thanks to the default settings (refer to [S3 Trio]). That 
 
 ---
 [config files]: Config-file-examples
-[S3 Trio]: Video-Cards#s3-trio
+[S3 Trio]: Video-Cards#s3-trio64
 [Top]: Graphics-Modes
