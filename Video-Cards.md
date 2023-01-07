@@ -32,6 +32,9 @@ The Hercules Graphics Card was released in 1982 by Hercules Computer Technology.
 **Note**: Some software like CheckIt and QBasic may detect a Hercules adapter as MDA, unless a TSR like `MSHERC.COM` is loaded into memory.
 
 ![Hercules_HGC]
+| Simulated Hercules image | Display on a monitor |
+|-----------|-------------|
+| ![Hercules_image] | [Hercules_maniac]  |
 
 ## Hercules keyboard shortcuts
 
@@ -345,6 +348,8 @@ vmemsize = auto
 [config files]: Config-file-examples
 [Hercules_HGC]: https://user-images.githubusercontent.com/8100500/211145402-278378f5-b372-4dc5-ba82-91dc4fdf52b8.png
 [Hercules Monochrome]: #hercules-graphics-card
+[Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
+[Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211148535-10448d07-916d-48ba-af0e-b993f4f354e0.png
 [MDA]: Graphics-Modes#ibm-mda
 [CGA]: Graphics-Modes#ibm-cga
 [EGA]: Graphics-Modes#ibm-ega
