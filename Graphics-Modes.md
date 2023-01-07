@@ -2,7 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Hercules Graphics Card](#hercules-graphics-card)
+- [Hercules](#hercules)
 - [IBM MDA](#ibm-mda)
 - [IBM CGA](#ibm-cga)
 - [IBM EGA](#ibm-ega)
@@ -23,7 +23,7 @@ New users are covered thanks to the default settings (refer to [S3 Trio]). The p
 [[Top]]
 
 ---
-# Hercules Graphics Card
+# Hercules
 
 The Hercules Graphics Card was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with MDA with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
 
@@ -68,7 +68,7 @@ As the name implies it is monochrome. It was normally used in combination with a
 
 The main selling feature of this adaptor, compared to CGA, was its clarity as it uses effectively a `720x350` resolution, which made it very popular for business software. For games, you’re going to be limited to text mode games, like text adventures.
 
-This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules Graphics Card] emulation option.
+This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules] emulation option.
 
 ![MDA_IBM_PC_Original]
 | Image rendered in MDA | Display on a 5150 monitor |
@@ -254,7 +254,7 @@ machine = vgaonly
 [EGA_card]: https://user-images.githubusercontent.com/8100500/211147577-0530b6c7-b779-4b5a-996d-81a7677325df.jpg
 [EGA_CGA_palette]: https://user-images.githubusercontent.com/8100500/211147579-03756c81-33e3-4e6a-9fdb-7e859e4fb2d8.png
 [EGA_EGA_palette]: https://user-images.githubusercontent.com/8100500/211147582-692eb34c-d8d1-4c48-8b55-e9db27cdb9ba.png
-[Hercules Graphics Card]: #hercules-graphics-card
+[Hercules]: #hercules
 [Hercules_HGC]: https://user-images.githubusercontent.com/8100500/211145402-278378f5-b372-4dc5-ba82-91dc4fdf52b8.png
 [Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
 [Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211148535-10448d07-916d-48ba-af0e-b993f4f354e0.png
