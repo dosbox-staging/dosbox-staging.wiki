@@ -66,6 +66,7 @@ The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988. It is 
 ### Paradise Systems configuration
 
 ```ini
+[dosbox]
 machine  = svga_paradise
 vmemsize = auto
 ```
@@ -285,6 +286,7 @@ Supported video modes also depends on the application and the amount of video RA
 ### ET4000 configuration
 
 ```ini
+[dosbox]
 machine  = svga_et4000
 vmemsize = auto
 ```
@@ -300,7 +302,7 @@ vmemsize = auto
 
 ---
 [config files]: Config-file-examples
-[Hercules_HGC]: https://user-images.githubusercontent.com/8100500/211144753-9d8f3c8d-e49e-418c-8460-92bc84896df6.png
+[Hercules_HGC]: https://user-images.githubusercontent.com/8100500/211145402-278378f5-b372-4dc5-ba82-91dc4fdf52b8.png
 [Jon Dennis' repository]: https://github.com/jrdennisoss/dosboxrm
 [MPEG]: https://en.wikipedia.org/wiki/MPEG
 [RealMagic_ISA_MPEG_decoder_card]: https://user-images.githubusercontent.com/8100500/209941950-35321820-ec50-4fb0-994e-d054545a24a0.jpg
