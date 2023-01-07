@@ -308,7 +308,7 @@ vmemsize = auto
 
 ---
 [config files]: Config-file-examples
-[Hercules Monochrome]: Graphics-Modes#hercules-graphics-card
+[Hercules Monochrome]: Graphics-Modes#hercules
 [MDA]: Graphics-Modes#ibm-mda
 [CGA]: Graphics-Modes#ibm-cga
 [EGA]: Graphics-Modes#ibm-ega
