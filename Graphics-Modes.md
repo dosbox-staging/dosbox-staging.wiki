@@ -28,7 +28,7 @@ MDA stands for **Monochrome Display Adapter**, and it was introduced by IBM alon
 
 As the name implies it is monochrome. It was normally used in combination with a green or amber display. Moreover, it can only display text and characters from the built-in font in 80 columns and 25 lines with a font size of `7x11` (in a `9x14` 'box'). The only extras that it has are underlined text, bright text and inverse. The vertical refresh of MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
 
-The main selling feature of this adaptor, compared to [CGA], was its clarity as it uses effectively a `720x350` resolution, which made it very popular for business software. For games, you’re going to be limited to text mode games, like text adventures.
+The main selling feature of this adaptor, compared to CGA, was its clarity as it uses effectively a `720x350` resolution, which made it very popular for business software. For games, you’re going to be limited to text mode games, like text adventures.
 
 This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules Graphics Card] emulation option.
 
