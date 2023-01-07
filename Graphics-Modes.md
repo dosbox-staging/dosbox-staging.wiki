@@ -43,11 +43,13 @@ This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the He
 * [MobyGames: Games featuring 80x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,9/)
 
 ## IBM CGA
+
 CGA stands for Color Graphics Adapter, and like MDA was introduced by IBM alongside the original IBM PC in 1981.
 
 As the name implies, it supports colour, and unlike MDA, it supports drawing to the screen which made it popular for games. Due to the higher price of the adapter and monitor, and the lower resolution, it was less popular for business use than MDA and later Hercules. Also note that CGA is not backward compatible with MDA. The vertical refresh of CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
 ### RGBI vs Composite mode
+
 One of the features, at least of the IBM CGA adapters, is that they support two types of monitors. Either a digital RGBI monitor, or an analogue composite monitor (or NTSC TV) connected via RCA.
 
 The composite connection suffers from a lower quality picture with colour bleeding. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor would be limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
@@ -61,7 +63,7 @@ By default, the following keyboard shortcuts, specific to CGA are available:
 * CTRL-F11 cycles between early and late model IBM CGA adapter emulation
 * CTRL-F12 cycles between Auto, RGBI and Composite monitor output
 
-When using `machine=cga_mono`, this shortcut is available:
+When using `machine = cga_mono`, this shortcut is available:
 
 * CTRL-F11 cycles between CGA monochrome palettes (white, paperwhite, green, amber)
 
@@ -73,14 +75,11 @@ In addition, except for Hercules, all the other DOSBox Staging emulated video ad
 
 ```ini
 [dosbox]
-#           machine: The type of machine DOSBox tries to emulate.
-#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
-machine           = cga
+machine = cga
 
 [render]
 # monochrome_palette: Select default palette for monochrome display.
 #                     Works only when emulating hercules or cga_mono.
-#                     You can also cycle through available colours using F11.
 #                     Possible values: white, paperwhite, green, amber.
 monochrome_palette = white
 ```
@@ -122,9 +121,7 @@ The PCjr config has the same keyboard shortcuts as those of CGA:
 
 ```ini
 [dosbox]
-#           machine: The type of machine DOSBox tries to emulate.
-#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
-machine           = pcjr
+machine = pcjr
 ```
 
 ### References
@@ -134,12 +131,13 @@ machine           = pcjr
 * [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 ## IBM EGA
+
 EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to CGA. It still only supports up to 16 colours on-screen, but out of a pallet of 64 colours and at a higher resolution.
 
 The original IBM adapters came with just 64KiB video RAM, but could be upgraded to 128 or 192KiB. The EGA emulation provided by DOSBox is however fixed at 256 KiB.
 
-EGA is backward compatible with CGA (RGBI only), but not with MDA.
-It provides the follow additional video modes (with EGA monitor):
+**EGA is backward compatible with CGA (RGBI only)**, but _not with MDA_. It provides the follow additional video modes (with EGA monitor):
+
 - 320x200 with 16 colours
 - 640x200 with 16 colours
 - 640x350 with 16 colours
@@ -156,9 +154,7 @@ Although rare, some software depends on this, such as the [IBM Fantasy Land Demo
 
 ```ini
 [dosbox]
-#           machine: The type of machine DOSBox tries to emulate.
-#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
-machine           = ega
+machine = ega
 ```
 
 ### References
@@ -194,9 +190,9 @@ It features 256 KiB of video RAM (fixed), and is backward compatible with CGA (R
 
 ### VGA configuration
 
-DOSBox Staging does not have a true VGA emulation mode. For normal use it is recommended to use the default `machine=svga_s3` which is backward compatible with VGA.
+DOSBox Staging does not have a true VGA emulation mode. _For normal use it is recommended_ to use the default `machine = svga_s3` which is backward compatible with VGA.
 
-The provided `machine=vgaonly` option has some changes to improve VGA compatibility, but which make it slower for the common use-case.
+The provided `machine = vgaonly` option has some changes to improve VGA compatibility, but which makes it slower for the common use-case.
 
 * Disables non-VGA modes
 * Default 80x25 text mode of 720x400 with a 9x16 font, instead of the 640x400 with 8x16 font for the svga_* options.
@@ -211,9 +207,7 @@ The provided `machine=vgaonly` option has some changes to improve VGA compatibil
 
 ```ini
 [dosbox]
-#           machine: The type of machine DOSBox tries to emulate.
-#                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
-machine           = vgaonly
+machine = vgaonly
 ```
 
 ### References
