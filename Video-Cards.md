@@ -236,7 +236,9 @@ The provided `machine=vgaonly` option has some changes to improve VGA compatibil
 #                    Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.
 machine           = vgaonly
 ```
+
 ### VGA References
+
 * https://en.wikipedia.org/wiki/Video_Graphics_Array
 * https://dosdays.co.uk/topics/graphics.php#VGA
 * [MobyGames: Games featuring VGA support](https://www.mobygames.com/attribute/sheet/attributeId,2/)
@@ -246,19 +248,20 @@ machine           = vgaonly
 
 ---
 # Paradise Systems
-The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988.
-It is backward compatible with CGA (RGBI only), EGA, MCGA and VGA.
+
+The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988. It is backward compatible with CGA (RGBI only), EGA, MCGA and VGA.
 
 The emulated adapter defaults to 512 KiB video memory, but using the `vmemsize=` option can also be set to 256 KiB or 1 MiB.
 
-### Paradise Systems config settings
+### Configuration
+
 ```ini
 #            machine: The type of machine DOSBox tries to emulate.
 #                     Possible values: hercules, cga, cga_mono, tandy, pcjr, ega, vgaonly, svga_s3, svga_et3000, svga_et4000, svga_paradise, vesa_nolfb, vesa_oldvbe.vesa_nolfb, vesa_oldvbe.
 #           vmemsize: Video memory in MiB (1-8) or KiB (256 to 8192). 'auto' uses the default per video adapter.
 #                     Possible values: auto, 1, 2, 4, 8, 256, 512, 1024, 2048, 4096, 8192.
-machine            = svga_paradise
-vmemsize           = auto
+machine  = svga_paradise
+vmemsize = auto
 ```
 
 [[Top]]
@@ -297,16 +300,7 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 
 </details>
 
-## Configuration
-
-To enable the RealMagic card add the following section to your game's config file (or in the global config).
-
-```ini
-[reelmagic]
-reelmagic = on
-```
-
-## Supported games
+### Supported games
 
 Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for providing such list.
 
@@ -315,13 +309,13 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | 11th Hour, The | ? | ? | Requires testing |
 | Brain Dead at 13 | ? | ? | Requires testing |
 | Cowboy Casino | ? | ? | Requires testing |
-| Conspiracy | ✔️ | `auto` | Known as KGB |
+| Conspiracy | ❌ | `auto` | Known as KGB. Emulation not working yet. |
 | Crime Patrol | ✔️ | `auto` |
 | Crime Patrol 2: Drug Wars | ✔️ | `auto` | Known as Drug Wars |
 | Dragon's Lair | ✔️ | `auto` |
 | Dragon's Lair II | ? | ? | Requires testing |
 | Dune | ? | ? | Requires testing |
-| Entity | ✔️ | `auto` |
+| Entity | ✔️ | `auto` | Jon Denis:  "game does freeze when picking up scrolls on 386SX with ReelMagic Lite as well." |
 | Flash Traffic | ✔️ | `auto` |
 | Gabriel Knight: Sins of the Fathers | ? | ? | Requires testing |
 | Horde, The | ✔️ | `thehorde` |
@@ -339,7 +333,16 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | Under a Killing Moon | ? | ? | Requires testing |
 | Video Cube - Space | ? | ? | Requires testing |
 
-## References
+### Configuration
+
+To enable the RealMagic card add the following section to your game's config file (or in the global config).
+
+```ini
+[reelmagic]
+reelmagic = on
+```
+
+### References
 
 * [#2077](https://github.com/dosbox-staging/dosbox-staging/pull/2077)
 * https://github.com/dosbox-staging/dosbox-staging/issues/1112
