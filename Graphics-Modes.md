@@ -33,7 +33,11 @@ The main selling feature of this adaptor, compared to CGA, was its clarity as it
 This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules Graphics Card] emulation option.
 
 ![IBM_PC_Original_MDA]
-![Image_rendered_in_MDA_text_mode]
+| Image rendered in MDA | Display on a 5150 monitor |
+|-----------|-------------|
+| ![Image_rendered_in_MDA_text_mode] | ![ibm_5150_text]  |
+
+
 
 ## References
 * https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
@@ -209,6 +213,7 @@ machine = vgaonly
 [Hercules Graphics Card]: Video-Cards#hercules-graphics-card
 [IBM_PC_Original_MDA]: https://user-images.githubusercontent.com/8100500/211146776-06ea0c08-91c2-44ff-87a2-4fb15cfc5ec1.jpg
 [Image_rendered_in_MDA_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
+[ibm_5150_text]: https://user-images.githubusercontent.com/8100500/211147392-6cb6d957-2888-43d0-9921-de0e32d139f5.jpg
 [IBM Fantasy Land Demo]: https://www.os2museum.com/wp/fantasyland-on-vga/
 [S3 Trio]: Video-Cards#s3-trio64
 [Thexder]: https://www.mobygames.com/game/dos/thexder
