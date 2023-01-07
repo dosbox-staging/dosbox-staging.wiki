@@ -26,13 +26,16 @@ New users are covered thanks to the default settings (refer to [S3 Trio]). That 
 
 MDA stands for **Monochrome Display Adapter**, and it was introduced by IBM alongside the original IBM PC in 1981.
 
-As the name implies it is monochrome. It was normally used in combination with a green or amber display. Moreover, it can only display text and characters from the built-in font in 80 columns and 25 lines with a font size of 7x11 (in a 9x14 'box'). The only extras that it has are underlined text, bright text and inverse. The vertical refresh of MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
+As the name implies it is monochrome. It was normally used in combination with a green or amber display. Moreover, it can only display text and characters from the built-in font in 80 columns and 25 lines with a font size of `7x11` (in a `9x14` 'box'). The only extras that it has are underlined text, bright text and inverse. The vertical refresh of MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
 
-The main selling feature of this adaptor, compared to CGA, was its clarity as it uses effectively a 720x350 resolution, which made it very popular for business software. For games, you’re going to be limited to text mode games, like text adventures.
+The main selling feature of this adaptor, compared to CGA, was its clarity as it uses effectively a `720x350` resolution, which made it very popular for business software. For games, you’re going to be limited to text mode games, like text adventures.
 
 This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules Graphics Card] emulation option.
 
-### References
+![IBM_PC_Original_MDA]
+![Image_rendered_in_MDA_text_mode]
+
+## References
 * https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
 * https://dosdays.co.uk/topics/graphics.php#MDA
 * https://www.seasip.info/VintagePC/mda.html
@@ -196,6 +199,8 @@ machine = vgaonly
 ---
 [config files]: Config-file-examples
 [Hercules Graphics Card]: Video-Cards#hercules-graphics-card
+[IBM_PC_Original_MDA]: https://user-images.githubusercontent.com/8100500/211146776-06ea0c08-91c2-44ff-87a2-4fb15cfc5ec1.jpg
+[Image_rendered_in_MDA_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
 [IBM Fantasy Land Demo]: https://www.os2museum.com/wp/fantasyland-on-vga/
 [S3 Trio]: Video-Cards#s3-trio64
 [Thexder]: https://www.mobygames.com/game/dos/thexder
