@@ -2,7 +2,7 @@ Please read the following Wiki [section] to learn more about the DOS/32A extende
 
 Feel free to contribute by adding more games and comments.
 
-`Ctrl+F` comes in handy to search for specific title(s).
+**Note**: `Ctrl+F` comes in handy to search for specific title(s).
 
 ---
 
@@ -52,7 +52,7 @@ Feel free to contribute by adding more games and comments.
 | Cybermage | CD | `dos4gw.exe` | ✔️ |
 | CyClones | CD | `cyclone.exe` | ✔️ | Don't touch `cyclones.exe` (**mind the 's'**) |
 | D | CD | `laura.exe` | ✔️ |
-| Dame Was Loaded, The | CD | | ❌ |
+| Dame Was Loaded, The | CD | `DAME_CD1.GOB` / `DAME_CD2.GOB` | ✔️ |
 | Deadline | CD | `dos4gw.exe` | ✔️ |
 | Descent I | CD/GoG | `descentr.exe` | ✔️ |
 | Descent II | CD | `descent2.exe` | ✔️ |
