@@ -10,9 +10,10 @@
   - [IBM MCGA](#ibm-mcga)
   - [IBM VGA](#ibm-vga)
 - [Paradise Systems](#paradise-systems)
+  - [Paradise Systems configuration](#paradise-systems-configuration)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
-  - [Configuration](#configuration)
-  - [Supported games](#supported-games)
+  - [RealMagic/ReelMagic supported games](#realmagicreelmagic-supported-games)
+  - [RealMagic/ReelMagic configuration](#realmagicreelmagic-configuration)
 - [S3 Trio64](#s3-trio64)
 - [Tandy 1000](#tandy-1000)
 - [Tseng Labs](#tseng-labs)
@@ -253,7 +254,7 @@ The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988. It is 
 
 The emulated adapter defaults to 512 KiB video memory, but using the `vmemsize=` option can also be set to 256 KiB or 1 MiB.
 
-### Configuration
+### Paradise Systems configuration
 
 ```ini
 #            machine: The type of machine DOSBox tries to emulate.
@@ -300,7 +301,7 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 
 </details>
 
-### Supported games
+### RealMagic/ReelMagic supported games
 
 Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for providing such list.
 
@@ -309,7 +310,7 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | 11th Hour, The | ? | ? | Requires testing |
 | Brain Dead at 13 | ? | ? | Requires testing |
 | Cowboy Casino | ? | ? | Requires testing |
-| Conspiracy | ❌ | `auto` | Known as KGB. Emulation not working yet. |
+| Conspiracy / KGB | ❌ | `auto` | Emulation not working yet. |
 | Crime Patrol | ✔️ | `auto` |
 | Crime Patrol 2: Drug Wars | ✔️ | `auto` | Known as Drug Wars |
 | Dragon's Lair | ✔️ | `auto` |
@@ -333,7 +334,7 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | Under a Killing Moon | ? | ? | Requires testing |
 | Video Cube - Space | ? | ? | Requires testing |
 
-### Configuration
+### RealMagic/ReelMagic configuration
 
 To enable the RealMagic card add the following section to your game's config file (or in the global config).
 
@@ -348,6 +349,7 @@ reelmagic = on
 * https://github.com/dosbox-staging/dosbox-staging/issues/1112
 * https://en.wikipedia.org/wiki/RealMagic
 * https://www.vogons.org/viewtopic.php?p=775327#p775327
+* https://www.vogons.org/viewtopic.php?p=1057229#p1057229
 
 [[Top]]
 
@@ -368,7 +370,7 @@ By setting `machine=vesa_oldvbe` instead, a S3 Trio64 with VBE 1.2 will be emula
 
 By setting `machine=vesa_nolfb` instead, a S3 Trio64 with VBE 2.0 will be emulated, but with a no-linear frame buffer hack. This can sometimes be faster than the regular `svga_s3` option. Only needed for a few games due to either a bug in DOSBox or in the linear-frame buffer mode of the game.
 
-## S3 Trio64 config settings
+## S3 Trio64 configuration
 ```ini
 [dosbox]
 #            machine: The type of machine DOSBox tries to emulate.
