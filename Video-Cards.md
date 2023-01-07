@@ -32,7 +32,7 @@ The Hercules Graphics Card was released in 1982 by Hercules Computer Technology.
 **Note**: Some software like CheckIt and QBasic may detect a Hercules adapter as MDA, unless a TSR like `MSHERC.COM` is loaded into memory.
 
 ![Hercules_HGC]
-| Simulated Hercules image | Display on a monitor |
+| Simulated Hercules image | Maniac Mansion 'Hercules' |
 |-----------|-------------|
 | ![Hercules_image] | ![Hercules_maniac]  |
 
