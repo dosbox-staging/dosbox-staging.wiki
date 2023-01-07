@@ -2,7 +2,13 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [CGA](#cga)
+- IBM
+  - [IBM MDA](#ibm-mda)
+  - [IBM CGA](#ibm-cga)
+  - [IBM PCjr](#ibm-pcjr)
+  - [IBM EGA](#ibm-ega)
+  - [IBM MCGA](#ibm-mcga)
+  - [IBM VGA](#ibm-vga)
 
 </details>
 
@@ -17,7 +23,6 @@ New users are covered thanks to the default settings (refer to [S3 Trio]). That 
 
 [[Top]]
 
----
 ---
 # IBM
 
