@@ -2,6 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
+- [Hercules Graphics Card](#hercules-graphics-card)
 - [IBM MDA](#ibm-mda)
 - [IBM CGA](#ibm-cga)
 - [IBM EGA](#ibm-ega)
@@ -18,6 +19,43 @@ DOSBox Staging supports a wide range of video cards and video modes that could b
 New users are covered thanks to the default settings (refer to [S3 Trio]). The page covers cards with associated famous PC graphics modes specifically. Those can be tricky to setup in order to get an accurate picture. This should help on determining best settings for early DOS games and softwares. DOSBox Staging also provides a range of settings to tweak the image however you like.
 
 **Note**: enabling a specific mode can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
+
+[[Top]]
+
+---
+# Hercules Graphics Card
+
+The Hercules Graphics Card was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with MDA with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
+
+**Note**: Some software like CheckIt and QBasic may detect a Hercules adapter as MDA, unless a TSR like `MSHERC.COM` is loaded into memory.
+
+![Hercules_HGC]
+| Simulated Hercules image | Maniac Mansion 'Hercules' |
+|-----------|-------------|
+| ![Hercules_image] | ![Hercules_maniac]  |
+
+## Hercules keyboard shortcuts
+
+* CTRL-F11 cycles between monochrome palettes (white, paperwhite, green, amber)
+
+## Hercules configuration
+
+```ini
+[dosbox]
+machine = hercules
+
+[render]
+# monochrome_palette: Select default palette for monochrome display.
+#                     Works only when emulating hercules or cga_mono.
+#                     Possible values: white, paperwhite, green, amber.
+monochrome_palette = white
+```
+
+## References
+
+* https://en.wikipedia.org/wiki/Hercules_Graphics_Card
+* https://dosdays.co.uk/topics/graphics.php#HGC
+* [MobyGames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
 
 [[Top]]
 
@@ -216,7 +254,10 @@ machine = vgaonly
 [EGA_card]: https://user-images.githubusercontent.com/8100500/211147577-0530b6c7-b779-4b5a-996d-81a7677325df.jpg
 [EGA_CGA_palette]: https://user-images.githubusercontent.com/8100500/211147579-03756c81-33e3-4e6a-9fdb-7e859e4fb2d8.png
 [EGA_EGA_palette]: https://user-images.githubusercontent.com/8100500/211147582-692eb34c-d8d1-4c48-8b55-e9db27cdb9ba.png
-[Hercules Graphics Card]: Video-Cards#hercules-graphics-card
+[Hercules Graphics Card]: #hercules-graphics-card
+[Hercules_HGC]: https://user-images.githubusercontent.com/8100500/211145402-278378f5-b372-4dc5-ba82-91dc4fdf52b8.png
+[Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
+[Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211148535-10448d07-916d-48ba-af0e-b993f4f354e0.png
 [MDA_IBM_PC_Original]: https://user-images.githubusercontent.com/8100500/211146776-06ea0c08-91c2-44ff-87a2-4fb15cfc5ec1.jpg
 [MDA_Image_rendered_in_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
 [MDA_ibm_5150_text]: https://user-images.githubusercontent.com/8100500/211147392-6cb6d957-2888-43d0-9921-de0e32d139f5.jpg
