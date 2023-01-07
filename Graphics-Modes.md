@@ -4,7 +4,6 @@
 - [Introduction](#introduction)
 - [IBM MDA](#ibm-mda)
 - [IBM CGA](#ibm-cga)
-- [IBM PCjr](#ibm-pcjr)
 - [IBM EGA](#ibm-ega)
 - [IBM MCGA](#ibm-mcga)
 - [IBM VGA](#ibm-vga)
@@ -97,41 +96,6 @@ monochrome_palette = white
 * https://github.com/dosbox-staging/dosbox-staging/pull/1794
 * https://github.com/dosbox-staging/dosbox-staging/pull/1122
 * https://devtidbits.com/2008/03/16/dosbox-graphic-and-machine-emulation-cga-vga-tandy-pcjr-hercules/
-
-[[Top]]
-
----
-# IBM PCjr
-
-The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with CGA, but adds a few additional modes:
-
-* 160x200 at 16 colours
-* 320x200 at 16 colours
-* 640x200 at 4 colours
-
-The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
-
-## PCjr keyboard shortcuts
-
-The PCjr config has the same keyboard shortcuts as those of CGA:
-
-* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
-* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
-
-## PCjr configuration
-
-**Note**: Enabling PCjr mode, also enables PCjr sound emulation
-
-```ini
-[dosbox]
-machine = pcjr
-```
-
-## References
-
-* https://en.wikipedia.org/wiki/IBM_PCjr#Video
-* https://dosdays.co.uk/topics/graphics.php#Tandy
-* [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 [[Top]]
 
