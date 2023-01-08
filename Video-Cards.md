@@ -110,7 +110,7 @@ When the DOSBox CGA emulation detects that a game is trying to use artefact colo
 |-----------|-------------|
 | ![Cga_p0] | ![Cga_p1]   |
 
-## CGA keyboard shortcuts
+## IBM CGA keyboard shortcuts
 
 By default, the following keyboard shortcuts, specific to CGA are available:
 
@@ -169,7 +169,7 @@ The original IBM adapters came with just 64 KiB video RAM, but could be upgraded
 
 The vertical refresh of EGA like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
-## EGA monitor type
+## IBM EGA monitor type
 
 DOSBox Staging emulates the EGA card with an EGA monitor. But with a real IBM EGA card it is also possible to use an MDA or CGA monitor.
 
@@ -210,7 +210,7 @@ One rare example of a game that offers an MCGA option, but does not work on VGA 
 
 DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the software, select VGA or one of the emulated SVGA adapters in DOSBox Staging.
 
-## references
+## References
 
 * https://en.wikipedia.org/wiki/Multi-Color_Graphics_Array
 * https://dosdays.co.uk/topics/graphics.php#MCGA
@@ -230,7 +230,7 @@ The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales
 
 The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
-## PCjr keyboard shortcuts
+## IBM PCjr keyboard shortcuts
 
 The PCjr config has the same keyboard shortcuts as those of CGA:
 
@@ -259,7 +259,14 @@ machine = pcjr
 
 VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One of the stand-out features was that it could display up to 256 colours from a palette of 262,144. It features 256 KiB of video RAM (fixed), and is backward compatible with [CGA] (RGBI only), [EGA] and [MCGA].
 
+## IBM VGA configuration
+
 DOSBox Staging does not have a true VGA emulation mode. _For normal use it is recommended_ to use the default `machine = svga_s3` which is backward compatible with VGA.
+
+```ini
+[dosbox]
+machine = vgaonly
+```
 
 The provided `machine = vgaonly` option has some changes to improve VGA compatibility, but which makes it slower for the common use-case.
 
@@ -273,13 +280,6 @@ The provided `machine = vgaonly` option has some changes to improve VGA compatib
 * Support for video blanking tricks, needed by some games. e.g.,
   * Alien Carnage
   * Halloween Harry
-
-## VGA configuration
-
-```ini
-[dosbox]
-machine = vgaonly
-```
 
 ## References
 
