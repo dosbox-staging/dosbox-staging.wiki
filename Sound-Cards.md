@@ -27,7 +27,7 @@
       - [Procedure](#procedure)
   - [HMI setup detection issue](#hmi-setup-detection-issue)
 - [IBM PCjr](#ibm-pcjr)
-  - [Configuration](#pcjr-configuration)
+  - [Configuration](#ibm-pcjr-configuration)
 - [IBM PS/1](#ibm-ps1)
   - [Configuration](#ps1-configuration)
 - [Innovation SSI 2001](#innovation-ssi-2001)
@@ -383,11 +383,11 @@ cycles = 20000
 rate = 44100
 
 [midi]
-mpu401 = none
+mpu401     = none
 mididevice = none 
 
 [sblaster]
-sbtype = none
+sbtype  = none
 oplmode = none
 
 [gus]
@@ -395,8 +395,8 @@ gus = true
 
 [speaker]
 pcspeaker = false
-tandy = off
-disney = false
+tandy     = off
+disney    = false
 ```
 </details>
 
@@ -455,9 +455,14 @@ Released in March 1984, the IBM PCjr features a TI SN76496 sound chip with 3 cha
 
 The PCjr was only on the market for roughly a year, before it was discontinued due to poor sales.
 
-## PCjr Configuration
+## IBM PCjr Configuration
 
-PCjr emulation is enabled by setting `machine=pcjr` in the dosbox config file. This will simultaneously also enable PCjr video emulation.
+This card can be emulated via the following setting. **Note**: This will simultaneously enable PCjr video emulation.
+
+```ini
+[dosbox]
+machine = pcjr
+```
 
 ## References
 - https://en.wikipedia.org/wiki/IBM_PCjr
