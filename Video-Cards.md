@@ -5,9 +5,9 @@
 - [Hercules](#hercules)
 - [IBM MDA](#ibm-mda)
 - [IBM CGA](#ibm-cga)
+- [IBM PCjr](#ibm-pcjr)
 - [IBM EGA](#ibm-ega)
 - [IBM MCGA](#ibm-mcga)
-- [IBM PCjr](#ibm-pcjr)
 - [IBM VGA](#ibm-vga)
 - [Paradise Systems](#paradise-systems)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
@@ -104,7 +104,7 @@ One of the features, at least of the IBM CGA adapters, is that they support two 
 
 The composite connection suffers from a lower quality picture with colour bleeding. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor would be limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
 
-When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine = cga`. The workaround is to use the keyboard shortcut to switch to RGBI output, or to a later model video card like EGA or VGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
+When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine = cga`. The workaround is to use the keyboard shortcut to switch to RGBI output, or to a later model video card like EGA, VGA or SVGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
 
 | CGA palette 0 | CGA palette 1 |
 |-----------|-------------|
@@ -112,12 +112,12 @@ When the DOSBox CGA emulation detects that a game is trying to use artefact colo
 
 ## IBM CGA keyboard shortcuts
 
-By default, the following keyboard shortcuts, specific to CGA are available:
+When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
 
 * CTRL-F11 cycles between early and late model IBM CGA adapter emulation
 * CTRL-F12 cycles between Auto, RGBI and Composite monitor output
 
-When using `machine = cga_mono`, this shortcut is available:
+When using `machine = cga_mono`, this keyboard shortcut is instead available:
 
 * CTRL-F11 cycles between CGA monochrome palettes (white, paperwhite, green, amber)
 
@@ -127,9 +127,16 @@ There are two CGA modes provided by DOSBox, `cga` and `cga_mono`. As the name im
 
 In addition, except for Hercules, all the other DOSBox Staging emulated video adapters are backwards compatible with CGA RGBI mode.
 
+**CGA configuration**
 ```ini
 [dosbox]
 machine = cga
+```
+
+**CGA monochrome configuration**
+```ini
+[dosbox]
+machine = cga_mono
 
 [render]
 # monochrome_palette: Select default palette for monochrome display.
@@ -151,6 +158,41 @@ monochrome_palette = white
 * https://github.com/dosbox-staging/dosbox-staging/pull/1794
 * https://github.com/dosbox-staging/dosbox-staging/pull/1122
 * https://devtidbits.com/2008/03/16/dosbox-graphic-and-machine-emulation-cga-vga-tandy-pcjr-hercules/
+
+[[Top]]
+
+---
+# IBM PCjr
+
+The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with [CGA], but adds a few additional modes:
+
+* 160x200 at 16 colours
+* 320x200 at 16 colours
+* 640x200 at 4 colours
+
+The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
+
+## IBM PCjr keyboard shortcuts
+
+The PCjr config has the same keyboard shortcuts as those of CGA:
+
+* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
+* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
+
+## IBM PCjr configuration
+
+**Note**: Enabling PCjr mode, also enables PCjr sound emulation
+
+```ini
+[dosbox]
+machine = pcjr
+```
+
+## References
+
+* https://en.wikipedia.org/wiki/IBM_PCjr#Video
+* https://dosdays.co.uk/topics/graphics.php#Tandy
+* [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 [[Top]]
 
@@ -216,41 +258,6 @@ DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the so
 * https://dosdays.co.uk/topics/graphics.php#MCGA
 * [PCGamingWiki: Workaround for Thexder MCGA on VGA](https://www.pcgamingwiki.com/wiki/Thexder)
 * [MobyGames: Games featuring MCGA support](https://www.mobygames.com/attribute/sheet/attributeId,36/)
-
-[[Top]]
-
----
-# IBM PCjr
-
-The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with [CGA], but adds a few additional modes:
-
-* 160x200 at 16 colours
-* 320x200 at 16 colours
-* 640x200 at 4 colours
-
-The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
-
-## IBM PCjr keyboard shortcuts
-
-The PCjr config has the same keyboard shortcuts as those of CGA:
-
-* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
-* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
-
-## IBM PCjr configuration
-
-**Note**: Enabling PCjr mode, also enables PCjr sound emulation
-
-```ini
-[dosbox]
-machine = pcjr
-```
-
-## References
-
-* https://en.wikipedia.org/wiki/IBM_PCjr#Video
-* https://dosdays.co.uk/topics/graphics.php#Tandy
-* [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 [[Top]]
 
