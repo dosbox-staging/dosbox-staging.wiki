@@ -482,15 +482,6 @@ The card's Programmable Sound Generator (PSG) is identical to the Texas Instrume
 
 Support for the PS/1 Audio device in DOSBox was authored [by jmk] in 2008, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
 
-## PS/1 Configuration
-
-By default, the PS/1 Audio card is disabled.  Turn it on using the following:
-
-``` ini
-[speaker]
-ps1audio = on
-```
-
 ## PS/1 Supported Games
 
 Games known to have decent PS/1 Audio music and DAC sound effects include:
@@ -524,6 +515,15 @@ Note that many games claim PS/1 support although not including extensive music s
  - https://www.mobygames.com/attribute/sheet/attributeId,86/offset,0/p,2/so,1a/
 
 If you come across more games that have music and effects, please add them to the list.
+
+## PS/1 Configuration
+
+By default, the PS/1 Audio card is disabled.  Turn it on using the following:
+
+``` ini
+[speaker]
+ps1audio = on
+```
 
 [[Top]]
 
