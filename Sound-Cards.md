@@ -27,6 +27,7 @@
       - [Procedure](#procedure)
   - [HMI setup detection issue](#hmi-setup-detection-issue)
 - [IBM PCjr](#ibm-pcjr)
+  - [Supported Games](#ps1-supported-games)
   - [Configuration](#ibm-pcjr-configuration)
 - [IBM PS/1](#ibm-ps1)
   - [Configuration](#ps1-configuration)
