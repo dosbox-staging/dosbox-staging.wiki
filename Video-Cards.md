@@ -102,13 +102,57 @@ As the name implies, it supports colour, and unlike MDA, it supports drawing to 
 
 One of the features, at least of the IBM CGA adapters, is that they support two types of monitors. Either a digital RGBI monitor, or an analogue composite monitor (or NTSC TV) connected via RCA.
 
-The composite connection suffers from a lower quality picture with colour bleeding, which made it poorly suited for text. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor would be limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
+The composite connection suffers from a lower quality picture with colour bleeding, which makes it poorly suited for text. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor is limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
 
 When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine = cga`. The workaround is to use the keyboard shortcut to switch to RGBI output, or to a later model video card like EGA, VGA or SVGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
 
 | CGA palette 0 | CGA palette 1 |
 |-----------|-------------|
 | ![Cga_p0] | ![Cga_p1]   |
+
+## CGA pallet override
+DOSBox staging supports overriding the CGA colour pallet, using the `cga_colors` option in the config file.
+
+Either by selecting one of the pre-defined pallets, or by defining your own.
+
+```ini
+[render]
+#         cga_colors: Sets the interpretation of CGA RGBI colors. Affects all machine types capable
+#                     of displaying CGA or better graphics. Built-in presets:
+#                       default:       The canonical CGA palette, as emulated by VGA adapters
+#                                      (default).
+#                       tandy [BL]:    Emulation of an idealised Tandy monitor with adjustable
+#                                      brown level. The brown level can be provided as an optional
+#                                      second parameter (0 - red, 50 - brown, 100 - dark yellow;
+#                                      defaults to 50). E.g. tandy 100
+#                       tandy-warm:    Emulation of the actual color output of an unknown Tandy
+#                                      monitor.
+#                       ibm5153 [C]:   Emulation of the actual color output of an IBM 5153 monitor
+#                                      with a unique contrast control that dims non-bright colors
+#                                      only. The contrast can be optionally provided as a second
+#                                      parameter (0 to 100; defaults to 100), e.g. ibm5153 60
+#                       agi-amiga-v1, agi-amiga-v2, agi-amiga-v3:
+#                                      Palettes used by the Amiga ports of Sierra AGI games
+#                                      (see the manual for further details).
+#                       agi-amigaish:  A mix of EGA and Amiga colors used by the Sarien
+#                                      AGI-interpreter.
+#                       scumm-amiga:   Palette used by the Amiga ports of LucasArts EGA games.
+#                       colodore:      Commodore 64 inspired colors based on the Colodore palette.
+#                       colodore-sat:  Colodore palette with 20% more saturation.
+#                       dga16:         A modern take on the canonical CGA palette with dialed back
+#                                      contrast.
+#                     You can also set custom colors by specifying 16 space or comma separated color
+#                     values, either as 3 or 6-digit hex codes (e.g. #f00 or #ff0000 for full red),
+#                     or decimal RGB triplets (e.g. (255, 0, 255) for magenta). The 16 colors are
+#                     ordered as follows:
+#                     black, blue, green, cyan, red, magenta, brown, light-grey, dark-grey,
+#                     light-blue, light-green, light-cyan, light-red, light-magenta, yellow,
+#                     and white.
+#                     Their default values, shown here in 6-digit hex code format, are:
+#                     #000000 #0000aa #00aa00 #00aaaa #aa0000 #aa00aa #aa5500 #aaaaaa #555555
+#                     #5555ff #55ff55 #55ffff #ff5555 #ff55ff #ffff55 and #ffffff, respectively.
+cga_colors         = default
+```
 
 ## IBM CGA keyboard shortcuts
 
