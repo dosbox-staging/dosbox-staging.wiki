@@ -111,8 +111,6 @@ Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono F
 
 **Note**: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound Driver pack] for details.
 
-![AdLib_Music_Synthesizer_Card]
-
 ## AdLib Gold 1000
 
 Released in late 1992, based on the Yamaha OPL3 chip, providing 9 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
@@ -120,9 +118,7 @@ It only provides backward compatibility with the original AdLib card, not with t
 
 While an excellent card at the time, it was beaten by the popular Sound Blaster cards and their clones. Ad Lib filed for bankruptcy shortly after.
 
-![Adlib_Gold_1000]
-
-## Configuration
+## AdLib configuration
 
 DOSBox Staging does not provide true AdLib modes at this time, but as the original **AdLib Music Synthesizer Card** is very simple, it can be emulated using the following config settings:
 
@@ -166,13 +162,9 @@ This card can be emulated via the following setting:
 sbtype = gb
 ```
 
-![ct1300b]
-
 ## Sound Blaster 1.x
 
 Released in late 1989 as the **Sound Blaster**, it features full backward compatibility with both the **AdLib Music Synthesizer Card** and the **Game Blaster**. In addition, it adds an 8bit DAC up-to 22kHz for sound effect and speech samples.
-
-![Soundblaster-1 0-ct1320]
 
 A year later, a cost-reduced **Sound Blaster 1.5** was released, which made the Game Blaster compatibility optional (the customer could purchase an upgrade kit to restore the functionality). This card became _very popular_ and is therefore _supported by many DOS games of the era_.
 
@@ -182,8 +174,6 @@ This card can be emulated via the following setting (including Game Blaster emul
 [sblaster]
 sbtype = sb1
 ```
-
-![Sound_Blaster_8bit]
 
 ## Sound Blaster 2.0
 
@@ -198,8 +188,6 @@ This card can be emulated via the following setting (including Game Blaster emul
 sbtype = sb2
 ```
 
-![Soundblaster_2 0_CT1350B]
-
 ## Sound Blaster Pro
 
 Released in May 1991 as the Sound Blaster Pro (aka **Sound Blaster Pro 1.0**). This card is backward compatible with the earlier Sound Blaster 1.5 cards. It features an upgraded DAC, supporting up-to 44kHz samples (as on the Sound Blaster 2.0), and software mixer support. 
@@ -213,7 +201,7 @@ One of its main feature though is that it provided dual Yamaha OPL2 chips for St
 
 This is also the only card supported by the known OEM releases of **Microsoft Windows 3.0a with Multimedia Extensions**.
 
-**Note**: Tandy sold an OEM version of this card as the **Tandy Sound Blaster Pro 16**. This is a SB Pro 1 card, and not an SB16.
+**Note**: Tandy sold an OEM version of this card as the **Tandy Sound Blaster Pro 16**. This is a Sound Blaster Pro 1 card, and not a Sound Blaster 16.
 
 This card can be emulated via the following setting:
 
@@ -221,8 +209,6 @@ This card can be emulated via the following setting:
 [sblaster]
 sbtype = sbpro1
 ```
-
-![Sound Blaster Pro]
 
 ## Sound Blaster Pro 2
 
@@ -236,8 +222,6 @@ This card can be emulated via the following setting:
 [sblaster]
 sbtype = sbpro2
 ```
-
-![Sound Blaster Pro 2]
 
 ## Sound Blaster 16
 
@@ -328,8 +312,6 @@ cms_filter          = on
 
 </details>
 
-![Soundblaster_16_CT2230]
-
 ## References
 - https://en.wikipedia.org/wiki/Sound_Blaster
 - https://dosdays.co.uk/topics/sb_sbpro.php
@@ -344,8 +326,6 @@ cms_filter          = on
 _The Gravis UltraSound (GUS) was notable at the time of its 1992 launch by providing sample-based music playback (marketed as "wavetable") using real-world sound recordings rather than artificial computer-generated waveforms, or "FM" synthesis, as the basis of a musical instrument. Samples of pianos or trumpets, for example, sound more like their real respective instruments._ -- [Wikipedia](https://en.wikipedia.org/wiki/Gravis_Ultrasound).
 
 Up to 32 of these independent voices could be managed and mixed simultaneously in hardware, unlike the competing Sound Blaster cards that provided two (left and right) PCM playback streams, which had to be generated in software.
-
-![Gravis_Ultrasound_256K]
 
 ## Benefits
 
@@ -470,11 +450,13 @@ Refer to the [HMI setup with GUS] section for a solution should your GUS card no
 
 ---
 # IBM PCjr
+
 Released in March 1984, the IBM PCjr features a TI SN76496 sound chip with 3 channels, plus one noise channel of mono FM sound.
 
 The PCjr was only on the market for roughly a year, before it was discontinued due to poor sales.
 
 ## PCjr Configuration
+
 PCjr emulation is enabled by setting `machine=pcjr` in the dosbox config file. This will simultaneously also enable PCjr video emulation.
 
 ## References
@@ -494,8 +476,6 @@ The card provided 3-voice sound along with a noise channel and an 8-bit DAC for 
 The card's Programmable Sound Generator (PSG) is identical to the Texas Instruments SN76496 used in the IBM PCjr, but with a different input clock rate. For an in-depth comparison of the different incarnations of this chip and how it was used in various machines, see [Nerdy Pleasure's thorough write-up]. 
 
 Support for the PS/1 Audio device in DOSBox was authored [by jmk] in 2008, and the patch has been carried forward into several forks including DOSBox Daum and DOSBox-X.
-
-![ps1_audio_card1]
 
 ## PS/1 Configuration
 
@@ -544,6 +524,7 @@ If you come across more games that have music and effects, please add them to th
 
 ---
 # Innovation SSI 2001
+
 The SSI-2001 audio card was released in 1989 by the Innovation Computer Corporation. It brought Commodore's programmable sound generator chip, the Sound Interface Device (SID), to the PC. 
 
 By this time, the SID chip had already helped initiate the demo scene and had made the Commodore 64 the best-selling home computer in history.
@@ -552,17 +533,9 @@ The SID was devised by engineer Robert "Bob" Yannes who was inspired by previous
 
 Unfortunately the SSI-2001 never caught on and was only supported by a handful of games. The lack of support led to a lack of production, and many of the cards that did get produced were later cannibalized for their SID chips, meaning that only a couple of working cards are known to exist today. [[Reference](http://www.vgmpf.com/Wiki/index.php/SSI_2001)]
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/8100500/191917696-f02341b0-5324-4501-a11b-04db89492d2b.jpg">
-</p>
-
 ## Reproductions
 
 Today, several SSI-2001 cards have been reproduced, such as this circa-2019 reproduction card [by Fagear] shared on the Vogons.org forums:
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/1557255/115138611-1180a180-9fe2-11eb-94dd-2d837f15fb5f.jpg">
-</p>
 
 ## Implementation
 
@@ -648,13 +621,9 @@ This parallel port dongle was released in 1987. It features a 8-bit mono DAC. Al
 
 Various clones were produced, and magazines even featured schematics such that people could make their own. One clone that you may find mentioned in the configuration options of some French produced games is the **Intersound MDO**.
 
-![Covox Speech Thing]
-
 ## Disney Sound Source
 
 Released in 1990, this is mostly a clone of the Covox Speech Thing. Unlike the Covox, it is however limited to 7kHz. But it does add a 16-byte FIFO buffer, making it less timing and CPU sensitive. Games developed for the Covox Speech Thing typically work on a Disney Sound Source, but not the other way around.
-
-![Disney Sound Source]
 
 ## Stereo-on-1 DAC
 
@@ -738,6 +707,7 @@ Although there are some incompatibilities, many games supporting the IBM PCjr so
 Tandy released many revisions of the Tandy 1000. Later revisions, like the Tandy 1000 SL, TL, TLX, RL and RLX models added an 8bit DAC, up-to 22kHz for digital sample sounds. Few games however support the Tandy DAC.
 
 ## Tandy Configuration
+
 Tandy emulation is enabled by setting `machine=tandy` in the dosbox config file. This will simultaneously also enable Tandy video emulation.
 
 Alternatively, Tandy sound emulation can be enabled for other `machine=` options using the `tandy=on` setting. But this only works for games that do not try to auto-detect a Tandy 1000 machine.
@@ -772,20 +742,14 @@ tandy_dac_filter    = on
 [[Top]]
 
 ---
-[Adlib_Gold_1000]: https://user-images.githubusercontent.com/8100500/209944906-eb4a3b23-709c-4cbd-b717-755ce184677c.jpg
-[AdLib_Music_Synthesizer_Card]: https://user-images.githubusercontent.com/8100500/209944191-27908b46-2366-4fa3-b455-040f865cd858.jpg
 [below]: #ultramid-games
 [by Fagear]: https://www.vogons.org/viewtopic.php?p=759708#p759708
 [by jmk]: https://www.vogons.org/viewtopic.php?p=132826#p132826
 [by Vasyl]: https://www.vogons.org/viewtopic.php?p=93689#p93689
 [CDDA / GUS / MIDI games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [config files section]: Config-file-examples
-[Covox Speech Thing]: https://user-images.githubusercontent.com/17701098/205502563-93502994-ab7a-489e-bae4-8711695b788c.png
-[ct1300b]: https://user-images.githubusercontent.com/8100500/209944575-5ab2efdf-6ba6-4d9b-a40d-8fcfb6baab97.jpg
 [derived projects]: https://sourceforge.net/projects/sidplay-residfp/
-[Disney Sound Source]: https://user-images.githubusercontent.com/17701098/205502926-cfebf763-4801-4db7-932d-24a1eae94beb.png
 [FluidSynth]: MIDI#fluidsynth-gm
-[Gravis_Ultrasound_256K]: https://user-images.githubusercontent.com/8100500/210821446-fbda1a4f-4eda-4202-b4f5-632308a52d62.png
 [Gravis UltraSound supported games]: https://www.mobygames.com/attribute/sheet/attributeId,20/
 [GUS-Native configuration]: #gus-native-games
 [has a -85 dB noise floor]: https://www.epanorama.net/documents/soundcardtest/gus_classic.html
@@ -796,15 +760,8 @@ tandy_dac_filter    = on
 [Nerdy Pleasure's thorough write-up]: http://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html
 [On the Edge: The Spectacular Rise and Fall of Commodore]: https://en.wikipedia.org/wiki/MOS_Technology_6581
 [pixelatedarcade]: https://www.pixelatedarcade.com/tech_attributes/overview/ibm-ps-1-audio-card
-[ps1_audio_card1]: https://user-images.githubusercontent.com/8100500/210225224-aec2c284-f573-425c-842f-872a9d01dfd9.jpg
 [reSID]: http://sidplay2.sourceforge.net/
 [Roland MT-32]: MIDI#roland-mt-32
-[Soundblaster-1 0-ct1320]: https://user-images.githubusercontent.com/8100500/209944621-e9c5f89a-ca24-4f5b-a4ac-f4bf84f76be0.jpg
-[Sound_Blaster_8bit]: https://user-images.githubusercontent.com/8100500/209945261-c731c59a-d93a-40b3-bbc8-a834af0ad0af.JPG
-[Soundblaster_2 0_CT1350B]: https://user-images.githubusercontent.com/8100500/209945507-2a188126-f686-4f4c-9443-ecba122e947e.jpg
-[Sound Blaster Pro]: https://user-images.githubusercontent.com/8100500/209945713-0d83d877-ea52-4f58-8ee8-49872e5e55d5.jpg
-[Sound Blaster Pro 2]: https://user-images.githubusercontent.com/8100500/209946279-3467a774-3fc7-4d8a-9948-ef350588c56d.jpg
-[Soundblaster_16_CT2230]: https://user-images.githubusercontent.com/8100500/209946654-9f246401-44bc-4158-bd6a-b102016b9621.jpg
 [Sound Driver pack]: https://www.vogons.org/viewtopic.php?f=33&t=76607p
 [Soundfont]: MIDI#soundfonts
 [Top]: Sound-Cards
