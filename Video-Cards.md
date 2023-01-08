@@ -208,7 +208,7 @@ monochrome_palette = white
 ---
 # IBM PCjr
 
-The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with [CGA], but adds a few additional modes:
+The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales just over a year later. It’s integrated video card is backwards compatible with [CGA], with the addition of a few modes:
 
 * 160x200 at 16 colours
 * 320x200 at 16 colours
