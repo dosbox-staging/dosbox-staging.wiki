@@ -263,12 +263,12 @@ VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One o
 
 DOSBox Staging does not have a true VGA emulation mode. _For normal use it is recommended_ to use the default `machine = svga_s3` which is backward compatible with VGA.
 
+The provided `machine = vgaonly` option has some changes to improve VGA compatibility, but which makes it slower for the common use-case.
+
 ```ini
 [dosbox]
 machine = vgaonly
 ```
-
-The provided `machine = vgaonly` option has some changes to improve VGA compatibility, but which makes it slower for the common use-case.
 
 * Disables non-VGA modes
 * Default 80x25 text mode of 720x400 with a 9x16 font, instead of the 640x400 with 8x16 font for the svga_* options.
