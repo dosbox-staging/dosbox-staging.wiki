@@ -392,7 +392,7 @@ reelmagic = on
 ---
 # S3 Trio64
 
-SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with [VGA], and thus backwards compatible with [CGA] and [EGA] (except 16-color composite mode). It is not backwards compatible with special [Tandy], [PCjr] or [Hercules Monochrome] graphics modes.
+SuperVGA (SVGA) card, introduced in 1994 by S3 Graphics. Considered one of the most compatible SVGA cards, supporting 256 colors at up to 1600x1200 and full (24- or 32-bit) color at up to 1024x768. It is nearly 100% backwards compatible with [VGA], and thus backwards compatible with [CGA] and [EGA] (except 16-color composite mode). It is not backwards compatible with special [Tandy], [PCjr] or [Hercules] Monochrome graphics modes.
 
 DOSBox Staging defaults to this adapter with 4 MiB video RAM, but also be configured with 512 KiB, 1 MiB, 2 MiB, or 8 MiB. Note that official S3 Trio64 drivers only support up to 4 MiB video RAM. The 8 MiB video RAM option is only useful for programs supporting the VBE mode.
 
@@ -530,7 +530,7 @@ vmemsize = auto
 
 ---
 [config files]: Config-file-examples
-[Hercules Monochrome]: #hercules
+[Hercules]: #hercules
 [MDA]: #ibm-mda
 [CGA]: #ibm-cga
 [EGA]: #ibm-ega
