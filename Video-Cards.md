@@ -245,7 +245,7 @@ machine = pcjr
 
 EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to [CGA]. It still only supports up to 16 colours on-screen, but out of a pallet of 64 colours and at a higher resolution.
 
-The original IBM adapters came with just 64 KiB video RAM, but with an expansion daughter card could be upgraded to 128, 192 or 256 KiB. The EGA emulation provided by DOSBox is however fixed at 256 KiB.
+The original IBM adapters came with just 64 KiB video RAM, but with an expansion daughter card could be upgraded to 128 or 256 KiB. The EGA emulation provided by DOSBox is however fixed at 256 KiB.
 
 **EGA is backward compatible with CGA (RGBI only)**, but _not with MDA_. It provides the follow additional video modes (with EGA monitor):
 
