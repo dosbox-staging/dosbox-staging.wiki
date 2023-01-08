@@ -536,8 +536,16 @@ vmemsize = auto
 [EGA]: #ibm-ega
 [MCGA]: #ibm-mcga
 [VGA]: #ibm-vga
+[Cga_p0]: https://user-images.githubusercontent.com/8100500/211146936-e5d25a57-2a14-430d-bbcf-20111f0e1c6b.png
+[Cga_p1]: https://user-images.githubusercontent.com/8100500/211146937-3279d0df-622e-447f-9023-f1e2950b12b5.png
+[EGA_CGA_palette]: https://user-images.githubusercontent.com/8100500/211147579-03756c81-33e3-4e6a-9fdb-7e859e4fb2d8.png
+[EGA_EGA_palette]: https://user-images.githubusercontent.com/8100500/211147582-692eb34c-d8d1-4c48-8b55-e9db27cdb9ba.png
+[Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
+[Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211148535-10448d07-916d-48ba-af0e-b993f4f354e0.png
 [IBM Fantasy Land Demo]: https://www.os2museum.com/wp/fantasyland-on-vga/
 [Jon Dennis' repository]: https://github.com/jrdennisoss/dosboxrm
+[MDA_Image_rendered_in_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
+[MDA_ibm_5150_text]: https://user-images.githubusercontent.com/8100500/211147392-6cb6d957-2888-43d0-9921-de0e32d139f5.jpg
 [MPEG]: https://en.wikipedia.org/wiki/MPEG
 [PCjr]: #ibm-pcjr
 [ReelMagic_Ad]: https://user-images.githubusercontent.com/8100500/210815797-35de31da-8498-428e-8844-8cecb8e62aeb.png
