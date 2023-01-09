@@ -193,6 +193,15 @@ cga_colors         = default
 
 ## CGA composite adjustments
 There are various adjustments that can be made to the CGA, PCjr or Tandy composite output with either keyboard shortcuts or by specifying them in the DOSBox Staging config file.
+
+**Example of adjusting composite video with keyboard shortcuts:**
+
+| Brightness              | Contrast              | Saturation              | Hue              |
+|-------------------------|-----------------------|-------------------------|------------------|
+| ![Composite_Brightness] | ![Composite_Contrast] | ![Composite_Saturation] | ![Composite_Hue] |
+
+
+
 ```ini
 [composite]
 #   composite: Enable composite mode on start. 'auto' lets the program decide.
@@ -671,6 +680,10 @@ vmemsize = auto
 [EGA_EGA_palette]: https://user-images.githubusercontent.com/8100500/211147582-692eb34c-d8d1-4c48-8b55-e9db27cdb9ba.png
 [Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
 [Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211206338-106c4ce3-e85e-4c1d-9067-10004b6a00f5.png
+[Composite_Brightness]: https://user-images.githubusercontent.com/17701098/211359158-71947821-fb84-4ab2-bcc9-4e378af7bf4e.mp4
+[Composite_Contrast]: https://user-images.githubusercontent.com/17701098/211359304-9335957b-2ee9-4a8c-8c27-f386b2f634e2.mp4
+[Composite_Saturation]: https://user-images.githubusercontent.com/17701098/211360279-c98a7476-e1ee-45f4-b1a9-6157dbaf0d07.mp4
+[Composite_Hue]: https://user-images.githubusercontent.com/17701098/211361975-2594932b-2005-4644-b320-2d5a7116ee3e.mp4
 [IBM Fantasy Land Demo]: https://www.os2museum.com/wp/fantasyland-on-vga/
 [Jon Dennis' repository]: https://github.com/jrdennisoss/dosboxrm
 [MDA_Image_rendered_in_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
