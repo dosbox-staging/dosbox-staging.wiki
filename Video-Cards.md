@@ -3,20 +3,54 @@
 
 - [Introduction](#introduction)
 - [Hercules](#hercules)
+  - [Hercules keyboard shortcuts](#hercules-keyboard-shortcuts)
+  - [Hercules configuration](#hercules-configuration)
+  - [Hercules references](#hercules-references)
 - [IBM MDA](#ibm-mda)
+  - [MDA configuration](#mda-configuration)
+  - [MDA references](#mda-references)
 - [IBM CGA](#ibm-cga)
+  - [CGA RGBI vs Composite mode](#cga-rgbi-vs-composite-mode)
+  - [CGA pallet override](#cga-pallet-override)
+  - [CGA composite adjustments](#cga-composite-adjustments)
+  - [CGA keyboard shortcuts](#cga-keyboard-shortcuts)
+  - [CGA configuration](#cga-configuration)
+  - [CGA references](#cga-references)
 - [IBM PCjr](#ibm-pcjr)
+  - [PCjr keyboard shortcuts](#pcjr-keyboard-shortcuts)
+  - [PCjr configuration](#pcjr-configuration)
+  - [PCjr references](#pcjr-references)
 - [IBM EGA](#ibm-ega)
+  - [EGA monitor type](#ega-monitor-type)
+  - [EGA configuration](#ega-configuration)
+  - [EGA references](#ega-references)
 - [IBM MCGA](#ibm-mcga)
+  - [MCGA configuration](#mcga-configuration)
+  - [MCGA references](#mcga-references)
 - [IBM VGA](#ibm-vga)
+  - [VGA configuration](#vga-configuration)
+  - [VGA references](#vga-references)
 - [Paradise Systems](#paradise-systems)
 - [RealMagic/ReelMagic](#realmagicreelmagic)
   - [RealMagic/ReelMagic supported games](#realmagicreelmagic-supported-games)
+  - [RealMagic/ReelMagic configuration](#realmagicreelmagic-configuration)
+  - [RealMagic/ReelMagic references](#realmagicreelmagic-references)
 - [S3 Trio64](#s3-trio64)
+  - [VESA BIOS Extensions](#vesa-bios-extensions)
+  - [S3 Trio64 configuration](#s3-trio64-configuration)
+  - [S3 Trio64 references](#s3-trio64-references)
 - [Tandy](#tandy)
+  - [Tandy keyboard shortcuts](#tandy-keyboard-shortcuts)
+  - [Tandy configuration](#tandy-configuration)
 - [Tseng Labs](#tseng-labs)
   - [ET3000](#et3000)
+    - [ET3000 video modes](#et3000-video-modes)
+    - [ET3000 configuration](#et3000-configuration)
+    - [ET3000 references](#et3000-references)
   - [ET4000](#et4000)
+    - [ET4000 video modes](#et4000-video-modes)
+    - [ET4000 configuration](#et4000-configuration)
+    - [ET4000 references](#et4000-references)
 
 </details>
 
@@ -57,7 +91,7 @@ machine = hercules
 monochrome_palette = white
 ```
 
-## References
+## Hercules references
 
 * https://en.wikipedia.org/wiki/Hercules_Graphics_Card
 * https://dosdays.co.uk/topics/graphics.php#HGC
@@ -78,11 +112,11 @@ The main selling feature of this adaptor, compared to CGA, was its clarity as it
 |-----------|-------------|
 | ![MDA_Image_rendered_in_text_mode] | ![MDA_ibm_5150_text]  |
 
-## IBM MDA configuration
+## MDA configuration
 
 This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [Hercules] emulation option.
 
-## References
+## MDA References
 
 * https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
 * https://dosdays.co.uk/topics/graphics.php#MDA
@@ -98,7 +132,7 @@ CGA stands for **Color Graphics Adapter**, and like [MDA] was introduced by IBM 
 
 As the name implies, it supports colour, and unlike MDA, it supports drawing to the screen which made it popular for games. Due to the higher price of the adapter and monitor, and the lower resolution, it was less popular for business use than MDA and later Hercules. Also note that CGA is not backward compatible with MDA. The vertical refresh of CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
-## RGBI vs Composite mode
+## CGA RGBI vs Composite mode
 
 One of the features, at least of the IBM CGA adapters, is that they support two types of monitors. Either a digital RGBI monitor, or an analogue composite monitor (or NTSC TV) connected via RCA.
 
@@ -157,7 +191,7 @@ Either by selecting one of the pre-defined pallets, or by defining your own.
 cga_colors         = default
 ```
 
-## IBM CGA composite adjustments
+## CGA composite adjustments
 There are various adjustments that can be made to the CGA, PCjr or Tandy composite output with either keyboard shortcuts or by specifying them in the DOSBox Staging config file.
 ```ini
 [composite]
@@ -182,7 +216,7 @@ brightness  = 0
 convergence = 0
 ```
 
-## IBM CGA keyboard shortcuts
+## CGA keyboard shortcuts
 **NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
 When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
@@ -198,7 +232,7 @@ When using `machine = cga_mono`, this keyboard shortcut is instead available:
 
 * F11 cycles between CGA monochrome palettes (white, paperwhite, green, amber)
 
-## IBM CGA configuration
+## CGA configuration
 
 There are two CGA modes provided by DOSBox, `cga` and `cga_mono`. As the name implies, the later will be in monochrome, and the monochrome colour can be set with the `monochrome_palette` option.
 
@@ -222,7 +256,7 @@ machine = cga_mono
 monochrome_palette = white
 ```
 
-## References
+## CGA references
 
 * https://en.wikipedia.org/wiki/Color_Graphics_Adapter
 * https://www.reenigne.org/blog/comparison-of-cga-card-versions/
@@ -249,10 +283,10 @@ The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales
 
 The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
-## IBM PCjr keyboard shortcuts
+## PCjr keyboard shortcuts
 **NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
-**NOTE**: These settings can be saved to the DOSBox Staging config file. See [CGA composite adjustments](#IBM-CGA-composite-adjustments) for details.
+**NOTE**: These settings can be saved to the DOSBox Staging config file. See [CGA composite adjustments](#CGA-composite-adjustments) for details.
 
 When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
 
@@ -261,7 +295,7 @@ When using `machine = cga`, the following keyboard shortcuts, specific to CGA ar
 * Alt-F11 decreases the value of the option chosen with F10
 * F12 cycles between Auto, Composite and RGBI monitor output
 
-## IBM PCjr configuration
+## PCjr configuration
 
 **Note**: Enabling PCjr mode, also enables PCjr sound emulation
 
@@ -270,7 +304,7 @@ When using `machine = cga`, the following keyboard shortcuts, specific to CGA ar
 machine = pcjr
 ```
 
-## References
+## PCjr references
 
 * https://en.wikipedia.org/wiki/IBM_PCjr#Video
 * https://dosdays.co.uk/topics/graphics.php#Tandy
@@ -293,7 +327,7 @@ The original IBM adapters came with just 64 KiB video RAM, but with an expansion
 
 The vertical refresh of EGA like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
-## IBM EGA monitor type
+## EGA monitor type
 
 DOSBox Staging emulates the EGA card with an EGA monitor. But with a real IBM EGA card it is also possible to use an MDA or CGA monitor.
 
@@ -303,14 +337,14 @@ Although rare, some software depends on this, such as the [IBM Fantasy Land Demo
 |-----------|-------------|
 | ![EGA_CGA_palette] | ![EGA_EGA_palette]  |
 
-## IBM EGA configuration
+## EGA configuration
 
 ```ini
 [dosbox]
 machine = ega
 ```
 
-## References
+## EGA references
 
 * https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter
 * https://dosdays.co.uk/topics/graphics.php#EGA
@@ -330,11 +364,11 @@ As the high-colour mode is near identical to the one offered by VGA, many games 
 
 One rare example of a game that offers an MCGA option, but does not work on VGA is [Thexder]. This is not because the game could not have worked on VGA, but rather because it looks for specific machine settings that are only true on the above PS/2 Models.
 
-## IBM MCGA configuration
+## MCGA configuration
 
 DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the software, select VGA or one of the emulated SVGA adapters in DOSBox Staging.
 
-## References
+## MCGA references
 
 * https://en.wikipedia.org/wiki/Multi-Color_Graphics_Array
 * https://dosdays.co.uk/topics/graphics.php#MCGA
@@ -348,7 +382,7 @@ DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the so
 
 VGA stands for **Video Graphics Array** and was introduced by IBM in 1987. One of the stand-out features was that it could display up to 256 colours from a palette of 262,144. It features 256 KiB of video RAM (fixed), and is backward compatible with [CGA] (RGBI only), [EGA] and [MCGA].
 
-## IBM VGA configuration
+## VGA configuration
 
 DOSBox Staging does not have a true VGA emulation mode. _For normal use it is recommended_ to use the default `machine = svga_s3` which is backward compatible with VGA.
 
@@ -370,7 +404,7 @@ machine = vgaonly
   * Alien Carnage
   * Halloween Harry
 
-## References
+## VGA references
 
 * https://en.wikipedia.org/wiki/Video_Graphics_Array
 * https://dosdays.co.uk/topics/graphics.php#VGA
@@ -384,7 +418,7 @@ machine = vgaonly
 
 The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988. It is backward compatible with [CGA] (RGBI only), [EGA], [MCGA] and [VGA]. The emulated adapter defaults to 512 KiB video memory, but using the `vmemsize =` option can also be set to 256 KiB or 1 MiB.
 
-## Paradise Systems configuration
+## PVGA1A configuration
 
 ```ini
 [dosbox]
@@ -468,7 +502,7 @@ To enable the RealMagic card add the following section to your game's config fil
 reelmagic = on
 ```
 
-## References
+## RealMagic/ReelMagic references
 
 * [#2077](https://github.com/dosbox-staging/dosbox-staging/pull/2077)
 * https://github.com/dosbox-staging/dosbox-staging/issues/1112
@@ -511,7 +545,7 @@ vmemsize   = auto
 vesa_modes = compatible
 ```
 
-## References
+## S3 Trio64 references
 
 * https://en.wikipedia.org/wiki/S3_Trio
 * https://en.wikipedia.org/wiki/VESA_BIOS_Extensions
@@ -534,7 +568,7 @@ The Tandy config has the same keyboard shortcuts as those of CGA:
 
 **NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
-**NOTE**: These settings can be saved to the DOSBox Staging config file. See [CGA composite adjustments](#IBM-CGA-composite-adjustments) for details.
+**NOTE**: These settings can be saved to the DOSBox Staging config file. See [CGA composite adjustments](#CGA-composite-adjustments) for details.
 
 * F10 cycles between the CGA-era, Hue, Saturation, Contrast, Brightness and Convergence options
 * F11 increases the value of the option chosen with F10
@@ -551,7 +585,7 @@ The Tandy config has the same keyboard shortcuts as those of CGA:
 machine = tandy
 ```
 
-## References
+## Tandy references
 
 * https://en.wikipedia.org/wiki/Tandy_Graphics_Adapter
 * https://www.dosdays.co.uk/computers/Tandy%201000/tandy1000.php
@@ -582,7 +616,7 @@ In addition to standard [CGA] (RGBI mode only), [EGA], [MCGA] and [VGA] this car
 machine = svga_et3000
 ```
 
-### References
+### ET3000 References
 
 * https://www.dosdays.co.uk/topics/Manufacturers/tseng_labs.php#ET3000
 
@@ -614,7 +648,7 @@ machine  = svga_et4000
 vmemsize = auto
 ```
 
-### References
+### ET4000 References
 
 * https://en.wikipedia.org/wiki/Tseng_Labs_ET4000
 * https://archive.org/embed/tseng-labs-et4000-vga-manual
