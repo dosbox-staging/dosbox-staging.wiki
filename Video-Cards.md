@@ -42,7 +42,7 @@ The Hercules Graphics Card was released in 1982 by Hercules Computer Technology.
 
 ## Hercules keyboard shortcuts
 
-* CTRL-F11 cycles between monochrome palettes (white, paperwhite, green, amber)
+* F11 cycles between monochrome palettes (white, paperwhite, green, amber)
 
 ## Hercules configuration
 
@@ -155,15 +155,18 @@ cga_colors         = default
 ```
 
 ## IBM CGA keyboard shortcuts
+**NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
 When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
 
-* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
-* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
+* F10 cycles between the CGA-era, Hue, Saturation, Contrast, Brightness and Convergence options
+* F11 increases the value of the option chosen with F10
+* Alt-F11 decreases the value of the option chosen with F10
+* F12 cycles between Auto, RGBI and Composite monitor output
 
 When using `machine = cga_mono`, this keyboard shortcut is instead available:
 
-* CTRL-F11 cycles between CGA monochrome palettes (white, paperwhite, green, amber)
+* F11 cycles between CGA monochrome palettes (white, paperwhite, green, amber)
 
 ## IBM CGA configuration
 
@@ -217,11 +220,14 @@ The PCjr was introduced by IBM in March 1984, and discontinued due to poor sales
 The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with the majority of modern 60Hz LCDs.
 
 ## IBM PCjr keyboard shortcuts
+**NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
-The PCjr config has the same keyboard shortcuts as those of CGA:
+When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
 
-* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
-* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
+* F10 cycles between the CGA-era, Hue, Saturation, Contrast and Brightness options
+* F11 increases the value of the option chosen with F10
+* Alt-F11 decreases the value of the option chosen with F10
+* F12 cycles between Auto, RGBI and Composite monitor output
 
 ## IBM PCjr configuration
 
@@ -492,11 +498,17 @@ The vertical refresh of the Tandy 1000 like CGA is 60Hz, which matches up well w
 Tandy (and PCjr) graphics in games often looks identical to [EGA]. In fact it seems that game developers typically used the same graphics assets for both.
 
 ## Tandy keyboard shortcuts
-
 The Tandy config has the same keyboard shortcuts as those of CGA:
 
-* CTRL-F11 cycles between early and late model IBM CGA adapter emulation
-* CTRL-F12 cycles between Auto, RGBI and Composite monitor output
+**NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
+
+When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
+
+* F10 cycles between the CGA-era, Hue, Saturation, Contrast, Brightness and Convergence options
+* F11 increases the value of the option chosen with F10
+* Alt-F11 decreases the value of the option chosen with F10
+* F12 cycles between Auto, RGBI and Composite monitor output
+
 
 ## Tandy configuration
 
