@@ -162,7 +162,7 @@ When using `machine = cga`, the following keyboard shortcuts, specific to CGA ar
 * F10 cycles between the CGA-era, Hue, Saturation, Contrast, Brightness and Convergence options
 * F11 increases the value of the option chosen with F10
 * Alt-F11 decreases the value of the option chosen with F10
-* F12 cycles between Auto, RGBI and Composite monitor output
+* F12 cycles between Auto, Composite and RGBI monitor output
 
 When using `machine = cga_mono`, this keyboard shortcut is instead available:
 
@@ -227,7 +227,7 @@ When using `machine = cga`, the following keyboard shortcuts, specific to CGA ar
 * F10 cycles between the CGA-era, Hue, Saturation, Contrast and Brightness options
 * F11 increases the value of the option chosen with F10
 * Alt-F11 decreases the value of the option chosen with F10
-* F12 cycles between Auto, RGBI and Composite monitor output
+* F12 cycles between Auto, Composite and RGBI monitor output
 
 ## IBM PCjr configuration
 
@@ -507,7 +507,7 @@ When using `machine = cga`, the following keyboard shortcuts, specific to CGA ar
 * F10 cycles between the CGA-era, Hue, Saturation, Contrast, Brightness and Convergence options
 * F11 increases the value of the option chosen with F10
 * Alt-F11 decreases the value of the option chosen with F10
-* F12 cycles between Auto, RGBI and Composite monitor output
+* F12 cycles between Auto, Composite and RGBI monitor output
 
 
 ## Tandy configuration
