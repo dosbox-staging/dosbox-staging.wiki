@@ -1,4 +1,4 @@
-**Note**: the following list is not exhaustive hence feel free to participate in adding more games. There's a more thorough list available on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games). 
+**Note**: the following list is not exhaustive hence feel free to participate in adding more games. There _was_ a more thorough list available on Wikipedia but it has been deleted 😭 [explanation](https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/List_of_MT-32-compatible_computer_games). 
 
 **If you're unsure always give _General Midi_ a preference to get the best audio experience.**
 
