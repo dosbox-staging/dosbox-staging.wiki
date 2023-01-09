@@ -50,7 +50,7 @@ _The proliferation of the General MIDI standard, along with competition from les
 
 [Differences](https://en.wikipedia.org/wiki/Roland_MT-32#MT-32_compatible_models) between the Roland MT-32, CM-32L, CM-32P, CM-64, LAPC-I and MT-100.
 
-Keep an eye to the list of [MT-32-compatible games] or check the one on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games).
+Keep an eye to the list of [MT-32-compatible games] or check the one on [Wikipedia](https://web.archive.org/web/20220909222824/https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games) (now deleted).
 
 [[Top]]
 
