@@ -252,6 +252,8 @@ The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with th
 ## IBM PCjr keyboard shortcuts
 **NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
+**NOTE**: These settings can be saved to the DOSBox Staging config file. See [CGA composite adjustments](#IBM-CGA-composite-adjustments) for details.
+
 When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
 
 * F10 cycles between the CGA-era, Hue, Saturation, Contrast and Brightness options
@@ -532,7 +534,7 @@ The Tandy config has the same keyboard shortcuts as those of CGA:
 
 **NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
-When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
+**NOTE**: These settings can be saved to the DOSBox Staging config file. See [CGA composite adjustments](#IBM-CGA-composite-adjustments) for details.
 
 * F10 cycles between the CGA-era, Hue, Saturation, Contrast, Brightness and Convergence options
 * F11 increases the value of the option chosen with F10
