@@ -104,7 +104,10 @@ One of the features, at least of the IBM CGA adapters, is that they support two 
 
 The composite connection suffers from a lower quality picture with colour bleeding, which makes it poorly suited for text. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor is limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
 
-When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will auto-enable the composite mode emulation. As such you cannot experience non-artefact 4-colour CGA mode with such games with `machine = cga`. The workaround is to use the keyboard shortcut to switch to RGBI output, or to a later model video card like EGA, VGA or SVGA which is backwards compatible with CGA, as these later cards do not support the composite mode, you will get RGBI output instead. But you may have to find a way to force the game to use CGA, if it also supports EGA or VGA.
+When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will by default auto-enable the composite mode emulation. This behaviour can be modified as follows:
+* Start the game with a EGA, VGA or SVGA emulated machine type, as these later cards do not support composite output. This will force non-artefact 4-colour CGA mode, but may require forcing the game to display in CGA (if the game also supports later model video adapters)
+* Cycle to the RGBI display output option with the keyboard shortcut
+* Specify the `composite = off` option in the DOSBox Staging config file
 
 | CGA palette 0 | CGA palette 1 |
 |-----------|-------------|
@@ -154,6 +157,31 @@ Either by selecting one of the pre-defined pallets, or by defining your own.
 cga_colors         = default
 ```
 
+## IBM CGA composite adjustments
+There are various adjustments that can be made to the CGA, PCjr or Tandy composite output with either keyboard shortcuts or by specifying them in the DOSBox Staging config file.
+```ini
+[composite]
+#   composite: Enable composite mode on start. 'auto' lets the program decide.
+#              Note: Fine-tune the settings below (ie: hue) using the composite hotkeys.
+#                    Then read the new settings from your console and enter them here.
+#              Possible values: auto, on, off.
+#         era: Era of composite technology. When 'auto', PCjr uses new and CGA/Tandy use old.
+#              Possible values: auto, old, new.
+#         hue: Appearance of RGB palette. For example, adjust until sky is blue.
+#  saturation: Intensity of colors, from washed out to vivid.
+#    contrast: Ratio between the dark and light area.
+#  brightness: Luminosity of the image, from dark to light.
+# convergence: Convergence of subpixel elements, from blurry to sharp (CGA and Tandy-only).
+
+composite   = auto
+era         = auto
+hue         = 0
+saturation  = 100
+contrast    = 100
+brightness  = 0
+convergence = 0
+```
+
 ## IBM CGA keyboard shortcuts
 **NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
 
@@ -163,6 +191,8 @@ When using `machine = cga`, the following keyboard shortcuts, specific to CGA ar
 * F11 increases the value of the option chosen with F10
 * Alt-F11 decreases the value of the option chosen with F10
 * F12 cycles between Auto, Composite and RGBI monitor output
+
+To save adjustments for future use, the vales as printed in the LOG output can be put into the `[composite]` section of the DOSBox Staging config file.
 
 When using `machine = cga_mono`, this keyboard shortcut is instead available:
 
