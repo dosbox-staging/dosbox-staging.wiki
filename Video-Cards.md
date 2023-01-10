@@ -192,15 +192,14 @@ cga_colors         = default
 ```
 
 ## CGA composite adjustments
+
 There are various adjustments that can be made to the CGA, PCjr or Tandy composite output with either keyboard shortcuts or by specifying them in the DOSBox Staging config file.
 
 **Example of adjusting composite video with keyboard shortcuts:**
 
 | Brightness              | Contrast              | Saturation              | Hue              |
 |-------------------------|-----------------------|-------------------------|------------------|
-| ![Composite_Brightness] | ![Composite_Contrast] | ![Composite_Saturation] | ![Composite_Hue] |
-
-
+| [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211359158-71947821-fb84-4ab2-bcc9-4e378af7bf4e.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211359304-9335957b-2ee9-4a8c-8c27-f386b2f634e2.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211360279-c98a7476-e1ee-45f4-b1a9-6157dbaf0d07.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211361975-2594932b-2005-4644-b320-2d5a7116ee3e.mp4 |
 
 ```ini
 [composite]
@@ -226,7 +225,7 @@ convergence = 0
 ```
 
 ## CGA keyboard shortcuts
-**NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the LOG output.
+**NOTE**: Due to the current lack of an OSD (On-Screen-Display), it may not be obvious what setting you're modifying. The only way to know right now is to look at the `LOG` output.
 
 When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
 
@@ -235,7 +234,7 @@ When using `machine = cga`, the following keyboard shortcuts, specific to CGA ar
 * Alt-F11 decreases the value of the option chosen with F10
 * F12 cycles between Auto, Composite and RGBI monitor output
 
-To save adjustments for future use, the vales as printed in the LOG output can be put into the `[composite]` section of the DOSBox Staging config file.
+To save adjustments for future use, the vales as printed in the `LOG` output can be put into the `[composite]` section of the DOSBox Staging config file.
 
 When using `machine = cga_mono`, this keyboard shortcut is instead available:
 
@@ -676,14 +675,14 @@ vmemsize = auto
 [VGA]: #ibm-vga
 [Cga_p0]: https://user-images.githubusercontent.com/8100500/211146936-e5d25a57-2a14-430d-bbcf-20111f0e1c6b.png
 [Cga_p1]: https://user-images.githubusercontent.com/8100500/211146937-3279d0df-622e-447f-9023-f1e2950b12b5.png
-[EGA_CGA_palette]: https://user-images.githubusercontent.com/8100500/211147579-03756c81-33e3-4e6a-9fdb-7e859e4fb2d8.png
-[EGA_EGA_palette]: https://user-images.githubusercontent.com/8100500/211147582-692eb34c-d8d1-4c48-8b55-e9db27cdb9ba.png
-[Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
-[Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211206338-106c4ce3-e85e-4c1d-9067-10004b6a00f5.png
 [Composite_Brightness]: https://user-images.githubusercontent.com/17701098/211359158-71947821-fb84-4ab2-bcc9-4e378af7bf4e.mp4
 [Composite_Contrast]: https://user-images.githubusercontent.com/17701098/211359304-9335957b-2ee9-4a8c-8c27-f386b2f634e2.mp4
 [Composite_Saturation]: https://user-images.githubusercontent.com/17701098/211360279-c98a7476-e1ee-45f4-b1a9-6157dbaf0d07.mp4
 [Composite_Hue]: https://user-images.githubusercontent.com/17701098/211361975-2594932b-2005-4644-b320-2d5a7116ee3e.mp4
+[EGA_CGA_palette]: https://user-images.githubusercontent.com/8100500/211147579-03756c81-33e3-4e6a-9fdb-7e859e4fb2d8.png
+[EGA_EGA_palette]: https://user-images.githubusercontent.com/8100500/211147582-692eb34c-d8d1-4c48-8b55-e9db27cdb9ba.png
+[Hercules_image]: https://user-images.githubusercontent.com/8100500/211148529-2689ca3e-9eaa-407d-8e95-ab098f65f6b8.png
+[Hercules_maniac]: https://user-images.githubusercontent.com/8100500/211206338-106c4ce3-e85e-4c1d-9067-10004b6a00f5.png
 [IBM Fantasy Land Demo]: https://www.os2museum.com/wp/fantasyland-on-vga/
 [Jon Dennis' repository]: https://github.com/jrdennisoss/dosboxrm
 [MDA_Image_rendered_in_text_mode]: https://user-images.githubusercontent.com/8100500/211146784-0782e247-4f7b-4f00-8d0c-12bb06d35c9c.png
