@@ -191,8 +191,6 @@ One of its main feature though is that it provided dual Yamaha OPL2 chips for St
 
 This is also the only card supported by the known OEM releases of **Microsoft Windows 3.0a with Multimedia Extensions**.
 
-**Note**: Tandy sold an OEM version of this card as the **Tandy Sound Blaster Pro 16**. This is a Sound Blaster Pro 1 card, and not a Sound Blaster 16.
-
 This card can be emulated via the following setting:
 
 ```ini
