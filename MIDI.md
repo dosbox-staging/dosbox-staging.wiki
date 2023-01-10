@@ -36,7 +36,7 @@ _General MIDI (also known as GM or GM 1) is a standardized specification for ele
 
 _General MIDI is defined by a standard layout of defined instrument sounds called 'patches', defined by a 'patch' number (program number – PC#) and triggered by pressing a key on a MIDI keyboard. This layout ensures MIDI sound modules and other MIDI devices faithfully reproduce the designated sounds expected by the user and maintains reliable and consistent sound palettes across different manufacturers MIDI devices._ -- [[Wikipedia](https://en.wikipedia.org/wiki/General_MIDI)]
 
-Have a look at the list of [GM-compatible games] or the one from [Wikipedia](https://web.archive.org/web/20220909222824/https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games) (now deleted).
+Have a look at the list of [GM-compatible games] or the one from [Wikipedia](https://web.archive.org/web/20220909222824/https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games) (now deleted, there's also a backup on [Vogons](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games)).
 
 [[Top]]
 
@@ -50,7 +50,7 @@ _The proliferation of the General MIDI standard, along with competition from les
 
 [Differences](https://en.wikipedia.org/wiki/Roland_MT-32#MT-32_compatible_models) between the Roland MT-32, CM-32L, CM-32P, CM-64, LAPC-I and MT-100.
 
-Keep an eye to the list of [MT-32-compatible games] or check the one on [Wikipedia](https://web.archive.org/web/20220909222824/https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games) (now deleted).
+Keep an eye to the list of [MT-32-compatible games] or check the one on [Wikipedia](https://web.archive.org/web/20220909222824/https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games#Table_of_compatible_games) (now deleted, there's also a backup on [Vogons](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games)).
 
 [[Top]]
 
