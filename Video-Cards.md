@@ -199,7 +199,7 @@ There are various adjustments that can be made to the CGA, PCjr or Tandy composi
 
 | Brightness              | Contrast              | Saturation              | Hue              |
 |-------------------------|-----------------------|-------------------------|------------------|
-| [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211359158-71947821-fb84-4ab2-bcc9-4e378af7bf4e.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211359304-9335957b-2ee9-4a8c-8c27-f386b2f634e2.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211360279-c98a7476-e1ee-45f4-b1a9-6157dbaf0d07.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211361975-2594932b-2005-4644-b320-2d5a7116ee3e.mp4 |
+| [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211359158-71947821-fb84-4ab2-bcc9-4e378af7bf4e.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211359304-9335957b-2ee9-4a8c-8c27-f386b2f634e2.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211360279-c98a7476-e1ee-45f4-b1a9-6157dbaf0d07.mp4) | [:clapper: mp4](https://user-images.githubusercontent.com/17701098/211361975-2594932b-2005-4644-b320-2d5a7116ee3e.mp4) |
 
 ```ini
 [composite]
