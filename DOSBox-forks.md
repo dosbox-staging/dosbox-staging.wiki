@@ -43,7 +43,7 @@ List of DOSBox forks:
   - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
     - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) - Maintenance fork, updated against SVN r-4301
   - (dormant) [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
-  - (dormant) [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=de&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
+  - (dormant) [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
   - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
