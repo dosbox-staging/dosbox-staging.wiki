@@ -12,7 +12,11 @@ The criteria for inclusion is that the games on the list must utilise dual OPL2 
 
 Note that these games might also support stereo sound when an OPL3 chip is present in `sbpro2` or `sb16` modes, but the goal here is to specifically collect all games that support dual OPL2 operation.
 
-The list has been collected from various sources and only a small percentage of entries have been verified.
+## Accuracy
+
+The list has been collected from various sources and only a small percentage of entries have been verified. Also, it most likely only lists a small fraction of all games with dual OPL2 support as this is not a well-researched subject, and most people go for the General MIDI or MT-32 options these days.
+
+In order to turn this into an accurate list, please add 🟢 after the entries where you have personally verified dual OPL2 support.
 
 * 1990 Christmas Card
 * Amberstar
@@ -30,9 +34,9 @@ The list has been collected from various sources and only a small percentage of 
 * Discworld
 * Dragonsphere
 * Dune II
-* Dungeon Master II: The Legend of Skullkeep
+* Dungeon Master II: The Legend of Skullkeep 🟢
 * EcoQuest: The Search for Cetus
-* Elvira: Mistress of the Dark
+* Elvira: Mistress of the Dark 🟢 
 * F-117A Nighthawk Stealth Fighter 2.0
 * F-15 Strike Eagle III
 * Formula One Grand Prix
@@ -49,8 +53,8 @@ The list has been collected from various sources and only a small percentage of 
 * Inherit The Earth: Quest For The Orb
 * Jones in the Fast Lane
 * King's Quest V
-* Knights of Xentar/Dragon Knight II
-* Legend of Kyrandia Book 1
+* Knights of Xentar/Dragon Knight II 🟢
+* Legend of Kyrandia Book 1 🟢
 * Leisure Suit Larry 1 VGA
 * Leisure Suit Larry 5
 * Leisure Suit Larry 6
@@ -62,14 +66,14 @@ The list has been collected from various sources and only a small percentage of 
 * Pirates! Gold
 * Police Quest III
 * Prince of Persia 2
-* Quest for Glory II
+* Quest for Glory II 🟢
 * Quest for Glory IV
 * Return of the Phantom
 * Settlers II
 * Sid Meier's Civilization
 * Sid Meier's Railroad Tycoon Deluxe
 * Silpheed
-* Space Quest 3
+* Space Quest 3 🟢
 * Space Quest I VGA
 * Space Quest IV
 * Special Forces
@@ -83,7 +87,7 @@ The list has been collected from various sources and only a small percentage of 
 * System Shock
 * The 11th Hour
 * Theme Hospital
-* Ultima Underworld
+* Ultima Underworld 🟢
 * Ultima Underworld II
 * William Shatner's TekWar
 * Wing Commander
