@@ -217,7 +217,7 @@ Release in June 1992. Backward compatible with the **Sound Blaster Pro 2**. It u
 
 **This is the default sound card emulated by DOSBox Staging.**
 
-**Note**: There are variations of the Sound Blaster 16 with an ASP (Advanced Signal Processor), also known as the CSP (Creative Signal Processor). Only a subset of the ASP functionality is implemented in DOSBox Staging. In general, you should not expect programs using the ASP to work properly.
+**Note**: There are variations of the Sound Blaster 16 with an ASP (Advanced Signal Processor), later renamed to CSP (Creative Signal Processor). Only a subset of the ASP functionality is implemented in DOSBox Staging. In general, you should not expect programs using the ASP to work properly. The only known game to support it is [TFX](https://www.mobygames.com/game/dos/tfx), but even then it is supposedly limited to the original 1.0 floppy release of the game, and no longer works once you install any game patches.
 
 ## Sound Blaster Configuration
 
