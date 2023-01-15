@@ -26,7 +26,7 @@ Legend:
 - :orange_circle: – Has Tandy/PCjr exclusive graphics which is different from, but inferior to the EGA version
 - **E** – Also has EGA support
 - **A** – Also has support for Adlib or other sound cards
-- **D** – Tandy DAC support (supports the Tandy DAC but not the Sound Blaster)
+- **D** – Tandy DAC support (supports the Tandy DAC but not the Sound Blaster for digital audio)
 
 
 | Title | PCjr graphics | Tandy graphics | PCjr sound | Tandy sound | Notes
