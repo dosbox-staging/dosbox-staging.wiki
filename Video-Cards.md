@@ -296,7 +296,7 @@ The vertical refresh of the PCjr like CGA is 60Hz, which matches up well with th
 
 **NOTE**: These settings can be saved to the DOSBox Staging config file. See [CGA composite adjustments](#CGA-composite-adjustments) for details.
 
-When using `machine = cga`, the following keyboard shortcuts, specific to CGA are available:
+When using `machine = pcjr`, the following keyboard shortcuts, specific to CGA are available:
 
 * F10 cycles between the CGA-era, Hue, Saturation, Contrast and Brightness options
 * F11 increases the value of the option chosen with F10
