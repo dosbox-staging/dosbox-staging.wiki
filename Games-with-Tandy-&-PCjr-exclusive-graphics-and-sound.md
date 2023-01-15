@@ -1,3 +1,4 @@
+
 This is a list of games that use the enhanced graphics and sound
 capabilities of the PCjr and earlier Tandy line of computers.
 
@@ -32,15 +33,15 @@ Legend:
 | Title | PCjr graphics | Tandy graphics | PCjr sound | Tandy sound | Notes
 | ----- | ------------- | -------------- | ---------- | ----------- | -----
 | 4x4 Off-Road Racing | - | :green_circle: **E** | - | :green_circle: |
-| 688 Attack Sub | - | :green_circle: **E** | - | :green_circle: **A** | Tandy digitized sound without DAC
+| 688 Attack Sub | - | :green_circle: **E** | - | :green_circle: **A** | Tandy digital sound without DAC
 | AAARGH! | - | :green_circle: **E** | - | :green_circle: |
 | Abrams Battle Tank | - | :green_circle: **E** | - | :green_circle: |
 | Action Fighter | - | :orange_circle: | - | :green_circle: | Tandy release required for Tandy graphics and sound support; Tandy graphics use 160x200x16 mode; Tandy sound only works with Tandy graphics
 | Airborne Ranger | - | :green_circle: **E** | - | :green_circle: |
 | Arcticfox | - | :green_circle: | - | :green_circle: |
 | Arkanoid | - | :green_circle: **E** | - | :green_circle: |
-| Battle Chess | - | :green_circle: **E** | - | :green_circle: | 16-color version; Tandy digitized sound without DAC
-| BattleTech: The Crescent Hawks' Revenge | - | :green_circle: **E** | - | :green_circle: **A** | Tandy digitized sound without DAC
+| Battle Chess | - | :green_circle: **E** | - | :green_circle: | 16-color version; Tandy digital sound without DAC
+| BattleTech: The Crescent Hawks' Revenge | - | :green_circle: **E** | - | :green_circle: **A** | Tandy digital sound without DAC
 | BattleTech: The Crescent Hawk's Inception | - | :green_circle: **E** | - | :green_circle: |
 | Big Bird's Special Delivery | :green_circle: | - | - | - | PCjr Only; CBS Software release only; Hi-Tech re-release is CGA only
 | Black Cauldron, The | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
@@ -59,18 +60,18 @@ Legend:
 | Gauntlet II | - | :green_circle: **E** | - | :green_circle: **D** | Special disk required for Tandy DAC support (not available in any archive)
 | GFL Championship Football | - | :green_circle: | - | - |
 | Gold Rush! | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
-| Gunship | - | :green_circle: | - | :green_circle: | 16-color version; Tandy digitized sound without DAC
+| Gunship | - | :green_circle: | - | :green_circle: | 16-color version; Tandy digital sound without DAC
 | Hardball | - | :green_circle: **E** | - | - | Special Tandy release or upgrade disk required
 | Impossible Mission II | - | :orange_circle: | - | - | Early version only supports CGA
 | Indianapolis 500: The Simulation | - | :orange_circle: | - | :green_circle: | Tandy graphics uses 160x200x16 mode; different graphics drivers for CGA and Tandy composite
 | Jet | :orange_circle: | :orange_circle: | - | - | EGA uses 640x350 graphics
 | Jet Version 2.0 | :orange_circle: | :orange_circle: | - | - | EGA uses 640x350 graphics
-| Jordan vs Bird: One on One | - | :green_circle: **E** | - | :green_circle: | Tandy digitized sound without DAC
+| Jordan vs Bird: One on One | - | :green_circle: **E** | - | :green_circle: | Tandy digital sound without DAC
 | King's Quest II: Romancing the Throne | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
 | King's Quest III: To Heir is Human | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
 | King's Quest IV: The Perils of Rosella (AGI) | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
 | King's Quest: Quest for the Crown | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
-| Kings of the Beach | - | :green_circle: **E** | - | :green_circle: **A** | Tandy digitized sound without DAC
+| Kings of the Beach | - | :green_circle: **E** | - | :green_circle: **A** | Tandy digital sound without DAC
 | L'Affaire... | - | :green_circle: | - | - |
 | Laser Surgeon: The Microscopic Mission | - | :green_circle: | - | - | Supports EGA but with 4-color palette
 | Leisure Suit Larry in the Land of the Lounge Lizards | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
@@ -96,11 +97,11 @@ Legend:
 | Sentinel Worlds I: Future Magic | - | :green_circle: **E** | - | :green_circle: |
 | Shogun | - | :green_circle: **E** | - | :green_circle: | Virgin Games, not Infocom
 | SimCity | - | :green_circle: **E** | - | :green_circle: **D** | Tandy DAC or Covox Sound Master only for certain digital sounds
-| Skate or Die | - | :green_circle: **E** | - | :green_circle: | Tandy digitized sound without DAC
-| Snow Strike | - | :green_circle: **E** | - | :green_circle: | Requires original Tandy 1000 keyboard on original hardware; Tandy digitized sound without DAC; graphics will not display correctly with 768K of RAM, 640K should be used
+| Skate or Die | - | :green_circle: **E** | - | :green_circle: | Tandy digital sound without DAC
+| Snow Strike | - | :green_circle: **E** | - | :green_circle: | Requires original Tandy 1000 keyboard on original hardware; Tandy digital sound without DAC; graphics will not display correctly with 768K of RAM, 640K should be used
 | Soko-Ban | :green_circle: | - | :green_circle: | - |
 | Space Quest II: Chapter II - Vohaul's Revenge | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
-| Space Quest III: The Pirates of Pestulon | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: **D** | Digitized sound only (officially) available with Tandy TL/SL driver
+| Space Quest III: The Pirates of Pestulon | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: **D** | Digital sound only (officially) available with Tandy TL/SL driver
 | Space Quest: Chapter I - The Sarien Encounter | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
 | Star Rank Boxing II | - | :green_circle: | - | - |
 | Starflight | - | :green_circle: | - | - | Later release supports EGA but reported as buggy
