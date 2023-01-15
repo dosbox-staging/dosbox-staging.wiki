@@ -7,7 +7,7 @@ failed [PCjr](https://en.wikipedia.org/wiki/IBM_PCjr), and thus inherited its
 enhanced [graphics](https://en.wikipedia.org/wiki/IBM_PCjr#Video) and
 [sound](https://en.wikipedia.org/wiki/IBM_PCjr#Sound) capabilities:
 
-- EGA-like low-resolution graphics (320x200 with all 16 CGA colours)
+- EGA-like low-resolution graphics (320&times;200 with all 16 CGA colours)
 - Enhanced "Tandy 3 Voice" / "PCjr 3 Voice" sound (in reality, this meant
   up to 5 voices as there was an extra noise channel too, and the PC speaker routed
   to the same output was sometimes utilised as an additional voice)
