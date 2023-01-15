@@ -18,6 +18,8 @@ The list has been collected from various sources and only a small percentage of 
 
 In order to turn this into an accurate list, please add 🟢 after the entries where you have personally verified dual OPL2 support.
 
+## Games with dual OPL2 sound support
+
 * 1990 Christmas Card
 * Amberstar
 * Azrael's Tear
