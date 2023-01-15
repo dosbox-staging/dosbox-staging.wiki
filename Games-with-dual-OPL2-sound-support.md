@@ -6,7 +6,7 @@ Note that although the Sound Blaster Pro 2.0 and later models have an OPL3 (or c
 
 To enable dual OPL2 sound in supporting games, you need to set Sound Blaster Pro 1.0 emulation in DOSBox (`sbtype = sbpro1` in the `[sblaster]` section), then select Sound Blaster Pro in the game's sound setup (in the majority of cases these games don't refer to the card as "Pro 1.0" as they were written before "Pro 2.0" was released).
 
-# List of games with dual OPL2 sound support
+## Inclusion criteria
 
 The criteria for inclusion is that the games on the list must utilise dual OPL2 mode and produce an audibly different sound in `sbpro1` mode compared to the single OPL2 (mono) operation with `sb1` or `sb2` modes selected. This might only mean a subtle stereo effect (e.g. Space Quest 3), or a very noticeable stereo panning of most of the instruments (e.g. Ultima Underworld, Elvira I).
 
