@@ -18,7 +18,7 @@ enhanced [graphics](https://en.wikipedia.org/wiki/IBM_PCjr#Video) and
 PCjr and Tandy machines are mostly compatible with the IBM PC, so games that can be run
 on them but don't use their enhanced graphics or sound capabilities are *not*
 to be included in this list (e.g. games that only use CGA graphics these machines
-are backwards-compatible with, and PC speaker for audio).
+are backwards-compatible with, and the PC speaker for audio).
 
 Legend:
 
