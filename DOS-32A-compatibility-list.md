@@ -139,7 +139,7 @@ Feel free to contribute by adding more games and comments.
 | [One Must Fall 2097] | CD | `dos4gw.exe` | ✔️ |
 | Orion Burger | CD | `burger.exe` | ✔️ |
 | Pandora Directive, The | CD | `tex4.exe` | ✔️ |
-| Panzer General | CD | `\exe\panzer.exe` | ✔️ |
+| Panzer General | CD | `/exe/panzer.exe` | ✔️ |
 | Pete Sampras Tennis 97 | CD | `dos4gw.exe` | ✔️ |
 | Pizza Tycoon / Pizza Connection | Floppy/GoG | `pt.exe` | ✔️❌ | Might not work on some versions (eg. 2.0) |
 | Police Quest: SWAT | CD | `dos4gw.exe` | ✔️ |
