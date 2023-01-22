@@ -1,7 +1,7 @@
-Click on the Windows version you're interested about:
+Click on the Microsoft Windows version you're interested about:
 
-- [Windows 3.0](Windows-3.0)
-- [Windows 3.1x](Windows-3.1x)
-- [Windows 9x](Windows-9x) (unsupported)
+- [Microsoft Windows 3.0](Windows-3.0)
+- [Microsoft Windows 3.1x](Windows-3.1x)
+- [Microsoft Windows 9x](Windows-9x) (unsupported)
 
 ---
