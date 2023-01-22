@@ -26,7 +26,7 @@ The best version of Windows to run with DOSBox Staging is currently Windows for 
 
 ****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
 
-DOSBox Staging emulates various SVGA options what have Windows 3.1x drivers. The recommended option, and also the default option, is the **S3 Trio64**.
+**NOTE**: These instructions use the S3 Vision 964 drivers, which work with the emulated S3 Trio64 provided by DOSBox Staging. Do not try to use actual S3 Trio64 drivers at this point, as that part of the emulation is currently incomplete.
 
 First you need to make sure the DOSBox Staging is configured for emulating the S3 graphics adapter - the configuration file should contain:
 
@@ -38,7 +38,7 @@ vmemsize = 4
 
 Do not set `vmemsize` above 4, or else the Windows driver will malfunction.
 
-Download S3 Vision964 driver for Windows 3.1x from [this link](https://anttipeltola.eu/misc/964141B5.ZIP) (.ZIP).
+Download the S3 Vision 964 driver for Windows 3.1x from [this link](https://anttipeltola.eu/misc/964141B5.ZIP) (.ZIP).
 
 Uncompress and copy the directory inside your DOSBox directory as `C:\S3_964` for example.
 
@@ -73,33 +73,33 @@ Run Windows by typing `WIN`.
 ---
 # Improved mouse driver
 
-**Note: full support of this driver is implemented from DOSBox Staging 0.80.0-alpha onward.**
+**Note: full support of this driver is implemented from DOSBox Staging 0.80.0 onward.**
 
 Mouse drivers bundled with Windows have some disadvantages:
 - they don't play well with seamless mouse capture settings
-- they don't support mouse wheel
+- they don't support the mouse wheel
 
-Both problems can be addressed by installing a 3rd party mouse driver - it is recommended to use the one from VBADOS package by **@javispedro**. The guide was written using release 0.63 of the driver, but is likely to stay relevant for future versions. It assumes DOS is NOT booted from a disk image, so that DOSBox Staging built-in DOS mouse driver is available and there is no need to use a dedicated DOS driver from the package.
+Both problems can be addressed by installing a 3rd party mouse driver - it is recommended to use the one from the VBADOS package by **@javispedro**. The guide was written using release 0.63 of this driver, but it is likely to stay relevant for future versions. It assumes DOS is NOT booted from a disk image, such that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package.
 
-First you need to download VBADOS mouse driver (ZIP archive) from [the project home page](https://git.javispedro.com/cgit/vbados.git/about/).
+First you need to download the VBADOS mouse driver (ZIP archive) from [the project home page](https://git.javispedro.com/cgit/vbados.git/about/).
 
 Uncompress and copy the directory inside your DOSBox directory as `C:\VBADOS` for example.
 
-Go into your Windows directory and type SETUP to run Windows setup program.
+Go into your Windows directory and type SETUP to run the Windows setup program.
 
-Use arrow keys to navigate to Mouse section and press ENTER to continue:
+Use the arrow keys to navigate to the Mouse section and press ENTER to continue:
 
 ![Windows setup program driver selection.](https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png)
 
-Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
+Scroll to the bottom of the the list with the arrow keys, select Other and press ENTER:
 
 ![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png)
 
-Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
+Type the directory where you uncompressed the driver bundle and press ENTER to continue:
 
 ![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png)
 
-Pick the driver from the list using arrows keys and press ENTER to continue:
+Pick the driver from the list using the arrows keys and press ENTER to continue:
 
 ![Windows driver bundle mouse driver selection.](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
 
@@ -116,23 +116,20 @@ Run Windows by typing `WIN`.
 
 ## Sound Blaster 16
 
-Make sure the DOSBox Staging is configured for emulating the Sound Blaster 16 card - the configuration file should contain:
+Make sure DOSBox Staging is configured for emulating the Sound Blaster 16 card - the configuration file should contain:
 
 ```ini
 [sblaster]
 sbtype  = sb16
-oplmode = opl3gold
 ```
 
-It is also OK to set `oplmode` to `auto` or `opl3`.
+For improved MIDI output, you may also want to setup a FluidSynth compatible SoundFont - see the [MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) guide.
 
-It is recommended to setup a FluidSynth compatible SoundFont - see [MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) guide.
-
-Get the Sound Blaster 16 driver for Windows 3.1x.
+Get the [Sound Blaster 16 driver](http://www.sierrahelp.com/Utilities/Emulators/DOSBox/3x_InstallSB.html) for Windows 3.1x.
 
 Uncompress and copy all the files inside your DOSBox directory as `C:\SB16INST` for example.
 
-Go into the driver directory and type INSTALL to run driver setup program.
+Go into the driver directory and type INSTALL to run the driver setup program.
 
 Press ENTER to continue.
 
@@ -142,7 +139,7 @@ This guide shows step-by-step installation using Full Installation mode:
 
 ![Sound Blaster 16 driver installer mode selection](https://user-images.githubusercontent.com/48332137/207125937-4aa8fcaf-3008-4b13-b593-3c8640dd5eca.png)
 
-Press ENTER (if Windows directory is not correct, select it using arrow keys, press enter, and type correct directory):
+Press ENTER (if the Windows directory is not correct, select it using arrow keys, press enter, and type the correct directory):
 
 ![Sound Blaster 16 driver installer directories selection](https://user-images.githubusercontent.com/48332137/207126366-adcb3712-13c9-44f0-ae37-1844c1fe5db9.png)
 
@@ -154,11 +151,11 @@ If using default DOSBox settings, select 7 using arrow keys, press ENTER:
 
 ![Sound Blaster 16 driver IRQ selection](https://user-images.githubusercontent.com/48332137/207126824-f6ddd3cf-e0fb-4d2c-84f3-d1b0a863d8a2.png)
 
-If using custom card settings, change other parameters too. If everything is correct, press ENTER:
+Only if you are using custom card settings, adjust these parameters. If everything is correct, press ENTER:
 
 ![Sound Blaster 16 driver installer card settings](https://user-images.githubusercontent.com/48332137/207127122-11b2e86d-c59b-4ae2-acd8-7b2f4233174d.png)
 
-Installer will start copying files and making configuration changes. At some point it should ask about MIDIMAP.CFG file.
+The installer will start copying files and making configuration changes. At some point it should ask about the MIDIMAP.CFG file.
 Best select Backup here, but Proceed is also OK:
 
 ![Sound Blaster 16 driver installer file overwrite](https://user-images.githubusercontent.com/48332137/207127384-2ebf3d86-12ee-4de4-8e34-661ca852b605.png)
@@ -167,7 +164,7 @@ Press ENTER here:
 
 ![Sound Blaster 16 driver installer summary](https://user-images.githubusercontent.com/48332137/207127653-b1b2d9f8-fa89-40cf-8c78-249e05c7c9d2.png)
 
-The `C:\CONFIG.SYS` and `C:\AUTOEXEC.BAT`, which were created, are not needed in DOSBox Staging. It is best to move them (together with all the `*.B~K` files the installer created) to some backup/storage directory and keep the installation clean.
+The `C:\CONFIG.SYS` and `C:\AUTOEXEC.BAT` files, which were created, are not needed in DOSBox Staging. It is best to move them (together with all the `*.B~K` files the installer created) to some backup/storage directory and keep the installation clean.
 
 You don't have to restart DOSBox at this point - you can start Windows now, and you should hear the welcome sound.
 
@@ -197,9 +194,9 @@ Play the CANYON.MID file again to test the FluidSynth synthesis.
 
 ## Gravis UltraSound
 
-If you prefer Gravis Ultrasound, it is also possible to use it with Windows 3.1x. To avoid possible detection problems, it is best to disable the Sound Blaster card, at least for the duration of driver setup -
+If you prefer Gravis Ultrasound, it is also possible to use it with Windows 3.1x. To avoid possible detection problems, it is best to disable the Sound Blaster card, at least for the duration of the driver setup -
 
-Make sure the DOSBox Staging is configured for emulating the Sound Blaster 16 card - the configuration file should contain:
+Make sure the DOSBox Staging is not configured for emulating the Sound Blaster 16 card - the configuration file should contain:
 
 ```ini
 [sblaster]
@@ -217,7 +214,7 @@ Get the Gravis UltraSound driver for Windows 3.1x.
 
 Uncompress and copy all the files inside your DOSBox directory as C:\GUSINST for example.
 
-Go into the driver directory and type INSTALL to run driver setup program.
+Go into the driver directory and type INSTALL to run the driver setup program.
 
 Press ENTER to continue.
 
@@ -243,15 +240,15 @@ Change values to match `gusirq` (here 5) and `gusdma` (here 3) values from confi
 
 ![Gravis UltraSound driver installer card parameters selection](https://user-images.githubusercontent.com/48332137/207702269-cc8ab1d9-8638-4fbf-898d-37c9e17e93ce.png)
 
-Installer will perform card test, it should succeed. Press ENTER.
+The installer will perform a card test, it should succeed. Press ENTER.
 
 ![Gravis UltraSound driver installer success](https://user-images.githubusercontent.com/48332137/207702746-364ad757-a2a7-4a62-bc11-5c58d3f58724.png)
 
-Press ENTER to start final test.
+Press ENTER to start the final test.
 
 ![Gravis UltraSound driver installer final test](https://user-images.githubusercontent.com/48332137/207702932-64f05b38-1e6f-47f3-b03e-205ce346f5a5.png)
 
-In case of NMI failure, choose Ignore.
+In case of an NMI failure, choose Ignore.
 
 ![Gravis UltraSound driver installer NMI failure](https://user-images.githubusercontent.com/48332137/207703028-f0d0bf82-81c4-49f1-b9b4-88ee591ae488.png)
 
@@ -259,11 +256,11 @@ Confirm you want to ignore the warning.
 
 ![Gravis UltraSound driver installer warning](https://user-images.githubusercontent.com/48332137/207703184-0791c20c-8033-406c-85ac-f8b8a3fa1077.png)
 
-Correct Windows directory if needed, select Update.
+Correct the Windows directory if needed, select Update.
 
 ![Gravis UltraSound driver installer Windows directory selection](https://user-images.githubusercontent.com/48332137/207703278-01b5ec7b-a211-49d5-9569-c98ee90ff6c1.png)
 
-Select No to skip joystick setup.
+Select No to skip the joystick setup.
 
 ![Gravis UltraSound driver installer joystick setup](https://user-images.githubusercontent.com/48332137/207703513-b9231b0c-0729-4be8-9316-78401947fbfe.png)
 
@@ -275,15 +272,15 @@ Select Return to DOS.
 
 ![Gravis UltraSound driver installer finished](https://user-images.githubusercontent.com/48332137/207703784-07e0b6aa-ebc5-45fc-af04-8b570df0dcc7.png)
 
-Start Windows now, you should now hear startup sound. Confirm creating Program Manager group (select Yes).
+Start Windows now, you should now hear the start-up sound. Confirm creating the Program Manager group (select Yes).
 
 ![Gravis UltraSound driver first Windows startup](https://user-images.githubusercontent.com/48332137/207704013-fcc0185e-6c9c-412a-85e0-571f24be4b29.png)
 
-The Program Manager group should be now available:
+The Program Manager group should now be available:
 
 ![Program Manager showing Gravis UltraSound group](https://user-images.githubusercontent.com/48332137/207704142-2bb09208-461c-437c-a6bc-b7c199e1ca8b.png)
 
-Go to Control Panel:
+Go to the Control Panel:
 
 ![Program Manager showing Control Panel location](https://user-images.githubusercontent.com/48332137/207704352-09dbc397-a331-4f43-a5c4-f7fd630c831d.png)
 
@@ -295,18 +292,18 @@ And select Ultra 1024K:
 
 ![MIDI Mapper showing Ultra 1024K setting](https://user-images.githubusercontent.com/48332137/207704522-786ef0a7-c16d-4198-bb57-460cf5026e95.png)
 
-You can now test the MIDI sound by playing CANYON.MID from your Windows directory.
+You can now test MIDI sound by playing CANYON.MID from your Windows directory.
 
-The installer creates `AUTOEXEC.BAT` file - it is not necessary and can be removed. But the `@C:\ULTRASND\ULTRINIT.EXE -dj` line might be needed by DOS games - add it to `[autoexec]` section of the DOSBox Staging configuration file.
+The installer creates a `AUTOEXEC.BAT` file - it is not necessary and can be removed. But the `@C:\ULTRASND\ULTRINIT.EXE -dj` line might be needed by DOS games - add it to `[autoexec]` section of the DOSBox Staging configuration file.
 
-If you intend to use Sound Blaster and Gravis UltraSound cards at the same time, you might encounter problems with `ULTRINIT.EXE` unable to locate the card. If this happens, search for ultrinit226a.zip, and use older `ULTRINIT.EXE` from this archive.
+If you intend to use Sound Blaster and Gravis UltraSound cards at the same time, you might encounter problems with `ULTRINIT.EXE` unable to locate the card. If this happens, search for ultrinit226a.zip, and use the older `ULTRINIT.EXE` from this archive.
 
 [[Top]]
 
 ---
 # Setting up native networking
 
-Internet is full of advice how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
+The internet is full of advice how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
 
 You need to initialize and start your Windows networking subsystem first. It's not done automatically with Staging but there is a workaround for this.
 
@@ -356,7 +353,7 @@ Do not allow this to proceed, it won't work correctly with DOSBox Staging built-
 
 ## Driver installation overriding fonts
 
-Graphics card driver installation often overrides Windows fonts and startup logo, leading to issues with localized Windows versions:
+Graphics card driver installation often overrides the default Windows fonts and startup logo, leading to issues with localized Windows versions:
 
 ![Polish Windows with font issue after driver installation.](https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png)
 
