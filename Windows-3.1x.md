@@ -13,7 +13,7 @@
 ---
 # Introduction
 
-Windows 3.1x is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released from April 6 1992 to 1993. The series was superseded by the Windows 9x series starting in 1995 with Windows 95.
+Windows 3.1x is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released from April 6 1992 to November 8 1993. The series was superseded by the Windows 9x series starting in 1995 with Windows 95.
 
 The best version of Windows to run with DOSBox Staging is currently Windows for Workgroups 3.11 (as of version 0.78.0). DOSBox Staging versions prior to 0.78.0 did not support the networking feature of Windows for Workgroups 3.11 unless booted into a disk image.
 
@@ -24,7 +24,9 @@ The best version of Windows to run with DOSBox Staging is currently Windows for 
 
 ![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
 
-****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means maximum mode achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
+****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
+
+DOSBox Staging emulates various SVGA options what have Windows 3.1x drivers. The recommended option, and also the default option, is the **S3 Trio64**.
 
 First you need to make sure the DOSBox Staging is configured for emulating the S3 graphics adapter - the configuration file should contain:
 
@@ -195,7 +197,7 @@ Play the CANYON.MID file again to test the FluidSynth synthesis.
 
 ## Gravis UltraSound
 
-If you prefer Gravis Ultrasound, it is also possible to use it with Windows 3.1x. To avoid possible detection problems, it is best to disable the Sound Blaster card, at least for the duration of driver setup - 
+If you prefer Gravis Ultrasound, it is also possible to use it with Windows 3.1x. To avoid possible detection problems, it is best to disable the Sound Blaster card, at least for the duration of driver setup -
 
 Make sure the DOSBox Staging is configured for emulating the Sound Blaster 16 card - the configuration file should contain:
 
