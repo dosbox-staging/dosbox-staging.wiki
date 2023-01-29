@@ -6,6 +6,7 @@
 - [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Patching Games](#patching-games)
+- [Quake 1 - Enabling Mouselook](#Quake-1-Enabling-Mouselook)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
@@ -480,7 +481,24 @@ Drag your Doom Engine-based IWAD onto the running Omniscient program's window an
 
 [[Top]]
 
+# Quake 1 - Enabling Mouselook
+
+Note: Mouselook is **not** enabled by default in Quake 1 and also **cannot** be enabled via the game menu.
+
+In order to enable mouselook, you must follow the instructions below:
+
+1) In your Quake 1 installation, open the `ID1` folder. (For example: `c:\quake\ID1`).
+
+2) In your `ID1` folder, create a new text file and rename it to `autoexec.cfg`.
+
+3) Open `autoexec.cfg` in a text editor (such as Notepad, Notepad++, Nano, Vim, etc).
+
+4) Type the cvar `+mlook` and save the file.
+
+[[Top]]
+
 ---
+
 # Raspberry Pi
 It's worth mentioning that prior to **DOSBox Staging 0.78** it was required to set a fixed amount of cycles either globally (via `dosbox-staging.conf`) or per game/application on such device. Starting with release **0.78** a major performance boost allows for proper use of `cycles = auto`. This setting is now recommended and should work in most scenario. In case your game speed remains slow/fast then you have no choice but to set a fixed amount of cycles instead. Check for some [config file examples].
 
