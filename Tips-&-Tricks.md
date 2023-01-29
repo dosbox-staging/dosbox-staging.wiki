@@ -6,7 +6,7 @@
 - [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Patching Games](#patching-games)
-- [Quake 1 - Enabling Mouselook](#Quake-1-Enabling-Mouselook)
+- [Quake 1 - Enabling Mouselook](#quake-1---enabling-mouselook)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
