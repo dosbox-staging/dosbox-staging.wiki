@@ -101,6 +101,8 @@ Released in 1987, and based on the Yamaha OPL2 chip, providing 9 channels mono F
 
 **Note**: Some games require the AdLib `SOUND.COM` TSR to be loaded. See the [Sound Driver pack] for details.
 
+**Note**: Some games may fail to detect the AdLib soundcard, if the CPU cycles are set too high.
+
 ## AdLib Gold 1000
 
 Released in late 1992, based on the Yamaha OPL3 chip, providing 9 channels of stereo FM sound, in addition to a 12bit DAC up-to 44kHz.
