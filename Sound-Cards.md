@@ -348,6 +348,15 @@ Follow that link to have a look at the list of [Gravis UltraSound supported game
 
 ## Configuration
 
+DOSBox Staging defaults to the following settings to setup the Gravis UltraSound:
+
+```ini
+    I/O Base = 240
+    IRQ = 5
+    DMA = 3
+    ultradir = C:\ULTRASND
+```
+
 The following two sections describe how to configure DOSBox Staging for GUS-Native games and for those games that use the UltraMID `midi` files and/or `UltraMID.exe` Terminate and Stay Resident program ([TSR]).
 
 Setting up `MEGAEM` and `SBOS` is not covered; please use DOSBox Staging's Sound Blaster and MIDI output for these games.
