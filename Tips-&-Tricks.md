@@ -567,6 +567,7 @@ touch -d '15 October 1995' /path/to/hexen/*.*
 The patcher still gives me an error using this method, 
 but the hexen.exe and hexen.wad files were both patched successfully.
 ```
+The specific command syntax needed can be either `touch -d "1995-10-15" /path/to/hexen/*.*` or `touch -t 199510150000 /path/to/hexen/*.*` accordingly.
 
 For further information on how to use the `touch` command's `-d` switch, go [here](https://www.man7.org/linux/man-pages/man1/touch.1.html#DATE_STRING).
 
