@@ -13,6 +13,7 @@
 * [Dual-Mouse Gaming](Dual-Mouse-Gaming)
 * [Utilities](Add-Utilities)
 * [Windows](Windows)
+* [Command interpreters](Command-interpreters)
 
 ### Lists
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
