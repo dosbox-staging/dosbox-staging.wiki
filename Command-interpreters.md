@@ -7,4 +7,5 @@ This is usually called running in permanent mode. The command interpreter proces
 To start off DOSBox Staging with FreeDOS FreeCOM running in permanent mode add these to your dosbox-staging.conf (where FreeCOM is installed to C:\):
 
 c:
+
 command.com /p
