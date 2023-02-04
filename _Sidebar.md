@@ -7,13 +7,13 @@
 ### How-to's
 * [Get Started](Get-Started)
 * [Config File Examples](Config-file-examples)
+* [Command interpreters](Command-interpreters)
 * [DOS/32A Extender](DOS-32A-How-To)
 * [Instant Launch](Instant-Launch)
 * [Keymapper](Keymapper)
 * [Dual-Mouse Gaming](Dual-Mouse-Gaming)
 * [Utilities](Add-Utilities)
 * [Windows](Windows)
-* [Command interpreters](Command-interpreters)
 
 ### Lists
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
