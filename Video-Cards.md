@@ -138,8 +138,11 @@ One of the features, at least of the IBM CGA adapters, is that they support two 
 
 The composite connection suffers from a lower quality picture with colour bleeding, which makes it poorly suited for text. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor is limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
 
-When the DOSBox CGA emulation detects that a game is trying to use artefact colours, it will by default auto-enable the composite mode emulation. This behaviour can be modified as follows:
-* Start the game with a EGA, VGA or SVGA emulated machine type, as these later cards do not support composite output. This will force non-artefact 4-colour CGA mode, but may require forcing the game to display in CGA (if the game also supports later model video adapters)
+**NOTE**: Both video outputs are active simultaneously on an IBM CGA adapter, and games cannot detect the connected monitor type.
+As such game developers could either ask the user (or give a command-line switch), or settle on one type of output style. In particular late era CGA compatible games only tended to support RGBI.
+
+When the DOSBox CGA emulation detects that a game appears to use artefact colours, it will by default auto-enable the composite mode emulation. This behaviour can be modified as follows:
+* Start the game with a EGA, VGA or SVGA emulated machine type, as these later cards do not support composite output. This will force RGBI CGA mode, but may require forcing the game to display in CGA (if the game also supports later model video adapters)
 * Cycle to the RGBI display output option with the keyboard shortcut
 * Specify the `composite = off` option in the DOSBox Staging config file
 
@@ -269,6 +272,7 @@ monochrome_palette = white
 * https://en.wikipedia.org/wiki/Color_Graphics_Adapter
 * https://www.reenigne.org/blog/comparison-of-cga-card-versions/
 * https://nerdlypleasures.blogspot.com/2013/11/ibm-pc-color-composite-graphics.html
+* https://nerdlypleasures.blogspot.com/2023/01/cga-and-intended-incidental-and-just.html
 * https://dosdays.co.uk/topics/graphics.php#CGA
 * https://www.seasip.info/VintagePC/cga.html
 * [MobyGames: Games featuring CGA support](https://www.mobygames.com/attribute/sheet/attributeId,1)
