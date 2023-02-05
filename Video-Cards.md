@@ -96,6 +96,7 @@ monochrome_palette = white
 * https://en.wikipedia.org/wiki/Hercules_Graphics_Card
 * https://dosdays.co.uk/topics/graphics.php#HGC
 * [MobyGames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
+* [MS Q44273 article on MSHERC.COM](https://jeffpar.github.io/kbarchive/kb/044/Q44273/)
 
 [[Top]]
 
