@@ -575,7 +575,7 @@ or
 
 `touch -t 199510150000 /path/to/hexen/*.*`
 
-For further information on how to use the `touch` command's `-d` switch, go [here](https://www.man7.org/linux/man-pages/man1/touch.1.html#DATE_STRING).
+For further information on how to use the `touch` command's `-d` or `-t` switches, go [here](https://www.man7.org/linux/man-pages/man1/touch.1.html#DATE_STRING).
 
 To read the same documentation at the Bash prompt, run `man touch` or `info touch` accordingly.
 
