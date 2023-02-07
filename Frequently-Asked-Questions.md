@@ -226,7 +226,7 @@ Translations files are located under the `resources` directory.
 
 ## Where i can download Windows 32-bit binaries?
 
-We include our Windows 32-bit binary download links on our [GitHub releases] page.
+We include our Windows 32-bit binary download links on our GitHub [releases] page.
 
 [[Top]]
 
@@ -241,4 +241,4 @@ We include our Windows 32-bit binary download links on our [GitHub releases] pag
 [Top]: Frequently-Asked-Questions
 [`U:` drive]: Add-Utilities#u-drive
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
-[GitHub releases]: https://github.com/dosbox-staging/dosbox-staging/releases
+[releases]: https://github.com/dosbox-staging/dosbox-staging/releases
