@@ -21,6 +21,7 @@
   - [`PATH` command](#path-command)
   - [Translations](#translations)
   - [Where to find patch for a game?](#where-to-find-patch-for-a-game)
+  - [Where i can download Windows 32-bit binaries?](#where-i-can-download-windows-32-bit-binaries)
 
 </details>
 
@@ -223,6 +224,10 @@ Translations files are located under the `resources` directory.
 
 [The Patches Scrolls] usually is a good place to start with.
 
+## Where i can download Windows 32-bit binaries?
+
+We include our Windows 32-bit binary download links on our [GitHub releases] page.
+
 [[Top]]
 
 ---
@@ -236,3 +241,4 @@ Translations files are located under the `resources` directory.
 [Top]: Frequently-Asked-Questions
 [`U:` drive]: Add-Utilities#u-drive
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
+[GitHub releases]: https://github.com/dosbox-staging/dosbox-staging/releases
