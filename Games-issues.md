@@ -33,7 +33,7 @@
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
-  - [Screamer 2](#screamer-2-italian)
+  - [Screamer 2](#screamer-2---italian)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Tie Fighter](#tie-fighter)
   - [Witchaven I & II](#witchaven-i--ii)
