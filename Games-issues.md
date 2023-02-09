@@ -33,6 +33,7 @@
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
+  - [Screamer 2](#screamer-2-italian)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Tie Fighter](#tie-fighter)
   - [Witchaven I & II](#witchaven-i--ii)
@@ -559,6 +560,16 @@ core    = normal
 ```
 
 Once you're done simply revert back to any previous values you had otherwise the games won't properly run.
+
+
+[[Top]]
+
+---
+### Screamer 2 - Italian version
+
+_Thanks to @Kappa971 for reporting._
+
+The Italian version predates the English release, and its 16-bit high-colour (65k) video modes are limited to VBE 1.2. To use these high-colour video modes, set `machine = vesa_oldvbe`.
 
 [[Top]]
 
