@@ -484,6 +484,8 @@ C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 
 **Need for Speed: Special Edition FMV video glitch**
 
+💡 Note: this FMV issue is not an issue with DOSBox Staging's default settings (_Thanks to @NicknineTheEagle for this fix._). However, the hack is still retained for completeness and users on affected systems.
+
 Get a Hex editor (eg. [HxD]) then look for the byte at offset 607E6(h) in `NFS.EXE` (dated 6-17-96, size 1,254,591 bytes). After changing it from 0 (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
 **DOS/32A compatibility**
