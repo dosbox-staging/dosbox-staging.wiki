@@ -226,9 +226,9 @@ mount c .
 mixer gus 250 /noshow
 ```
 
-Acquire the Gravis UltraSound drivers for DOS (not part of Albion). It will consist of an `ultrasnd/` directory with a midi subdirectory. 
+Acquire the Gravis UltraSound drivers for DOS (not part of Albion). It will consist of an `ultrasnd/` directory with a `midi` subdirectory. 
 
-Place this `ultrasnd/` directory inside the game's top-level directory, so it appears in root of the mounted C drive.  
+Place this `ultrasnd/` directory inside the game's top-level directory, so it appears in the root of the mounted C drive.  
 
 Note: this `ultrasnd/` directory only needs to contain the `ultrasnd.ini` file and `midi/` sub-directory full of the PAT and MID files. The other content (SBOS, UltraMID, UltraINIT, etc.. can all be deleted), as shown:
 
