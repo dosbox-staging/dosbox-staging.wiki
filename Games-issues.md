@@ -207,6 +207,10 @@ Albion can be tricky to setup with Gravis UltraSound music and sound effects.
 Start with this game-specific local configuration (tailored for GUS):
 
 ```ini
+[dosbox]
+memsize = 24
+startup_verbosity = quiet
+
 [cpu]
 cycles = 18000
 
@@ -220,10 +224,20 @@ sbtype = none
 gus = true
 ultradir = c:\ultrasnd
 
+[dos]
+xms = true
+ems = false
+umb = false
+
 [autoexec]
+mixer gus 250 /noshow
+mixer gus r70 c40 /noshow
 imgmount d cd/Albion.cue -t cdrom
 mount c .
-mixer gus 250 /noshow
+albion
+mount -u d
+mount -u c
+exit
 ```
 
 Acquire the Gravis UltraSound drivers for DOS (not part of Albion). It will consist of an `ultrasnd/` directory with a `midi` subdirectory. 
