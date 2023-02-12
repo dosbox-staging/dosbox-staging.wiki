@@ -234,7 +234,9 @@ ultrasnd/
 └── ultrasnd.ini
 ```
 
-Run the game's setup.exe and selected Gravis UltraSound for both music and sound effects.
+Finally, replace all instances of DOS4GW.EXE with DOS32a (rename the DOS32A.EXE to DOS4GW.EXE).
+
+With those in place, run the game's setup.exe and selected Gravis UltraSound for both music and sound effects, and the launch the game.
 
 ### Alpha Storm
 
