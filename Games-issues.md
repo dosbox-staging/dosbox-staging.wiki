@@ -202,9 +202,9 @@ EXIT
 
 ### Albion
 
-Albion can be tricky to setup properly with Gravis UltraSound music and sound effects.
+Albion can be tricky to setup with Gravis UltraSound music and sound effects.
 
-This local configuration is recommended (for GUS):
+Start with this game-specific local configuration (tailored for GUS):
 
 ```ini
 [cpu]
@@ -226,7 +226,11 @@ mount c .
 mixer gus 250 /noshow
 ```
 
-Place your `ultrasnd/` directory (normal patches, no the pro-patches). in with your game (so it appears in the mounted C drive).  This `ultrasnd/` directory only needs to contain the `ultrasnd.ini` file and a `midi/` sub-directory full of the PAT and MID files.
+Acquire the Gravis UltraSound drivers for DOS (not part of Albion). It will consist of an `ultrasnd/` directory with a midi subdirectory. 
+
+Place this `ultrasnd/` directory inside the game's top-level directory, so it appears in root of the mounted C drive.  
+
+Note: this `ultrasnd/` directory only needs to contain the `ultrasnd.ini` file and `midi/` sub-directory full of the PAT and MID files. The other content (SBOS, UltraMID, UltraINIT, etc.. can all be deleted), as shown:
 
 ```
 ultrasnd/
@@ -234,9 +238,11 @@ ultrasnd/
 └── ultrasnd.ini
 ```
 
-Finally, replace all instances of DOS4GW.EXE with DOS32a (rename the DOS32A.EXE to DOS4GW.EXE).
+Finally, replace all instances of DOS4GW.EXE with DOS32a: rename the DOS32A.EXE to DOS4GW.EXE, and overwrite the original files. The new files will be 27 KB in size. Do this in the game's root directory (along size the `albion.exe` file), and inside the `drivers/` directory (along side the `main.exe` file). 
 
-With those in place, run the game's setup.exe and selected Gravis UltraSound for both music and sound effects, and the launch the game.
+With those in place, run the game's setup.exe and select Gravis UltraSound for both music and sound effects, and the launch the game.
+
+Inside the game at the main menu, select options, and then set the music's volume to 100 and SFX's volume to 127 (full). This lets the music play at a comfortable ambient level.
 
 ### Alpha Storm
 
