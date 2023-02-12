@@ -12,6 +12,7 @@
 - [Vertical stripes/lines](#vertical-stripeslines)
 
 **Game-Specific Issues and Fixes:**
+  - [Albion](#albion)
   - [Alpha Storm](#alpha-storm)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Chessmaster 3000](#chessmaster-3000)
@@ -198,6 +199,42 @@ EXIT
 
 ---
 # Specific
+
+### Albion
+
+Albion can be tricky to setup properly with Gravis UltraSound music and sound effects.
+
+This local configuration is recommended (for GUS):
+
+```ini
+[cpu]
+cycles = 18000
+
+[midi]
+mididevice = none
+
+[sblaster]
+sbtype = none
+
+[gus]
+gus = true
+ultradir = c:\ultrasnd
+
+[autoexec]
+imgmount d cd/Albion.cue -t cdrom
+mount c .
+mixer gus 250 /noshow
+```
+
+Place your `ultrasnd/` directory (normal patches, no the pro-patches). in with your game (so it appears in the mounted C drive).  This `ultrasnd/` directory only needs to contain the `ultrasnd.ini` file and a `midi/` sub-directory full of the PAT and MID files.
+
+```
+ultrasnd/
+├── midi
+└── ultrasnd.ini
+```
+
+Run the game's setup.exe and selected Gravis UltraSound for both music and sound effects.
 
 ### Alpha Storm
 
