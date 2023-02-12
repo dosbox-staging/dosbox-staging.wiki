@@ -30,6 +30,7 @@
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Primal Rage](#primal-rage)
+  - [Prince of Persia](#prince-of-persia)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Screamer](#screamer)
@@ -520,6 +521,17 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 ### Primal Rage
 
 The game may refuse to run after it has been properly installed. Download the patch from [The Patches Scrolls] and drop the `PRAGE.EXE` executable in your installation directory. This will replace the original hence it's usually wise to make a backup first by renaming existing file to `PRAGE.BAK` for instance. Game should now run smoothly.
+
+[[Top]]
+
+---
+### Prince of Persia
+
+In versions 1.0 and 1.1, the installer will crash if you have 64 MB of free hard drive space or more. See this [forum post](https://forum.princed.org/viewtopic.php?p=14201#p14201) for more details. Use `-freesize` parameter when mounting the hard drive to work around this issue, for example:
+```
+mount C /home/dosbox/games -freesize 50
+```
+Version 1.3 installer works without issues.
 
 [[Top]]
 
