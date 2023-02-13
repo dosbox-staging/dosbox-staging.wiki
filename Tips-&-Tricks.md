@@ -9,7 +9,7 @@
 - [Quake 1 - Enabling Mouselook](#quake-1---enabling-mouselook)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
-- [Star Wars: Dark Forces' CD Check - GOG Release](#Star Wars-Dark-Forces-CD-Check--GOG-Release)
+- [Star Wars: Dark Forces' CD Check - GOG Release](#star-wars-dark-forces-cd-check---gog-release)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
