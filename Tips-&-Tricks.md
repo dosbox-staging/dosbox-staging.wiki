@@ -409,7 +409,7 @@ from one of the given links on the right side of the page.
 
 3) Extract both PATCH.EXE and PATCH.RTP from dkpatch.zip into your newly created Deathkings directory. 
 If you used the default Deathkings location, you will now have C:\HEXENDK\PATCH.EXE and C:\HEXENDK\PATCH.RTP
- in this directory. If you used another location, place these two files in the Deathkings install folder you 
+in this directory. If you used another location, place these two files in the Deathkings install folder you 
 previously designated.
 
 4) Back in DOSBox, go to the Deathkings directory the installer created, type the word "patch" without quotes 
@@ -433,7 +433,7 @@ launch the base Hexen game and not Deathkings of the Dark Citadel.
 9) Now return to your c:\hexendk folder and run hexendk.exe to play Deathkings of the Dark Citadel.
 
 To reiterate: within DOSBox, you must mount the CD audio, set the "CD Audio" option under "Choose Music Sound
- Card" in setup.exe and then run 'Deathkings of the Dark Citadel.' If these steps are not followed, Hexen's 
+Card" in setup.exe and then run 'Deathkings of the Dark Citadel.' If these steps are not followed, Hexen's 
 CD audio will not play. 
 ```
 
