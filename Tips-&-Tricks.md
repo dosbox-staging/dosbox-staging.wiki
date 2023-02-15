@@ -553,6 +553,8 @@ You can **change disk** with: Control + F4
 
 # Star Wars: Dark Forces' CD Check - GOG Release
 
+Now you are probably wondering, "Why not just use a Dark Forces disc image and imgmount that, instead?" Unfortunately, **GOG does not provide a Dark Forces disc image with this game's offline installer.** Mounting the Dark Forces game folder as a cdrom allows you to bypass the CD check without having a proper disc image on hand to imgmount in Dosbox Staging.
+
 Assuming your mountpoint in Dosbox Staging for all your DOS games is `mount c c:\dosgames` and the Dark Forces' game directory itself is `c:\dosgames\dark`:
 
 1) In `c:\dosgames\dark`, create a file called `DRIVE.ID` and open it in a text editor.  Type a **single uppercase letter D** in the file and save the file.  Also make sure that you open file `DRIVE.CD` from the same folder in a text editor, add a **single uppercase letter D** to it, and save that file as well.
@@ -587,8 +589,6 @@ dark.exe
 ```
 
 **Essentially, the Dark Forces folder is mounted twice: First as the emulated C drive and second as the emulated CD drive with drive letter D to bypass the CD Check.**  You can still access all your other DOS games (if any) in your emulated C drive without issues.
-
-Now you are probably wondering, "Why not just use a Dark Forces disc image and imgmount that, instead?" Unfortunately, **GOG does not provide a Dark Forces disc image with this game's offline installer.** Mounting the Dark Forces game folder as a cdrom allows you to bypass the CD check without having a proper disc image on hand and then imgmounted accordingly in Dosbox Staging.
 
 [[Top]]
 
