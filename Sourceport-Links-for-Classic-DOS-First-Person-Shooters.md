@@ -192,6 +192,9 @@ Note: xGreed's project status is currently **alpha**. A lot of things are not te
 * [The Force Engine](https://theforceengine.github.io/downloads.html)
 * [Doomworld Thread: The Force Engine Version 1.0 Release](https://www.doomworld.com/forum/topic/133030-the-force-engine-version-10-release/)
 
+To play Star Wars: Dark Forces in The Force Engine, you will need the following files: DARK.GOB, SOUNDS.GOB, SPRITES.GOB, TEXTURES.GOB, HOTKEYS.MSG, LOCAL.MSG, and the **full LFD directory**.﻿
+
+
 ***
 
 ## Purchasing Games DRM-Free from GOG.COM
