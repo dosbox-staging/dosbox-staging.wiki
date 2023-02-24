@@ -59,7 +59,8 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 
 ## Quake 1:  
 * [Quakespasm](http://quakespasm.sourceforge.net/download.htm) 
-* [Quakespasm-Spiked](https://fte.triptohell.info/moodles/qss/)
+* [Quakespasm Spiked](https://fte.triptohell.info/moodles/qss/)
+* [Quakespasm Spiked Multiplayer (QSS-M)](https://qssm.quakeone.com/)
 * [Ironwail (Fork of Quakespasm with New Rendering Code)](https://github.com/andrei-drexler/quakespasm/releases)
 * [Darkplaces](https://icculus.org/twilight/darkplaces/download.html)
 * [FTE-QW](https://fte.triptohell.info/downloads)
