@@ -40,7 +40,7 @@ Here are some settings that are recommended to run Windows 98:
 
 1. `output = openglpp` or `output = texturepp` — While it is unknown if this makes a tangible difference on stability or if causes fewer errors, stick with the pixel perfect modes for now.
 
-2. `capture_mouse = onclick middlerelease` — "Captures the mouse when clicking any button in the window" and "middle-click will release the captured mouse". This is recommended because using default mouse behavior will result in your cursor leaving the DOSBox Staging window constantly, making it annoying to move the mouse on Windows.
+2. `mouse_capture = onclick` and `mouse_middle_release = true` — "Captures the mouse when clicking any button in the window" and "middle-click will release the captured mouse". This is recommended because using default mouse behavior will result in your cursor leaving the DOSBox Staging window constantly, making it annoying to move the mouse on Windows.
 
 3. `machine = svga_s3` — While you may be able to run other machines with Windows 9x, testing revealed the S3 (which is already the default) to be more compatible than the rest. After many tries, Windows 98 refused to recognize svga_et3000, svga_et4000 and svga_paradise, even though it comes with Tseng Labs ET4000 drivers!
 
