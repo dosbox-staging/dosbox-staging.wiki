@@ -374,6 +374,7 @@ The following official Microsoft Windows 3.1x add-ons are recommended:
 - Win32s v1.30 (`WIN32S.ZIP` file) - allows running some 32-bit software, includes FreeCell game
 - WinG API  v1.0 (`WING.ZIP` file) - API required by many games and some applications
 - Video for Windows 1.1E (`VFW11E.ZIP` file) - video playback software and codecs
+- Windows for Workgroups Accessory Files (`WFWADD.EXE` file) - some legacy accessories, including Reversi game
 
 The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 - Adobe Acrobat Reader v3.01
