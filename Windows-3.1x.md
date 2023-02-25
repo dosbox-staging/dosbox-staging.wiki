@@ -7,6 +7,7 @@
 - [Sound card driver installation](#sound-card-driver-installation)
 - [Setting up native networking](#setting-up-native-networking)
 - [Localization remarks](#localization-remarks)
+- [Windows patches and add-ons](#windows-patches-and-add-ons)
 
 </details>
 
@@ -358,6 +359,25 @@ Graphics card driver installation often overrides the default Windows fonts and 
 ![Polish Windows with font issue after driver installation.](https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png)
 
 The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from the `C:\WINDOWS\SYSTEM` directory before attempting to install the driver and restore them afterwards.
+
+[[Top]]
+
+## Windows patches and add-ons
+
+The following official patches are recommended to be installed:
+- Q85557 - updated File Manager for Windows 3.11 for Workgroups, fixes Year 2000 problem
+- Q109561 (`WG0974.EXE` file) - corrects occasional problem with keyboard not responding on Windows 3.11 for Workgroups; not needed with DOSBox Staging 0.81.0-alpha
+- Q123087 (`WW1116.EXE` file) - OLE version 2.03
+- Q124345 (`WW1138.EXE` file) - bugfixed Calculator for Windows 3.1x
+
+The following official Microsoft Windows 3.1x add-ons are recommended:
+- Win32s v1.30 (`WIN32S.ZIP` file) - allows running some 32-bit software, includes FreeCell game
+- WinG API  v1.0 (`WING.ZIP` file) - API required by many games and some applications
+- Video for Windows 1.1E (`VFW11E.ZIP` file) - video playback software and codecs
+
+The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
+- Adobe Acrobat Reader v3.01
+- Apple QuickTime v2.1.2
 
 [[Top]]
 
