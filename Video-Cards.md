@@ -135,7 +135,7 @@ As the name implies, it supports colour, and unlike MDA, it supports drawing to 
 
 ## CGA RGBI vs Composite mode
 
-One of the features, at least of the IBM CGA adapters, is that they support two types of monitors. Either a digital RGBI monitor, or an analogue composite monitor (or NTSC TV) connected via RCA.
+One of the features, at least of the IBM CGA adapters, is that they support two types of monitors. Either a digital RGBI (RGB with Intensity) monitor, or an analogue composite monitor (or NTSC TV) connected via RCA.
 
 The composite connection suffers from a lower quality picture with colour bleeding, which makes it poorly suited for text. But it also allows for something called artefact colours, which is a way to have more colours. So where CGA with a RGBI monitor is limited to just 4 colours in 320x200, with composite you can have 16. This composite mode was specifically supported by some games, such as those from Sierra.
 
