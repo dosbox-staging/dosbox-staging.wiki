@@ -44,13 +44,15 @@ Here are some settings that are recommended to run Windows 98:
 
 3. `machine = svga_s3` — While you may be able to run other machines with Windows 9x, testing revealed the S3 (which is already the default) to be more compatible than the rest. After many tries, Windows 98 refused to recognize svga_et3000, svga_et4000 and svga_paradise, even though it comes with Tseng Labs ET4000 drivers!
 
-4. For late 90's games, such as Descent 3, WC: Prophecy and Lego Island, it's recommended for you to change `memsize = 63` or to a higher number than default, `cputype = pentium_slow` and `vmemsize = 8`. Setting memsize to a large value is also recommended to avoid the possibillity of Windows trying to swap as much as possible, which can cause page faults which are currently not handled properly and can cause Windows to blue screen.
+4. Set `memsize = 63` or higher, to prevent Windows 9x from possibly swapping. Swapping causes page faults and those are currently not handled properly and can cause Windows 9x to blue screen.
 
-5. `mcb_fault_strategy = repair` — Testing showed this option to be more reliable and stable than the other modes.
+5. For late 90's games, such as Descent 3, WC: Prophecy and Lego Island, it's recommended for you to set `cputype = pentium_slow` and `vmemsize = 8`.
 
-6. `core = dynamic` — As any other cores will cause errors;
+6. `mcb_fault_strategy = repair` — Testing showed this option to be more reliable and stable than the other modes.
 
-7. Testing showed that Windows 9x benefits (throws fewer errors) from having a large amount of cycles during startup. So choose between the following two options:
+7. `core = dynamic` — As any other cores will cause errors;
+
+8. Testing showed that Windows 9x benefits (throws fewer errors) from having a large amount of cycles during startup. So choose between the following two options:
 
 >> `cycles = max 105%`
 
