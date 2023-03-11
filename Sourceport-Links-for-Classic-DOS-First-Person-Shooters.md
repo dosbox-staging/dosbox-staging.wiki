@@ -11,7 +11,7 @@
 * [Mr. Icarus Discord Channel](https://discord.com/invite/9YBzY6XFg4)
 * [UtterSpartan Youtube Video: How to Use GZDoom on Windows in 3 Minutes](https://www.youtube.com/watch?v=y4n9QZSZk0M)
 * [UtterSpartan Youtube Video: 6 Doom Mods You Should Play Again](https://www.youtube.com/watch?v=puAVRRkYxQE)
-* [N-tertainment X-tended Youtube Video: The 22 best Doom wads | mods you should play](https://www.youtube.com/watch?v=tfe0Jx5CfyU)
+* [Evolution of DOOM2 Total Conversion Mods](https://www.youtube.com/watch?v=FZtbz1ncnrk)
 * [Doomworld Forums](https://www.doomworld.com/forum)
 * [Doomworld Forum Thread: New to Classic DOOM? Read this tutorial for help!](https://www.doomworld.com/forum/topic/113477-new-to-classic-doom-read-this-tutorial-for-help/)
 * [Doomworld Forum Thread: How to play DOOM Multiplayer - Tutorial & Info!](https://www.doomworld.com/forum/topic/69270-how-to-play-doom-multiplayer-tutorial-info/)
