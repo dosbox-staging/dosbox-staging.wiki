@@ -59,6 +59,9 @@ Unlike a regular Windows 3.0 edition, which only came on floppy disks, these Mul
 # DOSBox config
 Here is an example dosbox config for use with Windows 3.0. Save this as `dosbox.conf` in the root of the directory where you will install Windows 3.0.
 ```ini
+[dos]
+expand_shell_variable=true
+
 [dosbox]
 memsize=16
 machine=svga_et4000
