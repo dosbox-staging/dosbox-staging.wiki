@@ -202,7 +202,7 @@ reverb = small
 chorus = normal
 ```
 
-## Inca (Floppy version)
+## Inca (floppy version)
 
 ```ini
 [sblaster]
@@ -645,7 +645,7 @@ reverb = tiny
 chorus = normal
 ```
 
-## Space Quest I — The Sarien Encounter (AGI version)
+## Space Quest I — The Sarien Encounter
 
 ```ini
 [dosbox]
