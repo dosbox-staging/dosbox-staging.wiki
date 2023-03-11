@@ -11,11 +11,11 @@
   * [Eye of the Beholder I](#eye-of-the-beholder-i)
   * [Eye of the Beholder II](#eye-of-the-beholder-ii)
   * [Gods](#gods)
-  * [Inca (Floppy version)](#inca-floppy-version)
-  * [Indiana Jones and the Last Crusade (EGA)](#indiana-jones-and-the-last-crusade-ega)
+  * [Inca (floppy version)](#inca-floppy-version)
+  * [Indiana Jones and the Last Crusade](#indiana-jones-and-the-last-crusade-ega)
   * [Laser Squad](#laser-squad)
   * [Prince of Persia](#prince-of-persia)
-  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island-the-ega)
+  * [Secret of Monkey Island, The (floppy version)](#secret-of-monkey-island-the-ega)
   * [Ultima VI — The False Prophet](#ultima-vi--the-false-prophet)
   * [Vinyl Goddess from Mars](#vinyl-goddess-from-mars)
   * [X-COM — UFO Defense](#x-com--ufo-defense)
@@ -49,14 +49,14 @@
   * [Police Quest 1 — In Pursuit of the Death Angel](#police-quest-1--in-pursuit-of-the-death-angel)
   * [Skate or Die!](#skate-or-die)
   * [Ski or Die!](#ski-or-die)
-  * [Space Quest I — The Sarien Encounter (EGA)](#space-quest-i--the-sarien-encounter-ega)
+  * [Space Quest I — The Sarien Encounter](#space-quest-i--the-sarien-encounter-ega)
   * [Space Quest II — Vohauls Revenge](#space-quest-ii--vohauls-revenge)
   * [Zak McKracken and the Alien Mindbenders Enhanced](#zak-mckracken-and-the-alien-mindbenders-enhanced)
 
 - **Creative Music System (CMS)**
   * [Budokan — The Martial Spirit](#budokan--the-martial-spirit-2)
   * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1--the-colonel-s-bequest)
-  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island-the-ega-1)
+  * [Secret of Monkey Island, The (floppy version)](#secret-of-monkey-island-the-ega-1)
   * [Times of Lore](#times-of-lore)
   * [EcoQuest](#ecoquest)
 
@@ -202,7 +202,7 @@ reverb = small
 chorus = normal
 ```
 
-## Inca (Floppy version)
+## Inca (floppy version)
 
 ```ini
 [sblaster]
@@ -217,7 +217,7 @@ chorus = normal
 mixer master 60 sb 70 /noshow
 ```
 
-## Indiana Jones and the Last Crusade (EGA)
+## Indiana Jones and the Last Crusade
 
 ```ini
 [sblaster]
@@ -253,7 +253,7 @@ reverb = large
 chorus = normal
 ```
 
-## Secret of Monkey Island, The (EGA)
+## Secret of Monkey Island, The (floppy version)
 
 ```ini
 [sblaster]
@@ -645,7 +645,7 @@ reverb = tiny
 chorus = normal
 ```
 
-## Space Quest I — The Sarien Encounter (EGA)
+## Space Quest I — The Sarien Encounter
 
 ```ini
 [dosbox]
@@ -702,7 +702,7 @@ chorus = strong
 
 TODO
 
-## Secret of Monkey Island, The (EGA)
+## Secret of Monkey Island, The (floppy version)
 
 ```ini
 [mixer]
