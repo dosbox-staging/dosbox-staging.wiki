@@ -15,7 +15,7 @@
   * [Indiana Jones and the Last Crusade (EGA)](#indiana-jones-and-the-last-crusade-ega)
   * [Laser Squad](#laser-squad)
   * [Prince of Persia](#prince-of-persia)
-  * [Secret of Monkey Island, The (EGA)](#secret-of-monkey-island-the-ega)
+  * [Secret of Monkey Island, The (floppy version)](#secret-of-monkey-island-the-ega)
   * [Ultima VI — The False Prophet](#ultima-vi--the-false-prophet)
   * [Vinyl Goddess from Mars](#vinyl-goddess-from-mars)
   * [X-COM — UFO Defense](#x-com--ufo-defense)
@@ -253,7 +253,7 @@ reverb = large
 chorus = normal
 ```
 
-## Secret of Monkey Island, The (EGA)
+## Secret of Monkey Island, The (floppy version)
 
 ```ini
 [sblaster]
