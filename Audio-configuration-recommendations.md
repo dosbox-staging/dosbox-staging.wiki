@@ -49,7 +49,7 @@
   * [Police Quest 1 — In Pursuit of the Death Angel](#police-quest-1--in-pursuit-of-the-death-angel)
   * [Skate or Die!](#skate-or-die)
   * [Ski or Die!](#ski-or-die)
-  * [Space Quest I — The Sarien Encounter (AGI version)](#space-quest-i--the-sarien-encounter-ega)
+  * [Space Quest I — The Sarien Encounter](#space-quest-i--the-sarien-encounter-ega)
   * [Space Quest II — Vohauls Revenge](#space-quest-ii--vohauls-revenge)
   * [Zak McKracken and the Alien Mindbenders Enhanced](#zak-mckracken-and-the-alien-mindbenders-enhanced)
 
