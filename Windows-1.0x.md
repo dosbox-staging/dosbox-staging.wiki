@@ -33,7 +33,7 @@ When running `SETUP` to install Windows 1.01, it is recommended to select the fo
 - Select "Continue" to start the installation
 - Confirm to install to `C:\WINDOWS`
 - Select "Continue" to confirm you understand the requirements
-- Select "Mouse Systems or VisiOn Mouse (COM1)"
+- Select "Microsoft Mouse (Bus/Serial)"
 - Select "EGA (more than 64K) with Enhanced Color Display"
 - When Windows setup asks for the "Build" disk, press ENTER
 - When Windows setup asks for the "Utilities" disk, press ENTER
@@ -50,7 +50,7 @@ When running `SETUP` to install Windows 1.02, it is recommended to select the fo
 - Confirm to install to `C:\WINDOWS`
 - Select "Continue" to confirm you understand the requirements
 - Select an appropriate keyboard layout
-- Select "Mouse Systems or VisiOn Mouse (COM1)"
+- Select "Microsoft Mouse (Bus/Serial)"
 - Select "EGA (more than 64K) with Enhanced Color Display"
 - When Windows setup asks for the "Build" disk, press ENTER
 - When Windows setup asks for the "Utilities" disk, press ENTER
@@ -68,7 +68,7 @@ When running `SETUP` to install Windows 1.03, it is recommended to select the fo
 - Confirm to install to `C:\WINDOWS`
 - Select "Continue" to confirm you understand the requirements
 - Select an appropriate keyboard layout
-- Select "Mouse Systems or VisiOn Mouse (COM1)"
+- Select "Microsoft Mouse (Bus/Serial)"
 - Select "EGA (more than 64K) with Enhanced Color Display"
 - When Windows setup asks for the "Build" disk, press ENTER
 - When Windows setup asks for the "Utilities" disk, press ENTER
@@ -86,7 +86,7 @@ When running `SETUP` to install Windows 1.04, it is recommended to select the fo
 - Confirm to install to `C:\WINDOWS`
 - Select "Continue" to confirm you understand the requirements
 - Select an appropriate keyboard layout
-- Select "Mouse Systems or VisiOn Mouse (COM1)"
+- Select "Microsoft Mouse (Bus/Serial)"
 - Select "EGA (more than 64K) with Enhanced Color Display"
 - When Windows setup asks for the "Build" disk, press ENTER
 - When Windows setup asks for the "Utilities" disk, press ENTER
@@ -94,7 +94,6 @@ When running `SETUP` to install Windows 1.04, it is recommended to select the fo
 - When Windows setup asks for the "Font" disk, press ENTER
 - When Windows setup asks for the "Desktop Applications" disk, press ENTER
 - When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
-
 
 ## Windows 1.04 - IBM OEM
 Released May 27, 1987 by IBM as part of their "Personal Publishing System" and "Collegiate Kit" bundles.
@@ -116,7 +115,6 @@ When running `SETUP` to install Windows 1.04 - IBM OEM release, it is recommende
 - When Windows setup asks for the "Desktop Applications" disk, press ENTER
 - When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
 
-
 [[Top]]
 
 ---
@@ -128,9 +126,6 @@ Make sure to adjust the **MOUNT** path for the C: drive to a suitable location f
 [dos]
 ver=3.4
 expand_shell_variable=true
-
-[mouse]
-com_mouse_model=msm
 
 [autoexec]
 @ECHO OFF
@@ -266,12 +261,8 @@ Also the work-around available in later Windows versions to print to a file does
 ## Running Windows 1.0x SETUP
 Windows 1.0x SETUP does not really support installing from a HDD folder. As such you need to trick it by first running something like `SUBST A: C:\INSTALL`, and then running `SETUP`.
 
-## Running Windows 1.0x from DOSBox Staging
-- Windows 1.01 seems to have a buggy Microsoft Mouse driver. As such, select the "Mouse Systems or VisiOn Mouse (COM1)" option during Windows `SETUP`, and add the `com_mouse_model=msm` option to the `[mouse]` section of the DOSBox Staging config file.
-
 ## Running Windows 1.0x from real DOS
 - Windows 1.0x will refuse to run from DOS 4.0 or later. When using such a DOS version, it is necessary to load `SETVER` to allow Windows 1.0x to run.
-- The buggy Microsoft Mouse driver issue above also applies here
 
 # Resources
 - [Wikipedia: Windows 1.0](https://en.wikipedia.org/wiki/Windows_1.0)
