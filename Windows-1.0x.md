@@ -224,7 +224,7 @@ SETUP
 
 ---
 # Video
-By default, the best possible video option that DOSBox Staging can offer are:
+By default, the best possible video option that DOSBox Staging can offer is:
 - VGA 640x480 in 16 colours for the IBM OEM release of Windows 1.04
 - EGA 640x350 in 16 colours for all other Windows 1.0x releases
 
