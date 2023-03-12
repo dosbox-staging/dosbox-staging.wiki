@@ -42,7 +42,7 @@ When running `SETUP` to install Windows 1.01, it is recommended to select the fo
 - When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
 
 ## Windows 1.02
-Release May 1986, mainly for the European market. It adds support for international keyboards and regional settings.
+Release May 14, 1986, mainly for the European market. It adds support for international keyboards and regional settings.
 
 When running `SETUP` to install Windows 1.02, it is recommended to select the following options for use with DOSBox:
 - Select "Continue" to start the installation
@@ -60,7 +60,7 @@ When running `SETUP` to install Windows 1.02, it is recommended to select the fo
 - When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
 
 ## Windows 1.03
-Windows 1.03 was released August 1986. It adds additional drivers, including for Tandy graphics.
+Windows 1.03 was released August 24, 1986. It adds additional drivers, including for Tandy graphics.
 
 When running `SETUP` to install Windows 1.03, it is recommended to select the following options:
 - Select "Continue" to start the installation
@@ -78,7 +78,7 @@ When running `SETUP` to install Windows 1.03, it is recommended to select the fo
 - When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
 
 ## Windows 1.04
-Released April 1987. Adds very basic support for PS/2 (but lacks drivers for PS/2 mouse or VGA).
+Released April 8, 1987. Adds very basic support for PS/2 (but lacks drivers for PS/2 mouse or VGA).
 
 When running `SETUP` to install Windows 1.04, it is recommended to select the following options:
 - Select "Continue" to start the installation
