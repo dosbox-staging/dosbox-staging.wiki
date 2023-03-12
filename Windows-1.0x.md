@@ -143,7 +143,7 @@ ECHO No Windows installation found
 GOTO END
 
 :WINDOWS
-ECHO Starting Windows 1.0x with Serial Microsoft Mouse
+ECHO Starting Windows 1.0x with Serial Mouse Systems Mouse
 CONFIG -SET SERIAL SERIAL1=mouse
 C:\WINDOWS\WIN.COM
 GOTO END
