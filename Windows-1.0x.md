@@ -229,7 +229,8 @@ SETUP
 
 ---
 # Video
-The best possible video option for Windows 1.0x is VGA 640x480 in 16 colours.
+The best possible video option that DOSBox Staging can offer for the IBM OEM release of Windows 1.04 is VGA 640x480 in 16 colours.
+For all other Windows 1.0x releases it will be EGA 640x350 in 16 colours.
 
 There are no Windows 1.0x drivers for any of SVGA adapters that DOSBox Staging emulates.
 
