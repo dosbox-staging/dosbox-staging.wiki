@@ -7,6 +7,8 @@
   - [Windows 2.1x](#windows-21x)
 - [DOSBox Config](#dosbox-config)
 - [Installation](#installation)
+- [Video](#video)
+- [Mouse](#mouse)
 - [Printing](#printing)
 - [Known Issues](#known-issues)
   - [Running Windows 2.x SETUP](#running-windows-2x-setup)
@@ -36,7 +38,8 @@ It was an early release, specific to the then-new Compaq Deskpro 386.
 The /386 suffix means it supports the protected mode of the 386 CPU, and allows DOS applications to run in "virtual 8086" mode.
 
 When running `SETUP` to install Windows/386 2.01, it is recommended to select the following options for use with DOSBox:
-- Install to `C:\WIN386`
+- Press ENTER to start the installation
+- Confirm to install to `C:\WIN386`
 - Select "COMPAQ 80386-Based Personal computers"
 - Select "VGA 640x480"
 - Select a keyboard layout from the list
@@ -52,7 +55,7 @@ Adds more drivers, and supports the IBM PC and compatibles. This is the first Wi
 
 When running `SETUP` to install **Windows 2.03**, it is recommended to select the following options for use with DOSBox:
 - Select "Install on a hard disk"
-- Install to `C:\WINDOWS`
+- Confirm to install to `C:\WINDOWS`
 - Select "IBM Personal System/2 Model 50, 60 or 80"
 - Select "IBM (or 100% compatible) VGA (Video Graphics Array)"
 - Select a keyboard layout from the list
@@ -64,7 +67,7 @@ When running `SETUP` to install **Windows 2.03**, it is recommended to select th
 
 When running `SETUP` to install **Windows/386 2.03**, it is recommended to select the following options for use with DOSBox:
 - Select "Install on a hard disk"
-- Install to `C:\WIN386`
+- Confirm to install to `C:\WIN386`
 - Select "IBM Personal System/2 Model 80"
 - Select "VGA Video Graphics Array 640x480"
 - Select a keyboard layout from the list
@@ -83,7 +86,7 @@ It contains some minor changes to memory management, AppleTalk support, and fast
 
 When running `SETUP` to install **Windows/286 2.1x**, it is recommended to select the following options:
 - Select "Continue Setup"
-- Install to `C:\WINDOWS`
+- Confirm to install to `C:\WINDOWS`
 - Select "IBM Personal System/2 Model 50, 60 or 80"
 - Optionally adjust keyboard, otherwise confirm selection with "No Change"
 - For running from the DOSBox shell, select "No extended memory"
@@ -95,7 +98,7 @@ When running `SETUP` to install **Windows/286 2.1x**, it is recommended to selec
 
 When running `SETUP` to install **Windows/386 2.1x**, it is recommended to select the following options:
 - Select "Continue Setup"
-- Install to `C:\WIN386`
+- Confirm to install to `C:\WIN386`
 - Select "IBM Personal System/2 Model 80"
 - Optionally adjust keyboard, otherwise confirm selection with "No Change"
 - When asked about a printer, select "Continue Setup"
@@ -221,6 +224,30 @@ SETUP
 [[Top]]
 
 ---
+# Video
+The best possible video option for Windows 2.x is VGA 640x480 in 16 colours.
+
+There are no Windows 2.x drivers for any of SVGA adapters that DOSBox Staging emulates.
+
+[[Top]]
+
+---
+# Mouse
+Windows 2.x does not use the DOS mouse driver that DOSBox provides.
+Instead it uses its own mouse driver, which must be selected during Windows `SETUP`.
+This has the effect that by default you will need to click in the DOSBox window to lock the mouse to the window area.
+
+It is possible to set DOSBox Staging to seamless mouse mode regardless, but this can cause some issues with the mouse cursor positioning, especially around the window borders.
+To enable this, add the following lines to your DOSBox config file:
+
+```ini
+[mouse]
+mouse_capture=seamless
+```
+
+[[Top]]
+
+---
 # Printing
 DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
 As such you cannot print directly from Windows 2.x to a real printer.
@@ -248,11 +275,11 @@ These issues can be resolved by booting real DOS in DOSBox Staging.
 - Windows 2.1x versions support HMA, but when using DOS 5.0 or later with the HIMEM.SYS driver from DOS, the HMA area is already in use. To allow Windows 2.1x to use the HMA, add the setting `DOS=LOW` to config.sys.
 
 # Resources
-- https://en.wikipedia.org/wiki/Windows_2.0
-- https://en.wikipedia.org/wiki/Windows_2.1x
-- https://betawiki.net/wiki/Windows_2.x
-- https://www.os2museum.com/wp/windows386-2-01/
-- https://toastytech.com/guis/win1x2x.html
+- [Wikipedia: Windows 2.0](https://en.wikipedia.org/wiki/Windows_2.0)
+- [Wikipedia: Windows 2.1x](https://en.wikipedia.org/wiki/Windows_2.1x)
+- [BetaWiki: Windows 2.x](https://betawiki.net/wiki/Windows_2.x)
+- [OS/2 Museum: Windows/386 2.01](https://www.os2museum.com/wp/windows386-2-01/)
+- [Overview of Windows 1.x/2.x Applications](https://toastytech.com/guis/win1x2x.html)
 
 [[Top]]
 
