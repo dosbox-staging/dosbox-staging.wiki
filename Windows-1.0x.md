@@ -102,14 +102,20 @@ Released May 27, 1987 by IBM as part of their "Personal Publishing System" and "
 This release adds support for VGA, MCGA, 8514/A and PS/2 Mouse.
 
 When running `SETUP` to install Windows 1.04 - IBM OEM release, it is recommended to select the following options:
-- Select "Continue Setup"
-- Confirm to install to `C:\WIN386`
-- Select "IBM Personal System/2 Model 80"
-- Optionally adjust keyboard, otherwise confirm selection with "No Change"
-- When asked about a printer, select "Continue Setup"
-- Select appropriate country settings
-- Select "No modification to AUTOEXEC.BAT"
-- Select "Continue without running Memset"
+- Select "Continue" to start the installation
+- Select "Setup on a hard disk"
+- Confirm to install to `C:\WINDOWS`
+- Select "Continue" to confirm you understand the requirements
+- Select an appropriate keyboard layout
+- Select "IBM Personal System/2 Mouse"
+- Select "IBM Personal System/2 Model 50, 60, 80"
+- When Windows setup asks for the "Build" disk, press ENTER
+- When Windows setup asks for the "Utilities" disk, press ENTER
+- When asked about a printer, select to Continue
+- When Windows setup asks for the "Font" disk, press ENTER
+- When Windows setup asks for the "Desktop Applications" disk, press ENTER
+- When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
+
 
 [[Top]]
 
