@@ -8,6 +8,10 @@
 - [DOSBox Config](#dosbox-config)
 - [Installation](#installation)
 - [Printing](#printing)
+- [Known Issues](#known-issues)
+  - [Running Windows 2.x SETUP](#running-windows-2x-setup)
+  - [Running Windows 2.x from DOSBox Staging](#running-windows-2x-from-dosbox-staging)
+  - [Running Windows 2.x from real DOS](#running-windows-2x-from-real-dos)
 - [Resources](#resources)
 
 </details>
@@ -21,7 +25,7 @@ Windows 2.x is a successor to Windows 1.x. It introduced the following new featu
 - Better keyboard shortcuts
 - Improved shell design
 - VGA graphics support
-- EMS memory support
+- LIM EMS 4.0 memory support
 
 The naming convention of Windows 2.x can be confusing.
 
@@ -29,12 +33,7 @@ The naming convention of Windows 2.x can be confusing.
 Released on September 7, 1987 as **Windows/386 2.01**.
 It was an early release, specific to the then-new Compaq Deskpro 386.
 
-The /386 suffix meant it supports the protected mode of the 386 CPU, and allows DOS applications to run in "virtual 8086" mode.
-
-To run this version in 386 mode in DOSBox, it is necessary to first boot **real DOS** in DOSBox.
-
-From the DOSBox shell, it is only possible to run it in 8086 compatibility mode by starting it using the `win86.com` executable.
-Trying to run the `win386.exe` executable from the DOSBox shell, will result in an "Error: Unsupported DOS version" message.
+The /386 suffix means it supports the protected mode of the 386 CPU, and allows DOS applications to run in "virtual 8086" mode.
 
 When running `SETUP` to install Windows/386 2.01, it is recommended to select the following options for use with DOSBox:
 - Install to `C:\WIN386`
@@ -43,19 +42,15 @@ When running `SETUP` to install Windows/386 2.01, it is recommended to select th
 - Select a keyboard layout from the list
 - Select "Microsoft Bus or Serial Mouse"
 - Confirm selection with "No Change"
-- Optionally configure a printer
+- When asked about a printer, select "Continue Setup"
 - Select appropriate country settings
 
-NOTE: The installer seems to have a bug, where even if all installation files are on the HDD in a folder, the installation will fail to find the files from the "Microsoft Windows Write and VM-Control Disk", and will ask for the disk to be inserted.
-As such, make sure you have that disk mounted on A: before running `SETUP`, and point the installer to it when it asks for the disk.
-
 ## Windows 2.03
-Release on November 16, 1987. The only Windows 2.x release **without** /286 or /386 suffix.
+Release on November 16, 1987 as two editions **Windows 2.03** (without /286 suffix) and **Windows/386 2.03**
 
 Adds more drivers, and supports the IBM PC and compatibles. This is the first Windows 2.x release to support PS/2 mice.
-Does not utilize any 286 or 386 specific CPU features.
 
-When running `SETUP` to install Windows 2.03, it is recommended to select the following options for use with DOSBox:
+When running `SETUP` to install **Windows 2.03**, it is recommended to select the following options for use with DOSBox:
 - Select "Install on a hard disk"
 - Install to `C:\WINDOWS`
 - Select "IBM Personal System/2 Model 50, 60 or 80"
@@ -63,7 +58,19 @@ When running `SETUP` to install Windows 2.03, it is recommended to select the fo
 - Select a keyboard layout from the list
 - Select "Microsoft Mouse connected to PS/2 Mouse Port" (or "IBM Personal Systems/2 Mouse")
 - Confirm selection with "No Change"
-- Optionally configure a printer
+- When asked about a printer, select "Continue Setup"
+- Select appropriate country settings
+- Select "Finish Setup"
+
+When running `SETUP` to install **Windows/386 2.03**, it is recommended to select the following options for use with DOSBox:
+- Select "Install on a hard disk"
+- Install to `C:\WIN386`
+- Select "IBM Personal System/2 Model 80"
+- Select "VGA Video Graphics Array 640x480"
+- Select a keyboard layout from the list
+- Select "Microsoft Mouse connected to PS/2 Mouse Port" (or "IBM Personal Systems/2 Mouse")
+- Confirm selection with "No Change"
+- When asked about a printer, select "Continue Setup"
 - Select appropriate country settings
 - Select "Finish Setup"
 
@@ -74,19 +81,13 @@ Support was added for HMA (High Memory Area), via the included HIMEM.SYS driver,
 Windows 2.11 was released on March 13, 1989 as two editions: **Windows/286 2.11** and **Windows/386 2.11**.
 It contains some minor changes to memory management, AppleTalk support, and faster printing with updated printer drivers.
 
-To run a /286 edition with the HMA support, or a /386 edition in 386 mode in DOSBox, it is necessary to first boot **real DOS** in DOSBox.
-
-From the DOSBox shell, it is only possible to run them in 8086 compatibility mode by starting them using the `win86.com` executable.
-
-Trying to run the /386 edition using the `win386.exe` executable from the DOSBox shell, will cause a hang on the Windows startup screen, with corrupted screen contents.
-
 When running `SETUP` to install **Windows/286 2.1x**, it is recommended to select the following options:
 - Select "Continue Setup"
 - Install to `C:\WINDOWS`
 - Select "IBM Personal System/2 Model 50, 60 or 80"
 - Optionally adjust keyboard, otherwise confirm selection with "No Change"
 - For running from the DOSBox shell, select "No extended memory"
-- Optionally configure a printer
+- When asked about a printer, select "Continue Setup"
 - Select appropriate country settings
 - Select "Finish Setup"
 - Select "No modification to AUTOEXEC.BAT"
@@ -97,22 +98,17 @@ When running `SETUP` to install **Windows/386 2.1x**, it is recommended to selec
 - Install to `C:\WIN386`
 - Select "IBM Personal System/2 Model 80"
 - Optionally adjust keyboard, otherwise confirm selection with "No Change"
-- Optionally configure a printer
+- When asked about a printer, select "Continue Setup"
 - Select appropriate country settings
 - Select "No modification to AUTOEXEC.BAT"
 - Select "Continue without running Memset"
-
-NOTE: The /386 editions will complain on Windows startup from the DOSBox shell that the memory configuration has been altered.
-The same will happen with the /286 edition if you selected to allow Windows to use extended memory during `SETUP`.
-Simply select OK to continue. This is because it expects that the Windows provided `HIMEM.SYS` has been loaded to provide HMA for Windows.
-On real DOS 5.0 or later this can be resolved when using the DOS provided HIMEM.SYS, and setting `DOS=LOW` in CONFIG.SYS, but this is not supported by the DOSBox shell.
 
 [[Top]]
 
 ---
 # DOSBox config
 Here is an example dosbox config for use with Windows 2.x. Save this as `dosbox.conf` in the root of the directory where you will install Windows 2.x.
-Make sure to adjust the mount path for the C: drive to a suitable location.
+Make sure to adjust the **MOUNT** path for the C: drive to a suitable location for your host system.
 
 ```ini
 [dos]
@@ -129,9 +125,10 @@ memsize=16
 @ECHO OFF
 MOUNT C /home/myuser/winroot
 C:
-IF EXIST C:\WINDOWS\WIN.COM GOTO WINDOWS
-IF EXIST C:\WIN386\HIMEM.SYS GOTO WIN386
-IF EXIST C:\WIN386\WIN86.COM GOTO WIN201
+IF EXIST C:\WINDOWS\WIN.COM     GOTO WINDOWS
+IF EXIST C:\WIN386\HIMEM.SYS    GOTO WIN386
+IF EXIST C:\WIN386\CVTPAINT.EXE GOTO WIN386
+IF EXIST C:\WIN386\WIN86.COM    GOTO WIN386.201
 ECHO No Windows installation found
 GOTO END
 
@@ -141,7 +138,7 @@ SET PATH=%PATH%;C:\WINDOWS;
 C:\WINDOWS\WIN.COM
 GOTO END
 
-:WIN201
+:WIN386.201
 ECHO Starting Windows/386 2.01 in 8086 mode with serial mouse
 CONFIG -SET SERIAL SERIAL1=mouse
 SET PATH=%PATH%;C:\WIN386
@@ -149,7 +146,7 @@ C:\WIN386\WIN86.COM
 GOTO END
 
 :WIN386
-ECHO Starting Windows/386 2.1x in 8086 mode
+ECHO Starting Windows/386 2.x in 8086 mode
 SET PATH=%PATH%;C:\WIN386
 C:\WIN386\WIN86.COM
 GOTO END
@@ -178,7 +175,7 @@ But this is a laborious process, and DOSBox provides no feedback that the disk h
 
 If you want to use this process, it is recommended to use high-density media types such as 1.2MB disk images.
 
-e.g., when using a 4 disk version (1.2MB media type):
+e.g., when using a 4 disk version:
 
 ```bat
 IMGMOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG
@@ -190,7 +187,7 @@ Another way is to extract the contents of all the disk images and place it in a 
 This is also useful if in the future you ever need to re-install Windows 2.x.
 You can use any program that can open the disk image files to extract them, including DOSBox itself!
 
-e.g., from DOSBox when using a 4 disk version (1.2MB media type):
+e.g., from DOSBox when using a 4 disk version:
 
 ```bat
 MKDIR INSTALL
@@ -233,6 +230,22 @@ Also the work-around available in later Windows versions to print to a file does
 [[Top]]
 
 ---
+# Known issues
+## Running Windows 2.x SETUP
+Some versions of `SETUP` seems to have a bug, where even if all installation files are on the HDD in a folder (e.g., `C:\INSTALL`), the installation will fail to find the files from for instance, the "Microsoft Windows Write and VM-Control Disk", and will ask for the disk to be inserted.
+If this happens, exit the `SETUP` program with CTRL-X, `IMGMOUNT` the appropriate disk image on A: before running `SETUP` again, and point the installer to it when it asks for the disk.
+This seems to happen with either the last, or second-to-last disk of the set.
+
+## Running Windows 2.x from DOSBox Staging
+- Windows/386 2.x versions can only be run in 8086 mode. This means launching Windows using `win86.com`. Trying to use `win386.exe` will result in an "Error: Unsupported DOS version" message.
+- Windows 2.1x versions support HMA, but this does not work as the HMA area is already in use. DOSBox Staging does not support the `DOS=LOW` config.sys option to allow Windows 2.1x to use the HMA.
+- Windows/386 2.1x versions will complain on Windows startup that the memory configuration has been altered. You will have to confirm this each time by clicking OK.
+
+These issues can be resolved by booting real DOS in DOSBox Staging.
+
+## Running Windows 2.x from real DOS
+- Windows 2.x will refuse to run from DOS 5.0 or later. When using such a DOS version, it is necessary to load `SETVER` to allow Windows 2.x to run.
+- Windows 2.1x versions support HMA, but when using DOS 5.0 or later with the HIMEM.SYS driver from DOS, the HMA area is already in use. To allow Windows 2.1x to use the HMA, add the setting `DOS=LOW` to config.sys.
 
 # Resources
 - https://en.wikipedia.org/wiki/Windows_2.0
