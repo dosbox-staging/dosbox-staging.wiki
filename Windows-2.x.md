@@ -227,7 +227,7 @@ SETUP
 # Video
 The best possible video option for Windows 2.x is VGA 640x480 in 16 colours.
 
-There are no Windows 2.x drivers for any of SVGA adapters that DOSBox Staging emulates.
+While there are no Windows 2.x drivers for any of SVGA adapters that DOSBox Staging emulates, there is a [patch available](http://www.seasip.info/DOS/Win1/win2vesa.html) that can convert the Windows 2.x VGA or EGA driver to VESA 800x600 in 16 colours.
 
 [[Top]]
 
