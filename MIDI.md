@@ -141,7 +141,7 @@ _Recommended soundfonts are with gaming in mind._
 | [Cwadge's UHD3]              | 64   | missing license        | ✔️ |  | -
 | [SGM-NicePianosGuitarsBass]  | 310  | missing license        | ❌ | ❌ | -
 | [SGM-Sal-Guit-Bass]          | 520  | missing license        | ❌ | ❌ | -
-| [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ |
+| [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | -
 
 [arachno status]: https://repology.org/badge/tiny-repos/soundfont-arachno.svg
 [fatboy status]: https://repology.org/badge/tiny-repos/soundfont-fatboy.svg
