@@ -151,7 +151,7 @@ _Recommended soundfonts are with gaming in mind._
 [toh status]: https://repology.org/badge/tiny-repos/soundfont-toh.svg
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
-[VCGS4MV4.SF2]: https://www.voicecrystal.com/sfengine.mv
+[VCGS4MV4]: https://www.voicecrystal.com/sfengine.mv
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
 [Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
