@@ -131,8 +131,8 @@ _Recommended soundfonts are with gaming in mind._
 | [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | [![toh status]](https://repology.org/project/soundfont-toh/versions)
 | [Titanic] | 288 | missing license; "not for commercial use" | ❌ |  | [![titanic status]](https://repology.org/project/soundfont-titanic/versions)
 | [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | ?
-| 4GMGSMT | 4 | Commercial, distributed by Creative | ❌ | ✔️ |
-| [VCGS4MV4] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ |
+| 4GMGSMT | 4 | Commercial, distributed by Creative | ❌ | ✔️ | -
+| [VCGS4MV4] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ | -
 | [Crisis GM]                  | 1570 | "free" for home use, paid otherwise | ❌ |  | -
 | [OmegaGMGS2]                 | 278  | "free" to download     | ❌ |  | -
 | [HEDSound MT32/CM64L as SF2] | 494  | free for personal use  | ✔️ |  | -
