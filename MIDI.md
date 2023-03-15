@@ -129,7 +129,7 @@ _Recommended soundfonts are with gaming in mind._
 | [FatBoy] ([FatBoy mirror]) | 316 | "free" for non-commercial use, share-alike | ❌ |  | [![fatboy status]](https://repology.org/project/soundfont-fatboy/versions)
 | [Arachno] | 155 | "free" for non-commercial use | ❌ | ✔️ | [![arachno status]](https://repology.org/project/soundfont-arachno/versions)
 | 4GMGSMT | 4 | Commercial, distributed on Creative install CDs | ❌ | ✔️ |
-| [VCGS4MV4] | 4 | Commercial, sold by Crystal Voice | ❌ | ✔️ |
+| [VCGS4MV4] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ |
 | [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | [![toh status]](https://repology.org/project/soundfont-toh/versions)
 | [Titanic] | 288 | missing license; "not for commercial use" | ❌ |  | [![titanic status]](https://repology.org/project/soundfont-titanic/versions)
 | [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | ?
