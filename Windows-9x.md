@@ -50,7 +50,7 @@ Before you boot Windows 9x in DOSBox Staging for the first time, here are some o
 
 7. `core = dynamic` — As any other cores will cause errors;
 
-8. Testing showed that Windows 9x benefits (throws fewer errors) from having a large amount of cycles during startup. So choose between the following two options:
+8. Testing showed that Windows 9x benefits (throws fewer errors) from having a large amount of cycles during startup. So choose between the following options:
 
 >> `cycles = max 105%` or `cycles = max 90%`
 
