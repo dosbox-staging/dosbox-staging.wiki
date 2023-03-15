@@ -128,6 +128,8 @@ _Recommended soundfonts are with gaming in mind._
 | [GeneralUser]  | 31  | custom license    | ✔️ |  | [![generaluser status]](https://repology.org/project/generaluser-soundfont/versions)
 | [FatBoy] ([FatBoy mirror]) | 316 | "free" for non-commercial use, share-alike | ❌ |  | [![fatboy status]](https://repology.org/project/soundfont-fatboy/versions)
 | [Arachno] | 155 | "free" for non-commercial use | ❌ | ✔️ | [![arachno status]](https://repology.org/project/soundfont-arachno/versions)
+| [4GMGSMT.SF2] | 4 | Commercial, distributed on Creative install CDs | ❌ | ✔️ |
+| [VCGS4MV4.SF2] | 4 | Commercial, sold by Crystal Voice | ❌ | ✔️ |
 | [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | [![toh status]](https://repology.org/project/soundfont-toh/versions)
 | [Titanic] | 288 | missing license; "not for commercial use" | ❌ |  | [![titanic status]](https://repology.org/project/soundfont-titanic/versions)
 | [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | ?
@@ -149,6 +151,7 @@ _Recommended soundfonts are with gaming in mind._
 [toh status]: https://repology.org/badge/tiny-repos/soundfont-toh.svg
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
+[VCGS4MV4.SF2]: https://www.voicecrystal.com/sfengine.mv
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
 [Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
