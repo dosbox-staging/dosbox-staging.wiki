@@ -4,7 +4,7 @@
 - [Disclaimer](#disclaimer)
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
-- [Recommended dosbox-staging.conf Settings](#recommended-dosbox-stagingconf-settings)
+- [Recommendations](#recommendations)
 
 </details>
 
@@ -16,27 +16,25 @@
 ---
 # Introduction
 
-[**@Wengier**](https://github.com/dosbox-staging/dosbox-staging/commits?author=Wengier)'s draft FAT32 branch, [ww/fat32-test-1](https://github.com/dosbox-staging/dosbox-staging/tree/ww/fat32-test-1), is capable of booting 2 GiB HDD images containing Windows 9x. Although this branch has not been PR'd yet, the community has been testing it with good results. However, unbeknownst to the team at the time of adding the FAT32 test branch, DOSBox Staging was able to run Windows 9x without any code specifically written for it. This wiki page contains some of the information compiled by the efforts and help of [**@kcgen**](https://github.com/dosbox-staging/dosbox-staging/commits?author=kcgen), [**@rderooy**](https://github.com/dosbox-staging/dosbox-staging/commits?author=rderooy), [**@FeralChild64**](https://github.com/dosbox-staging/dosbox-staging/commits?author=FeralChild64), [**@Wengier**](https://github.com/dosbox-staging/dosbox-staging/commits?author=Wengier), [**@johnnovak**](https://github.com/dosbox-staging/dosbox-staging/commits?author=johnnovak), and the tester [**@ThomasEricB**](https://github.com/dosbox-staging/dosbox-staging/commits?author=ThomasEricB).
+[**With commit #78993a2**](https://github.com/dosbox-staging/dosbox-staging/commit/78993a20c7a0e52b2a2df3f4bc45b1ce2b39abf9), DOSBox Staging is now capable of booting 2 GiB+ HDD images containing Windows 9x with no issues. However, unbeknownst to the team at the time of adding a large disk test branch, DOSBox Staging was able to run Windows 9x without any code specifically written for it. This wiki page contains some of the information compiled by the efforts and help of [**@kcgen**](https://github.com/dosbox-staging/dosbox-staging/commits?author=kcgen), [**@rderooy**](https://github.com/dosbox-staging/dosbox-staging/commits?author=rderooy), [**@FeralChild64**](https://github.com/dosbox-staging/dosbox-staging/commits?author=FeralChild64), [**@Wengier**](https://github.com/dosbox-staging/dosbox-staging/commits?author=Wengier), [**@johnnovak**](https://github.com/dosbox-staging/dosbox-staging/commits?author=johnnovak), the author of the commit [**@shermp**](https://github.com/dosbox-staging/dosbox-staging/commits?author=shermp) and the tester [**@ThomasEricB**](https://github.com/dosbox-staging/dosbox-staging/commits?author=ThomasEricB).
 
 ---
 # Getting Started
 
 Before you boot Windows 9x in DOSBox Staging for the first time, here are some of the tools you might need:
 
-1. You will need a 2gb FAT 32 .img to run Windows 9x on. In case you don't want to go through the entire windows installation, you can find working setups on the internet. If you want to install it yourself, do it from DOSBox-X.
+1. You will need a .img to run Windows 9x on. In case you don't want to go through the entire windows installation, you can find working setups on the internet.
 
-2. [DOSBox-X](https://github.com/joncampbell123/dosbox-x) — Besides installing Windows, you may also need DOSBox-X to be able to install some programs (like .NET Framework 2.0 for Win98) or to simply setup settings (if for some reason running on DOSBox Staging won't allow you to do so). You may also need to use it to disable your startup programs, by either removing them inside the startup folder or inside the individual programs themselves. In case you need to change your display settings on Windows 98 inside DOSBox-X, for instance, go to the Start Menu > Settings > Control Panel > Display > Settings. Then is recommended for you to set your resolution at `640 by 480 pixels` and `True Color (32 bit)`. Like this:
-
->> <img src="https://user-images.githubusercontent.com/9662095/199598219-9d39a303-cda6-4e3d-8e88-2f7ad73e3e9b.png" height="300">
-
-3. [OSFMount for Windows](https://www.osforensics.com/tools/mount-disk-images.html) or similar — If for whatever reason need to add or remove files that are inside your .img file containing Windows 9x. To edit your .img on OSFMount, click `Mount new` or press Alt+N. Then on Step 1 select `Mount as RAM Drive`, Step 2 select `Mount entire image as virtual disk` and on Step 4 **unselect** `Read-only drive` and select `Mount as removable media`. Like this:
+2. [OSFMount for Windows](https://www.osforensics.com/tools/mount-disk-images.html) or similar — If for whatever reason need to add or remove files that are inside your .img file containing Windows 9x. To edit your .img on OSFMount, click `Mount new` or press Alt+N. Then on Step 1 select `Mount as RAM Drive`, Step 2 select `Mount entire image as virtual disk` and on Step 4 **unselect** `Read-only drive` and select `Mount as removable media`. Like this:
 
 >> <img src="https://user-images.githubusercontent.com/9662095/199603090-8a875b13-986c-41f2-92a1-933856eb8597.png" height="300">
 
----
-# Recommended dosbox-staging.conf Settings
+3. **OPTIONAL:** [DOSBox-X](https://github.com/joncampbell123/dosbox-x) — [**Commit #78993a2**](https://github.com/dosbox-staging/dosbox-staging/commit/78993a20c7a0e52b2a2df3f4bc45b1ce2b39abf9) addresses the issues that previously made this a requirement. However, if you still run into some crashes installing programs, you may need to install them through Dosbox-X so you can use them on Dosbox Staging. 
 
-Here are some settings that are recommended to run Windows 98:
+---
+# Recommendations
+
+**The following dosbox-staging.conf Settings are recommended:**
 
 1. `output = openglpp` or `output = texturepp` — While it is unknown if this makes a tangible difference on stability or if causes fewer errors, stick with the pixel perfect modes for now.
 
@@ -48,13 +46,13 @@ Here are some settings that are recommended to run Windows 98:
 
 5. For late 90's games, such as Descent 3, WC: Prophecy and Lego Island, it's recommended for you to set `cputype = pentium_slow` and `vmemsize = 8`.
 
-6. `mcb_fault_strategy = repair` — Testing showed this option to be more reliable and stable than the other modes.
+6. `mcb_fault_strategy = repair` — Testing showed this option to be more reliable and stable than the other modes. However `mcb_fault_strategy = allow` is also somewhat stable.
 
 7. `core = dynamic` — As any other cores will cause errors;
 
 8. Testing showed that Windows 9x benefits (throws fewer errors) from having a large amount of cycles during startup. So choose between the following two options:
 
->> `cycles = max 105%`
+>> `cycles = max 105%` or `cycles = max 90%`
 
 - or a setup like this one below, if your games need to be run on a certain amount of cores. Here Windows starts with a big amount of cores it needs, but pressing the default key CTRL + F11 lowers the cycle amount to a manageable 60,000 cores for your games. Feel free to change these numbers as you see fit, but keep in mind that your goal is the `cycle` amount minus the `cycledown` amount:
 
@@ -64,4 +62,10 @@ Here are some settings that are recommended to run Windows 98:
 >> 
 >> `cycledown = 240000`
 
+**Some other tips to be aware of:**
 
+9. We recommend you to change your resolution to `640 by 480 pixels` and `True Color (32 bit)` at Start Menu > Settings > Control Panel > Display > Settings. Like this:
+
+>> <img src="https://user-images.githubusercontent.com/9662095/199598219-9d39a303-cda6-4e3d-8e88-2f7ad73e3e9b.png" height="300">
+
+10. We recommend you to disable your startup programs, by either removing them inside the startup folder or inside the individual programs themselves. This decreases the possibility of errors when your system is booting.
