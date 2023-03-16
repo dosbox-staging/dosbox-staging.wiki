@@ -17,7 +17,7 @@
 ### Lists
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
 * [CDDA / GUS / MIDI Games](Games-with-CD-DA,-GUS-and-MIDI-audio)
-* [Games with dual OPL2 sound support](Games-with-dual-OPL2-sound-support)
+* [Dual OPL2 Games](Dual-OPL2-games)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
 * [DOS Commands](DOS-commands)
 * [Shaders](Shaders)
