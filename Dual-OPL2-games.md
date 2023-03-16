@@ -16,7 +16,7 @@ Note that these games might also support stereo sound when an OPL3 chip is prese
 
 The list has been collected from various sources and only a small percentage of entries have been verified. Also, it most likely only lists a small fraction of all games with dual OPL2 support as this is not a well-researched subject, and most people go for the General MIDI or MT-32 options these days.
 
-In order to turn this into an accurate list, please add 🟢 after the entries where you have personally verified dual OPL2 support.
+**In order to turn this into an accurate list, please add 🟢 after the entries where you have personally verified dual OPL2 support.**
 
 ## Games with dual OPL2 sound support
 
