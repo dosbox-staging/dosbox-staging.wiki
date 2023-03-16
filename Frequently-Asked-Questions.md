@@ -15,6 +15,7 @@
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
+  - [Command-line interpreter permanent mode](#command-line-interpreter-permanent-mode)
   - [Disc swapping](#disc-swapping)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
@@ -113,7 +114,8 @@ C
 After you upgrade your DOSBox Staging binary it's wise to update your `dosbox-staging.conf` as well. Your existing settings will be retained however extraneous comments will be dropped.
 
 You have to run DOSBox Staging first then type in the following command:
-```
+
+```console
 C:\>config -wc
 ```
 
@@ -156,6 +158,18 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 ---
 # Miscellaneous
+
+## Command-line interpreter permanent mode
+
+How to run your own command-line interpreter of choice exclusively? This usually refers to running in permanent mode. The command-line interpreter process fully takes over instead of being nested under DOSBox Staging's own `COMMAND.COM`.
+
+To start DOSBox Staging with [FreeDOS FreeCOM] running in permanent mode add these lines to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section (assuming FreeCOM is installed to `C:\`):
+
+```ini
+[autoexec]
+C:
+COMMAND.COM /P
+```
 
 ## Disc swapping
 
@@ -233,6 +247,8 @@ We include our Windows 32-bit binary download links on our GitHub [releases] pag
 ---
 
 [`DIR`]: DOS-commands#dir
+[`dosbox-staging.conf`]: Config-file-examples#global-config-file
+[FreeDOS FreeCOM]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/freecom.html
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [key-combination]: Special-Keys
 [RAMA]: https://en.wikipedia.org/wiki/Rama_(video_game)
