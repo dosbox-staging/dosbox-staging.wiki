@@ -20,82 +20,91 @@ In order to turn this into an accurate list, please add 🟢 after the entries w
 
 ## Games with dual OPL2 sound support
 
-* 1990 Christmas Card
-* Amberstar
-* Azrael's Tear
-* B-17 Flying Fortress
-* Battle Isle 2200
-* Blackthorne
-* Body Blows
-* Castle of Dr. Brain
-* Command Adventures: Starship
-* Conquests of the Longbow: The Legend of Robin Hood
-* David Leadbetter's Greens
-* Death Gate
-* Der Clou/The Clue!
-* Discworld
-* Dragonsphere
-* Dune II
-* Dungeon Master II: The Legend of Skullkeep 🟢
-* EcoQuest: The Search for Cetus
-* Elvira: Mistress of the Dark 🟢 
-* F-117A Nighthawk Stealth Fighter 2.0
-* F-15 Strike Eagle III
-* Formula One Grand Prix
-* Gobliins 2
-* Gods
-* Golden Axe
-* Gunship 2000
-* Harrier Jump Jet
-* Heroes of Might and Magic 2
-* Hi-Octane
-* Hocus Pocus
-* Hoyle's Official Book of Games Volume 3
-* Indiana Jones and the Fate of Atlantis
-* Inherit The Earth: Quest For The Orb
-* Jones in the Fast Lane
-* King's Quest V
-* Knights of Xentar/Dragon Knight II 🟢
-* Legend of Kyrandia Book 1 🟢
-* Leisure Suit Larry 1 VGA
-* Leisure Suit Larry 5
-* Leisure Suit Larry 6
-* Lord of the Rings Volume 1
-* Lord of the Rings Volume 2
-* Master of Magic
-* Mixed-Up Mother Goose
-* Mixed-up Fairy Tales
-* Pirates! Gold
-* Police Quest III
-* Prince of Persia 2
-* Quest for Glory II 🟢
-* Quest for Glory IV
-* Return of the Phantom
-* Settlers II
-* Sid Meier's Civilization
-* Sid Meier's Railroad Tycoon Deluxe
-* Silpheed
-* Space Quest 3 🟢
-* Space Quest I VGA
-* Space Quest IV
-* Special Forces
-* Star Wars: Dark Forces
-* Stone Age
-* Street Fighter II
-* Strike Commander
-* Stronghold
-* Summer Challenge
-* Supaplex
-* System Shock
-* The 11th Hour
-* Theme Hospital
-* Ultima Underworld 🟢
-* Ultima Underworld II
-* William Shatner's TekWar
-* Wing Commander
-* Winter Challenge
-* Witchhaven
-* Wolf
-* X-Com: UFO Defense
-* Xatax
-* Z
+| Game  | Verified | Comments |
+| :---: |  :---:   | :---:    |
+| 11th Hour, The |
+| 1990 Christmas Card |
+| Amberstar |
+| Azrael's Tear |
+| B-17 Flying Fortress |
+| Battle Isle 2200 |
+| Blackthorne |
+| Body Blows |
+| Castle of Dr. Brain |
+| Command Adventures: Starship |
+| Conquests of the Longbow: The Legend of Robin Hood |
+| David Leadbetter's Greens |
+| Death Gate |
+| Der Clou/The Clue! |
+| Discworld |
+| Dragonsphere |
+| Dune II |
+| Dungeon Master II: The Legend of Skullkeep | 🟢 |
+| EcoQuest: The Search for Cetus |
+| Elvira: Mistress of the Dark | 🟢 |
+| F-117A Nighthawk Stealth Fighter 2.0 |
+| F-15 Strike Eagle III |
+| Formula One Grand Prix |
+| Gobliins 2 |
+| Gods |
+| Golden Axe |
+| Gunship 2000 |
+| Harrier Jump Jet |
+| Heroes of Might and Magic 2 |
+| Hi-Octane |
+| Hocus Pocus |
+| Hoyle's Official Book of Games Volume 3 |
+| Indiana Jones and the Fate of Atlantis |
+| Inherit The Earth: Quest For The Orb |
+| Jones in the Fast Lane |
+| King's Quest V |
+| Knights of Xentar/Dragon Knight II | 🟢 |
+| Legend of Kyrandia Book 1 | 🟢 |
+| Leisure Suit Larry 1 VGA |
+| Leisure Suit Larry 5 |
+| Leisure Suit Larry 6 |
+| Lord of the Rings Volume 1 |
+| Lord of the Rings Volume 2 |
+| Master of Magic |
+| Mixed-Up Mother Goose |
+| Mixed-up Fairy Tales |
+| Pirates! Gold |
+| Police Quest III |
+| Prince of Persia 2 |
+| Quest for Glory II | 🟢 |
+| Quest for Glory IV |
+| Return of the Phantom |
+| Settlers II |
+| Sid Meier's Civilization |
+| Sid Meier's Railroad Tycoon Deluxe |
+| Silpheed |
+| Space Quest 3 | 🟢 |
+| Space Quest I VGA |
+| Space Quest IV |
+| Special Forces |
+| Star Wars: Dark Forces |
+| Stone Age |
+| Street Fighter II |
+| Strike Commander |
+| Stronghold |
+| Summer Challenge |
+| Supaplex |
+| System Shock |
+| Theme Hospital |
+| Ultima Underworld | 🟢 
+| Ultima Underworld II |
+| William Shatner's TekWar |
+| Wing Commander |
+| Winter Challenge |
+| Witchhaven |
+| Witchhaven II |
+| Wolf |
+| X-Com: UFO Defense |
+| Xatax |
+| Z |
+
+[[Top]]
+
+---
+
+[Top]: Dual-OPL2-games
