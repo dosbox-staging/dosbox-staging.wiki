@@ -25,14 +25,16 @@ For beginners or if you're unsure which one to try first, `easymode`and `fakelot
 
 ---
 
-**Note**: right-click on images and **open in new tab** to get the full resolution version.
+**Note**: shaders with `retina` in their names are for 4k resolution. John Novak created them for use on a Macbook with a 4k screen.
 
-| Shader | EGA | VGA | Comments  |
-|  :---:  | :---: | :---: | :---  |
+**Right-click on images and **open in new tab** to get the full resolution version.**
+
+| Shader | EGA | VGA |
+|  :--- | :---: | :---: |
 | `aperture` | ![aperture_zak] | ![aperture_indy4]
 | `caligari` | ![caligari_zak] | ![caligari_indy4]
-| `crt-aperture ega-lores-retina` | ![crt-aperture ega-lores-retina_zak] | ![crt-aperture ega-lores-retina_indy4] | Shaders with `retina` in their names are for 4k resolution. John Novak created them for use on a Macbook with a 4k screen. |
-| `crt-aperture vga-retina` | ![crt-aperture vga-retina_zak] | ![crt-aperture vga-retina_indy4] | Shaders with `retina` in their names are for 4k resolution. John Novak created them for use on a Macbook with a 4k screen. |
+| `crt-aperture ega-lores-retina` | ![crt-aperture ega-lores-retina_zak] | ![crt-aperture ega-lores-retina_indy4]
+| `crt-aperture vga-retina` | ![crt-aperture vga-retina_zak] | ![crt-aperture vga-retina_indy4]
 | `easymode` | ![easymode_zak] | ![easymode_indy4]
 | `easymode tweaked` | ![easymode tweaked_zak] | ![easymode tweaked_indy4]
 | `fakelottes` | ![fakelottes_zak] | ![fakelottes_indy4]
