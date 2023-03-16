@@ -80,7 +80,7 @@ C:\games\mygame>ren mygame.old mygame.exe
 [archived website]: https://web.archive.org/web/20191222100014/http://download.narechk.net/dos32a-912-bin.zip
 [DOS/32A]: https://web.archive.org/web/20191230061638/https://dos32a.narechk.net/index_en.html
 [DOS/4GW]: https://en.wikipedia.org/wiki/DOS/4G
-[ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.2/repos/pkg-html/dos32a.html
+[ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/dos32a.html
 [list of compatible games]: DOS-32A-compatibility-list
 [Reference]: https://www.dosbox.com/wiki/TOOLS:DOS32A
 [Top]: DOS-32A-How-To
