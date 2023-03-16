@@ -5,7 +5,7 @@
 
 A shader is a computer program that calculates the appropriate levels of light, darkness, and color during the rendering of a 3D scene - a process known as shading. Shaders have evolved to perform a variety of specialized functions in computer graphics special effects and video post-processing, as well as general-purpose computing on graphics processing units. -- [[Wikipedia]]
 
-Using shaders with DOSBox Staging will basically allow users to add scanlines, screen-curvature effect and so forth for the picture to look like the image quality you got on a [CRT screen] from the DOS era.
+Using shaders with DOSBox Staging will basically allow users to add scanlines, screen-curvature effect and so forth for the picture to look like on a [CRT screen] from the DOS era.
 
 Screenshots provided below reflect integrated shaders bundled with DOSBox Staging. The following settings have been used:
 
@@ -17,11 +17,11 @@ glshader = crt\<name of shader>
 
 **Note**: you can just use `output = opengl`. In any case, it makes zero difference as pretty much all shaders handle both `opengl` and `openglnb` under the hood and ensure the output is 100% identical regardless of which one is set.
 
-For beginners or if you're unsure which one to try first, `easymode`and `fakelottes` are solid choices. Yet some extra comment might help as well to guide your choice.
+For beginners or if you're unsure which one to try first, `easymode`and `fakelottes` are solid choices. Some extra comment might help as well:
 
 - `fakelottes` on 4K display, either single- or double-scanned
 - `aperture` for single-scanned pre-VGA output on 1080p
-- **NO** CRT shader for line-doubled 320x200 VGA or anything above that on 1080p (so just use the default `sharp` shader)
+- **NO** CRT shader for line-doubled 320x200 VGA or anything above that on 1080p (stick to the default `sharp` shader)
 
 ---
 
@@ -30,7 +30,7 @@ For beginners or if you're unsure which one to try first, `easymode`and `fakelot
 **Right-click on images and **open in new tab** to get the full resolution version.**
 
 | Shader | EGA | VGA |
-|  :--- | :---: | :---: |
+|  :---  | :---: | :---: |
 | `aperture` | ![aperture_zak] | ![aperture_indy4]
 | `caligari` | ![caligari_zak] | ![caligari_indy4]
 | `crt-aperture ega-lores-retina` | ![crt-aperture ega-lores-retina_zak] | ![crt-aperture ega-lores-retina_indy4]
