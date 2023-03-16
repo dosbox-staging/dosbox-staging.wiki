@@ -1,5 +1,5 @@
 
-### Thanks to [PhilsComputerLab] and to John Novak for their great help in getting this section up-to-date.
+### Thanks to [PhilsComputerLab] and to John Novak for their great help.
 
 # Introduction
 
@@ -50,7 +50,7 @@ For beginners or if you're unsure which one to try first, `easymode`and `fakelot
 | `pi-vertical` | ![pi-vertical_zak] | ![pi-vertical_indy4]
 | `yee64` | ![yee64_zak] | ![yee64_indy4]
 | `yeetron` | ![yeetron_zak] | ![yeetron_indy4]
-| `zfast` | ![zfast_zak] | ![yeetron_indy4]
+| `zfast` | ![zfast_zak] | ![zfast_indy4]
 | `zfast-composite` | ![zfast-composite_zak] | ![zfast-composite_indy4]
 
 [[Top]]
@@ -103,7 +103,6 @@ For beginners or if you're unsure which one to try first, `easymode`and `fakelot
 [yee64_indy4]: https://user-images.githubusercontent.com/8100500/225618297-6ccf1ed4-0090-4ddd-bc90-b477cd1fff55.png
 [yee64_zak]: https://user-images.githubusercontent.com/8100500/225618190-9606791b-c1d6-49b2-b414-567e202946e3.jpg
 [yeetron_indy4]: https://user-images.githubusercontent.com/8100500/225618389-581c25f8-a693-4f5c-ad91-9061ee06d2e7.png
-[yeetron_zak]: 
 [zfast_indy4]: https://user-images.githubusercontent.com/8100500/225618634-73f7afa0-91f8-43f3-aeb6-82949abe9852.png
 [zfast_zak]: https://user-images.githubusercontent.com/8100500/225618709-f1c57d50-4266-4b48-a077-2aa48175f2e3.jpg
 [zfast-composite_indy4]: https://user-images.githubusercontent.com/8100500/225618977-eabc3fd8-99e1-456c-afcd-102668f98eaf.png
