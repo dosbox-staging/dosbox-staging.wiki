@@ -21,6 +21,7 @@
 * [Games with dual OPL2 sound support](Games-with-dual-OPL2-sound-support)
 * [DOS/32A Compatibility](DOS-32A-compatibility-list)
 * [DOS Commands](DOS-commands)
+* [Shaders](Shaders)
 * [Special Keys](Special-Keys)
 
 ### Audio
