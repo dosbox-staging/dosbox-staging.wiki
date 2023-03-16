@@ -384,4 +384,4 @@ The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 
 ---
 
-[Top]: Windows-3.x
+[Top]: Windows-3.1x
