@@ -31,6 +31,7 @@ For beginners or if you're unsure which one to try first, `easymode`and `fakelot
 
 | Shader | EGA | VGA |
 |  :---  | :---: | :---: |
+| `sharp` (default) | ![default_zak] | ![default_indy4]
 | `aperture` | ![aperture_zak] | ![aperture_indy4]
 | `caligari` | ![caligari_zak] | ![caligari_indy4]
 | `crt-aperture ega-lores-retina` | ![crt-aperture ega-lores-retina_zak] | ![crt-aperture ega-lores-retina_indy4]
@@ -64,6 +65,8 @@ For beginners or if you're unsure which one to try first, `easymode`and `fakelot
 [Top]: Shaders
 [Wikipedia]: https://en.wikipedia.org/wiki/Shader
 
+[default_indy4]: https://user-images.githubusercontent.com/8100500/225897478-706c1815-5736-40af-a702-cd34e98b0187.jpg
+[default_zak]: https://user-images.githubusercontent.com/8100500/225897487-b6207694-74d9-445a-a027-4fc16f7bdee1.jpg
 [aperture_indy4]: https://user-images.githubusercontent.com/8100500/225610295-82519c7e-8119-483c-84af-d8aa4aca0f64.png
 [aperture_zak]: https://user-images.githubusercontent.com/8100500/225609942-9ebbadeb-d282-4d3d-bd1b-f6ac603b6ab8.jpg
 [caligari_zak]: https://user-images.githubusercontent.com/8100500/225611607-34b6b750-2f40-4d30-83cb-7b17a8241a00.jpg
@@ -105,6 +108,7 @@ For beginners or if you're unsure which one to try first, `easymode`and `fakelot
 [yee64_indy4]: https://user-images.githubusercontent.com/8100500/225618297-6ccf1ed4-0090-4ddd-bc90-b477cd1fff55.png
 [yee64_zak]: https://user-images.githubusercontent.com/8100500/225618190-9606791b-c1d6-49b2-b414-567e202946e3.jpg
 [yeetron_indy4]: https://user-images.githubusercontent.com/8100500/225618389-581c25f8-a693-4f5c-ad91-9061ee06d2e7.png
+[yeetron_zak]: https://user-images.githubusercontent.com/8100500/225897363-ad8112f7-608f-4527-a484-4c257069a871.jpg
 [zfast_indy4]: https://user-images.githubusercontent.com/8100500/225618634-73f7afa0-91f8-43f3-aeb6-82949abe9852.png
 [zfast_zak]: https://user-images.githubusercontent.com/8100500/225618709-f1c57d50-4266-4b48-a077-2aa48175f2e3.jpg
 [zfast-composite_indy4]: https://user-images.githubusercontent.com/8100500/225618977-eabc3fd8-99e1-456c-afcd-102668f98eaf.png
