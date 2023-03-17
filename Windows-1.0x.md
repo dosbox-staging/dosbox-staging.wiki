@@ -228,7 +228,7 @@ By default, the best possible video option that DOSBox Staging can offer is:
 - VGA 640x480 in 16 colours for the IBM OEM release of Windows 1.04
 - EGA 640x350 in 16 colours for all other Windows 1.0x releases
 
-While there are no Windows 1.0x drivers for any of SVGA adapters that DOSBox Staging emulates, there is a [patch available](http://www.seasip.info/DOS/Win1/vga.html) that can convert the Windows 1.0x EGA driver to VESA 800x600 in 16 colours.
+While there are no Windows 1.0x drivers for any of the SVGA adapters that DOSBox Staging emulates, there is a [patch available](http://www.seasip.info/DOS/Win1/vga.html) that can convert the Windows 1.0x EGA driver to VESA 800x600 in 16 colours.
 But note that this does not work with the IBM OEM release of Windows 1.04, as that release does not include the EGA drivers.
 
 [[Top]]

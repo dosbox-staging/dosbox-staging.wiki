@@ -31,6 +31,16 @@ Windows 2.x is a successor to Windows 1.x. It introduced the following new featu
 
 The naming convention of Windows 2.x can be confusing.
 
+- Editions ending in **/286** were marketed for 286 (AT) class computers
+- Editions ending in **/386** were marketed for 386 class computers
+- Editions without either designation were primarily meant for 8086/8088 (XT) class computers
+
+However, in reality **/286** branded versions can also be used on 8086/8088 systems, as the only 286 specific addition was the bundled `HIMEM.SYS` driver to allow access to the High Memory Area (HMA) of 286 (or later) systems.
+In addition, it can also be used on 386 class systems, although without benefiting from the 386 CPU enhancements.
+
+Likewise, the **/386** branded versions can also be used on 8086/8088 or 286 systems, by starting Windows using `WIN86.COM` instead of `WIN386.EXE`.
+Although without benefiting from the 386 CPU specific enhancements.
+
 ## Windows 2.01
 Released on September 7, 1987 as **Windows/386 2.01**.
 It was an early release, specific to the then-new Compaq Deskpro 386.
@@ -149,7 +159,7 @@ C:\WIN386\WIN86.COM
 GOTO END
 
 :WIN386
-ECHO Starting Windows/386 2.x in 8086 mode
+ECHO Starting Windows/386 2.x in 8086 mode with PS/2 mouse
 SET PATH=%PATH%;C:\WIN386
 C:\WIN386\WIN86.COM
 GOTO END
@@ -225,7 +235,7 @@ SETUP
 
 ---
 # Video
-The best possible video option for Windows 2.x is VGA 640x480 in 16 colours.
+By default, the best possible video option for Windows 2.x is VGA 640x480 in 16 colours.
 
 While there are no Windows 2.x drivers for any of SVGA adapters that DOSBox Staging emulates, there is a [patch available](http://www.seasip.info/DOS/Win1/win2vesa.html) that can convert the Windows 2.x VGA or EGA driver to VESA 800x600 in 16 colours.
 
@@ -259,9 +269,7 @@ Also the work-around available in later Windows versions to print to a file does
 ---
 # Known issues
 ## Running Windows 2.x SETUP
-Some versions of `SETUP` seems to have a bug, where even if all installation files are on the HDD in a folder (e.g., `C:\INSTALL`), the installation will fail to find the files from for instance, the "Microsoft Windows Write and VM-Control Disk", and will ask for the disk to be inserted.
-If this happens, exit the `SETUP` program with CTRL-X, `IMGMOUNT` the appropriate disk image on A: before running `SETUP` again, and point the installer to it when it asks for the disk.
-This seems to happen with either the last, or second-to-last disk of the set.
+Some versions of `SETUP` seems to have a bug, where even if all installation files are on the HDD in a folder (e.g., `C:\INSTALL`), the installation will fail to find the files from for instance, the "Microsoft Windows Write and VM-Control Disk", and will ask for the disk to be inserted. The work-around here is to use something like `SUBST A C:\INSTALL` to make the installation directory contents available on the A: drive.
 
 ## Running Windows 2.x from DOSBox Staging
 - Windows/386 2.x versions can only be run in 8086 mode. This means launching Windows using `win86.com`. Trying to use `win386.exe` will result in an "Error: Unsupported DOS version" message.
