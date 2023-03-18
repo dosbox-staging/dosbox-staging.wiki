@@ -9,7 +9,7 @@
     - [mt32emu (LA)](#mt32emu-la)
 - Configuration
   - [FluidSynth](#fluidsynth)
-    - [Soundfonts](#soundfonts)
+    - [SoundFonts](#soundfonts)
       - [Creative](#creative)
     - [Output Levels](#fluidsynth-output-levels)
   - [mt32emu](#mt32emu)
@@ -26,7 +26,7 @@ The digital equivalent of sheet music, MIDI (acronym for **M**usical **I**nstrum
 
 _A file format that stores and exchanges the data is also defined. Advantages of MIDI include small file size, ease of modification and manipulation and a wide choice of electronic instruments and synthesizer or digitally-sampled sounds. A MIDI recording of a performance on a keyboard could sound like a piano or other keyboard instrument; however, since MIDI records the messages and information about their notes and not the specific sounds, this recording could be changed to many other sounds, ranging from synthesized or sampled guitar or flute to full orchestra. A MIDI recording is not an audio signal, as with a sound recording made with a microphone._ -- [[Wikipedia](https://en.wikipedia.org/wiki/MIDI)]
 
-Comparison of software emulation to real hardware is hardly accurate and in some cases impossible to achieve.  Some software emulation can sound perfectly accurate for one MIDI track where other tracks it is completely wrong.  Soundfonts are not fully an accurate representation of the hardware it tries to replicate due to hardware having different features than the typical software emulation can currently interpret.  At best, we can appreciate the efforts by many communities to make good quality sounding comparisons.  Some software is better tuned than others in different capability, there is much research and comparison to gloss over here when talking about software MIDI emulation.
+Comparison of software emulation to real hardware is hardly accurate and in some cases impossible to achieve.  Some software emulation can sound perfectly accurate for one MIDI track where other tracks it is completely wrong.  SoundFonts are not fully an accurate representation of the hardware it tries to replicate due to hardware having different features than the typical software emulation can currently interpret.  At best, we can appreciate the efforts by many communities to make good quality sounding comparisons.  Some software is better tuned than others in different capability, there is much research and comparison to gloss over here when talking about software MIDI emulation.
 
 [[Top]]
 
@@ -64,7 +64,7 @@ Compared to other DOSBox forks, DOSBox Staging's FluidSynth audio is mixed inter
 
 Compared to other FluidSynth patches, DOSBox Staging:
 
-* Improves soundfont loading.
+* Improves SoundFont loading.
 * Manages FluidSynth settings in it's own `.conf` section with better documentation and entries more in-line with rest of `.conf` file.
 * Uses a stack-allocated buffer for transferring samples to mixer (other DOSBox channels using signed 16-bit samples do the same). This should prevent some cache trashing and prevents alignment issues.
 * Brought back the copyright statement on top of the file + SPDX identifier, because it's important.
@@ -86,7 +86,7 @@ DOSBox Staging now comes with [mt32emu] built-in by default. Yet to use that syn
 
 FluidSynth support is enabled in DOSBox Staging by default, however you will need to edit your config file to tune the following sections with your preferred [soundfont]. 
 
-**Tip**: thanks to the layering approach of DOSBox [configuration files], you can pick one specific soundfont per game.
+**Tip**: thanks to the layering approach of DOSBox [configuration files], you can pick one specific SoundFont per game.
 
 <details>
   <summary>Click to expand!</summary>
@@ -100,7 +100,7 @@ soundfont = /path to/soundfont.sf2
 ```
 </details>
 
-The path can be absolute or relative, if you prefer a custom location of your soundfont collection. You may also place your soundfont files within the `soundfonts` directory within your DOSBox [configuration directory], in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
+The path can be absolute or relative, if you prefer a custom location of your SoundFont collection. You may also place your SoundFont files within the `soundfonts` directory within your DOSBox [configuration directory], in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
 
 Configure your game to use General MIDI (GM) output on **port 330** to start using it.
 
@@ -114,13 +114,13 @@ To find FluidSynth files installed on your system, try this command and delete a
 $ find /usr -name '*fluidsynth*'
 ```
 
-### Soundfonts
+### SoundFonts
 
-Required for General MIDI playback. To put it simply, a soundFont is a library of instrumental sound samples, instructions and parameters which, when loaded by a compatible synthesizer (either implemented in hardware or in software), will dramatically change the sound of MIDI output. It follows that your choice of soundFont can have a noticeable impact on your classic video game experience.
+Required for General MIDI playback. To put it simply, a SoundFont is a library of instrumental sound samples, instructions and parameters which, when loaded by a compatible synthesizer (either implemented in hardware or in software), will dramatically change the sound of MIDI output. It follows that your choice of SoundFont can have a noticeable impact on your classic video game experience.
 
-_All listed soundfonts are "ok" for personal use. Soundfonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself._
+_All listed SoundFonts are "ok" for personal use. SoundFonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself._
 
-_Recommended soundfonts are with gaming in mind._
+_Recommended SoundFonts are with gaming in mind._
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Packages
 |--                   | :---:     |--                                          | :---: |    :---:    |--
@@ -171,12 +171,13 @@ _Recommended soundfonts are with gaming in mind._
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
 [Trevor0402's SC-55]: https://www.doomworld.com/forum/topic/118828-the-most-accurate-sc-55-soundfont-out-now/
 
+You can also download most of the above SoundFonts from this [Internet Archive collection](https://archive.org/download/free-soundfonts-sf2-2019-04).
 
-For more soundfonts, the [SynthFont website] maintains a meta-list of download pages.
+For more SoundFonts, the [SynthFont website] maintains a meta-list of download pages.
 
 ### Creative
 
-These Creative Soundfonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([`dosbox-staging.conf`]).
+These Creative SoundFonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([`dosbox-staging.conf`]).
 
 The sample recordings are numbered and here is the description:
 
@@ -209,7 +210,7 @@ Also available:
 
 Some games provide a volume adjustment while others use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
 
-When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). You can ignore this information if you're happy with the level, or it might help you further tune your soundfont levels (especially if you're trying many different soundfonts). 
+When you exit a MIDI game, the console output will indicate the maximum MIDI level and recommend any attenuation or amplification percentages (if the volume was excessively low or high). You can ignore this information if you're happy with the level, or it might help you further tune your SoundFont levels (especially if you're trying many different SoundFonts). 
 
 [[Top]]
 
