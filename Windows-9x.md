@@ -69,4 +69,6 @@ Swapping causes page faults - those are currently not handled properly and can c
 
 >> <img src="https://user-images.githubusercontent.com/9662095/199598219-9d39a303-cda6-4e3d-8e88-2f7ad73e3e9b.png" height="300">
 
-10. We recommend you to disable your startup programs, by either removing them inside the startup folder or inside the individual programs themselves. This decreases the possibility of errors when your system is booting.
+10. We recommend you to disable the swap file under Start Menu > Settings > Control Panel > System Settings. Swapping may cause crashes and disabling it may improve stability.
+
+11. We recommend you to disable your startup programs, by either removing them inside the startup folder or inside the individual programs themselves. This decreases the possibility of errors when your system is booting.
