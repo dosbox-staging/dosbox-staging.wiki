@@ -103,6 +103,10 @@ EXIT
 ```
 </details>
 
+* Run `+win31.conf` again to see Windows 3.1 in all its glory.
+
+![win31-desktop]
+
 [[Top]]
 
 ---
@@ -431,11 +435,11 @@ The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 
 # Running Windows in high resolutions
 
-![Win3.11 high resolution mode]
+![win31-hires]
 
 ****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
 
-**NOTE**: These instructions use the S3 Vision 964 drivers, which work with the emulated S3 Trio64 provided by DOSBox Staging. Do not try to use actual S3 Trio64 drivers at this point, as that part of the emulation is currently incomplete.
+**Note**: These instructions use the S3 Vision 964 drivers, which work with the emulated S3 Trio64 provided by DOSBox Staging. Do not try to use actual S3 Trio64 drivers at this point, as that part of the emulation is currently incomplete.
 
 First you need to make sure the DOSBox Staging is configured for emulating the S3 graphics adapter - the configuration file should contain:
 
@@ -477,11 +481,9 @@ Now complete the installation and exit the Windows setup program by pressing ENT
 
 Run Windows by typing `WIN`.
 
-
 [[Top]]
 
 ---
-
 [Top]: Windows-3.1x
 [Dominus']: https://www.vogons.org/viewtopic.php?t=9405
 [dosbox-staging.conf]: Config-file-examples#global-config-file
@@ -492,7 +494,8 @@ Run Windows by typing `WIN`.
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
-[Win3.11 high resolution mode]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
+[win31-desktop]: https://user-images.githubusercontent.com/8100500/226614621-7fc536de-c2d9-44f3-9066-5c9652bee09c.png
+[win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
 [Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
 [Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
 [Winsetup driver directory]: https://user-images.githubusercontent.com/48332137/205486068-452beae5-968c-4e67-9f12-05d3aca27862.png
