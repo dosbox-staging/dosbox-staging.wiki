@@ -25,7 +25,6 @@
 
 ### Audio
 * [16-bit Audio Games](16-bit-Audio-Games)
-* [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
 * [Configuration Recommendations](Audio-configuration-recommendations)
 * [GUS Enhancements](Gravis-UltraSound-Enhancements)
 * [MIDI](MIDI)
@@ -41,6 +40,7 @@
 * [Sound](Sound-issues)
 
 ### Dev
+* [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
 * [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
 * [Development Tools](Development-tools)
 * [Intel Compiler Tips](Intel-Compiler-Tips)
