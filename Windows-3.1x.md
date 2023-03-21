@@ -2,72 +2,109 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Running Windows in high resolutions](#running-windows-in-high-resolutions)
+- [Installation](#installation)
 - [Improved mouse driver](#improved-mouse-driver)
 - [Sound card driver installation](#sound-card-driver-installation)
 - [Setting up native networking](#setting-up-native-networking)
 - [Localization remarks](#localization-remarks)
 - [Windows patches and add-ons](#windows-patches-and-add-ons)
+- FAQ
+  - [Running Windows in high resolutions](#running-windows-in-high-resolutions)
 
 </details>
 
 ---
 # Introduction
 
-Windows 3.1x is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released from April 6 1992 to November 8 1993. The series was superseded by the Windows 9x series starting in 1995 with Windows 95.
+Windows 3.1x is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released from April 6 1992 to November 8 1993. Like its predecessors, the Windows 3.1 series ran as a shell on top of MS-DOS, although it does not include the MS-DOS executive shell. Codenamed Janus, Windows 3.1 introduced the TrueType font system as a competitor to Adobe Type Manager. Its multimedia was also expanded, and screensavers were introduced, alongside new software such as Windows Media Player and Sound Recorder. File Manager and Control Panel received tweaks, while Windows 3.1 also saw the introduction of Windows Registry and add-ons. Windows 3.1 remains a 16-bit operating environment, although it can run more RAM. -- [[Wikipedia](https://en.wikipedia.org/wiki/Windows_3.1x)]
 
-The best version of Windows to run with DOSBox Staging is currently Windows for Workgroups 3.11 (as of version 0.78.0). DOSBox Staging versions prior to 0.78.0 did not support the networking feature of Windows for Workgroups 3.11 unless booted into a disk image.
+The recommended version of Windows to run with DOSBox Staging is Windows for Workgroups 3.11 (WFW3.11 in short). This version includes all applications and drivers required for business or gaming purposes. 
+
+**Note**: DOSBox Staging prior to **0.78.0** did not support networking features of Windows for Workgroups 3.11 unless booted into a disk image.
 
 [[Top]]
 
 ---
-# Running Windows in high resolutions
+# Installation
 
-![Windows 3.11 running in high resolution mode.](https://anttipeltola.eu/pics/winhighres1.png)
+Nowadays installing Windows 3.1 is quite easy and fast which was definitely not the case back in the Operating System (OS) came out. There are plenty of excellent guides online to proceed with a clean installation (a must read is the one from [DOSBox-X] as well as [Dominus']). Therefore we will not reinvent the wheel and assume the reader followed the naming conventions and directories structure described in [Get Started].
 
-****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
+The most important is to keep Windows in its own folder to not mix things up. This will also be much cleaner and easier to reinstall the OS should something go wrong (disclaimer: it will). 
 
-**NOTE**: These instructions use the S3 Vision 964 drivers, which work with the emulated S3 Trio64 provided by DOSBox Staging. Do not try to use actual S3 Trio64 drivers at this point, as that part of the emulation is currently incomplete.
+* Let's create another directory `win31` next to `games`, `isos`, `maps`, etc.
 
-First you need to make sure the DOSBox Staging is configured for emulating the S3 graphics adapter - the configuration file should contain:
+![staging win31 env]
+
+* Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL`. Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications allowing you to run your softwares (eg. Video For Windows, WinG, Win32S, etc).
+
+* Add a file to your DOS environment named after `+win31.conf`, open it with a text editor and copy/paste the following lines:
+
+<details>
+  <summary>Click to expand</summary>
 
 ```ini
-[dosbox]
-machine  = svga_s3
-vmemsize = 4
+[cpu]
+cycles  = max
+cputype = pentium_slow
+
+[midi]
+mpu401     = intelligent
+mididevice = fluidsynth
+
+[autoexec]
+mount -u c
+mount c /home/user/dosdata/win31
+mount d /home/user/dosdata/games -freesize 1024
+SET PATH=%PATH%;C:\WINDOWS;
+C:
+#WIN
+#EXIT
+```
+</details>
+
+We first check the `C:` drive has _not_ been mounted then we mount `win31` as `C:` and the `games` folder as `D:`. The `cycles = max` parameter is there to ensure a quick installation. One can notice the last two lines have been commented out, this is expected in order to be able to run trough the installation process via DOS. Any other parameters will be applied from your global config file ([dosbox-staging.conf]).
+
+* Run `+win31.conf`:
+
+```console
+$ ./home/user/dosbin/dosbox -conf /home/user/dosdata/+win31.conf
 ```
 
-Do not set `vmemsize` above 4, or else the Windows driver will malfunction.
+* At the `C:\>` prompt, type:
 
-Download the S3 Vision 964 driver for Windows 3.1x from [this link](https://anttipeltola.eu/misc/964141B5.ZIP) (.ZIP).
+```console
+C:\>cd install
+C:\INSTALL\>setup
+```
 
-Uncompress and copy the directory inside your DOSBox directory as `C:\S3_964` for example.
+**Note**: on some international versions, you must run `install.exe` instead of `setup.exe`.
 
-If you are using a localized version of Windows, check the [Driver installation overriding fonts](#driver-installation-overriding-fonts) chapter now.
+The default settings should be just fine. Just make sure the installation directory is `C:\WINDOWS`, that's the most important part. Once the installation is complete click on **Return to DOS** and quit DOSBox Staging either by typing `EXIT` at the prompt or by pressing `Ctrl+F9`.
 
-Go into your Windows directory and type SETUP to run Windows setup program.
+* Edit `+win31.conf` again to remove the `#` from the two last lines:
 
-Use arrow keys to navigate to Display section and press ENTER to continue:
+<details>
+  <summary>Click to expand</summary>
 
-![Windows setup program main screen.](https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png)
+```ini
+[cpu]
+cycles  = max
+cputype = pentium_slow
 
-Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
+[midi]
+mpu401     = intelligent
+mididevice = fluidsynth
 
-![Windows setup program driver selection.](https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png)
-
-Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
-
-![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205486068-452beae5-968c-4e67-9f12-05d3aca27862.png)
-
-Pick desired mode from the list using arrows keys and press ENTER to continue:
-
-![Windows driver bundle display mode selection.](https://user-images.githubusercontent.com/48332137/205486077-80145c5e-940f-472d-8103-8025f523fdaa.png)
-
-Now complete the installation and exit the Windows setup program by pressing ENTER:
-
-![Windows setup program final confirmation.](https://user-images.githubusercontent.com/48332137/205486084-9221937e-017b-475b-a38f-5c33b83b780a.png)
-
-Run Windows by typing `WIN`.
+[autoexec]
+mount -u c
+mount c /home/user/dosdata/win31
+mount d /home/user/dosdata/games -freesize 1024
+SET PATH=%PATH%;C:\WINDOWS;
+C:
+WIN
+EXIT
+```
+</details>
 
 [[Top]]
 
@@ -395,8 +432,71 @@ The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 - installation + drivers overhaul
 - Dark Seed 2 > https://www.vogons.org/viewtopic.php?t=20814
 
+# Running Windows in high resolutions
+
+![Win3.11 high resolution mode]
+
+****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
+
+**NOTE**: These instructions use the S3 Vision 964 drivers, which work with the emulated S3 Trio64 provided by DOSBox Staging. Do not try to use actual S3 Trio64 drivers at this point, as that part of the emulation is currently incomplete.
+
+First you need to make sure the DOSBox Staging is configured for emulating the S3 graphics adapter - the configuration file should contain:
+
+```ini
+[dosbox]
+machine  = svga_s3
+vmemsize = 4
+```
+
+Do not set `vmemsize` above 4, or else the Windows driver will malfunction.
+
+Download the [S3 Vision 964 driver] for Windows 3.1x (.ZIP).
+
+Uncompress and copy the directory inside your DOSBox directory as `C:\S3_964` for example.
+
+If you are using a localized version of Windows, check the [Driver installation overriding fonts] chapter now.
+
+Go into your Windows directory and type SETUP to run Windows setup program.
+
+Use arrow keys to navigate to Display section and press ENTER to continue:
+
+![Winsetup main screen]
+
+Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
+
+![Winsetup driver selection]
+
+Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
+
+![Winsetup driver directory]
+
+Pick desired mode from the list using arrows keys and press ENTER to continue:
+
+![Winsetup driver display selection]
+
+Now complete the installation and exit the Windows setup program by pressing ENTER:
+
+![Winsetup final confirmation]
+
+Run Windows by typing `WIN`.
+
+
 [[Top]]
 
 ---
 
 [Top]: Windows-3.1x
+[Dominus']: https://www.vogons.org/viewtopic.php?t=9405
+[dosbox-staging.conf]: Config-file-examples#global-config-file
+[DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
+[Driver installation overriding fonts]: #driver-installation-overriding-fonts
+[Get Started]: Get-Started
+[S3 Vision 964 driver]: https://anttipeltola.eu/misc/964141B5.ZIP
+[staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
+
+[Win3.11 high resolution mode]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
+[Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
+[Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
+[Winsetup driver directory]: https://user-images.githubusercontent.com/48332137/205486068-452beae5-968c-4e67-9f12-05d3aca27862.png
+[Winsetup driver display selection]: https://user-images.githubusercontent.com/48332137/205486077-80145c5e-940f-472d-8103-8025f523fdaa.png
+[Winsetup final confirmation]: https://user-images.githubusercontent.com/48332137/205486084-9221937e-017b-475b-a38f-5c33b83b780a.png
