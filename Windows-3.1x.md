@@ -45,16 +45,10 @@ The most important is to keep Windows in its own folder to not mix things up. Th
 ```ini
 [cpu]
 cycles  = max
-cputype = pentium_slow
-
-[midi]
-mpu401     = intelligent
-mididevice = fluidsynth
 
 [autoexec]
 mount -u c
 mount c /home/user/dosdata/win31
-mount d /home/user/dosdata/games -freesize 1024
 SET PATH=%PATH%;C:\WINDOWS;
 C:
 #WIN
@@ -62,7 +56,7 @@ C:
 ```
 </details>
 
-We first check the `C:` drive has _not_ been mounted then we mount `win31` as `C:` and the `games` folder as `D:`. The `cycles = max` parameter is there to ensure a quick installation. One can notice the last two lines have been commented out, this is expected in order to be able to run trough the installation process via DOS. Any other parameters will be applied from your global config file ([dosbox-staging.conf]).
+We first check the `C:` drive has _not_ been mounted then we mount `win31` as `C:`. The `cycles = max` parameter is there to ensure a quick installation. One can notice the last two lines have been commented out, this is expected in order to be able to run trough the installation process via DOS. Any other parameters will be applied from your global config file ([dosbox-staging.conf]).
 
 * Run `+win31.conf`:
 
@@ -83,7 +77,8 @@ C:\INSTALL\>setup
 
 The default settings should be just fine. Just make sure the installation directory is `C:\WINDOWS`, that's the most important part. Once the installation is complete click on **Return to DOS** and quit DOSBox Staging either by typing `EXIT` at the prompt or by pressing `Ctrl+F9`.
 
-* Edit `+win31.conf` again to remove the `#` from the two last lines:
+* Edit `+win31.conf` again to remove the `#` from the two last lines. Also let's add the `games` folder as `D:` as well as General MIDI both for gaming purpose. The `cputype = pentium_slow` parameter is required for some games to run. The other parameters will be applied from your global config file ([dosbox-staging.conf]).
+
 
 <details>
   <summary>Click to expand</summary>
