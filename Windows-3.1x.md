@@ -362,6 +362,7 @@ The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.
 
 [[Top]]
 
+---
 ## Windows patches and add-ons
 
 The following official patches are recommended to be installed:
@@ -379,6 +380,18 @@ The following official Microsoft Windows 3.1x add-ons are recommended:
 The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 - Adobe Acrobat Reader v3.01
 - Apple QuickTime v2.1.2
+
+[[Top]]
+
+---
+## FAQ (WIP)
+
+- install cdda
+- error 21 (pentium_slow)
+- waveout failed
+- win : 
+- runexit/runexitw
+- installation + drivers overhaul
 
 [[Top]]
 
