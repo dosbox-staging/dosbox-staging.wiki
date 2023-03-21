@@ -123,7 +123,7 @@ C:\>i:
 I:\>
 ```
 
-**Note**: this file overrides parameters from the _**global**_ config file ([`dosbox-staging.conf`]) like the `max =` setting. Value(s) from the _**local**_ config will always takes precedence over _**global**_. If a parameter is not specified in the _**local**_ config then value from the _**global**_ will be used instead. The Sound Blaster 16 sound card will therefore be enabled as it's being set by the _**global**_ file. No need to enable it again in the _**local**_ config.
+**Note**: this file overrides parameters from the _**global**_ config file ([`dosbox-staging.conf`]) like the `max =` setting. Value(s) from the _**local**_ config will always takes precedence over _**global**_. If a parameter is not specified in the _**local**_ config then value from the _**global**_ will be used instead. The [Sound Blaster 16] sound card will therefore be enabled as it's being set by the _**global**_ file. No need to enable it again in the _**local**_ config.
 
 Now let's run our DOS console to install [Command & Conquer]. To do so, simply type in the following command:
 
@@ -137,7 +137,7 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/+dosbox.conf
 ---
 # Install a game
 
-If everything goes well, you should be at the famous DOS prompt, `C:\>` where DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with Sound Blaster 16 for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by [`dosbox-staging.conf`] which are:
+If everything goes well, you should be at the famous DOS prompt, `C:\>` where DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with [Sound Blaster 16] for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by [`dosbox-staging.conf`] which are:
 
 ```ini
 sbtype  = sb16
@@ -161,7 +161,7 @@ Autocompletion is available and should work most of the time hence no need to ty
 
 **Note**: MS-DOS is **not case-sensitive**. Therefore commands such as [`DIR`] can be typed as `DIR`, `Dir`, or `dir`.
 
-During installation you will have to pick a soundcard. Don't rely on the Autodetect feature and pick the Sound Blaster 16 whenever you are offered the choice. You should hear sound effects and music which confirms everything works as intended. Then you'll have to tell the installation program where to copy files over. Specify a directory under the `C:` drive like `c:\comcon` for instance. Once installation is completed exit the program.
+During installation you will have to pick a soundcard. Don't rely on the Autodetect feature and pick the [Sound Blaster 16] whenever you are offered the choice. You should hear sound effects and music which confirms everything works as intended. Then you'll have to tell the installation program where to copy files over. Specify a directory under the `C:` drive like `c:\comcon` for instance. Once installation is completed exit the program.
 
 You can launch the game already if you can't wait by typing `c&c` at the `C:\>` prompt. Yet it would be wiser to go one step further to automate things a bit. This will ensure you won't have to mount or to type the same commands every time you want to play a game.
 
@@ -223,6 +223,7 @@ contains plenty of useful information.
 [MIDI]: MIDI
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
+[Sound Blaster 16]: Sound-Cards#sound-blaster-16
 [Top]: Get-Started
 [`U:` drive]: Add-Utilities#u-drive
 [utilities]: Add-Utilities
