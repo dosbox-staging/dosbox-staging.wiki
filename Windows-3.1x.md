@@ -494,7 +494,8 @@ Run Windows by typing `WIN`.
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
-[win31-desktop]: https://user-images.githubusercontent.com/8100500/226614621-7fc536de-c2d9-44f3-9066-5c9652bee09c.png
+[win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
+[win31-desktop-s3]: https://user-images.githubusercontent.com/8100500/226614621-7fc536de-c2d9-44f3-9066-5c9652bee09c.png
 [win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
 [Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
 [Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
