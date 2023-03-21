@@ -389,9 +389,11 @@ The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 - install cdda
 - error 21 (pentium_slow)
 - waveout failed
+- opengl vs openglnb
 - win : 
 - runexit/runexitw
 - installation + drivers overhaul
+- Dark Seed 2 > https://www.vogons.org/viewtopic.php?t=20814
 
 [[Top]]
 
