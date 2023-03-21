@@ -27,7 +27,7 @@ The recommended version of Windows to run with DOSBox Staging is Windows for Wor
 ---
 # Installation
 
-Nowadays installing Windows 3.1 is quite easy and fast which was definitely not the case back in the Operating System (OS) came out. There are plenty of excellent guides online to proceed with a clean installation (a must read is the one from [DOSBox-X] as well as [Dominus']). Therefore we will not reinvent the wheel and assume the reader followed the naming conventions and directories structure described in [Get Started].
+Nowadays installing Windows 3.1 is a quick and easy task which was definitely not the case back when the Operating System (OS) came out. There are plenty of excellent guides online to proceed with a clean installation (eg. the one from [DOSBox-X] and [Dominus']). Therefore we will not reinvent the wheel and assume the reader followed the naming conventions and directories structure described in [Get Started].
 
 The most important is to keep Windows in its own folder to not mix things up. This will also be much cleaner and easier to reinstall the OS should something go wrong (disclaimer: it will). 
 
@@ -78,6 +78,8 @@ C:\INSTALL\>setup
 ```
 
 **Note**: on some international versions, you must run `install.exe` instead of `setup.exe`.
+
+![winsetup]
 
 The default settings should be just fine. Just make sure the installation directory is `C:\WINDOWS`, that's the most important part. Once the installation is complete click on **Return to DOS** and quit DOSBox Staging either by typing `EXIT` at the prompt or by pressing `Ctrl+F9`.
 
@@ -494,6 +496,7 @@ Run Windows by typing `WIN`.
 [S3 Vision 964 driver]: https://anttipeltola.eu/misc/964141B5.ZIP
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 
+[winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 [Win3.11 high resolution mode]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
 [Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
 [Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
