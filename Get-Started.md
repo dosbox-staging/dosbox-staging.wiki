@@ -8,7 +8,7 @@
   - [Create a DOS console](#create-a-dos-console)
 - [Install a game](#install-a-game)
 - [`[autoexec]` section](#autoexec-section)
-- [Going further](#going-further)
+- [Next steps](#next-steps)
 
 </details>
 
@@ -197,16 +197,15 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
 [[Top]]
 
 ---
-# Going further
-This tutorial covers the basics of configuring DOSBox Staging for running a game. It gives you recommendations on how to properly organize your DOS environment to keep it clean and easy-to-maintain. Should you want to add more games or applications, all you have to do is to create a new `.conf` file next to the two created above and add lines to tell DOSBox Staging how to run it. Don't forget to override any settings from the **global** config file ([`dosbox-staging.conf`]) to enforce a specific value.
+# Next steps
 
-To go further you could try adding extra [utilities] or check [DOS/32A] extender (which works fine with [Command & Conquer]). Also you might need to assign some keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device. Last be sure to check the [FAQ] which
-contains plenty of useful information.
+This tutorial covers the basics of configuring DOSBox Staging for running a single game. It gives you recommendations on how to properly organize your DOS environment to keep it clean and easy to maintain. Should you want to add more games or applications, all you have to do is to create anpother `.conf` file next to the two created above and add a few lines to tell DOSBox Staging how to run it. Don't forget to override any settings from the **global** config file ([`dosbox-staging.conf`]) to enforce a specific value.
+
+To go further you could add extra [utilities] or learn more about the [DOS/32A] extender (works fine with [Command & Conquer]). You may assign keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device to improve your gaming experience. There are also [Shaders] to play with. Last, be sure to read the [FAQ] which contains plenty of useful information.
 
 [[Top]]
 
 ---
-
 [8.3 naming convention]: https://en.wikipedia.org/wiki/8.3_filename
 [Command & Conquer]: https://en.wikipedia.org/wiki/Command_%26_Conquer_(1995_video_game)
 [`DIR`]: DOS-commands#dir
@@ -223,6 +222,7 @@ contains plenty of useful information.
 [MIDI]: MIDI
 [not take too long]: Games-issues#installsetup-process-takes-forever
 [Retropie]: https://retropie.org.uk/
+[Shaders]: Shaders
 [Sound Blaster 16]: Sound-Cards#sound-blaster-16
 [Top]: Get-Started
 [`U:` drive]: Add-Utilities#u-drive
