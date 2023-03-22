@@ -3,8 +3,13 @@
 
 - [Introduction](#introduction)
 - [Installation](#installation)
-- [Improved mouse driver](#improved-mouse-driver)
-- [Sound card driver installation](#sound-card-driver-installation)
+- Drivers (required)
+  - [Display](#display)
+  - [Sound](#sound)
+- Drivers (optional)
+  - [Gravis UltraSound](#gravis-ultraSound)
+  - [MIDI](#midi)
+  - [Mouse (improved driver)](#mouse-improved-driver)
 - [Setting up native networking](#setting-up-native-networking)
 - [Localization remarks](#localization-remarks)
 - [Windows patches and add-ons](#windows-patches-and-add-ons)
@@ -27,17 +32,17 @@ The recommended version of Windows to run with DOSBox Staging is Windows for Wor
 ---
 # Installation
 
-Nowadays installing Windows 3.1 is a quick and easy task which was definitely not the case back when the Operating System (OS) came out. There are plenty of excellent guides online to proceed with a clean installation (eg. the one from [DOSBox-X] and [Dominus']). Therefore we will not reinvent the wheel and assume the reader followed the naming conventions and directories structure described in [Get Started].
+Installing Windows 3.1 is a quick and easy task nowadays. It was definitely not the case back when the Operating System came out. There are plenty of excellent guides online to proceed with a clean installation (eg. from [DOSBox-X] and [Dominus']). Therefore we will not reinvent the wheel and assume the reader followed the naming conventions and directories structure described in [Get Started].
 
-The most important is to keep Windows in its own folder to not mix things up. This will also be much cleaner and easier to reinstall the OS should something go wrong (disclaimer: it will). 
+The most important is to keep Windows in its own folder to not mix things up with your other existing DOS environment. It will be much easier to reinstall the OS should something go wrong (disclaimer: it will).
 
-* Let's create another directory `win31` next to `games`, `isos`, `maps`, etc.
+* Let's create the directory `win31` next to `games`, `isos`, `maps`, etc.
 
 ![staging win31 env]
 
-* Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL`. Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications allowing you to run your softwares (eg. Video For Windows, WinG, Win32S, etc).
+* Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL` (it's safe to overwrite any files). Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications for running your softwares (eg. Video For Windows, WinG, Win32S, etc).
 
-* Add a file to your DOS environment named after `+win31.conf`, open it with a text editor and copy/paste the following lines:
+* Add a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
 
 <details>
   <summary>Click to expand</summary>
@@ -56,7 +61,7 @@ C:
 ```
 </details>
 
-We first check the `C:` drive has _not_ been mounted then we mount `win31` as `C:`. The `cycles = max` parameter is there to ensure a quick installation. One can notice the last two lines have been commented out, this is expected in order to be able to run trough the installation process via DOS. Any other parameters will be applied from your global config file ([dosbox-staging.conf]).
+The `cycles = max` parameter is there to ensure a quick installation. Then we check the `C:` drive has _not_ been mounted already and we mount `win31` as `C:`. One can notice the last two lines have been commented out, this is expected in order to be able to run trough the installation process via DOS console. Remember that any other parameters will be applied based on your global config file ([dosbox-staging.conf]).
 
 * Run `+win31.conf`:
 
@@ -71,13 +76,13 @@ C:\>cd install
 C:\INSTALL\>setup
 ```
 
-**Note**: on some international versions, you must run `install.exe` instead of `setup.exe`.
+**Note**: on some international versions, you must run `install` instead of `setup`.
 
 ![winsetup]
 
-The default settings should be just fine. Just make sure the installation directory is `C:\WINDOWS`, that's the most important part. Once the installation is complete click on **Return to DOS** and quit DOSBox Staging either by typing `EXIT` at the prompt or by pressing `Ctrl+F9`.
+The default settings are just fine yet make sure the installation directory is `C:\WINDOWS`, that's the most important part. Once the installation is complete click on **Return to DOS** and quit DOSBox Staging either by typing `EXIT` at the prompt or by pressing `Ctrl+F9`.
 
-* Edit `+win31.conf` again to remove the `#` from the two last lines. Also let's add the `games` folder as `D:` as well as General MIDI both for gaming purpose. The `cputype = pentium_slow` parameter is required for some games to run. The other parameters will be applied from your global config file ([dosbox-staging.conf]).
+* Edit `+win31.conf` again to remove the `#` from the two last lines. Also let's mount the `games` folder as `D:` and enable [MIDI] both for gaming purpose (a SoundFont has been set in [dosbox-staging.conf]). The `cputype = pentium_slow` parameter is required for some games to run. Any other parameters from your global config file ([dosbox-staging.conf]) will be applied.
 
 
 <details>
@@ -110,126 +115,71 @@ EXIT
 [[Top]]
 
 ---
-# Improved mouse driver
+# Drivers (required)
+## Sound
 
-**Note: full support of this driver is implemented from DOSBox Staging 0.80.0 onward.**
+First of all, make sure DOSBox Staging is configured for Sound Blaster 16. Check your global config file ([dosbox-staging.conf]):
 
-Mouse drivers bundled with Windows have some disadvantages:
-- they don't play well with seamless mouse capture settings
-- they don't support the mouse wheel
+```ini
+[sblaster]
+sbtype = sb16
+```
 
-Both problems can be addressed by installing a 3rd party mouse driver - it is recommended to use the one from the VBADOS package by **@javispedro**. The guide was written using release 0.63 of this driver, but it is likely to stay relevant for future versions. It assumes DOS is NOT booted from a disk image, such that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package.
+Get the Windows 3.1x [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3MB. This is the basic and **recommended** SB16 driver in English. There is an updated multi-language version which can be installed from Windows 3.1 directly referenced as [Sound Blaster 16/32/A64/A64G/A64G2] around 350MB in size. 
 
-First you need to download the VBADOS mouse driver (ZIP archive) from [the project home page](https://git.javispedro.com/cgit/vbados.git/about/).
+* First create a `SB16` folder inside the `DRIVERS` directory and copy all files into it.
+* If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
+* At the DOS `C:\>` prompt go to `C:\DRIVERS\SB16` and type `INSTALL` to start the driver setup program.
+* Press `ENTER` to continue.
 
-Uncompress and copy the directory inside your DOSBox directory as `C:\VBADOS` for example.
+![SB16 install welcome]
 
-Go into your Windows directory and type SETUP to run the Windows setup program.
+* This guide shows step-by-step installation in _Full Installation_ mode.
 
-Use the arrow keys to navigate to the Mouse section and press ENTER to continue:
+![SB16 install mode]
 
-![Windows setup program driver selection.](https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png)
+* Press `ENTER` (check the Windows directory is correct):
 
-Scroll to the bottom of the the list with the arrow keys, select Other and press ENTER:
+![SB16 install dir]
 
-![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png)
+* DOSBox Staging' default setting for Sound Blaster is **IRQ 7** (not 5) - select the interrupt setting using arrow keys and press `ENTER`:
 
-Type the directory where you uncompressed the driver bundle and press ENTER to continue:
+![SB16 install settings]
 
-![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png)
+* Select `7`, press `ENTER`:
 
-Pick the driver from the list using the arrows keys and press ENTER to continue:
+![SB16 install IRQ]
 
-![Windows driver bundle mouse driver selection.](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
+* If everything is correct, press `ENTER`:
 
-Now complete the installation and exit the Windows setup program by pressing ENTER:
+![SB16 install good settings]
 
-![Windows setup program final confirmation.](https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png)
+* Installer will copy the files and adjust configuration files. At some point you should be asked about a `MIDIMAP.CFG` file. If you are unsure, select `Backup` otherwise go with `Proceed`:
 
-Run Windows by typing `WIN`.
+![SB16 install overwrite]
+
+* Press `ENTER` at the Summary screen:
+
+![SB16 install summary]
+
+**Note**: The `C:\CONFIG.SYS` and `C:\AUTOEXEC.BAT` files, which were created, are not needed. It is safe to move them (altogether with any other `*.B~K` files the installer created) to some backup/storage directory to keep the installation clean.
+
+* No need to restart DOSBox Staging at this point. Start Windows simply by typing `WIN` and if all goes well you should hear the startup sound.
+
+![Program Manager after SB16 install]
+
+* Test SB16 MIDI playback with the Media Player application:
+
+![Program Manager showing Media Player]
+
+* Try `C:\WINDOWS\CANYON.MID`:
+
+![Media Player showing CANYON.MID]
 
 [[Top]]
 
 ---
-# Sound card driver installation
-
-## Sound Blaster 16
-
-Make sure DOSBox Staging is configured for emulating the Sound Blaster 16 card - the configuration file should contain:
-
-```ini
-[sblaster]
-sbtype  = sb16
-```
-
-For improved MIDI output, you may also want to setup a FluidSynth compatible SoundFont - see the [MIDI](https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI) guide.
-
-Get the [Sound Blaster 16 driver](http://www.sierrahelp.com/Utilities/Emulators/DOSBox/3x_InstallSB.html) for Windows 3.1x.
-
-Uncompress and copy all the files inside your DOSBox directory as `C:\SB16INST` for example.
-
-Go into the driver directory and type INSTALL to run the driver setup program.
-
-Press ENTER to continue.
-
-![Sound Blaster 16 driver installer welcome screen](https://user-images.githubusercontent.com/48332137/207125569-a5f48fd5-bb64-4849-86fd-5e56040519bb.png)
-
-This guide shows step-by-step installation using Full Installation mode:
-
-![Sound Blaster 16 driver installer mode selection](https://user-images.githubusercontent.com/48332137/207125937-4aa8fcaf-3008-4b13-b593-3c8640dd5eca.png)
-
-Press ENTER (if the Windows directory is not correct, select it using arrow keys, press enter, and type the correct directory):
-
-![Sound Blaster 16 driver installer directories selection](https://user-images.githubusercontent.com/48332137/207126366-adcb3712-13c9-44f0-ae37-1844c1fe5db9.png)
-
-Default DOSBox setting for the Sound Blaster is IRQ 7, not 5 - select the interrupt setting using arrow keys and press ENTER:
-
-![Sound Blaster 16 driver installer card settings](https://user-images.githubusercontent.com/48332137/207126502-c6e53408-cb81-4157-b8cd-b51c0dd60792.png)
-
-If using default DOSBox settings, select 7 using arrow keys, press ENTER:
-
-![Sound Blaster 16 driver IRQ selection](https://user-images.githubusercontent.com/48332137/207126824-f6ddd3cf-e0fb-4d2c-84f3-d1b0a863d8a2.png)
-
-Only if you are using custom card settings, adjust these parameters. If everything is correct, press ENTER:
-
-![Sound Blaster 16 driver installer card settings](https://user-images.githubusercontent.com/48332137/207127122-11b2e86d-c59b-4ae2-acd8-7b2f4233174d.png)
-
-The installer will start copying files and making configuration changes. At some point it should ask about the MIDIMAP.CFG file.
-Best select Backup here, but Proceed is also OK:
-
-![Sound Blaster 16 driver installer file overwrite](https://user-images.githubusercontent.com/48332137/207127384-2ebf3d86-12ee-4de4-8e34-661ca852b605.png)
-
-Press ENTER here:
-
-![Sound Blaster 16 driver installer summary](https://user-images.githubusercontent.com/48332137/207127653-b1b2d9f8-fa89-40cf-8c78-249e05c7c9d2.png)
-
-The `C:\CONFIG.SYS` and `C:\AUTOEXEC.BAT` files, which were created, are not needed in DOSBox Staging. It is best to move them (together with all the `*.B~K` files the installer created) to some backup/storage directory and keep the installation clean.
-
-You don't have to restart DOSBox at this point - you can start Windows now, and you should hear the welcome sound.
-
-![Program Manager after Sound Blaster 16 driver installation](https://user-images.githubusercontent.com/48332137/207128829-a1a7edaa-8e6f-4b38-8c90-91e45b585b2c.png)
-
-Test the MIDI playback using the Media Player application:
-
-![Program Manager showing Media Player location](https://user-images.githubusercontent.com/48332137/207128651-ad861db3-7b36-4396-a688-00da2a9c2757.png)
-
-Open the `C:\WINDOWS\CANYON.MID` file and play it:
-
-![Media Player showing CANYON.MID location](https://user-images.githubusercontent.com/48332137/207129015-f02ddb75-2097-4062-a175-76b982c05e6b.png)
-
-If you have a FluidSynth compatible SoundFont set up, you can tell Windows to use it instead of OPL3 MIDI synthesis. Go to Control Panel:
-
-![Program Manager showing Control Panel location](https://user-images.githubusercontent.com/48332137/207129568-e7464bf6-0042-441e-b17c-3c7c2bc8c685.png)
-
-Open the MIDI Mapper:
-
-![Control Panel showing MIDI Mapper location](https://user-images.githubusercontent.com/48332137/207129639-04a22bc0-9729-401f-9cc9-90398356a645.png)
-
-And select SB16 All MIDI:
-
-![MIDI Mapper showing SB16 All MIDI setting](https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png)
-
-Play the CANYON.MID file again to test the FluidSynth synthesis.
+# Drivers (optional)
 
 ## Gravis UltraSound
 
@@ -335,7 +285,69 @@ You can now test MIDI sound by playing CANYON.MID from your Windows directory.
 
 The installer creates a `AUTOEXEC.BAT` file - it is not necessary and can be removed. But the `@C:\ULTRASND\ULTRINIT.EXE -dj` line might be needed by DOS games - add it to `[autoexec]` section of the DOSBox Staging configuration file.
 
-If you intend to use Sound Blaster and Gravis UltraSound cards at the same time, you might encounter problems with `ULTRINIT.EXE` unable to locate the card. If this happens, search for ultrinit226a.zip, and use the older `ULTRINIT.EXE` from this archive.
+If you intend to use Sound Blaster and Gravis UltraSound cards at the same time, you might encounter problems with `ULTRINIT.EXE` unable to locate the card. If this happens, search for `ultrinit226a.zip`, and use the older `ULTRINIT.EXE` from this archive.
+
+[[Top]]
+
+---
+## MIDI
+
+For improved MIDI output, first setup a FluidSynth compatible SoundFont or enable MT-32 (refer to the [MIDI] section). Both General MIDI and MT-32 are supported. Once done, you have to configure Windows to use it instead of OPL3 MIDI synthesis. To do so, follow those simple steps.
+
+* Open the **Control Panel**:
+
+![Program Manager showing Control Panel]
+
+* Double-click the **MIDI Mapper**:
+
+![Control Panel showing MIDI Mapper]
+
+* Select **SB16 All MIDI**:
+
+![MIDI Mapper showing SB16 All MIDI]
+
+* Test the setup by playing `C:\WINDOWS\CANYON.MID` with Media Player.
+
+[[Top]]
+
+---
+## Mouse (improved driver)
+
+**Note**: full support of this driver is implemented from DOSBox Staging 0.80.0 onward.
+
+Mouse drivers bundled with Windows have some disadvantages:
+- they don't play well with seamless mouse capture settings
+- they don't support the mouse wheel
+
+Both problems can be addressed by installing a third-party mouse driver - it is recommended to use the one from the VBADOS package by **@javispedro**. The guide was written using release 0.63 of this driver, but it is likely to stay relevant for future versions. It assumes DOS is _NOT_ booted from a disk image, so that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package.
+
+First you need to download the VBADOS mouse driver (ZIP archive) from [the project home page](https://git.javispedro.com/cgit/vbados.git/about/).
+
+Uncompress and copy the directory inside your DOSBox directory as `C:\VBADOS` for example.
+
+Go into your Windows directory and type SETUP to run the Windows setup program.
+
+Use the arrow keys to navigate to the Mouse section and press ENTER to continue:
+
+![Windows setup program driver selection.](https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png)
+
+Scroll to the bottom of the the list with the arrow keys, select Other and press ENTER:
+
+![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png)
+
+Type the directory where you uncompressed the driver bundle and press ENTER to continue:
+
+![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png)
+
+Pick the driver from the list using the arrows keys and press ENTER to continue:
+
+![Windows driver bundle mouse driver selection.](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
+
+Now complete the installation and exit the Windows setup program by pressing ENTER:
+
+![Windows setup program final confirmation.](https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png)
+
+Run Windows by typing `WIN`.
 
 [[Top]]
 
@@ -489,13 +501,35 @@ Run Windows by typing `WIN`.
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
 [Driver installation overriding fonts]: #driver-installation-overriding-fonts
+[MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
 [Get Started]: Get-Started
-[S3 Vision 964 driver]: https://anttipeltola.eu/misc/964141B5.ZIP
-[staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 
+[S3 Vision 964 driver]: https://anttipeltola.eu/misc/964141B5.ZIP
+
+[Sound Blaster 16 driver]: https://github.com/dosbox-staging/dosbox-staging/files/11039394/SB16W3X.ZIP
+[SB16 driver mirror]: http://www.sierrahelp.com/Utilities/Emulators/DOSBox/3x_InstallSB.html
+[Sound Blaster 16/32/A64/A64G/A64G2]: http://www.win3x.org/win3board/ext/win3x/download.php?id=2242
+[SB16 install welcome]: https://user-images.githubusercontent.com/48332137/207125569-a5f48fd5-bb64-4849-86fd-5e56040519bb.png
+[SB16 install mode]: https://user-images.githubusercontent.com/48332137/207125937-4aa8fcaf-3008-4b13-b593-3c8640dd5eca.png
+[SB16 install dir]: https://user-images.githubusercontent.com/48332137/207126366-adcb3712-13c9-44f0-ae37-1844c1fe5db9.png
+[SB16 install settings]: https://user-images.githubusercontent.com/48332137/207126502-c6e53408-cb81-4157-b8cd-b51c0dd60792.png
+[SB16 install IRQ]: https://user-images.githubusercontent.com/48332137/207126824-f6ddd3cf-e0fb-4d2c-84f3-d1b0a863d8a2.png
+[SB16 install good settings]: https://user-images.githubusercontent.com/48332137/207127122-11b2e86d-c59b-4ae2-acd8-7b2f4233174d.png
+[SB16 install overwrite]: https://user-images.githubusercontent.com/48332137/207127384-2ebf3d86-12ee-4de4-8e34-661ca852b605.png
+[SB16 install summary]: https://user-images.githubusercontent.com/48332137/207127653-b1b2d9f8-fa89-40cf-8c78-249e05c7c9d2.png
+[Program Manager after SB16 install]: https://user-images.githubusercontent.com/48332137/207128829-a1a7edaa-8e6f-4b38-8c90-91e45b585b2c.png
+[Program Manager showing Media Player]: https://user-images.githubusercontent.com/48332137/207128651-ad861db3-7b36-4396-a688-00da2a9c2757.png
+[Media Player showing CANYON.MID]: https://user-images.githubusercontent.com/48332137/207129015-f02ddb75-2097-4062-a175-76b982c05e6b.png
+
+[Program Manager showing Control Panel]: https://user-images.githubusercontent.com/48332137/207129568-e7464bf6-0042-441e-b17c-3c7c2bc8c685.png
+[Control Panel showing MIDI Mapper]: https://user-images.githubusercontent.com/48332137/207129639-04a22bc0-9729-401f-9cc9-90398356a645.png
+[MIDI Mapper showing SB16 All MIDI]: https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png
+
+[staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 [win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
 [win31-desktop-s3]: https://user-images.githubusercontent.com/8100500/226614621-7fc536de-c2d9-44f3-9066-5c9652bee09c.png
+
 [win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
 [Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
 [Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
