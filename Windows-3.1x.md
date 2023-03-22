@@ -3,7 +3,7 @@
 
 - [Introduction](#introduction)
 - [Installation](#installation)
-- Drivers (required)
+- Drivers (recommended)
   - [Display](#display)
   - [Sound](#sound)
 - Drivers (optional)
@@ -115,7 +115,7 @@ EXIT
 [[Top]]
 
 ---
-# Drivers (required)
+# Drivers (reommended)
 ## Sound
 
 First of all, make sure DOSBox Staging is configured for Sound Blaster 16. Check your global config file ([dosbox-staging.conf]):
