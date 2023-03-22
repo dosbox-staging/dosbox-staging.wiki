@@ -85,12 +85,14 @@
 | Dungeon Keeper | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earth 2140 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthsiege | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Earthsiege 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthworm Jim | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthworm Jim 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Elder Scrolls: Daggerfall | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Entomorph: Plague of the Darkfall | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Epic Pinball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Eradicator | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Eric the Unready | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -105,9 +107,11 @@
 | Flashback (CD) | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Flying Tigers 2 | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Fun Tracks | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
+| Fury^3 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Future Dimensions | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |  `model = auto (or cm32l)` / Alt name: Voyageurs du Temps |
 | FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Garfield Caught in the Act | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Genewars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Ghostbusters II | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` (+PC speaker for SFX) |
 | Gods | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -155,6 +159,7 @@
 | Magic Carpet 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Magic Pockets | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Man Enough | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Manhole, The: New and Enhanced! | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Mars 3D | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Martian Memorandum | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Master of Magic | ✔️ | ✔️ | ❌ | ❌ | ❌ |
