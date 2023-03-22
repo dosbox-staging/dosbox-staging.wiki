@@ -6,6 +6,7 @@
 
 | Game         |     [MT-32]    | [General MIDI] | "[GUS UltraMID]" | "[GUS Native]" |      CDDA     |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:        |      :---:     |     :---:     |     :---:     |
+| 3-D Ultra Pinball | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | A-IV Network$ | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: C.E.O. |
@@ -35,6 +36,7 @@
 | Battle Isle 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bedlam 2: Absolute Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Bermuda Syndrome | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
 | Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -62,6 +64,7 @@
 | Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Dark Seed 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -70,6 +73,7 @@
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Desert Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Deus | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Robinson's Requiem 2 |
+| Donald in Cold Shadow | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | [Doom I] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Double Dragon III: The Rosetta Stone | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
@@ -115,6 +119,7 @@
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Hexen | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
+| Holiday Island | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Horde | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Humans, The | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Humans 3, The | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
@@ -172,6 +177,7 @@
 | Oh No! More Lemmings (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | [One Must Fall 2097] | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Orion Burger | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Outpost | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Pandora Directive | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Panzer General | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Pete Sampras Tennis 97 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -225,7 +231,9 @@
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | SimCity: Enhanced CD-ROM | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | SimCity 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| SimLife | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Simpsons, The: Bart vs. The Space Mutants | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| SimTown | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Speedball 2: Brutal Deluxe | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with `STARCON.EXE /S:mt32` |
