@@ -3,6 +3,7 @@
 
 - [Introduction](#introduction)
 - [Installation](#installation)
+  - [Windows patches](#windows-patches)
 - Drivers (recommended)
   - [Display](#display)
   - [Sound](#sound)
@@ -10,11 +11,12 @@
   - [Gravis UltraSound](#gravis-ultraSound)
   - [MIDI](#midi)
   - [Mouse (improved driver)](#mouse-improved-driver)
-- [Setting up native networking](#setting-up-native-networking)
-- [Localization remarks](#localization-remarks)
-- [Windows patches and add-ons](#windows-patches-and-add-ons)
+- [Native networking setup](#native-networking-setup)
+- [Gaming](#gaming)
+- Issues
+  - [Code page mismatch](#code-page-mismatch)
+  - [Driver overriding fonts](#driver-overriding-fonts)
 - FAQ
-  - [Running Windows in high resolutions](#running-windows-in-high-resolutions)
 
 </details>
 
@@ -112,10 +114,76 @@ EXIT
 
 ![win31-desktop]
 
+## Windows Patches
+
+The following official patches are recommended to be installed:
+
+- Q85557: updated File Manager for Windows for Workgroups 3.11, fixes Year 2000 problem
+- Q109561 (`WG0974.EXE`): corrects occasional problem with keyboard not responding on Windows for Workgroups 3.11 (no longer needed from DOSBox Staging 0.81.0-alpha onward)
+- Q123087 (`WW1116.EXE`): OLE version 2.03
+- Q124345 (`WW1138.EXE`): bugfixed Calculator for Windows 3.1x
+
 [[Top]]
 
 ---
-# Drivers (reommended)
+# Drivers (recommended)
+
+## Display
+
+Windows 3.1 is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be _1600x1200 at 16-bit colors_. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors. For gaming it is even safer to stick to 256 colors.
+
+These instructions rely on the **S3 Vision 964 driver**. It works fine with the S3 Trio64 card emulated by DOSBox Staging. This driver is therefore truly **recommended for all users**. There are plenty of other S3 drivers available like the official S3 Trio64 drivers. Even if such drivers appear to work fine at first, graphical glitches like in [Indiana Jones and His Desktop Adventures] will occur. There are still parts of the S3 Trio emulation currently unfinished.
+
+First ensure DOSBox Staging is configured for emulating the S3 graphics adapter. Check your global config file ([dosbox-staging.conf]):
+
+```ini
+[dosbox]
+machine  = svga_s3
+vmemsize = 4
+```
+
+**Note**: Do not set `vmemsize` above `4`, or else the Windows driver will malfunction. If you have no intention of running Windows at a high resolution it's fine to ignore the `vmemsize` parameter.
+
+* Download the [S3 Vision 964 driver] ([S3 Vision 964 mirror]) (.ZIP).
+* Uncompress and copy the directory inside your `DRIVERS` directory as `C:\DRIVERS\S3_964` for instance.
+* If you are using a localized version of Windows, check the [Driver overriding fonts] section now.
+* Note: same steps can be performed from Windows 3.1. Double-click the `Main program` folder then `Windows Setup`. Click the `Options` menu and select `Change System Settings`.
+
+![Winsetup sys settings]
+
+* If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
+* At the DOS `C:\>` prompt go to your Windows directory and type `SETUP` (or `INSTALL`) to run the Windows setup program.
+* Use arrow keys to navigate to `Display` section and press `ENTER` to continue:
+
+![Winsetup main screen]
+
+* Scroll to the bottom of the the list with the arrow keys, select `Other` and press `ENTER`:
+
+![Winsetup driver selection]
+
+* Type in the directory where you uncompressed the S3 driver and press `ENTER` to continue:
+
+![Winsetup driver directory]
+
+* Pick desired mode from the list using arrows keys and press `ENTER` to continue (640x480 at 256 colors is a safe bet):
+
+![Winsetup driver display selection]
+
+* Complete the installation and exit the Windows setup program by pressing `ENTER`:
+
+![Winsetup final confirmation]
+
+* Run Windows by typing `WIN`. Notice the blue color from the title bars is now sky blue.
+
+![win31-desktop-s3]
+
+* Windows 3.1 running at 1600x1200 in 16 colors (SF: Small Fonts, LF: Large Fonts):
+
+![win31-hires]
+
+[[Top]]
+
+---
 ## Sound
 
 First of all, make sure DOSBox Staging is configured for Sound Blaster 16. Check your global config file ([dosbox-staging.conf]):
@@ -125,7 +193,9 @@ First of all, make sure DOSBox Staging is configured for Sound Blaster 16. Check
 sbtype = sb16
 ```
 
-Get the Windows 3.1x [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3MB. This is the basic and **recommended** SB16 driver in English. There is an updated multi-language version which can be installed from Windows 3.1 directly referenced as [Sound Blaster 16/32/A64/A64G/A64G2] around 350MB in size. 
+There is an incredible amount of Sound Blaster 16 drivers available. We recommend users to get the following Windows 3.1x [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3MB. This is the basic and **recommended** SB16 driver in English. 
+
+There is an updated multi-language version which can be installed from Windows 3.1 directly referenced as [Sound Blaster 16/32/A64/A64G/A64G2] roughly 350MB in size. Yet go with the recommended version above if you are unsure.
 
 * First create a `SB16` folder inside the `DRIVERS` directory and copy all files into it.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
@@ -183,9 +253,9 @@ Get the Windows 3.1x [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3
 
 ## Gravis UltraSound
 
-If you prefer Gravis Ultrasound, it is also possible to use it with Windows 3.1x. To avoid possible detection problems, it is best to disable the Sound Blaster card, at least for the duration of the driver setup -
+If you prefer Gravis Ultrasound, it is also possible to use it with Windows 3.1. Yet to prevent any detection issues, it is **best to disable the Sound Blaster** card, at least for the duration of the driver setup.
 
-Make sure the DOSBox Staging is not configured for emulating the Sound Blaster 16 card - the configuration file should contain:
+Make sure DOSBox Staging is _not_ configured for emulating any Sound Blaster card. Check your global config file ([dosbox-staging.conf]):
 
 ```ini
 [sblaster]
@@ -193,106 +263,107 @@ sbtype  = none
 oplmode = none
 ```
 
-You also need to enable Gravis UltraSound emulation, as it is disabled by default:
+* Enable Gravis UltraSound emulation (disabled by default):
 
 ```ini
 [gus]
 gus = true
 ```
-Get the Gravis UltraSound driver for Windows 3.1x.
 
-Uncompress and copy all the files inside your DOSBox directory as C:\GUSINST for example.
+* Download the [Gravis UltraSound driver for Windows 3.1] (4.11).
+* Uncompress and copy all the files inside your `DRIVERS` directory as `C:\DRIVERS\GUS` for instance.
+* If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
+* At the DOS `C:\>` prompt go to the driver directory and type `INSTALL` to run the driver setup program.
+* Press `ENTER` to continue:
 
-Go into the driver directory and type INSTALL to run the driver setup program.
+![GUS driver install]
 
-Press ENTER to continue.
+* Select drive (should match `ultradir` value from the `[gus]` section), press `ENTER` to continue:
 
-![Gravis UltraSound driver installer welcome screen](https://user-images.githubusercontent.com/48332137/207701193-3a02cf9b-58ae-4bd6-ab67-f8f00434206a.png)
+![GUS install disc]
 
-Select drive (should match `ultradir` values from `[gus]` section), press ENTER to continue.
+* Make sure the directory is the same as `ultradir`, press `ENTER`:
 
-![Gravis UltraSound driver installer disc selection](https://user-images.githubusercontent.com/48332137/207701436-8c3d7532-a293-4971-92cb-b4f9d12b94ef.png)
+![GUS install dir]
 
-Make sure the directory name is the same as `ultradir`, press ENTER.
+Select `Custom Setup`, press `ENTER`:
 
-![Gravis UltraSound driver installer directory selection](https://user-images.githubusercontent.com/48332137/207701508-fa2db5a9-7244-408d-b864-7b74ff1d3426.png)
+![GUS install type]
 
-Select Custom Setup, press ENTER.
+* Press `ENTER` to continue:
 
-![Gravis UltraSound driver install type selection](https://user-images.githubusercontent.com/48332137/207701938-908e76b8-12f2-4b3d-a7d8-6f71916fea51.png)
+![GUS card search]
 
-Press ENTER to continue.
+* Change `gusirq` (default 5) and `gusdma` (default 3) according to the values of your global config file ([dosbox-staging.conf]). Then press `Test` and `Continue`:
 
-![Gravis UltraSound card search](https://user-images.githubusercontent.com/48332137/207702077-6db3f711-ab39-4fba-b40f-c099f949145b.png)
+![GUS install params]
 
-Change values to match `gusirq` (here 5) and `gusdma` (here 3) values from configuration file, press Test and Continue..
+* Installer performs a card test, it should succeed. Press ENTER:
 
-![Gravis UltraSound driver installer card parameters selection](https://user-images.githubusercontent.com/48332137/207702269-cc8ab1d9-8638-4fbf-898d-37c9e17e93ce.png)
+![GUS install success]
 
-The installer will perform a card test, it should succeed. Press ENTER.
+* Press `ENTER` to start the final test:
 
-![Gravis UltraSound driver installer success](https://user-images.githubusercontent.com/48332137/207702746-364ad757-a2a7-4a62-bc11-5c58d3f58724.png)
+![GUS installer final]
 
-Press ENTER to start the final test.
+* In case of an _NMI failure_, choose `Ignore`:
 
-![Gravis UltraSound driver installer final test](https://user-images.githubusercontent.com/48332137/207702932-64f05b38-1e6f-47f3-b03e-205ce346f5a5.png)
+![GUS install NMI failure]
 
-In case of an NMI failure, choose Ignore.
+* Confirm you want to ignore the warning:
 
-![Gravis UltraSound driver installer NMI failure](https://user-images.githubusercontent.com/48332137/207703028-f0d0bf82-81c4-49f1-b9b4-88ee591ae488.png)
+![GUS install warning]
 
-Confirm you want to ignore the warning.
+* Adjust Windows directory if needed, select `Update`:
 
-![Gravis UltraSound driver installer warning](https://user-images.githubusercontent.com/48332137/207703184-0791c20c-8033-406c-85ac-f8b8a3fa1077.png)
+![GUS install Windir]
 
-Correct the Windows directory if needed, select Update.
+* Select `No` to skip the joystick setup:
 
-![Gravis UltraSound driver installer Windows directory selection](https://user-images.githubusercontent.com/48332137/207703278-01b5ec7b-a211-49d5-9569-c98ee90ff6c1.png)
+![GUS install joystick]
 
-Select No to skip the joystick setup.
+* Press `Update` again.
 
-![Gravis UltraSound driver installer joystick setup](https://user-images.githubusercontent.com/48332137/207703513-b9231b0c-0729-4be8-9316-78401947fbfe.png)
+![GUS install config]
 
-Press Update again.
+* Select `Return to DOS`:
 
-![Gravis UltraSound driver installer configuration selection](https://user-images.githubusercontent.com/48332137/207703657-9c68c469-c72e-44c8-9e9b-e0f8bf4b32b7.png)
+![GUS install finish]
 
-Select Return to DOS.
+* Next time you run Windows, you should hear a startup sound. Confirm creation of the Program Group (select `Yes`):
 
-![Gravis UltraSound driver installer finished](https://user-images.githubusercontent.com/48332137/207703784-07e0b6aa-ebc5-45fc-af04-8b570df0dcc7.png)
+![GUS first Windows startup]
 
-Start Windows now, you should now hear the start-up sound. Confirm creating the Program Manager group (select Yes).
+* The Gravis UltraSound Group should now be available:
 
-![Gravis UltraSound driver first Windows startup](https://user-images.githubusercontent.com/48332137/207704013-fcc0185e-6c9c-412a-85e0-571f24be4b29.png)
+![GUS Program Manager group]
 
-The Program Manager group should now be available:
+* Go to the `Control Panel`:
 
-![Program Manager showing Gravis UltraSound group](https://user-images.githubusercontent.com/48332137/207704142-2bb09208-461c-437c-a6bc-b7c199e1ca8b.png)
+![GUS Program Manager Control Panel]
 
-Go to the Control Panel:
+* Double-click `MIDI Mapper`:
 
-![Program Manager showing Control Panel location](https://user-images.githubusercontent.com/48332137/207704352-09dbc397-a331-4f43-a5c4-f7fd630c831d.png)
+![GUS Control Panel MIDI]
 
-Open the MIDI Mapper:
+* Select `Ultra 1024K`:
 
-![Control Panel showing MIDI mapper location](https://user-images.githubusercontent.com/48332137/207704511-be53d08a-0735-4023-8c84-fa581e357026.png)
+![GUS MIDI Ultra 1024K]
 
-And select Ultra 1024K:
+* Test your setup by playing `CANYON.MID` from your Windows directory via the Media Player.
 
-![MIDI Mapper showing Ultra 1024K setting](https://user-images.githubusercontent.com/48332137/207704522-786ef0a7-c16d-4198-bb57-460cf5026e95.png)
+### Final notes
 
-You can now test MIDI sound by playing CANYON.MID from your Windows directory.
+The installer creates a `AUTOEXEC.BAT` file at the root of `C:`. It is not necessary and can be safely removed. Yet the `@C:\ULTRASND\ULTRINIT.EXE -dj` line might be needed by DOS games. If so simply add the line to the `[autoexec]` section of your configuration file.
 
-The installer creates a `AUTOEXEC.BAT` file - it is not necessary and can be removed. But the `@C:\ULTRASND\ULTRINIT.EXE -dj` line might be needed by DOS games - add it to `[autoexec]` section of the DOSBox Staging configuration file.
-
-If you intend to use Sound Blaster and Gravis UltraSound cards at the same time, you might encounter problems with `ULTRINIT.EXE` unable to locate the card. If this happens, search for `ultrinit226a.zip`, and use the older `ULTRINIT.EXE` from this archive.
+If you intend to use Sound Blaster and Gravis UltraSound cards at the same time, you might encounter problems with `ULTRINIT.EXE` unable to locate the card. If this happens, search for `ultrinit226a.zip`, and use the older `ULTRINIT.EXE` from that archive.
 
 [[Top]]
 
 ---
 ## MIDI
 
-For improved MIDI output, first setup a FluidSynth compatible SoundFont or enable MT-32 (refer to the [MIDI] section). Both General MIDI and MT-32 are supported. Once done, you have to configure Windows to use it instead of OPL3 MIDI synthesis. To do so, follow those simple steps.
+For improved MIDI output, first setup a FluidSynth compatible SoundFont or enable MT-32 (refer to the [MIDI] section). Both General MIDI and MT-32 are supported. Once done, you have to configure Windows to use it instead of OPL3 MIDI synthesis. To do so, follow these simple steps.
 
 * Open the **Control Panel**:
 
@@ -319,50 +390,46 @@ Mouse drivers bundled with Windows have some disadvantages:
 - they don't play well with seamless mouse capture settings
 - they don't support the mouse wheel
 
-Both problems can be addressed by installing a third-party mouse driver - it is recommended to use the one from the VBADOS package by **@javispedro**. The guide was written using release 0.63 of this driver, but it is likely to stay relevant for future versions. It assumes DOS is _NOT_ booted from a disk image, so that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package.
+Both problems can be addressed by installing a third-party mouse driver - it is recommended to use the one from the **VBADOS package** by **@javispedro**. The guide was written using release **0.63** of this driver. Yet it is likely to stay relevant for future versions. It assumes DOS is _NOT_ booted from a disk image, so that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package.
 
-First you need to download the VBADOS mouse driver (ZIP archive) from [the project home page](https://git.javispedro.com/cgit/vbados.git/about/).
+* First you need to download the [VBADOS mouse driver] (.ZIP) from the project home page.
+* Uncompress and copy the directory inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
+* If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
+* At the DOS `C:\>` prompt go to your Windows directory and type `SETUP` (or `INSTALL`) to run the Windows setup program.
+* Use the arrow keys to navigate to the Mouse section and press `ENTER`:
 
-Uncompress and copy the directory inside your DOSBox directory as `C:\VBADOS` for example.
+![VBADOS winsetup driver]
 
-Go into your Windows directory and type SETUP to run the Windows setup program.
+* Scroll to the bottom of the the list with the arrow keys, select `Other` and press `ENTER`:
 
-Use the arrow keys to navigate to the Mouse section and press ENTER to continue:
+![VBADOS winsetup list]
 
-![Windows setup program driver selection.](https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png)
+* Type the directory where you uncompressed the driver and press `ENTER` to continue:
 
-Scroll to the bottom of the the list with the arrow keys, select Other and press ENTER:
+![VBADOS winsetup dir]
 
-![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png)
+* Pick the driver from the list using the arrows keys and press `ENTER`:
 
-Type the directory where you uncompressed the driver bundle and press ENTER to continue:
+![VBADOS winsetup driver select]
 
-![Windows driver bundle directory selection.](https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png)
+* Complete the installation and exit Windows setup program by pressing `ENTER`:
 
-Pick the driver from the list using the arrows keys and press ENTER to continue:
+![VBADOS winsetup final]
 
-![Windows driver bundle mouse driver selection.](https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png)
-
-Now complete the installation and exit the Windows setup program by pressing ENTER:
-
-![Windows setup program final confirmation.](https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png)
-
-Run Windows by typing `WIN`.
+* Run Windows by typing `WIN`.
 
 [[Top]]
 
 ---
-# Setting up native networking
+# Native networking setup
 
-The internet is full of advice how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
+The Internet is full of guides on how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
 
-You need to initialize and start your Windows networking subsystem first. It's not done automatically with Staging but there is a workaround for this.
+You need to initialize and start your Windows networking subsystem first. It's not done automatically with DOSBox Staging but there is a workaround for this.
 
-First you need `DEVICE.COM` that is pulled from late DR-DOS that is available from [this link](https://anttipeltola.eu/misc/files/DEVICE.COM.zip) (.ZIP).
-
-Make a directory for example `C:\CMDTOOLS` and extract `DEVICE.COM` there.
-
-Create a `.BAT` file (eg. `NETSTART.BAT`) in `C:\CMDTOOLS` and copy/paste the following to it:
+* First you need [`DEVICE.COM`] that is pulled from late DR-DOS (.ZIP).
+* Make a directory for example `C:\CMDTOOLS` and extract `DEVICE.COM` there.
+* Create a `.BAT` file (eg. `NETSTART.BAT`) in `C:\CMDTOOLS` and copy/paste the following lines:
 
 ```ini
 @ECHO OFF  
@@ -371,55 +438,12 @@ DEVICE C:\WINDOWS\IFSHLP.SYS
 C:\WINDOWS\NET START  
 ```
 
-Now you just have to run `NETSTART.BAT` to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with `AUTOEXEC.BAT` may cause problems with games like Crusader: No Remorse for example.
+Simply run `NETSTART.BAT` to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with `AUTOEXEC.BAT` may cause problems with games like **Crusader: No Remorse** for instance.
 
 [[Top]]
 
 ---
-# Localization remarks
-
-## Code page mismatch
-
-Sometimes you might want to use DOSBox Staging using a different code page than expected by your version of Windows. It might cause issues with the installer:
-
-![Windows installer complaining about code page mismatch.](https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png)
-
-In such case, you can use the `KEYB` command to set the proper code page before running the installer, for example:
-
-```
-keyb us 437
-```
-
-You can find the list of supported keyboard layout and code pages in the documentation:
-- [list of code pages](https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT)
-- [list of keyboard layouts](https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-keyboard/DOC/LAYOUTS.TXT)
-
-Another possible issue (often happens in localized Windows versions, Windows for Central and Eastern Europe, and possibly others) is Windows trying to upgrade the DOS to add support for missing code page:
-
-![Windows trying to add support for missing code page.](https://user-images.githubusercontent.com/48332137/206917358-0a6c1821-5c02-4021-9d08-979c7aafb9d3.png)
-
-Do not allow this to proceed, it won't work correctly with DOSBox Staging built-in DOS. Click the Exit button (or whatever it is called in your localized version), afterwards remove this tool from the StartUp (might have different name in localized Windows) group:
-
-![Removal of unnecessary tool from the StartUp group.](https://user-images.githubusercontent.com/48332137/206917477-cbac693f-5052-437b-a34c-198a274ff9d5.png)
-
-## Driver installation overriding fonts
-
-Graphics card driver installation often overrides the default Windows fonts and startup logo, leading to issues with localized Windows versions:
-
-![Polish Windows with font issue after driver installation.](https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png)
-
-The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from the `C:\WINDOWS\SYSTEM` directory before attempting to install the driver and restore them afterwards.
-
-[[Top]]
-
----
-## Windows patches and add-ons
-
-The following official patches are recommended to be installed:
-- Q85557 - updated File Manager for Windows 3.11 for Workgroups, fixes Year 2000 problem
-- Q109561 (`WG0974.EXE` file) - corrects occasional problem with keyboard not responding on Windows 3.11 for Workgroups; not needed with DOSBox Staging 0.81.0-alpha
-- Q123087 (`WW1116.EXE` file) - OLE version 2.03
-- Q124345 (`WW1138.EXE` file) - bugfixed Calculator for Windows 3.1x
+# Gaming
 
 The following official Microsoft Windows 3.1x add-ons are recommended:
 - Win32s v1.30 (`WIN32S.ZIP` file) - allows running some 32-bit software, includes FreeCell game
@@ -434,6 +458,45 @@ The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 [[Top]]
 
 ---
+# Issues
+
+## Code page mismatch
+
+Sometimes you might want to use DOSBox Staging using a different code page than expected by your version of Windows. It might cause issues with the installer:
+
+![codepage mismatch]
+
+In such case, you can use the `KEYB` command to set the proper code page before running the installer, for example:
+
+```
+keyb us 437
+```
+
+You can find the list of supported keyboard layout and code pages in the documentation:
+- [list of code pages]
+- [list of keyboard layouts]
+
+Another possible issue (often happens in localized Windows versions, Windows for Central and Eastern Europe, and possibly others) is Windows trying to upgrade DOS to add support for missing code page:
+
+![codepage windows missing support]
+
+**Do not allow this to proceed**, it won't work correctly with DOSBox Staging built-in DOS. Click the Exit button (or whatever it is called in your localized version), afterwards remove this tool from the StartUp Group (might have different name in localized Windows):
+
+![codepage remove tool startup]
+
+[[Top]]
+
+## Driver overriding fonts
+
+Graphics card driver installation often overrides the default Windows fonts and startup logo, leading to issues with localized Windows versions:
+
+![driver override Polish font issue]
+
+The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from the `C:\WINDOWS\SYSTEM` directory before attempting to install the driver and restore them afterwards.
+
+[[Top]]
+
+---
 ## FAQ (WIP)
 
 - install cdda
@@ -442,69 +505,39 @@ The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
 - opengl vs openglnb
 - win : 
 - runexit/runexitw
-- installation + drivers overhaul
 - Dark Seed 2 > https://www.vogons.org/viewtopic.php?t=20814
-
-# Running Windows in high resolutions
-
-![win31-hires]
-
-****Please note: Windows 3.1x is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be 1600x1200 at 16-bit colors. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors.****
-
-**Note**: These instructions use the S3 Vision 964 drivers, which work with the emulated S3 Trio64 provided by DOSBox Staging. Do not try to use actual S3 Trio64 drivers at this point, as that part of the emulation is currently incomplete.
-
-First you need to make sure the DOSBox Staging is configured for emulating the S3 graphics adapter - the configuration file should contain:
-
-```ini
-[dosbox]
-machine  = svga_s3
-vmemsize = 4
-```
-
-Do not set `vmemsize` above 4, or else the Windows driver will malfunction.
-
-Download the [S3 Vision 964 driver] for Windows 3.1x (.ZIP).
-
-Uncompress and copy the directory inside your DOSBox directory as `C:\S3_964` for example.
-
-If you are using a localized version of Windows, check the [Driver installation overriding fonts] chapter now.
-
-Go into your Windows directory and type SETUP to run Windows setup program.
-
-Use arrow keys to navigate to Display section and press ENTER to continue:
-
-![Winsetup main screen]
-
-Scroll to the bottom of the the list with arrow keys, select Other and press ENTER:
-
-![Winsetup driver selection]
-
-Type in the directory where you uncompressed the driver bundle and press ENTER to continue:
-
-![Winsetup driver directory]
-
-Pick desired mode from the list using arrows keys and press ENTER to continue:
-
-![Winsetup driver display selection]
-
-Now complete the installation and exit the Windows setup program by pressing ENTER:
-
-![Winsetup final confirmation]
-
-Run Windows by typing `WIN`.
-
-[[Top]]
 
 ---
 [Top]: Windows-3.1x
+[`DEVICE.COM`]: https://anttipeltola.eu/misc/files/DEVICE.COM.zip
 [Dominus']: https://www.vogons.org/viewtopic.php?t=9405
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
 [Driver installation overriding fonts]: #driver-installation-overriding-fonts
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
 [Get Started]: Get-Started
+[Indiana Jones and His Desktop Adventures]: https://www.vogons.org/viewtopic.php?p=1142282
+[staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
+[win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
+[winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 
-[S3 Vision 964 driver]: https://anttipeltola.eu/misc/964141B5.ZIP
+[codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
+[list of code pages]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT
+[list of keyboard layouts]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-keyboard/DOC/LAYOUTS.TXT
+[codepage windows missing support]: https://user-images.githubusercontent.com/48332137/206917358-0a6c1821-5c02-4021-9d08-979c7aafb9d3.png
+[codepage remove tool startup]: https://user-images.githubusercontent.com/48332137/206917477-cbac693f-5052-437b-a34c-198a274ff9d5.png
+[driver override Polish font issue]: https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png
+
+[S3 Vision 964 driver]: https://github.com/dosbox-staging/dosbox-staging/files/11050083/s3-964-141B5.ZIP
+[S3 Vision 964 mirror]: https://anttipeltola.eu/misc/964141B5.ZIP
+[win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
+[Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
+[Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
+[Winsetup driver directory]: https://user-images.githubusercontent.com/48332137/205486068-452beae5-968c-4e67-9f12-05d3aca27862.png
+[Winsetup driver display selection]: https://user-images.githubusercontent.com/48332137/205486077-80145c5e-940f-472d-8103-8025f523fdaa.png
+[Winsetup final confirmation]: https://user-images.githubusercontent.com/48332137/205486084-9221937e-017b-475b-a38f-5c33b83b780a.png
+[Winsetup sys settings]: https://user-images.githubusercontent.com/8100500/227190249-d8520bc0-5c8b-4524-8400-0b8e981afced.png
+[win31-desktop-s3]: https://user-images.githubusercontent.com/8100500/226614621-7fc536de-c2d9-44f3-9066-5c9652bee09c.png
 
 [Sound Blaster 16 driver]: https://github.com/dosbox-staging/dosbox-staging/files/11039394/SB16W3X.ZIP
 [SB16 driver mirror]: http://www.sierrahelp.com/Utilities/Emulators/DOSBox/3x_InstallSB.html
@@ -521,18 +554,34 @@ Run Windows by typing `WIN`.
 [Program Manager showing Media Player]: https://user-images.githubusercontent.com/48332137/207128651-ad861db3-7b36-4396-a688-00da2a9c2757.png
 [Media Player showing CANYON.MID]: https://user-images.githubusercontent.com/48332137/207129015-f02ddb75-2097-4062-a175-76b982c05e6b.png
 
+[Gravis UltraSound driver for Windows 3.1]: https://github.com/dosbox-staging/dosbox-staging/files/11050341/Gravis.UltraSound.GF1.DOS.Win31.Drivers.4.11.zip
+[GUS driver install]: https://user-images.githubusercontent.com/48332137/207701193-3a02cf9b-58ae-4bd6-ab67-f8f00434206a.png
+[GUS install disc]: https://user-images.githubusercontent.com/48332137/207701436-8c3d7532-a293-4971-92cb-b4f9d12b94ef.png
+[GUS install dir]: https://user-images.githubusercontent.com/48332137/207701508-fa2db5a9-7244-408d-b864-7b74ff1d3426.png
+[GUS install type]: https://user-images.githubusercontent.com/48332137/207701938-908e76b8-12f2-4b3d-a7d8-6f71916fea51.png
+[GUS card search]: https://user-images.githubusercontent.com/48332137/207702077-6db3f711-ab39-4fba-b40f-c099f949145b.png
+[GUS install params]: https://user-images.githubusercontent.com/48332137/207702269-cc8ab1d9-8638-4fbf-898d-37c9e17e93ce.png
+[GUS install success]: https://user-images.githubusercontent.com/48332137/207702746-364ad757-a2a7-4a62-bc11-5c58d3f58724.png
+[GUS installer final]: https://user-images.githubusercontent.com/48332137/207702932-64f05b38-1e6f-47f3-b03e-205ce346f5a5.png
+[GUS install NMI failure]: https://user-images.githubusercontent.com/48332137/207703028-f0d0bf82-81c4-49f1-b9b4-88ee591ae488.png
+[GUS install warning]: https://user-images.githubusercontent.com/48332137/207703184-0791c20c-8033-406c-85ac-f8b8a3fa1077.png
+[GUS install Windir]: https://user-images.githubusercontent.com/48332137/207703278-01b5ec7b-a211-49d5-9569-c98ee90ff6c1.png
+[GUS install joystick]: https://user-images.githubusercontent.com/48332137/207703513-b9231b0c-0729-4be8-9316-78401947fbfe.png
+[GUS install config]: https://user-images.githubusercontent.com/48332137/207703657-9c68c469-c72e-44c8-9e9b-e0f8bf4b32b7.png
+[GUS install finish]: https://user-images.githubusercontent.com/48332137/207703784-07e0b6aa-ebc5-45fc-af04-8b570df0dcc7.png
+[GUS first Windows startup]: https://user-images.githubusercontent.com/48332137/207704013-fcc0185e-6c9c-412a-85e0-571f24be4b29.png
+[GUS Program Manager group]: https://user-images.githubusercontent.com/48332137/207704142-2bb09208-461c-437c-a6bc-b7c199e1ca8b.png
+[GUS Program Manager Control Panel]: https://user-images.githubusercontent.com/48332137/207704352-09dbc397-a331-4f43-a5c4-f7fd630c831d.png
+[GUS Control Panel MIDI]: https://user-images.githubusercontent.com/48332137/207704511-be53d08a-0735-4023-8c84-fa581e357026.png
+[GUS MIDI Ultra 1024K]: https://user-images.githubusercontent.com/48332137/207704522-786ef0a7-c16d-4198-bb57-460cf5026e95.png
+
 [Program Manager showing Control Panel]: https://user-images.githubusercontent.com/48332137/207129568-e7464bf6-0042-441e-b17c-3c7c2bc8c685.png
 [Control Panel showing MIDI Mapper]: https://user-images.githubusercontent.com/48332137/207129639-04a22bc0-9729-401f-9cc9-90398356a645.png
 [MIDI Mapper showing SB16 All MIDI]: https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png
 
-[staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
-[winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
-[win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
-[win31-desktop-s3]: https://user-images.githubusercontent.com/8100500/226614621-7fc536de-c2d9-44f3-9066-5c9652bee09c.png
-
-[win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
-[Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
-[Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
-[Winsetup driver directory]: https://user-images.githubusercontent.com/48332137/205486068-452beae5-968c-4e67-9f12-05d3aca27862.png
-[Winsetup driver display selection]: https://user-images.githubusercontent.com/48332137/205486077-80145c5e-940f-472d-8103-8025f523fdaa.png
-[Winsetup final confirmation]: https://user-images.githubusercontent.com/48332137/205486084-9221937e-017b-475b-a38f-5c33b83b780a.png
+[VBADOS mouse driver]: https://git.javispedro.com/cgit/vbados.git/about/
+[VBADOS winsetup driver]: https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png
+[VBADOS winsetup list]: https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png
+[VBADOS winsetup dir]: https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png
+[VBADOS winsetup driver select]: https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png
+[VBADOS winsetup final]: https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png
