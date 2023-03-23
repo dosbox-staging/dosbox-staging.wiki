@@ -271,7 +271,7 @@ You should now be able to open the Windows 3.0 "Media Player" application and pl
 # Mouse
 An alternative mouse driver can optionally be installed, which when running Windows 3.0 in windowed mode, will allow the mouse to move-in and out without locking the mouse to the window.
 
-Please see the [Windows 3.1x improved mouse driver](../Windows-3.1x#improved-mouse-driver) section for more details.
+Please see the [Windows 3.1x improved mouse driver](Windows-3.1x#mouse-improved-driver) section for more details.
 
 [[Top]]
 
