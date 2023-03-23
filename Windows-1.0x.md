@@ -24,6 +24,8 @@
 # Introduction
 Windows 1.0x was the first Windows release
 
+NOTE: Although Windows 1.0x can be installed in DOSBox, there is little practical use other than curiosity or historical research. Most early 16-bit Windows games and applications run just as well, or better, under the later [Windows 3.1x](Windows-3.1x.md).
+
 ## Windows 1.01
 Initial US release, released on November 20, 1985.
 It was an early release, specifically meant for the US market.

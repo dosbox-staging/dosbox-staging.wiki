@@ -21,6 +21,9 @@
 
 ---
 # Introduction
+
+NOTE: Although Windows 3.0 can be installed in DOSBox, there is little practical use other than curiosity or historical research. Most early 16-bit Windows games and applications run just as well, or better, under the later [Windows 3.1x](Windows-3.1x.md).
+
 ## Windows 3.0
 ![windows 3.0](https://user-images.githubusercontent.com/17701098/208112526-2ed45afa-a191-4962-bc36-e1d75f3cea63.png)
 
@@ -188,8 +191,18 @@ SETUP.EXE
 [[Top]]
 
 ---
-# Video driver
-The best supported video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. For this set `machine=svga_et4000` in your dosbox config file. The latest Windows 3.0 compatible drivers, released Jan 15, 1992 are available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+# Video
+When running `SETUP` to install Windows 3.0, select the default VGA 640x480 in 16 colour driver. After installation, a 3rd party video driver can be installed.
+
+The best DOSBox emulated video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. For this set `machine=svga_et4000` in your dosbox config file. The latest Windows 3.0 compatible drivers, released Jan 15, 1992 are available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+
+This will allow video modes such as:
+- 640x480 up to 16.7M colours
+- 800x600 up to 65k colours
+- 1024x768 up to 256 colours
+- 1280x1024 with 16 colours
+
+NOTE: The ET4000 Turbo (ETTURBO) driver options are not compatible with the DOSBox ET4000 emulation.
 
 Alternatively you can use one of the following:
 - **Tseng Labs ET3000** using `machine=svga_et3000` and the drivers dated [Jan 15, 1992](https://ftp.zx.net.nz/pub/archive/files.mpoli.fi/pub/hardware/DISPLAY/TSENG/ET3-W31.ZIP)
@@ -210,7 +223,7 @@ Some early Windows games will directly access the PC Speaker, without a driver, 
 In addition, it is possible to install early versions of [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP), which provides its own proprietary sound API, to allow the included Jukebox and Mixer to access the hardware.
 
 ## Windows 3.0 Multimedia Edition Sound
-The known editions only work properly with a **Sound Blaster Pro**, so be sure to set-up your dosbox config with `sbtype=sbpro1`. There are no known drivers for other sound cards, and this edition is incompatible with Sound Blaster drivers for other Windows versions.
+The known editions only work properly with a **Sound Blaster Pro**, so be sure to set-up your DOSBox config with `sbtype=sbpro1`. There are no known drivers for other sound cards, and this edition is incompatible with Sound Blaster drivers for other Windows versions.
 
 The Creative Labs edition during installation will ask for base IO port, IRQ and DMA for the Sound Blaster Pro. But the Tandy edition will only ask for the base IO port. The Tandy edition defaults to a rather uncommon IRQ 10 and DMA 3. As such you either need to set those in your dosbox config file as `irq=10` and `dma=3`, or alternatively, after finishing the installation edit `C:\MWINDOWS\SYSTEM.INI` to set the IRQ to 7 and DMA to 1. Failing to do so can cause Windows to crash when playing sounds.
 
@@ -303,10 +316,10 @@ For Windows hosts it will be necessary to install something like [GSview](http:/
 ---
 
 # Resources
-- https://en.wikipedia.org/wiki/Windows_3.0
-- https://betawiki.net/wiki/Windows_3.0
-- https://betawiki.net/wiki/Windows_3.00a_Multimedia_Edition
-- https://nerdlypleasures.blogspot.com/2016/12/windows-30-multimedia-edition-early.html
+- [Wikipedia: Windows 3.0](https://en.wikipedia.org/wiki/Windows_3.0)
+- [BetaWiki: Windows 3.0](https://betawiki.net/wiki/Windows_3.0)
+- [BetaWiki: Windows 3.00a Multimedia Edition](https://betawiki.net/wiki/Windows_3.00a_Multimedia_Edition)
+- [Nerdy Pleasures: Windows 3.0 Multimedia Edition - Early Windows Multimedia Gaming](https://nerdlypleasures.blogspot.com/2016/12/windows-30-multimedia-edition-early.html)
 
 [[Top]]
 
