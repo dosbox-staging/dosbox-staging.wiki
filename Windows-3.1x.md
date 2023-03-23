@@ -130,7 +130,7 @@ The following official patches are recommended to be installed:
 
 Windows 3.1 is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be _1600x1200 at 16-bit colors_. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors. For gaming it is even safer to stick to 256 colors.
 
-These instructions rely on the **S3 Vision 964 driver**. It works fine with the S3 Trio64 card emulated by DOSBox Staging. This driver is therefore truly **recommended for all users**. There are plenty of other S3 drivers available like the official S3 Trio64 drivers. Even if such drivers appear to work fine at first, graphical glitches like in [Indiana Jones and His Desktop Adventures] will occur. There are still parts of the S3 Trio emulation currently unfinished.
+These instructions rely on the **S3 Vision 964 driver**. It works fine with the S3 Trio64 card emulated by DOSBox Staging. This driver is therefore truly **recommended for all users**. There are plenty of other S3 drivers available like the official S3 Trio64 drivers. Even if such drivers appear to work fine at first, graphical glitches like in [Indiana Jones and His Desktop Adventures] will occur given parts of the S3 Trio emulation are currently unfinished.
 
 First ensure DOSBox Staging is configured for emulating the S3 graphics adapter. Check your global config file ([dosbox-staging.conf]):
 
