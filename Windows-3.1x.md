@@ -163,7 +163,7 @@ vmemsize = 4
 
 ![Winsetup driver directory]
 
-* Pick desired mode from the list using arrows keys and press `ENTER` to continue (640x480 at 256 colors is a safe bet):
+* Pick a mode using arrows keys and press `ENTER` (640x480 at 256 colors is a **safe bet**):
 
 ![Winsetup driver display selection]
 
@@ -171,7 +171,7 @@ vmemsize = 4
 
 ![Winsetup final confirmation]
 
-* Run Windows by typing `WIN`. Notice the blue color from the title bars is now sky blue.
+* Run Windows by typing `WIN`. Notice the title bars are now sky blue:
 
 ![win31-desktop-s3]
 
@@ -299,11 +299,11 @@ Select `Custom Setup`, press `ENTER`:
 
 ![GUS install params]
 
-* Installer performs a test, it should succeed. Press ENTER:
+* Installer performs a test. It should succeed. Press `ENTER`:
 
 ![GUS install success]
 
-* Press `ENTER` to start the final test:
+* Press `ENTER` to proceed with the final test:
 
 ![GUS installer final]
 
@@ -323,7 +323,7 @@ Select `Custom Setup`, press `ENTER`:
 
 ![GUS install joystick]
 
-* Press `Update` again.
+* Press `Update` again:
 
 ![GUS install config]
 
