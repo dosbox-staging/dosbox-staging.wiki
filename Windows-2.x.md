@@ -41,7 +41,7 @@ In addition, it can also be used on 386 class systems, although without benefiti
 Likewise, the **/386** branded versions can also be used on 8086/8088 or 286 systems, by starting Windows using `WIN86.COM` instead of `WIN386.EXE`.
 Although without benefiting from the 386 CPU specific enhancements.
 
-NOTE: Although Windows 2.x can be installed in DOSBox, there is little practical use other than curiosity or historical research. Most early 16-bit Windows games and applications run just as well, or better, under the later [Windows 3.1x](Windows-3.1x.md).
+NOTE: Although Windows 2.x can be installed in DOSBox, there is little practical use other than curiosity or historical research. Most early 16-bit Windows games and applications run just as well, or better, under the later [Windows 3.1x](Windows-3.1x).
 
 ## Windows 2.01
 Released on September 7, 1987 as **Windows/386 2.01**.
