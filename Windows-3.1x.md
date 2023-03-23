@@ -11,7 +11,7 @@
   - [Gravis UltraSound](#gravis-ultraSound)
   - [MIDI](#midi)
   - [Mouse (improved driver)](#mouse-improved-driver)
-- [Native networking setup](#native-networking-setup)
+  - [Native networking setup](#native-networking-setup)
 - [Gaming](#gaming)
 - Issues
   - [Code page mismatch](#code-page-mismatch)
@@ -84,15 +84,13 @@ C:\INSTALL\>setup
 
 The default settings are just fine yet make sure the installation directory is `C:\WINDOWS`, that's the most important part. Once the installation is complete click on **Return to DOS** and quit DOSBox Staging either by typing `EXIT` at the prompt or by pressing `Ctrl+F9`.
 
-* Edit `+win31.conf` again to remove the `#` from the two last lines. Also let's mount the `games` folder as `D:` and enable [MIDI] both for gaming purpose (a SoundFont has been set in [dosbox-staging.conf]). The `cputype = pentium_slow` parameter is required for some games to run. Any other parameters from your global config file ([dosbox-staging.conf]) will be applied.
-
+* Edit `+win31.conf` again to remove `cycles = max` as well as the `#` from the two last lines. Also let's mount the `games` folder as a `D:` drive and enable [MIDI] both for gaming purpose (assuming a SoundFont has been set in your global config file). The `cputype = pentium_slow` parameter is required for some games to run. Any other parameters from your global config file ([dosbox-staging.conf]) will be applied.
 
 <details>
   <summary>Click to expand</summary>
 
 ```ini
 [cpu]
-cycles  = max
 cputype = pentium_slow
 
 [midi]
@@ -119,7 +117,7 @@ EXIT
 The following official patches are recommended to be installed:
 
 - Q85557: updated File Manager for Windows for Workgroups 3.11, fixes Year 2000 problem
-- Q109561 (`WG0974.EXE`): corrects occasional problem with keyboard not responding on Windows for Workgroups 3.11 (no longer needed from DOSBox Staging 0.81.0-alpha onward)
+- Q109561 (`WG0974.EXE`): corrects occasional problem with keyboard not responding on Windows for Workgroups 3.11 (**no longer needed from DOSBox Staging 0.81.0-alpha onward**)
 - Q123087 (`WW1116.EXE`): OLE version 2.03
 - Q124345 (`WW1138.EXE`): bugfixed Calculator for Windows 3.1x
 
@@ -145,8 +143,8 @@ vmemsize = 4
 **Note**: Do not set `vmemsize` above `4`, or else the Windows driver will malfunction. If you have no intention of running Windows at a high resolution it's fine to ignore the `vmemsize` parameter.
 
 * Download the [S3 Vision 964 driver] ([S3 Vision 964 mirror]) (.ZIP).
-* Uncompress and copy the directory inside your `DRIVERS` directory as `C:\DRIVERS\S3_964` for instance.
-* If you are using a localized version of Windows, check the [Driver overriding fonts] section now.
+* Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
+* If you are using a localized version of Windows, read the [Driver overriding fonts] section now.
 * Note: same steps can be performed from Windows 3.1. Double-click the `Main program` folder then `Windows Setup`. Click the `Options` menu and select `Change System Settings`.
 
 ![Winsetup sys settings]
@@ -177,7 +175,7 @@ vmemsize = 4
 
 ![win31-desktop-s3]
 
-* Windows 3.1 running at 1600x1200 in 16 colors (SF: Small Fonts, LF: Large Fonts):
+* Windows 3.1 running at 1600x1200 in 64k colors (SF: Small Fonts, LF: Large Fonts):
 
 ![win31-hires]
 
@@ -193,18 +191,18 @@ First of all, make sure DOSBox Staging is configured for Sound Blaster 16. Check
 sbtype = sb16
 ```
 
-There is an incredible amount of Sound Blaster 16 drivers available. We recommend users to get the following Windows 3.1x [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3MB. This is the basic and **recommended** SB16 driver in English. 
+There is an incredible amount of Sound Blaster 16 drivers available. We recommend users to get the following Windows 3.1x [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3MB and comes with the following ID: `S16-31STD-1-US (Revision 2)`. This is the basic and **recommended** SB16 driver in English. 
 
 There is an updated multi-language version which can be installed from Windows 3.1 directly referenced as [Sound Blaster 16/32/A64/A64G/A64G2] roughly 350MB in size. Yet go with the recommended version above if you are unsure.
 
-* First create a `SB16` folder inside the `DRIVERS` directory and copy all files into it.
+* Create a `SB16` folder inside the `DRIVERS` directory and copy all files to it.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
 * At the DOS `C:\>` prompt go to `C:\DRIVERS\SB16` and type `INSTALL` to start the driver setup program.
-* Press `ENTER` to continue.
+* Press `ENTER` to continue:
 
 ![SB16 install welcome]
 
-* This guide shows step-by-step installation in _Full Installation_ mode.
+* This guide shows step-by-step installation in _Full Installation_ mode:
 
 ![SB16 install mode]
 
@@ -232,19 +230,22 @@ There is an updated multi-language version which can be installed from Windows 3
 
 ![SB16 install summary]
 
-**Note**: The `C:\CONFIG.SYS` and `C:\AUTOEXEC.BAT` files, which were created, are not needed. It is safe to move them (altogether with any other `*.B~K` files the installer created) to some backup/storage directory to keep the installation clean.
-
-* No need to restart DOSBox Staging at this point. Start Windows simply by typing `WIN` and if all goes well you should hear the startup sound.
+* No need to restart DOSBox Staging at this point. Start Windows by typing `WIN`. If all goes well you should hear the startup sound:
 
 ![Program Manager after SB16 install]
 
-* Test SB16 MIDI playback with the Media Player application:
+* Test the SB16 MIDI playback with the Media Player application:
 
 ![Program Manager showing Media Player]
 
 * Try `C:\WINDOWS\CANYON.MID`:
 
 ![Media Player showing CANYON.MID]
+
+### Final notes
+
+The setup creates the `CONFIG.SYS` and `AUTOEXEC.BAT` files. They are not needed. Therefore it is safe to remove them (altogether with any other `*.B~K` files the installer also created). Or you can move them to another backup/storage location to keep the installation clean.
+
 
 [[Top]]
 
@@ -294,11 +295,11 @@ Select `Custom Setup`, press `ENTER`:
 
 ![GUS card search]
 
-* Change `gusirq` (default 5) and `gusdma` (default 3) according to the values of your global config file ([dosbox-staging.conf]). Then press `Test` and `Continue`:
+* Change `gusirq` (default **5**) and `gusdma` (default **3**) according to the values of your global config file ([dosbox-staging.conf]). Then press `Test and Continue`:
 
 ![GUS install params]
 
-* Installer performs a card test, it should succeed. Press ENTER:
+* Installer performs a test, it should succeed. Press ENTER:
 
 ![GUS install success]
 
@@ -330,11 +331,12 @@ Select `Custom Setup`, press `ENTER`:
 
 ![GUS install finish]
 
-* Next time you run Windows, you should hear a startup sound. Confirm creation of the Program Group (select `Yes`):
+* Next time you run Windows, you should hear a startup sound. 
+* Confirm creation of the Program Group (select `Yes`):
 
 ![GUS first Windows startup]
 
-* The Gravis UltraSound Group should now be available:
+* The Gravis UltraSound Group is now available:
 
 ![GUS Program Manager group]
 
@@ -350,7 +352,9 @@ Select `Custom Setup`, press `ENTER`:
 
 ![GUS MIDI Ultra 1024K]
 
-* Test your setup by playing `CANYON.MID` from your Windows directory via the Media Player.
+* Test your setup by playing `CANYON.MID` from your Windows directory via the Media Player:
+
+![Media Player showing CANYON.MID]
 
 ### Final notes
 
@@ -373,11 +377,13 @@ For improved MIDI output, first setup a FluidSynth compatible SoundFont or enabl
 
 ![Control Panel showing MIDI Mapper]
 
-* Select **SB16 All MIDI**:
+* Select **SB16 All MIDI** (assuming Sound Blaster 16 has been previously installed):
 
 ![MIDI Mapper showing SB16 All MIDI]
 
 * Test the setup by playing `C:\WINDOWS\CANYON.MID` with Media Player.
+
+![Media Player showing CANYON.MID]
 
 [[Top]]
 
@@ -392,8 +398,8 @@ Mouse drivers bundled with Windows have some disadvantages:
 
 Both problems can be addressed by installing a third-party mouse driver - it is recommended to use the one from the **VBADOS package** by **@javispedro**. The guide was written using release **0.63** of this driver. Yet it is likely to stay relevant for future versions. It assumes DOS is _NOT_ booted from a disk image, so that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package.
 
-* First you need to download the [VBADOS mouse driver] (.ZIP) from the project home page.
-* Uncompress and copy the directory inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
+* First you need to download the [VBADOS mouse driver] from the project home page.
+* Uncompress and copy all files inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
 * At the DOS `C:\>` prompt go to your Windows directory and type `SETUP` (or `INSTALL`) to run the Windows setup program.
 * Use the arrow keys to navigate to the Mouse section and press `ENTER`:
@@ -421,7 +427,7 @@ Both problems can be addressed by installing a third-party mouse driver - it is 
 [[Top]]
 
 ---
-# Native networking setup
+## Native networking setup
 
 The Internet is full of guides on how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
 
@@ -476,11 +482,11 @@ You can find the list of supported keyboard layout and code pages in the documen
 - [list of code pages]
 - [list of keyboard layouts]
 
-Another possible issue (often happens in localized Windows versions, Windows for Central and Eastern Europe, and possibly others) is Windows trying to upgrade DOS to add support for missing code page:
+Another possible issue (often happens in localized Windows versions, Windows for Central and Eastern Europe, and possibly others) is Windows trying to upgrade DOS to add support for missing code page. **Do not allow this to proceed**, it won't work correctly with DOSBox Staging built-in DOS.
 
 ![codepage windows missing support]
 
-**Do not allow this to proceed**, it won't work correctly with DOSBox Staging built-in DOS. Click the Exit button (or whatever it is called in your localized version), afterwards remove this tool from the StartUp Group (might have different name in localized Windows):
+Click the `Exit` button (or whatever it is called in your localized version), afterwards remove this tool from the StartUp Group (might have different name in localized Windows):
 
 ![codepage remove tool startup]
 
@@ -513,10 +519,10 @@ The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.
 [Dominus']: https://www.vogons.org/viewtopic.php?t=9405
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
-[Driver installation overriding fonts]: #driver-installation-overriding-fonts
-[MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
+[Driver overriding fonts]: #driver-overriding-fonts
 [Get Started]: Get-Started
 [Indiana Jones and His Desktop Adventures]: https://www.vogons.org/viewtopic.php?p=1142282
+[MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
