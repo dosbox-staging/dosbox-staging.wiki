@@ -6,7 +6,7 @@
 
 | Game         |     [MT-32]    | [General MIDI] | "[GUS UltraMID]" | "[GUS Native]" |      CDDA     |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:        |      :---:     |     :---:     |     :---:     |
-| 3-D Ultra Pinball | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| 3-D Ultra Pinball | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | A-IV Network$ | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: C.E.O. |
@@ -33,10 +33,10 @@
 | Batman Forever - The Arcade Game | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Chess (CD) | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Battle Isle 2 | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
-| Battle Isle 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Battle Isle 3 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bedlam 2: Absolute Bedlam | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Bermuda Syndrome | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Bermuda Syndrome | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Betrayal at Krondor | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
 | Big Red Adventure | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Big Red Racing | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -64,7 +64,7 @@
 | Curse of Enchantia | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Cybermage | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Dark Seed 2 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Dark Seed 2 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
 | Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -123,11 +123,12 @@
 | Heroes of Might and Magic II | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Hexen | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Hi-Octane | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Freeze after intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
-| Holiday Island | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Holiday Island | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Horde | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Humans, The | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Humans 3, The | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | In Pursuit | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
+| Indiana Jones and His Desktop Adventures | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Inherit the Earth: Quest for the Orb | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Interpose | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Iron Seed | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -236,9 +237,9 @@
 | Silverball | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | SimCity: Enhanced CD-ROM | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | SimCity 2000 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-| SimLife | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| SimLife | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Simpsons, The: Bart vs. The Space Mutants | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
-| SimTown | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| SimTown | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Speedball 2: Brutal Deluxe | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Spirit of Excalibur (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Star Control | ✔️ | ❌ | ❌ | ❌ | ❌ |  `model = auto (or cm32l)` / Start the game with `STARCON.EXE /S:mt32` |
