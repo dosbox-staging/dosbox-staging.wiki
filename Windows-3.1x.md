@@ -27,7 +27,7 @@ Windows 3.1x is part of a series of 16-bit operating environments produced by Mi
 
 The recommended version of Windows to run with DOSBox Staging is Windows for Workgroups 3.11 (WFW3.11 in short). This version includes all applications and drivers required for business or gaming purposes. 
 
-**Note**: DOSBox Staging prior to **0.78.0** did not support networking features of Windows for Workgroups 3.11 unless booted into a disk image.
+**Note**: DOSBox Staging versions prior to **0.78.0** do not support networking features of Windows for Workgroups 3.11 unless booted into a disk image.
 
 [[Top]]
 
