@@ -16,12 +16,16 @@
   - [Extensions](#extensions)
   - [Config file](#config-file)
   - [`RUNEXIT.EXE`](#runexit-exe)
+  - Gaming issues
+    - [Error 21/game doesn't run](#error-21game-doesnt-run)
+    - [No sound](#no-sound)
 - Networking
   - [Native networking setup](#native-networking-setup)
 - [Printing](#printing)
   - [Printer Installation](#printer-installation)
   - [Print from applications](#print-from-applications)
 - Issues
+  - [Blurry screen/fonts](#blurry-screenfonts)
   - [Code page mismatch](#code-page-mismatch)
   - [Driver overriding fonts](#driver-overriding-fonts)
 
@@ -459,7 +463,7 @@ One CDROM drive was detected. Installation is complete
 
 A majority of games for Windows 3.1 will require the following official add-ons to be installed. Therefore it would be best to install the latest versions once and for all. Most games will properly identify that you already have those installed and will not ask you to install the version shipped with their install disks (usually an older version).
 
-Once the following installed you should be good with 99% of games. Simply search for the files online, they are easy to find (also in your preferred locale/language).
+Once the following extensions are installed you should be good with 99% of games. Simply search for the files online, they are easy to find (also in your preferred locale/language).
 
 - Apple QuickTime v2.1.2 - video playback software and codecs.
 - Video for Windows **1.1e** (`VFW11E.ZIP` file) - video playback software and codecs.
@@ -494,9 +498,7 @@ EXIT
 
 All you have to do is to run this config file which will run Windows and mount the various drives as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click on `setup.exe` for instance. Once complete, edit your `.conf` file to point to the game's executable and run it. Windows should start and launch the game immediately without further input from you.
 
-The first line `cputype = pentium_slow` will ensure most games do launch. Indeed without this parameter some games will throw a typical `error: 21`. [Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)
-
-![error 21]
+The first line `cputype = pentium_slow` will ensure most games do launch. Indeed without this parameter some games will throw a typical `error: 21`.
 
 The two lines under `[midi]` ensures General MIDI is enabled and it is assumed you set a SoundFont in your global conf file (check the [MIDI] section).
 
