@@ -11,13 +11,19 @@
   - [Gravis UltraSound](#gravis-ultraSound)
   - [MIDI](#midi)
   - [Mouse (improved driver)](#mouse-improved-driver)
+- [Gaming](#gaming)
+  - [CD Audio](#cd-audio)
+  - [Extensions](#extensions)
+  - [Config file](#config-file)
+  - [`RUNEXIT.EXE`](#runexit-exe)
+- Networking
   - [Native networking setup](#native-networking-setup)
 - [Printing](#printing)
-- [Gaming](#gaming)
+  - [Printer Installation](#printer-installation)
+  - [Print from applications](#print-from-applications)
 - Issues
   - [Code page mismatch](#code-page-mismatch)
   - [Driver overriding fonts](#driver-overriding-fonts)
-- FAQ
 
 </details>
 
@@ -43,7 +49,7 @@ The most important is to keep Windows in its own folder to not mix things up wit
 
 ![staging win31 env]
 
-* Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL` (it's safe to overwrite any files). Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications for running your softwares (eg. Video For Windows, WinG, Win32S, etc).
+* Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL` (it's safe to overwrite any files). You can follow this example provided on the [Windows 3.0 section] if you are unsure on how to achieve that. Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications for running your softwares (eg. Video For Windows, WinG, Win32S, etc).
 
 * Add a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
 
@@ -372,11 +378,11 @@ For improved MIDI output, first setup a FluidSynth compatible SoundFont or enabl
 
 * Open the **Control Panel**:
 
-![Program Manager showing Control Panel]
+![MIDI Program Manager Control Panel]
 
 * Double-click the **MIDI Mapper**:
 
-![Control Panel showing MIDI Mapper]
+![MIDI Control Panel MIDI Mapper]
 
 * Select **SB16 All MIDI** (assuming Sound Blaster 16 has been previously installed):
 
@@ -428,6 +434,112 @@ Both problems can be addressed by installing a third-party mouse driver - it is 
 [[Top]]
 
 ---
+# Gaming
+
+Even if there are not that many [games for Windows 3.1], some still deserve a look though (eg. Bad Mojo, Bermuda Syndrome, Daedalus Encounter, Indiana Jones Desktop Adventures, etc). Configuring games to run on Windows 3.1 is no difficult task. It just requires a bit of patience and some extra softwares. _This section assumes you have installed the S3 and SB16 recommended drivers as described in the section above._
+
+**Note**: before going any further, it is recommended to backup your current Windows directory so that you will not have to go through the same installation process over again should anything go wrong.
+
+## CD Audio
+
+A few games come with a Redbook/CD Audio soundtrack (eg. Donald in Cold Shadow). You have to install a specific driver included with Windows to do that.
+
+* Launch `Control Panel`
+* Open `Drivers`
+* Click Add, and select `[MCI] CD Audio`
+* Supply your Windows 3.1 installation disks (eg. `C:\INSTALL`)
+* You get this confirmation notice:
+
+```
+Redbook CD Audio Configuration
+One CDROM drive was detected. Installation is complete
+``` 
+
+## Extensions
+
+A majority of games for Windows 3.1 will require the following official add-ons to be installed. Therefore it would be best to install the latest versions once and for all. Most games will properly identify that you already have those installed and will not ask you to install the version shipped with their install disks (usually an older version).
+
+Once the following installed you should be good with 99% of games. Simply search for the files online, they are easy to find (also in your preferred locale/language).
+
+- Apple QuickTime v2.1.2 - video playback software and codecs.
+- Video for Windows **1.1e** (`VFW11E.ZIP` file) - video playback software and codecs.
+- Win32s **1.30c** (`WIN32S.ZIP` file) - allows for running 32-bit applications, includes FreeCell.
+- WinG API **1.0** (`WING.ZIP` file) - API required by many games and some applications.
+
+The following 3rd party applications are also recommended:
+- Adobe Acrobat Reader **3.01** - to read PDF files (often games include a manual in that format on the disk).
+- Windows for Workgroups Accessory Files (`WFWADD.EXE` file) - some legacy accessories, includes Reversi.
+
+## Config file
+
+If you ask whether to launch a game straight after Windows started and exit to DOS once that game closed is possible, the answer is yes. This is especially convenient if you do rely on some frontend. The following `<mygame.conf>` config file should cover most cases. Any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
+
+```ini
+[cpu]
+cputype = pentium_slow
+
+[midi]
+mpu401     = intelligent
+mididevice = fluidsynth
+
+[autoexec]
+mount -u c
+mount c /home/user/dosdata/win31
+mount d /home/user/dosdata/games -freesize 1024
+imgmount e /home/user/dosdata/isos/game/game.cue -t cdrom
+SET PATH=%PATH%;C:\WINDOWS;
+WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
+EXIT
+```
+
+All you have to do is to run this config file which will run Windows and mount the various drives as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click on `setup.exe` for instance. Once complete, edit your `.conf` file to point to the game's executable and run it. Windows should start and launch the game immediately without further input from you.
+
+The first line `cputype = pentium_slow` will ensure most games do launch. Indeed without this parameter some games will throw a typical `error: 21`. [Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)
+
+![error 21]
+
+The two lines under `[midi]` ensures General MIDI is enabled and it is assumed you set a SoundFont in your global conf file (check the [MIDI] section).
+
+The `[autoexec]` section will unmount any previously mounted `C:` drive (if any). Then mount your separate Windows directory as `C:` drive. Your games will be mounted as `D:` and any CD-ROM as the `E:` drive (should your game come in that format).
+
+Then we have to add specific paths so that Windows knows where to look for some executables. The last line is the most important as it basically tells Windows to run `C:\RUNEXIT.EXE` which will in turn launch your game's executable. One can also notice the `:` after the `WIN` command. This will prevent the Windows logo to show on startup.
+
+## `RUNEXIT.EXE`
+
+Steven Henk Don created an excellent tool for Windows 3 called [`RUNEXIT.EXE`]. This utility is intended to run a single application and immediately closes down Windows after that application quits. It even accepts parameters. Therefore the following line starts Windows, which in turn starts `RUNEXIT.EXE`, which then runs `GAME.EXE` in the directory `D:\PATH\TO`. After the game exits, `RUNEXIT.EXE` shuts down Windows, returning to the DOS Prompt.
+
+```ini
+WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
+```
+
+**Note**: even if `RUNEXIT.EXE` will work most of the time, a few games will not close Windows on quit. There is a fork allowing such games to close Windows on exit called [`RUNEXITW.EXE`].
+
+It is recommended to download the binary and save it next to your Windows directory.
+
+---
+## Gaming issues
+
+### Error 21/game doesn't run
+
+Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21`. [Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)
+
+![error 21]
+
+### No sound
+
+You get an error window claiming `WaveOut failed` or anything about `no digital driver available` despite having properly configured your SB16:
+
+![waveout failed]
+
+**Workaround**: disable any Windows Startup sound. Launch `Control Panel`, double-click `Sound` and find `Windows Startup` from the list. Click on it once and select `<none>` from the right list. Close with `OK`.
+
+![win31-sound]
+
+[[Top]]
+
+---
+# Networking
+
 ## Native networking setup
 
 The Internet is full of guides on how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
@@ -451,77 +563,67 @@ Simply run `NETSTART.BAT` to start the Windows networking subsystem and after th
 
 ---
 # Printing
-DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
-As such you cannot print directly from Windows 3.1x to a real printer.
 
-But there is a work-around. To use the ability of Windows 3.1x to print to a file, which can then be opened on the host with an application able to handle PostScript files, for printing or saving as PDF.
+DOSBox Staging has no support for emulating a printer, or even for emulating a parallel printer port. As such you cannot print directly from Windows 3.1 to a real printer.
 
-NOTE: This guide uses the "QMS ColorScript 100", which is a 300dpi colour PostScript Level 2 printer supporting typical A4 and US Letter output formats. Other PostScript printer driver options should also work but have not been tested.
+But here is a workaround. Let's use the ability of Windows 3.1 to print to a file, which can then be opened on the host with an application that can handle PostScript files, for printing or saving as PDF.
 
-## During installation
-During Windows `SETUP`, when asked to setup a printer, you can select the "QMS ColorScript 100" and click "Install".
+**Note**: This guide uses the `QMS ColorScript 100`, which is a 300dpi colour PostScript Level 2 printer supporting typical A4 and US Letter output formats. Other PostScript printer driver options should also work but have not been tested.
 
-![krnl386_000](https://user-images.githubusercontent.com/17701098/227494161-978a60a1-9615-4989-8542-a49f854731de.png)
+## Printer Installation
 
-When asked about the port, select the "FILE:" option, and click "Install".
+### During Windows installation
 
-![krnl386_001](https://user-images.githubusercontent.com/17701098/227494964-b7f538a1-006b-4db4-af65-e44fa10fc242.png)
+* During Windows `SETUP`, when asked to setup a printer, you can select the `QMS ColorScript 100` and click `Install`.
 
-NOTE: Windows may default to US Letter paper size, a different default paper size can be set after installation.
+![print krnl386000]
 
-## After installation
-Alternatively a printer can be configured after Windows is installed by going to the Windows 3.1x "Control Panel" followed by the "Printers" control panel.
-In the list of printers, select the "QMS ColorScript 100" and click the "Install..." button.
+* When asked about the port, select the `FILE:` option, and click `Install`.
 
-![Install printer](https://user-images.githubusercontent.com/17701098/227498151-fef37341-0a34-4d0e-b662-9691115ac7a3.png)
+![print krnl386001]
 
-If it prompts you for a Windows setup disk, point it to the location where you unpacked the Windows 3.1x installation disks. e.g., `C:\INSTALL`.
+**Note**: Windows may default to US Letter paper size, a different default paper size can be set after installation.
 
-Make sure the newly installed printer is highlighted, and press the "Connect..." button.
-From the ports, select "FILE:" and press the "OK" button.
+### After Windows installation
 
-![Printer port setup](https://user-images.githubusercontent.com/17701098/227498679-8a20e6ec-91a1-4a54-9fbf-be537d5e9ab5.png)
+Alternatively a printer can be configured after Windows is installed by launching `Control Panel`. 
 
-Optionally, press the "Setup..." button to change the default paper size.
+* Double-click `Printers` icon. In the list of printers, select the `QMS ColorScript 100` and click the `Install...` button.
 
-![Paper selection](https://user-images.githubusercontent.com/17701098/227501055-3790abc4-6cee-4434-bf61-88b009901678.png)
+![print install]
 
-Close all the dialog's, by pressing "OK" until you're back at the "Control Panel".
+* If prompted for a Windows setup disk, type in the location where you unpacked the Windows 3.1 installation disks (eg. `C:\INSTALL`).
 
-# Printing from applications
-Now when you print in a Windows application, it will open a "Print" dialog where you can change the printer and under "Setup..." can optionally change the paper size. Once set, click "OK" to continue.
+* Make sure the newly installed printer is highlighted, and press the `Connect...` button. From the ports, select `FILE:` and press `OK`.
 
-![Application Printing](https://user-images.githubusercontent.com/17701098/227497008-4adf727b-4d11-4082-a2ff-b6e8b6cd04ff.png)
+![print port setup]
 
-A "Print To File" dialogue will now open asking for an "Output File Name:". Enter a path and filename (if a path is not specified, the file will be saved in 
- `C:\WINDOWS`).
-It is recommended to use the file extension `.ps` as it will be saved as a PostScript file.
+* Optionally, press the `Setup...` button to change the default paper size.
 
-![krnl386_004](https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png)
+![print paper select]
 
-You can now open the file on the host and either print it, or convert it to PDF.
-This is easiest on Linux and macOS, as they normally have the necessary tools installed.
-For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/)
+* Close any dialog boxes by pressing `OK` until you get back to the `Control Panel`.
 
-[[Top]]
+## Print from applications
 
----
-# Gaming
+When you print in a Windows application, it will open a `Print` dialog box where you can change printer. Under `Setup...` you can optionally change the paper size. Once you are all set, click `OK` to continue.
 
-The following official Microsoft Windows 3.1x add-ons are recommended:
-- Win32s v1.30 (`WIN32S.ZIP` file) - allows running some 32-bit software, includes FreeCell game
-- WinG API  v1.0 (`WING.ZIP` file) - API required by many games and some applications
-- Video for Windows 1.1E (`VFW11E.ZIP` file) - video playback software and codecs
-- Windows for Workgroups Accessory Files (`WFWADD.EXE` file) - some legacy accessories, including Reversi game
+![print application]
 
-The following 3rd party Microsoft Windows 3.1x add-ons are recommended:
-- Adobe Acrobat Reader v3.01
-- Apple QuickTime v2.1.2
+A `Print To File` box will now open asking for an `Output File Name:`. Enter path and filename (if a path is not specified, the file will be saved in `C:\WINDOWS`). It is recommended to use the file extension `.ps` as it will be saved as a PostScript file.
+
+![print krnl386004]
+
+You can now open the file on the host and either print it, or convert it to PDF. This is easiest on Linux and macOS, as they normally have the necessary tools installed. For Windows hosts it will be necessary to install something like [GSview].
 
 [[Top]]
 
 ---
 # Issues
+
+## Blurry screen/fonts
+
+Should you have a blurry screen or no crisp fonts in Windows, try to set `output = opengl` instead of `openglnb` in your global config file.
 
 ## Code page mismatch
 
@@ -560,28 +662,25 @@ The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.
 [[Top]]
 
 ---
-## FAQ (WIP)
-
-- install cdda
-- error 21 (pentium_slow)
-- waveout failed
-- opengl vs openglnb
-- win : 
-- runexit/runexitw
-- Dark Seed 2 > https://www.vogons.org/viewtopic.php?t=20814
-
----
 [Top]: Windows-3.1x
 [`DEVICE.COM`]: https://anttipeltola.eu/misc/files/DEVICE.COM.zip
 [Dominus']: https://www.vogons.org/viewtopic.php?t=9405
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
 [Driver overriding fonts]: #driver-overriding-fonts
+[error 21]: https://user-images.githubusercontent.com/1557255/80161085-1e5fe600-8584-11ea-985f-fad7dae69a6d.png
+[games for Windows 3.1]: https://en.wikipedia.org/wiki/List_of_Windows_3.x_games
 [Get Started]: Get-Started
+[GSview]: http://pages.cs.wisc.edu/~ghost/
 [Indiana Jones and His Desktop Adventures]: https://www.vogons.org/viewtopic.php?p=1142282
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
+[`RUNEXIT.EXE`]: https://www.shdon.com/blog/2013/05/25/update-to-runexit-tool
+[`RUNEXITW.EXE`]: https://github.com/maximilien-noal/RUNEXITW
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
+[waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
 [win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
+[win31-sound]: https://user-images.githubusercontent.com/8100500/227509841-512ac9a8-d4f1-402d-a820-f32a5c0c4f64.jpg
+[Windows 3.0 section]: Windows-3.0#windows-30-installation
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 
 [codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
@@ -638,8 +737,8 @@ The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.
 [GUS Control Panel MIDI]: https://user-images.githubusercontent.com/48332137/207704511-be53d08a-0735-4023-8c84-fa581e357026.png
 [GUS MIDI Ultra 1024K]: https://user-images.githubusercontent.com/48332137/207704522-786ef0a7-c16d-4198-bb57-460cf5026e95.png
 
-[Program Manager showing Control Panel]: https://user-images.githubusercontent.com/48332137/207129568-e7464bf6-0042-441e-b17c-3c7c2bc8c685.png
-[Control Panel showing MIDI Mapper]: https://user-images.githubusercontent.com/48332137/207129639-04a22bc0-9729-401f-9cc9-90398356a645.png
+[MIDI Program Manager Control Panel]: https://user-images.githubusercontent.com/48332137/207129568-e7464bf6-0042-441e-b17c-3c7c2bc8c685.png
+[MIDI Control Panel MIDI Mapper]: https://user-images.githubusercontent.com/48332137/207129639-04a22bc0-9729-401f-9cc9-90398356a645.png
 [MIDI Mapper showing SB16 All MIDI]: https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png
 
 [VBADOS mouse driver]: https://git.javispedro.com/cgit/vbados.git/about/
@@ -648,3 +747,11 @@ The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.
 [VBADOS winsetup dir]: https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png
 [VBADOS winsetup driver select]: https://user-images.githubusercontent.com/48332137/205484567-43775890-2bb5-49c4-bedb-d574805b038b.png
 [VBADOS winsetup final]: https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png
+
+[print krnl386000]: https://user-images.githubusercontent.com/17701098/227494161-978a60a1-9615-4989-8542-a49f854731de.png
+[print krnl386001]: https://user-images.githubusercontent.com/17701098/227494964-b7f538a1-006b-4db4-af65-e44fa10fc242.png
+[print install]: https://user-images.githubusercontent.com/17701098/227498151-fef37341-0a34-4d0e-b662-9691115ac7a3.png
+[print port setup]: https://user-images.githubusercontent.com/17701098/227498679-8a20e6ec-91a1-4a54-9fbf-be537d5e9ab5.png
+[print paper select]: https://user-images.githubusercontent.com/17701098/227501055-3790abc4-6cee-4434-bf61-88b009901678.png
+[print application]: https://user-images.githubusercontent.com/17701098/227497008-4adf727b-4d11-4082-a2ff-b6e8b6cd04ff.png
+[print krnl386004]: https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png
