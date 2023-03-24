@@ -472,6 +472,7 @@ NOTE: Windows may default to US Letter paper size, a different default paper siz
 ## After installation
 Alternatively a printer can be configured after Windows is installed by going to the Windows 3.1x "Control Panel" followed by the "Printers" control panel.
 In the list of printers, select the "QMS ColorScript 100" and click the "Install..." button.
+
 ![Install printer](https://user-images.githubusercontent.com/17701098/227498151-fef37341-0a34-4d0e-b662-9691115ac7a3.png)
 
 If it prompts you for a Windows setup disk, point it to the location where you unpacked the Windows 3.1x installation disks. e.g., `C:\INSTALL`.
