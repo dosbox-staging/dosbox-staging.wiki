@@ -446,11 +446,11 @@ Even if there are not that many [games for Windows 3.1], some still deserve a lo
 
 ## CD Audio
 
-A few games come with a Redbook/CD Audio soundtrack (eg. Donald in Cold Shadow). You have to install a specific driver included with Windows to do that.
+A few games come with CD Audio soundtrack (eg. Donald in Cold Shadow). You have to install a specific driver included with Windows to listen to Redbook audio.
 
 * Launch `Control Panel`
 * Open `Drivers`
-* Click Add, and select `[MCI] CD Audio`
+* Click `Add`, and select `[MCI] CD Audio`
 * Supply your Windows 3.1 installation disks (eg. `C:\INSTALL`)
 * You get this confirmation notice:
 
@@ -461,22 +461,22 @@ One CDROM drive was detected. Installation is complete
 
 ## Extensions
 
-A majority of games for Windows 3.1 will require the following official add-ons to be installed. Therefore it would be best to install the latest versions once and for all. Most games will properly identify that you already have those installed and will not ask you to install the version shipped with their install disks (usually an older version).
+A majority of games for Windows 3.1 will require the following official add-ons to be installed. Therefore it would be best to install the latest versions once and for all. Most games will properly identify that you already have those installed. Therefore they will not ask you to install the version shipped on their install disks (usually an older version).
 
-Once the following extensions are installed you should be good with 99% of games. Simply search for the files online, they are easy to find (also in your preferred locale/language).
+Once the following extensions are installed you are good with 99% of games. Simply search for the files online, they are easy to find (also in your preferred locale/language).
 
-- Apple QuickTime v2.1.2 - video playback software and codecs.
+- Apple QuickTime **2.1.2** - video playback software and codecs.
 - Video for Windows **1.1e** (`VFW11E.ZIP` file) - video playback software and codecs.
 - Win32s **1.30c** (`WIN32S.ZIP` file) - allows for running 32-bit applications, includes FreeCell.
 - WinG API **1.0** (`WING.ZIP` file) - API required by many games and some applications.
 
-The following 3rd party applications are also recommended:
+The following third-party applications are also recommended:
 - Adobe Acrobat Reader **3.01** - to read PDF files (often games include a manual in that format on the disk).
 - Windows for Workgroups Accessory Files (`WFWADD.EXE` file) - some legacy accessories, includes Reversi.
 
 ## Config file
 
-If you ask whether to launch a game straight after Windows started and exit to DOS once that game closed is possible, the answer is yes. This is especially convenient if you do rely on some frontend. The following `<mygame.conf>` config file should cover most cases. Any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
+If you ask whether to launch a game on Windows start and exit to DOS as soon as that game quits is possible, the answer is definitely yes. This is especially convenient if you do rely on some frontend to launch your games. The following `<mygame.conf>` config file should cover most cases. As usual any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
 
 ```ini
 [cpu]
@@ -496,9 +496,11 @@ WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
 EXIT
 ```
 
-All you have to do is to run this config file which will run Windows and mount the various drives as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click on `setup.exe` for instance. Once complete, edit your `.conf` file to point to the game's executable and run it. Windows should start and launch the game immediately without further input from you.
+All you have to do is to run this config file which will run Windows and mount the various drives as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click `setup.exe` for instance. Once install completes, edit your `.conf` file to point to the game's executable and run it. Windows should start and launch the game immediately without further input from you.
 
-The first line `cputype = pentium_slow` will ensure most games do launch. Indeed without this parameter some games will throw a typical `error: 21`.
+### Config file explained
+
+The first line `cputype = pentium_slow` will ensure most games do launch. Without this parameter some games will throw a typical `error: 21` or will not run at all.
 
 The two lines under `[midi]` ensures General MIDI is enabled and it is assumed you set a SoundFont in your global conf file (check the [MIDI] section).
 
