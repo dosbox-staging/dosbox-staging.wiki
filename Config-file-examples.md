@@ -342,7 +342,7 @@ midiconfig =
 mididevice = none
 
 [fluidsynth]
-soundfont     = /path to/soundfont.sf2
+soundfont     = /path/to/soundfont.sf2
 fsynth_chorus = off
 fsynth_reverb = off
 fsynth_filter = off
