@@ -43,7 +43,7 @@ Before you boot Windows 9x in DOSBox Staging for the first time, here are some o
 3. `machine = svga_s3` — While you may be able to run other machines with Windows 9x, testing revealed the S3 (which is already the default) to be more compatible than the rest. After many tries, Windows 98 refused to recognize svga_et3000, svga_et4000 and svga_paradise, even though it comes with Tseng Labs ET4000 drivers!
 
 4. Set `memsize = 63` or higher, to prevent Windows 9x from possibly swapping. Note, that Windows 95 can handle up to 480 MB RAM, Windows 98/ME up to 512 MB. To use more, install PATCHMEM by Rudolph R. Loew first.
-Swapping causes page faults - those are currently not handled properly and can cause Windows 9x to blue screen. Therefore, it is recommended to disable the swap file on Windows 95 by right click on My Computer, select Properties -> Performance -> Virtual memory... and choose own settings with disabled virtual memory. **ATTENTION: Do not try this on Windows 98, due to [issue #2359](https://github.com/dosbox-staging/dosbox-staging/issues/2359). It will corrupt your data.**
+Swapping causes page faults - those are currently not handled properly and can cause Windows 9x to blue screen. Therefore, it is recommended to disable the swap file on Windows 95 by right click on My Computer, select Properties -> Performance -> Virtual memory... and choose own settings with disabled virtual memory. **ATTENTION: Do not try disabling the Swap File on Windows 98, due to [issue #2359](https://github.com/dosbox-staging/dosbox-staging/issues/2359). It will corrupt your data.**
 
 5. For late 90's games, such as Descent 3, WC: Prophecy and Lego Island, it's recommended for you to set `cputype = pentium_slow` and `vmemsize = 8`.
 
