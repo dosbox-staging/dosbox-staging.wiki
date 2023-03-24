@@ -12,6 +12,7 @@
   - [MIDI](#midi)
   - [Mouse (improved driver)](#mouse-improved-driver)
   - [Native networking setup](#native-networking-setup)
+- [Printing](#printing)
 - [Gaming](#gaming)
 - Issues
   - [Code page mismatch](#code-page-mismatch)
@@ -445,6 +446,61 @@ C:\WINDOWS\NET START
 ```
 
 Simply run `NETSTART.BAT` to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with `AUTOEXEC.BAT` may cause problems with games like **Crusader: No Remorse** for instance.
+
+[[Top]]
+
+---
+# Printing
+DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
+As such you cannot print directly from Windows 3.1x to a real printer.
+
+But there is a work-around. To use the ability of Windows 3.1x to print to a file, which can then be opened on the host with an application able to handle PostScript files, for printing or saving as PDF.
+
+NOTE: This guide uses the "QMS ColorScript 100", which is a 300dpi colour PostScript Level 2 printer supporting typical A4 and US Letter output formats. Other PostScript printer driver options should also work but have not been tested.
+
+## During installation
+During Windows `SETUP`, when asked to setup a printer, you can select the "QMS ColorScript 100" and click "Install".
+
+![krnl386_000](https://user-images.githubusercontent.com/17701098/227494161-978a60a1-9615-4989-8542-a49f854731de.png)
+
+When asked about the port, select the "FILE:" option, and click "Install".
+
+![krnl386_001](https://user-images.githubusercontent.com/17701098/227494964-b7f538a1-006b-4db4-af65-e44fa10fc242.png)
+
+NOTE: Windows may default to US Letter paper size, a different default paper size can be set after installation.
+
+## After installation
+Alternatively a printer can be configured after Windows is installed by going to the Windows 3.1x "Control Panel" followed by the "Printers" control panel.
+In the list of printers, select the "QMS ColorScript 100" and click the "Install..." button.
+![Install printer](https://user-images.githubusercontent.com/17701098/227498151-fef37341-0a34-4d0e-b662-9691115ac7a3.png)
+
+If it prompts you for a Windows setup disk, point it to the location where you unpacked the Windows 3.1x installation disks. e.g., `C:\INSTALL`.
+
+Make sure the newly installed printer is highlighted, and press the "Connect..." button.
+From the ports, select "FILE:" and press the "OK" button.
+
+![Printer port setup](https://user-images.githubusercontent.com/17701098/227498679-8a20e6ec-91a1-4a54-9fbf-be537d5e9ab5.png)
+
+Optionally, press the "Setup..." button to change the default paper size.
+
+![Paper selection](https://user-images.githubusercontent.com/17701098/227501055-3790abc4-6cee-4434-bf61-88b009901678.png)
+
+Close all the dialog's, by pressing "OK" until you're back at the "Control Panel".
+
+# Printing from applications
+Now when you print in a Windows application, it will open a "Print" dialog where you can change the printer and under "Setup..." can optionally change the paper size. Once set, click "OK" to continue.
+
+![Application Printing](https://user-images.githubusercontent.com/17701098/227497008-4adf727b-4d11-4082-a2ff-b6e8b6cd04ff.png)
+
+A "Print To File" dialogue will now open asking for an "Output File Name:". Enter a path and filename (if a path is not specified, the file will be saved in 
+ `C:\WINDOWS`).
+It is recommended to use the file extension `.ps` as it will be saved as a PostScript file.
+
+![krnl386_004](https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png)
+
+You can now open the file on the host and either print it, or convert it to PDF.
+This is easiest on Linux and macOS, as they normally have the necessary tools installed.
+For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/)
 
 [[Top]]
 
