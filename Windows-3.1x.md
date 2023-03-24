@@ -655,11 +655,11 @@ Click the `Exit` button (or whatever it is called in your localized version), af
 
 ## Driver overriding fonts
 
-Graphics card driver installation often overrides the default Windows fonts and startup logo, leading to issues with localized Windows versions:
+Display driver installation often overrides the default Windows fonts and startup logo, leading to issues on localized Windows versions:
 
 ![driver override Polish font issue]
 
-The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from the `C:\WINDOWS\SYSTEM` directory before attempting to install the driver and restore them afterwards.
+**Workaround**: backup any `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from your `C:\WINDOWS\SYSTEM` directory before attempting to install the driver. Restore those files afterwards.
 
 [[Top]]
 
