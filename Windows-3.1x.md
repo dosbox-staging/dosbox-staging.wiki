@@ -596,7 +596,7 @@ Alternatively a printer can be configured after Windows is installed by launchin
 
 * If prompted for a Windows setup disk, type in the location where you unpacked the Windows 3.1 installation disks (eg. `C:\INSTALL`).
 
-* Make sure the newly installed printer is highlighted, and press the `Connect...` button. From the ports, select `FILE:` and press `OK`.
+* Make sure the newly installed printer is highlighted, and press the `Connect...` button. From the `Ports` list, select `FILE:` and press `OK`.
 
 ![print port setup]
 
@@ -616,7 +616,7 @@ A `Print To File` box will now open asking for an `Output File Name:`. Enter pat
 
 ![print krnl386004]
 
-You can now open the file on the host and either print it, or convert it to PDF. This is easiest on Linux and macOS, as they normally have the necessary tools installed. For Windows hosts it will be necessary to install something like [GSview].
+You can now open the file on the host and either print it, or convert it to PDF. This is easy on GNU/Linux and macOS given those OSes typically have the necessary tools already installed. On Windows it will be necessary to install something like [GSview].
 
 [[Top]]
 
