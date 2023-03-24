@@ -17,6 +17,7 @@
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Conquest of the New World](#conquest-of-the-new-world)
+  - [Dark Seed 2 (Win3.1)](#down-in-the-dumps)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
@@ -24,6 +25,7 @@
   - [Hammer of the Gods](#hammer-of-the-gods)
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
+  - [Indiana Jones and His Desktop Adventures (Win3.1)](#johnny-bazookatone)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
   - [Jurassic War](#jurassic-war)
@@ -297,6 +299,13 @@ cnwmain
 [[Top]]
 
 ---
+### Dark Seed 2 (Win3.1)
+
+If you can't see any cut scenes/FMVs, it's likely you did a full install of the game. Go with the minimum install instead. The game requests 640x480 at 256 color. [[Reference](https://www.vogons.org/viewtopic.php?p=369615#p369615)]
+
+[[Top]]
+
+---
 ### Down in the Dumps
 
 It's actually impossible to install that game provided there's a divide-by-zero error (thrown by `DOS/4GW`). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
@@ -425,6 +434,13 @@ DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ### Hi-Octane
 
 Freeze will occur right after the introduction and whenever General MIDI is selected as music card. This is due to **a game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
+
+[[Top]]
+
+---
+### Indiana Jones and His Desktop Adventures (Win3.1)
+
+If the dialogue balloons exhibit graphical glitch and are not correctly filled, it is likely you are not using a proper S3 driver. Check the [Wiki](Windows-3.1x#display) for a correct version. In short you need version `1.41B5`. [Source](https://www.vogons.org/viewtopic.php?p=1142282).
 
 [[Top]]
 
