@@ -523,7 +523,7 @@ It is recommended to download the binary and save it next to your Windows direct
 
 ### Error 21/game doesn't run
 
-Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21`. [Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)
+Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21`. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
 
 ![error 21]
 
@@ -534,8 +534,6 @@ You get an error window claiming `WaveOut failed` or anything about `no digital 
 ![waveout failed]
 
 **Workaround**: disable any Windows Startup sound. Launch `Control Panel`, double-click `Sound` and find `Windows Startup` from the list. Click on it once and select `<none>` from the right list. Close with `OK`.
-
-![win31-sound]
 
 [[Top]]
 
@@ -676,12 +674,11 @@ The easiest workaround is to backup all the `*.FON`, `VGALOGO.LGO` and `VGALOGO.
 [GSview]: http://pages.cs.wisc.edu/~ghost/
 [Indiana Jones and His Desktop Adventures]: https://www.vogons.org/viewtopic.php?p=1142282
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
-[`RUNEXIT.EXE`]: https://www.shdon.com/blog/2013/05/25/update-to-runexit-tool
+[`RUNEXIT.EXE`]: https://www.shdon.com/software/tools#runexit
 [`RUNEXITW.EXE`]: https://github.com/maximilien-noal/RUNEXITW
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
 [win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
-[win31-sound]: https://user-images.githubusercontent.com/8100500/227509841-512ac9a8-d4f1-402d-a820-f32a5c0c4f64.jpg
 [Windows 3.0 section]: Windows-3.0#windows-30-installation
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 
