@@ -706,7 +706,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [Dominus']: https://www.vogons.org/viewtopic.php?t=9405
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
-[DRIVERS-folder]: https://user-images.githubusercontent.com/8100500/227719234-7b1d1c5c-2cb9-4b9e-9242-453170506584.PNG
+[DRIVERS-folder]: https://user-images.githubusercontent.com/8100500/227719305-1733d2c2-b957-4d11-bbcb-df771452e2c9.PNG
 [`FAKESHAR.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068869/FAKESHAR.zip
 [fonts]: #fonts
 [games for Windows 3.1]: https://en.wikipedia.org/wiki/List_of_Windows_3.x_games
