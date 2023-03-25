@@ -29,7 +29,7 @@
   - [Blurry screen/fonts](#blurry-screenfonts)
   - [Code page](#code-page)
   - [Fonts](#fonts)
-  - [`SHARE.EXE not loaded`](#share-exe-not-loaded)
+  - [`SHARE.EXE not loaded`](#shareexe-not-loaded)
 
 </details>
 
@@ -692,7 +692,7 @@ WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
 EXIT
 ```
 
-For completeness sake, there is another tool known as `NOSHARE` which achieves the same.
+For completeness sake, there is another tool known as `NOSHARE` which achieves the same goal.
 
 [[Top]]
 
@@ -711,7 +711,7 @@ For completeness sake, there is another tool known as `NOSHARE` which achieves t
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
 [`RUNEXIT.EXE`]: https://www.shdon.com/software/tools#runexit
 [`RUNEXITW.EXE`]: https://github.com/maximilien-noal/RUNEXITW
-[`SHARE.EXE not loaded`]: #share-exe-not-loaded
+[`SHARE.EXE not loaded`]: #shareexe-not-loaded
 [share not loaded]: https://user-images.githubusercontent.com/8100500/227718315-e85c6be3-ff91-45ed-b4af-47f3f18ace0d.png
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
