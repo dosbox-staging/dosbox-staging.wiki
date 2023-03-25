@@ -17,7 +17,8 @@
   - [Config file](#config-file)
   - [`RUNEXIT.EXE`](#runexit-exe)
   - Gaming issues
-    - [Error 21/game doesn't run](#error-21game-doesnt-run)
+    - [Game doesn't install](#game-doesnt-install)
+    - [Game doesn't run/error 21](#game-doesnt-runerror-21)
     - [No sound](#no-sound)
 - Networking
   - [Native networking setup](#native-networking-setup)
@@ -26,8 +27,9 @@
   - [Print from applications](#print-from-applications)
 - Issues
   - [Blurry screen/fonts](#blurry-screenfonts)
-  - [Code page mismatch](#code-page-mismatch)
-  - [Driver overriding fonts](#driver-overriding-fonts)
+  - [Code page](#code-page)
+  - [Fonts](#fonts)
+  - [`SHARE.EXE not loaded`](#share-exe-not-loaded)
 
 </details>
 
@@ -155,8 +157,8 @@ vmemsize = 4
 
 * Download the [S3 Vision 964 driver] ([S3 Vision 964 mirror]) (.ZIP).
 * Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
-* If you are using a localized version of Windows, read the [Driver overriding fonts] section now.
-* Note: same steps can be performed from Windows 3.1. Double-click the `Main program` folder then `Windows Setup`. Click the `Options` menu and select `Change System Settings`.
+* If you are using a localized version of Windows, read the [fonts] section now.
+* **Note**: same steps can be performed from Windows 3.1. Double-click the `Main program` folder then `Windows Setup`. Click the `Options` menu and select `Change System Settings`.
 
 ![Winsetup sys settings]
 
@@ -440,13 +442,16 @@ Both problems can be addressed by installing a third-party mouse driver - it is 
 ---
 # Gaming
 
-Even if there are not that many [games for Windows 3.1], some still deserve a look though (eg. Bad Mojo, Bermuda Syndrome, Daedalus Encounter, Indiana Jones Desktop Adventures, etc). Configuring games to run on Windows 3.1 is no difficult task. It just requires a bit of patience and some extra softwares. _This section assumes you have installed the S3 and SB16 recommended drivers as described in the section above._
+Even if there are not that many [games for Windows 3.1] compared to the gigantic MS-DOS library, some still deserve a look though (eg. Bad Mojo, Bermuda Syndrome, Daedalus Encounter, Indiana Jones Desktop Adventures, etc). Configuring games to run on Windows 3.1 is no difficult task. It just requires a bit of patience and some extra softwares. _This section assumes you have installed the S3 and SB16 recommended drivers as described in the section above._
+
+Unless stated otherwise, most games will run only if your display is set for **640x480 at 256 colors**. Therefore those values are recommended and this guide will assume you configured your system that way.
 
 **Note**: before going any further, it is recommended to backup your current Windows directory so that you will not have to go through the same installation process over again should anything go wrong.
 
+---
 ## CD Audio
 
-A few games come with CD Audio soundtrack (eg. Donald in Cold Shadow). You have to install a specific driver included with Windows to listen to Redbook audio.
+A few games come with a CD Audio soundtrack (eg. Donald in Cold Shadow). You have to install a specific driver included with Windows to listen to Redbook audio.
 
 * Launch `Control Panel`
 * Open `Drivers`
@@ -461,7 +466,7 @@ One CDROM drive was detected. Installation is complete
 
 ## Extensions
 
-A majority of games for Windows 3.1 will require the following official add-ons to be installed. Therefore it would be best to install the latest versions once and for all. Most games will properly identify that you already have those installed. Therefore they will not ask you to install the version shipped on their install disks (usually an older version).
+A majority of games for Windows 3.1 will require the following official add-ons to be installed. Therefore it is recommended to install the latest versions once and for all. The games will then properly identify that you already have those installed. Therefore they will not ask you to install the version shipped on their install disks (usually an older version).
 
 Once the following extensions are installed you are good with 99% of games. Simply search for the files online, they are easy to find (also in your preferred locale/language).
 
@@ -476,7 +481,7 @@ The following third-party applications are also recommended:
 
 ## Config file
 
-If you ask whether to launch a game on Windows start and exit to DOS as soon as that game quits is possible, the answer is definitely yes. This is especially convenient if you do rely on some frontend to launch your games. The following `<mygame.conf>` config file should cover most cases. As usual any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
+There is a way to launch a game straight on Windows start and exit to DOS as soon as that game quits. This is especially convenient if you do rely on some frontend to run your games. The following `<mygame.conf>` config file should cover most cases. As usual any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
 
 ```ini
 [cpu]
@@ -490,23 +495,25 @@ mididevice = fluidsynth
 mount -u c
 mount c /home/user/dosdata/win31
 mount d /home/user/dosdata/games -freesize 1024
-imgmount e /home/user/dosdata/isos/game/game.cue -t cdrom
+imgmount e /home/user/dosdata/isos/game/<mygame>.cue -t cdrom
 SET PATH=%PATH%;C:\WINDOWS;
 WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
 EXIT
 ```
 
-All you have to do is to run this config file which will run Windows and mount the various drives as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click `setup.exe` for instance. Once install completes, edit your `.conf` file to point to the game's executable and run it. Windows should start and launch the game immediately without further input from you.
+All you need is to run this config file. Windows should start and all your various drives mounted as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click `setup.exe` for instance. Once install completed, close Windows. Edit your `<mygame.conf>` file to point to the game's executable and run it. Windows will start and launch the game immediately without further input from you.
 
 ### Config file explained
 
 The first line `cputype = pentium_slow` will ensure most games do launch. Without this parameter some games will throw a typical `error: 21` or will not run at all.
 
-The two lines under `[midi]` ensures General MIDI is enabled and it is assumed you set a SoundFont in your global conf file (check the [MIDI] section).
+The two lines under `[midi]` ensures General MIDI is enabled and it is assumed you set a SoundFont in your global conf file (check the [MIDI] section). If you don't plan to rely on MIDI at all, you can safely remove those lines.
 
-The `[autoexec]` section will unmount any previously mounted `C:` drive (if any). Then mount your separate Windows directory as `C:` drive. Your games will be mounted as `D:` and any CD-ROM as the `E:` drive (should your game come in that format).
+The `[autoexec]` section will _unmount_ any previously mounted `C:` drive (if any). Then mount your separate Windows directory as `C:` drive. Your games directory will be mounted as `D:` and any CD-ROM as the `E:` drive.
 
-Then we have to add specific paths so that Windows knows where to look for some executables. The last line is the most important as it basically tells Windows to run `C:\RUNEXIT.EXE` which will in turn launch your game's executable. One can also notice the `:` after the `WIN` command. This will prevent the Windows logo to show on startup.
+Then we have to add specific paths so that Windows knows where to look for some executables or system files. The last line is the most important as it basically tells Windows to run `C:\RUNEXIT.EXE` which will in turn launch your game's executable. 
+
+One can also notice the `:` after the `WIN` command. **This will prevent the Windows logo to show on startup, speeding things up a bit.**
 
 ## `RUNEXIT.EXE`
 
@@ -523,11 +530,13 @@ It is recommended to download the binary and save it next to your Windows direct
 ---
 ## Gaming issues
 
-### Error 21/game doesn't run
+### Game doesn't install
+
+While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. If you continue the installation will proceed yet once completed, no files have been copied to the installation directory! Most games from SEGA (eg. Comix Zone, Garfield Caught in the Act, etc) suffer from this issue for instance. There is a workaround detailed in the [`SHARE.EXE not loaded`] section below.
+
+### Game doesn't run/error 21
 
 Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21`. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
-
-![error 21]
 
 ### No sound
 
@@ -625,9 +634,9 @@ You can now open the file on the host and either print it, or convert it to PDF.
 
 ## Blurry screen/fonts
 
-Should you have a blurry screen or no crisp fonts in Windows, try to set `output = opengl` instead of `openglnb` in your global config file.
+Should you end up with a blurry screen or no crisp fonts in Windows, try with `output = opengl` instead of `openglnb` in your global config file.
 
-## Code page mismatch
+## Code page
 
 Sometimes you might want to use DOSBox Staging using a different code page than expected by your version of Windows. It might cause issues with the installer:
 
@@ -653,7 +662,7 @@ Click the `Exit` button (or whatever it is called in your localized version), af
 
 [[Top]]
 
-## Driver overriding fonts
+## Fonts
 
 Display driver installation often overrides the default Windows fonts and startup logo, leading to issues on localized Windows versions:
 
@@ -663,14 +672,38 @@ Display driver installation often overrides the default Windows fonts and startu
 
 [[Top]]
 
+## `SHARE.EXE not loaded`
+
+Windows programs that rely on `SHARE.EXE` or the later Windows 3.x driver `VSHARE.386` will crash on starting with an error message that `SHARE.EXE` has not been loaded. This affects mostly office programs, e.g. Microsoft Office, Works, Publisher, Lotus Office, etc. Worth noting that some games will refuse to install properly if `SHARE.EXE` is not loaded (eg. Comix Zone).
+
+![share not loaded]
+
+DOSBox Staging is not emulating something that is needed for `SHARE.EXE` or `VSHARE.386` to correctly work. Since it is not needed for most games chances are slim that this will ever be emulated. -- [[Source#1](https://www.vogons.org/viewtopic.php?t=9405)] [[Source#2](https://www.vogons.org/viewtopic.php?t=46233)] 
+
+One workaround is to rely on the small utility [`FAKESHAR.COM`] which, as the name implies, fakes that `SHARE.EXE` is running. Yet this could lead to _data loss_ with the affected office programs in Windows. For gaming this should be fine though.
+
+Load `FAKESHAR.COM` before starting Windows, this way:
+
+```ini
+[autoexec]
+SET PATH=%PATH%;C:\WINDOWS;
+C:\FAKESHAR.COM
+WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
+EXIT
+```
+
+For completeness sake, there is another tool known as `NOSHARE` which achieves the same.
+
+[[Top]]
+
 ---
 [Top]: Windows-3.1x
 [`DEVICE.COM`]: https://anttipeltola.eu/misc/files/DEVICE.COM.zip
 [Dominus']: https://www.vogons.org/viewtopic.php?t=9405
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
-[Driver overriding fonts]: #driver-overriding-fonts
-[error 21]: https://user-images.githubusercontent.com/1557255/80161085-1e5fe600-8584-11ea-985f-fad7dae69a6d.png
+[`FAKESHAR.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068869/FAKESHAR.zip
+[fonts]: #fonts
 [games for Windows 3.1]: https://en.wikipedia.org/wiki/List_of_Windows_3.x_games
 [Get Started]: Get-Started
 [GSview]: http://pages.cs.wisc.edu/~ghost/
@@ -678,6 +711,8 @@ Display driver installation often overrides the default Windows fonts and startu
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
 [`RUNEXIT.EXE`]: https://www.shdon.com/software/tools#runexit
 [`RUNEXITW.EXE`]: https://github.com/maximilien-noal/RUNEXITW
+[`SHARE.EXE not loaded`]: #share-exe-not-loaded
+[share not loaded]: https://user-images.githubusercontent.com/8100500/227718315-e85c6be3-ff91-45ed-b4af-47f3f18ace0d.png
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
 [win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
