@@ -536,7 +536,7 @@ It is recommended to download the binary and save it next to your Windows direct
 
 ### Game doesn't install
 
-While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below.
+While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below that may or may not work.
 
 ### Game doesn't run/error 21
 
