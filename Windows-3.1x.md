@@ -536,7 +536,7 @@ It is recommended to download the binary and save it next to your Windows direct
 
 ### Game doesn't install
 
-While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. If you continue the installation will proceed yet once completed, no files have been copied to the installation directory! Most games from SEGA (eg. Comix Zone, Garfield Caught in the Act, etc) suffer from this issue for instance. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below.
+While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below.
 
 ### Game doesn't run/error 21
 
@@ -678,7 +678,7 @@ Display driver installation often overrides the default Windows fonts and startu
 
 ## `SHARE.EXE not loaded`
 
-Windows programs that rely on `SHARE.EXE` or the later Windows 3.x driver `VSHARE.386` will crash on starting with an error message that `SHARE.EXE` has not been loaded. This affects mostly office programs, e.g. Microsoft Office, Works, Publisher, Lotus Office, etc. Worth noting that some games will refuse to install properly if `SHARE.EXE` is not loaded (eg. Comix Zone).
+Windows programs that rely on `SHARE.EXE` or the later Windows 3.x driver `VSHARE.386` will crash on starting with an error message that `SHARE.EXE` has not been loaded. This affects mostly office programs, e.g. Microsoft Office, Works, Publisher, Lotus Office, etc.
 
 ![share not loaded]
 
