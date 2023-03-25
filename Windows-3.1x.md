@@ -517,7 +517,7 @@ One can also notice the `:` after the `WIN` command. **This will prevent the Win
 
 ## `RUNEXIT.EXE`
 
-Steven Henk Don created an excellent tool for Windows 3 called [`RUNEXIT.EXE`]. This utility is intended to run a single application and immediately closes down Windows after that application quits. It even accepts parameters. Therefore the following line starts Windows, which in turn starts `RUNEXIT.EXE`, which then runs `GAME.EXE` in the directory `D:\PATH\TO`. After the game exits, `RUNEXIT.EXE` shuts down Windows, returning to the DOS Prompt.
+Steven Henk Don created an excellent tool for Windows 3.x called [`RUNEXIT.EXE`]. This utility is intended to run a single application and immediately closes down Windows after that application quits. It even accepts parameters. Therefore the following line starts Windows, which in turn starts `RUNEXIT.EXE`, which then runs `GAME.EXE` in the directory `D:\PATH\TO`. After the game exits, `RUNEXIT.EXE` shuts down Windows, returning to the DOS Prompt.
 
 ```ini
 WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
@@ -532,11 +532,11 @@ It is recommended to download the binary and save it next to your Windows direct
 
 ### Game doesn't install
 
-While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. If you continue the installation will proceed yet once completed, no files have been copied to the installation directory! Most games from SEGA (eg. Comix Zone, Garfield Caught in the Act, etc) suffer from this issue for instance. There is a workaround detailed in the [`SHARE.EXE not loaded`] section below.
+While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. If you continue the installation will proceed yet once completed, no files have been copied to the installation directory! Most games from SEGA (eg. Comix Zone, Garfield Caught in the Act, etc) suffer from this issue for instance. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below.
 
 ### Game doesn't run/error 21
 
-Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21`. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
+Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21` or simply nothing happens when you double-click the game's executable. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
 
 ### No sound
 
@@ -692,7 +692,7 @@ WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
 EXIT
 ```
 
-For completeness sake, there is another tool known as `NOSHARE` which achieves the same goal.
+For completeness sake, there is another tool known as [`NOSHARE.COM`] which achieves the same goal.
 
 [[Top]]
 
@@ -709,6 +709,7 @@ For completeness sake, there is another tool known as `NOSHARE` which achieves t
 [GSview]: http://pages.cs.wisc.edu/~ghost/
 [Indiana Jones and His Desktop Adventures]: https://www.vogons.org/viewtopic.php?p=1142282
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
+[`NOSHARE.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068934/NOSHARE.ZIP
 [`RUNEXIT.EXE`]: https://www.shdon.com/software/tools#runexit
 [`RUNEXITW.EXE`]: https://github.com/maximilien-noal/RUNEXITW
 [`SHARE.EXE not loaded`]: #shareexe-not-loaded
