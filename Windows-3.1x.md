@@ -57,6 +57,10 @@ The most important is to keep Windows in its own folder to not mix things up wit
 
 * Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL` (it's safe to overwrite any files). You can follow this example provided on the [Windows 3.0 section] if you are unsure on how to achieve that. Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications for running your softwares (eg. Video For Windows, WinG, Win32S, etc).
 
+| `win31` folder  | `DRIVERS` folder  |
+| :---: | :---: |
+| ![win31-folder] | ![DRIVERS-folder] |
+
 * Add a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
 
 <details>
@@ -702,6 +706,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [Dominus']: https://www.vogons.org/viewtopic.php?t=9405
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
+[DRIVERS-folder]: https://user-images.githubusercontent.com/8100500/227719234-7b1d1c5c-2cb9-4b9e-9242-453170506584.PNG
 [`FAKESHAR.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068869/FAKESHAR.zip
 [fonts]: #fonts
 [games for Windows 3.1]: https://en.wikipedia.org/wiki/List_of_Windows_3.x_games
@@ -717,15 +722,9 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
 [win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
+[win31-folder]: https://user-images.githubusercontent.com/8100500/227718968-a34ccc9e-5fa8-4f2e-aee9-a59dd85b3c8a.PNG
 [Windows 3.0 section]: Windows-3.0#windows-30-installation
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
-
-[codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
-[list of code pages]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT
-[list of keyboard layouts]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-keyboard/DOC/LAYOUTS.TXT
-[codepage windows missing support]: https://user-images.githubusercontent.com/48332137/206917358-0a6c1821-5c02-4021-9d08-979c7aafb9d3.png
-[codepage remove tool startup]: https://user-images.githubusercontent.com/48332137/206917477-cbac693f-5052-437b-a34c-198a274ff9d5.png
-[driver override Polish font issue]: https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png
 
 [S3 Vision 964 driver]: https://github.com/dosbox-staging/dosbox-staging/files/11050083/s3-964-141B5.ZIP
 [S3 Vision 964 mirror]: https://anttipeltola.eu/misc/964141B5.ZIP
@@ -792,3 +791,10 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [print paper select]: https://user-images.githubusercontent.com/17701098/227501055-3790abc4-6cee-4434-bf61-88b009901678.png
 [print application]: https://user-images.githubusercontent.com/17701098/227497008-4adf727b-4d11-4082-a2ff-b6e8b6cd04ff.png
 [print krnl386004]: https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png
+
+[codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
+[list of code pages]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT
+[list of keyboard layouts]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-keyboard/DOC/LAYOUTS.TXT
+[codepage windows missing support]: https://user-images.githubusercontent.com/48332137/206917358-0a6c1821-5c02-4021-9d08-979c7aafb9d3.png
+[codepage remove tool startup]: https://user-images.githubusercontent.com/48332137/206917477-cbac693f-5052-437b-a34c-198a274ff9d5.png
+[driver override Polish font issue]: https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png
