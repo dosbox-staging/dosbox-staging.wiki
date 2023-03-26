@@ -45,6 +45,7 @@
 | Blam! Machinehead | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Blood | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Bram Stoker's Dracula | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Bug! | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Bureau 13 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Cadillacs and Dinosaurs: The Second Cataclysm | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Caesar II | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -58,6 +59,7 @@
 | Civilization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Colonization | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Comanche | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
+| Comix Zone | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Conan the Cimmerian (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ | `model = auto (or cm32l)` |
 | Constructor | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Covert Action | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -88,6 +90,7 @@
 | Earthsiege 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthworm Jim | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Earthworm Jim 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Ecco the Dolphin | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Ecstatica | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Ecstatica 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Elder Scrolls: Arena | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
@@ -111,7 +114,7 @@
 | Future Dimensions | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Future Wars (CD) | ✔️ | ❌ | ❌ | ❌ | ✔️ |  `model = auto (or cm32l)` / Alt name: Voyageurs du Temps |
 | FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Garfield Caught in the Act | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Garfield Caught in the Act | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Garfield in TV Land! |
 | Genewars | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Ghostbusters II | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` (+PC speaker for SFX) |
 | Gods | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
