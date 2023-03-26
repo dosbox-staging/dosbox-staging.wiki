@@ -61,7 +61,8 @@ The most important is to keep Windows in its own folder to not mix things up wit
 | :---: | :---: |
 | ![win31-folder] | ![DRIVERS-folder] |
 
-* The utilities `FAKESHARE.COM`, `RUNEXIT.EXE` and `RUNEXITW.EXE` (detailed below in this guide) can also be moved to your [`U:` drive].
+**Note**: utilities `FAKESHARE.COM`, `RUNEXIT.EXE` and `RUNEXITW.EXE` (detailed below in this guide) can also be moved to your [`U:` drive].
+
 * Create a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
 
 <details>
