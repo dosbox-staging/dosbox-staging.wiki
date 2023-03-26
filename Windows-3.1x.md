@@ -139,7 +139,7 @@ The following official updates are recommended:
 
 [[Top]]
 
-## Extensions
+## Windows Extensions
 
 A majority of applications and games for Windows 3.1 require the following official add-ons. Therefore it is recommended to install the latest versions once and for all. Most applications will identify that you already have those installed and they will not ask you to install the version shipped on their install disks (usually an older version). Otherwise simply do not accept to install the extension which comes with your software even if it insists.
 
