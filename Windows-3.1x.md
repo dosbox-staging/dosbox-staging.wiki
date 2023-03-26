@@ -3,7 +3,8 @@
 
 - [Introduction](#introduction)
 - [Installation](#installation)
-  - [Windows patches](#windows-patches)
+  - [Windows Updates](#windows-updates)
+  - [Windows Extensions](#windows-extensions)
 - Drivers (recommended)
   - [Display](#display)
   - [Sound](#sound)
@@ -13,7 +14,6 @@
   - [Mouse (improved driver)](#mouse-improved-driver)
 - [Gaming](#gaming)
   - [CD Audio](#cd-audio)
-  - [Extensions](#extensions)
   - [Config file](#config-file)
   - [`RUNEXIT.EXE`](#runexit-exe)
   - Gaming issues
@@ -126,9 +126,11 @@ EXIT
 
 **Pro-tip**: you can add `:` after the `WIN` command (eg. `WIN :`). **This will not display the Windows logo on startup, speeding things up a bit.**
 
-## Windows Patches
+[[Top]]
 
-The following official patches are recommended to be installed:
+## Windows Updates
+
+The following official updates are recommended:
 
 - Q85557: updated File Manager for Windows for Workgroups 3.11, fixes Year 2000 problem
 - Q109561 (`WG0974.EXE`): corrects occasional problem with keyboard not responding on Windows for Workgroups 3.11 (**no longer needed from DOSBox Staging 0.81.0-alpha onward**)
@@ -136,6 +138,25 @@ The following official patches are recommended to be installed:
 - Q124345 (`WW1138.EXE`): bugfixed Calculator for Windows 3.1x
 
 [[Top]]
+
+## Extensions
+
+A majority of applications and games for Windows 3.1 require the following official add-ons. Therefore it is recommended to install the latest versions once and for all. Most applications will identify that you already have those installed and they will not ask you to install the version shipped on their install disks (usually an older version). Otherwise simply do not accept to install the extension which comes with your software even if it insists.
+
+Once the following extensions are installed you cover 99% of the applications for Windows 3.1. Search for the files online, they are easy to find (also in your preferred locale/language).
+
+- Apple QuickTime **2.1.2**: video playback software and codecs.
+- Video for Windows **1.1e** (`VFW11E.ZIP` file): video playback software and codecs.
+- Win32s **1.30c** (`WIN32S.ZIP` file): allows for running 32-bit applications, includes FreeCell.
+- WinG API **1.0** (`WING.ZIP` file): API required by many games and some applications.
+
+The following third-party applications are also recommended:
+
+- Adobe Acrobat Reader **3.01**: to read PDF files (often games include a manual in that format on the disk).
+- Windows for Workgroups Accessory Files (`WFWADD.EXE` file): some legacy accessories, includes Reversi.
+
+[[Top]]
+
 
 ---
 # Drivers (recommended)
@@ -442,7 +463,7 @@ Both problems can be addressed by installing a third-party mouse driver - it is 
 
 Even if there are not that many [games for Windows 3.1] compared to the gigantic MS-DOS library, some still deserve a look though like Bad Mojo, Bermuda Syndrome, Daedalus Encounter or Indiana Jones Desktop Adventures to name a few. Configuring games to run on Windows 3.1 is no difficult task. It just requires patience and some extra softwares. 
 
-**This section assumes you have installed the S3 and SB16 recommended drivers as described in the sections above.**
+**This section assumes you have installed the S3 and SB16 recommended drivers as well as all extensions as described in the sections above.**
 
 Most games will run only with a display of **640x480 at 256 colors**. Therefore let's stick to those values unless a game states otherwise.
 
@@ -463,23 +484,6 @@ A few games come with a CD Audio soundtrack (eg. Donald in Cold Shadow). You hav
 Redbook CD Audio Configuration
 One CDROM drive was detected. Installation is complete
 ``` 
-[[Top]]
-
-## Extensions
-
-A majority of games for Windows 3.1 will require the following official add-ons to be installed. Therefore it is recommended to install the latest versions once and for all. The games will then properly identify that you already have those installed. Therefore they will not ask you to install the version shipped on their install disks (usually an older version).
-
-Once the following extensions are installed you are good with 99% of games. Simply search for the files online, they are easy to find (also in your preferred locale/language).
-
-- Apple QuickTime **2.1.2** - video playback software and codecs.
-- Video for Windows **1.1e** (`VFW11E.ZIP` file) - video playback software and codecs.
-- Win32s **1.30c** (`WIN32S.ZIP` file) - allows for running 32-bit applications, includes FreeCell.
-- WinG API **1.0** (`WING.ZIP` file) - API required by many games and some applications.
-
-The following third-party applications are also recommended:
-- Adobe Acrobat Reader **3.01** - to read PDF files (often games include a manual in that format on the disk).
-- Windows for Workgroups Accessory Files (`WFWADD.EXE` file) - some legacy accessories, includes Reversi.
-
 [[Top]]
 
 ## Config file
