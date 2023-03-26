@@ -61,26 +61,25 @@ The most important is to keep Windows in its own folder to not mix things up wit
 | :---: | :---: |
 | ![win31-folder] | ![DRIVERS-folder] |
 
-* Add a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
+* The utilities `FAKESHARE.COM`, `RUNEXIT.EXE` and `RUNEXITW.EXE` (detailed below in this guide) can also be moved to your [`U:` drive].
+* Create a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
 
 <details>
   <summary>Click to expand</summary>
 
 ```ini
 [cpu]
-cycles  = max
+cycles = max
 
 [autoexec]
 mount -u c
 mount c /home/user/dosdata/win31
 SET PATH=%PATH%;C:\WINDOWS;
 C:
-#WIN
-#EXIT
 ```
 </details>
 
-The `cycles = max` parameter is there to ensure a quick installation. Then we check the `C:` drive has _not_ been mounted already and we mount `win31` as `C:`. One can notice the last two lines have been commented out, this is expected in order to be able to run trough the installation process via DOS console. Remember that any other parameters will be applied based on your global config file ([dosbox-staging.conf]).
+The `cycles = max` parameter is there to ensure a quick installation. Then we check the `C:` drive has _not_ been mounted already and we mount `win31` as `C:`. Remember that any other parameters will be applied based on your global config file ([dosbox-staging.conf]).
 
 * Run `+win31.conf`:
 
@@ -101,15 +100,12 @@ C:\INSTALL\>setup
 
 The default settings are just fine yet make sure the installation directory is `C:\WINDOWS`, that's the most important part. Once the installation is complete click on **Return to DOS** and quit DOSBox Staging either by typing `EXIT` at the prompt or by pressing `Ctrl+F9`.
 
-* Edit `+win31.conf` again to remove `cycles = max` as well as the `#` from the two last lines. Also let's mount the `games` folder as a `D:` drive and enable [MIDI] both for gaming purpose (assuming a SoundFont has been set in your global config file). The `cputype = pentium_slow` parameter is required for some games to run. Any other parameters from your global config file ([dosbox-staging.conf]) will be applied.
+* Edit `+win31.conf` to delete the line with `cycles = max`. Also let's enable [MIDI] (assuming a SoundFont has been set in your global config file). Any other parameters from your global config file ([dosbox-staging.conf]) will be applied.
 
 <details>
   <summary>Click to expand</summary>
 
 ```ini
-[cpu]
-cputype = pentium_slow
-
 [midi]
 mpu401     = intelligent
 mididevice = fluidsynth
@@ -117,9 +113,7 @@ mididevice = fluidsynth
 [autoexec]
 mount -u c
 mount c /home/user/dosdata/win31
-mount d /home/user/dosdata/games -freesize 1024
 SET PATH=%PATH%;C:\WINDOWS;
-C:
 WIN
 EXIT
 ```
@@ -128,6 +122,8 @@ EXIT
 * Run `+win31.conf` again to see Windows 3.1 in all its glory.
 
 ![win31-desktop]
+
+**Pro-tip**: you can add `:` after the `WIN` command (eg. `WIN :`). **This will not display the Windows logo on startup, speeding things up a bit.**
 
 ## Windows Patches
 
@@ -161,11 +157,7 @@ vmemsize = 4
 
 * Download the [S3 Vision 964 driver] ([S3 Vision 964 mirror]) (.ZIP).
 * Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
-* If you are using a localized version of Windows, read the [fonts] section now.
-* **Note**: same steps can be performed from Windows 3.1. Double-click the `Main program` folder then `Windows Setup`. Click the `Options` menu and select `Change System Settings`.
-
-![Winsetup sys settings]
-
+* Same steps can be performed from Windows. Yet it's recommended to proceed as per below. Otherwise there will be trouble especially on a localized version of Windows as explained in the [fonts] section.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
 * At the DOS `C:\>` prompt go to your Windows directory and type `SETUP` (or `INSTALL`) to run the Windows setup program.
 * Use arrow keys to navigate to `Display` section and press `ENTER` to continue:
@@ -180,7 +172,7 @@ vmemsize = 4
 
 ![Winsetup driver directory]
 
-* Pick a mode using arrows keys and press `ENTER` (640x480 at 256 colors is a **safe bet**):
+* Pick a mode using arrows keys and press `ENTER` (**640x480 at 256 colors is a safe bet**):
 
 ![Winsetup driver display selection]
 
@@ -208,7 +200,7 @@ First of all, make sure DOSBox Staging is configured for Sound Blaster 16. Check
 sbtype = sb16
 ```
 
-There is an incredible amount of Sound Blaster 16 drivers available. We recommend users to get the following Windows 3.1x [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3MB and comes with the following ID: `S16-31STD-1-US (Revision 2)`. This is the basic and **recommended** SB16 driver in English. 
+There is an incredible amount of Sound Blaster 16 drivers available. We recommend users to get the following Windows 3.1 [Sound Blaster 16 driver] ([SB16 driver mirror]) which is 3MB and comes with the following ID: `S16-31STD-1-US (Revision 2)`. This is the basic and **recommended** SB16 driver in English. 
 
 There is an updated multi-language version which can be installed from Windows 3.1 directly referenced as [Sound Blaster 16/32/A64/A64G/A64G2] roughly 350MB in size. Yet go with the recommended version above if you are unsure.
 
@@ -446,9 +438,11 @@ Both problems can be addressed by installing a third-party mouse driver - it is 
 ---
 # Gaming
 
-Even if there are not that many [games for Windows 3.1] compared to the gigantic MS-DOS library, some still deserve a look though (eg. Bad Mojo, Bermuda Syndrome, Daedalus Encounter, Indiana Jones Desktop Adventures, etc). Configuring games to run on Windows 3.1 is no difficult task. It just requires a bit of patience and some extra softwares. _This section assumes you have installed the S3 and SB16 recommended drivers as described in the section above._
+Even if there are not that many [games for Windows 3.1] compared to the gigantic MS-DOS library, some still deserve a look though like Bad Mojo, Bermuda Syndrome, Daedalus Encounter or Indiana Jones Desktop Adventures to name a few. Configuring games to run on Windows 3.1 is no difficult task. It just requires patience and some extra softwares. 
 
-Unless stated otherwise, most games will run only if your display is set for **640x480 at 256 colors**. Therefore those values are recommended and this guide will assume you configured your system that way.
+**This section assumes you have installed the S3 and SB16 recommended drivers as described in the section above.**
+
+Unless stated otherwise, most games will run only if your display is set for **640x480 at 256 colors**. Therefore those values are recommended and this guide will assume you have configured your system that way.
 
 **Note**: before going any further, it is recommended to backup your current Windows directory so that you will not have to go through the same installation process over again should anything go wrong.
 
@@ -460,8 +454,8 @@ A few games come with a CD Audio soundtrack (eg. Donald in Cold Shadow). You hav
 * Launch `Control Panel`
 * Open `Drivers`
 * Click `Add`, and select `[MCI] CD Audio`
-* Supply your Windows 3.1 installation disks (eg. `C:\INSTALL`)
-* You get this confirmation notice:
+* Type the path to your Windows 3.1 installation disks (eg. `C:\INSTALL`)
+* You get a confirmation notice:
 
 ```
 Redbook CD Audio Configuration
@@ -485,7 +479,7 @@ The following third-party applications are also recommended:
 
 ## Config file
 
-There is a way to launch a game straight on Windows start and exit to DOS as soon as that game quits. This is especially convenient if you do rely on some frontend to run your games. The following `<mygame.conf>` config file should cover most cases. As usual any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
+There is a way to launch a game straight on Windows start and exit to DOS as soon as that game quits. This is especially convenient if you do rely on a frontend to run your games. The following `<mygame.conf>` config file should cover most cases. As usual any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
 
 ```ini
 [cpu]
@@ -505,7 +499,7 @@ WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
 EXIT
 ```
 
-All you need is to run this config file. Windows should start and all your various drives mounted as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click `setup.exe` for instance. Once install completed, close Windows. Edit your `<mygame.conf>` file to point to the game's executable and run it. Windows will start and launch the game immediately without further input from you.
+All you need is to run this config file. Windows should start and all your various drives mounted as requested. Proceed with installing your game by heading to the `File Manager` then click on your CD drive (`E:` in our example) and double-click on the installation program typically `setup.exe`. Once installation completed, close Windows. Edit your `<mygame.conf>` file to point to the game's executable. Next time you run `<mygame.conf>` Windows will start and launch the game immediately without any input from you.
 
 ### Config file explained
 
@@ -529,14 +523,14 @@ WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
 
 **Note**: even if `RUNEXIT.EXE` will work most of the time, a few games will not close Windows on quit. There is a fork allowing such games to close Windows on exit called [`RUNEXITW.EXE`].
 
-It is recommended to download the binary and save it next to your Windows directory.
+It is recommended to download the binary and save it next to your Windows directory or to your [`U:` drive].
 
 ---
 ## Gaming issues
 
 ### Game doesn't install
 
-While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below that may or may not work.
+While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below that _may or may not work_.
 
 ### Game doesn't run/error 21
 
@@ -544,11 +538,17 @@ Make sure to set `cputype = pentium_slow` in your config file. Indeed without th
 
 ### No sound
 
-You get an error window claiming `WaveOut failed` or anything about `no digital driver available` despite having properly configured your SB16:
+You get an error window claiming `WaveOut failed` or something about `no digital driver available` despite having properly configured your soundcard:
 
 ![waveout failed]
 
-**Workaround**: disable any Windows Startup sound. Launch `Control Panel`, double-click `Sound` and find `Windows Startup` from the list. Click on it once and select `<none>` from the right list. Close with `OK`.
+**Workaround**: disable any Windows Startup sound.
+
+* Launch `Control Panel`
+* Double-click `Sound`
+* Find `Windows Startup` from the list on the left
+* Click on it once and select `<none>` on the right
+* Close with `OK`
 
 [[Top]]
 
@@ -672,17 +672,15 @@ Display driver installation often overrides the default Windows fonts and startu
 
 ![driver override Polish font issue]
 
-**Workaround**: backup any `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from your `C:\WINDOWS\SYSTEM` directory before attempting to install the driver. Restore those files afterwards.
+**Workaround**: make sure to never install display driver during Windows installation, stick to the default which is `VGA`. Once Windows has been installed it's best to add the display driver via DOS as explained in this guide. Last backup any `*.FON`, `VGALOGO.LGO` and `VGALOGO.RLE` files from your `C:\WINDOWS\SYSTEM` directory before attempting to install the driver. Restore those files afterwards.
 
 [[Top]]
 
 ## `SHARE.EXE not loaded`
 
-Windows programs that rely on `SHARE.EXE` or the later Windows 3.x driver `VSHARE.386` will crash on starting with an error message that `SHARE.EXE` has not been loaded. This affects mostly office programs, e.g. Microsoft Office, Works, Publisher, Lotus Office, etc.
+Windows programs that rely on `SHARE.EXE` or the later Windows 3.x driver `VSHARE.386` will crash on starting with an error message that `SHARE.EXE` has not been loaded. This affects mostly office programs, e.g. Microsoft Office, Works, Publisher, Lotus Office, etc. -- [[Source#1](https://www.vogons.org/viewtopic.php?t=9405)] [[Source#2](https://www.vogons.org/viewtopic.php?t=46233)] 
 
 ![share not loaded]
-
-DOSBox Staging is not emulating something that is needed for `SHARE.EXE` or `VSHARE.386` to correctly work. Since it is not needed for most games chances are slim that this will ever be emulated. -- [[Source#1](https://www.vogons.org/viewtopic.php?t=9405)] [[Source#2](https://www.vogons.org/viewtopic.php?t=46233)] 
 
 One workaround is to rely on the small utility [`FAKESHAR.COM`] which, as the name implies, fakes that `SHARE.EXE` is running. Yet this could lead to _data loss_ with the affected office programs in Windows. For gaming this should be fine though.
 
@@ -692,7 +690,7 @@ Load `FAKESHAR.COM` before starting Windows, this way:
 [autoexec]
 SET PATH=%PATH%;C:\WINDOWS;
 C:\FAKESHAR.COM
-WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
+WIN :
 EXIT
 ```
 
@@ -720,6 +718,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [`SHARE.EXE not loaded`]: #shareexe-not-loaded
 [share not loaded]: https://user-images.githubusercontent.com/8100500/227718315-e85c6be3-ff91-45ed-b4af-47f3f18ace0d.png
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
+[`U:` drive]: Add-Utilities#u-drive
 [waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
 [win31-desktop]: https://user-images.githubusercontent.com/8100500/226615658-a4260fc5-49bd-49cd-b31d-4388efffa474.png
 [win31-folder]: https://user-images.githubusercontent.com/8100500/227718968-a34ccc9e-5fa8-4f2e-aee9-a59dd85b3c8a.PNG
@@ -734,7 +733,6 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [Winsetup driver directory]: https://user-images.githubusercontent.com/48332137/205486068-452beae5-968c-4e67-9f12-05d3aca27862.png
 [Winsetup driver display selection]: https://user-images.githubusercontent.com/48332137/205486077-80145c5e-940f-472d-8103-8025f523fdaa.png
 [Winsetup final confirmation]: https://user-images.githubusercontent.com/48332137/205486084-9221937e-017b-475b-a38f-5c33b83b780a.png
-[Winsetup sys settings]: https://user-images.githubusercontent.com/8100500/227190249-d8520bc0-5c8b-4524-8400-0b8e981afced.png
 [win31-desktop-s3]: https://user-images.githubusercontent.com/8100500/226614621-7fc536de-c2d9-44f3-9066-5c9652bee09c.png
 
 [Sound Blaster 16 driver]: https://github.com/dosbox-staging/dosbox-staging/files/11039394/SB16W3X.ZIP
