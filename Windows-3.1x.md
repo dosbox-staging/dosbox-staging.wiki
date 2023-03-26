@@ -55,7 +55,7 @@ The most important is to keep Windows in its own folder to not mix things up wit
 
 ![staging win31 env]
 
-* Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL` (it's safe to overwrite any files). You can follow this example provided on the [Windows 3.0 section] if you are unsure on how to achieve that. Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications for running your softwares (eg. Video For Windows, WinG, Win32S, etc).
+* Inside that `win31` folder, let's create two additional directories: `INSTALL` and `DRIVERS`. Then extract all files from the Windows 3.1 installation floppies/CD into `INSTALL` (it's safe to overwrite any files). Follow the example provided by the [Windows 3.0 section] if you are unsure. Obviously `DRIVERS` will contain the display and sound drivers as well as any required applications for running your softwares (eg. Video For Windows, WinG, Win32S, etc).
 
 | `win31` folder  | `DRIVERS` folder  |
 | :---: | :---: |
