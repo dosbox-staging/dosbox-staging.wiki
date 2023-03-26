@@ -153,13 +153,14 @@ machine  = svga_s3
 vmemsize = 4
 ```
 
-**Note**: Do not set `vmemsize` above `4`, or else the Windows driver will malfunction. If you have no intention of running Windows at a high resolution it's fine to ignore the `vmemsize` parameter.
+**Note #1**: do not set `vmemsize` above `4`, or else the Windows driver will malfunction. If you have no intention of running Windows at a high resolution it's fine to ignore the `vmemsize` parameter.
 
-* Download the [S3 Vision 964 driver] ([S3 Vision 964 mirror]) (.ZIP).
+**Note #2**: same steps can be performed from Windows. Yet it's recommended to proceed as per below. Otherwise there will be trouble especially on a localized version of Windows as explained in the [fonts] section.
+
+* Download the [S3 Vision 964 driver] ([S3 Vision 964 mirror]).
 * Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
-* Same steps can be performed from Windows. Yet it's recommended to proceed as per below. Otherwise there will be trouble especially on a localized version of Windows as explained in the [fonts] section.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
-* At the DOS `C:\>` prompt go to your Windows directory and type `SETUP` (or `INSTALL`) to run the Windows setup program.
+* At the DOS `C:\>` prompt go to `C:\WINDOWS` and type `SETUP` (or `INSTALL`) to run the Windows setup program.
 * Use arrow keys to navigate to `Display` section and press `ENTER` to continue:
 
 ![Winsetup main screen]
@@ -440,11 +441,11 @@ Both problems can be addressed by installing a third-party mouse driver - it is 
 
 Even if there are not that many [games for Windows 3.1] compared to the gigantic MS-DOS library, some still deserve a look though like Bad Mojo, Bermuda Syndrome, Daedalus Encounter or Indiana Jones Desktop Adventures to name a few. Configuring games to run on Windows 3.1 is no difficult task. It just requires patience and some extra softwares. 
 
-**This section assumes you have installed the S3 and SB16 recommended drivers as described in the section above.**
+**This section assumes you have installed the S3 and SB16 recommended drivers as described in the sections above.**
 
-Unless stated otherwise, most games will run only if your display is set for **640x480 at 256 colors**. Therefore those values are recommended and this guide will assume you have configured your system that way.
+Most games will run only with a display of **640x480 at 256 colors**. Therefore let's stick to those values unless a game states otherwise.
 
-**Note**: before going any further, it is recommended to backup your current Windows directory so that you will not have to go through the same installation process over again should anything go wrong.
+**Note**: before going any further, it is recommended to backup your current Windows directory so that you will not have to go through the same installation process over again should something go wrong.
 
 ---
 ## CD Audio
@@ -461,6 +462,7 @@ A few games come with a CD Audio soundtrack (eg. Donald in Cold Shadow). You hav
 Redbook CD Audio Configuration
 One CDROM drive was detected. Installation is complete
 ``` 
+[[Top]]
 
 ## Extensions
 
@@ -476,6 +478,8 @@ Once the following extensions are installed you are good with 99% of games. Simp
 The following third-party applications are also recommended:
 - Adobe Acrobat Reader **3.01** - to read PDF files (often games include a manual in that format on the disk).
 - Windows for Workgroups Accessory Files (`WFWADD.EXE` file) - some legacy accessories, includes Reversi.
+
+[[Top]]
 
 ## Config file
 
@@ -513,6 +517,8 @@ Then we have to add specific paths so that Windows knows where to look for some 
 
 One can also notice the `:` after the `WIN` command. **This will prevent the Windows logo to show on startup, speeding things up a bit.**
 
+[[Top]]
+
 ## `RUNEXIT.EXE`
 
 Steven Henk Don created an excellent tool for Windows 3.x called [`RUNEXIT.EXE`]. This utility is intended to run a single application and immediately closes down Windows after that application quits. It even accepts parameters. Therefore the following line starts Windows, which in turn starts `RUNEXIT.EXE`, which then runs `GAME.EXE` in the directory `D:\PATH\TO`. After the game exits, `RUNEXIT.EXE` shuts down Windows, returning to the DOS Prompt.
@@ -524,6 +530,8 @@ WIN : C:\RUNEXIT.EXE D:\PATH\TO\GAME.EXE
 **Note**: even if `RUNEXIT.EXE` will work most of the time, a few games will not close Windows on quit. There is a fork allowing such games to close Windows on exit called [`RUNEXITW.EXE`].
 
 It is recommended to download the binary and save it next to your Windows directory or to your [`U:` drive].
+
+[[Top]]
 
 ---
 ## Gaming issues
@@ -710,7 +718,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [games for Windows 3.1]: https://en.wikipedia.org/wiki/List_of_Windows_3.x_games
 [Get Started]: Get-Started
 [GSview]: http://pages.cs.wisc.edu/~ghost/
-[Indiana Jones and His Desktop Adventures]: https://www.vogons.org/viewtopic.php?p=1142282
+[Indiana Jones and His Desktop Adventures]: Games-issues#indiana-jones-and-his-desktop-adventures-win31
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
 [`NOSHARE.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068934/NOSHARE.ZIP
 [`RUNEXIT.EXE`]: https://www.shdon.com/software/tools#runexit
