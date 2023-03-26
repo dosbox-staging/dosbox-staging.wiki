@@ -38,7 +38,7 @@
 
 Windows 3.1x is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released from April 6 1992 to November 8 1993. Like its predecessors, the Windows 3.1 series ran as a shell on top of MS-DOS, although it does not include the MS-DOS executive shell. Codenamed Janus, Windows 3.1 introduced the TrueType font system as a competitor to Adobe Type Manager. Its multimedia was also expanded, and screensavers were introduced, alongside new software such as Windows Media Player and Sound Recorder. File Manager and Control Panel received tweaks, while Windows 3.1 also saw the introduction of Windows Registry and add-ons. Windows 3.1 remains a 16-bit operating environment, although it can run more RAM. -- [[Wikipedia](https://en.wikipedia.org/wiki/Windows_3.1x)]
 
-The recommended version of Windows to run with DOSBox Staging is Windows for Workgroups 3.11 (WFW3.11 in short). This version includes all applications and drivers required for business or gaming purposes. 
+The recommended version of Windows to run with DOSBox Staging is **Windows for Workgroups 3.11** (WFW3.11 in short). This version includes all applications and drivers required for business or gaming purposes. 
 
 **Note**: DOSBox Staging versions prior to **0.78.0** do not support networking features of Windows for Workgroups 3.11 unless booted into a disk image.
 
