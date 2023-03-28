@@ -15,7 +15,7 @@
 - [Gaming](#gaming)
   - [CD Audio](#cd-audio)
   - [Config file](#config-file)
-  - [`RUNEXIT.EXE`](#runexit-exe)
+  - [`RUNEXIT.EXE`](#runexitexe)
   - Gaming issues
     - [Game doesn't install](#game-doesnt-install)
     - [Game doesn't run/error 21](#game-doesnt-runerror-21)
