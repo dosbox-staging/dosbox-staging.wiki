@@ -4,7 +4,7 @@
 - [Introduction](#introduction)
 - [Installation](#installation)
   - [Windows Updates](#windows-updates)
-  - [Windows Extensions](#windows-extensions)
+  - [Windows Add-ons](#windows-add-ons)
 - Drivers (recommended)
   - [Display](#display)
   - [Sound](#sound)
@@ -139,9 +139,9 @@ The following official updates are recommended:
 
 [[Top]]
 
-## Windows Extensions
+## Windows Add-ons
 
-A majority of applications and games for Windows 3.1 require the following official add-ons. Therefore it is recommended to install the latest versions once and for all. Most applications will identify that you already have those installed and they will not ask you to install the version shipped on their install disks (usually an older version). Otherwise simply do not accept to install the extension which comes with your software even if it insists.
+A subset of applications and games for Windows 3.1 require one or more of the following add-ons. Programs that require these add-ons, typically bundle them, but those bundled versions are often outdated. As such it is recommended to install them yourself. The latest versions compatible with WIndows 3.1 are listed below.
 
 Once the following extensions are installed you cover 99% of the applications for Windows 3.1. Search for the files online, they are easy to find (also in your preferred locale/language).
 
@@ -154,9 +154,11 @@ The following third-party applications are also recommended:
 
 - Adobe Acrobat Reader **3.01**: to read PDF files (often games include a manual in that format on the disk).
 - Windows for Workgroups Accessory Files (`WFWADD.EXE` file): some legacy accessories, includes Reversi.
+- Adobe Type Manager (ATM)
+- Macromedia Flash Player
+- Macromedia Shockwave Player
 
 [[Top]]
-
 
 ---
 # Drivers (recommended)
