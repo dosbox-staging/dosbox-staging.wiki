@@ -143,7 +143,7 @@ The following official updates are recommended:
 
 A subset of applications and games for Windows 3.1 require one or more of the following add-ons. Programs that require these add-ons, typically bundle them, but those bundled versions are often outdated. As such it is recommended to install them yourself. The latest versions compatible with WIndows 3.1 are listed below.
 
-Once the following extensions are installed you cover 99% of the applications for Windows 3.1. Search for the files online, they are easy to find (also in your preferred locale/language).
+Search for the files online, they are easy to find (also in your preferred locale/language).
 
 - Apple QuickTime **2.1.2**: video playback software and codecs.
 - Video for Windows **1.1e** (`VFW11E.ZIP` file): video playback software and codecs.
