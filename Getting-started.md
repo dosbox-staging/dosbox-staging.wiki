@@ -201,7 +201,7 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
 
 This tutorial covers the basics of configuring DOSBox Staging for running a single game. It gives you recommendations on how to properly organize your DOS environment to keep it clean and easy to maintain. Should you want to add more games or applications, all you have to do is to create anpother `.conf` file next to the two created above and add a few lines to tell DOSBox Staging how to run it. Don't forget to override any settings from the **global** config file ([`dosbox-staging.conf`]) to enforce a specific value.
 
-To go further you could add extra [utilities] or learn more about the [DOS/32A] extender (works fine with [Command & Conquer]). You may assign keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device to improve your gaming experience. There are also [Shaders] to play with. Last, be sure to read the [FAQ] which contains plenty of useful information.
+To go further you could add extra [utilities] or even install an old version of [Windows]. You may assign keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device to improve your gaming experience. There are also [Shaders] to play with. Last, be sure to read the [FAQ] which contains plenty of useful information.
 
 [[Top]]
 
@@ -210,7 +210,6 @@ To go further you could add extra [utilities] or learn more about the [DOS/32A] 
 [Command & Conquer]: https://en.wikipedia.org/wiki/Command_%26_Conquer_(1995_video_game)
 [`DIR`]: DOS-commands#dir
 [DOS]: https://en.wikipedia.org/wiki/DOS
-[DOS/32A]: DOS-32A-How-To
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [DOSBox Staging's official website]: https://dosbox-staging.github.io/
 [FAQ]: Frequently-Asked-Questions
@@ -224,6 +223,7 @@ To go further you could add extra [utilities] or learn more about the [DOS/32A] 
 [Retropie]: https://retropie.org.uk/
 [Shaders]: Shaders
 [Sound Blaster 16]: Sound-Cards#sound-blaster-16
-[Top]: Get-Started
+[Top]: Getting-Started
 [`U:` drive]: Add-Utilities#u-drive
 [utilities]: Add-Utilities
+[Windows]: Windows
