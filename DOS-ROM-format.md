@@ -1,4 +1,4 @@
-# DOS ROM Format
+# DOS ROM format
 
 ## Requirements
 
