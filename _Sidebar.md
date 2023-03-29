@@ -32,7 +32,7 @@
 
 ### Video
 * [UniVBE](UniVBE)
-* [Video Cards](Video-cards)
+* [Video cards](Video-cards)
 
 ### Issues
 * [Controller issues](Controller-issues)
