@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - [Mapping left trigger on Sony DualShock 4](#mapping-left-trigger-on-sony-dualshock-4)
 - [Mouse](#mouse)
