@@ -1,23 +1,23 @@
-# 1. Table of Contents
+# 1. Table of contents
 
-- [1. Table of Contents](#1-table-of-contents)
-- [2. Updating Dependencies](#2-updating-dependencies)
-- [3. Contributing and Reviewing PRs](#3-contributing-and-reviewing-prs)
+- [1. Table of contents](#1-table-of-contents)
+- [2. Updating dependencies](#2-updating-dependencies)
+- [3. Contributing and reviewing PRs](#3-contributing-and-reviewing-prs)
   - [3.1. Prerequisites](#31-prerequisites)
   - [3.2. Making changes on your branch](#32-making-changes-on-your-branch)
-  - [3.3. Continuous Integration](#33-continuous-integration)
-  - [3.4. Pushing / Committing](#34-pushing--committing)
-  - [3.5. Role as a PR Reviewer](#35-role-as-a-pr-reviewer)
-- [4. Syncing Commits From Upstream](#4-syncing-commits-from-upstream)
-  - [4.1. Pulling SVN Revisions](#41-pulling-svn-revisions)
+  - [3.3. Continuous integration](#33-continuous-integration)
+  - [3.4. Pushing / committing](#34-pushing--committing)
+  - [3.5. Role as a PR reviewer](#35-role-as-a-pr-reviewer)
+- [4. Syncing commits from upstream](#4-syncing-commits-from-upstream)
+  - [4.1. Pulling SVN revisions](#41-pulling-svn-revisions)
   - [4.2. Merging SVN commits to Staging](#42-merging-svn-commits-to-staging)
-- [5. Updating Documentation](#5-updating-documentation)
-  - [5.1. Generating Language Files](#51-generating-language-files)
-  - [5.2. Update Copyright Dates](#52-update-copyright-dates)
-  - [5.3. Blog Update (for releases)](#53-blog-update-for-releases)
-- [6. Releasing a New Version](#6-releasing-a-new-version)
+- [5. Updating documentation](#5-updating-documentation)
+  - [5.1. Generating language files](#51-generating-language-files)
+  - [5.2. Update copyright dates](#52-update-copyright-dates)
+  - [5.3. Blog update (for releases)](#53-blog-update-for-releases)
+- [6. Releasing a new version](#6-releasing-a-new-version)
 
-# 2. Updating Dependencies
+# 2. Updating dependencies
 
 - **PVS Studio**: [Linux .deb package](https://pvs-studio.com/en/pvs-studio/download-all/), [workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/pvs-studio.yml), and [license details](https://github.com/dosbox-staging/dosbox-staging/settings/secrets/actions).
 - **Coverity**: [Linux package](https://scan.coverity.com/download), [re-packaging steps](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/coverity.md), [workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/coverity.yml), and [license details](https://github.com/dosbox-staging/dosbox-staging/settings/secrets/actions).
@@ -28,7 +28,7 @@
   - [stb_vorbis](https://github.com/nothings/stb/blob/main/stb_vorbis.c) in `src/libs/decoders` -> merge only new useful fixes individually, as our version has fixes and API changes needed for Staging.
   - [residfp](https://github.com/libsidplayfp/sidplayfp) in `src/libs/residfp` -> merge only new fixes, as our copy has many c++ warning cleanups that haven't been fixed upstream yet.
 
-# 3. Contributing and Reviewing PRs
+# 3. Contributing and reviewing PRs
 
 ## 3.1. Prerequisites
 
@@ -49,28 +49,28 @@
 - This approach ensures bugs and regressions can be isolated to a single commit using git-bisect
 - Use `./scripts/format-commits.sh` to format commits as you go (manually adjust if readability is notably harmed)
 
-## 3.3. Continuous Integration
+## 3.3. Continuous integration
 
 - When pushing to GitHub, inspect the CI results on the 'Actions' page
 - New warnings or new analyzed bugs will block merges
 - Some warnings are acceptable (MAYBE_UNUSED under Clang and deprecated string security warnings under VC2019), in these cases update the allowed warnings under `./github/workflow/*.yml`
 
-## 3.4. Pushing / Committing
+## 3.4. Pushing / committing
 
 - Push your branch and open a PR for review
 - Address comments using [`fixup!`](https://blog.sebastian-daschner.com/entries/git-commit-fixup-autosquash) or squash changes
 - Request one, ideally two reviewers (depending on availability)
 
-## 3.5. Role as a PR Reviewer
+## 3.5. Role as a PR reviewer
 
 Some good reading:
 - [The (written) unwritten rules about PRs](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests)
 - [5 Tips That'll Help You Become a Better Code Reviewer](https://www.themuse.com/advice/5-tips-become-better-code-reviewer)
 - [PR Reviews Tips](https://thedeployguy.com/2020-04-19-pull-requests-tips/)
 
-# 4. Syncing Commits From Upstream
+# 4. Syncing commits from upstream
 
-## 4.1. Pulling SVN Revisions
+## 4.1. Pulling SVN revisions
 
 1. Checkout the `po/better-import-script` branch
 1. `cd ./scripts/import-from-svn`
@@ -104,7 +104,7 @@ Some good reading:
         $ git -C dosbox-git-svn-4459 push dosbox-staging svn/trunk:svn/trunk
     ```
 
-**Sequential Sanity Check**
+**Sequential sanity check**
 
 Before proceeding, confirm that the latest SVN commit number (4459 in the example above) is still sequential before the prior merged commits, without skips. An example without skips: `[4456, 4457, 4458, 4459]`. If there are no skips, then this is a "fast-import" scenario and you can skip to the procedure below.
 
@@ -116,7 +116,7 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 
 3.  If SVN's properties changed (TBD: add detail on how this is determined), then run the "full import" script instead. 
 
-**Fast-import Scenario**
+**Fast-import scenario**
 
 **Context:** the script creates a new mini-repo subdirectory containing an `svn/trunk` branch with new commits.
 
@@ -149,14 +149,14 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 1. `gitk` (to confirm that everything's ok)
 1. and if it's ok: `git push origin main`
 
-# 5. Updating Documentation
+# 5. Updating documentation
 
 - readme.md
 - build.md
 - translation files in `contrib/translations`
 - packaging.md [TBD]
 
-## 5.1. Generating Language Files
+## 5.1. Generating language files
 
 See scripts in `contrib/translations`.
 
@@ -165,7 +165,7 @@ See scripts in `contrib/translations`.
 - `encode.sh` should be run when [condition? - TBD]
 - `update-en.sh` should be run when [condition? - TBD]
 
-## 5.2 Update Copyright Dates
+## 5.2 Update copyright dates
 
 Staging stamps copyrights on files spanning the dates of actual changes: starting with creation to the last modification date.  We don't carte-blanche bump dates until the content has changes. See discussion: https://github.com/dosbox-staging/dosbox-staging/pull/1668#issuecomment-1126794872
 
@@ -175,7 +175,7 @@ Before a release:
  - update the dates on any metadata files and "--version" messages, which inform about copyright of whole package or binary
  - run `scripts/update-copyright-date.sh` to update metadata and prepare for any releases in the incoming year
 
-## 5.3. Blog Update (for releases)
+## 5.3. Blog update (for releases)
 
 1. Confirm in-source-repo documentation is up-to-date (readme / build / etc..)
 1. Cross-check dependency version changes (Meson/SDL/GCC/Clang/MT32/FluidSynth/etc..) against documentation (README.md, BUILD.md, PACKAGERS.md, Fedora build spec) 
@@ -189,7 +189,8 @@ Before a release:
 1. Update the platform-specific download pages (`content/downloads/*/index.md`) with new links, sha256 sums, and old download links
 1. **Note**: Don't merge the branch to `pages` until the release files are actually available
 
-# 6. Releasing a New Version
+# 6. Releasing a new version
+
 1. Test the tentative release for some weeks, update documentation, get translations finished up.
 1. Create a new release branch off main `release/0.80.x` or backport fixes from `main` (if doing a maintenance release)
 1. Update the blog's download URLs with the new release versions (above), but leave the `sha256 sums empty.
