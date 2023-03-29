@@ -15,7 +15,7 @@
 * [Windows](Windows)
 
 ### Lists
-* [AUTOTYPE Candidates](AUTOTYPE-Candidates)
+* [AUTOTYPE candidates](AUTOTYPE-Candidates)
 * [CDDA / GUS / MIDI games](Games-with-CD-DA,-GUS-and-MIDI-audio)
 * [Dual OPL2 games](Dual-OPL2-games)
 * [DOS/32A compatibility](DOS-32A-compatibility-list)
