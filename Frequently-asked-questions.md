@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - Audio
   - [Are AWE32/64 soundcards emulated?](#are-awe3264-soundcards-emulated)
