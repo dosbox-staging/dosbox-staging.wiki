@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - [Introduction](#introduction)
   - [Motivation](#motivation)
@@ -7,8 +7,8 @@
 - [Development](#development)
   - [Scope](#scope)
   - [Credits](#credits)
-- [Audio Comparisons](#audio-comparisons)
-  - [Waveform and Channel Comparison (Silverball)](#visual-comparison-silverball)
+- [Audio comparisons](#audio-comparisons)
+  - [Waveform and channel comparison (Silverball)](#visual-comparison-silverball)
 
 </details>
 
@@ -83,7 +83,7 @@ The DOSBox Staging project would not have been able to even attempt these admitt
 [[Top]]
 
 ---
-# Audio Comparisons
+# Audio comparisons
 
 The following is a small comparison of what can be expected when using GUS emulation:
 
@@ -117,7 +117,7 @@ DOSBox Staging:
 [[Top]]
 
 ---
-[Top]: Gravis-UltraSound-Enhancements
+[Top]: Gravis-UltraSound-enhancements
 
 [Silverball-DOSBox-X]: https://user-images.githubusercontent.com/1557255/89118706-a182b900-d45c-11ea-97fa-e8ef1fecc35b.png
 [Silverball-DOSBox]: https://user-images.githubusercontent.com/1557255/89118704-a0ea2280-d45c-11ea-9a28-a9592f72e2dd.png
