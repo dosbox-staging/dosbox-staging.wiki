@@ -46,7 +46,7 @@ Once installed in `opt/intel`, you can now build dosbox-staging using ICC:
 
 In the last case, each `.c` and `.cpp` file will have an `.optrpt` sitting along side it.
 
-## Using the Optimization Reports
+## Using the optimization reports
 
 The report is divided by function, so it's easy to search by function name. 
 
