@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - [Introduction](#introduction)
 - [Layouts](#layouts)
@@ -7,9 +7,9 @@
   - [PlayStation](#playStation)
 - [Bindings](#bindings)
   - [Template](#template)
-  - [Simple binding](#simple-binding)
-  - [Buttons Combination](#buttons-combination)
-  - [To find buttons references](#to-find-buttons-references)
+  - [Simple bindings](#simple-bindings)
+  - [Button combinations](#button-combinations)
+  - [Finding button references](#finding-button-references)
   - [Controller bindings](#controller-bindings)
 - [Configuration](#configuration)
 - [Preconfigured _mapperfiles_](#preconfigured-mapperfiles)
@@ -62,7 +62,7 @@ First you need to generate a template _mapperfile_. Open Keymapper GUI while run
 mapperfile = /path/to/mapper.map
 ```
 
-## Simple binding
+## Simple bindings
 
 You can open a _mapperfile_ with any text editor. Format is straightforward as it's simply a matter of assigning a key (left column) to a button (far right column). For instance to bind the **Select** button of the (first) Xbox controller to the `esc` key find and edit the line:
 
@@ -70,7 +70,7 @@ You can open a _mapperfile_ with any text editor. Format is straightforward as i
 key_esc "key 41" "stick_0 button 6"
 ```
 
-## Buttons Combination
+## Button combinations
 
 It's possible to define combination of buttons to act as if two keys are being pressed together. In the example below, the combination **Select+Start** will act as if `Ctrl+F9` are pressed making DOSBox Staging to close immediately (`hand_shutdown` event).
 
@@ -85,7 +85,7 @@ hand_shutdown "key 66 mod1" "stick_0 button 7 mod3"
 
 Keymapper allows you to map multiple keys to one button on the same controller. This is useful if you wish to use one button in the menus and in-game even though you would use different keys on the keyboard. For instance you may decide to bind `enter` and the `y` keys to the **Start** button of a controller. Pressing **Start** in-game will then allow you to select items in menus and to answer **Yes** whenever asked if you really want to quit the game. Be careful while doing so as _binding too many keys to the same button could lead to unexpected results!_
 
-## To find buttons references
+## Finding button references
 
 In order to properly edit the _mapperfiles_ users will have to find the buttons/axes references assigned by their OS to their controller. On GNU/Linux the `jstest` utility will come in very handy. The below example shows a system using a Xbox wireless (BlueTooth) controller with the [xpadneo] driver.
 
