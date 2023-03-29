@@ -167,7 +167,7 @@ The following third-party applications are also recommended:
 
 Windows 3.1 is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be _1600x1200 at 16-bit colors_. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors. For gaming it is even safer to stick to 256 colors.
 
-These instructions rely on the **S3 Vision 964 driver**. It works fine with the S3 Trio64 card emulated by DOSBox Staging. This driver is therefore truly **recommended for all users**. There are plenty of other S3 drivers available like the official S3 Trio64 drivers. Even if such drivers appear to work fine at first, graphical glitches like in [Indiana Jones and His Desktop Adventures] will occur given parts of the S3 Trio emulation are currently unfinished.
+These instructions rely on the **S3 Vision 964** driver. It works fine with the S3 Trio64 card emulated by DOSBox Staging and with most applications. Yet some games might crash with it (eg. R.E. Lee - Civil War Generals). For gaming the S3 Trio 64 driver are thus recommended. Even if that driver may produce graphical glitches like in [Indiana Jones and His Desktop Adventures]. Keep in mind parts of the S3 Trio emulation are currently unfinished.
 
 First ensure DOSBox Staging is configured for emulating the S3 graphics adapter. Check your global config file ([dosbox-staging.conf]):
 
@@ -181,7 +181,7 @@ vmemsize = 4
 
 **Note #2**: same steps can be performed from Windows. Yet it's recommended to proceed as per below. Otherwise there will be trouble especially on a localized version of Windows as explained in the [fonts] section.
 
-* Download the [S3 Vision 964 driver] ([S3 Vision 964 mirror]).
+* Download either [S3 Vision 964] or [S3 Trio 64] driver.
 * Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
 * At the DOS `C:\>` prompt go to `C:\WINDOWS` and type `SETUP` (or `INSTALL`) to run the Windows setup program.
@@ -740,8 +740,8 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [Windows 3.0 section]: Windows-3.0#windows-30-installation
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 
-[S3 Vision 964 driver]: https://github.com/dosbox-staging/dosbox-staging/files/11050083/s3-964-141B5.ZIP
-[S3 Vision 964 mirror]: https://anttipeltola.eu/misc/964141B5.ZIP
+[S3 Vision 964]: https://github.com/dosbox-staging/dosbox-staging/files/11050083/s3-964-141B5.ZIP
+[S3 Trio 64]: https://github.com/dosbox-staging/dosbox-staging/files/11099841/S3_Trio64V%2B_Binary-775-785__Win_3.1_English_v._1.70.04_-_PROD.zip
 [win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
 [Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
 [Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
