@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - [Introduction](#introduction)
 - [Hercules](#hercules)
@@ -11,7 +11,7 @@
   - [MDA references](#mda-references)
 - [IBM CGA](#ibm-cga)
   - [CGA RGBI vs Composite mode](#cga-rgbi-vs-composite-mode)
-  - [CGA pallet override](#cga-pallet-override)
+  - [CGA palette override](#cga-palette-override)
   - [CGA composite adjustments](#cga-composite-adjustments)
   - [CGA keyboard shortcuts](#cga-keyboard-shortcuts)
   - [CGA configuration](#cga-configuration)
@@ -151,10 +151,11 @@ When the DOSBox CGA emulation detects that a game appears to use artefact colour
 |-----------|-------------|
 | ![Cga_p0] | ![Cga_p1]   |
 
-## CGA pallet override
-DOSBox staging supports overriding the CGA colour pallet, using the `cga_colors` option in the config file.
+## CGA palette override
 
-Either by selecting one of the pre-defined pallets, or by defining your own.
+DOSBox staging supports overriding the CGA colour palette, using the `cga_colors` option in the config file.
+
+Either by selecting one of the pre-defined palettes or by defining your own.
 
 ```ini
 [render]
@@ -328,7 +329,7 @@ machine = pcjr
 ---
 # IBM EGA
 
-EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to [CGA]. It still only supports up to 16 colours on-screen, but out of a pallet of 64 colours and at a higher resolution.
+EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to [CGA]. It still only supports up to 16 colours on-screen, but out of a paleette of 64 colours and at a higher resolution.
 
 The original IBM adapters came with just 64 KiB video RAM, but with an expansion daughter card could be upgraded to 128 or 256 KiB. The EGA emulation provided by DOSBox is however fixed at 256 KiB.
 
