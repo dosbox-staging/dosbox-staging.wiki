@@ -1,38 +1,38 @@
 * [About](https://dosbox-staging.github.io/about/)
 * [Build/Install](https://tracker.iplocation.net/iigl/)
 * [Documentation](https://github.com/dosbox-staging/dosbox-staging/blob/main/README)
-* [FAQ](Frequently-Asked-Questions)
-* [Tips & Tricks](Tips-&-Tricks)
+* [FAQ](Frequently-asked-questions)
+* [Tips & tricks](Tips-&-tricks)
 
 ### How-to's
-* [Get Started](Get-Started)
-* [Config File Examples](Config-file-examples)
-* [DOS/32A Extender](DOS-32A-How-To)
-* [Instant Launch](Instant-Launch)
+* [Getting started](Getting-started)
+* [Config file examples](Config-file-examples)
+* [DOS/32A extender](DOS-32A-how-to)
+* [Instant launch](Instant-launch)
 * [Keymapper](Keymapper)
-* [Dual-Mouse Gaming](Dual-Mouse-Gaming)
-* [Utilities](Add-Utilities)
+* [Dual-mouse gaming](Dual-mouse-gaming)
+* [Utilities](Add-utilities)
 * [Windows](Windows)
 
 ### Lists
 * [AUTOTYPE Candidates](AUTOTYPE-Candidates)
-* [CDDA / GUS / MIDI Games](Games-with-CD-DA,-GUS-and-MIDI-audio)
-* [Dual OPL2 Games](Dual-OPL2-games)
-* [DOS/32A Compatibility](DOS-32A-compatibility-list)
-* [DOS Commands](DOS-commands)
+* [CDDA / GUS / MIDI games](Games-with-CD-DA,-GUS-and-MIDI-audio)
+* [Dual OPL2 games](Dual-OPL2-games)
+* [DOS/32A compatibility](DOS-32A-compatibility-list)
+* [DOS commands](DOS-commands)
 * [Shaders](Shaders)
-* [Special Keys](Special-Keys)
+* [Special keys](Special-keys)
 
 ### Audio
-* [16-bit Audio Games](16-bit-Audio-Games)
-* [Configuration Recommendations](Audio-configuration-recommendations)
-* [GUS Enhancements](Gravis-UltraSound-Enhancements)
+* [16-bit audio games](16-bit-audio-games)
+* [Configuration recommendations](Audio-configuration-recommendations)
+* [GUS enhancements](Gravis-UltraSound-enhancements)
 * [MIDI](MIDI)
-* [Sound Cards](Sound-Cards)
+* [Sound cards](Sound-cards)
 
 ### Video
 * [UniVBE](UniVBE)
-* [Video Cards](Video-Cards)
+* [Video Cards](Video-cards)
 
 ### Issues
 * [Controls](Control-issues)
@@ -40,12 +40,12 @@
 * [Sound](Sound-issues)
 
 ### Dev
-* [Audio Mixer Signal Flow Diagram](Audio-Mixer-Signal-Flow-Diagram)
-* [Coding Style Guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
-* [Development Tools](Development-tools)
-* [Intel Compiler Tips](Intel-Compiler-Tips)
-* [Maintenance & Release Notes](Maintenance-and-Release-Notes)
+* [Audio mixer signal flow diagram](Audio-mixer-signal-flow-diagram)
+* [Coding style guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
+* [Development tools](Development-tools)
+* [Intel compiler tips](Intel-compiler-tips)
+* [Maintenance & release notes](Maintenance-and-release-notes)
 
 ### Misc
-* [DOSBox Forks](DOSBox-forks)
-* [Sourceports for Classic FPS](Sourceport-Links-for-Classic-DOS-First-Person-Shooters)
+* [DOSBox forks](DOSBox-forks)
+* [Sourceports of classic FPS games](Sourceport-links-for-classic-DOS-first-person-shooters)
