@@ -1,15 +1,15 @@
 <details>
-  <summary>Table of contents (click to expand)</summary>
+  <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
   - Definitions
   - [What is an `IRQ`?](#what-is-an-irq)
   - [What is an `DMA`?](#what-is-a-dma)
   - [What is an `I/O ADDRESS`?](#what-is-an-io-address)
-- [Ad Lib](#ad-lib)
+- Ad Lib
   - [AdLib Music Synthesizer Card](#adlib-music-synthesizer-card)
   - [AdLib Gold 1000](#adlib-gold-1000)
-- [Creative Labs](#creative-labs)
+- Creative Labs
   - [Game Blaster](#game-blaster)
   - [Sound Blaster 1.x](#sound-blaster-1x)
   - [Sound Blaster 2.0](#sound-blaster-20)
@@ -23,9 +23,11 @@
     - [UltraMID Games](#ultramid-games)
       - [Procedure](#procedure)
   - [HMI setup detection issue](#hmi-setup-detection-issue)
-- [IBM PCjr](#ibm-pcjr)
-- [IBM PS/1](#ibm-ps1)
-  - [Supported Games](#ps1-supported-games)
+- IBM
+  - [IBM Music Feature Card](#ibm-music-feature-card)
+  - [IBM PCjr](#ibm-pcjr)
+  - [IBM PS/1](#ibm-ps1)
+    - [Supported Games](#ps1-supported-games)
 - [Innovation SSI 2001](#innovation-ssi-2001)
   - [Supported Games](#innovation-ssi-2001-supported-games)
 - [Parallel-Port DAC](#parallel-port-dac)
@@ -448,13 +450,40 @@ Refer to the [HMI setup with GUS] section for a solution should your GUS card no
 [[Top]]
 
 ---
-# IBM PCjr
+# IBM
+
+## IBM Music Feature Card
+
+The IBM Music Feature Card (simply referred to as the IBM PC 'Music Feature' by IBM) and sometimes abbreviated as the IBM MFC, or just IMFC: is a professional-level sound card for the PC, and used the 8-bit ISA bus. The card made use of the Yamaha YM2164 chip which produces sound and music via FM synthesis. It was introduced in 1987 by IBM, and originally oriented towards composers and musicians.
+
+### IBM Music Feature Card Configuration
+
+The card can be emulated via the following setting.
+
+```ini
+[imfc]
+imfc        = true
+imfc_base   = 2a20
+imfc_irq    = 3
+imfc_filter = on
+```
+
+### References
+- https://en.wikipedia.org/wiki/IBM_Music_Feature_Card
+- https://nerdlypleasures.blogspot.com/2015/02/the-ibm-music-feature-card-overpriced.html
+- [PR 2367](https://github.com/dosbox-staging/dosbox-staging/pull/2367)
+- https://www.youtube.com/watch?v=lyIBfjsTZcQ
+
+[[Top]]
+
+---
+## IBM PCjr
 
 Released in March 1984, the IBM PCjr features a TI SN76496 sound chip with 3 channels, plus one noise channel of mono FM sound.
 
 The PCjr was only on the market for roughly a year, before it was discontinued due to poor sales.
 
-## IBM PCjr Configuration
+### IBM PCjr Configuration
 
 This card can be emulated via the following setting. **Note**: This will simultaneously enable PCjr video emulation.
 
@@ -463,7 +492,7 @@ This card can be emulated via the following setting. **Note**: This will simulta
 machine = pcjr
 ```
 
-## References
+### References
 - https://en.wikipedia.org/wiki/IBM_PCjr
 - https://nerdlypleasures.blogspot.com/2015/10/the-journey-of-pcjrtandy-sound-chip.html
 - [MobyGames - Games with PCjr and Tandy sound support](https://www.mobygames.com/attribute/sheet/attributeId,32/)
@@ -471,7 +500,7 @@ machine = pcjr
 [[Top]]
 
 ---
-# IBM PS/1
+## IBM PS/1
 
 The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 line of computers. 
 
