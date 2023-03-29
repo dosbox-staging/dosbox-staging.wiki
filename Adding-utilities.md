@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - [Introduction](#introduction)
 - [`U:` drive](#u-drive)
