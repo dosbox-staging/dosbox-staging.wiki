@@ -1,6 +1,6 @@
 Please refer to the following Wiki [section] or to the [documentation] for more details about `AUTOTYPE`.
 
-# Note in case of issue
+# Note in case of issues
 
 Keep in mind that if you decide to pick a specific keyboard layout (e.g. `keyboardlayout = de`) instead of `auto`, keys will be interpreted as expected in the _selected language_.
 
