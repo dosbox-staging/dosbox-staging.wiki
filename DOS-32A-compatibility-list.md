@@ -1,6 +1,6 @@
-Please read the following Wiki [section] to learn more about the DOS/32A extender and its benefits. 
+# Overview
 
-Feel free to contribute by adding more games and comments.
+Please read that [page] to learn more about the DOS/32A extender. The following list is kept for historical reasons now. You no longer need to switch to DOS/32A anymore. There are (very) few exceptions like Albion but it is safe for you to just stick to whatever extender your games come with.
 
 **Note**: `Ctrl+F` comes in handy to search for specific title(s).
 
@@ -234,6 +234,6 @@ Feel free to contribute by adding more games and comments.
 [One Must Fall 2097]: Config-file-examples#one-must-fall-2097
 [Pył]: Config-file-examples#py%C5%82
 [Rise of the Triad: Dark War]: Config-file-examples#rise-of-the-triad-dark-war
-[section]: https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-32A-How-To
+[page]: https://www.dosbox.com/wiki/TOOLS:DOS32A
 [Under a Killing Moon]: Config-file-examples#under-a-killing-moon
 [Top]: DOS-32A-compatibility-list
