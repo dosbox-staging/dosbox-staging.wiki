@@ -35,9 +35,9 @@
 * [Video Cards](Video-cards)
 
 ### Issues
-* [Controls](Control-issues)
-* [Games](Games-issues)
-* [Sound](Sound-issues)
+* [Controller issues](Controller-issues)
+* [Game issues](Game-issues)
+* [Sound issues](Sound-issues)
 
 ### Dev
 * [Audio mixer signal flow diagram](Audio-mixer-signal-flow-diagram)
