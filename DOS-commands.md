@@ -117,7 +117,7 @@ List all files, same way the [`DIR`] command does, except for formatting and ski
 
 Use _uppercase_ for directories and _lowercase_ for files (same way Norton Commander differentiates between files and directories). Use blue colour for directories (the same way [GNU `ls`] does by default).
 
-## Comparative example:
+## Comparative example
 
 Output of `dir /w /p` in a Windows 3.11 directory. There are just enough files to not fit on one screen and it's pretty hard to distinguish them (also, user must know about `/w` and `/p` switches).
 
