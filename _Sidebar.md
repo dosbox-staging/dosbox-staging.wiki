@@ -11,7 +11,7 @@
 * [Instant launch](Instant-launch)
 * [Keymapper](Keymapper)
 * [Dual-mouse gaming](Dual-mouse-gaming)
-* [Utilities](Adding-utilities)
+* [Adding utilities](Adding-utilities)
 * [Windows](Windows)
 
 ### Lists
