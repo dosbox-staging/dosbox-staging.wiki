@@ -1,4 +1,4 @@
-# Development Tools
+# Development tools
 
 An inventory of tools used by the DOSBox Staging Team and community.
 
@@ -11,8 +11,8 @@ An inventory of tools used by the DOSBox Staging Team and community.
 	- [Visualizing](#visualizing)
 	- [Optimizing](#optimizing)
 	- [Debugging](#debugging)
-	- [Package Managers](#package-managers)
-	- [Operating Sytems](#operating-sytems)
+	- [Package managers](#package-managers)
+	- [Operating sytems](#operating-sytems)
 	- [Platforms](#platforms)
 
 
@@ -78,7 +78,7 @@ An inventory of tools used by the DOSBox Staging Team and community.
 |---|---|---|---|
 | gdb  | <img src="https://www.gnu.org/software/gdb/images/archer.svg" height="27">  | Investigates runtime bugs by setting break points, showing variables, and printing back-traces  |   |
 
-## Package Managers
+## Package managers
 
 | Name  | Role | Refs  |
 |---|---|---|
@@ -87,7 +87,7 @@ An inventory of tools used by the DOSBox Staging Team and community.
 | vcpkg    | Installs build and runtime dependencies on Windows  |   |
 | msys2-pacman    | Installs build and runtime dependencies for GCC and Clang on Windows |   |
 
-## Operating Sytems
+## Operating systems
 
 | Name | Icon | Role | Refs  |
 |---|---|---|---|
