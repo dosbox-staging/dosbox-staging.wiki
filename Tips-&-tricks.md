@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - [Bring your own CD-DA](#Bring-your-own-CD-DA)
 - [Corridor 7's CD Music Configuration and CD Check](#Corridor-7s-CD-Music-Configuration-and-CD-Check)
