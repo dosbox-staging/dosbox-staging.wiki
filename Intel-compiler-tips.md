@@ -1,4 +1,4 @@
-# Intel Compiler Setup and Usage Tips
+# Intel compiler setup and usage tips
 
 ## Background
 
@@ -8,7 +8,7 @@ Intel's proprietary compiler (ICC) generates optimized code for IA-32 and Intel 
 
 Of notable value is that ICC generates helpful reports for why it could (or couldn't) optimize or vectorize a particular chunk of code or loop. These reports, combined with its [Advisor](https://software.intel.com/content/www/us/en/develop/tools/advisor.html) tool, can provide insight on how to make small adjustments that allow GCC, Clang, and the Visual Studio (compilers we _do_ care about) to better optimize the code.
 
-### Case Study 
+### Case study 
 
 ICC's reports lead to a handful of small changes in the GUS feature branch that resulted in all but one data-processing loop being vectorized (the remaining loop is inter-dependent and cannot be unrolled). The GUS feature branch was roughly three-fold more CPU-intensive, due to its extensive use floating-point math to retain dynamic range in the signal, versus the original bit-shifting and truncating code.  After vectorizing, the GUS feature branch is now 12% faster than the bit-shifting code, simply leveraging the SIMD registers to perform between 4 and 8 floating point calculations per iteration. 
 
@@ -17,7 +17,7 @@ ICC's reports lead to a handful of small changes in the GUS feature branch that 
 Intel allows their compiler to be used for non-commercial purposes.
 Fill out the application here: https://registrationcenter.intel.com/en/forms/?programid=OPNSRC&productid=2908 , and Intel will respond within a week with your license.
 
-## Offline Installers
+## Offline installers
 
 - Linux: [Parallel Studio XE Professional 2020 Update 4](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17114/parallel_studio_xe_2020_update4_professional_edition.tgz)
 
@@ -27,7 +27,7 @@ Fill out the application here: https://registrationcenter.intel.com/en/forms/?pr
 
 - Windows: [vTune](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17452/w_oneapi_vtune_p_2021.1.1.68_offline.exe) and [Collector](https://registrationcenter-download.intel.com/akdlm/irc_nas/tec/17452/vtune_profiler_2021.1.1_target_collector.tar.gz) 2021
 
-## Installing the Compiler
+## Installing the compiler
 
 After receiving your license number:
 1. Download the full installer
@@ -36,7 +36,7 @@ After receiving your license number:
 1. Disable features to save space, if desired.  For example, I typically disable IA32, threaded building blocks, MKL, deep learning, cluster, fortran support, GDB, and Python. I enable x86-64 C++ compiler, Advisor, and Tuning Profiler.
 1. Allow it to install to its default location, /opt/intel`.
 
-## Using the Compiler
+## Using the compiler
 
 Once installed in `opt/intel`, you can now build dosbox-staging using ICC:
 
