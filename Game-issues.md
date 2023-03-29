@@ -5,7 +5,7 @@
 - [64-bit builds](#64-bit-builds)
 - [Crash during setup](#crash-during-setup)
 - [Game is too fast/slow](#game-is-too-fastslow)
-- [Game with unexpected behaviour](#games-with-unexpected-behaviour)
+- [Games with unexpected behaviour](#games-with-unexpected-behaviour)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
