@@ -1,9 +1,9 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of contents (click to expand)</summary>
 
 - [Introduction](#introduction)
 - [Usage](#usage)
-- Frequently Asked Questions
+- Frequently asked questions
   - [`startup_verbosity=auto` is the default value](#startup_verbosityauto-is-the-default-value)
   - [What is pre-executable `stdout`?](#what-is-pre-executable-stdout)
   - [How are batch files handled with `quiet` startup verbosity?](#how-are-batch-files-handled-with-quiet-startup-verbosity)
@@ -50,7 +50,7 @@ Graphically, this translates into:
 [[Top]]
 
 ---
-# Frequently Asked Questions
+# Frequently asked questions
 
 ### `startup_verbosity=auto` is the default value
 
