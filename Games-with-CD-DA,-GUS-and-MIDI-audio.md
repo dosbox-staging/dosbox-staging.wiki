@@ -298,6 +298,7 @@
 | Wacky Wheels | ❌ | ✔️ | ❌ | ❌ | ✔️ |
 | Warcraft | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Warcraft 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ |
+| Warhammer: Shadow of the Horned Rat | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
 | Warriors | ✔️ | ❌ | ✔️ | ❌ | ✔️ | `model = auto (or cm32l)` / Alt name: Savage Warriors |
 | Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | [Wing Commander 2] | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
