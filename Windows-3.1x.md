@@ -167,7 +167,7 @@ The following third-party applications are also recommended:
 
 Windows 3.1 is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be _1600x1200 at 16-bit colors_. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors. For gaming it is even safer to stick to 256 colors.
 
-These instructions rely on the **S3 Vision 964** driver. It works fine with the S3 Trio64 card emulated by DOSBox Staging and with most applications. Yet some games might crash with it (eg. R.E. Lee - Civil War Generals). For gaming the **S3 Trio 64V+** driver is thus recommended. Even if that driver may produce graphical glitches like in [Indiana Jones and His Desktop Adventures] your games will work anyhow. Keep in mind parts of the S3 Trio emulation are currently unfinished.
+These instructions rely on the **S3 Vision 964** driver. It works fine with the S3 Trio64 card emulated by DOSBox Staging and with most Windows software. It also exposes all the graphics modes up to 1600x1200 at 16-bit colors.
 
 First ensure DOSBox Staging is configured for emulating the S3 graphics adapter. Check your global config file ([dosbox-staging.conf]):
 
@@ -181,7 +181,7 @@ vmemsize = 4
 
 **Note #2**: same steps can be performed from Windows. Yet it's recommended to proceed as per below. Otherwise there will be trouble especially on a localized version of Windows as explained in the [fonts] section.
 
-* Download either [S3 Vision 964] or [S3 Trio 64V+] driver.
+* Download [S3 Vision 964] driver.
 * Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
 * At the DOS `C:\>` prompt go to `C:\WINDOWS` and type `SETUP` (or `INSTALL`) to run the Windows setup program.
