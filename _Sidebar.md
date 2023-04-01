@@ -7,7 +7,6 @@
 ### How-to's
 * [Getting started](Getting-started)
 * [Config file examples](Config-file-examples)
-* [DOS/32A extender](DOS-32A-how-to)
 * [Instant launch](Instant-launch)
 * [Keymapper](Keymapper)
 * [Dual-mouse gaming](Dual-mouse-gaming)
