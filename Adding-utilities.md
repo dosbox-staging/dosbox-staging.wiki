@@ -101,7 +101,7 @@ Click on the utility's name to get to the download page.
 
 | Name | Screenshot | Comments |
 | :--- |    :---:   |   :---   |
-| [`LS.COM`] ([mirror]) | ![ls_screenshot] | DOSBox Staging includes its own [`ls`] yet some users might find this useful. `LS /?` for help. |
+| [LS.COM] ([mirror]) | ![ls_screenshot] | DOSBox Staging includes its own [`ls`] yet some users might find this useful. `LS /?` for help. |
 | [MaxDIR] | ![MaxDIR_screenshot] | DOS color directory program. |
 | [wcd] | ![wcd_screenshot] | `wcd` is a program to quickly change directory. |
 
