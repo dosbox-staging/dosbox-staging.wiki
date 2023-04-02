@@ -101,7 +101,7 @@ Click on the utility's name to get to the download page.
 
 | Name | Screenshot | Comments |
 | :--- |    :---:   |   :---   |
-| [D.COM] | ![ls_screenshot] | Listing Service [LS] version 8.0a by artSHLEE; Sang-hyun. Update by artSHLEE & YongHyun in Korea Univ. Electrical Engineering. `D /?` for help. |
+| [LS] | ![ls_screenshot] | Listing Service [LS] version 8.0a by artSHLEE; Sang-hyun. Update by artSHLEE & YongHyun in Korea Univ. Electrical Engineering. `D /?` for help. |
 | [MaxDIR] | ![MaxDIR_screenshot] | DOS color directory program. |
 | [wcd] | ![wcd_screenshot] | `wcd` is a program to quickly change directory. |
 
@@ -120,9 +120,8 @@ Click on the utility's name to get to the download page.
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
-[`ls`]: DOS-commands#ls
 [ls_screenshot]: https://user-images.githubusercontent.com/8100500/136785370-94ef7443-e5fd-4ac4-a49a-4d29061fec20.png
-[D.COM]: https://www.mrdictionary.net/dos/
+[LS]: https://www.mrdictionary.net/dos/
 [mirror]: https://github.com/dosbox-staging/dosbox-staging/files/9798254/LS.zip
 [MaxDIR]: https://www.c-shore.com/maxdir/
 [MaxDIR_screenshot]: https://user-images.githubusercontent.com/8100500/136785345-7ef9a43a-4fb0-4d8a-81ed-1321a46fb048.jpg
