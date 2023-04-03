@@ -575,7 +575,7 @@ You get an error window claiming `WaveOut failed` or something about `no digital
 
 Here is a [basic guide] for setting up native IP networking in Windows for Workgroups 3.11. For you this basic guide will be easier as Windows for Workgroups 3.11 ships with drivers for NE2000 compatible ethernet cards.
 
-With Windows for Workgroups 3.11 you can use 32-bit networking so it supports IP networking with Microsoft provided stack codenamed Wolverine that can be downloaded from [WinWorldPC].
+With Windows for Workgroups 3.11 you can use 32-bit networking so it supports IP networking with Microsoft provided stack codenamed Wolverine that can be downloaded from [WinWorld].
 
 You need to initialize and start your Windows networking subsystem first. It's not done automatically with DOSBox Staging but there is a workaround for this.
 
@@ -813,7 +813,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [VBADOS winsetup final]: https://user-images.githubusercontent.com/48332137/205484573-4696d3ac-5a76-42ae-bef6-2b6ecd866209.png
 
 [basic guide]: https://christianliebel.com/2016/06/connecting-internet-windows-workgroups-3-11/
-[WinWorldPC]: https://winworldpc.com/product/microsoft-tcp-ip-32/tcpip-32-3-11b
+[WinWorld]: https://winworldpc.com/product/microsoft-tcp-ip-32/tcpip-32-3-11b
 
 [print krnl386000]: https://user-images.githubusercontent.com/17701098/227494161-978a60a1-9615-4989-8542-a49f854731de.png
 [print krnl386001]: https://user-images.githubusercontent.com/17701098/227494964-b7f538a1-006b-4db4-af65-e44fa10fc242.png
