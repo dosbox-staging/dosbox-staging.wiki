@@ -21,7 +21,7 @@
     - [Game doesn't run/error 21](#game-doesnt-runerror-21)
     - [No sound](#no-sound)
 - Networking
-  - [Native networking setup](#native-networking-setup)
+  - [Native IP networking setup](#native-ip-networking-setup)
 - [Printing](#printing)
   - [Printer Installation](#printer-installation)
   - [Adobe PostScript 3 printer driver](#adobe-postscript-3-printer-driver)
@@ -571,7 +571,7 @@ You get an error window claiming `WaveOut failed` or something about `no digital
 ---
 # Networking
 
-## Native networking setup
+## Native IP networking setup
 
 Here is a [basic guide] for setting up IP networking in Windows for Workgroups 3.11. For you this basic guide will be much easier as Windows for Workgroups 3.11 ships with drivers for NE2000 compatible ethernet cards.
 
