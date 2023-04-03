@@ -637,7 +637,7 @@ Alternatively a printer can be configured after Windows is installed by launchin
 
 ## Adobe PostScript 3 printer driver
 
-Adobe provided PostScript 3 support in 1997 for Windows 3.1x with Adobe PostScript 3.1.2 driver on their website for download. It was used for professional DTP applications with Mac OS and Windows. This driver is superior to Windows 3.1x generic PostScript Level 2 driver by offering impeccable pathway to PDF and offers a wide selection of features and options:
+Adobe provided PostScript 3 support in 1997 for Windows 3.1x with Adobe PostScript 3.1.2 driver on their website for download. It was used mainly for professional DTP applications with Mac OS and Windows. This driver is superior to Windows 3.1x generic PostScript Level 2 driver by offering impeccable pathway to PDF and offers a wide selection of features and options:
 
 ![adobeps3printmenu]
 
