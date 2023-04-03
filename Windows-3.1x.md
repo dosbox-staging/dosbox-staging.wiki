@@ -640,13 +640,11 @@ Adobe provided PostScript 3 support in 1997 with PostScript 3.1.2 driver for Win
 
 ![adobeps3printmenu]
 
-You can download it here: Adobe PostScript 3.1.2 driver for Windows 3.x
+You can download it here: [Adobe PostScript 3.1.2 driver for Windows 3.x]
 
-Just press Install with the printer selected and it will be added to your Printers Control Panel:
+Run the installer and press Install with the printer driver selected and it will be added to your Printers Control Panel:
 
 ![adobeps3printerconf]
-<img width="771" alt="Screenshot 2023-04-03 at 6 14 53" src="https://user-images.githubusercontent.com/48192273/229403456-fd138a1e-0326-45dd-b435-867c85e6dafe.png">
-
 
 ## Print from applications
 
@@ -820,6 +818,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [print krnl386004]: https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png
 [adobeps3printmenu]: https://user-images.githubusercontent.com/48192273/229401023-f9c3fb22-d44c-443e-b90e-e9e985371d67.png
 [adobeps3printerconf]: https://user-images.githubusercontent.com/48192273/229403456-fd138a1e-0326-45dd-b435-867c85e6dafe.png
+[Adobe PostScript 3.1.2 driver for Windows 3.x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
 
 [codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
 [list of code pages]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT
