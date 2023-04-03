@@ -634,6 +634,12 @@ Alternatively a printer can be configured after Windows is installed by launchin
 
 * Close any dialog boxes by pressing `OK` until you get back to the `Control Panel`.
 
+## Adobe PostScript 3 printer driver installation
+
+Adobe provided PostScript 3 support in 1997 with PostScript 3.1.2 driver for Windows 3.x on their website. It was used for professional DTP applications with Mac OS and Windows. This driver is superior and offers a wide selection of options:
+
+![adobeps3screenshot]
+
 ## Print from applications
 
 When you print in a Windows application, it will open a `Print` dialog box where you can change printer. Under `Setup...` you can optionally change the paper size. Once you are all set, click `OK` to continue.
@@ -804,6 +810,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [print paper select]: https://user-images.githubusercontent.com/17701098/227501055-3790abc4-6cee-4434-bf61-88b009901678.png
 [print application]: https://user-images.githubusercontent.com/17701098/227497008-4adf727b-4d11-4082-a2ff-b6e8b6cd04ff.png
 [print krnl386004]: https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png
+[adobeps3screenshot]: https://user-images.githubusercontent.com/48192273/229401023-f9c3fb22-d44c-443e-b90e-e9e985371d67.png
 
 [codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
 [list of code pages]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT
