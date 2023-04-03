@@ -24,6 +24,7 @@
   - [Native networking setup](#native-networking-setup)
 - [Printing](#printing)
   - [Printer Installation](#printer-installation)
+  - [Adobe PostScript 3 printer driver](#adobe-postscript-3-printer-driver)
   - [Print from applications](#print-from-applications)
 - Issues
   - [Blurry screen/fonts](#blurry-screenfonts)
