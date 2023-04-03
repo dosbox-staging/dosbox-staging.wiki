@@ -575,7 +575,7 @@ You get an error window claiming `WaveOut failed` or something about `no digital
 
 The Internet is full of guides on how to set up native Windows 3.x networking so we won't touch it in general. This section only helps you along with the DOSBox Staging specific part.
 
-With Windows for Workgroups 3.11 you can use 32-bit networking so it supports TCP/IP with Microsoft provided stack codenamed Wolverine that can be downloaded from [WinWorldPC].
+With Windows for Workgroups 3.11 you can use 32-bit networking so it supports IP networking with Microsoft provided stack codenamed Wolverine that can be downloaded from [WinWorldPC].
 
 You need to initialize and start your Windows networking subsystem first. It's not done automatically with DOSBox Staging but there is a workaround for this.
 
