@@ -581,7 +581,7 @@ You need to initialize and start your Windows networking subsystem first. It's n
 
 * First you need [`DEVICE.COM`] that is pulled from late DR-DOS (.ZIP).
 * Make a directory for example `C:\CMDTOOLS` and extract `DEVICE.COM` there.
-* Create a `.BAT` file (eg. `NETSTART.BAT`) in `C:\CMDTOOLS` and copy/paste the following lines:
+* Create a `.BAT` file (eg. `NETSTART.BAT`) in `C:\CMDTOOLS` and copy-paste the following lines:
 
 ```ini
 @ECHO OFF  
