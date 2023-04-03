@@ -636,11 +636,11 @@ Alternatively a printer can be configured after Windows is installed by launchin
 
 ## Adobe PostScript 3 printer driver
 
-Adobe provided PostScript 3 support in 1997 with PostScript 3.1.2 driver for Windows 3.x on their website. It was used for professional DTP applications with Mac OS and Windows. This driver is superior in quality to Windows 3.x generic PostScript driver and offers a wide selection of options:
+Adobe provided PostScript 3 support in 1997 with PostScript 3.1.2 driver for Windows 3.1x on their website. It was used for professional DTP applications with Mac OS and Windows. This driver is superior to Windows 3.1x generic PostScript driver by offering impeccable pathway to PDF and offers a wide selection of features:
 
 ![adobeps3printmenu]
 
-You can download it here: [Adobe PostScript 3.1.2 driver for Windows 3.x]
+You can download it here: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
 
 Refer to included `README.WRI` for any issues, run the `SETUP.EXE` installer, restart Windows and press Install with the printer driver selected and it will be added to your Printers Control Panel:
 
@@ -818,7 +818,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [print krnl386004]: https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png
 [adobeps3printmenu]: https://user-images.githubusercontent.com/48192273/229401023-f9c3fb22-d44c-443e-b90e-e9e985371d67.png
 [adobeps3printerconf]: https://user-images.githubusercontent.com/48192273/229403456-fd138a1e-0326-45dd-b435-867c85e6dafe.png
-[Adobe PostScript 3.1.2 driver for Windows 3.x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
+[Adobe PostScript 3.1.2 driver for Windows 3.1x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
 
 [codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
 [list of code pages]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT
