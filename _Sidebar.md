@@ -10,7 +10,7 @@
 * [Instant launch](Instant-launch)
 * [Keymapper](Keymapper)
 * [Dual-mouse gaming](Dual-mouse-gaming)
-* [Multiplayer & serial ports](#multiplayer-&-serial-ports)
+* [Multiplayer & serial ports](multiplayer-&-serial-ports)
 * [Adding utilities](Adding-utilities)
 * [Windows](Windows)
 
