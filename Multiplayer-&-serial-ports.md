@@ -16,7 +16,7 @@ Networking code in DOS and Windows 3.x games is often based on principle of circ
 # Multiplayer
 
 Preconditions for multiplayer gaming:
-1. Realtime communication outside of the game chat room for connection to be established for example through Discord, IRC, SMS, voice or face to face.
+1. Realtime communication outside of the game lobby for connection to be established for example through Discord, IRC, SMS, voice or face to face.
 2. One player participating in the game must have port forwarding enabled for a single incoming UDP port to facilitate the game to be hosted if they're behind a firewall.
 
 This section will be finished within 12 hours.
