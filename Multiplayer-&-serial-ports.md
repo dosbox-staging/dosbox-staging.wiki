@@ -1,5 +1,5 @@
 <details>
-  <summary>Table of index (click to expand)</summary>
+  <summary>Table of index (click to expand)
 - [Introduction](#introduction)
 - [Multiplayer](#multiplayer)
 - [Serial ports](#serial-ports)
