@@ -636,6 +636,13 @@ WEB.EXE
 EXIT
 ```
 
+Alternatively, you can open the game's disc image in [UltraISO](https://www.ultraiso.com/download.html) and [edit the Abstract File line under the Label tab](https://documentation.help/UltraISO/isoprop.htm) with one of the following **bolded** lines, depending on the version of the game's disc image you are using:
+
+* For The Web, add the line **Pro_Pinball_1** 
+* For Timeshock!, add the line **Pro_Pinball_2** 
+* For Big Race USA, add the line **Pro_Pinball_3** 
+* For Fantastic Journey, add the line **Pro_Pinball_4** 
+
 [[Top]]
 
 ---
