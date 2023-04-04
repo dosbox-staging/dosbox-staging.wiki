@@ -643,6 +643,8 @@ Alternatively, you can open the game's disc image in [UltraISO](https://www.ultr
 * For Big Race USA, add the line **Pro_Pinball_3** 
 * For Fantastic Journey, add the line **Pro_Pinball_4** 
 
+Also make sure that in UltraISO under the File System tab's **ISO 9660 FileName Format** section, the **Allow lower case** checkbox is also checked.
+
 [[Top]]
 
 ---
