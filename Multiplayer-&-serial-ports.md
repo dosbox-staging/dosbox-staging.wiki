@@ -1,3 +1,22 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+- [Introduction](#introduction)
+- [Multiplayer](#multiplayer)
+- [Serial ports](#serial-ports)
+</details>
+
+# Introduction
+
+Since online multiplayer gaming is heavily dependent on multiplexing serial connections over Enet transport layer with DOSBox Staging we're focusing on both on our Wiki page. Enet is a transport layer based on UDP that is robust and can be used over mobile connections like LTE while ensuring best effort FIFO.
+
+Networking code in DOS games is often based on principle of circuit switched networks like telephone networks that offered high connection quality compared to packet switched networks like the internet. These considerations make Enet almost obligatory for a enjoyable gaming experience over the internet.
+
+# Multiplayer
+
+Will be added within 24 hours.
+
+# Serial ports
+
 Serial ports can be configured in the config file:
 
 `serialX = device [parameter:value]`
