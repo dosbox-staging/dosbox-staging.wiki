@@ -51,6 +51,14 @@ Select Answer, wait or view DOSBox Staging console to verify if other players ha
 
 This section will be finished within 12 hours.
 
+![serialclient1]
+
+![serialclient2]
+
+![atf1]
+
+![atf2]
+
 # Serial ports
 
 Serial ports can be configured in the config file:
@@ -190,5 +198,7 @@ The protocol is not formally described and may change in future, but for develop
 [serialhost1]: https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png
 [serialhost2]: https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png
 [serialhost3]: https://user-images.githubusercontent.com/48192273/230167217-d247454c-f2a8-4960-a6ec-999322ab4181.png
+[serialclient1]: https://user-images.githubusercontent.com/48192273/230206975-3efe0c83-4689-42ea-82b2-fa98d199f342.png
+[serialclient2]: https://user-images.githubusercontent.com/48192273/230207051-285cb316-af36-453f-b4e5-bcb164163db9.png
 [atf1]: https://user-images.githubusercontent.com/48192273/229958882-48a0a2f0-7bb3-4cbd-9655-c9d7405c5649.png
 [atf2]: https://user-images.githubusercontent.com/48192273/229962538-aa5559e6-a69f-4e8f-84d5-ee9708969cbb.png
