@@ -35,9 +35,11 @@ Lets do a simple nullmodem based setup. We're running `SERIAL.COM` with paramete
 
 Successful initialisation of Enet and nullmodem interface can be verified from DOSBox Staging console.
 
+![atfhost1]
+
 ## Client
 
-This section will be finished within 12 hours.
+This section will be finished within 24 hours.
 
 # Serial ports
 
@@ -177,3 +179,4 @@ The protocol is not formally described and may change in future, but for develop
 [serialmain]: https://user-images.githubusercontent.com/48192273/229949871-f15ec85d-58b6-45bc-a4bc-31653a95b564.png
 [serialhost1]: https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png
 [serialhost2]: https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png
+[atfhost1]: https://user-images.githubusercontent.com/48192273/229958882-48a0a2f0-7bb3-4cbd-9655-c9d7405c5649.png
