@@ -29,6 +29,8 @@ The main program for configuring serial ports on DOSBox Staging is `SERIAL.COM`.
 
 ![serialhost1]
 
+Lets do a simple nullmodem based setup here. We're running `SERIAL.COM` with parameters `1` which means `COM1` port is used, `NULLMODEM` means nullmodem interface is used, `port:1520` means we're listening on port 1250 and `sock:1` means we're using Enet which is UDP based transport.
+
 ![serialhost2]
 
 ## Client
