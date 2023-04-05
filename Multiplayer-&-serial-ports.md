@@ -43,7 +43,7 @@ We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games 
 
 In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs.
 
-Click Answer, wait and again use DOSBox Staging console to verify if other players have established Enet transport layer session to your system and are just setting up the game themselves to connect to your host.
+Select Answer, wait and again use DOSBox Staging console to verify if other players have established Enet transport layer session to your system and are just setting up the game themselves to connect to your host.
 
 ## Client
 
