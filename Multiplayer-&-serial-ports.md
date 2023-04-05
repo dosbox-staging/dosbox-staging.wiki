@@ -21,6 +21,8 @@ Preconditions for multiplayer gaming:
 
 ![serialmain]
 
+Your main utility for configuring serial ports on DOSBox Staging is `SERIAL.COM`.
+
 This section will be finished within 12 hours.
 
 # Serial ports
