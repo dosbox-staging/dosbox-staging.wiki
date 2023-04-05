@@ -31,10 +31,6 @@ The main program for configuring serial ports on DOSBox Staging is `SERIAL.COM`.
 
 ![serialhost2]
 
-<img width="630" alt="Screenshot 2023-04-05 at 3 59 05" src="https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png">
-<img width="720" alt="Screenshot 2023-04-05 at 4 01 02" src="https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png">
-
-
 ## Client
 
 This section will be finished within 12 hours.
