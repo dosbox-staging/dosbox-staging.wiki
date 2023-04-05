@@ -29,15 +29,15 @@ The main program for configuring serial ports on DOSBox Staging is `SERIAL.COM`.
 
 ![serialhost1]
 
-Lets do a simple nullmodem based setup. We're running `SERIAL.COM` with parameters `1` which means `COM1` serial port is used, `NULLMODEM` means nullmodem interface is used, `port:1520` means we're listening on port 1250 and `sock:1` means we're using Enet which is UDP based transport.
+Lets do a simple null modem based setup. We're running `SERIAL.COM` with parameters `1` which means `COM1` serial port is used, `NULLMODEM` means null modem interface is used, `port:1520` means we're listening on port 1250 and `sock:1` means we're using Enet which is UDP based transport.
 
 ![serialhost2]
 
-Successful initialisation of Enet and nullmodem interface can be verified from DOSBox Staging console.
+Successful initialisation of Enet and null modem interface can be verified from DOSBox Staging console.
 
 ![atfhost1]
 
-We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate nullmodem interface as serial so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game owners manual on information how to set it up according to your needs.
+We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate null modem interface as serial so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game owners manual on information how to set it up according to your needs.
 
 ## Client
 
