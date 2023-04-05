@@ -41,6 +41,10 @@ We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games 
 
 ![atfhost2]
 
+In this final screen before connection is established and players enter game lobby its usually enough to only select the correct `COM` port in this case `COM1` and leave rest of the settings alone. This avoids potential problems like baud rate mismatch.
+
+Just press Answer and wait and again use DOSBox Staging console to verify if other players have established Enet transport layer session to your system and are just setting up the game themselves to connect to your host.
+
 ## Client
 
 This section will be finished within 24 hours.
