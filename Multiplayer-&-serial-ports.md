@@ -27,6 +27,10 @@ The main program for configuring serial ports on DOSBox Staging is `SERIAL.COM`.
 
 ## Host
 
+![serialhost1]
+
+![serialhost2]
+
 <img width="630" alt="Screenshot 2023-04-05 at 3 59 05" src="https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png">
 <img width="720" alt="Screenshot 2023-04-05 at 4 01 02" src="https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png">
 
@@ -171,3 +175,5 @@ The protocol is not formally described and may change in future, but for develop
 * Device Library: [Simple IO cards](https://www.vogonswiki.com/index.php/IO), [Modems](https://www.vogonswiki.com/index.php/Modem) — Vogons wiki
 
 [serialmain]: https://user-images.githubusercontent.com/48192273/229949871-f15ec85d-58b6-45bc-a4bc-31653a95b564.png
+[serialhost1]: https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png
+[serialhost2]: https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png
