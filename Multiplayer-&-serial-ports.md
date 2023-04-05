@@ -35,21 +35,21 @@ Lets do a simple null modem based setup. We're running `SERIAL.COM` with paramet
 
 Successful initialisation of Enet and null modem interface can be verified from DOSBox Staging console.
 
-![atfhost1]
+![atf1]
 
 We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate null modem interface as serial so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game owners manual for information on how to set it up according to your needs.
 
-![atfhost2]
+![atf2]
 
 In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs.
 
 Select Answer, wait or view DOSBox Staging console to verify if other players have established Enet transport layer session to your system and are just setting up the game themselves to connect to your host:
 
-![atfhost3]
+![serialhost3]
 
 ## Client
 
-This section will be finished within 24 hours.
+This section will be finished within 12 hours.
 
 # Serial ports
 
@@ -189,6 +189,6 @@ The protocol is not formally described and may change in future, but for develop
 [serialmain]: https://user-images.githubusercontent.com/48192273/229949871-f15ec85d-58b6-45bc-a4bc-31653a95b564.png
 [serialhost1]: https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png
 [serialhost2]: https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png
-[atfhost1]: https://user-images.githubusercontent.com/48192273/229958882-48a0a2f0-7bb3-4cbd-9655-c9d7405c5649.png
-[atfhost2]: https://user-images.githubusercontent.com/48192273/229962538-aa5559e6-a69f-4e8f-84d5-ee9708969cbb.png
-[atfhost3]: https://user-images.githubusercontent.com/48192273/230167217-d247454c-f2a8-4960-a6ec-999322ab4181.png
+[serialhost3]: https://user-images.githubusercontent.com/48192273/230167217-d247454c-f2a8-4960-a6ec-999322ab4181.png
+[atf1]: https://user-images.githubusercontent.com/48192273/229958882-48a0a2f0-7bb3-4cbd-9655-c9d7405c5649.png
+[atf2]: https://user-images.githubusercontent.com/48192273/229962538-aa5559e6-a69f-4e8f-84d5-ee9708969cbb.png
