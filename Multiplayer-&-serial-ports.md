@@ -33,7 +33,7 @@ Lets do a simple nullmodem based setup. We're running `SERIAL.COM` with paramete
 
 ![serialhost2]
 
-Successful initialisation of Enet and our nullmodem interface can be verified from DOSBox Staging console.
+Successful initialisation of Enet and nullmodem interface can be verified from DOSBox Staging console.
 
 ## Client
 
