@@ -3,6 +3,8 @@
 
 - [Introduction](#introduction)
 - [Multiplayer](#multiplayer)
+  - [Host](#host)
+  - [Client](#client)
 - [Serial ports](#serial-ports)
 
 </details>
@@ -22,6 +24,10 @@ Preconditions for multiplayer gaming:
 ![serialmain]
 
 The main program for configuring serial ports on DOSBox Staging is `SERIAL.COM`.
+
+## Host
+
+## Client
 
 This section will be finished within 12 hours.
 
