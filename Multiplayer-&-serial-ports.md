@@ -37,7 +37,7 @@ Successful initialisation of Enet and nullmodem interface can be verified from D
 
 ![atfhost1]
 
-We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate nullmodem interface as serial so we select that. DOS era multiplayer interfaces in games have wild variations in user interface and operating principles so its a good idea to refer to game owners manual on information how to set it up according to your needs.
+We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate nullmodem interface as serial so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game owners manual on information how to set it up according to your needs.
 
 ## Client
 
