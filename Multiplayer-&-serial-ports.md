@@ -17,7 +17,7 @@ Networking code in DOS and Windows 3.x games is often based on principle of circ
 
 Preconditions for multiplayer gaming:
 1. Realtime communication outside of the game lobby for connection to be established for example through Discord, IRC, SMS, voice or face to face.
-2. One player participating in the game must have port forwarding enabled for a single incoming UDP port to facilitate the game to be hosted if they're behind a firewall. The host must also know their external IP address visible to the internet. Easiest way to figure this out is to search Google for `What's my IP`.
+2. One player participating in the game must have port forwarding enabled for a single incoming UDP port to facilitate the game to be hosted if they're behind a firewall. The host must also know their external IP address visible to the internet. The easiest way to figure this out is to search Google for `What's my IP`.
 
 ![serialmain]
 
