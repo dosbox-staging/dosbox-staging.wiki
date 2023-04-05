@@ -157,4 +157,5 @@ The protocol is not formally described and may change in future, but for develop
 
 * [serial port source code](https://github.com/dosbox-staging/dosbox-staging/tree/main/src/hardware/serialport) — dosbox-stage github
 * Device Library: [Simple IO cards](https://www.vogonswiki.com/index.php/IO), [Modems](https://www.vogonswiki.com/index.php/Modem) — Vogons wiki
+
 [serialmain]: https://user-images.githubusercontent.com/48192273/229949871-f15ec85d-58b6-45bc-a4bc-31653a95b564.png
