@@ -55,7 +55,7 @@ Lets do a simple null modem based setup. We're running `SERIAL.COM` with paramet
 
 ![serialclient2]
 
-Successful initialisation of Enet and null modem interface can be verified from DOSBox Staging console. We've also successfully established a connection to the host.
+Successful initialisation of Enet and null modem interface can be verified from DOSBox Staging console. We've also successfully established an Enet transport layer session to the host.
 
 ![atf1]
 
