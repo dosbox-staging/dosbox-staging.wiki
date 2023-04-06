@@ -57,6 +57,8 @@ Lets do a simple null modem based setup. We're running `SERIAL.COM` with paramet
 
 ![serialclient2]
 
+Successful initialisation of Enet and null modem interface can be verified from DOSBox Staging console. We've also successfully established a connection to the host.
+
 ![atf1]
 
 We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate null modem interface as serial so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game owners manual for information on how to set it up according to your needs.
