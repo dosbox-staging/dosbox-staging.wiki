@@ -43,7 +43,7 @@ We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games 
 
 In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs.
 
-Select Answer, wait for connection to be established or view DOSBox Staging console to verify if other players have established an Enet transport layer session to your system and are just setting up the game themselves to connect to your host:
+Select Answer, wait for connection to be established or view DOSBox Staging console to verify if other players have established Enet transport layer session to your system and are just setting up the game themselves to connect to your host:
 
 ![serialhost3]
 
@@ -55,7 +55,7 @@ Lets do a simple null modem based setup. We're running `SERIAL.COM` with paramet
 
 ![serialclient2]
 
-Successful initialisation of Enet and null modem interface can be verified from DOSBox Staging console. We've also successfully established an Enet transport layer session to the host.
+Successful initialisation of Enet and null modem interface can be verified from DOSBox Staging console. We've also successfully established Enet transport layer session to the host.
 
 ![atf1]
 
