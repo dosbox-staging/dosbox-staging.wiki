@@ -49,8 +49,6 @@ Select Answer, wait for connection to be established or view DOSBox Staging cons
 
 ## Client
 
-This section will be finished within 12 hours.
-
 ![serialclient1]
 
 Lets do a simple null modem based setup. We're running `SERIAL.COM` with parameters `1` which means `COM1` serial port is used, `nullmodem` means null modem interface is used, `server:<IP address>` means we're connecting to a host with designated IP address, `port:1250` means we're connecting to the host on port 1250 and `sock:1` means we're using Enet which is a UDP based transport.
