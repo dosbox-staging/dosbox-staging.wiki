@@ -29,7 +29,7 @@ The main program for configuring serial ports on DOSBox Staging is `SERIAL.COM`.
 
 ![serialhost1]
 
-Lets do a simple null modem based setup. We're running `SERIAL.COM` with parameters `1` which means `COM1` serial port is used, `NULLMODEM` means null modem interface is used, `port:1250` means we're listening on port 1250 and `sock:1` means we're using Enet which is UDP based transport.
+Lets do a simple null modem based setup. We're running `SERIAL.COM` with parameters `1` which means `COM1` serial port is used, `nullmodem` means null modem interface is used, `port:1250` means we're listening on port 1250 and `sock:1` means we're using Enet which is UDP based transport.
 
 ![serialhost2]
 
@@ -52,6 +52,8 @@ Select Answer, wait for connection to be established or view DOSBox Staging cons
 This section will be finished within 12 hours.
 
 ![serialclient1]
+
+Lets do a simple null modem based setup. We're running `SERIAL.COM` with parameters `1` which means `COM1` serial port is used, `nullmodem` means null modem interface is used, `server:<IP address>` means we're connecting to a host with certain IP address, `port:1250` means we're connecting to the host on port 1250 and `sock:1` means we're using Enet which is UDP based transport.
 
 ![serialclient2]
 
