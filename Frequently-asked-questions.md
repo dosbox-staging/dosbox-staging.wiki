@@ -15,7 +15,7 @@
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
-  - [Command-line interpreter permanent mode](#command-line-interpreter-permanent-mode)
+  - [How to run your own command-line interpreter of choice exclusively?](#how-to-run-your-own-command-line-interpreter-of-choice-exclusively?)
   - [Disc swapping](#disc-swapping)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
