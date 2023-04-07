@@ -6,6 +6,11 @@
   - [Host](#host)
   - [Client](#client)
 - [Serial ports](#serial-ports)
+  - [Defaults](#defaults)
+  - [Examples](#examples)
+  - [Nullmodem options](#nullmodem-options)
+  - [Nullmodem escape characters](#nullmodem-escape-characters)
+- [See also](#see-also)
 
 </details>
 
