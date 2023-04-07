@@ -15,7 +15,7 @@
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
-  - [How to run your own command-line interpreter of choice exclusively?](#how-to-run-your-own-command-line-interpreter-of-choice-exclusively)
+  - [How to run your command-line interpreter of choice exclusively?](#how-to-run-your-command-line-interpreter-of-choice-exclusively)
   - [Disc swapping](#disc-swapping)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
@@ -159,7 +159,7 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 ---
 # Miscellaneous
 
-## How to run your own command-line interpreter of choice exclusively?
+## How to run your command-line interpreter of choice exclusively?
 
 This usually refers to running in permanent mode. The command-line interpreter process fully takes over instead of being nested under DOSBox Staging's own `COMMAND.COM`.
 
