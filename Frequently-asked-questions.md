@@ -159,9 +159,9 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 ---
 # Miscellaneous
 
-## Command-line interpreter permanent mode
+## How to run your own command-line interpreter of choice exclusively?
 
-How to run your own command-line interpreter of choice exclusively? This usually refers to running in permanent mode. The command-line interpreter process fully takes over instead of being nested under DOSBox Staging's own `COMMAND.COM`.
+This usually refers to running in permanent mode. The command-line interpreter process fully takes over instead of being nested under DOSBox Staging's own `COMMAND.COM`.
 
 To start DOSBox Staging with [FreeDOS FreeCOM] running in permanent mode add these lines to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section (assuming FreeCOM is installed to `C:\`):
 
