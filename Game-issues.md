@@ -645,6 +645,8 @@ Alternatively, you can open the game's disc image in [UltraISO](https://www.ultr
 
 Also make sure that in UltraISO under the File System tab's **ISO 9660 FileName Format** section, the **Allow lower case** checkbox is also checked.
 
+To edit the Abstract File line using [AnyBurn Free Portable](http://www.anyburn.com/download.php), go to **Edit Image File**, select your image file, press **Next**, then press the **Advanced** button. Under the **General** tab, click on **More Labels**, then edit the **Abstract ID** accordingly for the version of Pro Pinball that are you using.
+
 [[Top]]
 
 ---
