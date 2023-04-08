@@ -42,13 +42,13 @@ Successful initialisation of Enet and null modem interface can be verified from 
 
 ![atf1]
 
-We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate null modem interface as serial so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game manual for information on how to set it up according to your needs.
+We're using Jane's ATF: Advanced Tactical Fighters as an example. Games usually indicate null modem interface as `Serial` so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game manual for information on how to set it up according to your needs.
 
 ![atf2]
 
 In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs.
 
-Select Answer, wait for connection to be established or view DOSBox Staging console to verify if other players have established Enet transport layer session to your system and are just setting up the game themselves to connect to your host:
+Select `Answer`, wait for connection to be established or view DOSBox Staging console to verify if other players have established Enet transport layer session to your system and are just setting up the game themselves to connect to your host:
 
 ![serialhost3]
 
@@ -64,11 +64,11 @@ Successful initialisation of Enet and null modem interface can be verified from 
 
 ![atf1]
 
-We're using Jane's ATF: Advanced Tactical Fighters as an example. Usually games indicate null modem interface as serial so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game manual for information on how to set it up according to your needs.
+We're using Jane's ATF: Advanced Tactical Fighters as an example. Games usually indicate null modem interface as `Serial` so we select that. DOS era game multiplayer interfaces have wild variations in user interface and operating principles so its a good idea to refer to game manual for information on how to set it up according to your needs.
 
 ![atf2]
 
-In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs. Select Call and wait for connection to be established.
+In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs. Select `Call` and wait for connection to be established.
 
 # Serial ports
 
