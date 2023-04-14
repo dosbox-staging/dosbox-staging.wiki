@@ -26,6 +26,7 @@
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
   - [Indiana Jones and His Desktop Adventures (Win3.1)](#indiana-jones-and-his-desktop-adventures-win31)
+  - [JetFighter: The Adventure](#jet-fighter)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
   - [Jurassic War](#jurassic-war)
@@ -441,6 +442,19 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 ### Indiana Jones and His Desktop Adventures (Win3.1)
 
 If the dialogue balloons exhibit graphical glitch and are not correctly filled, it is likely you are not using a proper S3 driver. Check the [Wiki](Windows-3.1x#display) for a correct version. In short you need version `1.41B5`. [Source](https://www.vogons.org/viewtopic.php?p=1142282).
+
+[[Top]]
+
+---
+### JetFighter - The Adventure
+
+The game crashes immediately after the title screen with "Divide by 0" error.
+The reason is that the game expects an older DOS version, edit the `[autoexec]` section this way:
+
+```ini
+[autoexec]
+ver set 3.1
+```
 
 [[Top]]
 
