@@ -33,6 +33,7 @@
 ### Video
 * [UniVBE](UniVBE)
 * [Video cards](Video-cards)
+* [High refresh rate gaming](High-refresh-rate-gaming)
 
 ### Issues
 * [Controller issues](Controller-issues)
