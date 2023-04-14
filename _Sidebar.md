@@ -1,3 +1,5 @@
+### General
+
 * [About](https://dosbox-staging.github.io/about/)
 * [Building & installing](https://tracker.iplocation.net/iigl/)
 * [Documentation](https://github.com/dosbox-staging/dosbox-staging/blob/main/README)
@@ -20,6 +22,7 @@
 * [Dual OPL2 games](Dual-OPL2-games)
 * [DOS/32A compatibility](DOS-32A-compatibility-list)
 * [DOS commands](DOS-commands)
+* [Games with Tandy & PCjr exclusive graphics and sound](Games-with-Tandy-&-PCjr-exclusive-graphics-and-sound)
 * [Shaders](Shaders)
 * [Special keys](Special-keys)
 
@@ -29,6 +32,7 @@
 * [GUS enhancements](Gravis-UltraSound-enhancements)
 * [MIDI](MIDI)
 * [Sound cards](Sound-cards)
+* [Audio mixer signal flow diagram](Audio-mixer-signal-flow-diagram)
 
 ### Video
 * [UniVBE](UniVBE)
