@@ -446,9 +446,9 @@ If the dialogue balloons exhibit graphical glitch and are not correctly filled, 
 [[Top]]
 
 ---
-### JetFighter - The Adventure
+### JetFighter: The Adventure
 
-The game crashes immediately after the title screen with "Divide by 0" error.
+The game crashes immediately after the title screen with "Integer divide by 0" error.
 The reason is that the game expects an older DOS version, edit the `[autoexec]` section this way:
 
 ```ini
