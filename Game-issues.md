@@ -721,6 +721,10 @@ ems = false
 umb = false
 ```
 
+How to Bypass the CD Check for the GOG Release of Star Wars: Dark Forces without an Imgmounted Cue / Bin File Pair:
+
+[Star Wars: Dark Forces' CD Check - GOG Release](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-tricks#star-wars-dark-forces-cd-check---gog-release)
+
 [[Top]]
 
 ---
