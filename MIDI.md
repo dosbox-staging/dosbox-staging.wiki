@@ -11,7 +11,7 @@
     - [SoundFonts](#soundfonts)
     - [Comparison recordings](#comparison-recordings)
     - [Official Creative SoundFonts](#official-creative-soundfonts)
-    - [Output Levels](#fluidsynth-output-levels)
+    - [Output levels](#fluidsynth-output-levels)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
     - [Change the MT-32 model on-the-fly](#change-the-mt-32-model-on-the-fly)
@@ -189,16 +189,19 @@ Below are comparison recordings of the **Star Wars: Dark Forces** intro music on
 
 ### Official Creative SoundFonts
 
-These Creative SoundFonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([`dosbox-staging.conf`]).
+These are the official Creative SoundFonts distributed with with Creative
+soundcards thus providing the authentic sound of a Creative AWE32, AWE64, and
+X-Fi cards. For older Creative models like Sound Blaster 16 or Sound Blaster
+Pro, we recommend to configure the appropriate MIDI device in your configuration file ([`dosbox-staging.conf`]).
 
-The sample recordings are numbered and here is the description:
+The sample recordings are labeled as follows:
 
-* Sample 1: Battle Isle 2 Jogrwai Map - For alot of guitar overdrive effects.
-* Sample 2: Theme Hospital Steady - For a modern sound and some piano instruments.
-* Sample 3: Tie Fighter Title Screen - For a comparison about a very well known music.
-* Sample 4: Warcraft 2 Human 3 - For an orchestral experience.
+* **BI2**: Battle Isle 2 Jogrwai Map — Lot of distorted guitars.
+* **TH**: Theme Hospital Steady — Modern sound and some piano instruments.
+* **TF**: Tie Fighter Title Screen — A well-known orchestral piece.
+* **WC**: Warcraft 2 Human 3 — Another orchestral composition.
 
-| Name                | Size  | Description and Source                         | Sample1 | Sample2 | Sample3 | Sample 4 |
+| Name                | Size  | Description and Source | BI2 | TH | TF | WC |
 | ---                 | :---: | ---                                            |  :---:  |  :---:  |  :---:  |  :---:   |
 | 1MGM                | 1 MB  | Creative AWE32 Official ROM Dump               | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560331-c82feb00-d040-11eb-80c4-cf67981d756d.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560396-da118e00-d040-11eb-803e-ac5b65b4c42b.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560464-edbcf480-d040-11eb-8fd4-0778b6dbc9cf.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560495-f57c9900-d040-11eb-91f1-284f2e9f1e27.mp4) |
 | 2GMGSMT             | 2 MB  | Creative AWE64 Install Disc                    | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560344-cb2adb80-d040-11eb-8ebe-f61b902801ec.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560407-dc73e800-d040-11eb-9a4b-4c8014df457b.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560467-eeee2180-d040-11eb-82dd-a8ba72054112.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560504-f7465c80-d040-11eb-9f08-1641d1b7f621.mp4)
@@ -210,6 +213,7 @@ The sample recordings are numbered and here is the description:
 | 28MBGM              | 28 MB | Creative X-Fi Vista Installation Disc          | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560381-d5e57080-d040-11eb-87df-71159cedbdf0.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560448-e8f84080-d040-11eb-92b1-2dba6a0d884a.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560487-f3b2d580-d040-11eb-94ec-af5b566ddddf.mp4) | :speaker: [Play](https://user-images.githubusercontent.com/85445102/122560539-01685b00-d041-11eb-9374-5c274caafefb.mp4)
 
 Also available:
+
 - 4MBGMSFX.sf2 clone of 4MBGM.sf2 but with SFX set.
 - 8MBGMSFX.sf2 clone of 8MBGM.sf2 but with SFX set.
 - CT2MGM.sf2 clone of 2GMGSMT.sf2 but coming from the Creative Installation Disc.
@@ -218,7 +222,7 @@ Also available:
 - EMUAPS_2meg_version.sf2 clone of 2GMGSMT.sf2 but coming from E-mu Disc.
 - EMUAPS_8MB.sf2 clone of 8MBGM.sf2 but coming from E-mu Disc.
 
-### FluidSynth Output Levels
+### FluidSynth output levels
 
 Some games provide a volume adjustment while others use a fixed _background listening_ volume.  If the game's music level isn't to your liking, then adjust the `fsynth` mixer channel before launching the game by adding `mixer fsynth 200` (to double the volume), or `mixer fsynth 50` (to halve the volume), or any other percentage, to your DOSBox Staging's conf `[autoexec]` section, or as a command in your game's startup batch file.
 
