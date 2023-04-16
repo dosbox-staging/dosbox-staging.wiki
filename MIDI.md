@@ -10,7 +10,7 @@
   - [FluidSynth](#fluidsynth)
     - [SoundFonts](#soundfonts)
     - [Comparison recordings](#comparison-recordings)
-    - [Creative](#creative)
+    - [Official Creative SoundFonts](#official-creative-soundfonts)
     - [Output Levels](#fluidsynth-output-levels)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
@@ -187,7 +187,7 @@ Below are comparison recordings of the **Star Wars: Dark Forces** intro music on
 | [Arachno]                     | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-arachno.mp3)
 
 
-### Creative
+### Official Creative SoundFonts
 
 These Creative SoundFonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([`dosbox-staging.conf`]).
 
