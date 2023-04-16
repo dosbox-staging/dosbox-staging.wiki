@@ -648,6 +648,7 @@ You can download it here: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
 Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and press Install with the printer driver selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel:
 
 ![adobeps3printerconf]
+![adobeps3printerdone]
 
 ## Print from applications
 
@@ -824,6 +825,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [print krnl386004]: https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png
 [adobeps3printmenu]: https://user-images.githubusercontent.com/48192273/229401023-f9c3fb22-d44c-443e-b90e-e9e985371d67.png
 [adobeps3printerconf]: https://user-images.githubusercontent.com/48192273/229403456-fd138a1e-0326-45dd-b435-867c85e6dafe.png
+[adobeps3printerdone]: https://user-images.githubusercontent.com/48192273/232307118-96bda904-b3f6-4183-ac4b-03eed7877270.png
 [Adobe PostScript 3.1.2 driver for Windows 3.1x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
 
 [codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
