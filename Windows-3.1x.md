@@ -573,7 +573,7 @@ You get an error window claiming `WaveOut failed` or something about `no digital
 
 ## Native IP networking setup
 
-Here is a [basic guide] for setting up native IP networking in Windows for Workgroups 3.11. For you this basic guide will be easier as Windows for Workgroups 3.11 ships with drivers for NE2000 compatible ethernet cards.
+Here is a [basic guide] for setting up native IP networking in Windows for Workgroups 3.11. For you this basic guide will be easier as Windows for Workgroups 3.11 ships with drivers for NE2000 compatible network cards.
 
 With Windows for Workgroups 3.11 you can use 32-bit networking so it supports IP networking with Microsoft provided stack codenamed Wolverine that can be downloaded from [WinWorld].
 
