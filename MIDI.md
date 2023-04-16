@@ -1,5 +1,4 @@
-<details>
-  <summary>Table of index (click to expand)</summary>
+# Table of contents
 
 - [Introduction](#introduction)
   - [General MIDI](#general-midi)
@@ -7,17 +6,17 @@
   - [Synthesizers](#synthesizers)
     - [FluidSynth (GM)](#fluidSynth-gm)
     - [mt32emu (LA)](#mt32emu-la)
-- Configuration
+- [Configuration](#configuration)
   - [FluidSynth](#fluidsynth)
     - [SoundFonts](#soundfonts)
-      - [Creative](#creative)
+    - [Comparison recordings](#comparison-recordings)
+    - [Creative](#creative)
     - [Output Levels](#fluidsynth-output-levels)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
     - [Change the MT-32 model on-the-fly](#change-the-mt-32-model-on-the-fly)
 - [References](#references)
 
-</details>
 
 ---
 # Introduction
@@ -88,9 +87,6 @@ FluidSynth support is enabled in DOSBox Staging by default, however you will nee
 
 **Tip**: thanks to the layering approach of DOSBox [configuration files], you can pick one specific SoundFont per game.
 
-<details>
-  <summary>Click to expand!</summary>
-
 ``` ini
 [midi]
 mididevice = fluidsynth
@@ -98,7 +94,6 @@ mididevice = fluidsynth
 [fluidsynth]
 soundfont = /path to/soundfont.sf2
 ```
-</details>
 
 The path can be absolute or relative, if you prefer a custom location of your SoundFont collection. You may also place your SoundFont files within the `soundfonts` directory within your DOSBox [configuration directory], in which case you can omit the path entirely and simply use `soundfont = filename.sf2`. 
 
@@ -236,9 +231,6 @@ When you exit a MIDI game, the console output will indicate the maximum MIDI lev
 
 [mt32emu] support for DOSBox Staging is now built-in by default and can be configured by editing your [`dosbox-staging.conf`] file (or any local `.conf` you may have) as follows:
 
-<details>
-  <summary>Click to expand!</summary>
-
 ``` ini
 [midi]
 mididevice = mt32
@@ -247,7 +239,6 @@ mididevice = mt32
 model  = auto
 romdir = /path/to/mt32-roms
 ```
-</details>
 
 **Tip**: using the layering approach of DOSBox [configuration files], you can pick one specific MT-32 model per game.
 
@@ -272,9 +263,6 @@ MT32_PCM.ROM
 
 _Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn more by searching for _"mt32 mame roms"_ and _"cm32l mame roms"_.  These ROMs support the following models:
 
-<details>
-  <summary>Click to expand!</summary>
-
 |        Model        |       `model = ...`      |       Control ROMs      |
 |         ---         |          ---             |           ---           |
 | CM-32L/LAPC-I v1.02 | `cm32l_102`              | `cm32l_control.rom`     |
@@ -293,7 +281,6 @@ _Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn
 
 [Lord Nightmare] on Wikipedia has assembled a thorough document of different types of hardware used by various models of MT-32, which is beyond the scope of this wiki.
 
-</details>
 
 In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and currently used. This should translate into:
 
