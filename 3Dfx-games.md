@@ -1,14 +1,14 @@
 # Introduction
 
-https://soggi.org/misc/3dfx-voodoo-game-patches.htm
-https://www.pcgamingwiki.com/wiki/List_of_Glide_games
-https://thandor.net/driver/8
+- https://soggi.org/misc/3dfx-voodoo-game-patches.htm
+- https://www.pcgamingwiki.com/wiki/List_of_Glide_games
+- https://thandor.net/driver/8
 
 ---
-**Note**: the following list is not exhaustive hence feel free to participate in adding more games.
+**Note**: The following list is not exhaustive hence feel free to participate in adding more games.
 
-| Game    | Patch  | DOS   | Win9x  | Comments |
-|  :---:  | :---:  | :---: | :---:  | :---:    |
+| Game  | Patch  | DOS   | Win9x  | Comments |
+| :---  | :---:  | :---: | :---:  | :---:    |
 | 3-D Ultra Pinball | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
