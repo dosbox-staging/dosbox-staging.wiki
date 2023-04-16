@@ -175,6 +175,24 @@ You can also download most of the above SoundFonts from this [Internet Archive c
 
 For more SoundFonts, the [SynthFont website] maintains a meta-list of download pages.
 
+### Comparison recordings
+
+Below are comparison recordings of the **Star Wars: Dark Forces** intro music on Roland SC-55 hardware versus various SoundFonts (the FLAC originals are [here](https://archive.org/details/FluidSynth-MIDI-Comparison). Note how Creative 4GMGSMT, GeneralUser, and FluidR3 are the closest to the SC-55 in overall balance and character, while others can be wildly off (including Patch93's SC-55). Orchestral pieces are the best for this type of shootout as these compositions rely on well-balanced instruments a lot more than any other genre of music, making deviations from the SC-55 gold-standard very apparent.
+
+| Name                          | Recording
+|-------------------------------|------------
+| Roland SC-55 v1.21 (hardware) | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-sc-55-v1.21.mp3)
+| Creative 4GMGSMT              | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-creative-
+| [GeneralUser]                 | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-generaluser-gs.mp3)
+| FluidR3                       | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fluidr3-gm.mp3)
+| UHD3                          | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-uhd3.mp3)
+| [FatBoy]                      | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fatboy.mp3)
+| [Timbres of Heaven]           | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-timbres-of-heaven.mp3)
+4gmgsmt.mp3)
+| [Patch93's SC-55]             | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-patch93-sc-55-20.mp3)
+| [Arachno]                     | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-arachno.mp3)
+
+
 ### Creative
 
 These Creative SoundFonts are considered to be the official ones distributed together with Creative soundcards thus providing the authentic sound of a Creative AWE32 - AWE64 - X-Fi. For older Creative models like SoundBlaster 16 or SoundBlaster Pro we recommend to configure the appropriate midi device in your configuration file ([`dosbox-staging.conf`]).
