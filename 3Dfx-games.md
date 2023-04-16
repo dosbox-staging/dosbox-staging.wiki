@@ -76,6 +76,7 @@ https://thandor.net/driver/8
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
+| Descent³ | ❌ | ❌ | ✔️ | ❌ | ✔️ |
 | Desert Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Deus | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Robinson's Requiem 2 |
 | Donald in Cold Shadow | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -123,6 +124,7 @@ https://thandor.net/driver/8
 | Gods | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | GTA: London 1969 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| HλLF-LIFE | ❌ | ❌ | ✔️ | ❌ | ❌ |
 | Hell: A Cyberpunk Thriller | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Heretic | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Heroes of Might and Magic | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
@@ -222,6 +224,7 @@ https://thandor.net/driver/8
 | Redneck Rampage | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Redneck Rampage 2 | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Redneck Rampage Rides Again |
 | Re-Loaded | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Reloaded |
+| Return Fire II | ❌ | ❌ | ✔️ | ❌ | ❌ |
 | Return of the Phantom | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
 | Return to Zork | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Rex Nebular and the Cosmic Gender Bender | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` |
@@ -306,8 +309,10 @@ https://thandor.net/driver/8
 | Wing Commander | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | [Wing Commander 2] | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` | 
 | Wing Commander 3 | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
+| Wing Commander 4 | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Patch avaliable on Web Archive. | 
 | Wing Commander: Privateer | ❌ | ✔️ | ❌ | ❌ | ❌ |
 | Wing Commander: Privateer 2 | ❌ | ✔️ | ✔️ | ❌ | ❌ | Freeze during intro when GM selected. Fix [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). |
+| Wing Commander: Prophecy | ✔️ | ❌ | ✔️ | ❌ | ❌ |
 | Wipeout | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Witchaven | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Witchaven 2 : Blood Vengeance | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
