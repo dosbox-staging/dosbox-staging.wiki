@@ -590,7 +590,7 @@ DEVICE C:\WINDOWS\IFSHLP.SYS
 C:\WINDOWS\NET START  
 ```
 
-Simply run `NETSTART.BAT` to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with `AUTOEXEC.BAT` may cause problems with games like **Crusader: No Remorse** for instance.
+Simply run `NETSTART.BAT` to start the Windows networking subsystem and after that run Windows. Starting Windows networking subsystem automatically with `[autoexec]` or `AUTOEXEC.BAT` may cause problems with games like **Crusader: No Remorse** for instance.
 
 [[Top]]
 
