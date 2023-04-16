@@ -177,7 +177,7 @@ For more SoundFonts, the [SynthFont website] maintains a meta-list of download p
 
 ### Comparison recordings
 
-Below are comparison recordings of the **Star Wars: Dark Forces** intro music on Roland SC-55 hardware versus various SoundFonts (the FLAC originals are [here](https://archive.org/details/FluidSynth-MIDI-Comparison). Note how Creative 4GMGSMT, GeneralUser, and FluidR3 are the closest to the SC-55 in overall balance and character, while others can be wildly off (including Patch93's SC-55). Orchestral pieces are the best for this type of shootout as these compositions rely on well-balanced instruments a lot more than any other genre of music, making deviations from the SC-55 gold-standard very apparent.
+Below are comparison recordings of the **Star Wars: Dark Forces** intro music on Roland SC-55 hardware versus various SoundFonts (the FLAC originals are [here](https://archive.org/details/FluidSynth-MIDI-Comparison)). Note how Creative 4GMGSMT, GeneralUser GS, and FluidR3 GM are the closest to the SC-55 in overall balance and character, while others can be wildly off (including Patch93's SC-55 recreating attempt). Orchestral pieces are the best for this type of shootout as these compositions rely on well-balanced instruments a lot more than any other genre of music, making deviations from the SC-55 gold-standard very apparent.
 
 | Name                          | Recording
 |-------------------------------|------------
