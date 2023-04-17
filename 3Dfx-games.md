@@ -3,6 +3,7 @@
 - https://soggi.org/misc/3dfx-voodoo-game-patches.htm
 - https://www.pcgamingwiki.com/wiki/List_of_Glide_games
 - https://thandor.net/driver/8
+- https://github.com/dosbox-staging/dosbox-staging/pull/2410
 
 For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://github.com/dosbox-staging/dosbox-staging/files/11247639/GLIDE2X.zip)).
 
@@ -18,37 +19,33 @@ For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://git
 | Dreams to Reality | ✔️ | ✔️ | ❌ |
 | Dungeon Keeper | ❌ | ✔️ | ❌ |
 | Extreme Assault | ✔️ | ❌ | ✔️ |
-
-| Fatal Racing | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Alt name: Whiplash |
-
-| Fun Tracks | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Ignition |
-
-| FX Fighter | ❌ | ❌ | ❌ | ❌ | ✔️ |
-
-| GTA | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| GTA: London 1969 | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| HλLF-LIFE | ❌ | ❌ | ✔️ | ❌ | ❌ |
-
-| Hexen | ❌ | ✔️ | ✔️ | ❌ | ❌ |
-| MechWarrior 2 | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| MechWarrior 2: Mercenaries | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| Monster Trucks | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Motor Mash | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Quake | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Re-Loaded | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Reloaded |
-| Screamer 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Screamer Rally | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Shadow Warrior | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| SWIV 3D | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Time Warriors | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Tomb Raider | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Track Attack | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Wacky Wheels | ❌ | ✔️ | ❌ | ❌ | ✔️ |
-| Warriors | ✔️ | ❌ | ✔️ | ❌ | ✔️ | `model = auto (or cm32l)` / Alt name: Savage Warriors |
-| Wing Commander 4 | ✔️ | ✔️ | ✔️ | ❌ | ❌ | Patch avaliable on Web Archive. | 
-| Wing Commander: Prophecy | ✔️ | ❌ | ✔️ | ❌ | ❌ |
-| World Rally Fever | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| Wreckin Crew | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Fatal Racing |  |  |  | Alt name: Whiplash |
+| Fun Tracks |  |  |  | Alt name: Ignition |
+| FX Fighter |  |  |  |
+| GTA |  |  |  |
+| GTA: London 1969 |  |  |  |
+| HλLF-LIFE |  |  |  |
+| Hexen |  |  |  |
+| MDK | ❌ | ✔️ | ❌ |
+| MechWarrior 2 |  |  |  |
+| MechWarrior 2: Mercenaries |  |  |  |
+| Monster Trucks |  |  |  |
+| Motor Mash |  |  |  |
+| Quake |  |  |  |
+| Re-Loaded |  |  |  | Alt name: Reloaded |
+| Screamer 2 | ✔️ | ❌ | ✔️ |
+| Screamer Rally | ✔️ | ❌ | ✔️ |
+| Shadow Warrior |  |  |  |
+| SWIV 3D | ❌ | ✔️ | ❌ |
+| Time Warriors |  |  |  |
+| Tomb Raider | ✔️ | ❌ | ❌ |
+| Track Attack |  |  |  |
+| Wacky Wheels |  |  |  |
+| Warriors |  |  |  |
+| Wing Commander 4 |  |  |  | Patch avaliable on Web Archive. | 
+| Wing Commander: Prophecy |  |  |  |
+| World Rally Fever |  |  |  |
+| Wreckin Crew |  |  |  |
 
 [[Top]]
 
