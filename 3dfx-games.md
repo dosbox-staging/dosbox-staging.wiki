@@ -16,6 +16,7 @@ For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://git
 | [Blood] | ✔️ | ❌ | ✔️ | For US releases. |
 | [Carmageddon] | ✔️ | ❌ | ✔️ |
 | [Descent II] | ✔️ | ✔️ | ✔️ | requires **patch 1.2** |
+| Descent³ | ❌ | ✔️ | ❌ |
 | Dreams to Reality | ✔️ | ✔️ | ❌ |
 | Dungeon Keeper | ❌ | ✔️ | ❌ |
 | Extreme Assault | ✔️ | ❌ | ✔️ |
@@ -24,7 +25,7 @@ For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://git
 | FX Fighter |  |  |  |
 | GTA |  |  |  |
 | GTA: London 1969 |  |  |  |
-| HλLF-LIFE |  |  |  |
+| HλLF-LIFE | ❌ | ✔️ | ❌ |
 | Hexen |  |  |  |
 | MDK | ❌ | ✔️ | ❌ |
 | MechWarrior 2 |  |  |  |
@@ -33,6 +34,7 @@ For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://git
 | Motor Mash |  |  |  |
 | Quake |  |  |  |
 | Re-Loaded |  |  |  | Alt name: Reloaded |
+| Return Fire 2 | ❌ | ✔️ | ❌ |
 | Screamer 2 | ✔️ | ❌ | ✔️ |
 | Screamer Rally | ✔️ | ❌ | ✔️ |
 | Shadow Warrior |  |  |  |
@@ -42,8 +44,7 @@ For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://git
 | Track Attack |  |  |  |
 | Wacky Wheels |  |  |  |
 | Warriors |  |  |  |
-| Wing Commander 4 |  |  |  | Patch avaliable on Web Archive. | 
-| Wing Commander: Prophecy |  |  |  |
+| Wing Commander: Prophecy | ❌ | ✔️ | ❌ | Patch avaliable on Web Archive. | 
 | World Rally Fever |  |  |  |
 | Wreckin Crew |  |  |  |
 
