@@ -38,7 +38,7 @@ For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://git
 | Shadow Warrior |  |  |  |
 | SWIV 3D | ❌ | ✔️ | ❌ |
 | Time Warriors |  |  |  |
-| Tomb Raider | ✔️ | ❌ | ❌ |
+| [Tomb Raider] | ✔️ | ❌ | ❌ |
 | Track Attack |  |  |  |
 | Wacky Wheels |  |  |  |
 | Warriors |  |  |  |
@@ -56,3 +56,4 @@ For some games the 3dfx DOS driver `GLIDE2X.OVL` is required ([link](https://git
 [Blood]: https://soggi.org/files/misc/game-patches/Blood-Registered_1.0-1.20-3dfx.7z
 [Carmageddon]: https://soggi.org/files/misc/game-patches/Carmageddon_3dfx.7z
 [Descent II]: https://soggi.org/files/misc/game-patches/Descent-II_3dfxR6.7z
+[Tomb Raider]: https://www.philscomputerlab.com/tomb-raider.html
