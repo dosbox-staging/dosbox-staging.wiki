@@ -7,8 +7,8 @@
 ---
 **Note**: The following list is not exhaustive hence feel free to participate in adding more games.
 
-| Game  | Patch  | DOS   | Win9x   | ???     | ???     | Comments |
-| :---  | :---:  | :---: | :---:   | :---:   | :---:   | :---     |
+| Game  | Patch  | DOS   | Win9x   | GUS native | ???     | Comments |
+| :---  | :---:  | :---: | :---:   | :---:      | :---:   | :---     |
 | 3-D Ultra Pinball | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
