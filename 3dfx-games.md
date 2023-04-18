@@ -8,7 +8,7 @@ The company's original product was the Voodoo Graphics, an add-in card that impl
 
 ## Notes
 
-- There are a few games that just need another executable to run in 3dfx mode. Best example would be **Tomb Raider** as you simply have to drop the 3dfx binary in the game directory and run it. Really as simple as that.
+- There are a few games that just need a dedicated executable to run in 3dfx mode. Best example would be **Tomb Raider** as you simply have to drop the 3dfx binary in the game directory and run it.
 
 - Some other games require the 3dfx driver `GLIDE2X.OVL` to be present either in the game's directory or in the `PATH`. You can download a copy that will work with most games ([here](https://github.com/dosbox-staging/dosbox-staging/files/11247639/GLIDE2X.zip)). Simply drop the file in your game's folder after patching your game for 3dfx support.
 
