@@ -40,8 +40,8 @@ memsize = 64
 | GTA | ✔️ | ❌ | ✔️ |
 | GTA: London 1969 | ✔️ | ❌ | ✔️ |
 | MDK | ❌ | ✔️ | ❌ |
-| MechWarrior 2 |  |  |  |
-| MechWarrior 2: Mercenaries |  |  |  |
+| MechWarrior 2 | ❌ | ✔️ | ❌ | Requires the 3dfx edition. |
+| MechWarrior 2: Mercenaries | ❌ | ✔️ | ❌ | Requires the 3dfx edition. |
 | Monster Trucks |  |  |  |
 | Quake | ❌ | ✔️ | ❌ |
 | [Screamer 2] | ✔️ | ❌ | ✔️ | 3dfx patch can be found on Screamer Rally CD. |
