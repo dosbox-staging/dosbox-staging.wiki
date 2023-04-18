@@ -4,15 +4,17 @@
 
 The company's original product was the Voodoo Graphics, an add-in card that implemented hardware acceleration of 3D graphics. The hardware accelerated only 3D rendering, relying on the PC's current video card for 2D support. Despite this limitation, the Voodoo Graphics product and its follow-up, Voodoo2, were popular. It became standard for 3D games to offer support for the company's Glide API. -- [[Wikipedia](https://en.wikipedia.org/wiki/3dfx_Interactive)]
 
-**Note: 3dfx support is implemented from DOSBox Staging 0.82 onwards.** [[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2410)]
+**3dfx support is implemented from DOSBox Staging 0.82 onwards.** [[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2410)]
 
-## Installation
+## Notes
 
-There are a few games that just need another executable to run in 3dfx mode. Best example would be Tomb Raider as you simply have to drop the 3dfx binary in the game directory and run it. Really as simple as that.
+There are a few games that just need another executable to run in 3dfx mode. Best example would be **Tomb Raider** as you simply have to drop the 3dfx binary in the game directory and run it. Really as simple as that.
 
 Some other games require the 3dfx driver `GLIDE2X.OVL` to be present either in the game's directory or in the `PATH`. You can download a copy that will work with most games ([here](https://github.com/dosbox-staging/dosbox-staging/files/11247639/GLIDE2X.zip)). Simply drop the file in your game's folder after patching your game for 3dfx support.
 
-It's important to **NOT** modify any `DOS4GW.EXE` or other executables as it will prevent the 3dfx version from running. Last, 3dfx versions require slightly more RAM to run therefore it's recommended to go with at least 32MB or even 64MB to be safe.
+Do **NOT** modify any `DOS4GW.EXE` or other executables as it will prevent the 3dfx version from running. 
+
+Last, 3dfx versions require slightly more RAM to run therefore it's recommended to go with at least 32MB or even 64MB to be safe.
 
 ```ini
 [dosbox]
