@@ -109,7 +109,7 @@ Base memory addresses (COM1 to COM4): 0x3f8, 0x2f8, 0x3e8, 0x2e8
 
 ## Examples
 
-An example of how to configure an actual serial port for I/O use (Windows, do note this is for dosbox-staging.conf):
+An example of how to configure an actual serial port for I/O use (Windows, for dosbox-staging.conf):
 ```
 serial1=directserial realport:com1
 ```
