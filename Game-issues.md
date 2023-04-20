@@ -19,6 +19,7 @@
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Down in the Dumps](#down-in-the-dumps)
+  - [Duke Nukem 2](#Duke-Nukem-2)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [GTA/GTA "London"](#gta)
@@ -326,6 +327,39 @@ HMIDRV.386
 PLAYDID.BAT
 ```
 Next download and place all files from the [didsound patch] into the same directory. Execute `HMISETUP.EXE` to setup sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
+
+[[Top]]
+
+---
+### Duke Nukem 2
+
+Unfortunately, Duke Nukem 2 is [CPU Speed Sensitive](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games), unlike its many 1990s DOS platformer contemporaries (Commander Keen Series, Jill of the Jungle, etc). 
+
+As a result, you **cannot** use `cycles = max` for this game, otherwise it will run too fast.
+
+To remedy this issue, you can either:
+
+1. Add the following commands to the **[autoexec]** section of your `dosbox-staging.conf` file:
+
+```.ini
+[autoexec]
+cycles = 4500
+c:
+cd duke2
+nukem2
+```
+
+2. Create a **.bat** file and add the following commands to it:
+
+```
+cycles = 4500
+c:
+cd duke2
+nukem2
+```
+
+If 4500 CPU Cycles still make Duke Nukem 2 run too fast on your system, adjust the number of CPU Cycles between 3000 and 4500.
+
 
 [[Top]]
 
