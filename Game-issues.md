@@ -360,7 +360,6 @@ nukem2
 
 If 4500 CPU Cycles still make Duke Nukem 2 run too fast, adjust the number of CPU Cycles between 3000 and 4500 in order to run the game at a playable speed.
 
-
 [[Top]]
 
 ---
