@@ -29,27 +29,43 @@ memsize = 64
 | Game  | DOS   | Win9x   | `GLIDE2X.OVL` <br> required? | Comments |
 | :---  | :---: | :---:   |           :---:              |  :---:   |
 | [Archimedean Dynasty] | ✔️ | ✔️ | ✔️ | Alt name: Schleichfahrt / Requires **patch 1.120**. |
-| [Blood] | ✔️ | ✔️ | ✔️ | US release only. Requires 64 MB of RAM. |
-| [Carmageddon] | ✔️ | ❌ | ✔️ | 3dfx patch for original version can be found on the Splat Pack CD add-on. |
+| [Battle Arena Toshinden] | ✔️ | ❌ | ✔️ |
+| [Blood] | ✔️ | ✔️ | ✔️ | Requires 64 MB of RAM. Sprites only. |
+| [Carmageddon] | ✔️ | ❌ | ✔️ | 3dfx patch can be found on the Splat Pack CD add-on. |
 | [Descent II] | ✔️ | ✔️ | ✔️ | Requires **patch 1.2**. |
 | Dreams to Reality | ✔️ | ✔️ | ✔️ | Only HUD is visible, black screen otherwise. |
 | Dungeon Keeper | ❌ | ✔️ | ❌ |
+| EF2000 (Special Edition) | ✔️ | ✔️ | ✔️ |
+| Elder Scrolls, The: Redguard | ✔️ | ✔️ | ✔️ |
 | [Extreme Assault] | ✔️ | ❌ | ✔️ | Requires **patch 1.2.3**. |
+| Extreme Tennis | ✔️ | ✔️ | ✔️ | Alt name: Tie Break Tenis 98 |
 | [Fatal Racing] | ✔️ | ❌ | ❌ | Alt name: Whiplash |
 | Fun Tracks | ❌ | ✔️ | ❌ | Alt name: Ignition |
+| Furcol | ✔️ | ❌ | ✔️ |
 | GTA | ✔️ | ❌ | ✔️ |
 | GTA: London 1969 | ✔️ | ❌ | ✔️ |
+| JetFighter III Classic | ✔️ | ❌ | ✔️ |
+| JetFighter: Full Burn | ✔️ | ❌ | ✔️ |
+| Lands of Lore: Guardians of Destiny | ✔️ | ✔️ | ✔️ | Requires **patch 1.30**. |
 | MDK | ❌ | ✔️ | ❌ |
 | MechWarrior 2 | ❌ | ✔️ | ❌ | Requires the 3dfx edition. |
 | MechWarrior 2: Mercenaries | ❌ | ✔️ | ❌ | Requires the 3dfx edition. |
-| Monster Trucks |  |  |  |
+| NASCAR Racing 2 | ✔️ | ✔️ | ✔️ |
+| NIRA Intense Import Drag Racing | ✔️ | ✔️ | ✔️ |
+| Prost Grand Prix 1998 | ✔️ | ❌ | ✔️ |
+| Pyl | ✔️ | ✔️ | ✔️ |
 | Quake | ❌ | ✔️ | ❌ |
+| Scorched Planet | ❌ | ✔️ | ❌ |
 | [Screamer 2] | ✔️ | ❌ | ✔️ | 3dfx patch can be found on Screamer Rally CD. |
 | Screamer Rally | ✔️ | ❌ | ✔️ |
-| [Shadow Warrior] | ✔️ | ❌ | ✔️ | US release only. Requires 64 MB of RAM. |
+| [Shadow Warrior] | ✔️ | ❌ | ✔️ | Requires 64 MB of RAM. Sprites only. |
+| Star Fighter | ✔️ | ✔️ | ❌ | Requires **patch 1.15**. |
 | SWIV 3D | ❌ | ✔️ | ❌ |
-| Time Warriors |  |  |  |
+| Time Warriors | ✔️ | ✔️ | ✔️ |
 | [Tomb Raider] | ✔️ | ❌ | ❌ |
+| UEFA Champions League 1996/97 | ✔️ | ✔️ | ❌ |
+| VR Soccer '96 | ✔️ | ❌ | ✔️ |
+| XCar: Experimental Racing | ✔️ | ✔️ | ❌ | Crash. |
 
 [[Top]]
 
@@ -57,6 +73,7 @@ memsize = 64
 [Top]: 3dfx-games
 
 [Archimedean Dynasty]: https://soggi.org/files/misc/game-patches/Archimedean-Dynasty_3dfx.7z
+[Battle Arena Toshinden]: https://archive.org/download/TSDUPGRD
 [Blood]: https://soggi.org/files/misc/game-patches/Blood-Registered_1.0-1.20-3dfx.7z
 [Carmageddon]: https://soggi.org/files/misc/game-patches/Carmageddon_3dfx.7z
 [Descent II]: https://soggi.org/files/misc/game-patches/Descent-II_3dfxR6.7z
