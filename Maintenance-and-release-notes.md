@@ -151,10 +151,11 @@ If there are skips, ie: `[4456, 4459]`, then one of three things happened:
 
 # 5. Updating documentation
 
-- readme.md
-- build.md
-- translation files in `contrib/translations`
-- packaging.md [TBD]
+- README.md
+- BUILD.md
+- Translation files in `contrib/translations`
+- PACKAGING.md [TBD]
+- Read [DOCUMENTATION.md](https://github.com/dosbox-staging/dosbox-staging/blob/main/DOCUMENTATION.md) for general information on updating the website and the user documentation.
 
 ## 5.1. Generating language files
 
