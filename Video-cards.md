@@ -96,6 +96,11 @@ voodoo_perf = 1
 memsize = 64
 ```
 
+- The 3dfx spinning logo on a black screen will appear whenever the game starts to confirm everything is working as expected.
+
+![3dfx-logo](https://user-images.githubusercontent.com/8100500/235102206-63287533-c62a-47cc-a554-098c2329dae2.png)
+
+
 ## 3dfx supported games
 
 **Note**: Only DOS games are listed below. Windows 9x-only games will not be added.
