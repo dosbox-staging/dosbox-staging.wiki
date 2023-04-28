@@ -2,6 +2,9 @@
   <summary>Table of contents (click to expand)</summary>
 
 - [Introduction](#introduction)
+- [3dfx](#3dfx)
+  - [3dfx supported games](#3dfx-supported-games)
+  - [3dfx configuration](#3dfx-configuration)
 - [Hercules](#hercules)
   - [Hercules keyboard shortcuts](#hercules-keyboard-shortcuts)
   - [Hercules configuration](#hercules-configuration)
@@ -62,6 +65,94 @@ Provided the versatility of the IBM PC thanks to its user-expandable nature, use
 DOSBox Staging comes with default settings allowing most games and software of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too. This page covers some video cards with associated modes. Those can be tricky to setup in order to get an accurate picture. This should help on determining best settings for early DOS games and softwares. DOSBox Staging also provides a range of settings to tweak the image however you like.
 
 **Note**: enabling specific card(s) can be done on a game-by-game basis thanks to the layered approach of DOSBox Staging [config files].
+
+---
+# 3dfx
+
+3dfx Interactive was an American computer hardware company headquartered in San Jose, California, founded in 1994, that specialized in the manufacturing of 3D graphics processing units, and later, video cards. It was a pioneer in the field from the late 1990s until 2000.
+
+The company's original product was the **Voodoo Graphics**, an add-in card that implemented hardware acceleration of 3D graphics. The hardware accelerated only 3D rendering, relying on the PC's current video card for 2D support. Despite this limitation, the Voodoo Graphics product and its follow-up, Voodoo2, were popular. It became standard for 3D games to offer support for the company's Glide API. -- [[Wikipedia](https://en.wikipedia.org/wiki/3dfx_Interactive)]
+
+**3dfx support is implemented from DOSBox Staging 0.81 onwards.** [[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2410)]
+
+## 3dfx configuration
+
+```ini
+[pci]
+voodoo      = 12mb
+voodoo_perf = 1
+```
+
+- A few games only require a dedicated executable to run in 3dfx mode. Best example would be **Tomb Raider** as you simply have to drop the 3dfx binary in the game directory and run it.
+
+- Some other games require the 3dfx driver for DOS `GLIDE2X.OVL` to be present either in the game's directory or in the `PATH`. You can download a copy that will work with most games ([here](https://github.com/dosbox-staging/dosbox-staging/files/11247639/GLIDE2X.zip)). Simply drop the file in your game's folder after patching your game for 3dfx support.
+
+- Do **NOT** modify any `DOS4GW.EXE` or other executables as it will prevent the 3dfx version from running. 
+
+- 3dfx versions require slightly more RAM to run therefore it's recommended to go with at least 32MB or even 64MB to be safe.
+
+```ini
+[dosbox]
+memsize = 64
+```
+
+## 3dfx supported games
+
+**Note**: Only DOS games are listed below. Windows 9x-only games will not be added.
+
+| Game  | DOS   | Win9x   | `GLIDE2X.OVL` <br> required? | Comments |
+| :---  | :---: | :---:   |           :---:              |  :---:   |
+| [Archimedean Dynasty] | ✔️ | ✔️ | ✔️ | Alt name: Schleichfahrt / Requires **patch 1.120**. |
+| [Battle Arena Toshinden] | ✔️ | ❌ | ✔️ |
+| [Blood] | ✔️ | ✔️ | ✔️ | Requires 64 MB of RAM. |
+| [Carmageddon] | ✔️ | ❌ | ✔️ | 3dfx patch can be found on the Splat Pack CD add-on. |
+| [Descent II] | ✔️ | ✔️ | ✔️ | Requires **patch 1.2**. |
+| Dreams to Reality | ✔️ | ✔️ | ✔️ |
+| Dungeon Keeper | ❌ | ✔️ | ❌ |
+| EF2000 (Special Edition) | ✔️ | ✔️ | ✔️ |
+| Elder Scrolls, The: Redguard | ✔️ | ✔️ | ✔️ |
+| [Extreme Assault] | ✔️ | ❌ | ✔️ | Requires **patch 1.2.3**. |
+| Extreme Tennis | ✔️ | ✔️ | ✔️ | Alt name: Tie Break Tenis 98 |
+| [Fatal Racing] | ✔️ | ❌ | ❌ | Alt name: Whiplash |
+| Fun Tracks | ❌ | ✔️ | ❌ | Alt name: Ignition |
+| Furcol | ✔️ | ❌ | ✔️ |
+| GTA | ✔️ | ❌ | ✔️ |
+| GTA: London 1969 | ✔️ | ❌ | ✔️ |
+| JetFighter III Classic | ✔️ | ❌ | ✔️ |
+| JetFighter: Full Burn | ✔️ | ❌ | ✔️ |
+| Lands of Lore: Guardians of Destiny | ✔️ | ✔️ | ✔️ | Requires **patch 1.30**. |
+| MDK | ❌ | ✔️ | ❌ |
+| MechWarrior 2 | ❌ | ✔️ | ❌ | Requires the 3dfx edition. |
+| MechWarrior 2: Mercenaries | ❌ | ✔️ | ❌ | Requires the 3dfx edition. |
+| NASCAR Racing 2 | ✔️ | ✔️ | ✔️ |
+| NIRA Intense Import Drag Racing | ✔️ | ✔️ | ✔️ |
+| Prost Grand Prix 1998 | ✔️ | ❌ | ✔️ |
+| Pyl | ✔️ | ✔️ | ✔️ |
+| Quake | ❌ | ✔️ | ❌ |
+| Scorched Planet | ❌ | ✔️ | ❌ |
+| [Screamer 2] | ✔️ | ❌ | ✔️ | 3dfx patch can be found on Screamer Rally CD. |
+| Screamer Rally | ✔️ | ❌ | ✔️ |
+| [Shadow Warrior] | ✔️ | ❌ | ✔️ | Requires 64 MB of RAM. |
+| Star Fighter | ✔️ | ✔️ | ❌ | Requires **patch 1.15**. |
+| SWIV 3D | ❌ | ✔️ | ❌ |
+| Time Warriors | ✔️ | ✔️ | ✔️ |
+| [Tomb Raider] | ✔️ | ❌ | ❌ |
+| UEFA Champions League 1996/97 | ✔️ | ✔️ | ❌ |
+| VR Soccer '96 | ✔️ | ❌ | ✔️ |
+| XCar: Experimental Racing | ✔️ | ✔️ | ❌ | Crash. |
+
+[Archimedean Dynasty]: https://soggi.org/files/misc/game-patches/Archimedean-Dynasty_3dfx.7z
+[Battle Arena Toshinden]: https://archive.org/download/TSDUPGRD
+[Blood]: https://soggi.org/files/misc/game-patches/Blood-Registered_1.0-1.20-3dfx.7z
+[Carmageddon]: https://soggi.org/files/misc/game-patches/Carmageddon_3dfx.7z
+[Descent II]: https://soggi.org/files/misc/game-patches/Descent-II_3dfxR6.7z
+[Extreme Assault]: https://soggi.org/files/misc/game-patches/Extreme_Assault_1.2.3.7z
+[Fatal Racing]: http://www.pcuf.fi/~lahdeaho/files/fatfx.zip
+[Screamer 2]: https://www.philscomputerlab.com/screamer-2--bleifuss.html
+[Shadow Warrior]: https://archive.org/details/SW3DFX11
+[Tomb Raider]: https://www.philscomputerlab.com/tomb-raider.html
+
+[[Top]]
 
 ---
 # Hercules
