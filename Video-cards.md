@@ -87,7 +87,7 @@ voodoo_perf = 1
 
 - Some other games require the 3dfx driver for DOS `GLIDE2X.OVL` to be present either in the game's directory or in the `PATH`. You can download a copy that will work with most games ([here](https://github.com/dosbox-staging/dosbox-staging/files/11247639/GLIDE2X.zip)). Simply drop the file in your game's folder after patching your game for 3dfx support.
 
-- Do **NOT** modify any `DOS4GW.EXE` or other executables as it will prevent the 3dfx version from running. 
+- Do **NOT** modify any `DOS4GW.EXE` or other executables as it will prevent the 3dfx version from running.
 
 - 3dfx versions require slightly more RAM to run therefore it's recommended to go with at least 32MB or even 64MB to be safe.
 
@@ -164,7 +164,7 @@ memsize = 64
 
 The Hercules Graphics Card (**HGC**) was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with MDA with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
 
-**Note**: Some software like CheckIt and QBasic may detect a Hercules adapter as MDA, unless a TSR like `MSHERC.COM` is loaded into memory.
+**Note**: Some software like CheckIt, QBasic and the MS-DOS Editor may detect a Hercules adapter as MDA, unless a TSR like `QBHERC.COM` or `MSHERC.COM` is loaded into memory.
 
 | Simulated Hercules image | Maniac Mansion 'Hercules' |
 |-----------|-------------|
@@ -189,8 +189,8 @@ monochrome_palette = white
 
 ## Hercules references
 
-* https://en.wikipedia.org/wiki/Hercules_Graphics_Card
-* https://dosdays.co.uk/topics/graphics.php#HGC
+* [Wikipedia: Hercules Graphics Card (HGC)](https://en.wikipedia.org/wiki/Hercules_Graphics_Card)
+* [DOS Days: Hercules Graphics Card (HGC)](https://dosdays.co.uk/topics/Manufacturers/hercules.php#HGC)
 * [MobyGames: Games featuring Hercules support](https://www.mobygames.com/attribute/sheet/attributeId,4)
 * [MS Q44273 article on MSHERC.COM](https://jeffpar.github.io/kbarchive/kb/044/Q44273/)
 
@@ -427,7 +427,7 @@ machine = pcjr
 ---
 # IBM EGA
 
-EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to [CGA]. It still only supports up to 16 colours on-screen, but out of a paleette of 64 colours and at a higher resolution.
+EGA stands for **Enhanced Graphics Adapter** and was introduced by IBM in 1984, as the official follow-on to [CGA]. It still only supports up to 16 colours on-screen, but out of a palette of 64 colours and at a higher resolution.
 
 The original IBM adapters came with just 64 KiB video RAM, but with an expansion daughter card could be upgraded to 128 or 256 KiB. The EGA emulation provided by DOSBox is however fixed at 256 KiB.
 
@@ -470,11 +470,13 @@ machine = ega
 
 MCGA stands for **Multi-Color Graphics Array** and was introduced by IBM on April 2, 1987 as integrated in the IBM PS/2 Model 30 and a bit later that year on the Model 25. It features 64 KiB video RAM, and cannot be changed. _No stand-alone MCGA cards were ever produced_.
 
-MCGA supports all [CGA] display modes (RGBI only) plus 640×480 monochrome at a refresh rate of 60 Hz, and 320×200 with 256 colours (out of a palette of 262,144) at 70 Hz. It does not however provide backwards compatibility with EGA. In effect, MCGA can be thought of as either an enhanced CGA card, or a cost-reduced VGA card.
+MCGA supports all [CGA] display modes (RGBI only) plus 640×480 monochrome at a refresh rate of 60 Hz, and 320×200 with 256 colours (out of a palette of 262,144) at 70 Hz. It does not however provide backwards compatibility with EGA.
+In effect, MCGA can be thought of as either an enhanced CGA card, or a cost-reduced VGA card.
 
 As the high-colour mode is near identical to the one offered by VGA, many games have a combined "MCGA/VGA" video option, and selecting MCGA with a VGA adapter normally also works.
 
-One rare example of a game that offers an MCGA option, but does not work on VGA is [Thexder]. This is not because the game could not have worked on VGA, but rather because it looks for specific machine settings that are only true on the above PS/2 Models.
+One rare example of a game that offers an MCGA option, but does not work on VGA is [Thexder].
+This is not because the game could not have worked on VGA, but rather because it looks for specific machine settings that are only true on the above PS/2 Models.
 
 ## MCGA configuration
 
