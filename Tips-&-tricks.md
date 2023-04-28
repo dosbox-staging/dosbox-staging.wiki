@@ -483,6 +483,7 @@ Drag your Doom Engine-based IWAD onto the running Omniscient program's window an
 
 [[Top]]
 
+---
 # Quake 1 - Enabling Mouselook
 
 Note: Mouselook is **not** enabled by default in Quake 1 and also **cannot** be enabled via the game menu.
