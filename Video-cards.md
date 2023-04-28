@@ -57,7 +57,7 @@
 ---
 # Introduction
 
-Provided the versatility of the IBM PC thanks to its user-expandable nature, users could plug in just about any expansion cards. This allowed for easy customization. Many cards for serial or parallel ports, graphics or audio were available. Some cards were very popular (eg. [Sound Blaster 16], [S3 Trio]). 
+Provided the versatility of the IBM PC thanks to its user-expandable nature, users could plug in just about any expansion cards. This allowed for easy customization. Many cards for serial or parallel ports, graphics or audio were available. Some cards were very popular (eg. [Sound Blaster 16], [S3 Trio]).
 
 DOSBox Staging comes with default settings allowing most games and software of the era to run out-of-the box. Some very specific video-processing features like hardware-accelerated [MPEG] decoder are supported too. This page covers some video cards with associated modes. Those can be tricky to setup in order to get an accurate picture. This should help on determining best settings for early DOS games and softwares. DOSBox Staging also provides a range of settings to tweak the image however you like.
 
@@ -119,9 +119,9 @@ This adapter is _not_ emulated by DOSBox Staging. But MDA is supported by the [H
 
 ## MDA References
 
-* https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter
-* https://dosdays.co.uk/topics/graphics.php#MDA
-* https://www.seasip.info/VintagePC/mda.html
+* [Wikipedia: Monochrome Display Adapter (MDA)](https://en.wikipedia.org/wiki/IBM_Monochrome_Display_Adapter)
+* [DOS Days: MDA](https://dosdays.co.uk/topics/graphics.php#MDA)
+* [Vintage PCs: MDA notes](https://www.seasip.info/VintagePC/mda.html)
 * [MobyGames: Games featuring 80x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,9/)
 
 [[Top]]
@@ -271,18 +271,20 @@ monochrome_palette = white
 
 ## CGA references
 
-* https://en.wikipedia.org/wiki/Color_Graphics_Adapter
-* https://www.reenigne.org/blog/comparison-of-cga-card-versions/
-* https://nerdlypleasures.blogspot.com/2013/11/ibm-pc-color-composite-graphics.html
-* https://nerdlypleasures.blogspot.com/2023/01/cga-and-intended-incidental-and-just.html
-* https://dosdays.co.uk/topics/graphics.php#CGA
-* https://www.seasip.info/VintagePC/cga.html
+* [Wikipedia: Color Graphics Adapter (CGA)](https://en.wikipedia.org/wiki/Color_Graphics_Adapter)
+* [Reenigne blog: Comparison of CGA card versions](https://www.reenigne.org/blog/comparison-of-cga-card-versions/)
+* [Nerdly Pleasures: IBM PC Color Composite Graphics](https://nerdlypleasures.blogspot.com/2013/11/ibm-pc-color-composite-graphics.html)
+* [Nerdly Pleasures: CGA and "Intended", "Incidental" and "Just Plain Wrong" Graphics](https://nerdlypleasures.blogspot.com/2023/01/cga-and-intended-incidental-and-just.html)
+* [Nerdly Pleasures: The Saga of the Color Brown in the Early Years of the PC](https://nerdlypleasures.blogspot.com/2023/03/the-saga-of-color-brown-in-early-years.html)
+* [Nerdly Pleasures: IBM Composite Artifact Color Games and Related Topics](https://nerdlypleasures.blogspot.com/2023/03/list-of-ibm-composite-artifact-color.html)
+* [DOS Days: CGA](https://dosdays.co.uk/topics/graphics.php#CGA)
+* [Vintage PCs: CGA notes](https://www.seasip.info/VintagePC/cga.html)
 * [MobyGames: Games featuring CGA support](https://www.mobygames.com/attribute/sheet/attributeId,1)
 * [MobyGames: Games featuring CGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,5)
 * [MobyGames: Games featuring 40x25 text mode support](https://www.mobygames.com/attribute/sheet/attributeId,8/)
 * https://github.com/dosbox-staging/dosbox-staging/pull/1794
 * https://github.com/dosbox-staging/dosbox-staging/pull/1122
-* https://devtidbits.com/2008/03/16/dosbox-graphic-and-machine-emulation-cga-vga-tandy-pcjr-hercules/
+* [The Developer's Tidbits: DOSBox Graphic and machine emulation CGA, VGA, Tandy, PCJr and Hercules](https://devtidbits.com/2008/03/16/dosbox-graphic-and-machine-emulation-cga-vga-tandy-pcjr-hercules/)
 
 [[Top]]
 
@@ -320,8 +322,8 @@ machine = pcjr
 
 ## PCjr references
 
-* https://en.wikipedia.org/wiki/IBM_PCjr#Video
-* https://dosdays.co.uk/topics/graphics.php#Tandy
+* [Wikipedia: IBM PCjr video](https://en.wikipedia.org/wiki/IBM_PCjr#Video)
+* [DOS Days: Tandy/PCjr graphics](https://dosdays.co.uk/topics/graphics.php#Tandy)
 * [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 [[Top]]
@@ -360,8 +362,8 @@ machine = ega
 
 ## EGA references
 
-* https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter
-* https://dosdays.co.uk/topics/graphics.php#EGA
+* [Wikipedia: Enhanced Graphics Adapter (EGA)](https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter)
+* [DOS Days: EGA](https://dosdays.co.uk/topics/graphics.php#EGA)
 * [MobyGames: Games featuring EGA support](https://www.mobygames.com/attribute/sheet/attributeId,3)
 * [MobyGames: Games featuring EGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,6)
 
@@ -384,8 +386,8 @@ DOSBox Staging does not provide true MCGA emulation. If MCGA is needed by the so
 
 ## MCGA references
 
-* https://en.wikipedia.org/wiki/Multi-Color_Graphics_Array
-* https://dosdays.co.uk/topics/graphics.php#MCGA
+* [Wikipedia: Multi-Color Graphics Array (MCGA)](https://en.wikipedia.org/wiki/Multi-Color_Graphics_Array)
+* [DOS Days: MCGA](https://dosdays.co.uk/topics/graphics.php#MCGA)
 * [PCGamingWiki: Workaround for Thexder MCGA on VGA](https://www.pcgamingwiki.com/wiki/Thexder)
 * [MobyGames: Games featuring MCGA support](https://www.mobygames.com/attribute/sheet/attributeId,36/)
 
@@ -420,8 +422,8 @@ machine = vgaonly
 
 ## VGA references
 
-* https://en.wikipedia.org/wiki/Video_Graphics_Array
-* https://dosdays.co.uk/topics/graphics.php#VGA
+* [Wikipedia: Video Graphics Array (VGA)](https://en.wikipedia.org/wiki/Video_Graphics_Array)
+* [DOS Days: VGA](https://dosdays.co.uk/topics/graphics.php#VGA)
 * [MobyGames: Games featuring VGA support](https://www.mobygames.com/attribute/sheet/attributeId,2/)
 * [MobyGames: Games featuring VGA (Tweaked) support](https://www.mobygames.com/attribute/sheet/attributeId,7/)
 
@@ -439,6 +441,10 @@ The Paradise Systems PVGA1A is a SuperVGA (SVGA) card introduced in 1988. It is 
 machine  = svga_paradise
 vmemsize = auto
 ```
+
+## PVGA1A references
+* [DOS Days: Paradise PVGA1A](http://dosdays.co.uk/topics/Manufacturers/paradise.php#PVGA1A)
+* [DOS Days: Paradise PVGA1A Downloads](http://dosdays.co.uk/topics/Manufacturers/paradise_downloads.php#PVGA)
 
 [[Top]]
 
@@ -520,7 +526,7 @@ reelmagic = on
 
 * [#2077](https://github.com/dosbox-staging/dosbox-staging/pull/2077)
 * https://github.com/dosbox-staging/dosbox-staging/issues/1112
-* https://en.wikipedia.org/wiki/RealMagic
+* [Wikipedia: RealMagic](https://en.wikipedia.org/wiki/RealMagic)
 * https://www.vogons.org/viewtopic.php?p=775327#p775327
 * https://www.vogons.org/viewtopic.php?p=1057229#p1057229
 
@@ -561,8 +567,10 @@ vesa_modes = compatible
 
 ## S3 Trio64 references
 
-* https://en.wikipedia.org/wiki/S3_Trio
-* https://en.wikipedia.org/wiki/VESA_BIOS_Extensions
+* [Wikipedia: S3 Trio series](https://en.wikipedia.org/wiki/S3_Trio)
+* [Wikipedia: VESA BIOS Extensions (VBE)](https://en.wikipedia.org/wiki/VESA_BIOS_Extensions)
+* [DOS Days: S3 Trio64](https://www.dosdays.co.uk/topics/Manufacturers/s3.php#TRIO64)
+* [DOS Days: S3 Trio64 Downloads](https://www.dosdays.co.uk/topics/Manufacturers/s3_downloads.php#Trio32)
 
 [[Top]]
 
@@ -601,9 +609,9 @@ machine = tandy
 
 ## Tandy references
 
-* https://en.wikipedia.org/wiki/Tandy_Graphics_Adapter
-* https://www.dosdays.co.uk/computers/Tandy%201000/tandy1000.php
-* https://dosdays.co.uk/topics/graphics.php#Tandy
+* [Wikipedia: Tandy Graphics Adapter](https://en.wikipedia.org/wiki/Tandy_Graphics_Adapter)
+* [DOS Days: Tandy 1000 Series](https://www.dosdays.co.uk/computers/Tandy%201000/tandy1000.php)
+* [DOS Days: Tandy 1000 Graphics](https://dosdays.co.uk/topics/graphics.php#Tandy)
 * [MobyGames: Games featuring PCjr/Tandy graphics support](https://www.mobygames.com/attribute/sheet/attributeId,31/)
 
 [[Top]]
@@ -614,6 +622,8 @@ machine = tandy
 ## ET3000
 
 The Tseng Labs ET3000 is an early SuperVGA (SVGA) card introduced in 1987. The emulated adapter features 512 KiB video memory, and cannot be changed.
+
+NOTE: emulation of the ET3000 may lack some functionality, such as support for some non-standard text modes. In addition some ET3000 software utilities for diagnostics or mode switching may not function properly.
 
 ### ET3000 video modes
 
@@ -632,11 +642,14 @@ machine = svga_et3000
 
 ### ET3000 References
 
-* https://www.dosdays.co.uk/topics/Manufacturers/tseng_labs.php#ET3000
+* [DOS Days - ET3000](https://www.dosdays.co.uk/topics/Manufacturers/tseng_labs.php#ET3000)
+* [DOS Days - ET3000 Downloads](https://www.dosdays.co.uk/topics/Manufacturers/tsenglabs_downloads.php#ET3000)
 
 ## ET4000
 
 The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000 adapter defaults to 1 MiB video memory, but can optionally be reduced to 256 KiB or 512 KiB. Its SVGA modes are supported by various games.
+
+NOTE: emulation of the ET4000 may lack some functionality, such as support for some non-standard text modes. In addition some ET4000 software utilities for diagnostics or mode switching may not function properly.
 
 ### ET4000 video modes
 
@@ -664,10 +677,11 @@ vmemsize = auto
 
 ### ET4000 References
 
-* https://en.wikipedia.org/wiki/Tseng_Labs_ET4000
-* https://archive.org/embed/tseng-labs-et4000-vga-manual
-* https://www.dosdays.co.uk/topics/Manufacturers/tseng_labs.php#ET4000
-* https://www.computer.org/publications/tech-news/chasing-pixels/1990-tseng-et4000
+* [Wikipedia: ET4000](https://en.wikipedia.org/wiki/Tseng_Labs_ET4000)
+* [ET4000 User's Guide](https://archive.org/embed/tseng-labs-et4000-vga-manual)
+* [DOS Days: ET4000](https://www.dosdays.co.uk/topics/Manufacturers/tseng_labs.php#ET4000)
+* [DOS Days: ET4000 Downloads](https://www.dosdays.co.uk/topics/Manufacturers/tsenglabs_downloads.php#ET4000)
+* [IEEE: 1990 Tseng ET4000](https://www.computer.org/publications/tech-news/chasing-pixels/1990-tseng-et4000)
 
 [[Top]]
 
