@@ -42,6 +42,7 @@
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Tie Fighter](#tie-fighter)
+  - [Ultima Underworld I & II](#ultima-Underworld-I-&-II)
   - [Witchaven I & II](#witchaven-i--ii)
 </details>
 
@@ -775,6 +776,17 @@ debug mission\b2m4gw.tie < fix.key > fix.out
 ```
 
 Simply get and copy the [`DEBUG.EXE`] utility to your environment as described in the [Utilities] section of the Wiki.
+
+[[Top]]
+
+---
+### Ultima Underworld I & II
+
+For **Dosbox-Staging 0.79 and beyond**, use the command `mousectl dos -r 125` in your `dosbox-staging.conf` file or in a .bat file. 
+
+Ultima Underworld I & II do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better.
+
+For further explanation on mouse sampling rates, visit [here](https://github.com/dosbox-staging/dosbox-staging/issues/1722#issuecomment-1204378913).
 
 [[Top]]
 
