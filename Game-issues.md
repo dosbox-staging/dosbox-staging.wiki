@@ -42,7 +42,7 @@
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Tie Fighter](#tie-fighter)
-  - [Ultima Underworld I & II](#ultima-Underworld-I-&-II)
+  - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Witchaven I & II](#witchaven-i--ii)
 </details>
 
