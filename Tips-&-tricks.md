@@ -10,7 +10,7 @@
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Star Wars: Dark Forces' CD Check - GOG Release](#star-wars-dark-forces-cd-check---gog-release)
-- [Ultima Underworld I & II - Fixing Mouse Movement Issues](#Ultima-Underworld-I-&-II---Fixing-Mouse-Movement-Issues)
+- [Ultima Underworld I & II - Fixing Mouse Movement Issues](#ultima-underworld-i--ii---fixing-mouse-movement-issues)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
