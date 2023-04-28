@@ -10,6 +10,7 @@
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Star Wars: Dark Forces' CD Check - GOG Release](#star-wars-dark-forces-cd-check---gog-release)
+- [Ultima Underworld I & II - Fixing Mouse Movement Issues](#Ultima-Underworld-I-&-II---Fixing-Mouse-Movement-Issues)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
@@ -589,6 +590,17 @@ dark.exe
 ```
 
 **Essentially, the Dark Forces folder is mounted twice: First as the emulated C drive and second as the emulated CD drive with drive letter D to bypass the CD Check.**  You can still access all your other DOS games (if any) in your emulated C drive without issues.
+
+[[Top]]
+
+---
+# Ultima Underworld I & II - Fixing Mouse Movement Issues
+
+For **Dosbox-Staging 0.79 and beyond**, use the command `mousectl dos -r 125` in your `dosbox-staging.conf` file or in a .bat file. 
+
+Ultima Underworld I & II do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better.
+
+For further explanation on mouse sampling rates, visit [here](https://github.com/dosbox-staging/dosbox-staging/issues/1722#issuecomment-1204378913).
 
 [[Top]]
 
