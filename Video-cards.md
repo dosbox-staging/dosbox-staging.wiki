@@ -719,9 +719,9 @@ machine = tandy
 
 ## ET3000
 
-The Tseng Labs ET3000 is an early SuperVGA (SVGA) card introduced in 1987. The emulated adapter features 512 KiB video memory, and cannot be changed.
+The Tseng Labs ET3000AX is an early SuperVGA (SVGA) card introduced in 1987. The emulated adapter features 512 KiB video memory, and cannot be changed.
 
-NOTE: emulation of the ET3000 may lack some functionality, such as support for some non-standard text modes. In addition some ET3000 software utilities for diagnostics or mode switching may not function properly.
+NOTE: emulation of the ET3000AX may lack some functionality, such as support for some non-standard text modes. In addition some ET3000 software utilities for diagnostics or mode switching may not function properly.
 
 ### ET3000 video modes
 
@@ -745,9 +745,11 @@ machine = svga_et3000
 
 ## ET4000
 
-The Tseng Labs ET4000 is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000 adapter defaults to 1 MiB video memory, but can optionally be reduced to 256 KiB or 512 KiB. Its SVGA modes are supported by various games.
+The Tseng Labs ET4000AX is a SuperVGA (SVGA) card introduced in 1989 and became fairly popular. The emulated ET4000AX adapter defaults to 1 MiB video memory, but can optionally be reduced to 256 KiB or 512 KiB. Its SVGA modes are supported by various games.
 
 NOTE: emulation of the ET4000 may lack some functionality, such as support for some non-standard text modes. In addition some ET4000 software utilities for diagnostics or mode switching may not function properly.
+
+NOTE: the ET4000 Turbo and ET4000/W32 variants are not emulated.
 
 ### ET4000 video modes
 
