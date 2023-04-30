@@ -76,7 +76,7 @@ CauseWay DOS Extender v3.14 Copyright 1992-96 Michael Devore. All rights reserve
 
 Apparently the **3.14** version is buggy for sure although later versions may run just fine.
 
-One workaround involves using the improved [HX memory extender](https://github.com/Baron-von-Riedesel/HX): `DPMILD32.EXE SETUP.EXE`,  If that [doesn't fix it], then simply shutdown DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (eg. `SETSOUND.EXE`). [[Reference](https://www.vogons.org/viewtopic.php?t=35656)]  
+One workaround involves using the improved [HX memory extender](https://github.com/Baron-von-Riedesel/HX): `DPMILD32.EXE SETUP.EXE`. However, if that [doesn't fix it](https://www.vogons.org/viewtopic.php?t=35656), then simply shutdown DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (eg. `SETSOUND.EXE`).
 
 **Games impacted: Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 
