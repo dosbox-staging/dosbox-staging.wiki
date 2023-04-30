@@ -102,7 +102,7 @@ It is possible to completely get rid of this behaviour by raising the mouse sens
 sensitivity = 200
 ```
 
-For **Dosbox-Staging 0.79 and beyond**, use the command `mousectl dos -r 125` in your `dosbox-staging.conf` file or in a .bat file, *instead of* changing the above sensitivity. 
+For **Dosbox-Staging 0.79 and beyond**, use the command `mousectl dos -r 125` in your `dosbox-staging.conf` file under the `[autoexec]` section or in a .bat file, *instead of* changing the above sensitivity. 
 
 Ultima Underworld I & II do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better.
 
