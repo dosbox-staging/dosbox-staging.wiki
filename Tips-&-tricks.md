@@ -597,7 +597,7 @@ dark.exe
 ---
 # Ultima Underworld I & II - Fixing Mouse Movement Issues
 
-For **Dosbox-Staging 0.79 and beyond**, use the command `mousectl dos -r 125` in your `dosbox-staging.conf` file or in a .bat file. 
+For **Dosbox-Staging 0.79 and beyond**, use the command `mousectl dos -r 125` in your `dosbox-staging.conf` file under the `[autoexec]` section or in a .bat file. 
 
 Ultima Underworld I & II do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better.
 
