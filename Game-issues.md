@@ -74,7 +74,9 @@ You can try finding reference to that buggy [CauseWay] extender simply by openin
 CauseWay DOS Extender v3.14 Copyright 1992-96 Michael Devore. All rights reserved.
 ```
 
-Apparently the **3.14** version is buggy for sure although later versions may run just fine. There's [no real fix] yet a workaround is to just kill DOSBox (by pressing `CTRL+F9`) first before running the sound setup directly from the DOS prompt (eg. `SETSOUND.EXE`). [[Reference](https://www.vogons.org/viewtopic.php?t=35656)]  
+Apparently the **3.14** version is buggy for sure although later versions may run just fine.
+
+One workaround involves using the improved [HX memory extender](https://github.com/Baron-von-Riedesel/HX): `DPMILD32.EXE SETUP.EXE`,  If that [doesn't fix it], then simply shutdown DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (eg. `SETSOUND.EXE`). [[Reference](https://www.vogons.org/viewtopic.php?t=35656)]  
 
 **Games impacted: Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 
