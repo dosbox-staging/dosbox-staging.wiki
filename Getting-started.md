@@ -45,7 +45,7 @@ You can see there are directories for each type of content, detailed hereafter.
 
 On your system, find a suitable location where to create the above directories (eg. `C:\DOSDATA` or `/home/user/dosdata`). Feel free to change any names but the guide will stick to the above for consistency's sake.
 
-Once you're all set, let's copy some CD images into the `isos` folder. As of typing [Command & Conquer] has been released for free in 2007 hence let's use it as an example. Cherry on the cake, this game comes with one of the most impressive setup of that era. For now let's create a folder named `comcon` inside of `isos` and copy the 2 CD images over there (`comcon1.iso` and `comcon2.iso`).
+Once you're all set, let's copy CD images into the `isos` folder. Promoting the release of **Command & Conquer 3** Electronic Arts released [Command & Conquer] as freeware in 2007. _It is therefore legal to download_. Grab your copy of the [GDI] and [NOD] discs. Cherry on the cake, this game comes with one of the most impressive setup of that era. For now let's create a folder named `comcon` inside of `isos` and copy the 2 CD images over there (`comcon1.iso` and `comcon2.iso`).
 
 **Note**: you will notice that most files/directories do have short names. This is due to the fact DOS supported only 8 characters for the filename + 3 characters for the extension. That's why this guide will stick to the [8.3 naming convention] to prevent any issue. If you have a file or folder longer than 8 characters it appears on the command-line this way: `LONGNA~1`.
 
@@ -137,7 +137,7 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/+dosbox.conf
 ---
 # Install a game
 
-If everything goes well, you should be at the famous DOS prompt, `C:\>` where DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with [Sound Blaster 16] for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by [`dosbox-staging.conf`] which are:
+If everything goes well, you should be at the DOS prompt, `C:\>` where DOS is waiting for you to input some commands. Installing a DOS game follows almost always the same process: first you copy files from CD/floppy over to your `C:` drive then installation program will ask you about your sound setup environment. That's why it's important _to note the hardware settings of the soundcard_ you intend to use. You should be fine with [Sound Blaster 16] for majority of applications. Therefore you have to note the `port`, `IRQ` and `DMA` of that card. The default values are set by [`dosbox-staging.conf`] which are:
 
 ```ini
 sbtype  = sb16
@@ -147,7 +147,7 @@ dma     = 1
 hdma    = 5
 ```
 
-Go to your `I:` drive where you store the various CD images and let's mount the first [Command & Conquer] CD on the `D:` drive. `D:` will be our virtual CD-Rom drive. In this example the 2 CD images are named after `comcon1.iso` (GDI) and `comcon2.iso` (NOD). Run the installation program by typing:
+Go to your `I:` drive where you store the various CD images and let's mount the first [Command & Conquer] CD on the `D:` drive. `D:` will be our virtual CD-Rom drive. In this example the 2 CD images are named after `comcon1.iso` ([GDI]) and `comcon2.iso` ([NOD]). Run the installation program by typing:
 
 ```console
 C:\>i:
@@ -208,6 +208,8 @@ To go further you could add extra [utilities] or even install an old version of 
 ---
 [8.3 naming convention]: https://en.wikipedia.org/wiki/8.3_filename
 [Command & Conquer]: https://en.wikipedia.org/wiki/Command_%26_Conquer_(1995_video_game)
+[GDI]: https://cnc-comm.com/command-and-conquer/downloads/the-game/gdi-disc-dos
+[NOD]: https://cnc-comm.com/command-and-conquer/downloads/the-game/nod-disc-dos
 [`DIR`]: DOS-commands#dir
 [DOS]: https://en.wikipedia.org/wiki/DOS
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
