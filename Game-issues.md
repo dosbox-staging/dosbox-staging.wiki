@@ -771,7 +771,7 @@ How to Bypass the CD Check for the GOG Release of Star Wars: Dark Forces without
 
 *Thanks to @FeralChild64 for discovering this information.*
 
-1. Download the **full version** of Suplex itself from [here](https://www.dosgamesarchive.com/download/supaplex/) and extract it to the folder of your choice.
+1. Download either the full version or original version of Suplex itself from [here](https://www.dosgamesarchive.com/download/supaplex/) and extract it to the folder of your choice.
 
 2. Download the [Supaplex Soundfix](http://www.bd-fans.com/Files/Classic_Supaplex/Bugs/SndFix.zip) zip file.
 
