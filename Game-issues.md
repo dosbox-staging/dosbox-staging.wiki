@@ -764,6 +764,32 @@ How to Bypass the CD Check for the GOG Release of Star Wars: Dark Forces without
 [[Top]]
 
 ---
+### Supaplex
+
+**How to Resolve Mouse Movement Hanging the Game Menu**
+
+*Thanks to @FeralChild64 for discovering this information.*
+
+1. Download the **full version** of Suplex itself from [here](https://www.dosgamesarchive.com/download/supaplex/) and extract it to the folder of your choice.
+
+2. Download the [Supaplex Soundfix](http://www.bd-fans.com/Files/Classic_Supaplex/Bugs/SndFix.zip) zip file.
+
+* Note: If either Firefox or Chrome refuse to download the SndFix.zip file, saying that the file is insecure, ignore that message and download the file.
+
+3. Extract the included **blaster.snd** file from SndFix.zip to your game installation's folder where the original **blaster.snd** is located.
+
+> The Sound Blaster base address is fixed by Supaplex at 220h, and used either
+IRQ 2, IRQ 3, IRQ5 or IRQ 7. Checking for the used IRQ, this sub-program
+crashes many new PC's when IRQ 2 is tested. This patched version (from SndFix.zip) does not
+test for IRQ 2 anymore, but the Sound Blaster can still use IRQ 3, IRQ 5 or
+IRQ 7, at will. The base address 220h has not been changed.
+
+4. Run Supaplex as normal.
+
+[[Top]]
+
+
+---
 ### Tie Fighter
 
 _Thanks to @Burrito78 for reporting._
