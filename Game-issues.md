@@ -41,6 +41,7 @@
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
+  - [Supaplex](#supaplex)
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Witchaven I & II](#witchaven-i--ii)
