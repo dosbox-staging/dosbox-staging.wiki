@@ -1,6 +1,7 @@
 <details>
   <summary>Table of contents (click to expand)</summary>
 
+- [Always Use Imgmount for Mounting Disc Images within Dosbox Staging](#always-use-imgmount-for-mounting-disc-images-within-dosbox-staging)
 - [Bring your own CD-DA](#Bring-your-own-CD-DA)
 - [Corridor 7's CD Music Configuration and CD Check](#Corridor-7s-CD-Music-Configuration-and-CD-Check)
 - [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk)
@@ -14,6 +15,12 @@
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 
 </details>
+
+# Always Use `imgmount` for Mounting Disc Images within Dosbox Staging
+
+**Do not** mount DOS disc images in Dosbox Staging using Daemon Tools or other similar programs. Instead, use Dosbox Staging's [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command **only**. 
+
+If you do use Daemon Tools or other similar programs with Dosbox Staging, you **will** run into game compatibility issues [like this](https://github.com/dosbox-staging/dosbox-staging/issues/2465). In order to reduce the future likelihood of running into said compatibility issues, use `imgmount` only.
 
 ---
 # Bring your own CD-DA
