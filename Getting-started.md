@@ -161,6 +161,8 @@ Autocompletion is available and should work most of the time hence no need to ty
 
 **Note**: MS-DOS is **not case-sensitive**. Therefore commands such as [`DIR`] can be typed as `DIR`, `Dir`, or `dir`.
 
+**Note 2**: **Do not** mount DOS disc images in Dosbox Staging using Daemon Tools or other similar programs. Instead, use Dosbox Staging's [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command **only**. 
+
 During installation you will have to pick a soundcard. Don't rely on the Autodetect feature and pick the [Sound Blaster 16] whenever you are offered the choice. You should hear sound effects and music which confirms everything works as intended. Then you'll have to tell the installation program where to copy files over. Specify a directory under the `C:` drive like `c:\comcon` for instance. Once installation is completed exit the program.
 
 You can launch the game already if you can't wait by typing `c&c` at the `C:\>` prompt. Yet it would be wiser to go one step further to automate things a bit. This will ensure you won't have to mount or to type the same commands every time you want to play a game.
