@@ -186,9 +186,7 @@ EXIT
 
 Please note that some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be transparent for users.
 
-## Should You Use Daemon Tools Or Other Similar Programs to Mount CD / Disc Images in Dosbox Staging?  
-
-**Not at all**.
+## Do Not Use Daemon Tools or Similar Programs to Mount CD / Disc Images in Dosbox Staging
 
 **Do not mount CD / disc images in Dosbox Staging using Daemon Tools or other similar programs**. 
 
