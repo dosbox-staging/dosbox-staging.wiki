@@ -120,7 +120,7 @@ _Recommended SoundFonts are with gaming in mind._
 | Name                | Size (MiB) | License                                    | Free | Recommended | Packages
 |--                   | :---:     |--                                          | :---: |    :---:    |--
 | [GeneralUser]  | 31  | custom license    | ✔️ | ✔️ | [![generaluser status]](https://repology.org/project/generaluser-soundfont/versions)
-| FluidR3        | 148 | custom (MIT-like) | ✔️ | ✔️ | [![fluidr3 status]](https://repology.org/project/fluid-soundfont/versions)
+| FluidR3        | 148 | custom (MIT-like) | ✔️ |  | [![fluidr3 status]](https://repology.org/project/fluid-soundfont/versions)
 | [FatBoy] ([FatBoy mirror]) | 316 | "free" for non-commercial use, share-alike | ❌ | ✔️ | [![fatboy status]](https://repology.org/project/soundfont-fatboy/versions)
 | [Arachno] | 155 | "free" for non-commercial use | ❌ | ✔️ | [![arachno status]](https://repology.org/project/soundfont-arachno/versions)
 | [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | [![toh status]](https://repology.org/project/soundfont-toh/versions)
