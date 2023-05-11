@@ -186,6 +186,16 @@ EXIT
 
 Please note that some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be transparent for users.
 
+## Should You Use Daemon Tools Or Other Similar Programs to Mount CD / Disc Images in Dosbox Staging?  
+
+**Not at all**.
+
+**Do not mount CD / disc images in Dosbox Staging using Daemon Tools or other similar programs**. 
+
+Instead, use Dosbox Staging's [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command **only**. 
+
+If you do use Daemon Tools or other similar programs with Dosbox Staging, you **will** run into game compatibility issues [like this](https://github.com/dosbox-staging/dosbox-staging/issues/2465). In order to reduce the future likelihood of running into said compatibility issues, use `imgmount` only.
+
 ## Does the `ver` setting just do the same thing as typing `VER` inside DOS?
 
 The `ver` setting generally functions the same as `VER SET`. The `VER` command itself shows the DOS version, whereas `VER SET` will set a DOS version. With the `ver` setting you can specify a DOS version at start. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1129#issuecomment-875038489)]
