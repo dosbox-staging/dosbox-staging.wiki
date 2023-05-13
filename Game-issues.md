@@ -34,6 +34,7 @@
   - [Last Express](#last-express)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
+  - [Perfect Assassin](#perfect-assassin)
   - [Primal Rage](#primal-rage)
   - [Prince of Persia](#prince-of-persia)
   - [Privateer 2](#privateer-2)
@@ -640,6 +641,24 @@ BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 ```
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in the [DOS/32A] section. Game will now run with `DOS/32A` as extender without crashing.
+
+[[Top]]
+
+---
+### Perfect Assassin
+
+Thanks to @kcgen for this information.
+
+Do not run Perfect Assassin with `cycles = max` in your dosbox-staging.conf **[autoexec]** section, or the game [will crash](https://github.com/dosbox-staging/dosbox-staging/issues/2475) upon entering the first cave where you talk to the dying alien. 
+
+Instead, run this game with a CPU cycle count in the range of **60000** to **100000** accordingly.
+
+```ini
+[autoexec]
+cycles = 60000
+c:
+cd path\to\as.exe
+```
 
 [[Top]]
 
