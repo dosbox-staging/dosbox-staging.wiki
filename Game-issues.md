@@ -647,9 +647,9 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 ---
 ### Perfect Assassin
 
-Thanks to @kcgen for this information.
+*Thanks to @kcgen for this information.*
 
-Do not run Perfect Assassin with `cycles = max` in your dosbox-staging.conf **[autoexec]** section, or the game [will crash](https://github.com/dosbox-staging/dosbox-staging/issues/2475) upon entering the first cave where you talk to the dying alien. 
+**Do not** run Perfect Assassin with `cycles = max` in your dosbox-staging.conf **[autoexec]** section, or the game [will crash](https://github.com/dosbox-staging/dosbox-staging/issues/2475) upon entering the first cave where you talk to the dying alien. 
 
 Instead, run this game with a CPU cycle count in the range of **60000** to **100000** accordingly.
 
@@ -665,7 +665,7 @@ cd path\to\as.exe
 ---
 ### Primal Rage
 
-The game may refuse to run after it has been properly installed. Download the patch from [The Patches Scrolls] and drop the `PRAGE.EXE` executable in your installation directory. This will replace the original hence it's usually wise to make a backup first by renaming existing file to `PRAGE.BAK` for instance. Game should now run smoothly.
+The game may refuse to run after it has been properly installed. Download the patch from [Patches-Scrolls.de](https://www.patches-scrolls.de/patch/3219/7/48634/download) and drop the `PRAGE.EXE` executable in your installation directory. This will replace the original hence it's usually wise to make a backup first by renaming existing file to `PRAGE.BAK` for instance. Game should now run smoothly.
 
 [[Top]]
 
