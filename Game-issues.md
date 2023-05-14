@@ -78,7 +78,9 @@ CauseWay DOS Extender v3.14 Copyright 1992-96 Michael Devore. All rights reserve
 
 Apparently the **3.14** version is buggy for sure although later versions may run just fine.
 
-One workaround involves using the improved [HX memory extender](https://github.com/Baron-von-Riedesel/HX): `DPMILD32.EXE SETUP.EXE`. However, if that [doesn't fix it](https://www.vogons.org/viewtopic.php?t=35656), then simply shutdown DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (eg. `SETSOUND.EXE`).
+One workaround involves using the improved [HX memory extender](https://github.com/Baron-von-Riedesel/HX/releases/tag/v2.20): `DPMILD32.EXE SETUP.EXE`. The `DPMILD32.EXE` file is located in the `BIN` folder in **HXRT220.zip**.
+
+However, if that [doesn't fix it](https://www.vogons.org/viewtopic.php?t=35656), then simply shutdown DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (eg. `SETSOUND.EXE`).
 
 **Games impacted: Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 
@@ -340,7 +342,7 @@ Next download and place all files from the [didsound patch] into the same direct
 
 Unfortunately, Duke Nukem 2 is [CPU Speed Sensitive](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games), unlike its many 1990s DOS platformer contemporaries (Commander Keen Series, Jill of the Jungle, etc). 
 
-As a result, you **cannot** use `cycles = max` for this game, otherwise it will run too fast.
+As a result, you **cannot** use `cycles = max` for Duke Nukem 2, otherwise it will run too fast.
 
 To remedy this issue, you can either:
 
