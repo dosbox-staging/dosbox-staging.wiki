@@ -8,6 +8,7 @@
     - [How can I tell what CM32 rom file version I have?](#how-can-i-tell-what-cm32-rom-file-version-i-have)
 - Configuration
   - [Where is the config file?](#where-is-the-config-file)
+  - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
@@ -65,6 +66,49 @@ MT32: Initialized CM-32L/LAPC-I Control v1.02
 - **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
 Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
+
+### How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?
+
+You can adjust the number of CPU Cycles that Dosbox-Staging emulates per second in any of the following ways:
+
+1) Open your `dosbox-staging.conf`, scroll down to **[cpu]**, and change the number next to `cycles` to the number of CPU cycles you want to use.
+
+2) Open your `dosbox-staging.conf`, scroll down to **[autoexec]**, and type `cycles xxxxx`, replacing `xxxxx` with the number of CPU cycles you want to use.
+
+3) In the Dosbox Staging command prompt, simply type `cycles xxxxx`, replacing `xxxxx` with the number of CPU cycles you want to use.
+
+Adjusting the CPU cycle count will be necessary for [CPU Speed Sensitive Games](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games) **that run too fast if the CPU Cycle count is set too high**, such as [Duke Nukem 2](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#duke-nukem-2).  
+
+Other games, such as [Perfect Assassin](https://github.com/dosbox-staging/dosbox-staging/issues/2475#issuecomment-1546998101), **crash** if the CPU Cycle count is set to [max](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#perfect-assassin).
+
+|      Emulated CPU    | MHz | Approximate CPU Cycles | Suggested Host CPU |  
+|     :---:    |     :---:  |         :---:      | :---:  |    
+| 8088| 4.77|240 | | 
+|286|8|750||
+|286|12|1510||
+|286|25|3300||
+|386DX|25|4595||
+|386DX|33|6075||
+|486DX|33|12019||
+|486DX2|66|23880||
+|486DX4|100|33445||
+|486DX5|133|47810||
+|Intel Pentium|60|31545||
+|Intel Pentium|66|35620||
+|Intel Pentium|75|43500||
+|Intel Pentium|90|52000||
+|Intel Pentium|100|60000||
+|Intel Pentium|120|74000||
+|Intel Pentium|133|80000|Intel Core 2 Duo 3.3 GHz|
+|Intel Pentium MMX|166|97240||
+|Intel Pentium II|300|200000||
+|Intel Pentium III|866|407000||
+|AMD K6|166|110000||
+|AMD K6|200|130000||
+|AMD K6-2|300|193000||
+|AMD Athlon|600|306000||
+
+(Chart is originally from https://dosbox-x.com/wiki/Guide%3ACPU-settings-in-DOSBox%E2%80%90X#_cycles.)
 
 ### Can I override just some settings for a game?
 
