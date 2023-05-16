@@ -124,17 +124,17 @@ _Recommended SoundFonts are with gaming in mind._
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | -
 | 4GMGSMT | 4 | Commercial, distributed by Creative | ❌ | ✔️ | -
 | [VCGS4MV4] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ | -
-| [Arachno] | 155 | "free" for non-commercial use | ❌ |  | [![arachno status]](https://repology.org/project/soundfont-arachno/versions)
 | FluidR3        | 148 | custom (MIT-like) | ✔️ |  | [![fluidr3 status]](https://repology.org/project/fluid-soundfont/versions)
+| [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | -
+| [HEDSound MT32/CM64L as SF2] | 494  | free for personal use  | ✔️ |  | -
+| [Cwadge's UHD3]              | 64   | missing license        | ✔️ |  | -
+| [Arachno] | 155 | "free" for non-commercial use | ❌ |  | [![arachno status]](https://repology.org/project/soundfont-arachno/versions)
 | [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | [![toh status]](https://repology.org/project/soundfont-toh/versions)
 | [Titanic] | 288 | missing license; "not for commercial use" | ❌ |  | [![titanic status]](https://repology.org/project/soundfont-titanic/versions)
-| [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | -
 | [Crisis GM]                  | 1570 | "free" for home use, paid otherwise | ❌ |  | -
 | [OmegaGMGS2]                 | 278  | "free" to download     | ❌ |  | -
-| [HEDSound MT32/CM64L as SF2] | 494  | free for personal use  | ✔️ |  | -
 | [Patch93's SC-55]            | 45   | *legally grey area*    | ❌ |  | -
 | [Trevor0402's SC-55]         | 10   | *legally grey area*    | ❌ |  | -
-| [Cwadge's UHD3]              | 64   | missing license        | ✔️ |  | -
 | [SGM-NicePianosGuitarsBass]  | 310  | missing license        | ❌ |  | -
 | [SGM-Sal-Guit-Bass]          | 520  | missing license        | ❌ |  | -
 
