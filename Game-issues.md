@@ -15,6 +15,7 @@
   - [Albion](#albion)
   - [Alpha Storm](#alpha-storm)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
+  - [CHAMP Galagon](#champ-galagon)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
@@ -281,6 +282,43 @@ Should you have a black screen instead of the intro video (sound still plays fin
 ### Atlantis: The Lost Tales
 
 The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+
+[[Top]]
+
+---
+### CHAMP Galagon
+
+*Thanks to @kcgen for his help.*
+
+**Reducing the Probability of the Name Entry Screen Crashing the Game**
+
+Per [this issue](https://github.com/dosbox-staging/dosbox-staging/issues/2483), Champ Galagon randomly crashes at the Name Entry screen. To reduce the probably of this occurring (but not entirely eliminating it), edit the following settings in your `dosbox-staging.conf` file accordingly:
+
+```ini
+[cpu]
+core = dynamic
+cycles = 23880
+
+[dosbox]
+dos_rate = 60
+
+[sblaster]
+sbtype = sb16
+
+[dos]
+xms = false
+ems = false
+umb = false
+
+[ethernet]
+ne2000 = false
+
+[ipx]
+ipx = false
+
+[speaker]
+pcspeaker = none
+```
 
 [[Top]]
 
