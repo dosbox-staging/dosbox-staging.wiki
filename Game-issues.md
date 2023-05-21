@@ -446,6 +446,13 @@ Make sure this [`U:` drive] is mounted before running the installation process o
 
 **Note #2**: it's fine to remove the utility and the aforementioned line once the installation completes.
 
+The game needs the CPU cycles to be set around 6500 _before_ starting the game to run at the correct speed (if you start it with the default setting of 3000 cycles, the music and the intro animation will play in slow motion and increasing the cycles setting while the game running has no effect).
+
+```ini
+[cpu]
+cycles = 6500
+```
+
 [[Top]]
 
 ---
