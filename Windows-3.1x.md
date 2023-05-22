@@ -433,8 +433,8 @@ Mouse drivers bundled with Windows have some disadvantages:
 
 Both problems can be addressed by installing a third-party mouse driver. It assumes DOS is _NOT_ booted from a disk image, so that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package. There being two choices utilising the VMWare mouse protocol:
 
-VMware mouse driver by @NattyNarwhal<br>
-VBADOS package by @javispedro
+[VMware mouse driver by @NattyNarwhal]<br>
+[VBADOS package by @javispedro]
 
 * First you need to download the mouse driver of choice from the project home page.
 * Uncompress and copy all files inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
@@ -809,7 +809,8 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [MIDI Control Panel MIDI Mapper]: https://user-images.githubusercontent.com/48332137/207129639-04a22bc0-9729-401f-9cc9-90398356a645.png
 [MIDI Mapper showing SB16 All MIDI]: https://user-images.githubusercontent.com/48332137/207129760-bdeb9fa8-72c9-4f71-9884-34f06be69a33.png
 
-[VBADOS mouse driver]: https://git.javispedro.com/cgit/vbados.git/about/
+[VMware mouse driver by @NattyNarwhal]: https://github.com/NattyNarwhal/vmwmouse
+[VBADOS package by @javispedro]: https://git.javispedro.com/cgit/vbados.git/about/
 [VBADOS winsetup driver]: https://user-images.githubusercontent.com/48332137/205484554-ca3609e2-dc00-44c8-8833-df0a9419453a.png
 [VBADOS winsetup list]: https://user-images.githubusercontent.com/48332137/205484559-6ff49106-24ab-4174-ad60-36bd9f97b761.png
 [VBADOS winsetup dir]: https://user-images.githubusercontent.com/48332137/205484563-b3a80d7b-cdf8-4097-bf25-94d3447035d0.png
