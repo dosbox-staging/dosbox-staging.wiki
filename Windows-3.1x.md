@@ -425,7 +425,7 @@ For improved MIDI output, first setup a FluidSynth compatible SoundFont or enabl
 ---
 ## Mouse (improved driver)
 
-**Note**: full support of this driver is implemented from DOSBox Staging 0.80.0 onward.
+**Note**: full support of these drivers is implemented from DOSBox Staging 0.80.0 onward.
 
 Mouse drivers bundled with Windows have some disadvantages:
 - they don't play well with seamless mouse capture settings
