@@ -433,8 +433,8 @@ Mouse drivers bundled with Windows have some disadvantages:
 
 Both problems can be addressed by installing a third-party mouse driver. It assumes DOS is _NOT_ booted from a disk image, so that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package. There are two choices utilising the VMware mouse protocol:
 
-[VMware mouse driver by @NattyNarwhal] (no mouse wheel support, more robust)<br>
-[VBADOS package by @javispedro] (mouse wheel support, less robust)
+[VBADOS package by @javispedro] (mouse wheel support)<br>
+[VMware mouse driver by @NattyNarwhal] (no mouse wheel support)
 
 * First you need to download the mouse driver of choice from the project home page.
 * Uncompress and copy all files inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
