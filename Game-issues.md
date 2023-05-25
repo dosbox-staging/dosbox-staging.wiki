@@ -541,6 +541,32 @@ The reason is that the game expects an older DOS version, edit the `[autoexec]` 
 ver set 3.1
 ```
 
+Additionally, if you reach the title screen, but the game becomes unresponsive, close Dosbox Staging by pressing `Ctrl + F10` and clicking on the X in the upper right-hand corner of the screen. 
+
+Then, edit your `dosbox-staging.conf` file with the following settings accordingly:
+
+```ini
+[dosbox]
+machine = ega
+memsize = 4
+
+[cpu]
+cycles = 1500
+cputype = 386_prefetch
+
+[sblaster]
+sbtype = none
+
+[dos]
+xms = false
+ems = false
+umb = false
+```
+
+Restart Jetfighter: the Adventure by typing and running `JF.EXE b` in Dosbox Staging's command prompt. 
+
+`JF.EXE b` will bypass the title screen completely, thereby opening the game menu.
+
 [[Top]]
 
 ---
