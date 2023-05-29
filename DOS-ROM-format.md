@@ -457,21 +457,6 @@ The author of libchdr is ameanable to both.
 ### More Design elements coming ...
 
 
-## Implementation Plan
+## Implementation
 
-**Completion level**: not started.
-
-
-## Verification Cross-Reference Matrix (VCRM)
-
-**Completion level**: not started.
-
-This section cross references each requirement to a design element, and from
-each design element to an implementation point.
-
-This goal of the VCRM is to ensure all requirements have been considered in the
-design and implementation.
-
----
-
-Update: the https://github.com/Exzap/ZArchive project looks like a perfect implementation. Thanks to @granminigun for discovering it!
+The https://github.com/Exzap/ZArchive project looks like a perfect implementation. Thanks to @granminigun for discovering it!
