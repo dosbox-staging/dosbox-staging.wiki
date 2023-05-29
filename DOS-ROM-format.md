@@ -471,3 +471,7 @@ each design element to an implementation point.
 
 This goal of the VCRM is to ensure all requirements have been considered in the
 design and implementation.
+
+---
+
+Update: the https://github.com/Exzap/ZArchive project looks like a perfect implementation. Thanks to @granminigun for discovering it!
