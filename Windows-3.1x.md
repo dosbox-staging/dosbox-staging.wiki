@@ -538,7 +538,7 @@ All you need is to run this config file. Windows should start and all your vario
 
 `cputype = pentium_slow` will ensure most games do launch. Without this parameter some games will throw a typical `error: 21` or will not run at all.
 
-`cycles = 35000` sets the approximate speed of a slow Pentium. Windows 3.x works best on fast 486 or slower Pentium CPUs, so the 25000 to 50000 cycles range is the recommended period-accurate range.
+`cycles = 35000` sets the approximate speed of a slow Pentium. Windows 3.x works best on fast 486 or slower Pentium CPUs, so 25000 to 50000 cycles is the recommended period-accurate range.
 
 `mouse_raw_input = on` ensures that host OS level mouse acceleration is not applied on top of the Windows 3.x level mouse acceleration.
 
