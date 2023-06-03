@@ -448,7 +448,7 @@ Both problems can be addressed by installing a third-party mouse driver. It assu
 [VBADOS package by @javispedro] (mouse wheel support, recommended)<br>
 [VMware mouse driver by @NattyNarwhal] (no mouse wheel support)
 
-**IMPORTANT: Using the VMware mouse driver results in various random crashes and screen corruption with most games. This can happen at startup or later in the game. This driver is just not ready for general use yet. VBADOS seems a lot more stable, but further testing is needed until it can be confidently recommended. Overall, there's not much to gain from these drivers if you only want to play some games—it's best to stay with the default PS/2 mouse driver which is 100% stable.**
+**IMPORTANT: Using the VMware mouse driver results in various random crashes and screen corruption in most games. This can happen at startup or later in the game. This driver is just not ready for general use yet. VBADOS seems a lot more stable, but further testing is needed until it can be confidently recommended. Overall, there's not much to gain from these drivers if you only want to play some games—it's best to stay with the default PS/2 mouse driver which is 100% stable.**
 
 * First you need to download the mouse driver of choice from the project home page.
 * Uncompress and copy all files inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
@@ -512,8 +512,8 @@ There is a way to launch a game straight on Windows start and exit to DOS as soo
 
 ```ini
 [cpu]
-cycles = 20000
 cputype = pentium_slow
+cycles  = 30000
 
 [mouse]
 mouse_raw_input = on
@@ -536,7 +536,11 @@ All you need is to run this config file. Windows should start and all your vario
 
 ### Config file explained
 
-The first line `cputype = pentium_slow` will ensure most games do launch. Without this parameter some games will throw a typical `error: 21` or will not run at all.
+`cputype = pentium_slow` will ensure most games do launch. Without this parameter some games will throw a typical `error: 21` or will not run at all.
+
+`cycles = 35000` sets the approximate speed of a slow Pentium. Windows 3.x works best on fast 486 or slower Pentium CPUs, so the 25000 to 50000 cycles range is the recommended period-accurate range.
+
+`mouse_raw_input = on` ensures that host OS level mouse acceleration is not applied on top of the Windows 3.x level mouse acceleration.
 
 The two lines under `[midi]` ensures General MIDI is enabled and it is assumed you set a SoundFont in your global conf file (check the [MIDI] section). If you don't plan to rely on MIDI at all, you can safely remove those lines.
 
