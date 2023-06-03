@@ -11,6 +11,7 @@
 - Drivers (optional)
   - [Gravis UltraSound](#gravis-ultraSound)
   - [MIDI](#midi)
+  - [Mouse](#mouse)
   - [Mouse (improved driver)](#mouse-improved-driver)
 - [Gaming](#gaming)
   - [CD Audio](#cd-audio)
