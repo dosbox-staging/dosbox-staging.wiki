@@ -512,7 +512,11 @@ There is a way to launch a game straight on Windows start and exit to DOS as soo
 
 ```ini
 [cpu]
+cycles = 20000
 cputype = pentium_slow
+
+[mouse]
+mouse_raw_input = on
 
 [midi]
 mpu401     = intelligent
