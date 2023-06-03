@@ -423,11 +423,22 @@ For improved MIDI output, first setup a FluidSynth compatible SoundFont or enabl
 [[Top]]
 
 ---
+## Mouse 
+
+For the best results and the best overall compatibility with games, just use the default PS/2 mouse driver Windows sets up by default. This will give you the smoothest movement (the serial mouse options result in a much jerkier movement). It's recommended to prevent host OS level mouse acceleration to be applied on top of the Windows 3.x level acceleration with the below config setting: 
+
+```ini
+[mouse]
+mouse_raw_input = on
+```
+
+You might also need to set the mouse speed to lower than the default or to the minimum setting in **Main / Control Panel / Mouse**.
+
+
 ## Mouse (improved driver)
 
-**Note**: full support of these drivers is implemented from DOSBox Staging 0.80.0 onward.
-
 Mouse drivers bundled with Windows have some disadvantages:
+
 - they don't play well with seamless mouse capture settings
 - they don't support the mouse wheel
 
@@ -435,6 +446,8 @@ Both problems can be addressed by installing a third-party mouse driver. It assu
 
 [VBADOS package by @javispedro] (mouse wheel support, recommended)<br>
 [VMware mouse driver by @NattyNarwhal] (no mouse wheel support)
+
+**IMPORTANT: Using the VMware mouse driver results in various random crashes and screen corruption with most games. This can happen at startup or later in the game. This driver is just not ready for general use yet. VBADOS seems a lot more stable, but further testing is needed until it can be confidently recommended. Overall, there's not much to gain from these drivers if you only want to play some games—it's best to stay with the default PS/2 mouse driver which is 100% stable.**
 
 * First you need to download the mouse driver of choice from the project home page.
 * Uncompress and copy all files inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
