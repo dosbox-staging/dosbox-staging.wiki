@@ -1,1 +1,1 @@
-WILL BE EXPANDED ON JUNE 2023.
+Will be expanded on June 2023.
