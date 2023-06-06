@@ -941,6 +941,14 @@ If the video is playing like a slideshow you'll have to reconfigure your soundca
 
 ### Worms
 
+Worms has a persistent DMA transfer bug we haven't been able to fix.
+
+The workaround is setting `sbtype` to Sound Blaster 1.0:
+
+```
+C:\>config -set sbtype=sb1
+```
+
 [[Top]]
 
 ---
