@@ -47,6 +47,7 @@
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Witchaven I & II](#witchaven-i--ii)
+  - [Worms](#worms)
 </details>
 
 ---
@@ -935,6 +936,10 @@ This `README.TXT` is a must-read as it also answers the question: _Why were thes
 **Witchaven II introduction FMV**
 
 If the video is playing like a slideshow you'll have to reconfigure your soundcard by running `SETUP.EXE`. When asked pick the **SoundBlaster Pro** instead of **SoundBlaster 16**. Save and exit. Video should now be smooth without any impact on the game.
+
+[[Top]]
+
+### Worms
 
 [[Top]]
 
