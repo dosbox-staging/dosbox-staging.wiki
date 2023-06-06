@@ -941,7 +941,7 @@ If the video is playing like a slideshow you'll have to reconfigure your soundca
 
 ### Worms
 
-Worms has a persistent DMA transfer bug we haven't been able to fix.
+Worms has a persistent DMA transfer bug we haven't been able to fix with Sound Blaster 16 and other newer Sound Blaster card emulations.
 
 The workaround is setting `sbtype` to Sound Blaster 1.0:
 
