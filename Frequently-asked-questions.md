@@ -18,6 +18,7 @@
 - Miscellaneous
   - [How to run your command-line interpreter of choice exclusively?](#how-to-run-your-command-line-interpreter-of-choice-exclusively)
   - [Disc swapping](#disc-swapping)
+  - [DOS Games That Use CD Digital Audio (CDDA) Tracks](#dos-games-that-use-cd-digital-audio-cdda-tracks)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
   - [`PATH` command](#path-command)
@@ -229,6 +230,12 @@ EXIT
 ```
 
 Please note that some games like [Under a Killing Moon] do support multiple CD-Rom drives hence no need to swap disc each time, it will be transparent for users.
+
+## DOS Games That Use CD Digital Audio (CDDA) Tracks 
+
+For a comprehensive list of DOS games that use CD Digital Audio tracks, please refer to https://www.vogons.org/viewtopic.php?p=673031#p673031. 
+
+If you plan on using CD images (CUE / BIN, CUE / GOG, CUE / DAT file pairs, etc) in Dosbox-Staging, please use only the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command accordingly.
 
 ## Do Not Use Daemon Tools to Mount CD / Disc Images in Dosbox Staging
 
