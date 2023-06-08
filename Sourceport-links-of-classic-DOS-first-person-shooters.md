@@ -73,6 +73,10 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [Slipgate Sightseer: Understanding Your Quake Directory & Installing Custom Content](https://www.slipseer.com/index.php?threads/understanding-your-quake-directory-installing-custom-content.174/)
 * [Slipgate Sightseer: Quake 1 Maps, Mods, Assets, and Utilities](https://www.slipseer.com/index.php?resources/)
 
+## Star Wars - Dark Forces
+
+* [The Force Engine](https://theforceengine.github.io/)
+
 ## Descent 1 & 2:
 
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
