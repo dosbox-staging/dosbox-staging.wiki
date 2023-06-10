@@ -9,6 +9,7 @@
 - Configuration
   - [Where is the config file?](#where-is-the-config-file)
   - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
+  - [Advanced CPU Cycle Count Configuration](#advanced-cpu-cycle-count-configuration)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
@@ -19,6 +20,7 @@
   - [How to run your command-line interpreter of choice exclusively?](#how-to-run-your-command-line-interpreter-of-choice-exclusively)
   - [Disc swapping](#disc-swapping)
   - [DOS Games That Use CD Digital Audio (CDDA) Tracks](#dos-games-that-use-cd-digital-audio-cdda-tracks)
+  - [Do Not Use Daemon Tools to Mount CD / Disc Images in Dosbox Staging](#do-not-use-daemon-tools-to-mount-cd--disc-images-in-dosbox-staging)
   - [Does the `ver` setting just do the same thing as typing `VER` inside DOS?](#does-the-ver-setting-just-do-the-same-thing-as-typing-ver-inside-dos)
   - [Files/directories not listed/refreshed](#filesdirectories-not-listedrefreshed)
   - [`PATH` command](#path-command)
@@ -110,6 +112,20 @@ Other games, such as [Perfect Assassin](https://github.com/dosbox-staging/dosbox
 |AMD Athlon|600|306000||
 
 (Chart is originally from https://dosbox-x.com/wiki/Guide%3ACPU-settings-in-DOSBox%E2%80%90X#_cycles.)
+
+## Advanced CPU Cycle Count Configuration:
+
+Within your `dosbox-staging.conf` in the **[cpu]** section, the `cycles=auto` and `cycles=max` settings can be parameterized to have different startup defaults. 
+
+The syntax is:
+
+`cycles=auto ["realmode default"] ["protected mode default"%] [limit "cycle limit"]`
+
+`cycles=max ["protected mode default"%] [limit "cycle limit"]`
+
+Example:
+
+`cycles=auto 5000 80% limit 20000` will use cycles=5000 for real mode games, 80% CPU throttling for protected mode games along with a hard cycle limit of 20000.
 
 ### Can I override just some settings for a game?
 
