@@ -696,7 +696,7 @@ Instead of modifying `russell.dat` with a hex editor, you can do the following:
 
 5) Under the Attributes section, **tick the `Read-only` box**.
 
-* Alternatively, in either CMD or Powershell, you can run the command `ATTRIB -H +R RUSSELL.DAT` to make the file read-only.
+* Alternatively, in either CMD or Powershell, you can run `ATTRIB -H +R RUSSELL.DAT` to make the file read-only.
 
 6) Press OK to close the Properties window.
 
