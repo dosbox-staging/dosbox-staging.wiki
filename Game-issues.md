@@ -33,6 +33,7 @@
   - [Judge Dredd](#judge-dredd)
   - [Jurassic War](#jurassic-war)
   - [Last Express](#last-express)
+  - [Lemmings (1991)](#lemmings-1991)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Perfect Assassin](#perfect-assassin)
@@ -656,6 +657,50 @@ README.TXT
 UNINSTAL.EXE
 ```
 More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
+
+[[Top]]
+
+---
+### Lemmings (1991)
+
+**Game Refuses to Boot Due to Non-Inserted Floppy Disk**
+
+Upon running Lemmings (1991), if you receive the error message `Lemmings Disk 1 Not found, insert into drive A or B and retry`, you have triggered Lemmings' copy protection:
+
+Per https://www.dosbox.com/comp_list.php?letter=L&showID=382:
+
+```
+Courtesy of user McWulff on Dosbox.com
+
+For all with the error "Lemmings Disk 1 not found" or "Lemmings Disk 1 Not found, insert into drive A or B and retry":
+
+The Error occurs because of the Copy Protection "keydisk" on the floppy disks. You can handle the Error 
+by editing the file "Russel.dat" with an HexEdior at your installation folder. The important byte is the first byte 0000.
+This contains a switch to determine if the "keydisk" check is needed or not. A Value of 09 indicates a floppy check, 
+it the normal value after the first installation. If you have unexact copies of your Lemmings Disks, the Error occurs. 
+A value of 00 to 08 indicates a "keydisk" check is not needed. To fix the game, use the Hex Editior to change the byte to 00. 
+Fixing this Byte lasts for the the first time you start the game, but each time you run Lemmings, the program adds 1 to this byte, 
+until 09 is reached and the "keydisk" check will then be required again. Run Lemmings once (to get the other bytes correct),
+then on exit, enter ATTRIB -H +R RUSSELL.DAT at the DOS prompt, to make the file READ-ONLY, preventing the byte being updated.
+```
+
+Instead of modifying `russell.dat` with a hex editor, you can do the following:
+
+1. Outside of Dosbox Staging, open your Lemmings 1991 game folder.
+
+2. Scroll down to the file `russell.dat`.
+
+3) Overwrite your current `russell.dat` with the one from your original install media.
+
+4) After you have overwritten it, right click on your new copy of `russell.dat`, then select and open Properties.
+
+5) Under the Attributes section, **tick the `Read-only` box**.
+
+* Alternatively, in either CMD or Powershell, you can run the command `ATTRIB -H +R RUSSELL.DAT` to make the file read-only.
+
+6) Press OK to close the Properties window.
+
+7) Run Lemmings in Dosbox Staging as normal.
 
 [[Top]]
 
