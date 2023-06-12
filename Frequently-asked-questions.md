@@ -251,7 +251,7 @@ Please note that some games like [Under a Killing Moon] do support multiple CD-R
 
 For a comprehensive list of DOS games that use CD Digital Audio tracks, please refer to https://www.vogons.org/viewtopic.php?p=673031#p673031. 
 
-If you plan on using CD images (CUE / BIN, CUE / GOG, CUE / DAT file pairs, etc) in Dosbox-Staging, please use only the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command accordingly.
+If you plan on using CD images (CUE / BIN, CUE / GOG, DAT / GOG file pairs, etc) in Dosbox-Staging, please use only the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command accordingly.
 
 ## Do Not Use Daemon Tools to Mount CD / Disc Images in Dosbox Staging
 
