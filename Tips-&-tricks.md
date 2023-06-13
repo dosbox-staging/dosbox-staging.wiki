@@ -591,6 +591,7 @@ Assuming your mountpoint in Dosbox Staging for all your DOS games is `mount c c:
 For example, create a .BAT file with the following commands included (assuming you already have dosgames mounted as your emulated C drive in your `dosbox.conf` autoexec section):
 
 ```
+z:
 mount d c:\dosgames\dark -t cdrom
 c:
 cd dark
