@@ -702,6 +702,22 @@ Instead of modifying `russell.dat` with a hex editor, you can do the following:
 
 7) Run Lemmings in Dosbox Staging as normal.
 
+**Fixing Level Introduction Screen's Incorrect Colors**
+
+If you run Lemmings with `machine = svga_s3`, the level introduction screen's colors will be incorrect.
+
+To remedy this issue, you must do the following:
+
+1) Open `dosbox-staging.conf` in your text editor of choice.
+
+2) Scroll down to the `[dosbox]` section.
+
+3) Change the `machine` setting to **vgaonly**.
+
+4) Save `dosbox-staging.conf` and close the file.
+
+5) Run Lemmings in Dosbox Staging as normal.
+
 [[Top]]
 
 ---
