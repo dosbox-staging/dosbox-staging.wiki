@@ -704,7 +704,7 @@ Instead of modifying `russell.dat` with a hex editor, you can do the following:
 
 **Fixing Level Introduction Screen's Incorrect Colors**
 
-If you run Lemmings with `machine = svga_s3`, the level introduction screen's colors will be incorrect.
+In Dosbox Staging 0.75 through 0.80.1, if you run Lemmings with `machine = svga_s3`, the level introduction screen's colors will be incorrect.
 
 To remedy this issue, you must do the following:
 
