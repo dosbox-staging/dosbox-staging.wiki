@@ -27,7 +27,7 @@
 * [Special keys](Special-keys)
 
 ### Audio
-* [16-bit audio games](16-bit-audio-games)
+* [True 16-bit audio games](True-16-bit-audio-games)
 * [Configuration recommendations](Audio-configuration-recommendations)
 * [GUS enhancements](Gravis-UltraSound-enhancements)
 * [MIDI](MIDI)
