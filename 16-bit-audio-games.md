@@ -1,8 +1,12 @@
-This is a list of games that need `sbtype = sb16` or `gus = true` to enable 16-bit audio support.
+Many games support the Sound Blaster 16 in the sound setup utility, but the majority of them just play the same low-bitrate (usually 11kHz) 8-bit samples when configured for the SB16 anyway. This is because games still came on floppies until the mid-90s, so disk space was at a premium, plus they had to cater for the lowest common denominator, which was the Sound Blaster Pro 2 that only supports 8-bit digital audio.
+
+From 1995 onwards, however, games started incorporating "true 16-bit audio" recorded at higher bitrates, usually at 22kHz. Especially games released on CD-ROMs fall into this category. When these games are not configured for the Sound Blaster 16 or the Gravis Ultrasound (if supported by the game), they play back their 16-bit recordings at 8-bit resolution. This results in increased background noise, but that is the only drawback whatsoever (in other words, the jump from 8 to 16-bit audio is definitely noticeable, but it's not exactly a night and day difference as it only affects the noise and nothing else).
+
+Below is such a list of "true 16-bit audio" games that actually benefit from enabling 16-bit audio. The majority of these games supported the Sound Blaster 16 (enable it via `sbtype = sb16`), and a smaller percentage of them the Gravis Ultrasound (GUS) (enable via the `gus = on`).
 
 | Game    | Year | Internal Sound Data | PCM Output Format | Audio Engine/Library | Comments |
 |:---|     :--- |     :--- |     :--- |     :--- |     :---   |
-| AH-64D Longbow | 1996 |  | 16-bit stereo @22kHz  | Miles AIL/MSS |  |
+| AH-64D Longbow | 1996 |  | 16-bit stereo @ 22kHz  | Miles AIL/MSS |  |
 | Blood | 1997 |  | 16-bit stereo up to 44.1kHz | Apogee Sound System | Mixing/output rate defined in BLOOD.CFG |
 | Command & Conquer | 1995 | ADPCM mono @ 22kHz | 16-bit mono @ 22kHz  | HMI SOS |  |
 | Command & Conquer: Red Alert | 1996 | ADPCM mono @ 22kHz | 16-bit mono @ 22kHz | HMI SOS |  |
@@ -37,6 +41,7 @@ This is a list of games that need `sbtype = sb16` or `gus = true` to enable 16-b
 | Shattered Steel | 1996 |  | 16-bit mono @ 22kHz | HMI SOS |  |
 | Slater and Charlie Go Camping | 1993 |  | 16-bit mono @ 11kHz & 22kHz    | SOL | Requires updated AUDBLAST.DRV |
 | Space Quest 6: The Spinal Frontier | 1995 | 16-bit @ 22kHz (MIDI music) | 8 & 16-bit mono @ 22kHz  | SOL |  |
+| Star Trek: The Next Generation – A Final Unity | 1995 | | 16-bit stereo @ 22kHz  | |  | |
 | Torin's Passage | 1995 |  | 8 & 16-bit stereo @ 22kHz  | SOL |  |
 | [Under a Killing Moon](Config-file-examples#under-a-killing-moon) | 1994 | 16-bit @ 22kHz (MIDI music) | 16-bit stereo @ 22kHz  | HMI SOS |  |
 | The Pandora Directive | 1996 |  | 16-bit stereo @ 22kHz | HMI SOS |  |
