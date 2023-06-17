@@ -680,22 +680,22 @@ by editing the file "Russel.dat" with an HexEdior at your installation folder. T
 the first byte 0000. This contains a switch to determine if the "keydisk" check is needed or not. 
 A Value of 09 indicates a floppy check, it the normal value after the first installation. 
 If you have unexact copies of your Lemmings Disks, the Error occurs. A value of 00 to 08 indicates 
-a "keydisk" check is not needed. To fix the game, use the Hex Editior to change the byte to 00. 
+a "keydisk" check is not needed. To fix the game, use the Hex Editor to change the byte to 00. 
 Fixing this Byte lasts for the the first time you start the game, but each time you run Lemmings, 
 the program adds 1 to this byte, until 09 is reached and the "keydisk" check will then be required again. 
 Run Lemmings once (to get the other bytes correct),then on exit, enter ATTRIB -H +R RUSSELL.DAT at the DOS prompt
 to make the file READ-ONLY, preventing the byte being updated.
 ```
 
-Instead of modifying `russell.dat` with a hex editor, you can do the following:
+Instead of modifying `RUSSELL.DAT` with a hex editor, you can do the following:
 
 1. Outside of Dosbox Staging, open your Lemmings 1991 game folder.
 
-2. Scroll down to the file `russell.dat`.
+2. Scroll down to the file `RUSSELL.DAT`.
 
-3) Overwrite your current `russell.dat` with the one from your original install media.
+3) Overwrite your current `RUSSELL.DAT` with the one from your original install media.
 
-4) After you have overwritten it, right click on your new copy of `russell.dat`, then select and open Properties.
+4) After you have overwritten it, right click on your new copy of `RUSSELL.DAT`, then select and open Properties.
 
 5) Under the Attributes section, **tick the `Read-only` box**.
 
