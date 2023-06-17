@@ -672,7 +672,8 @@ Per https://www.dosbox.com/comp_list.php?letter=L&showID=382:
 ```
 Courtesy of user McWulff on Dosbox.com
 
-For all with the error "Lemmings Disk 1 not found" or "Lemmings Disk 1 Not found, insert into drive A or B and retry":
+For all with the error "Lemmings Disk 1 not found" or "Lemmings Disk 1 Not found, 
+insert into drive A or B and retry":
 
 The Error occurs because of the Copy Protection "keydisk" on the floppy disks. You can handle the Error 
 by editing the file "Russel.dat" with an HexEdior at your installation folder. The important byte is
