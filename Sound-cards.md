@@ -419,7 +419,7 @@ UltraMID games are similar to native games in their configuration, however addit
 ### Procedure
 
 1. Start with the [GUS-Native configuration] setup described above.
-2. Download and extract [ultrasnd.zip] ([mirror]) along-side your games or even inside a specific game's directory.
+2. Download and extract [ultrasnd.zip] along-side your games or even inside a specific game's directory.
    
     **The resulting `ULTRASND` directory needs be available inside of a dosbox-mounted drive.**
 
@@ -800,5 +800,4 @@ tandy_dac_filter    = on
 [Top]: Sound-Cards
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
 [`U:` drive]: Add-Utilities#u-drive
-[ultrasnd.zip]: https://github.com/dosbox-staging/dosbox-staging/files/9690113/ultrasnd.zip
-[mirror]: https://drive.google.com/file/d/1eKzcpKvIR4_V4jTLHu5-6IHIMMCX0o2H/view
+[ultrasnd.zip]: https://github.com/dosbox-staging/dosbox-staging/files/9229146/ultrasnd.zip
