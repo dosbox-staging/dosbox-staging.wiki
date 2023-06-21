@@ -440,6 +440,8 @@ UltraMID games are similar to native games in their configuration, however addit
 
 Check the [config files section] for examples.
 
+Most people will only ever require the above steps to enjoy games with GravisUltrasound support. Advanced users who like tinkering can check out [this package](https://archive.org/details/GravisUltrasoundDOSDriverPackage) that contains all the original files plus the improved Pro Patches Lite patch set (setup instructions included).
+
 ## HMI setup detection issue
 Refer to the [HMI setup with GUS] section for a solution should your GUS card not being detected properly by the HMI middleware.
 
