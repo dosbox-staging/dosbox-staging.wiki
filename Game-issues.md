@@ -680,11 +680,11 @@ Workaround for version 1.20 (`SIER.EXE` dated December 1996):
 
 Edit `RESOURCE.CFG` file in your LSL7 root directory.
 
-Find this value and set it to 32k:
+Find value `audioSize` and set it to 32k:
 
 `audioSize = 32k`
 
-This is a well working audio buffer value from SCI 2.1 engine (LSL7 is a SCI 3 game) and will significantly reduce occurence of intermittent garbled audio and make the game playable.
+This is a well working audio buffer value from SCI 2.1 engine (LSL7 is a SCI 3 engine game) and will significantly reduce occurrence of intermittent garbled audio and make the game playable.
 
 [[Top]]
 
