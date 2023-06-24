@@ -680,7 +680,7 @@ Workaround for version 1.20 (`SIER.EXE` dated December 1996):
 
 Edit `RESOURCE.CFG` file in your LSL7 root directory.
 
-Find value `audioSize` and set it to 32k:
+Find variable `audioSize` and set it to value `32k`:
 
 `audioSize = 32k`
 
