@@ -684,7 +684,7 @@ Find variable `audioSize` and set it to value `32k`:
 
 `audioSize = 32k`
 
-This is a well working audio buffer value from SCI 2.1 engine (LSL7 is a SCI 3 engine game) and will significantly reduce occurrence of intermittent garbled audio and make the game playable.
+This is a well functioning audio buffer value from SCI 2.1 engine (LSL7 is a SCI 3 engine game) and will significantly reduce occurrence of intermittent garbled audio and make the game playable.
 
 [[Top]]
 
