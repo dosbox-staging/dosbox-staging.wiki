@@ -666,7 +666,17 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 
 **Fix for intermittent garbled audio**
 
-Lorem Ipsum
+NOTE: Changing `SIER.EXE` to different version than your saved games will invalidate your saved games!
+
+For version 1.01 (`SIER.EXE` dated October 1996):
+
+[lsl7_noisehack.zip]
+
+Installation instructions:
+
+Replace SIER.EXE with the file in the archive above.
+
+For version 1.20 (`SIER.EXE` dated December 1996):
 
 [[Top]]
 
