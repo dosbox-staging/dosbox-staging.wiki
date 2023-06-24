@@ -1051,3 +1051,4 @@ C:\>config -set sbtype=sb1
 [UniVBE]: UniVBE
 [Utilities]: Add-Utilities
 [`XCOPY.EXE`]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/xcopy.html
+[lsl7_noisehack.zip](https://github.com/dosbox-staging/dosbox-staging/files/11858343/lsl7_noisehack.zip)
