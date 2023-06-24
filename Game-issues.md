@@ -33,6 +33,7 @@
   - [Judge Dredd](#judge-dredd)
   - [Jurassic War](#jurassic-war)
   - [Last Express](#last-express)
+  - [Leisure Suit Larry 7](#leisure-suit-larry-7)
   - [Lemmings (1991)](#lemmings-1991)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
@@ -659,7 +660,9 @@ UNINSTAL.EXE
 More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
 
 [[Top]]
-
+---
+### Leisure Suit Larry 7
+[[Top]]
 ---
 ### Lemmings (1991)
 
