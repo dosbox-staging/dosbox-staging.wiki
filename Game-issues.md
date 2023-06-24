@@ -663,9 +663,10 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 
 ---
 ### Leisure Suit Larry 7
-[[Top]]
 
 Lorem Ipsum
+
+[[Top]]
 
 ---
 ### Lemmings (1991)
