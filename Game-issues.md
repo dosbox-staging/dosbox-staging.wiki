@@ -660,9 +660,13 @@ UNINSTAL.EXE
 More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
 
 [[Top]]
+
 ---
 ### Leisure Suit Larry 7
 [[Top]]
+
+Lorem Ipsum
+
 ---
 ### Lemmings (1991)
 
