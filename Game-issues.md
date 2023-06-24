@@ -664,11 +664,11 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 ---
 ### Leisure Suit Larry 7
 
-**Fix for intermittent garbled audio**
+**Intermittent garbled audio**
 
 NOTE: Changing `SIER.EXE` to different version than your saved games will invalidate your saved games!
 
-For version 1.01 (`SIER.EXE` dated October 1996):
+Fix for version 1.01 (`SIER.EXE` dated October 1996):
 
 [lsl7_noisehack.zip]
 
@@ -676,7 +676,15 @@ Installation instructions:
 
 Replace SIER.EXE with the file in the archive above.
 
-For version 1.20 (`SIER.EXE` dated December 1996):
+Workaround for version 1.20 (`SIER.EXE` dated December 1996):
+
+Edit `RESOURCE.CFG` file in your LSL7 root directory.
+
+Find this value and set it to 32k:
+
+`audioSize = 32k`
+
+This is a well working audio buffer value from SCI 2.1 engine (LSL7 is a SCI 3 game) and will significantly reduce occurence of intermittent garbled audio and make the game playable.
 
 [[Top]]
 
