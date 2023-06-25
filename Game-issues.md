@@ -668,7 +668,7 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 
 NOTE: Changing `SIER.EXE` to different version than your saved games will invalidate your saved games!
 
-Fix for version 1.01 (`SIER.EXE` dated October 1996):
+**Fix for version 1.01 (`SIER.EXE` dated October 1996):**
 
 [lsl7_noisehack.zip]
 
@@ -676,7 +676,7 @@ Installation instructions:
 
 Replace SIER.EXE with the file in the archive above.
 
-Workaround for version 1.20 (`SIER.EXE` dated December 1996):
+**Workaround for version 1.20 (`SIER.EXE` dated December 1996):**
 
 Edit `RESOURCE.CFG` file in your LSL7 root directory.
 
