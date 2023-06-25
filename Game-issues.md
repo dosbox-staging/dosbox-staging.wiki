@@ -666,7 +666,7 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 
 **Intermittent garbled audio**
 
-NOTE: Changing `SIER.EXE` to different version than your saved games will invalidate your saved games!
+**NOTE: Changing `SIER.EXE` to different version than your saved games will invalidate your saved games!**
 
 **Fix for version 1.01 (`SIER.EXE` dated October 1996):**
 
