@@ -715,7 +715,10 @@ Run Lemmings once (to get the other bytes correct),then on exit, enter ATTRIB -H
 to make the file READ-ONLY, preventing the byte being updated.
 ```
 
-Instead of modifying `RUSSELL.DAT` with a hex editor, you can do the following:
+If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
+[Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
+
+Alternatively, instead of modifying `RUSSELL.DAT` with a hex editor, you can do the following:
 
 1. Outside of Dosbox Staging, open your Lemmings 1991 game folder.
 
