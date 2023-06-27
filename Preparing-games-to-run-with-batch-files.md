@@ -11,7 +11,7 @@
 
 # Introduction
 
-Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) have had a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are parsed and executed by `COMMAND.COM` command-line interpreter.
+Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) have had a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are parsed and executed by [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM) [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface).
 
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
 
@@ -30,8 +30,6 @@ config -set "cycles=auto 12000 50%%"
 In this example we first unmount a CD-ROM disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
 
 # See also
-
-* [serial port source code](https://github.com/dosbox-staging/dosbox-staging/tree/main/src/hardware/serialport) — dosbox-stage github
 
 * [DOS](https://en.wikipedia.org/wiki/DOS) — Wikipedia
 * [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) — Wikipedia
