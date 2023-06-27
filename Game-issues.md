@@ -364,7 +364,7 @@ Creating a .bat file that includes all of the above fixes is highly recommended 
 ```
 gus = false
 z:
-imgmount d "path\to\CHASMPR.cue" -t cdrom
+imgmount d path\to\CHASMPR.cue -t cdrom
 c:
 cd chasm
 ctrloop.com
