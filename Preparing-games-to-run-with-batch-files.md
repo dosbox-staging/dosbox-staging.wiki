@@ -4,18 +4,15 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Multiplayer](#multiplayer)
-  - [Host](#host)
-  - [Client](#client)
-- [Serial ports](#serial-ports)
-  - [Defaults](#defaults)
-  - [Examples](#examples)
-  - [Nullmodem options](#nullmodem-options)
-  - [Nullmodem escape characters](#nullmodem-escape-characters)
+- [Examples]
 - [See also](#see-also)
 
 </details>
 
 # Introduction
 
-IBM PC based DOS operating systems have had a handy batch scripting function from their initial release in 1981 to automate actions. Batch files exist in filename extension `.BAT` files and are parsed by `COMMAND.COM` command-line interpreter. We're mostly focusing on preparing games to run with batch files with minimum user effort with examples in this article.
+IBM PC based DOS operating systems have had a handy batch scripting function from their initial release in 1981 to automate actions. Batch files exist in filename extension `.BAT` files and are parsed by `COMMAND.COM` command-line interpreter. To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files with minimum user effort with examples in this article.
+
+# Examples
+
+# See also
