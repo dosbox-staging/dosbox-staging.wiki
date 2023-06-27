@@ -4,7 +4,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Examples]
+- [Examples](#examples)
 - [See also](#see-also)
 
 </details>
