@@ -349,7 +349,7 @@ If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`,
 
 2. Open Dosbox-Staging and imgmount your Chasm: The Rift's CUE/BIN pair:
 
-* `imgmount d path\to\CHASMPR.CUE -t cdrom` 
+* `imgmount d path\to\CHASMPR.cue -t cdrom` 
 
 3. In your Chasm: The Rift folder, first run `ctrloop.com`, then `chasm.exe` itself.
 
