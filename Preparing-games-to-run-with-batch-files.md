@@ -11,7 +11,7 @@
 
 # Introduction
 
-Every IBM PC compatible DOS operating system such as MS-DOS have had a handy batch scripting feature to automate user actions from their initial release. Batch files exist in filename extension `.BAT` files and are parsed and executed by `COMMAND.COM` command-line interpreter.
+Every IBM PC compatible [DOS] operating system such as [MS-DOS] have had a handy batch scripting feature to automate user actions from their initial release. Batch files exist in filename extension `.BAT` files and are parsed and executed by `COMMAND.COM` command-line interpreter.
 
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
 
