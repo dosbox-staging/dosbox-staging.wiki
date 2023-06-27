@@ -16,6 +16,7 @@
   - [Alpha Storm](#alpha-storm)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [CHAMP Galagon](#champ-galagon)
+  - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
@@ -321,6 +322,53 @@ ipx = false
 
 [speaker]
 pcspeaker = none
+```
+
+[[Top]]
+
+---
+### Chasm: The Rift
+
+After a new installation of Chasm: The Rift, Dosbox Staging can only run the game with `core = simple`. 
+
+If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`, Chasm's executable will display the error message `Runtime error 200 at 0002:1524`.
+
+**Fix for Game Not Running with Core = Auto or Core = Dynamic**:
+
+1. Download [CSMTCPIP.EXE](https://web.archive.org/web/20090410053211/http://action-forms.com/files/patches/chasm/csmtcpip.exe) and move it into your Chasm: The Rift folder.
+
+2. Open Dosbox-Staging, navigate to your Chasm: The Rift folder, run `CSMTCPIP.EXE`, and wait for the patch to finish. Afer the patch finishes, run `FIX.EXE` as well.
+
+3. Exit Dosbox-Staging and extract [PS10.EXE](http://www.old-games.ru/forum/attachments/ps10-exe-rar.20333/) into your Chasm: The Rift folder. This will overwrite the existing `PS10.EXE` file.
+
+4. Now you can run Chasm: The Rift with either `core = auto` or `core = dynamic` in Dosbox-Staging as normal.
+
+**Fix for CDDA Music Not Looping**:
+
+1. Download and extract *both files* in [CTRLOOP.ZIP](https://www.vogons.org/download/file.php?id=9107) into your Chasm: The Rift folder.
+
+2. Open Dosbox-Staging and imgmount your Chasm: The Rift's CUE/BIN pair:
+
+* `imgmount d path\to\CHASMPR.CUE -t cdrom` 
+
+3. In your Chasm: The Rift folder, first run `ctrloop.com`, then `chasm.exe` itself.
+
+The original Vogons thread regarding this issue is located [here](https://www.vogons.org/viewtopic.php?p=225579#p225579).
+
+**Fix for Garbled Sound Effects and Dialogue in Cut Scenes**
+
+1. Set `gus = false`, either in your `dosbox-staging.conf` or relevant .bat file.
+
+To save yourself manual typing every time you open Dosbox-Staging, create a .bat file containing all of the following commands:
+
+```
+gus = false
+z:
+imgmount d "path\to\CHASMPR.cue" -t cdrom
+c:
+cd chasm
+ctrloop.com
+chasm
 ```
 
 [[Top]]
