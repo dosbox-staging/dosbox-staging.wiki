@@ -18,4 +18,4 @@
 
 # Introduction
 
-DOS has had a handy batch scripting function from its initial release to automate actions. Batch files exist in filename extension `.BAT` files and are parsed by `COMMAND.COM` command-line interpreter. We're mostly focusing on preparing games to run with batch files with minimum user effort with examples in this article.
+IBM PC based DOS operating systems have had a handy batch scripting function from their initial release in 1981 to automate actions. Batch files exist in filename extension `.BAT` files and are parsed by `COMMAND.COM` command-line interpreter. We're mostly focusing on preparing games to run with batch files with minimum user effort with examples in this article.
