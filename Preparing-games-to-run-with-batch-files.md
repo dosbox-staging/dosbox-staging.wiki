@@ -11,7 +11,7 @@
 
 # Introduction
 
-Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) have had a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are parsed and executed by [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM) [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface).
+Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) have had a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are parsed and executed by [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM) [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter).
 
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
 
@@ -35,4 +35,4 @@ In this example we first unmount a CD-ROM disc image so Blood disc image can be 
 * [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) — Wikipedia
 * [Batch file](https://en.wikipedia.org/wiki/Batch_file) — Wikipedia
 * [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM) — Wikipedia
-* [Command-line interface](https://en.wikipedia.org/wiki/Command-line_interface) — Wikipedia
+* [Command-line interface](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) — Wikipedia
