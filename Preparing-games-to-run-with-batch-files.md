@@ -17,6 +17,18 @@ To run batch files type for example `GAMEPREP.BAT` to execute it on command-line
 
 # Examples
 
+## Blood
+
+```
+imgmount -u d
+imgmount d y:\blood\blood.cue -t cdrom
+config -set "cycles=auto 12000 80%%"
+blood.exe
+config -set "cycles=auto 12000 50%%"
+```
+
+In this example we first unmount a CD-ROM disc image so Blood disc image can be mounted. Then we set the game to run at 80 % load of a single client CPU thread for better performance. We execute the game by running `BLOOD.EXE` and after the game has terminated we return to run at 50 % load of a single client CPU thread.
+
 # See also
 
 https://en.wikipedia.org/wiki/DOS<br>
