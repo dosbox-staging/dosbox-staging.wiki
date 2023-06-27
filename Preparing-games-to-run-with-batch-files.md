@@ -35,4 +35,4 @@ In this example we first unmount a CD-ROM disc image so Blood disc image can be 
 * [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) — Wikipedia
 * [Batch file](https://en.wikipedia.org/wiki/Batch_file) — Wikipedia
 * [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM) — Wikipedia
-* [Command-line interface](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) — Wikipedia
+* [Command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) — Wikipedia
