@@ -17,3 +17,5 @@
 </details>
 
 # Introduction
+
+DOS has had a handy batch scripting function from its initial release to automate actions. Batch files exist in filename extension `.BAT` files and are parsed by `COMMAND.COM` command-line interpreter.
