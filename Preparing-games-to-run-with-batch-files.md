@@ -11,7 +11,7 @@
 
 # Introduction
 
-Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) have had a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are parsed then executed by [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM), the [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) for DOS.
+Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) have had a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are first parsed and then executed by [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM), the [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) for DOS.
 
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
 
