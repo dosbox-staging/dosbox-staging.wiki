@@ -5,6 +5,7 @@
 
 - [Introduction](#introduction)
 - [Examples](#examples)
+  - [Blood](#blood)
 - [See also](#see-also)
 
 </details>
