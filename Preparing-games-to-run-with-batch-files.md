@@ -27,7 +27,7 @@ blood.exe
 config -set "cycles=auto 12000 50%%"
 ```
 
-In this example we first unmount a CD-ROM disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We execute the game by running `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
+In this example we first unmount a CD-ROM disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
 
 # See also
 
