@@ -337,7 +337,7 @@ If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`,
 
 1. Download [CSMTCPIP.EXE](https://web.archive.org/web/20090410053211/http://action-forms.com/files/patches/chasm/csmtcpip.exe) and move it into your Chasm: The Rift folder.
 
-2. Open Dosbox-Staging, navigate to your Chasm: The Rift folder, run `CSMTCPIP.EXE`, and wait for the patch to finish. Afer the patch finishes, run `FIX.EXE` as well.
+2. Open Dosbox-Staging, navigate to your Chasm: The Rift folder, run `CSMTCPIP.EXE`, and wait for the patch to finish. After the patch finishes, run `FIX.EXE` as well.
 
 3. Exit Dosbox-Staging and extract [PS10.EXE](http://www.old-games.ru/forum/attachments/ps10-exe-rar.20333/) into your Chasm: The Rift folder. This will overwrite the existing `PS10.EXE` file.
 
