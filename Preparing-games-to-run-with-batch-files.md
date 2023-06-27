@@ -18,3 +18,7 @@ To run batch files type for example `GAMEPREP.BAT` to execute it on command-line
 # Examples
 
 # See also
+
+https://en.wikipedia.org/wiki/MS-DOS
+https://en.wikipedia.org/wiki/Command-line_interface
+https://en.wikipedia.org/wiki/COMMAND.COM
