@@ -329,7 +329,7 @@ pcspeaker = none
 ---
 ### Chasm: The Rift
 
-After a new installation of Chasm: The Rift, Dosbox Staging can only run the game with `core = simple`. 
+After a new installation of Chasm: The Rift, Dosbox-Staging can only run the game with `core = simple`. 
 
 If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`, Chasm's executable will display the error message `Runtime error 200 at 0002:1524`.
 
@@ -359,7 +359,7 @@ The original Vogons thread regarding this issue is located [here](https://www.vo
 
 1. Set `gus = false`, either in your `dosbox-staging.conf` or relevant .bat file.
 
-To save yourself manual typing every time you open Dosbox-Staging, create a .bat file containing all of the following commands:
+Creating a .bat file that includes all of the above fixes is highly recommended to avoid configuring settings and run commands every time you open Dosbox-Staging.  Please refer to the example .bat file below:
 
 ```
 gus = false
@@ -368,7 +368,7 @@ imgmount d "path\to\CHASMPR.cue" -t cdrom
 c:
 cd chasm
 ctrloop.com
-chasm
+chasm.exe
 ```
 
 [[Top]]
