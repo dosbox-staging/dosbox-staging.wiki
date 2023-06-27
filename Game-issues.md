@@ -359,7 +359,7 @@ The original Vogons thread regarding this issue is located [here](https://www.vo
 
 1. Set `gus = false`, either in your `dosbox-staging.conf` or relevant .bat file.
 
-Creating a .bat file that includes all of the above fixes is highly recommended to avoid configuring settings and run commands every time you open Dosbox-Staging.  Please refer to the example .bat file below:
+Creating a .bat file that includes all of the above fixes is highly recommended to avoid configuring settings and running commands every time you open Dosbox-Staging.  Please refer to the example .bat file below:
 
 ```
 gus = false
