@@ -33,8 +33,8 @@ In this example we first unmount a CD-ROM disc image so Blood disc image can be 
 
 * [serial port source code](https://github.com/dosbox-staging/dosbox-staging/tree/main/src/hardware/serialport) — dosbox-stage github
 
-* [DOS](https://en.wikipedia.org/wiki/DOS)
-* [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS)
-* [Batch file](https://en.wikipedia.org/wiki/Batch_file)
-* [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM)
-* [Command-line interface](https://en.wikipedia.org/wiki/Command-line_interface)
+* [DOS](https://en.wikipedia.org/wiki/DOS) — Wikipedia
+* [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) — Wikipedia
+* [Batch file](https://en.wikipedia.org/wiki/Batch_file) — Wikipedia
+* [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM) — Wikipedia
+* [Command-line interface](https://en.wikipedia.org/wiki/Command-line_interface) — Wikipedia
