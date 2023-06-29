@@ -345,7 +345,7 @@ If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`,
 
 **Fix for CDDA Music Not Looping**:
 
-1. Download and extract *both files* in [CTRLOOP.ZIP](https://www.vogons.org/download/file.php?id=9107) into your Chasm: The Rift folder.
+1. Download and extract *both files* from [CTRLOOP.ZIP](https://www.vogons.org/download/file.php?id=9107) into your Chasm: The Rift folder.
 
 2. Open Dosbox-Staging and imgmount your Chasm: The Rift's CUE/BIN pair:
 
