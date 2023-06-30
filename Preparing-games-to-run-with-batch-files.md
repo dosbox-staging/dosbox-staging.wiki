@@ -82,7 +82,7 @@ cd path\to\perfas
 as.exe
 ```
 
-`cycles = 60000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 60,000 CPU Cycles per millisecond. Since Perfect Assassin runs fine within the range **60000** to **100000** of CPU Cycles, setting CPU cycles to any number within this range will run the game without any problems.
+`cycles = 60000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 60,000 CPU Cycles per millisecond. Since Perfect Assassin runs fine within the range **60000** to **100000** CPU Cycles, setting CPU cycles to any number within this range will run the game without any problems.
 
 `c:` switches to the C Drive.  For most people, the C drive will be where their game installations are located.
 
