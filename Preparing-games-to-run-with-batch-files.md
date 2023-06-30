@@ -73,7 +73,7 @@ chasm.exe
 
 ## Commander Keen 1, 2, and 3
 
-Commander Keens 1, 2, 3 sound their best with pcspeaker's `impulse` setting. The following three separate .bat files will run their respective Commander Keen episodes with impulse pcspeaker enabled:
+Commander Keens 1, 2, and 3 sound their best with pcspeaker's `impulse` setting. The following three separate .bat files will run their respective Commander Keen episodes with impulse pcspeaker enabled:
 
 ```
 pcspeaker = impulse
