@@ -6,6 +6,8 @@
 - [Introduction](#introduction)
 - [Examples](#examples)
   - [Blood](#blood)
+  - [Chasm: The Rift](#chasm-the-rift)
+  - [Perfect Assassin](#perfect-assassin)
 - [See also](#see-also)
 
 </details>
@@ -61,11 +63,32 @@ chasm.exe
 
 `c:` switches to the C Drive.  For most people, the C drive will be where their game installations are located.
 
-`cd chasm` switches to the Chasm: The Rift game directory. By default, Chasm is installed to `c:\chasm`.
+`cd chasm` switches to the Chasm: The Rift game directory. By default, Chasm is installed to `c:\chasm`, but if this was installed somewhere else, change that in the .bat script accordingly.
 
 `ctrloop.com` fixes the [CDDA-Audio-Not-Looping-Correctly Bug](https://www.vogons.org/viewtopic.php?p=225579#p225579) as described earlier.
 
 `chasm.exe` runs Chasm: The Rift itself.  
+
+## Perfect Assassin
+
+**Do not** run Perfect Assassin with `cycles = max`. If you do, the game [will crash](https://github.com/dosbox-staging/dosbox-staging/issues/2475) upon entering the first cave where you talk to the dying alien. 
+
+Instead, run this game with a CPU cycle count in the range of **60000** to **100000** accordingly.
+
+```
+cycles = 60000
+c:
+cd path\to\perfas
+as.exe
+```
+
+`cycles = 60000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 60,000 CPU Cycles per millisecond. Since Perfect Assassin runs fine within the range **60000** to **100000** of CPU Cycles, setting CPU cycles to any number within this range will run the game without any problems.
+
+`c:` switches to the C Drive.  For most people, the C drive will be where their game installations are located.
+
+`cd path\to\perfas` to the Perfect Assassin game directory.  Change **path\to\perfas** in the .bat script to wherever Perfect Assassin was actually installed.
+
+`as.exe` runs Perfect Assassin itself.
 
 # See also
 
