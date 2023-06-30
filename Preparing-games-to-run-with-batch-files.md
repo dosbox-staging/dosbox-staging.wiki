@@ -57,7 +57,7 @@ chasm.exe
 
 `z:` switches to the Z drive where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
 
-`imgmount d path\to\CHASMPR.cue -t cdrom` mounts the CD that will play the game's CDDA (Compact Disc Digital Audio) music.
+`imgmount d path\to\CHASMPR.cue -t cdrom` mounts the CD that will play the game's CDDA (Compact Disc Digital Audio) music. Also make sure to replace **path\to\CHASMPR.cue** with the actual location of your cue file.
 
 `c:` switches to the C Drive.  For most people, the C drive will be where their game installations are located.
 
