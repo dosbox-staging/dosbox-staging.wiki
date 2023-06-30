@@ -30,6 +30,43 @@ config -set "cycles=auto 12000 50%%"
 
 First we first unmount a CD-ROM disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
 
+## Chasm: The Rift
+
+Before creating and running the batch script below, please follow the five steps as written here. If you do not follow these steps and try to run Chasm: The Rift with either `core = auto` or `core = dynamic`, Chasm's executable will display the error message `Runtime error 200 at 0002:1524`. The game's CDDA (Compact Disc Digital Audio) music will not loop properly either.  The `ctrloop.com` file fixes the game's [CDDA Audio Not Looping Correctly (Vogons Forum Thread)](https://www.vogons.org/viewtopic.php?p=225579#p225579).
+
+1. Download [CSMTCPIP.EXE](https://web.archive.org/web/20090410053211/http://action-forms.com/files/patches/chasm/csmtcpip.exe) and move it into your Chasm: The Rift folder.
+
+2. Open Dosbox-Staging, navigate to your Chasm: The Rift folder, run `CSMTCPIP.EXE`, and wait for the patch to finish. After the patch finishes, run `FIX.EXE` as well.
+
+3. Exit Dosbox-Staging and extract [PS10.EXE](http://www.old-games.ru/forum/attachments/ps10-exe-rar.20333/) into your Chasm: The Rift folder. This will overwrite the existing `PS10.EXE` file.
+
+4. Now you can run Chasm: The Rift with either `core = auto` or `core = dynamic` in Dosbox-Staging as normal.
+
+5. Go [here](https://www.vogons.org/download/file.php?id=9107) to download the `CTRLOOP.ZIP`file and extract both files from the zip file into the Chasm: The Rift game directory. You will then have `ctrloop.com` and `ctrloop.asm` in your game folder.
+
+```
+gus = false
+z:
+imgmount d path\to\CHASMPR.cue -t cdrom
+c:
+cd chasm
+ctrloop.com
+chasm.exe
+```
+`gus = false` disables Gravis Ultrasound, in order to prevent garbled sound effects and dialogue in Chasm: The Rift's cut scenes.
+
+`z:` switches to the Z drive where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+
+`imgmount d path\to\CHASMPR.cue -t cdrom` mounts the CD that will play the game's CDDA (Compact Disc Digital Audio) music.
+
+`c:` switches to the C Drive.  For most people, the C drive will be where their game installations are located.
+
+`cd chasm` switches to the Chasm: The Rift game directory. By default, Chasm is installed to `c:\chasm`.
+
+`ctrloop.com` fixes the [CDDA-Audio-Not-Looping-Correctly Bug](https://www.vogons.org/viewtopic.php?p=225579#p225579) as described earlier.
+
+`chasm.exe` runs Chasm: The Rift itself.  
+
 # See also
 
 * [DOS](https://en.wikipedia.org/wiki/DOS) — Wikipedia
