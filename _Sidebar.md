@@ -9,6 +9,7 @@
 ### How-to's
 * [Getting started](Getting-started)
 * [Config file examples](Config-file-examples)
+* [Preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files)
 * [Instant launch](Instant-launch)
 * [Keymapper](Keymapper)
 * [Dual-mouse gaming](Dual-mouse-gaming)
