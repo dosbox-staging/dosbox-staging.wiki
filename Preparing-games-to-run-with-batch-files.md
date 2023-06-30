@@ -86,7 +86,7 @@ as.exe
 
 `c:` switches to the C Drive.  For most people, the C drive will be where their game installations are located.
 
-`cd path\to\perfas` to the Perfect Assassin game directory.  Change **path\to\perfas** in the .bat script to wherever Perfect Assassin was actually installed.
+`cd path\to\perfas` switches to the Perfect Assassin game directory.  Change **path\to\perfas** in the .bat script to wherever Perfect Assassin was actually installed.
 
 `as.exe` runs Perfect Assassin itself.
 
