@@ -73,7 +73,7 @@ chasm.exe
 
 ## Commander Keen 1, 2, and 3
 
-Commander Keens 1, 2, and 3 sound their best with pcspeaker's `impulse` setting. The following three separate .bat files will run their respective Commander Keen episodes with impulse pcspeaker enabled:
+Commander Keen 1, 2, and 3 sound their best with pcspeaker's `impulse` setting. The following three separate .bat files will run their respective Commander Keen episodes with impulse pcspeaker enabled:
 
 ```
 pcspeaker = impulse
@@ -98,6 +98,13 @@ cd c:\keen3
 keen3.exe
 ```
 
+`pcspeaker = impulse` changes the pcspeaker emulation from discrete to impulse.  This is recommended for Commander Keen 1, 2, and 3 because they are all square-wave sound games.
+
+`c:` changes to the C drive.
+
+`cd c:\keen1` changes to the Commander Keen 1 game directory.  (`cd c:\keen2` and `cd c:\keen3` switch to their respective game folders).
+
+`keen1.exe` runs Commander Keen 1 itself. (`keen2.exe` and `keen3.exe` run their respective episodes).
 
 
 ## Duke Nukem 2
