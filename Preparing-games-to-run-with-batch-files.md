@@ -7,6 +7,8 @@
 - [Examples](#examples)
   - [Blood](#blood)
   - [Chasm: The Rift](#chasm-the-rift)
+  - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
+  - [Duke Nukem 2](#duke-nukem-2)
   - [Perfect Assassin](#perfect-assassin)
 - [See also](#see-also)
 
@@ -68,6 +70,56 @@ chasm.exe
 `ctrloop.com` fixes the [CDDA-Audio-Not-Looping-Correctly Bug](https://www.vogons.org/viewtopic.php?p=225579#p225579) as described earlier.
 
 `chasm.exe` runs Chasm: The Rift itself.  
+
+## Commander Keen 1, 2, and 3
+
+Commander Keens 1, 2, 3 sound their best with pcspeaker's `impulse` setting. The following three separate .bat files will run their respective Commander Keen episodes with impulse pcspeaker enabled:
+
+```
+pcspeaker = impulse
+c:
+cd c:\keen1
+keen1.exe
+```
+
+
+```
+pcspeaker = impulse
+c:
+cd c:\keen2
+keen2.exe
+```
+
+
+```
+pcspeaker = impulse
+c:
+cd c:\keen3
+keen3.exe
+```
+
+
+
+## Duke Nukem 2
+
+Unfortunately, Duke Nukem 2 is [CPU Speed Sensitive](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games), unlike its many 1990s DOS platformer contemporaries (Commander Keen Series, Jill of the Jungle, etc). 
+
+As a result, you **cannot** use `cycles = max` for Duke Nukem 2, otherwise it will run too fast.
+
+```
+cycles = 4500
+c:
+cd duke2
+nukem2.exe
+```
+
+`cycles = 4500` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 4,500 CPU Cycles per millisecond.  For Duke Nukem 2, setting the CPU Cycle any higher than 4500 makes the game run so fast that it becomes unplayable.
+
+`c:` switches to the C Drive.
+
+`cd duke2` switches to the Duke Nukem 2 game folder.
+
+`nukem2.exe` runs Duke Nukem 2 itself.
 
 ## Perfect Assassin
 
