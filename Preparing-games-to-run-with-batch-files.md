@@ -10,6 +10,7 @@
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Perfect Assassin](#perfect-assassin)
+  - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
 - [See also](#see-also)
 
 </details>
@@ -148,6 +149,33 @@ as.exe
 `cd path\to\perfas` switches to the Perfect Assassin game directory.  Change **path\to\perfas** in the .bat script to wherever Perfect Assassin was actually installed.
 
 `as.exe` runs Perfect Assassin itself.
+
+## Ultima Underworld 1 and 2
+
+Note: `game.gog` is found within the Underworld 1 and 2 GOG offline installer and can be extracted from that installer using the [innoextract](https://constexpr.org/innoextract/innoextract.1) command. If you install Ultima Underworld 1 and 2 from the CD image `game.gog`, both games must be run from the CD image itself. You will also find two newly created folders called `UNDEROM1` and `UNDEROM2` in your mounted DOS games directory. 
+
+```
+mousectl dos -r 125
+imgmount d "path\to\game.gog" -t cdrom
+d:
+uw.exe
+```
+
+```
+mousectl dos -r 125
+imgmount d "path\to\game.gog" -t cdrom
+d:
+uw2.exe
+```
+
+`mousectl dos -r 125` sets the mouse's sampling rate to 125 Hz. Ultima Underworld 1 and 2 do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better. For further explanation on mouse sampling rates, visit [here](https://github.com/dosbox-staging/dosbox-staging/issues/1722#issuecomment-1204378913).
+
+`imgmount d "path\to\game.gog" -t cdrom` imgmounts the Ultima Underworld 1 and 2 CD image from which both games are run. 
+
+`d:` changes to the D drive where `game.gog` is imgmounted.
+
+`uw.exe` runs Ultima Underworld 1 itself. (`uw2.exe` is for Ultima Underworld 2).
+
 
 # See also
 
