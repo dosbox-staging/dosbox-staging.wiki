@@ -156,21 +156,21 @@ Note: `game.gog` is found within the Underworld 1 and 2 GOG offline installer an
 
 ```
 mousectl dos -r 125
-imgmount d "path\to\game.gog" -t cdrom
+imgmount d path\to\game.gog -t cdrom
 d:
 uw.exe
 ```
 
 ```
 mousectl dos -r 125
-imgmount d "path\to\game.gog" -t cdrom
+imgmount d path\to\game.gog -t cdrom
 d:
 uw2.exe
 ```
 
 `mousectl dos -r 125` sets the mouse's sampling rate to 125 Hz. Ultima Underworld 1 and 2 do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better. For further explanation on mouse sampling rates, visit [here](https://github.com/dosbox-staging/dosbox-staging/issues/1722#issuecomment-1204378913).
 
-`imgmount d "path\to\game.gog" -t cdrom` imgmounts the Ultima Underworld 1 and 2 CD image from which both games are run. 
+`imgmount d path\to\game.gog -t cdrom` imgmounts the Ultima Underworld 1 and 2 CD image from which both games are run. 
 
 `d:` changes to the D drive where `game.gog` is imgmounted.
 
