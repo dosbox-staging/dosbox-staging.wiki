@@ -11,6 +11,7 @@
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Perfect Assassin](#perfect-assassin)
+  - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
 - [See also](#see-also)
 
@@ -192,6 +193,65 @@ as.exe
 `cd path\to\perfas` switches to the Perfect Assassin game directory.  Change **path\to\perfas** in the .bat script to wherever Perfect Assassin was actually installed.
 
 `as.exe` runs Perfect Assassin itself.
+
+## Second Reality by Future Crew (Demoscene)
+
+[What Is Demoscene? (Wikipedia Article)](https://en.wikipedia.org/wiki/Demoscene)
+
+[Second Reality by Future Crew - Download Link](https://files.scene.org/view/mirrors/hornet/demos/1993/0-9/2ndreal.zip)
+
+*Note: Place the demo files in a directory tree like `C:\2NDREL\`: This demo has a bug where the second half of the demo crashes if the full path is too short, or too long. (e.g. C:\DEMOS\FC\2NDREL is too long and triggers the crash as does putting it directly into C:\).* 
+
+Take the settings listed in [this Github post](https://github.com/dosbox-staging/dosbox-staging/issues/1002#issuecomment-846605312) (*excluding* startup_verbosity) and create a .bat file with the settings below:
+
+```
+gus = true
+fullscreen = true
+output = texturenb
+machine = vgaonly
+memsize = 8
+aspect = true
+core = dynamic
+cycles = 25000
+tandy = off
+xms = false
+ems = true
+umb = false
+c:
+cd 2ndreal
+second.exe
+```
+`gus = true` enables Gravis Ultrasound, which is the highest sound and music quality for this demo.
+
+`fullscreen = true` sets the demo to full screen, instead of window mode.
+
+`output = texturenb` sets the video system Dosbox-Staging will use to display video.
+
+`machine = vgaonly` specifies the type of machine Dosbox-Staging tries to emulate, in this case **VGA Only**.
+
+`memsize = 8` sets the amount of RAM available to the demo to 8 Megabytes.
+
+`aspect = true` scales the vertical resolution to produce a 4:3 display aspect ratio.
+
+`core = dynamic` is the best way to run 99% of DOS games and Dosbox-Staging usually defaults to this mode, but specifying this setting never hurts.
+
+`cycles = 25000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 25,000 CPU Cycles per millisecond.
+
+`tandy = off` disables Tandy Sound System emulation.
+
+`xms = false` disables the [Extended Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Extended_memory).
+
+`ems = true` enables the [Expanded Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Expanded_memory), which `second.exe` requires in order to run.
+
+`umb = false` disables the [Upper Memory Blocks](https://www.vogonswiki.com/index.php/DOS_memory_management#Upper_memory).
+
+`c:` switches to the C drive.
+
+`cd 2ndreal` switches to the Second Reality demo folder.
+
+`second.exe` runs Second Reality itself.
+
+Also, after starting `second.exe`, set Sound Card to `Gravis Ultrasound, 512 K of memory (Stereo)`, Sound Quality to `High`, and keep Demo Looping `Disabled`.
 
 ## Ultima Underworld 1 and 2
 
