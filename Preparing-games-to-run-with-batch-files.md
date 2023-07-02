@@ -6,6 +6,7 @@
 - [Introduction](#introduction)
 - [Examples](#examples)
   - [Blood](#blood)
+  - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
@@ -34,6 +35,48 @@ config -set "cycles=auto 12000 50%%"
 ```
 
 First we first unmount a CD-ROM disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
+
+## CHAMP Galagon
+
+Per [this issue](https://github.com/dosbox-staging/dosbox-staging/issues/2483), Champ Galagon randomly crashes at the Name Entry screen. To reduce the probably of this occurring (but not entirely eliminating it), you can create a .bat file with the following commands:
+
+```
+core = dynamic
+cycles = 23880
+dos_rate = 60
+sbtype = sb16
+xms = false
+ems = false
+umb = false
+ne2000 = false
+ipx = false
+pcspeaker = none
+c:
+cd c:\champ\galagon
+galagon.exe
+```
+
+`core = dynamic` is the best way to run 99% of DOS games and Dosbox-Staging usually defaults to this mode, but specifying this setting never hurts.
+
+`cycles = 23880` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 23,880 CPU Cycles per millisecond.
+
+`dos_rate = 60` customizes the emulated video mode's frame rate.
+
+`sbtype = sb16` specifies the type of Sound Blaster sound card to emulate, in this case **Sound Blaster 16**.
+
+`xms = false`, `ems = false`, and `umb = false` disable any extended memory, expanded memory, or upper memory block features, since this game does not need very much RAM to run.
+
+`ne2000 = false` disables emulation of a Novell NE2000 network card on a software-based network. CHAMP Galagon does not have online multiplayer support, so a network card is not needed in order to run this game.
+
+`ipx = false` disables IPX over UDP/IP emulation. CHAMP Galagon does not have online multiplayer support, let alone IPX support. As a result, IPX is also not needed in order to run this game.
+
+`pcspeaker = none` disables Dosbox-Staging's PC Speaker emulation. CHAMP Galagon does not support PC Speaker, so disabling PC Speaker is the obvious choice here. 
+
+`c:` switches to the C drive.
+
+`cd c:\champ\galagon` switches to the CHAMP Galagon directory. By default, CHAMP Galagon is installed to `c:\champ\galagon`, but this can be changed at install time if appropriate.
+
+`galagon.exe` runs CHAMP Galagon itself.
 
 ## Chasm: The Rift
 
