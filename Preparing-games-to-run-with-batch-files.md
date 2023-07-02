@@ -251,7 +251,7 @@ second.exe
 
 `second.exe` runs Second Reality itself.
 
-Also, after starting `second.exe`, set Sound Card to `Gravis Ultrasound, 512 K of memory (Stereo)`, Sound Quality to `High`, and keep Demo Looping `Disabled`.
+Also, after starting `second.exe`, at the demo's configuration screen, set Sound Card to `Gravis Ultrasound, 512 K of memory (Stereo)`, Sound Quality to `High`, and keep Demo Looping `Disabled`.
 
 ## Ultima Underworld 1 and 2
 
