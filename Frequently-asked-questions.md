@@ -101,7 +101,7 @@ You can adjust the number of CPU Cycles that Dosbox-Staging emulates per second 
 
 2) Open your `dosbox-staging.conf`, scroll down to **[autoexec]**, and type `cycles xxxxx`, replacing `xxxxx` with the number of CPU cycles you want to use.
 
-3) In the Dosbox-Staging command prompt, simply type `cycles xxxxx`, replacing `xxxxx` with the number of CPU cycles you want to use. Note that if you do this from the Dosbox-Staging command prompt, and then you close Dosbox-Staging, you will have to adjust the cycles again when you open Dosbox-Staging again at a later time.
+3) In the Dosbox-Staging command prompt, simply type `cycles xxxxx` and press Enter, replacing `xxxxx` with the number of CPU cycles you want to use. Note that if you do this from the Dosbox-Staging command prompt, and then you close Dosbox-Staging, you will have to adjust the cycles again when you open Dosbox-Staging again at a later time.
 
 4) Adding the line `cycles xxxxx` in your game's [.bat file](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#introduction), replacing `xxxxx` with the number of CPU cycles you want to use.
 
