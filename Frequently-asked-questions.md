@@ -105,6 +105,8 @@ You can adjust the number of CPU Cycles that Dosbox-Staging emulates per second 
 
 4) Adding the line `cycles xxxxx` in your game's [.bat file](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#introduction), replacing `xxxxx` with the number of CPU cycles you want to use.
 
+(Also, please be aware that the = sign is optional, so you can type either `cycles = xxxxx` or `cycles xxxxx` and Dosbox-Staging will recognize it regardless).
+
 Adjusting the CPU cycle count will be necessary for [CPU Speed Sensitive Games](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games) **that run too fast if the CPU Cycle count is set too high**, such as [Duke Nukem 2](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#duke-nukem-2).  
 
 Other games, such as [Perfect Assassin](https://github.com/dosbox-staging/dosbox-staging/issues/2475#issuecomment-1546998101), **crash** if the CPU Cycle count is set to [max](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#perfect-assassin).
