@@ -8,11 +8,13 @@
     - [How can I tell what CM32 rom file version I have?](#how-can-i-tell-what-cm32-rom-file-version-i-have)
 - Configuration
   - [Where is the config file?](#where-is-the-config-file)
+  - [Special Keys](#special-keys)
   - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
   - [Advanced CPU Cycle Count Configuration](#advanced-cpu-cycle-count-configuration)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
+
 - Video
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
@@ -69,6 +71,27 @@ MT32: Initialized CM-32L/LAPC-I Control v1.02
 - **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
 Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
+
+### Special Keys
+
+When running Dosbox-Staging, press any of the following key combinations below for their respective functions:
+
+|      Key   | Description | 
+|     :---:    |     :---:  |   
+| Alt + Enter | Switch between fullscreen and window mode. |
+| Alt + Pause | Pause / Unpause emulator. |
+| Ctrl + F1 | Start the [keymapper](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper). |
+| Ctrl + F4 | Swap mounted disk image, scan for changes on all drives. |
+| Alt + F5 | Save a screenshot of the rendered image. |
+| Ctrl + F5 | Save a screenshot of the DOS pre-rendered image. |
+| Ctrl + F6 | Start / Stop recording sound output to a wave file. |
+| Ctrl + F7 | Start / Stop recording video output to a zmbv file. |
+| Ctrl + F8 | Mute / Unmute the audio. |
+| Ctrl + F9 | Shutdown emulator. |
+| Ctrl + F10| Capture / Release the mouse. |
+| Ctrl + F11| Slow down emulation. |
+| Ctrl + F12| Speed up emulation. |
+| Alt + F12 | Unlock speed (turbo button / fast forward). |
 
 ### How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?
 
