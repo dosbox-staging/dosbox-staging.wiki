@@ -45,7 +45,7 @@ Legend:
 | BattleTech: The Crescent Hawk's Inception | - | :green_circle: **E** | - | :green_circle: |
 | Big Bird's Special Delivery | :green_circle: | - | - | - | PCjr Only; CBS Software release only; Hi-Tech re-release is CGA only
 | Black Cauldron, The | :green_circle: **E** | :green_circle: **E** | :green_circle: | :green_circle: |
-| Blue Angels: Formation Flight Simulation | - | :orange_circle: | - | :green_circle: | Composite color graphics look best on tandy
+| Blue Angels: Formation Flight Simulation | - | :orange_circle: | - | :green_circle: | Composite color graphics look best on Tandy
 | Championship Baseball | - | :green_circle: | - | - |
 | Curse of the Azure Bonds | - | :green_circle: **E** | - | :green_circle: |
 | Demon Stalkers | - | :green_circle: **E** | - | :green_circle: | Graphics will not display correctly with 768K of RAM, 640K should be used
