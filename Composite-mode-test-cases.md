@@ -26,7 +26,7 @@ Testing the various composite modes can be a confusing affair, so here are a few
   - Maniac Mansion Enhanced (Tandy)
   - Zak McKracken Enhanced (Tandy)
 
-## 640x200 2-colour (M_CGA2_COMPOSITE)
+## 640x200 monochrome (M_CGA2_COMPOSITE)
 
   - Bruce Lee / in-game (Tandy, `BRUCELEE.EXE`, composite mode)
   - California Games (CGA, "CGA 16-color mode")
