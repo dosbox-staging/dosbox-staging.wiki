@@ -31,6 +31,7 @@
 * [Zandronum Discord Channel](https://discord.gg/fNW79Fm)
 * [Doomworld Forum Thread: Multiplayer Doom Discord Channel List](https://www.doomworld.com/forum/topic/94590-doom-discords/)
 * [IDGames: Doom 2 and other ID Software Games Custom Level Site](https://www.doomworld.com/idgames/levels/doom2/Ports/megawads/)
+* [IDGames (Backup Site)](https://www.gamers.org/pub/idgames/)
 * [Cacowards: Doomworld's Yearly Awards for the Best Doom Levels Made by the Doom Community](https://doomworld.com/cacowards/)
 * [Doomworld: The Top 100 Wads of All Time](https://www.doomworld.com/10years/bestwads/)
 * [Doomworld: The Top 100 Most Memorable Doom Maps](https://www.doomworld.com/25years/top-100-memorable-maps/)
