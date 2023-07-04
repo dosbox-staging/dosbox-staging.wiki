@@ -6,16 +6,16 @@ Testing the various composite modes can be a confusing affair, so here are a few
 
   - Adventures in Serenia (PCjr, 1982 version)
   - Ancient Art of War, The (PCjr)
-  - Bruce Lee - Title Screen (PCjr, `BRUCEJR.EXE`)
   - Below the Root (PCjr)
+  - Bruce Lee - Title Screen (PCjr, `BRUCEJR.EXE`)
   - California Games (PCjr, "CGA 4-color mode", "CGA MORE-color mode")
   - Maniac Mansion Enhanced (PCjr)
   - Zak McKracken Enhanced (PCjr)
 
 ## 320x200 4-colour (M_CGA4_COMPOSITE)
 
-  - California Games (CGA, "CGA 4-color mode", "CGA MORE-color mode")
   - Ancient Art of War, The (CGA, Tandy)
+  - California Games (CGA, "CGA 4-color mode", "CGA MORE-color mode")
   - Bruce Lee / title screen (Tandy, `BRUCELEE.EXE`, composite or RGB mode)
   - Maniac Mansion Enhanced (CGA)
 
