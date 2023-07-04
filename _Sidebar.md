@@ -23,7 +23,7 @@
 * [Dual OPL2 games](Dual-OPL2-games)
 * [DOS/32A compatibility](DOS-32A-compatibility-list)
 * [DOS commands](DOS-commands)
-* [Games with Tandy & PCjr exclusive graphics and sound](Games-with-Tandy-&-PCjr-exclusive-graphics-and-sound)
+* [Games with enhanced Tandy & PCjr graphics and sound](Games-with-enhanced-Tandy-&-PCjr-graphics-and-sound)
 * [Shaders](Shaders)
 * [Special keys](Special-keys)
 
