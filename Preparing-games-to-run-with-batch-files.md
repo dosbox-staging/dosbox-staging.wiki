@@ -238,7 +238,7 @@ paga3 -e -k -s
 
 `cd path\to\paganitzu` switches to the Paganitsu game folder. Replace **path\to\paganitzu** in the .bat script with wherever Paganitzu was installed.
 
-`paga1 -e -k -s` opens Paganitsu Episode 1 itself.  `-e` sets the video mode to 16 Color EGA / VGA, `-k` sets the controls to keyboard, and `-s` enables sound. (`paga2.exe` and `paga3.exe` run their respective episodes).
+`paga1 -e -k -s` runs Paganitsu Episode 1 itself.  `-e` sets the video mode to 16 Color EGA / VGA, `-k` sets the controls to keyboard, and `-s` enables sound. (`paga2.exe` and `paga3.exe` run their respective episodes).
 
 Note: Paganitzu only supports PC Speaker sound. If you want to play without sound, replace `-s` with `-q`.
 
