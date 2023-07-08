@@ -81,17 +81,17 @@ galagon.exe
 
 ## Chasm: The Rift
 
-Before creating and running the batch script below, please follow the five steps as written here. If you do not follow these steps and try to run Chasm: The Rift with either `core = auto` or `core = dynamic`, Chasm's executable will display the error message `Runtime error 200 at 0002:1524`. The game's CDDA (Compact Disc Digital Audio) music will not loop properly either.  The `ctrloop.com` file fixes the game's [CDDA Audio Not Looping Correctly (Vogons Forum Thread)](https://www.vogons.org/viewtopic.php?p=225579#p225579).
+Before creating and running the batch script below, please follow all the steps as written here. If you do not follow these steps and try to run Chasm: The Rift with either `core = auto` or `core = dynamic`, Chasm's executable will display the error message `Runtime error 200 at 0002:1524`. The game's CDDA (Compact Disc Digital Audio) music will not loop properly either.  The `ctrloop.com` file fixes the game's [CDDA Audio Not Looping Correctly (Vogons Forum Thread)](https://www.vogons.org/viewtopic.php?p=225579#p225579).
 
 1. Download [CSMTCPIP.EXE](https://web.archive.org/web/20090410053211/http://action-forms.com/files/patches/chasm/csmtcpip.exe) and move it into your Chasm: The Rift folder.
 
 2. Open Dosbox-Staging, navigate to your Chasm: The Rift folder, run `CSMTCPIP.EXE`, and wait for the patch to finish. After the patch finishes, run `FIX.EXE` as well.
 
-3. Exit Dosbox-Staging and extract [PS10.EXE](http://www.old-games.ru/forum/attachments/ps10-exe-rar.20333/) into your Chasm: The Rift folder. This will overwrite the existing `PS10.EXE` file.
+3. Exit Dosbox-Staging and extract [PS10.EXE](http://www.old-games.ru/forum/attachments/ps10-exe-rar.20333/) into your Chasm: The Rift folder. This will overwrite the existing `PS10.EXE` file. Now you can run Chasm: The Rift with either `core = auto` or `core = dynamic` in Dosbox-Staging as normal.
 
-4. Now you can run Chasm: The Rift with either `core = auto` or `core = dynamic` in Dosbox-Staging as normal.
+4. Go [here](https://www.vogons.org/download/file.php?id=9107) to download the `CTRLOOP.ZIP`file and extract only `ctrloop.asm` from the zip file into the Chasm: The Rift game directory. You will then have `ctrloop.com` in your game folder.
 
-5. Go [here](https://www.vogons.org/download/file.php?id=9107) to download the `CTRLOOP.ZIP`file and extract both files from the zip file into the Chasm: The Rift game directory. You will then have `ctrloop.com` and `ctrloop.asm` in your game folder.
+5. After completing steps 1 through 4, create a .bat file containing the following commands:
 
 ```
 gus = false
