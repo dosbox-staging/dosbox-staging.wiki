@@ -1014,7 +1014,7 @@ How to Bypass the CD Check for the GOG Release of Star Wars: Dark Forces without
 
 * Note: If either Firefox or Chrome refuse to download the SndFix.zip file, saying that the file is insecure, ignore that message and download the file.
 
-3. Extract the included **blaster.snd** file from SndFix.zip to your game installation's folder where the original **blaster.snd** is located.
+3. Extract the included **blaster.snd** file from SndFix.zip to your game installation's folder where the original **blaster.snd** is located.  This will overwrite the existing **blaster.snd** in your game folder.
 
 > The Sound Blaster base address is fixed by Supaplex at 220h, and used either
 IRQ 2, IRQ 3, IRQ5 or IRQ 7. Checking for the used IRQ, this sub-program
