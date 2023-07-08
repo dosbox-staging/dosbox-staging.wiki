@@ -11,7 +11,8 @@
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
-  - [Paganitzu](#paganitzu)
+  - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
+  - [Paganitzu](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
@@ -212,33 +213,64 @@ jf.exe b
 
 `jf.exe b` runs JetFighter: The Adventure itself and bypasses the title screen. You can omit the letter `b` in order to see the title screen if you so choose.
 
-## Paganitzu
+## Jill of the Jungle 1, 2, and 3
+
+The following three separate .bat files will run their respective Jill of the Jungle episodes:
+
+```
+c:
+cd c:\jill
+jill1.exe
+```
+
+
+```
+c:
+cd c:\jill
+jill2.exe
+```
+
+
+```
+c:
+cd c:\jill
+jill3.exe
+```
+`c:` switches to the C drive.
+
+`cd c:\jill` switches to the Jill of the Jungle game folder.
+
+`jill1.exe` runs Jill of the Jungle Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
+
+Note: When running any of the Jill of the Jungle episodes for the **first time**, press **c** to configure your graphics and sound settings and follow the prompts accordingly. Every subsequent time that you run these episodes, simply press **enter** to run the game, because the game executables will remember the graphics and sound settings you initially configured.
+
+## Paganitzu 1, 2, and 3
 
 The following three separate .bat files will run their respective Paganitzu episodes:
 
 ```
 c:
 cd path\to\paganitzu
-paga1 -e -k -s
+paga1.exe -e -k -s
 ```
 
 ```
 c:
 cd path\to\paganitzu
-paga2 -e -k -s
+paga2.exe -e -k -s
 ```
 
 ```
 c:
 cd path\to\paganitzu
-paga3 -e -k -s
+paga3.exe -e -k -s
 ```
 
 `c:` switches to the C drive.
 
 `cd path\to\paganitzu` switches to the Paganitsu game folder. Replace **path\to\paganitzu** in the .bat script with wherever Paganitzu was installed.
 
-`paga1 -e -k -s` runs Paganitsu Episode 1 itself.  `-e` sets the video mode to 16 Color EGA / VGA, `-k` sets the controls to keyboard, and `-s` enables sound. (`paga2.exe` and `paga3.exe` run their respective episodes).
+`paga1.exe -e -k -s` runs Paganitsu Episode 1 itself.  `-e` sets the video mode to 16 Color EGA / VGA, `-k` sets the controls to keyboard, and `-s` enables sound. (`paga2.exe` and `paga3.exe` run their respective episodes).
 
 Note: Paganitzu only supports PC Speaker sound. If you want to play without sound, replace `-s` with `-q`.
 
