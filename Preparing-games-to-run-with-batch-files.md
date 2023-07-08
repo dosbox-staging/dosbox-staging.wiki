@@ -10,6 +10,7 @@
   - [Chasm: The Rift](#chasm-the-rift)
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
+  - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Perfect Assassin](#perfect-assassin)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
@@ -172,6 +173,43 @@ nukem2.exe
 `cd duke2` switches to the Duke Nukem 2 game folder.
 
 `nukem2.exe` runs Duke Nukem 2 itself.
+
+## JetFighter: The Adventure
+
+```
+ver set 3.1
+machine = ega
+memsize = 4
+cycles = 1500
+cputype = 386_prefetch
+sbtype = none
+xms = false
+ems = false
+umb = false
+c:
+cd path\to\jet\fighter
+jf.exe b
+```
+
+`ver set 3.1` sets the version of DOS that Dosbox-Staging tries to emulate to version 3.1. If you run JetFighter: The Adventure and receive the error message `"Integer divide by 0"`, you will need to run the `ver set` command to remedy this issue.  If you do **not** run into this issue, then `ver set 3.1` will **not** be needed.
+
+`machine = ega` sets the machine that Dosbox-Staging tries to emulate to [Enhanced Graphics Adaptor](https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter).
+
+`memsize = 4` sets the amount of RAM available to the game to 4 Megabytes.
+
+`cycles = 1500` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 1,500 CPU Cycles per millisecond.
+
+`cputype = 386_prefetch` sets the CPU type that Dosbox-Staging tries to emulate to Prefetched 386, which Jetfighter requires in order to run at all.
+
+`sbtype = none` disables emulation of the Sound Blaster sound card. Since this game does not support Sound Blaster, there is no need to keep Sound Blaster enabled.
+
+`xms = false`, `ems = false`, and `umb = false` disable [Extended Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Extended_memory), [Expanded Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Expanded_memory), and [Upper Memory Blocks](https://www.vogonswiki.com/index.php/DOS_memory_management#Upper_memory) respectively.  JetFighter: The Adventure requires only 480k of conventional memory in order to run, so all of these various memory specifications are not needed here at all.
+
+`c:` switches to the C drive.
+
+`cd path\to\jet\fighter` switches to the Jetfighter game directory. Change **path\to\jet\fighter** to wherever it was installed on your system.
+
+`jf.exe b` runs JetFighter: The Adventure itself and bypasses the title screen. You can omit the letter `b` in order to see the title screen if you so choose.
 
 ## Perfect Assassin
 
