@@ -92,7 +92,7 @@ Before creating and running the batch script below, please follow all the steps 
 
 3. Exit Dosbox-Staging and extract [PS10.EXE](http://www.old-games.ru/forum/attachments/ps10-exe-rar.20333/) into your Chasm: The Rift folder. This will overwrite the existing `PS10.EXE` file. Now you can run Chasm: The Rift with either `core = auto` or `core = dynamic` in Dosbox-Staging as normal.
 
-4. Go [here](https://www.vogons.org/download/file.php?id=9107) to download the `CTRLOOP.ZIP`file and extract only `ctrloop.asm` from the zip file into the Chasm: The Rift game directory. You will then have `ctrloop.com` in your game folder.
+4. Go [here](https://www.vogons.org/download/file.php?id=9107) to download the `CTRLOOP.ZIP`file and extract only `ctrloop.com` from the zip file into the Chasm: The Rift game directory. You will then have `ctrloop.com` in your game folder.
 
 5. After completing steps 1 through 4, create a .bat file containing the following commands:
 
