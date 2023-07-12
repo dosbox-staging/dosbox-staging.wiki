@@ -36,6 +36,7 @@
   - [Last Express](#last-express)
   - [Leisure Suit Larry 7](#leisure-suit-larry-7)
   - [Lemmings (1991)](#lemmings-1991)
+  - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Perfect Assassin](#perfect-assassin)
@@ -799,6 +800,32 @@ To remedy this issue, you must do the following:
 4) Save `dosbox-staging.conf` and close the file.
 
 5) Run Lemmings in Dosbox Staging as normal.
+
+[[Top]]
+
+---
+
+### Lemmings 2: The Tribes
+
+**Game Refuses to Allow You to Play More Than One Level of Each Tribe and Save Your Progress**
+
+After a fresh install of Lemmings 2, if you find yourself unable to play more than the first level of each tribe and unable to save your game, you have triggered Lemmings 2's copy protection. To be able to play the game normally, you must do the following:
+
+1) Outside of Dosbox Staging, navigate to your Lemmings 2 folder and open the file `L2.RKO` inside of a hex editor.  
+
+* If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), [Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
+
+2) Scroll between offsets **69E0** and **69F0**, then find the hexadecimal sequence `74 0E C7 06 0B`. 
+
+3) Replace `74` with `EB`, then replace `0E` with `23`.
+
+4) You will now have the hexadecimal sequence `EB 23 C7 06 0B`.
+
+5) Save `L2.RKO` in the hex editor.
+
+6) Open Dosbox-Staging, navigate to your Lemmings 2 folder, and run the game executable `L2.EXE` as normal.
+
+To learn more about Lemmings 2's copy protection, truly one of the strangest in DOS, visit [this Vogons thread](https://www.vogons.org/viewtopic.php?p=1025446#p1025446). 
 
 [[Top]]
 
