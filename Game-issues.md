@@ -809,6 +809,8 @@ To remedy this issue, you must do the following:
 
 **Game Refuses to Allow You to Play More Than One Level of Each Tribe and Save Your Progress**
 
+*Thanks to Vogons user wbahnassi and usenet user Lam Chi-Fung for this information.*
+
 After a fresh install of Lemmings 2, if you find yourself unable to play more than the first level of each tribe and unable to save your game, you have triggered Lemmings 2's copy protection. To be able to play the game normally, you must do the following:
 
 1) Outside of Dosbox Staging, navigate to your Lemmings 2 folder and open the file `L2.RKO` inside of a hex editor.  
