@@ -1,5 +1,3 @@
-Thanks to @johnnovak for the incredible diagram!
-
 ![dosbox-staging-mixer-diagram]
 
 ---
