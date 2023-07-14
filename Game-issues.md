@@ -839,7 +839,7 @@ Alternatively, if you do not feel confident editing hex files, you can do the fo
 
 4) Save `L2.INI` and close the file.
 
-5) Open Dosbox-Staging, navigate to Lemmings 2: The Tribes game folder, and run `L2.EXE` as normal.
+5) Open Dosbox-Staging, navigate to your Lemmings 2: The Tribes game folder, and run `L2.EXE` as normal.
 
 
 [[Top]]
