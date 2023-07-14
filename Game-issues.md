@@ -813,7 +813,7 @@ To remedy this issue, you must do the following:
 
 After a fresh install of Lemmings 2, if you find yourself unable to play more than the first level of each tribe and unable to save your game, you have triggered Lemmings 2's copy protection. To be able to play the game normally, you must do the following:
 
-1) Outside of Dosbox Staging, navigate to your Lemmings 2 folder and open the file `L2.RKO` inside of a hex editor.  
+1) Outside of Dosbox-Staging, navigate to your Lemmings 2 folder and open the file `L2.RKO` inside of a hex editor.  
 
 * If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), [Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
 
@@ -828,6 +828,19 @@ After a fresh install of Lemmings 2, if you find yourself unable to play more th
 6) Open Dosbox-Staging, navigate to your Lemmings 2 folder, and run the game executable `L2.EXE` as normal.
 
 To learn more about Lemmings 2's copy protection, truly one of the strangest in DOS, visit [this Vogons thread](https://www.vogons.org/viewtopic.php?p=1025446#p1025446). 
+
+Alternatively, if you do not feel confident editing hex files, you can do the following:
+
+1) Outside of Dosbox-Staging, navigate to your Lemmings 2: The Tribes game folder.
+
+2) Open the file `L2.INI` in your text editor of choice.
+
+3) Change the `Bios` value to `732`, and the `Boot` value to `63`.
+
+4) Save `L2.INI` and close the file.
+
+5) Open Dosbox-Staging, navigate to Lemmings 2: The Tribes game folder, and run `L2.EXE` as normal.
+
 
 [[Top]]
 
