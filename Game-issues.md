@@ -829,7 +829,9 @@ After a fresh install of Lemmings 2, if you find yourself unable to play more th
 
 To learn more about Lemmings 2's copy protection, truly one of the strangest in DOS, visit [this Vogons thread](https://www.vogons.org/viewtopic.php?p=1025446#p1025446). 
 
-Alternatively, if you do not feel confident editing hex files, you can do the following:
+**Alternative Method: Editing the Bios and Boot Values in L2.INI to Be Able to Run Lemmings 2 Properly**
+
+If you do not feel confident editing hex files, you can do the following:
 
 *Thanks to Nicknine for this information.*
 
