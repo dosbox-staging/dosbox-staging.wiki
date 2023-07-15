@@ -843,7 +843,9 @@ Alternatively, if you do not feel confident editing hex files, you can do the fo
 
 5) Open Dosbox-Staging, navigate to your Lemmings 2: The Tribes game folder, and run `L2.EXE` as normal.
 
-**Important**: Editing the `Bios` and `Boot` values will only work for running Lemmings 2 in Dosbox-Staging. These two values will **not** work in original Dosbox 0.74-3.
+**Important**: Editing the `Bios` and `Boot` values will only work for running Lemmings 2 in Dosbox-Staging. These two values will **not** work in original Dosbox 0.74-3.  
+
+For original Dosbox 0.74-3, you must use `Bios = 732` and `Boot = 0` instead.
 
 [[Top]]
 
