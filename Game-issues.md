@@ -807,6 +807,29 @@ To remedy this issue, you must do the following:
 
 ### Lemmings 2: The Tribes
 
+**How to Install Lemmings 2 Despite the CD-ROM Installer's Error Message about a Modified L2.INI Preferences File**
+
+```
+Lemmings 2 NOT installed
+L2.INI preferences file modified,
+Change directory to D:\
+Then Type 'L2' to play.
+```
+
+In order to install Lemmings 2 via CD image, you will need to do the following.
+
+1) In Dosbox-Staging 0.79 and beyond, imgmount the CD image as your D Drive: `imgmount d path\to\lemmings2.iso` and change to the D drive with `D:`.
+
+2) From the root of the CD image, xcopy all files, folders and subfolders to your mounted C drive: `xcopy /e *.* c:\lem2`
+
+* This will create the folder **lem2** in your mounted C drive with all the files, folders and subfolders from the CD image.
+
+3) Outside of Dosbox-Staging, navigate to your **lem2** folder with either CMD or Powershell.
+
+4) In your CMD or Powershell window, make sure you are in the **lem2** folder, then run `attrib -r /s *.*`.
+
+* When you initially xcopy the CD's contents to your **lem2** folder, every file, folder, and subfolder will be **read-only**. The attrib command as shown above will remove read-only status on everything that exists within the **lem2** folder, which will allow you to hex edit `L2.RKO` in a hex editor or edit `L2.INI` in a text editor later. 
+
 **Game Refuses to Allow You to Play More Than One Level of Each Tribe and Save Your Progress**
 
 *Thanks to Vogons user Wbahnassi and Usenet user Lam Chi-Fung for this information.*
