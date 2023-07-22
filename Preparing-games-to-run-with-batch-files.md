@@ -9,6 +9,7 @@
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
+  - [Crystal Caves 1, 2, and 3](#crystal-caves-1-2-and-3)
   - [Cybersphere Plus](#cybersphere-plus)
   - [Duke Nukem 2](#duke-nukem-2)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
@@ -155,6 +156,32 @@ keen3.exe
 
 `keen1.exe` runs Commander Keen 1 itself. (`keen2.exe` and `keen3.exe` run their respective episodes).
 
+## Crystal Caves 1, 2, and 3
+
+```
+c:
+cd caves
+cc1.exe
+```
+
+```
+c:
+cd caves
+cc2.exe
+```
+
+```
+c:
+cd caves
+cc3.exe
+```
+
+`c:` switches to the C drive.
+
+`cd caves` switches to the Crystal Caves game directory which has 3 game executables, 1 for each of their respective episodes.
+
+`cc1.exe` runs Crystal Caves, Episode 1 itself.  (`cc2.exe` and `cc3.exe` run their respective episodes).
+
 ## Cybersphere Plus
 
 ```
@@ -254,7 +281,7 @@ jill3.exe
 
 `cd jill` switches to the Jill of the Jungle game folder.
 
-`jill1.exe` runs Jill of the Jungle Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
+`jill1.exe` runs Jill of the Jungle, Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
 
 Note: When running any of the Jill of the Jungle episodes for the **first time**, press **c** to configure your graphics and sound settings and follow the prompts accordingly. Every subsequent time that you run these episodes, simply press **enter** to run the game, because the game executables will remember the graphics and sound settings you initially configured.
 
