@@ -8,6 +8,7 @@
   - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
+  - [Cybersphere Plus](#cybersphere-plus)
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
@@ -154,6 +155,19 @@ keen3.exe
 
 `keen1.exe` runs Commander Keen 1 itself. (`keen2.exe` and `keen3.exe` run their respective episodes).
 
+## Cybersphere Plus
+
+```
+c:
+cd cybersh+
+CYBPLUS.EXE
+```
+
+`c:` switches to the C drive.
+
+`cd cybersh+` switches to the Cybersphere Plus game directory.  For QWERTY keyboards, press `SHIFT` and the `=` sign together to type the `+` symbol.
+
+`CYBPLUS.EXE` runs Cybersphere Plus itself.
 
 ## Duke Nukem 2
 
