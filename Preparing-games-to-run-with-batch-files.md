@@ -127,7 +127,7 @@ Commander Keen 1, 2, and 3 sound their best with pcspeaker's `impulse` setting. 
 ```
 pcspeaker = impulse
 c:
-cd c:\keen1
+cd keen1
 keen1.exe
 ```
 
@@ -135,7 +135,7 @@ keen1.exe
 ```
 pcspeaker = impulse
 c:
-cd c:\keen2
+cd keen2
 keen2.exe
 ```
 
@@ -143,7 +143,7 @@ keen2.exe
 ```
 pcspeaker = impulse
 c:
-cd c:\keen3
+cd keen3
 keen3.exe
 ```
 
@@ -151,7 +151,7 @@ keen3.exe
 
 `c:` changes to the C drive.
 
-`cd c:\keen1` changes to the Commander Keen 1 game directory.  (`cd c:\keen2` and `cd c:\keen3` switch to their respective game folders).
+`cd keen1` changes to the Commander Keen 1 game directory.  (`cd keen2` and `cd keen3` switch to their respective game folders).
 
 `keen1.exe` runs Commander Keen 1 itself. (`keen2.exe` and `keen3.exe` run their respective episodes).
 
@@ -233,26 +233,26 @@ The following three separate .bat files will run their respective Jill of the Ju
 
 ```
 c:
-cd c:\jill
+cd jill
 jill1.exe
 ```
 
 
 ```
 c:
-cd c:\jill
+cd jill
 jill2.exe
 ```
 
 
 ```
 c:
-cd c:\jill
+cd jill
 jill3.exe
 ```
 `c:` switches to the C drive.
 
-`cd c:\jill` switches to the Jill of the Jungle game folder.
+`cd jill` switches to the Jill of the Jungle game folder.
 
 `jill1.exe` runs Jill of the Jungle Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
 
