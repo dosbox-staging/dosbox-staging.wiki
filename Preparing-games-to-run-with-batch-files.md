@@ -16,6 +16,7 @@
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Paganitzu](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
+  - [Police Quest 3](#police-quest-3)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
 - [See also](#see-also)
@@ -335,6 +336,18 @@ as.exe
 `cd path\to\perfas` switches to the Perfect Assassin game directory.  Change **path\to\perfas** in the .bat script to wherever Perfect Assassin was actually installed.
 
 `as.exe` runs Perfect Assassin itself.
+
+## Police Quest 3
+
+```
+config -set "cycles=auto 9800 50%%"
+config -set mididevice mt32
+scidhuv
+config -set mididevice fluidsynth
+config -set "cycles=auto 12000 50%%"
+```
+
+First we reduce real mode cycles to 9,800 in order for Roland MT-32/CM-32L to be recognised properly by the game (game patch is available to fix this but i haven't bothered). We set the MIDI subsystem to switch to Munt for Roland MT-32/CM-32L sound. We run the game by executing `SCIDHUV.EXE`. We set the MIDI subsystem to switch back to FluidSynth for General MIDI/Roland GS sound. After the game has terminated we return to run at 12,000 real mode cycles.
 
 ## Second Reality by Future Crew (Demoscene)
 
