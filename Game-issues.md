@@ -764,6 +764,8 @@ Run Lemmings once (to get the other bytes correct),then on exit, enter ATTRIB -H
 to make the file READ-ONLY, preventing the byte being updated.
 ```
 
+*Note: Linux and MacOS do **not** have the **attrib** command, so users of those operating systems will need to run `chmod 444 RUSSELL.DAT` instead to set the file to read-only.*
+
 If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
 [Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
 
