@@ -347,7 +347,7 @@ config -set mididevice fluidsynth
 config -set "cycles=auto 12000 50%%"
 ```
 
-First we reduce real mode cycles to 9,800 in order for the audio subsystem to be recognised properly by the game (a patch is available to fix this but i haven't bothered). We set the MIDI subsystem to switch to Munt for Roland MT-32/CM-32L sound. We run the game by executing `SCIDHUV.EXE`. After the game has terminated we set the MIDI subsystem to switch back to FluidSynth for General MIDI/Roland GS sound. We return to run at 12,000 real mode cycles.
+First we reduce real mode cycles to 9,800 in order for the audio subsystem to be recognised properly by the game (a patch is available to fix this but i haven't bothered). We set the MIDI subsystem to switch to Munt for Roland MT-32/CM-32L sound. We run the game by executing `SCIDHUV.EXE`. After the game has terminated we set the MIDI subsystem to switch back to FluidSynth for General MIDI/Roland GS sound and return to run at 12,000 real mode cycles.
 
 ## Second Reality by Future Crew (Demoscene)
 
