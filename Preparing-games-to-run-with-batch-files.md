@@ -377,7 +377,7 @@ HERETIC.EXE
 Note: If you want CD audio enabled for this game, run `SETUP.EXE` from the Hexen game folder, go to `Choose Music Sound Card`, select `CD Audio`, then press `Enter` to accept the changes. At the `SETUP.EXE` main menu, press `Escape` and select `Yes` to save your settings. Now run `HEXEN.EXE` with the CD disc image imgmounted as normal.
 
 ```
-`mouse_raw_input = true`
+mouse_raw_input = true
 z:
 imgmount d path\to\HEXEN11.CUE -t cdrom
 c:
