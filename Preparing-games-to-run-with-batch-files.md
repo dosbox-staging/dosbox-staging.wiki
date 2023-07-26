@@ -22,7 +22,7 @@
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
-  - [Jetpack]()
+  - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
