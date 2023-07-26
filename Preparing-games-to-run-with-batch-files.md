@@ -22,15 +22,18 @@
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
+  - [Jetpack]()
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 3](#police-quest-3)
+  - [Quake 1](#quake-1)
   - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
   - [ScubaVenture: The Search for Pirate's Treasure](#scubaventure-the-search-for-pirates-treasure)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
+  - [Wolfenstein 3D](#wolfenstein-3d)
 - [See also](#see-also)
 
 </details>
@@ -487,11 +490,28 @@ jf.exe b
 
 `xms = false`, `ems = false`, and `umb = false` disable [Extended Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Extended_memory), [Expanded Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Expanded_memory), and [Upper Memory Blocks](https://www.vogonswiki.com/index.php/DOS_memory_management#Upper_memory) respectively.  JetFighter: The Adventure requires only 480k of conventional memory in order to run, so all of these various memory specifications are not needed here at all.
 
-`c:` switches to the C drive.
+`c:` changes to the C drive.
 
 `cd path\to\jet\fighter` switches to the Jetfighter game directory. Change **path\to\jet\fighter** to wherever it was installed on your system.
 
 `jf.exe b` runs JetFighter: The Adventure itself and bypasses the title screen. You can omit the letter `b` in order to see the title screen if you so choose.
+
+## Jetpack
+
+Note: This game is **officially freeware** and can be downloaded from [Adept Software's Official Site](https://www.adeptsoftware.com/jetpack/). 
+
+```
+c:
+cd jetpak15
+JETPACK.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd jetpak15` changes to the Jetpack game folder.
+
+`JETPACK.EXE` runs Jetpack itself.
+
 
 ## Jill of the Jungle 1, 2, and 3
 
@@ -602,6 +622,30 @@ config -set "cycles=auto 12000 50%%"
 ```
 
 First we reduce real mode cycles to 9,800 in order for the audio subsystem to be recognised properly by the game (a patch is available to fix this but i haven't bothered). We set the MIDI subsystem switch to Munt for Roland MT-32/CM-32L sound. We run the game by executing `SCIDHUV.EXE`. After the game has terminated we set the MIDI subsystem switch back to FluidSynth for General MIDI/Roland GS sound and return to run at 12,000 real mode cycles.
+
+## Quake 1
+
+Note: Imgmounting the CUE file is required only for Quake 1's in-game music. Quake 1 does **not** prevent the game from running if the CDROM is not physically inserted, mounted, or imgmounted. 
+
+Note 2: Before starting Quake 1, make sure you [enable mouselook in Quake 1](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-tricks#quake-1---enabling-mouselook) first because this cannot be enabled in the in-game menu.
+
+```
+z:
+imgmount d path\to\QUAKE106.CUE -t cdrom
+c:
+cd quake
+QUAKE.EXE
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\QUAKE106.CUE -t cdrom` imgmounts the CD audio for this game. Replace **path\to\QUAKE106.CUE** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd quake` switches to Quake 1's game folder.
+
+`QUAKE.EXE` runs Quake 1 itself.
 
 ## Renegade: The Battle for Jacob's Star
 
@@ -722,6 +766,20 @@ uw2.exe
 `d:` changes to the D drive where `game.gog` is imgmounted.
 
 `uw.exe` runs Ultima Underworld 1 itself. (`uw2.exe` is for Ultima Underworld 2).
+
+## Wolfenstein 3D
+
+```
+c:
+cd wolf3d
+WOLF3D.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd wolf3d` switches to the Wolfenstein 3D game folder.
+
+`WOLF3D.EXE` runs Wolfenstein 3D itself.
 
 
 # See also
