@@ -316,7 +316,7 @@ DOOM2.EXE
 
 `cd doom2` switches to Doom 2: Hell on Earth's game folder.
 
-`DOOM2.EXE`
+`DOOM2.EXE` runs Doom 2: Hell on Earth itself.
 
 ## Duke Nukem 2
 
