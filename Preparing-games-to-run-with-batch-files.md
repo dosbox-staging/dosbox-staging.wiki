@@ -15,7 +15,7 @@
   - [Duke Nukem 2](#duke-nukem-2)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
-  - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5.x)
+  - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Paganitzu](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 3](#police-quest-3)
