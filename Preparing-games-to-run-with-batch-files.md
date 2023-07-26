@@ -377,7 +377,7 @@ nukem2.exe
 
 ## Duke Nukem 3D: Atomic Edition
 
-**Important: Duke Nukem 3D: Atomic Edition requires the CD-Rom to be physically inserted, mounted, or imgmounted. Otherwise, the game will not start at all.**
+**Important: Duke Nukem 3D: Atomic Edition requires the CD-ROM to be physically inserted, mounted, or imgmounted. Otherwise, the game will not start at all.**
 
 ```
 z:
