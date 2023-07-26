@@ -15,7 +15,9 @@
   - [Cybersphere Plus](#cybersphere-plus)
   - [Doom 1 / The Ultimate Doom](#doom-1--the-ultimate-doom)
   - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
+  - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
+  - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
   - [Epic Pinball](#epic-pinball)
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
@@ -318,6 +320,40 @@ DOOM2.EXE
 
 `DOOM2.EXE` runs Doom 2: Hell on Earth itself.
 
+## Duke Nukem 1: Episodes 1, 2, and 3
+
+Duke Nukem 1: Episodes 1, 2, and 3 sound their best with pcspeaker's impulse setting. The following three separate .bat files will run their respective  episodes for Duke Nukem 1 with impulse pcspeaker enabled:
+
+```
+pcspeaker = impulse
+c:
+cd duke1
+DN1.EXE
+```
+
+```
+pcspeaker = impulse
+c:
+cd duke1
+DN2.EXE
+```
+
+```
+pcspeaker = impulse
+c:
+cd duke1
+DN3.EXE
+```
+
+`pcspeaker = impulse` changes the pcspeaker emulation from discrete to impulse.  This is recommended for all 3 episodes of Duke Nukem 1 because they are all square-wave sound games.
+
+`c:` switches to the C drive.
+
+`cd duke1` switches to the Duke Nukem 1 game folder.
+
+`DN1.EXE` runs Duke Nukem 1, Episode 1 itself. (`DN2.EXE` and `DN3.EXE` run their respective episodes).
+
+
 ## Duke Nukem 2
 
 Unfortunately, Duke Nukem 2 is [CPU Speed Sensitive](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games), unlike its many 1990s DOS platformer contemporaries (Commander Keen Series, Jill of the Jungle, etc). 
@@ -338,6 +374,28 @@ nukem2.exe
 `cd duke2` switches to the Duke Nukem 2 game folder.
 
 `nukem2.exe` runs Duke Nukem 2 itself.
+
+## Duke Nukem 3D: Atomic Edition
+
+**Important: Duke Nukem 3D: Atomic Edition requires the CD-Rom to be physically inserted, mounted, or imgmounted. Otherwise, the game will not start at all.**
+
+```
+z:
+imgmount d path\to\ATOMIC15.CUE -t cdrom
+c:
+cd duke3d
+DUKE3D.EXE
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\ATOMIC15.CUE" -t cdrom` imgmounts the CD audio for this game.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
+
+`c:` switches to the C drive.
+
+`cd duke3d` switches to the Duke Nukem 3D: Atomic Edition game folder.
+
+`DUKE3D.EXE` runs Duke Nukem 3D: Atomic Edition itself.
 
 ## Epic Pinball
 
@@ -388,7 +446,7 @@ HEXEN.EXE
 
 `z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
 
-`imgmount d path\to\HEXEN11.CUE -t cdrom` imgmounts the CD Audio for this game.
+`imgmount d path\to\HEXEN11.CUE -t cdrom` imgmounts the CD Audio for this game. Replace **path\to\HEXEN11.CUE** with the location on your system.
 
 `c:` changes to the C drive.
 
@@ -557,7 +615,7 @@ R.EXE
 ```
 `z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
 
-`imgmount d path\to\RENEGADE.CUE -t cdrom` imgmounts the CD audio for this game.
+`imgmount d path\to\RENEGADE.CUE -t cdrom` imgmounts the CD audio for this game.  Replace **path\to\RENEGADE.CUE** with the location on your system.
 
 `c:` changes to the C drive.
 
