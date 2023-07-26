@@ -14,6 +14,7 @@
   - [Crystal Dream II by Triton (Demoscene)](#crystal-dream-ii-by-triton-demoscene)
   - [Cybersphere Plus](#cybersphere-plus)
   - [Duke Nukem 2](#duke-nukem-2)
+  - [Epic Pinball](#epic-pinball)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
@@ -300,6 +301,23 @@ nukem2.exe
 `cd duke2` switches to the Duke Nukem 2 game folder.
 
 `nukem2.exe` runs Duke Nukem 2 itself.
+
+## Epic Pinball
+
+Note: This game has **seventeen** executable files, but the actual game executable is `PINBALL.EXE`.
+
+```
+c:
+cd path\to\epicpinball
+PINBALL.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd path\to\epicpinball` changes to Epic Pinball's game folder. Change **path\to\epicpinball** to the location of Epic Pinball's game folder on your system.
+
+`PINBALL.EXE` runs Epic Pinball itself.  All of the various `EP*.EXE` files are for the various pinball tables themselves.
+
 
 ## JetFighter: The Adventure
 
