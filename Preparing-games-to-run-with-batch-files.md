@@ -13,6 +13,8 @@
   - [Crystal Caves 1, 2, and 3](#crystal-caves-1-2-and-3)
   - [Crystal Dream II by Triton (Demoscene)](#crystal-dream-ii-by-triton-demoscene)
   - [Cybersphere Plus](#cybersphere-plus)
+  - [Doom 1 / The Ultimate Doom](#doom-1--the-ultimate-doom)
+  - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Epic Pinball](#epic-pinball)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
@@ -280,6 +282,39 @@ CYBPLUS.EXE
 `cd cybersh+` switches to the Cybersphere Plus game directory.  For QWERTY keyboards, press `SHIFT` and the `=` sign together to type the `+` symbol.
 
 `CYBPLUS.EXE` runs Cybersphere Plus itself.
+
+## Doom 1 / The Ultimate Doom
+
+```
+mouse_raw_input = true
+c:
+cd doom
+DOOM.EXE
+```
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within `dosbox-staging.conf`, instead of in this .bat file.
+
+`c:` switches to the C drive.
+
+`cd doom` switches to Doom 1's game folder.
+
+`DOOM.EXE` runs Doom 1 / The Ultimate Doom itself.
+
+## Doom 2: Hell on Earth
+
+```
+mouse_raw_input = true
+c:
+cd doom2
+DOOM2.EXE
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within `dosbox-staging.conf`, instead of in this .bat file.
+
+`c:` switches to the C drive.
+
+`cd doom2` switches to Doom 2: Hell on Earth's game folder.
+
+`DOOM2.EXE`
 
 ## Duke Nukem 2
 
