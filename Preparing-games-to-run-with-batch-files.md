@@ -15,6 +15,7 @@
   - [Duke Nukem 2](#duke-nukem-2)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
+  - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5.x)
   - [Paganitzu](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 3](#police-quest-3)
@@ -296,6 +297,10 @@ jill3.exe
 `jill1.exe` runs Jill of the Jungle, Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
 
 Note: When running any of the Jill of the Jungle episodes for the **first time**, press **c** to configure your graphics and sound settings and follow the prompts accordingly. Every subsequent time that you run these episodes, simply press **enter** to run the game, because the game executables will remember the graphics and sound settings you initially configured.
+
+## Microsoft Flight Simulator 5.x
+
+lorem ipsum
 
 ## Paganitzu 1, 2, and 3
 
