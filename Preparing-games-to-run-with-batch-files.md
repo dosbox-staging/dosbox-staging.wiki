@@ -11,12 +11,13 @@
   - [Colonization for Windows](#colonization-for-windows)
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Crystal Caves 1, 2, and 3](#crystal-caves-1-2-and-3)
+  - [Crystal Dream II by Triton (Demoscene)](#crystal-dream-ii-by-triton-demoscene)
   - [Cybersphere Plus](#cybersphere-plus)
   - [Duke Nukem 2](#duke-nukem-2)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
-  - [Paganitzu](#paganitzu-1-2-and-3)
+  - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 3](#police-quest-3)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
@@ -194,6 +195,75 @@ cc3.exe
 `cd caves` switches to the Crystal Caves game directory which has 3 game executables, 1 for each of their respective episodes.
 
 `cc1.exe` runs Crystal Caves, Episode 1 itself.  (`cc2.exe` and `cc3.exe` run their respective episodes).
+
+## Crystal Dream II by Triton (Demoscene)
+
+[What Is Demoscene (Wikipedia Article)](https://en.wikipedia.org/wiki/Demoscene)
+
+[Crystal Dream II by Triton - Download Link](https://files.scene.org/get:nl-https/demos/groups/triton/cd2-trn.zip)
+
+Take the settings listed in this [Github post](https://github.com/dosbox-staging/dosbox-staging/issues/1002#issuecomment-846605312) (*excluding* startup_verbosity and capture_mouse) and create a .bat file with the settings below:
+
+```
+fullscreen = true
+output = texturepp
+machine = vgaonly
+memsize = 2
+aspect = true
+core  = normal
+cycles = 40000
+tandy = off
+sbtype = none
+mididevice = none
+xms = true
+ems = false
+umb = false
+c:
+cd CD2-TRN
+CD2.EXE
+```
+
+`fullscreen = true` sets the demo to full screen, instead of window mode.
+
+`output = texturepp` sets the video system Dosbox-Staging will use to display video.
+
+`machine = vgaonly` specifies the type of machine Dosbox-Staging tries to emulate, in this case **VGA Only**.
+
+`memsize = 2` sets the amount of RAM available to the demo to 2 Megabytes.
+
+`aspect = true` scales the vertical resolution to produce a 4:3 display aspect ratio.
+
+`core = normal` sets the CPU used in emulation. Most DOS games and demos use dynamic core, but Crystal Dream II is an **exception** to that rule.
+
+`cycles  = 40000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 40,000 CPU Cycles per millisecond.
+
+`sbtype = none` disables Sound Blaster. Crystal Dream II uses Gravis Ultrasound (GUS) for the highest music and sound quality, so Sound Blaster is unnecessary here.
+
+`mididevice = none` disables all midi devices.  Crystal Dream II uses Gravis Ultrasound (GUS) for the highest music and sound quality, so midi devices are unnecessary here.
+
+`gus = true` enables Gravis Ultrasound, which is the highest sound and music quality used for Crystal Dream II.
+
+`gusdma  = 6` sets the Direct Memory Access channel number for Gravis Ultrasound to 6. 
+
+`pcspeaker = false` disables PC Speaker, since it is not needed for this demo.
+
+`tandy = off` disables Tandy Sound System emulation, since it is not needed for this demo.
+
+`disney = false` disables Disney Sound Source, since it is not needed for this demo.
+
+`xms = true` enables the [Extended Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Extended_memory), which `CD2.EXE` requires in order to run.
+
+`ems = false` disables the [Expanded Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Expanded_memory), which is not needed for this demo.
+
+`umb = false` disables the [Upper Memory Blocks](https://www.vogonswiki.com/index.php/DOS_memory_management#Upper_memory), which is not needed for this demo.
+
+`c:` switches to the C drive.
+
+`cd CD2-TRN` switches to the Crystal Dream II directory.
+
+`CD2.EXE` runs Crystal Dream II itself.
+
+Also, after you start `CD2.EXE` and reach the `Sound Device` screen, select `UltraSound` and press `enter`.
 
 ## Cybersphere Plus
 
