@@ -20,6 +20,7 @@
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 3](#police-quest-3)
+  - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
 - [See also](#see-also)
@@ -198,7 +199,7 @@ cc3.exe
 
 ## Crystal Dream II by Triton (Demoscene)
 
-[What Is Demoscene (Wikipedia Article)](https://en.wikipedia.org/wiki/Demoscene)
+[What Is Demoscene? (Wikipedia Article)](https://en.wikipedia.org/wiki/Demoscene)
 
 [Crystal Dream II by Triton - Download Link](https://files.scene.org/get:nl-https/demos/groups/triton/cd2-trn.zip)
 
@@ -446,6 +447,27 @@ config -set "cycles=auto 12000 50%%"
 ```
 
 First we reduce real mode cycles to 9,800 in order for the audio subsystem to be recognised properly by the game (a patch is available to fix this but i haven't bothered). We set the MIDI subsystem switch to Munt for Roland MT-32/CM-32L sound. We run the game by executing `SCIDHUV.EXE`. After the game has terminated we set the MIDI subsystem switch back to FluidSynth for General MIDI/Roland GS sound and return to run at 12,000 real mode cycles.
+
+## Renegade: The Battle for Jacob's Star
+
+Note: This game has **fourteen** executable files, but the actual game executable is `R.EXE`.
+
+```
+z:
+imgmount d path\to\RENEGADE.CUE -t cdrom
+c:
+cd renegade
+R.EXE
+```
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\RENEGADE.CUE -t cdrom` mounts the CD audio for this game.
+
+`c:` changes to the C drive.
+
+`cd renegade` changes to the game directory for Renegade: The Battle for Jacob's Star.
+
+`R.EXE` runs Renegade: The Battle for Jacob's Star itself. 
 
 ## Second Reality by Future Crew (Demoscene)
 
