@@ -8,6 +8,7 @@
   - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
+  - [Colonization for Windows](#colonization-for-windows)
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
   - [Crystal Caves 1, 2, and 3](#crystal-caves-1-2-and-3)
   - [Cybersphere Plus](#cybersphere-plus)
@@ -41,7 +42,7 @@ blood.exe
 config -set "cycles=auto 12000 50%%"
 ```
 
-First we first unmount a CD-ROM disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
+First we first unmount previous disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
 
 ## CHAMP Galagon
 
@@ -121,6 +122,16 @@ chasm.exe
 `ctrloop.com` fixes the [CDDA-Audio-Not-Looping-Correctly Bug](https://www.vogons.org/viewtopic.php?p=225579#p225579) as described earlier.
 
 `chasm.exe` runs Chasm: The Rift itself.  
+
+## Colonization for Windows
+
+```
+imgmount -u d
+imgmount d y:\colonize.cue -t cdrom
+win colonize.exe
+```
+
+First we first unmount previous CD-ROM disc image so Colonization for Windows disc image can be mounted and we mount Colonization for Windows CD-ROM disc image. When we specify `WIN COLONIZE.EXE` Windows will start and automatically run Colonization for Windows for us without having to browse around Program Manager to find and click the icon.
 
 ## Commander Keen 1, 2, and 3
 
