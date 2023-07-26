@@ -28,6 +28,7 @@
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 3](#police-quest-3)
   - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
+  - [ScubaVenture: The Search for Pirate's Treasure](#scubaventure-the-search-for-pirates-treasure)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
 - [See also](#see-also)
@@ -622,6 +623,20 @@ R.EXE
 `cd renegade` changes to the game directory for Renegade: The Battle for Jacob's Star.
 
 `R.EXE` runs Renegade: The Battle for Jacob's Star itself. 
+
+## ScubaVenture: The Search for Pirate's Treasure
+
+```
+c:
+cd scuba
+SCUBA.EXE
+```
+
+`c:` switches to the C drive.
+
+`cd scuba` switches to the game folder for ScubaVenture: The Search for Pirate's Treasure
+
+`SCUBA.EXE` runs the game itself.
 
 ## Second Reality by Future Crew (Demoscene)
 
