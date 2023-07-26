@@ -43,7 +43,7 @@ blood.exe
 config -set "cycles=auto 12000 50%%"
 ```
 
-First we first unmount previous disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
+First we unmount previous disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
 
 ## CHAMP Galagon
 
@@ -132,7 +132,7 @@ imgmount d y:\colonize.cue -t cdrom
 win colonize.exe
 ```
 
-First we first unmount previous CD-ROM disc image so Colonization for Windows disc image can be mounted and we mount Colonization for Windows CD-ROM disc image. When we execute `WIN COLONIZE.EXE` Windows will start and automatically run Colonization for Windows for us without having to browse around Program Manager to find and click the game icon.
+First we unmount previous CD-ROM disc image so Colonization for Windows disc image can be mounted and we mount Colonization for Windows CD-ROM disc image. When we execute `WIN COLONIZE.EXE` Windows will start and automatically run Colonization for Windows for us without having to browse around Program Manager to find and click the game icon.
 
 ## Commander Keen 1, 2, and 3
 
@@ -300,7 +300,17 @@ Note: When running any of the Jill of the Jungle episodes for the **first time**
 
 ## Microsoft Flight Simulator 5.x
 
-lorem ipsum
+```
+config -set "core=dynamic"
+config -set "cycles=auto 250000 50%%"
+imgmount -u d
+imgmount d y:\msflight.iso -t cdrom
+fs5 x
+config -set "core=auto"
+config -set "cycles=auto 12000 50%%"
+```
+
+Microsoft Flight Simulator 5.x is a real mode game with high performance requirements so we have to do few tricks to get it execute with acceptable performance. First we set core to dynamic for dynamic recompilation in real mode for better performance. Then we set 250,000 cycles for good performance (this may be too high for your system so lower it if necessary). We unmount previous CD-ROM disc image so Microsoft Flight Simulator 5.x disc image can be mounted and we mount Microsoft Flight Simulator 5.x CD-ROM disc image. We run the game by executing `FS5 X`. After the game has terminated we set core back to auto and return to run at 12,000 real mode cycles.
 
 ## Paganitzu 1, 2, and 3
 
