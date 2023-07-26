@@ -17,6 +17,8 @@
   - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Epic Pinball](#epic-pinball)
+  - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
+  - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
@@ -353,6 +355,47 @@ PINBALL.EXE
 
 `PINBALL.EXE` runs Epic Pinball itself.  All of the various `EP*.EXE` files are for the various pinball tables themselves.
 
+## Heretic: Shadow of the Serpent Riders
+
+```
+mouse_raw_input = true
+c:
+cd heretic
+HERETIC.EXE
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within `dosbox-staging.conf`, instead of in this .bat file.
+
+`c:` changes to the C drive.
+
+`cd heretic` changes to the game folder for Heretic: Shadow of the Serpent Riders.
+
+`HERETIC.EXE` runs Heretic: Shadow of the Serpent Riders itself.
+
+## Hexen: Beyond Heretic
+
+Note: If you want CD audio enabled for this game, run `SETUP.EXE` from the Hexen game folder, go to `Choose Music Sound Card`, select `CD Audio`, then press `Enter` to accept the changes. At the `SETUP.EXE` main menu, press `Escape` and select `Yes` to save your settings. Now run `HEXEN.EXE` with the CD disc image imgmounted as normal.
+
+```
+`mouse_raw_input = true`
+z:
+imgmount d path\to\HEXEN11.CUE -t cdrom
+c:
+cd hexen
+HEXEN.EXE
+```
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within `dosbox-staging.conf`, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\HEXEN11.CUE -t cdrom` imgmounts the CD Audio for this game.
+
+`c:` changes to the C drive.
+
+`cd hexen` switches to the Hexen: Beyond Heretic game folder.
+
+`HEXEN.EXE` runs Hexen: Beyond Heretic itself.
+
 
 ## JetFighter: The Adventure
 
@@ -514,7 +557,7 @@ R.EXE
 ```
 `z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
 
-`imgmount d path\to\RENEGADE.CUE -t cdrom` mounts the CD audio for this game.
+`imgmount d path\to\RENEGADE.CUE -t cdrom` imgmounts the CD audio for this game.
 
 `c:` changes to the C drive.
 
