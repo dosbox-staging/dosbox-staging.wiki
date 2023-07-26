@@ -132,7 +132,7 @@ imgmount d y:\colonize.cue -t cdrom
 win colonize.exe
 ```
 
-First we first unmount previous CD-ROM disc image so Colonization for Windows disc image can be mounted and we mount Colonization for Windows CD-ROM disc image. When we execute `WIN COLONIZE.EXE` Windows will start and automatically run Colonization for Windows for us without having to browse around Program Manager to find and click the icon.
+First we first unmount previous CD-ROM disc image so Colonization for Windows disc image can be mounted and we mount Colonization for Windows CD-ROM disc image. When we execute `WIN COLONIZE.EXE` Windows will start and automatically run Colonization for Windows for us without having to browse around Program Manager to find and click the game icon.
 
 ## Commander Keen 1, 2, and 3
 
