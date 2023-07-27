@@ -3,7 +3,7 @@
 
 - [Always Use Imgmount for Mounting Disc Images within Dosbox Staging](#always-use-imgmount-for-mounting-disc-images-within-dosbox-staging)
 - [Bring your own CD-DA](#Bring-your-own-CD-DA)
-- [Corridor 7's CD Music Configuration and CD Check](#Corridor-7s-CD-Music-Configuration-and-CD-Check)
+- [Corridor 7's CD Music Configuration and CD Check](#corridor-7s-cd-music-configuration-and-cd-check)
 - [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Patching Games](#patching-games)
