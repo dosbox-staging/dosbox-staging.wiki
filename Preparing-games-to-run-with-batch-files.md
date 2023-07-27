@@ -382,7 +382,7 @@ nukem2.exe
 
 ## Duke Nukem 3D: Atomic Edition
 
-**Important: Duke Nukem 3D: Atomic Edition requires the CD-ROM to be physically inserted, mounted, or imgmounted. Otherwise, the game will not start at all.**
+**Important: Atomic Edition requires the CD-ROM to be physically inserted, mounted, or imgmounted. Otherwise, the game will not start at all.**
 
 ```
 z:
@@ -394,7 +394,7 @@ DUKE3D.EXE
 
 `z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
 
-`imgmount d path\to\ATOMIC15.CUE -t cdrom` imgmounts the CD audio for this game.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
+`imgmount d path\to\ATOMIC15.CUE -t cdrom` imgmounts the CD-ROM disc image to satisfy the game's CD-ROM check on startup.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
 
 `c:` switches to the C drive.
 
