@@ -21,6 +21,7 @@
   - [Epic Pinball](#epic-pinball)
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
+  - [Hocus Pocus](#hocus-pocus)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
@@ -457,6 +458,34 @@ HEXEN.EXE
 `cd hexen` switches to the Hexen: Beyond Heretic game folder.
 
 `HEXEN.EXE` runs Hexen: Beyond Heretic itself.
+
+## Hocus Pocus
+
+1) Follow [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-Cards#procedure) to enable Gravis UltraSound in Dosbox-Staging.
+
+2) Create the .bat file below:
+
+```
+gus        = true
+mpu401     = none
+mididevice = none 
+sbtype     = none
+oplmode    = none
+pcspeaker  = false
+tandy      = off
+disney     = false
+c:
+cd hocus
+call HOCUSG.BAT
+```
+
+`gus = true` enables Gravis UltraSound, which Hocus Pocus requires for its sound and music.  All other sound systems as shown above are set to `none`, `off`, or `false`.
+
+`c:` changes to the C drive.
+
+`cd hocus` switches to the Hocus Pocus game directory.
+
+`call HOCUSG.BAT` runs the game's own specially configured batch file to initialize the Gravis UltraSound sound card and load Hocus Pocus itself. 
 
 
 ## JetFighter: The Adventure
