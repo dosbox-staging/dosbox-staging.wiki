@@ -968,7 +968,7 @@ sierra
 mixer fsynth 100 /noshow
 ```
 
-Leisure Suit Larry 6 (SVGA) doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After game terminates we set FluidSynth back to run at default volume of 100 %.
+Leisure Suit Larry 6 (SVGA) doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After the game terminates we set FluidSynth back to run at default volume of 100 %.
 
 ## Mario Brothers VGA
 
