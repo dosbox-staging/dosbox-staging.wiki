@@ -33,19 +33,33 @@
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hocus Pocus](#hocus-pocus)
+  - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
+  - [Mario Brothers VGA](#mario-brothers-vga)
+  - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
+  - [Mario Teaches Typing](#mario-teaches-typing)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 3](#police-quest-3)
   - [Quake 1](#quake-1)
+  - [Quake 1 - Mission Pack 1: Scourge of Armagon](#quake-1---mission-pack-1-scourge-of-armagon)
+  - [Quake 1 - Mission Pack 2: Dissolution of Eternity](#quake-1---mission-pack-2-dissolution-of-eternity)
   - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
   - [ScubaVenture: The Search for Pirate's Treasure](#scubaventure-the-search-for-pirates-treasure)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
+  - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
+  - [Shadow Warrior (1997)](#shadow-warrior-1997)
+  - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
+  - [Wacky Wheels](#wacky-wheels)
   - [Wolfenstein 3D](#wolfenstein-3d)
+  - [Wolfenstein 3D - Spear of Destiny, Mission Pack 1](#wolfenstein-3d---spear-of-destiny-mission-pack-1)
+  - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
+  - [Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge](#wolfenstein-3d---spear-of-destiny-mission-pack-3-ultimate-challenge)
+
 - [See also](#see-also)
 
 </details>
@@ -676,6 +690,29 @@ call HOCUSG.BAT
 
 `call HOCUSG.BAT` runs the game's own specially configured batch file to initialize the Gravis UltraSound sound card and load Hocus Pocus itself. 
 
+## Jazz Jackrabbit 1
+
+Note: This is for the **GOG Release** of Jazz Jackrabbit 1.
+
+```
+c:
+cd jazz
+JAZZ.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd jazz` switches to the Jazz Jackrabbit 1 folder.
+
+`JAZZ.EXE` runs Jazz Jackrabbit 1 itself.
+
+The current GOG offline installer `setup_jazz_jackrabbit_collection_2.0_csv2_(51327).exe` **finally** addressed the infamous Orbitus 2 level bug. However, if you still find yourself stuck on the Orbitus 2 level, do the following:
+
+**How to Bypass the Orbitus 2 Level**
+
+Pause the game with `P`, press `Backspace` then type the word `cstrike`. The `cstrike` cheat gives you a flying surfboard which will allow you to enter the narrow gap in the bounce-pad section. To get rid of the surfboard, repeat the above process again while game is paused.
+
+Alternatively, if you don't want to bother with this level at all, use the cheat `lamer`, which allows you to skip the level entirely, instead of `cstrike`.
 
 ## JetFighter: The Adventure
 
@@ -761,6 +798,57 @@ jill3.exe
 `jill1.exe` runs Jill of the Jungle, Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
 
 Note: When running any of the Jill of the Jungle episodes for the **first time**, press **c** to configure your graphics and sound settings and follow the prompts accordingly. Every subsequent time that you run these episodes, simply press **enter** to run the game, because the game executables will remember the graphics and sound settings you initially configured.
+
+## Mario Brothers VGA
+
+```
+c:
+cd mariobro
+MARIO.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd mariobro` changes to the Mario Brothers VGA game directory.
+
+`MARIO.EXE` runs Mario Brothers VGA itself.
+
+
+## Mario Is Missing! CD Deluxe
+
+Note: The CD Disc image merely plays audio and video files, not CD Red Book Audio, so there is no CUE file for this game.
+
+```
+z:
+imgmount d path\to\mariom.iso -t iso
+c:
+cd mariod
+call MARIOD.BAT
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\mariom.iso -t iso` plays the relevant audio and video files when Mario visits the various cities in-game.
+
+`c:` changes to the C drive.
+
+`cd mariod` changes to the Mario Is Missing! CD Deluxe game folder.
+
+`call MARIOD.BAT` launches an additional .bat script that runs Mario Is Missing! CD Deluxe game itself.
+
+## Mario Teaches Typing
+
+```
+c:
+cd mario
+MARIO.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd mario` changes to the Mario Teaches Typing game directory.
+
+`MARIO.EXE` runs Mario Teaching Typing itself.
 
 ## Microsoft Flight Simulator 5.x
 
@@ -865,6 +953,54 @@ QUAKE.EXE
 
 `QUAKE.EXE` runs Quake 1 itself.
 
+## Quake 1 - Mission Pack 1: Scourge of Armagon
+
+Note: This is for the **GOG Release** of Scourge of Armagon.
+
+Note 2 : Imgmounting the CUE file is required only for Scourge of Armagon's in-game music. Scourge of Armagon does **not** prevent the game from running if the CDROM is not physically inserted, mounted, or imgmounted.
+
+```
+z:
+imgmount d path\to\gamea.cue -t cdrom
+c:
+cd quake
+call armagon.bat
+```
+
+`z:` switches to the Z drive where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+
+`imgmount d path\to\gamea.cue -t cdrom` imgmounts the CD audio for this game. Replace **path\to\gamea.cue** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd quake` changes to the Quake 1 folder where the Armagon subfolder was installed.  Quake 1 mods and mission packs are installed as subfolders of the base Quake 1 game, for example: `c:\quake\hipnotic` for Scourge of Armagon. The now defunct Hipnotic Interactive (aka Ritual Entertainment) was the company that developed this mission pack.
+
+`call armagon.bat` runs an additional .bat file that launches Scourge of Armagon itself.
+
+## Quake 1 - Mission Pack 2: Dissolution of Eternity
+
+Note: This is for the **GOG Release** of Dissolution of Eternity.
+
+Note 2 : Imgmounting the CUE file is required only for Dissolution of Eternity's in-game music. Dissolution of Eternity does **not** prevent the game from running if the CDROM is not physically inserted, mounted, or imgmounted.
+
+```
+z:
+imgmount d path\to\gamed.cue -t cdrom
+c:
+cd quake\rogue
+call diss.bat
+```
+
+`z:` switches to the Z drive where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+
+`imgmount d path\to\gamed.cue -t cdrom` imgmounts the CD audio for this game. Replace **path\to\gamed.cue** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd quake\rogue` switches to the Quake 1 game folder, then the Rogue subfolder.  Quake 1 mods and mission packs are installed as subfolders of the base Quake 1 game, for example: `c:\quake\rogue` for Dissolution of Eternity.  Rogue (short for the now defunct Rogue Entertainment) was the company that developed this mission pack.
+
+`call diss.bat` runs an additional .bat file that launches Dissolution of Eternity itself.
+
 ## Renegade: The Battle for Jacob's Star
 
 Note: This game has **fourteen** executable files, but the actual game executable is `R.EXE`.
@@ -959,6 +1095,72 @@ second.exe
 
 Also, after starting `second.exe`, at the demo's configuration screen, set Sound Card to `Gravis Ultrasound, 512 K of memory (Stereo)`, Sound Quality to `High`, and keep Demo Looping `Disabled`.
 
+## Secret Agent 1, 2, and 3 
+
+```
+c:
+cd secagent
+SAM1.EXE
+```
+
+```
+c:
+cd secagent
+SAM2.EXE
+```
+
+```
+c:
+cd secagent
+SAM3.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd secagent` switches to the Secret Agent game folder.
+
+`SAM1.EXE` runs Secret Agent, Episode 1 itself. (`SAM2.EXE` and `SAM3.EXE` run their respective episodes).
+
+## Shadow Warrior (1997)
+
+Note: Imgmounting the CUE file is required only for Shadow Warrior's in-game music. Shadow Warrior does **not** prevent the game from running if the CDROM is not physically inserted, mounted, or imgmounted.
+
+```
+z:
+imgmount d path\to\SWARRIOR.CUE -t cdrom
+c:
+cd sw
+SW.EXE
+```
+
+`z:` switches to the Z drive where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+
+`imgmount d path\to\SWARRIOR.CUE -t cdrom` imgmounts the CD audio for this game. Replace **path\to\path\to\SWARRIOR.CUE** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd sw` switches to the Shadow Warrior game folder.
+
+`SW.EXE` runs Shadow Warrior itself.
+
+-------
+
+## Tyrian 2000
+
+Note: This is for the **GOG Release** of Tyrian 2000.
+
+```
+c:
+cd path\to\tyrian2000
+TYRIAN.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd path\to\tyrian2000` switches to the Tyrian 2000 game folder. Replace **path\to\tyrian2000** with the location on your system.
+
+`TYRIAN.EXE` runs Tyrian 2000 itself.
+
 ## Ultima Underworld 1 and 2
 
 Note: `game.gog` is found within the Underworld 1 and 2 GOG offline installer and can be extracted from that installer using the [innoextract](https://constexpr.org/innoextract/innoextract.1) command. If you install Ultima Underworld 1 and 2 from the CD image `game.gog`, both games must be run from the CD image itself. You will also find two newly created folders called `UNDEROM1` and `UNDEROM2` in your mounted DOS games directory. 
@@ -985,6 +1187,20 @@ uw2.exe
 
 `uw.exe` runs Ultima Underworld 1 itself. (`uw2.exe` is for Ultima Underworld 2).
 
+## Wacky Wheels
+
+```
+c:
+cd wacky
+WW.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd wacky` changes to the Wacky Wheels game folder.
+
+`WW.EXE` runs Wacky Wheels itself.
+
 ## Wolfenstein 3D
 
 ```
@@ -998,6 +1214,60 @@ WOLF3D.EXE
 `cd wolf3d` switches to the Wolfenstein 3D game folder.
 
 `WOLF3D.EXE` runs Wolfenstein 3D itself.
+
+## Wolfenstein 3D - Spear of Destiny, Mission Pack 1
+
+Note: This is for the **GOG Release** of Spear of Destiny.
+
+Note 2: Since the GOG release uses the folder names M1, M2, and M3, it is recommended to change them to something more descriptive, like `SOD1` for Mission Pack 1, `SOD2` for Mission Pack 2: Return to Danger, and `SOD3` for Mission Pack 3: Ultimate Challenge.
+
+```
+c:
+cd SOD1
+SPEAR.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd SOD1` switches to the Spear of Destiny, Mission Pack 1 game directory.
+
+`SPEAR.EXE` runs Spear of Destiny, Mission Pack 1 itself.
+
+## Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger
+
+Note: This is for the **GOG Release** of Spear of Destiny.  
+
+Note 2: Since the GOG release uses the folder names M1, M2, and M3, it is recommended to change them to something more descriptive, like `SOD1` for Mission Pack 1, `SOD2` for Mission Pack 2: Return to Danger, and `SOD3` for Mission Pack 3: Ultimate Challenge.
+
+```
+c:
+cd SOD2
+SPEAR.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd SOD2` switches to the Spear of Destiny, Mission Pack 2: Return to Danger game directory.
+
+`SPEAR.EXE` runs Spear of Destiny, Mission Pack 2: Return to Danger itself.
+
+## Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge
+
+Note: This is for the **GOG Release** of Spear of Destiny.
+
+Note 2: Since the GOG release uses the folder names M1, M2, and M3, it is recommended to change them to something more descriptive, like `SOD1` for Mission Pack 1, `SOD2` for Mission Pack 2: Return to Danger, and `SOD3` for Mission Pack 3: Ultimate Challenge.
+
+```
+c:
+cd SOD3
+SPEAR.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd SOD3` switches to the Spear of Destiny, Mission Pack 3: Ultimate Challenge game directory.
+
+`SPEAR.EXE` runs Spear of Destiny, Mission Pack 3: Ultimate Challenge itself.
 
 
 # See also
