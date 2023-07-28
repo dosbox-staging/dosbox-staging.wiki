@@ -849,7 +849,7 @@ config -set cputype=auto
 
 First we unmount previous CD-ROM disc image so Hoyle Casino disc image can be mounted and we mount Hoyle Casino CD-ROM disc image. We set `cputype` to `pentium_slow` which is sometimes needed for games to run especially on Windows.
 
-When we execute `WIN CASINO.EXE` Windows will start and automatically run Hoyle Casino for us without having to browse around Program Manager to find and click the game icon. We set `cputype` back to `auto` for normal operation.
+When we execute `WIN CASINO.EXE` Windows will start and automatically run Hoyle Casino for us without having to browse around Program Manager to find and click the game icon. After the game terminates we set `cputype` back to `auto` for normal operation.
 
 ## Jazz Jackrabbit 1
 
