@@ -1,5 +1,3 @@
-**In progress. Will be expanded on July 2023.**
-
 <details>
   <summary>Table of index (click to expand)</summary>
 
