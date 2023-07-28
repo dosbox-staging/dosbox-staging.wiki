@@ -28,6 +28,7 @@
   - [Duke Nukem 2](#duke-nukem-2)
   - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
   - [Duke Nukem 3D: Duke It Out In DC and Duke Caribbean - Life's A Beach](#duke-nukem-3d-duke-it-out-in-dc-and-duke-caribbean---lifes-a-beach)
+  - [Duke Nukem 3D: Nuclear Winter](#duke-nukem-3d-nuclear-winter)
   - [Epic Pinball](#epic-pinball)
   - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
   - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
@@ -659,6 +660,60 @@ GAMER.EXE
 `cd gamer` switches to the **Game Add-On Manager** folder.
 
 `GAMER.EXE` loads the **Game Add-On Manager** itself which in turn allows you to play either the `Duke It Out In DC` or `Duke Caribbean - Life's A Beach` add-on.
+
+
+## Duke Nukem 3D: Nuclear Winter
+
+**Important: Nuclear Winter requires the original Duke Nukem 3D CD-ROM 1.3, 1.4, or 1.5 Atomic Edition to be physically inserted, mounted, or imgmounted. Otherwise, Nuclear Winter will not start at all.**
+
+Note: Duke Nukem 3D 1.3, 1.4, or 1.5 Atomic Edition must be installed before you can install Nuclear Winter. The Nuclear Winter installer will check and confirm that with you accordingly.
+
+1. Imgmount your original Duke Nukem 3D CD-ROM disc image as the D drive: `imgmount d path\to\ATOMIC15.CUE -t cdrom`
+
+2. To install `Duke Nukem 3D: Nuclear Winter`, imgmount `nuclearwinter.iso` (or whatever name you gave this iso) as the E drive: `imgmount e path\to\nuclearwinter.iso -t cdrom`
+
+3. Change to your E drive, type `install` and press `Enter`.
+
+4. Confirm where the Nuclear Winter installer has found your Duke Nukem 3D installation and press `Y` for Yes. 
+
+5. The Nuclear Winter installer will copy the following files and lone subfolder into your **original Duke Nukem 3D folder**:
+
+```
+NW95.EXE 
+NWACTOR.CON 
+NWDEFS.CON 
+NWINTER.BAT 
+NWINTER.CON 
+NWINTER.GRP 
+NWMAIN.EXE 
+NWSNOW.CON 
+NWUSER.CON 
+SANTABOT.BAT
+NWINTER subfolder
+```
+6. After the installation finishes, unmount your E drive: `imgmount -u e`
+
+7. Since you already imgmounted your original Duke Nukem 3D CD-ROM disc image as the D drive in step 1, you can now run `NWINTER.BAT` from your Duke Nukem 3D game folder to play the single-player campaign.
+
+For subsequent playthroughs, create a .bat file with the following commands:
+
+```
+z:
+imgmount d path\to\ATOMIC15.CUE -t cdrom
+c:
+cd duke3d
+call NWINTER.BAT
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\ATOMIC15.CUE -t cdrom` imgmounts the Duke Nukem 3D: Atomic Edition CD-ROM disc image to satisfy Nuclear Winter's CD-ROM check on startup.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd duke3d` switches to your Duke Nukem 3D game folder.
+
+`call NWINTER.BAT` runs an additional .bat script that launches Duke Nukem 3D: Nuclear Winter itself.
 
 ## Epic Pinball
 
