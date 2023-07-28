@@ -851,9 +851,9 @@ JAZZ.EXE
 
 `JAZZ.EXE` runs Jazz Jackrabbit 1 itself.
 
-The current GOG offline installer `setup_jazz_jackrabbit_collection_2.0_csv2_(51327).exe` **finally** addressed the infamous Orbitus 2 level bug. However, if you still find yourself stuck on the Orbitus 2 level, do the following:
-
 **How to Bypass the Orbitus 2 Level**
+
+The current GOG offline installer `setup_jazz_jackrabbit_collection_2.0_csv2_(51327).exe` **finally** addressed the infamous Orbitus 2 level bug. However, if you still find yourself stuck on the Orbitus 2 level, do the following:
 
 Pause the game with `P`, press `Backspace` then type the word `cstrike`. The `cstrike` cheat gives you a flying surfboard which will allow you to enter the narrow gap in the bounce-pad section. To get rid of the surfboard, repeat the above process again while game is paused.
 
