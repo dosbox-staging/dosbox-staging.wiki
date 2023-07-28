@@ -27,6 +27,7 @@
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
+  - [Duke Nukem 3D: Duke It Out In DC and Duke Caribbean - Life's A Beach](#duke-nukem-3d-duke-it-out-in-dc-and-duke-caribbean---lifes-a-beach)
   - [Epic Pinball](#epic-pinball)
   - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
   - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
@@ -575,6 +576,63 @@ DUKE3D.EXE
 `cd duke3d` switches to the Duke Nukem 3D: Atomic Edition game folder.
 
 `DUKE3D.EXE` runs Duke Nukem 3D: Atomic Edition itself.
+
+## Duke Nukem 3D: Duke It Out In DC and Duke Caribbean - Life's A Beach
+
+Note 1:  Duke Nukem 3D 1.3, 1.4, or 1.5 Atomic Edition must be installed before you can install any of the add-ons.  The installers will ask for the location of Duke Nukem 3D which you will have to provide.
+
+Note 2: Duke Caribbean's readme file expressly states that in order to run both add-ons with the **Game Add-On Manager**, `Duke It Out In DC` must be installed first, then `Duke Caribbean - Life's A Beach`. 
+
+**Installing Duke It Out In DC**
+
+01. To install `Duke It Out In DC`, imgmount `DUKEDC.CUE` as your D drive: `imgmount d path\to\DUKEDC.CUE -t cdrom`.  Replace **path\to\DUKEDC.CUE** with the location on your system. 
+
+02. Change to your D drive, type `install` and press `Enter`.
+
+03. Provide the installer with the full path to your Duke Nukem 3D installation (for example: `c:\duke3d`).
+
+04. Follow the prompts to install both the **Game Add-On Manager** (known as **GAMER** for short) and the `Duke It Out In DC` add-on. 
+
+05. You will now see the folder `c:\gamer` and the file `gamer.ini` in your mounted C drive. **GAMER** is required to run the two add-ons in DOS, so **do not** delete `c:\gamer` or `gamer.ini`.
+
+06. Unmount the `Duke It Out In DC` CD-ROM disc image: `imgmount -u d`. 
+
+**Installing Duke Caribbean - Life's A Beach**
+
+07. To install `Duke Caribbean - Life's A Beach`, imgmount `caribbean.iso` (or whatever name you gave this iso): `imgmount d path\to\caribbean.iso -t cdrom`.  Replace **path\to\caribbean.iso** with the location on your system.
+
+08. Change to your D drive, again type `install` and press `Enter`.
+
+09. Provide the installer with the full path to your Duke Nukem 3D installation (for example: `c:\duke3d`).
+
+10. Follow the prompts to install `Duke Caribbean - Life's A Beach`. Since you already installed **GAMER** via the `Duke It Out In DC` installer, the `Duke Caribbean - Life's A Beach` installer will only now install the Caribbean add-on as a result. 
+
+11. Unmount the `Duke Caribbean - Life's A Beach` CD-ROM disc image: `imgmount -u d`. 
+
+12. Navigate to your `c:\gamer` folder and run `GAMER.EXE`.
+
+13. You will now be greeted with a screen that reads:
+
+```
+Gamer Developed by Sunstorm Interactive, Inc (1997)
+Game Add-On Manager: Add-on Menu.
+```
+
+14. In the Add-on Menu that appears, you will now see options for `Duke It Out In DC` and `Duke Caribbean - Life's A Beach`.  Choose the add-on you want to play.
+
+As far as the .bat file is concerned, create one containing the following commands:
+
+```
+c:
+cd gamer
+GAMER.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd gamer` switches to the **Game Add-On Manager** folder.
+
+`GAMER.EXE` loads the **Game Add-On Manager** itself which in turn allows you to play either the `Duke It Out In DC` or `Duke Caribbean - Life's A Beach` add-on.
 
 ## Epic Pinball
 
