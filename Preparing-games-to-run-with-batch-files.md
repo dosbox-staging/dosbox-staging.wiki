@@ -5,20 +5,32 @@
 
 - [Introduction](#introduction)
 - [Examples](#examples)
+  - [Bio Menace 1, 2, and 3](#bio-menace-1-2-and-3)
+  - [Blake Stone: Aliens of Gold](#blake-stone-aliens-of-gold)
+  - [Blake Stone: Planet Strike](#blake-stone-planet-strike)
   - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Colonization for Windows](#colonization-for-windows)
   - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
+  - [Corridor 7](#corridor-7)
+  - [Cosmo's Cosmic Adventure](#cosmos-cosmic-adventure-1-2-and-3)
   - [Crystal Caves 1, 2, and 3](#crystal-caves-1-2-and-3)
   - [Crystal Dream II by Triton (Demoscene)](#crystal-dream-ii-by-triton-demoscene)
   - [Cybersphere Plus](#cybersphere-plus)
+  - [Dangerous Dave Goes Nutz!](#dangerous-dave-goes-nutz)
+  - [Dangerous Dave in the Deserted Pirate's Hangout](#dangerous-dave-in-the-deserted-pirates-hangout)
+  - [Dangerous Dave in the Haunted Mansion](#dangerous-dave-in-the-haunted-mansion)
+  - [Dangerous Dave's Risky Rescue](#dangerous-daves-risky-rescue)
   - [Doom 1 / The Ultimate Doom](#doom-1--the-ultimate-doom)
   - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
+  - []()
   - [Epic Pinball](#epic-pinball)
+  - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
+  - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hocus Pocus](#hocus-pocus)
@@ -46,6 +58,50 @@ Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating syste
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
 
 # Examples
+
+## Bio Menace 1, 2, and 3
+
+```
+c:
+cd bm
+BMENACE1.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd bm` switches to the Bio Menace game folder.
+
+`BMENACE1.EXE` runs Bio Menace, Episode 1 itself. (`BMENACE2.EXE` and `BMENACE3.EXE` run their respective episodes).
+
+## Blake Stone: Aliens of Gold
+
+```
+c:
+cd path\to\aliens_of_gold
+BS_AOG.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd path\to\aliens_of_gold` switches to the Blake Stone: Aliens of Gold game folder. Replace **path\to\aliens_of_gold** with the location on your system.
+
+`BS_AOG.EXE` runs Blake Stone: Aliens of Gold itself.
+
+## Blake Stone: Planet Strike
+
+```
+c:
+cd path\to\planet_strike
+BS_FIRE.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd path\to\planet_strike` switches to the Blake Stone: Planet Strike game folder.  Replace **path\to\planet_strike** with the location on your system.
+
+`BS_FIRE.EXE` runs Blake Stone: Planet Strike itself.
+
+Also, please be aware of the [Area 8 - "Missing Detonator" Bug](https://www.gog.com/forum/blake_stone_series/blake_stone_planet_strike_area_8_no_detonator_workaround) so that you do not find yourself stuck on Area 8.
 
 ## Blood
 
@@ -183,6 +239,46 @@ keen3.exe
 
 `keen1.exe` runs Commander Keen 1 itself. (`keen2.exe` and `keen3.exe` run their respective episodes).
 
+## Corridor 7
+
+**Important: Corridor 7 requires the CD-ROM to be physically inserted, mounted, or imgmounted. Otherwise, the game will not start at all.**
+
+Note 1: If you want CD audio enabled for this game, navigate to the Corridor 7 game folder and run `SETUP.EXE`. In the main menu, open `Music Configuration` and select `CD Music`. Press `F10` to save all changes and you will return to the DOS prompt.
+
+Note 2: Run `CORR7.BAT` *instead of* `CORR7CD.EXE`. Do not run `CORR7CD.EXE` itself, otherwise the CD Audio will not play at all. In addition, the in-game HUD will look wrong.
+
+```
+z:
+imgmount d path\to\Corridor7.cue -t cdrom
+c:
+CD CORR7CD
+call CORR7.BAT
+```
+
+`z:` changes to the Z drive which is where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\Corridor7.cue -t cdrom` imgmounts the CD-ROM disc image to satisfy the game's CD-ROM check on startup. Replace **path\to\Corridor7.cue** with the location on your system.
+
+`c:` changes to the C drive.
+
+`CD CORR7CD` switches to the Corridor 7 game folder.
+
+`call CORR7.BAT` runs Corridor 7 itself. 
+
+## Cosmo's Cosmic Adventure 1, 2, and 3
+
+```
+c:
+cd cosmo
+COSMO1.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd cosmo` switches to the Cosmo game folder.
+
+`COSMO1.EXE` runs Cosmo's Cosmic Adventure, Episode 1 itself. (`COSMO2.EXE` and `COSMO3.EXE` run their respective episodes).
+
 ## Crystal Caves 1, 2, and 3
 
 ```
@@ -291,6 +387,71 @@ CYBPLUS.EXE
 `cd cybersh+` switches to the Cybersphere Plus game directory.  For QWERTY keyboards, press `SHIFT` and the `=` sign together to type the `+` symbol.
 
 `CYBPLUS.EXE` runs Cybersphere Plus itself.
+
+## Dangerous Dave Goes Nutz!
+
+Note: Abbreviated here as DD-GN. 
+
+Note 2: The actual game executable is `DAVE.EXE`, **not** `DAVEGAME.EXE`.
+
+```
+c:
+cd path\to\DD-GN
+DAVE.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd path\to\DD-GN` switches to the DD-GN game folder. Replace **path\to\DD-GN** with the location on your system.
+
+`DAVE.EXE` runs DD-GN itself.
+
+## Dangerous Dave in the Deserted Pirate's Hangout
+
+Note: Abbreviated here as DD-DH.
+
+```
+c:
+cd path\to\DD-DH
+DAVE.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd path\to\DD-DH` switches to the DD-DH game folder. Replace **path\to\DD-DH** with the location on your system.
+
+`DAVE.EXE` runs DD-DH itself.
+
+## Dangerous Dave in the Haunted Mansion
+
+Note: Abbreviated here as DD-HM
+
+```
+c:
+cd path\to\DD-HM
+DAVE.EXE
+```
+`c:` changes to the C drive.
+
+`cd path\to\DD-HM` switches to the DD-HM game folder. Replace **path\to\DD-HM** with the location on your system.
+
+`DAVE.EXE` runs DD-HM itself.
+
+## Dangerous Dave's Risky Rescue
+
+Note: Abbreviated here as DD-RR
+
+```
+c:
+cd path\to\DD-RR
+DAVE.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd path\to\DD-RR` switches to the DD-RR game folder. Replace **path\to\DD-RR** with the location on your system.
+
+`DAVE.EXE` runs DD-RR itself.
 
 ## Doom 1 / The Ultimate Doom
 
@@ -417,6 +578,35 @@ PINBALL.EXE
 `cd path\to\epicpinball` changes to Epic Pinball's game folder. Change **path\to\epicpinball** to the location of Epic Pinball's game folder on your system.
 
 `PINBALL.EXE` runs Epic Pinball itself.  All of the various `EP*.EXE` files are for the various pinball tables themselves.
+
+## Final Doom - The Plutonia Experiment
+
+```
+c:
+cd plutonia
+DOOM2.EXE
+```
+`c:` changes to the C drive.
+
+`cd plutonia` switches to The Plutonia Experiment's game folder.
+
+`DOOM2.EXE` runs The Plutonia Experiment itself.  In this specific case, the game will initialize `PLUTONIA.WAD` which will in turn load the levels for The Plutonia Experiment and **not** the original 32 levels from Doom 2.
+
+## Final Doom - TNT: Evilution
+
+```
+c:
+cd tnt
+DOOM2.EXE -FILE TNT31.WAD
+```
+
+`c:` changes to the C drive.
+
+`cd tnt` switches to the TNT: Evilution game folder.
+
+`DOOM2.EXE -FILE TNT31.WAD` runs TNT: Evilution with the fix that re-adds the missing yellow key to Map 31. Go [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-tricks#final-doom-tnt---evilution-map-31-yellow-key-card-bug---official-fix-from-teamtnt) to download `TNT31FIX.ZIP` and extract `TNT31.WAD` into your TNT game folder where `DOOM2.EXE` is located. In this specific case, the game will initialize `TNT.WAD` and `TNT31.WAD`, in turn loading the levels for TNT: Evilution and **not** the original 32 levels from Doom 2.
+
+Note: From now on, TNT: Evilution will display the message `This version of Doom has been modified.` Ignore it and press `Enter` to play the game.
 
 ## Heretic: Shadow of the Serpent Riders
 
