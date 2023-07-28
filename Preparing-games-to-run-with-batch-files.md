@@ -40,6 +40,7 @@
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
+  - [Leisure Suit Larry 6 (SVGA)](#leisure-suit-larry-5-svga)
   - [Mario Brothers VGA](#mario-brothers-vga)
   - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
   - [Mario Teaches Typing](#mario-teaches-typing)
@@ -958,6 +959,10 @@ jill3.exe
 `jill1.exe` runs Jill of the Jungle, Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
 
 Note: When running any of the Jill of the Jungle episodes for the **first time**, press **c** to configure your graphics and sound settings and follow the prompts accordingly. Every subsequent time that you run these episodes, simply press **enter** to run the game, because the game executables will remember the graphics and sound settings you initially configured.
+
+## Leisure Suit Larry 6 (SVGA)
+
+lorem ipsum
 
 ## Mario Brothers VGA
 
