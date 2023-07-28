@@ -973,7 +973,7 @@ call armagon.bat
 
 `c:` changes to the C drive.
 
-`cd quake` changes to the Quake 1 folder where Armagon was installed under the `HIPNOTIC` subfolder. Quake 1 mods and mission packs are installed as subfolders of the base Quake 1 game, for example: `c:\quake\hipnotic` for Scourge of Armagon. The now defunct Hipnotic Interactive (aka Ritual Entertainment) was the company that developed this mission pack.
+`cd quake` changes to the Quake 1 folder where Scourge of Armagon was installed under the `HIPNOTIC` subfolder. Quake 1 mods and mission packs are installed as subfolders of the base Quake 1 game, for example: `c:\quake\hipnotic` for Scourge of Armagon. The now defunct Hipnotic Interactive (aka Ritual Entertainment) was the company that developed this mission pack.
 
 `call armagon.bat` runs an additional .bat file that launches Scourge of Armagon itself.
 
