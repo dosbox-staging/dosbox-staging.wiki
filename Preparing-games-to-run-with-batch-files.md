@@ -653,10 +653,14 @@ PINBALL.EXE
 ## Final Doom - The Plutonia Experiment
 
 ```
+mouse_raw_input = true
 c:
 cd plutonia
 DOOM2.EXE
 ```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
 `c:` changes to the C drive.
 
 `cd plutonia` switches to The Plutonia Experiment's game folder.
@@ -666,10 +670,12 @@ DOOM2.EXE
 ## Final Doom - TNT: Evilution
 
 ```
+mouse_raw_input = true
 c:
 cd tnt
 DOOM2.EXE -FILE TNT31.WAD
 ```
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
 `c:` changes to the C drive.
 
