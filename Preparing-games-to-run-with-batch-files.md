@@ -35,6 +35,7 @@
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hocus Pocus](#hocus-pocus)
+  - [Hoyle Casino](#hoyle-casino)
   - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jetpack](#jetpack)
@@ -834,6 +835,18 @@ call HOCUSG.BAT
 `cd hocus` switches to the Hocus Pocus game directory.
 
 `call HOCUSG.BAT` runs the game's own specially configured batch file to initialize the Gravis UltraSound sound card and load Hocus Pocus itself. 
+
+## Hoyle Casino
+
+```
+imgmount -u d
+imgmount d y:\casino.iso -t cdrom
+config -set cputype=pentium_slow
+win casino.exe
+config -set cputype=auto
+```
+
+First we unmount previous CD-ROM disc image so Hoyle Casino disc image can be mounted and we mount Hoyle Casino CD-ROM disc image. We set `cputype` to pentium_slow which is sometimes needed for games to run especially on Windows. When we execute `WIN CASINO.EXE` Windows will start and automatically run Hoyle Casino for us without having to browse around Program Manager to find and click the game icon. We set `cputype` to auto for normal operation.
 
 ## Jazz Jackrabbit 1
 
