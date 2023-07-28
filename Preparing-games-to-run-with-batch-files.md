@@ -40,7 +40,7 @@
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
-  - [Leisure Suit Larry 6 (SVGA)](#leisure-suit-larry-5-svga)
+  - [Leisure Suit Larry 6 (SVGA)](#leisure-suit-larry-6-svga)
   - [Mario Brothers VGA](#mario-brothers-vga)
   - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
   - [Mario Teaches Typing](#mario-teaches-typing)
