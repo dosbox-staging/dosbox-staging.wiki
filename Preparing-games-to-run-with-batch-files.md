@@ -1282,7 +1282,7 @@ SW.EXE
 
 `z:` switches to the Z drive where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
 
-`imgmount d path\to\SWARRIOR.CUE -t cdrom` imgmounts the CD audio for this game. Replace **path\to\path\to\SWARRIOR.CUE** with the location on your system.
+`imgmount d path\to\SWARRIOR.CUE -t cdrom` imgmounts the CD audio for this game. Replace **path\to\SWARRIOR.CUE** with the location on your system.
 
 `c:` changes to the C drive.
 
