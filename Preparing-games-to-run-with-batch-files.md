@@ -27,7 +27,6 @@
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
-  - []()
   - [Epic Pinball](#epic-pinball)
   - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
   - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
