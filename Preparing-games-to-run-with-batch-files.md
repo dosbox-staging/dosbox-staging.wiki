@@ -75,10 +75,22 @@ To run batch files type for example `GAMEPREP.BAT` to execute it on command-line
 
 ## Bio Menace 1, 2, and 3
 
+The following three separate .bat files will run their respective Bio Menace episodes:
+
 ```
 c:
 cd bm
 BMENACE1.EXE
+```
+```
+c:
+cd bm
+BMENACE2.EXE
+```
+```
+c:
+cd bm
+BMENACE3.EXE
 ```
 
 `c:` changes to the C drive.
@@ -269,7 +281,7 @@ CD CORR7CD
 call CORR7.BAT
 ```
 
-`z:` changes to the Z drive which is where the [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
 
 `imgmount d path\to\Corridor7.cue -t cdrom` imgmounts the CD-ROM disc image to satisfy the game's CD-ROM check on startup. Replace **path\to\Corridor7.cue** with the location on your system.
 
@@ -281,10 +293,22 @@ call CORR7.BAT
 
 ## Cosmo's Cosmic Adventure 1, 2, and 3
 
+The following three separate .bat files will run their respective Cosmo episodes:
+
 ```
 c:
 cd cosmo
 COSMO1.EXE
+```
+```
+c:
+cd cosmo
+COSMO2.EXE
+```
+```
+c:
+cd cosmo
+COSMO3.EXE
 ```
 
 `c:` changes to the C drive.
@@ -294,6 +318,8 @@ COSMO1.EXE
 `COSMO1.EXE` runs Cosmo's Cosmic Adventure, Episode 1 itself. (`COSMO2.EXE` and `COSMO3.EXE` run their respective episodes).
 
 ## Crystal Caves 1, 2, and 3
+
+The following three separate .bat files will run their respective Crystal Caves episodes:
 
 ```
 c:
@@ -760,13 +786,13 @@ Note: This is for the **GOG Release** of Jazz Jackrabbit 1.
 
 ```
 c:
-cd jazz
+cd path\to\jazz
 JAZZ.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd jazz` switches to the Jazz Jackrabbit 1 folder.
+`cd path\to\jazz` switches to the Jazz Jackrabbit 1 folder. Replace **path\to\jazz** with the location on your system.
 
 `JAZZ.EXE` runs Jazz Jackrabbit 1 itself.
 
@@ -1160,6 +1186,8 @@ second.exe
 Also, after starting `second.exe`, at the demo's configuration screen, set Sound Card to `Gravis Ultrasound, 512 K of memory (Stereo)`, Sound Quality to `High`, and keep Demo Looping `Disabled`.
 
 ## Secret Agent 1, 2, and 3 
+
+The following three separate .bat files will run their respective Secret Agent episodes:
 
 ```
 c:
