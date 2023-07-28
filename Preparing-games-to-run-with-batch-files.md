@@ -962,7 +962,13 @@ Note: When running any of the Jill of the Jungle episodes for the **first time**
 
 ## Leisure Suit Larry 6 (SVGA)
 
-lorem ipsum
+```
+mixer fsynth 50 /noshow         
+sierra          
+mixer fsynth 100 /noshow
+```
+
+Leisure Suit Larry 6 (SVGA) doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. We set FluidSynth back to run at default volume of 100 %.
 
 ## Mario Brothers VGA
 
