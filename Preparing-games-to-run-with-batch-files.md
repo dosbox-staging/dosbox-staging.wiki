@@ -997,7 +997,7 @@ call diss.bat
 
 `c:` changes to the C drive.
 
-`cd quake\rogue` changes to the Quake 1 game folder where Dissolution of Eternity was installed under the Rogue subfolder. Quake 1 mods and mission packs are installed as subfolders of the base Quake 1 game, for example: `c:\quake\rogue` for Dissolution of Eternity. The now defunct Rogue Entertainment was the company that developed this mission pack.
+`cd quake\rogue` changes to the Quake 1 game folder where Dissolution of Eternity was installed under the `ROGUE` subfolder. Quake 1 mods and mission packs are installed as subfolders of the base Quake 1 game, for example: `c:\quake\rogue` for Dissolution of Eternity. The now defunct Rogue Entertainment was the company that developed this mission pack.
 
 `call diss.bat` runs an additional .bat file that launches Dissolution of Eternity itself.
 
