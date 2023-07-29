@@ -7,6 +7,11 @@
   - [Blake Stone: Aliens of Gold](#blake-stone-aliens-of-gold)
   - [Blake Stone: Planet Strike](#blake-stone-planet-strike)
   - [Blood](#blood)
+  - [Catacomb](#catacomb)
+  - [Catacomb 3-D](#catacomb-3-d)
+  - [Catacomb Abyss](#catacomb-abyss)
+  - [Catacomb Apocalypse](#catacomb-apocalypse)
+  - [Catacomb Armageddon](#catacomb-armageddon)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Colonization for Windows](#colonization-for-windows)
@@ -141,6 +146,80 @@ config -set "cycles=auto 12000 50%%"
 ```
 
 First we unmount previous disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
+
+## Catacomb
+
+```
+c:
+cd cat1989\catacomb
+CATACOMB.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd cat1989\catacomb` switches to the Catacomb game folder.
+
+`CATACOMB.EXE` runs Catacomb itself.
+
+## Catacomb 3-D
+
+```
+c:
+cd cat3d
+CAT3D.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd cat3d` switches to the Catacomb 3-D game folder.
+
+`CAT3D.EXE` runs Catacomb 3-D itself.
+
+## Catacomb Abyss
+
+```
+c:
+cd abyss
+CATABYSS.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd abyss` switches to the Catacomb Abyss game folder.
+
+`CATABYSS.EXE` runs Catacomb Abyss itself.
+
+## Catacomb Apocalypse
+
+Note: Renaming the game folder to something like `apocalyp` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd apocalyp
+CATAPOC.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd apocalypse` switches to the Catacomb Apocalypse game folder.
+
+`CATAPOC.EXE` runs Catacombs Apocalypse itself.
+
+## Catacomb Armageddon
+
+Note: Renaming the game folder to something like `armagged` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd armagedd
+CATARM.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd armageddon` switches to the Catacomb Armageddon game folder.
+
+`CATARM.EXE` runs Catacomb Armageddon.
 
 ## CHAMP Galagon
 
