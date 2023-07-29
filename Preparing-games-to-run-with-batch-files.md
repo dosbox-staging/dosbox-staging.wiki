@@ -39,6 +39,7 @@
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hocus Pocus](#hocus-pocus)
   - [Hoyle Casino](#hoyle-casino)
+  - [If It Moves, Shoot It!](#if-it-moves-shoot-it)
   - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jetpack](#jetpack)
@@ -927,6 +928,24 @@ config -set cputype=auto
 First we unmount previous CD-ROM disc image so Hoyle Casino disc image can be mounted and we mount Hoyle Casino CD-ROM disc image. We set `cputype` to `pentium_slow` which is sometimes needed for games to run especially on Windows.
 
 When we execute `WIN CASINO.EXE` Windows will start and automatically run Hoyle Casino for us without having to browse around Program Manager to find and click the game icon. After the game terminates we set `cputype` back to `auto` for normal operation.
+
+## If It Moves, Shoot It!
+
+(Yes, that is indeed the game's title).
+
+Note: Naming the game folder `iimsi` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd iimsi
+VGASHOOT.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd iimsi` switches to the `If It Moves, Shoot It!` game folder.
+
+`VGASHOOT.EXE` runs `If It Moves, Shoot It!` itself.
 
 ## Jazz Jackrabbit 1
 
