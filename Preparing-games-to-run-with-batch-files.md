@@ -45,6 +45,8 @@
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Leisure Suit Larry 6 (SVGA)](#leisure-suit-larry-6-svga)
+  - [Lemmings 1](#lemmings-1)
+  - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
   - [Mario Brothers VGA](#mario-brothers-vga)
   - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
   - [Mario Teaches Typing](#mario-teaches-typing)
@@ -1065,6 +1067,60 @@ mixer fsynth 100 /noshow
 ```
 
 Leisure Suit Larry 6 (SVGA) doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After the game terminates we set FluidSynth back to run at default volume of 100 %.
+
+## Lemmings 1 
+
+**CD-ROM Release:**
+
+Note: The CD-ROM release does **not** have copy protection and `LEMMINGS.EXE` itself does **not** perform a CD-ROM check at startup. 
+
+```
+c:
+cd lemmings\original
+LEMMINGS.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd lemmings\original` switches to the Lemmings game directory, the default install location for the CD-ROM release of Lemmings.
+
+`LEMMINGS.EXE` runs Lemmings itself.
+
+**Floppy Disk Release:**
+
+Note:  The floppy disk release has copy protection that periodically checks for the existence of the floppy disk. Please go [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#lemmings-1991) to learn how to disable that check via the file `RUSSELL.DAT`.
+
+```
+c:
+cd lemmings
+VGALEMMI.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd lemmings` switches to the Lemmings game folder.
+
+`VGALEMMI.EXE` runs Lemmings itself.
+
+## Lemmings 2: The Tribes
+
+1. Xcopy all files, folders, and subfolders from the root of the Lemmings 2 CD-ROM [via this method](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#lemmings-2-the-tribes). 
+
+2. Either hex edit the file `L2.RKO` or edit `L2.INI` in a text editor [to defeat Lemmings 2's copy protection](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#lemmings-2-the-tribes). 
+
+3. Create a .bat file with the following commands:
+
+```
+c:
+cd lem2
+L2.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd lem2` switches to the Lemmings 2: The Tribes game folder.
+
+`L2.EXE` runs Lemmings 2: The Tribes itself.
 
 ## Mario Brothers VGA
 
