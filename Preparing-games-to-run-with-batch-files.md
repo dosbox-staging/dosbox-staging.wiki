@@ -210,7 +210,7 @@ CATAPOC.EXE
 
 ## Catacomb Armageddon
 
-Note: Renaming the game folder to something like `armagged` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+Note: Renaming the game folder to something like `armagedd` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
