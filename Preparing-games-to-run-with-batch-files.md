@@ -204,7 +204,7 @@ CATAPOC.EXE
 
 `c:` changes to the C drive.
 
-`cd apocalypse` switches to the Catacomb Apocalypse game folder.
+`cd apocalyp` switches to the Catacomb Apocalypse game folder.
 
 `CATAPOC.EXE` runs Catacombs Apocalypse itself.
 
