@@ -220,7 +220,7 @@ CATARM.EXE
 
 `c:` changes to the C drive.
 
-`cd armageddon` switches to the Catacomb Armageddon game folder.
+`cd armagedd` switches to the Catacomb Armageddon game folder.
 
 `CATARM.EXE` runs Catacomb Armageddon.
 
