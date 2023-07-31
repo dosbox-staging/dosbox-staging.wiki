@@ -25,6 +25,8 @@
   - [Dangerous Dave in the Deserted Pirate's Hangout](#dangerous-dave-in-the-deserted-pirates-hangout)
   - [Dangerous Dave in the Haunted Mansion](#dangerous-dave-in-the-haunted-mansion)
   - [Dangerous Dave's Risky Rescue](#dangerous-daves-risky-rescue)
+  - [Descent 1](#descent-1)
+  - [Descent 2](#descent-2)
   - [Doom 1 / The Ultimate Doom](#doom-1--the-ultimate-doom)
   - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
@@ -575,6 +577,58 @@ DAVE.EXE
 `cd path\to\DD-RR` switches to the DD-RR game folder. Replace **path\to\DD-RR** with the location on your system.
 
 `DAVE.EXE` runs DD-RR itself.
+
+## Descent 1
+
+Note: Descent 1 does **not** prevent the game from running if the CD-ROM is not physically inserted, mounted, or imgmounted.
+
+```
+mouse_raw_input = true
+cycles = 100000
+c:
+cd games\descent
+DESCENTR.EXE
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`cycles = 100000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 100,000 CPU Cycles per millisecond. Descent 1 runs at normal game speed with this number of CPU Cycles.
+
+`c:` changes to the C drive.
+
+`cd games\descent` switches to the Descent 1 game folder, the default install location for the CD-ROM release of Descent 1.
+
+`DESCENTR.EXE` runs Descent 1 itself.
+
+## Descent 2
+
+**Important: Descent 2 requires the CD-ROM to be physically inserted, mounted, or imgmounted. Otherwise, the game will not start at all.**
+
+Note: Imgmounting the CD-ROM will also load Descent 2's CDDA (Compact Disc Digital Audio) music.
+
+```
+mouse_raw_input = true
+cycles = 100000
+z:
+imgmount d path\to\DESCENT2.CUE -t cdrom
+c:
+cd games\descent2
+call d2.bat
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`cycles = 100000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 100,000 CPU Cycles per millisecond. Descent 2 runs at normal game speed with this number of CPU Cycles.
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\DESCENT2.CUE -t cdrom` imgmounts the CD-ROM disc image to play the CDDA music and satisfy the game's CD-ROM check on startup.  Replace **path\to\DESCENT2.CUE** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd games\descent2` switches to the Descent 2 game folder, the default install location for the CD-ROM release of Descent 2.
+
+`call d2.bat` launches an additional .bat script that runs Descent 2 itself.
 
 ## Doom 1 / The Ultimate Doom
 
