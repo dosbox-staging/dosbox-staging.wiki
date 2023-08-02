@@ -61,6 +61,7 @@
   - [Quake 1 - Mission Pack 1: Scourge of Armagon](#quake-1---mission-pack-1-scourge-of-armagon)
   - [Quake 1 - Mission Pack 2: Dissolution of Eternity](#quake-1---mission-pack-2-dissolution-of-eternity)
   - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
+  - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [ScubaVenture: The Search for Pirate's Treasure](#scubaventure-the-search-for-pirates-treasure)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
@@ -1417,6 +1418,26 @@ R.EXE
 `cd renegade` changes to the game directory for Renegade: The Battle for Jacob's Star.
 
 `R.EXE` runs Renegade: The Battle for Jacob's Star itself. 
+
+## Rescue Rover 1 and 2
+
+```
+c:
+cd rover1
+ROVER.EXE
+```
+
+```
+c:
+cd rover2
+ROVER2.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd rover1` switches to the Rescue Rover 1 game folder. (`cd rover2` switches to the Rescue Rover 2 game folder).
+
+`ROVER.EXE` runs Rescue Rover 1 itself.  (`ROVER2.EXE` runs Rescue Rover 2).
 
 ## ScubaVenture: The Search for Pirate's Treasure
 
