@@ -1193,6 +1193,8 @@ STRYKER.EXE
 
 `cd stryker` switches to the Major Stryker game folder.
 
+`STRYKER.EXE` runs Major Stryker itself.
+
 ## Mario Brothers VGA
 
 ```
