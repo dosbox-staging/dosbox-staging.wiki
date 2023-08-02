@@ -49,6 +49,7 @@
   - [Leisure Suit Larry 6 (SVGA)](#leisure-suit-larry-6-svga)
   - [Lemmings 1](#lemmings-1)
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
+  - [Major Stryker](#major-stryker)
   - [Mario Brothers VGA](#mario-brothers-vga)
   - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
   - [Mario Teaches Typing](#mario-teaches-typing)
@@ -1175,6 +1176,22 @@ L2.EXE
 `cd lem2` switches to the Lemmings 2: The Tribes game folder.
 
 `L2.EXE` runs Lemmings 2: The Tribes itself.
+
+## Major Stryker
+
+Note: **On March 14th, 2006**, Apogee released the full version of Major Stryker as **freeware**. You can download it from [DOS Games Archive](https://www.dosgamesarchive.com/download/major-stryker/) or [Dosgames.com](https://www.dosgames.com/game/major-stryker), among others.
+
+Note 2: Renaming the game folder from `strykerfw` to `stryker` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is also recommended.
+
+```
+c:
+cd stryker
+STRYKER.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd stryker` switches to the Major Stryker game folder.
 
 ## Mario Brothers VGA
 
