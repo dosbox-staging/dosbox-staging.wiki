@@ -67,6 +67,7 @@
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
+  - [Supaplex](#supaplex)
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
   - [Wacky Wheels](#wacky-wheels)
@@ -1592,7 +1593,25 @@ SW.EXE
 
 `SW.EXE` runs Shadow Warrior itself.
 
--------
+## Supaplex
+
+1. Download either the full version or original version of Suplex itself from [DOS Games Archive](https://www.dosgamesarchive.com/download/supaplex/) and extract it to the folder of your choice.
+
+2. Install the **Sound Fix** as described on the [Dosbox Staging Wiki - Game Issues Page](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#supaplex), which will prevent mouse movement from hanging the game menu.
+
+3. Create the following .bat file:
+
+```
+c:
+cd supaplex
+SUPAPLEX.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd supaplex` switches to the Supaplex game folder.
+
+`SUPAPLEX.EXE` runs Supaplex itself.
 
 ## Tyrian 2000
 
