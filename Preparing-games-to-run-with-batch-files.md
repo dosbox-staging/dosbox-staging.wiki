@@ -62,6 +62,7 @@
   - [Quake 1 - Mission Pack 2: Dissolution of Eternity](#quake-1---mission-pack-2-dissolution-of-eternity)
   - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
+  - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
   - [ScubaVenture: The Search for Pirate's Treasure](#scubaventure-the-search-for-pirates-treasure)
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
@@ -1438,6 +1439,35 @@ ROVER2.EXE
 `cd rover1` switches to the Rescue Rover 1 game folder. (`cd rover2` switches to the Rescue Rover 2 game folder).
 
 `ROVER.EXE` runs Rescue Rover 1 itself.  (`ROVER2.EXE` runs Rescue Rover 2).
+
+## Rise of the Triad: Dark War
+
+1. Follow [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-Cards#procedure) to enable Gravis UltraSound in Dosbox-Staging.
+
+2. To enable GUS for Rise of the Triad itself:
+
+* Open Dosbox-Staging, navigate to your `ROTT` folder, run `SNDSETUP.EXE`, enter the `SETUP SOUND FX` submenu, select `ULTRASOUND`, then press `Enter` to save your changes. 
+
+* For ROTT's music, enter the `SETUP MUSIC` submenu, select `ULTRASOUND` again, and press `Enter` to save your changes. 
+
+* Press `Escape`, select `YES`, and press `Enter` to save your changes, then run `ROTT.EXE` as normal.
+
+3. Create the .bat file below:
+
+```
+gus = true
+c:
+cd rott
+ROTT.EXE
+```
+
+`gus = true` enables Gravis UltraSound, the highest quality music and audio for Rise of the Triad: Dark War.
+
+`c:` changes to the C drive.
+
+`cd rott` switches to the Rise of the Triad: Dark War game folder. 
+
+`ROTT.EXE` runs Rise of the Triad: Dark War itself.
 
 ## ScubaVenture: The Search for Pirate's Treasure
 
