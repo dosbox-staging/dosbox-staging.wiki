@@ -69,6 +69,7 @@
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
+  - [Stargunner](#stargunner)
   - [Supaplex](#supaplex)
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
@@ -1646,6 +1647,32 @@ SW.EXE
 `cd sw` switches to the Shadow Warrior game folder.
 
 `SW.EXE` runs Shadow Warrior itself.
+
+## Stargunner
+
+Note: This is for the **freeware GOG Release** of Stargunner. 
+
+Note 2: Renaming the game folder to `stargun` is recommended to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
+
+```
+z:
+autotype -w 3 esc
+c:
+cd stargun 
+stargun.exe /logo- /intro-
+```
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w 3 esc` waits three seconds (`-w 3`) to press the `Escape` key. This automates pressing `Escape` to go past the title screen.
+
+`c:` switches to the C drive.
+
+`cd stargun` switches to the Stargunner game folder.
+
+`stargun.exe /logo- /intro-` runs Stargunner itself, skipping the Apogee Logo (`/logo-`) and intro animation (`/intro-`). Combined with the above autotype command, you will reach the game menu without any manual keypresses.
+
+Tip: If you run `stargun.exe /?` at the Dosbox-Staging command prompt, there are additional video options that can be enabled or disabled as well.
 
 ## Supaplex
 
