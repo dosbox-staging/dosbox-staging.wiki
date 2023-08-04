@@ -31,6 +31,8 @@
   - [Descent 2](#descent-2)
   - [Doom 1 / The Ultimate Doom](#doom-1--the-ultimate-doom)
   - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
+  - [Doom 2: Hell to Pay](#doom-2-hell-to-pay)
+  - [Doom 2: Perdition's Gate](#doom-2-perditions-gate)
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
@@ -722,6 +724,102 @@ DOOM2.EXE
 `cd doom2` switches to Doom 2: Hell on Earth's game folder.
 
 `DOOM2.EXE` runs Doom 2: Hell on Earth itself.
+
+## Doom 2: Hell to Pay
+
+1. Make a copy of your `DOOM2` folder and rename it to `H2P` or something else easily identifiable. For example: `c:\H2P`.
+
+* This will ensure that your original Doom 2 installation (i.e. `C:\DOOM2`) remains untouched and that you can play original Doom 2 as well as other mods.
+
+2. Open Dosbox-Staging and imgmount `hell2pay.iso` as your CD-ROM drive: `imgmount d path\to\hell2pay.iso -t cdrom`. Replace **path\to\hell2pay.iso** with the location on your system.
+
+3. Navigate to your D drive, type `install`, and press `Enter`.
+
+4. In the Hell 2 Pay installer, click the `Continue` button twice, set Hell 2 Pay's install directory to `c:\H2P`, click on `Install 1` (Maximum Install), then select version `1.9` for Doom 2 itself.
+
+* Of course, if you have an earlier version of Doom 2, select the relevant version for your system accordingly.
+
+5. After the installer finishes, you will be in your `H2P` directory. Now run `HELL2PAY.BAT` to start Hell 2 Pay. 
+
+6. Hell 2 Pay will ask you what version of Doom 2 you are running. Press `9` to set the Doom 2 version to 1.9.
+
+* Of course, if you have an earlier version of Doom 2, select the relevant version for your system accordingly.
+
+7. You will then see the message `This version of Doom has been modified.` Ignore it and press `Enter` to play Hell 2 Pay.
+
+For subsequent playthroughs, create a .bat file with the following commands:
+
+```
+mouse_raw_input = true
+z:
+autotype -w .5 -p 1 9 enter
+c:
+cd H2P
+call HELL2PAY.BAT
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w .5 -p 1 9 enter` waits half a second (`-w .5`) before typing the number `9` and `Enter` keys at a pace of one second (`-p 1`) between each specified keystroke. This automates selecting your version of Doom 2 upon launching Hell 2 Pay and then pressing `Enter` to go past the `This version of Doom has been modified` message. 
+
+`c:` changes to the C drive.
+
+`cd H2P` switches to the Hell 2 Pay game folder.
+
+`call HELL2PAY.BAT` runs an additional batch file which starts Hell 2 Pay itself.
+
+Note:  Whenever you run this .bat script, Hell 2 Pay will display the message `This version of Doom has been modified.` Ignore it and play the game as normal.
+
+## Doom 2: Perdition's Gate
+
+1. Make a copy of your `DOOM2` folder and rename it to `PRGATE` or something else easily identifiable. For example: `C:\PRGATE`. 
+
+* This will ensure that your original Doom 2 installation (i.e. `C:\DOOM2`) remains untouched and that you can play original Doom 2 as well as other mods.  
+
+2. Go [here](https://dsdarchive.com/files/wads/doom2/3444/perdgate.zip) to download **Perdition's Gate**.
+
+3. Extract the contents of `perdgate.zip` to a folder called `perdgate`.
+
+4. Open Dosbox-Staging and mount the `perdgate` folder as a CD-ROM: `mount d path\to\perdgate -t cdrom`. Replace **path\to\perdgate** with the location on your system.
+
+5. Navigate to the D drive, type `install`, and press `Enter` to run the Perdition's Gate installer.
+
+6. In the Perdition's Gate installer, click the `Continue` button twice, set the Perdition's Gate install directory to `C:\PRGATE`, then click on the `Maximum` button for the Maximum Install.
+
+7. After the installer finishes, you will be in the `PRGATE` folder. Now run `PERDGATE.BAT` to start Perdition's Gate. 
+
+8. Perdition's Gate will ask you what version of Doom 2 you are running. Press `9` to set the Doom 2 version to 1.9.
+
+* Of course, if you have an earlier version of Doom 2, select the relevant version for your system accordingly.
+
+9. You will then see the message `This version of Doom has been modified.` Ignore it and press `Enter` to play Perdition's Gate.
+
+For subsequent playthroughs, create a .bat file with the following commands:
+
+```
+mouse_raw_input = true
+z:
+autotype -w .5 -p 1 9 enter
+c:
+cd PRGATE
+call PERDGATE.BAT
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w .5 -p 1 9 enter` waits half a second (`-w .5`) before typing the number `9` and `Enter` keys at a pace of one second (`-p 1`) between each specified keystroke. This automates selecting your version of Doom 2 upon launching Perdition's Gate and then pressing `Enter` to go past the `This version of Doom has been modified` message.  
+
+`c:` changes to the C drive.
+
+`cd PRGATE` changes to the Perdition's Gate game folder.
+
+`call PERDGATE.BAT` runs an additional .bat file that starts Perdition's Gate.
+
+Note:  Whenever you run this .bat script, Perdition's Gate will display the message `This version of Doom has been modified.` Ignore it and play the game as normal.
 
 ## Duke Nukem 1: Episodes 1, 2, and 3
 
