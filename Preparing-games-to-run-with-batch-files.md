@@ -16,6 +16,8 @@
   - [Chasm: The Rift](#chasm-the-rift)
   - [Colonization for Windows](#colonization-for-windows)
   - [Commander Keen 1, 2, and 3: Invasion of the Vorticons](#commander-keen-1-2-and-3-invasion-of-the-vorticons)
+  - [Commander Keen 4 and 5: Goodbye, Galaxy!](#commander-keen-4-and-5-goodbye-galaxy)
+  - [Commander Keen 6: Aliens Ate My Babysitter!](#commander-keen-6-aliens-ate-my-babysitter)
   - [Corridor 7](#corridor-7)
   - [Cosmo's Cosmic Adventure](#cosmos-cosmic-adventure-1-2-and-3)
   - [Crystal Caves 1, 2, and 3](#crystal-caves-1-2-and-3)
@@ -353,6 +355,58 @@ keen3.exe
 `cd keen1` changes to the Commander Keen 1 game directory.  (`cd keen2` and `cd keen3` switch to their respective game folders).
 
 `keen1.exe` runs Commander Keen 1 itself. (`keen2.exe` and `keen3.exe` run their respective episodes).
+
+## Commander Keen 4 and 5: Goodbye, Galaxy!
+
+The following two separate .bat files will run their respective Commander Keen episodes:
+
+```
+c:
+cd keen4
+KEEN4E.EXE
+```
+
+```
+c:
+cd keen5
+KEEN5E.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd keen4` switches to the Commander Keen 4 game folder. (`cd keen5` switches to the Commander Keen 5 game folder).
+
+`KEEN4E.EXE` runs Commander Keen 4 itself. (`KEEN5E.EXE` runs Commander Keen 5).
+
+## Commander Keen 6: Aliens Ate My Babysitter!
+
+**Important: If you run `KEEN6.EXE`, as soon as you select the difficulty level for a New Game in the main menu, an anti-piracy screen will appear where you will have to enter the name of an enemy in order to start a new game.  The enemy shown on the anti-piracy screen will be different for each new game started.**
+
+Enemy names are located in the [Commander Keen 6 Instruction Manual (3D Realms Official Site)](http://legacy.3drealms.com/tech/manuals/Keen%206.pdf), starting at page 13 of the PDF  (or page 10 of the actual manual). Now would also be a good time to download the PDF for offline use.
+
+If you do not want to have to deal with this anti-piracy measure, finding and running the alternative `KEEN6C.EXE` is highly recommended because this anti-piracy screen will **not** appear when `KEEN6C.EXE` is run.
+
+That being said, use either one of the following .bat files, depending on if you care about Commander Keen 6's built-in anti-piracy measure or not:
+
+```
+c:
+cd keen6
+KEEN6.EXE
+```
+
+**OR**
+
+```
+c:
+cd keen6
+KEEN6C.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd keen6` switches to the Commander Keen 6: Aliens Ate My Babysitter! game folder.
+
+`KEEN6.EXE` runs Commander Keen 6: Aliens Ate My Babysitter! itself. (`KEEN6C.EXE` runs the game with the anti-piracy measure disabled).
 
 ## Corridor 7
 
