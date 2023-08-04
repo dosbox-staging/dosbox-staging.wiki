@@ -15,7 +15,7 @@
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Colonization for Windows](#colonization-for-windows)
-  - [Commander Keen 1, 2, and 3](#commander-keen-1-2-and-3)
+  - [Commander Keen 1, 2, and 3: Invasion of the Vorticons](#commander-keen-1-2-and-3-invasion-of-the-vorticons)
   - [Corridor 7](#corridor-7)
   - [Cosmo's Cosmic Adventure](#cosmos-cosmic-adventure-1-2-and-3)
   - [Crystal Caves 1, 2, and 3](#crystal-caves-1-2-and-3)
@@ -319,7 +319,7 @@ win colonize.exe
 
 First we unmount previous CD-ROM disc image so Colonization for Windows disc image can be mounted and we mount Colonization for Windows CD-ROM disc image. When we execute `WIN COLONIZE.EXE` Windows will start and automatically run Colonization for Windows for us without having to browse around Program Manager to find and click the game icon.
 
-## Commander Keen 1, 2, and 3
+## Commander Keen 1, 2, and 3: Invasion of the Vorticons
 
 Commander Keen 1, 2, and 3 sound their best with pcspeaker's `impulse` setting. The following three separate .bat files will run their respective Commander Keen episodes with impulse pcspeaker enabled:
 
