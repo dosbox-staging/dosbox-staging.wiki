@@ -70,6 +70,7 @@
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
   - [Stargunner](#stargunner)
+  - [Strife: Quest for the Sigil (1996)](#strife-quest-for-the-sigil-1996)
   - [Supaplex](#supaplex)
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
@@ -1673,6 +1674,24 @@ stargun.exe /logo- /intro-
 `stargun.exe /logo- /intro-` runs Stargunner itself, skipping the Apogee Logo (`/logo-`) and intro animation (`/intro-`). Combined with the above autotype command, you will reach the game menu without any manual keypresses.
 
 Tip: If you run `stargun.exe /?` at the Dosbox-Staging command prompt, there are additional video options that can be enabled or disabled as well.
+
+## Strife: Quest for the Sigil (1996)
+
+Note: This is for the DOS release of **Strife: Quest for the Sigil**, which is included as an **Extra** in the GOG release of **The Original Strife: Veteran Edition (2016)** .
+
+Note 2: Renaming the game folder to `strife` is recommended to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
+
+```
+c:
+cd strife
+STRIFE1.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd strife` switches to the **Strife: Quest for the Sigil** game folder.
+
+`STRIFE1.EXE` runs **Strife: Quest for the Sigil** itself.
 
 ## Supaplex
 
