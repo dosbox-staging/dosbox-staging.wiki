@@ -66,6 +66,9 @@
   - [Quake 1](#quake-1)
   - [Quake 1 - Mission Pack 1: Scourge of Armagon](#quake-1---mission-pack-1-scourge-of-armagon)
   - [Quake 1 - Mission Pack 2: Dissolution of Eternity](#quake-1---mission-pack-2-dissolution-of-eternity)
+  - [Redneck Rampage 1](#redneck-rampage-1)
+  - [Redneck Rampage 1 - Mission Pack: Suckin' Grits on Route 66](#redneck-rampage-1---mission-pack-suckin-grits-on-route-66)
+  - [Redneck Rampage 2 / Redneck Rampage Rides Again](#redneck-rampage-2--redneck-rampage-rides-again)
   - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
@@ -1604,6 +1607,112 @@ call diss.bat
 `cd quake\rogue` changes to the Quake 1 game folder where Dissolution of Eternity was installed under the `ROGUE` subfolder. Quake 1 mods and mission packs are installed as subfolders of the base Quake 1 game, for example: `c:\quake\rogue` for Dissolution of Eternity. The now defunct Rogue Entertainment was the company that developed this mission pack.
 
 `call diss.bat` runs an additional .bat file that launches Dissolution of Eternity itself.
+
+## Redneck Rampage 1
+
+Note: This is for the **GOG Release** of Redneck Rampage 1 as part of the Redneck Rampage Collection.
+
+Note 2: Imgmounting the .inst file is required only for Redneck Rampage 1's in-game music. Redneck Rampage 1 does **not** prevent the game from running if the .inst file is not imgmounted.
+
+1. Make a copy of your `Redneck Rampage` folder.
+
+2. Rename it to `redram` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
+
+3. Create a .bat file with the following commands:
+
+```
+z:
+imgmount d path\to\REDNECK.inst -t iso -fs iso
+autotype -w 7 -p 3 enter enter enter esc
+mixer cdaudio 40 /noshow
+c:
+cd redram
+RR.EXE
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount), [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype), and Mixer commands are located.
+
+`imgmount d path\to\REDNECK.inst -t iso -fs -iso` imgmounts the CD-Audio for Redneck Rampage. Replace **path\to\REDNECK.inst**  with the location on your system. Per [this Dosbox-Staging Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/349#issuecomment-704611357), the GOG release of this game apparently uses the `.inst` extension in place of a `.CUE` File.  If you do not like country music, you can also choose to omit this command from the .bat file accordingly. 
+
+`autotype -w 7 -p 3 enter enter enter esc` waits seven seconds (`-w 7`) before pressing `Enter` three consecutive times then the `Escape` key at a pace of three seconds (`-p 3`) between each specified keystroke.  This command automates skipping past the three intro screens then opens the game menu itself by pressing `Escape`.
+
+`mixer cdaudio 40 /noshow` sets the CD Audio volume to 40 (default is 100) and does **not** show the mixer settings on-screen (`/noshow`) after setting the CD Audio's new volume. You will want to lower the CD Audio volume because the game does not allow you to adjust the volume in-game and the default volume is **very loud**. If you chose not to imgmount the CD music, the mixer command can be omitted from this .bat file accordingly.
+
+`c:` changes to the C drive
+
+`cd redram` switches to the Redneck Rampage 1 folder.
+
+`RR.EXE` runs Redneck Rampage 1 itself.
+
+## Redneck Rampage 1 - Mission Pack: Suckin' Grits on Route 66 
+
+Note: This is for the **GOG Release** of Redneck Rampage: Suckin' Grits on Route 66 as part of the Redneck Rampage Collection.
+
+Note 2: Imgmounting the .inst file is required only for Suckin' Grits on Route 66's in-game music. Suckin' Grits on Route 66 does **not** prevent the game from running if the .inst file is not imgmounted.
+
+1. Make another copy of your `REDNECK RAMPAGE` folder.
+
+2. Rename this game folder to `redram66`.  
+
+* Similarly to how Perdition's Gate and Hell 2 Pay patch the Doom 2 executable (`DOOM2.EXE`) for their respective mission packs, Suckin' Grits on Route 66 patches the Redneck Rampage 1 executable (`RR.EXE`) itself, so you will want to have a separate game folder solely for running Route 66.
+
+3. Create a .bat file with the following commands:
+
+```
+z:
+imgmount d path\to\REDNECK.inst -t iso -fs iso
+autotype -w 6 -p 1 enter enter enter
+mixer cdaudio 40 /noshow
+c:
+cd redram66
+ROUTE66.EXE
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount), [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype), and Mixer commands are located.
+
+`imgmount d path\to\REDNECK.inst -t iso -fs -iso` imgmounts the CD-Audio for Redneck Rampage. Replace **path\to\REDNECK.inst** with the location on your system. Per [this Dosbox-Staging Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/349#issuecomment-704611357), the GOG releases of the Redneck Rampage games apparently use the `.inst` extension in place of a `.CUE` File. If you do not like country music, you can also choose to omit this command from the .bat file accordingly. 
+
+`autotype -w 6 -p 1 enter enter enter` waits six seconds (`-w 6`) before pressing `Enter` three consecutive times at a pace of one second (`-p 1`) between each specified keystroke. This command automates skipping past the three intro screens.
+
+`mixer cdaudio 40 /noshow` sets the CD Audio volume to 40 (default is 100) and does **not** show the mixer settings on-screen (`/noshow`) after setting the CD Audio's new volume. You will want to lower the CD Audio volume because the game does not allow you to adjust the volume in-game and the default volume is **very loud**.  If you chose not to imgmount the CD music, the mixer command can be omitted from this .bat file.
+
+`c:` changes to the C drive.
+
+`cd redram66` changes to the Redneck Rampage: Suckin' Grits on Route 66 game folder.
+
+`ROUTE66.EXE` runs Redneck Rampage: Suckin' Grits on Route 66 itself.
+
+## Redneck Rampage 2 / Redneck Rampage Rides Again
+
+1. Make a copy of your `Redneck Rides Again` folder.
+
+2. Rename the game folder to `rrra` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
+
+3. Create a .bat file with the following commands:
+
+```
+z:
+imgmount d path\to\RRRAGAIN.inst -t cdrom
+autotype -w 3 -p 8 enter esc
+mixer cdaudio 40 /noshow
+c:
+cd rrra
+RA.EXE
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount), [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype), and Mixer commands are located.
+
+`imgmount d path\to\RRRAGAIN.inst -t cdrom` imgmounts the CD-Audio for Redneck Rampage Rides Again. Replace **imgmount d path\to\RRRAGAIN.inst -t cdrom** with the location on your system. Per [this Dosbox-Staging Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/349#issuecomment-704611357), the GOG releases of the Redneck Rampage games apparently use the `.inst` extension in place of a `.CUE` File. If you do not like country music, you can also choose to omit this command from the .bat file accordingly.
+
+`autotype -w 3 -p 8 enter esc` waits three seconds (`-w 3`) before pressing `Enter` then waits an additional eight seconds before pressing `Escape` at a pace of eight seconds (`-p 8`) between each specified keystroke. This command automates skipping past the intro movie by pressing `Enter` and then waits 8 additional seconds before opening the game menu itself by pressing `Escape`.
+
+`mixer cdaudio 40 /noshow` sets the CD Audio volume to 40 (default is 100) and does **not** show the mixer settings on-screen (`/noshow`) after setting the CD Audio's new volume. You will want to lower the CD Audio volume because the default setting is **very loud**.  If you chose not to imgmount the CD music, the mixer command can be omitted from this .bat file.
+
+`c: changes to the C drive.
+
+`cd rrra` opens the Redneck Rampage Rides Again game folder.
+
+`RA.EXE` opens Redneck Rampage Rides Again itself.
 
 ## Renegade: The Battle for Jacob's Star
 
