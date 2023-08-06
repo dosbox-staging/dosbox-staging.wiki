@@ -39,6 +39,7 @@
   - [Duke Nukem 3D: Duke It Out In DC and Duke Caribbean - Life's A Beach](#duke-nukem-3d-duke-it-out-in-dc-and-duke-caribbean---lifes-a-beach)
   - [Duke Nukem 3D: Nuclear Winter](#duke-nukem-3d-nuclear-winter)
   - [Epic Pinball](#epic-pinball)
+  - [Exhumed / Powerslave](#exhumed--powerslave-1996)
   - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
   - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
@@ -1024,6 +1025,35 @@ PINBALL.EXE
 `cd path\to\epicpinball` changes to Epic Pinball's game folder. Change **path\to\epicpinball** to the location of Epic Pinball's game folder on your system.
 
 `PINBALL.EXE` runs Epic Pinball itself.  All of the various `EP*.EXE` files are for the various pinball tables themselves.
+
+## Exhumed / Powerslave (1996)
+
+**Important: game.ins must be imgmounted, otherwise Exhumed / Powerslave will not run at all.**
+
+Note: This is for the **GOG Release** of Exhumed / Powerslave (1996).
+
+Note 2: Renaming the game folder to `powslave` is recommended to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
+
+```
+z:
+imgmount d path\to\powslave\game.ins -t cdrom
+autotype -w 7 -p 2 enter enter enter enter enter
+c:
+cd powslave
+EX.EXE
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) and [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) commands are located.
+
+`imgmount d path\to\powslave\game.ins -t cdrom` imgmounts the CD-Audio for Exhumed / Powerslave and satisfies the CD-ROM check on startup.  Replace **path\to\powslave\game.ins** with the location on your system. However, leave `game.ins` in the `powslave` folder because `game.ins` searches for the `music` subfolder to play Exhumed / Powerslave's CD-Audio. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 18 `.ogg` audio files after `game.ins` was imgmounted.  
+
+`autotype -w 7 -p 2 enter enter enter enter enter` waits seven seconds (`-w 7`) before pressing the `Enter` key five consecutive times at a pace of two seconds (`-p 2`) between each specified keystroke. This automates skipping the two company logo screens and intro cutscene.
+
+`c:` changes to the C drive.
+
+`cd powslave` changes to the Exhumed / Powerslave game folder.
+
+`EX.EXE` runs Exhumed / Powerslave itself. 
 
 ## Final Doom - The Plutonia Experiment
 
