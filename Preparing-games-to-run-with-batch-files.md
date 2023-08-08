@@ -87,6 +87,7 @@
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 1](#wolfenstein-3d---spear-of-destiny-mission-pack-1)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge](#wolfenstein-3d---spear-of-destiny-mission-pack-3-ultimate-challenge)
+  - [Word Rescue](#word-rescue)
 
 - [See also](#see-also)
 
@@ -2123,6 +2124,34 @@ SPEAR.EXE
 `cd SOD3` switches to the Spear of Destiny, Mission Pack 3: Ultimate Challenge game directory.
 
 `SPEAR.EXE` runs Spear of Destiny, Mission Pack 3: Ultimate Challenge itself.
+
+## Word Rescue
+
+The following three separate .bat files will run their respective Word Rescue episodes:
+
+```
+c:
+cd wordres
+WR1.EXE
+```
+
+```
+c:
+cd wordres
+WR2.EXE
+```
+
+```
+c:
+cd wordres
+WR3.EXE
+```
+
+`c:` changes to the C Drive.
+
+`cd wordres` switches to the Word Rescue game folder.
+
+`WR1.EXE` runs Word Rescue, Episode 1 itself. (`WR2.EXE` and `WR3.EXE` run their respective episodes).
 
 
 # See also
