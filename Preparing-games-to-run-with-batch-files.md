@@ -59,6 +59,7 @@
   - [Mario Brothers VGA](#mario-brothers-vga)
   - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
   - [Mario Teaches Typing](#mario-teaches-typing)
+  - [Math Rescue](#math-rescue-1-2-and-3)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
@@ -1456,6 +1457,34 @@ MARIO.EXE
 `cd mario` changes to the Mario Teaches Typing game directory.
 
 `MARIO.EXE` runs Mario Teaching Typing itself.
+
+## Math Rescue 1, 2, and 3
+
+The following three separate .bat files will run their respective Math Rescue episodes:
+
+```
+c:
+cd mathres
+MR1.EXE
+```
+
+```
+c:
+cd mathres
+MR2.EXE
+```
+
+```
+c:
+cd mathres
+MR3.EXE
+```
+
+`c:` changes to the C Drive.
+
+`cd mathres` switches to the Math Rescue game folder.
+
+`MR1.EXE` runs Math Rescue, Episode 1 itself. (`MR2.EXE` and `MR3.EXE` run their respective episodes).
 
 ## Microsoft Flight Simulator 5.x
 
