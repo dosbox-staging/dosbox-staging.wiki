@@ -82,6 +82,7 @@
   - [Stargunner](#stargunner)
   - [Strife: Quest for the Sigil (1996)](#strife-quest-for-the-sigil-1996)
   - [Supaplex](#supaplex)
+  - [Super 3D Noah's Ark](#super-3d-noahs-ark)
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
   - [Wacky Wheels](#wacky-wheels)
@@ -2092,6 +2093,24 @@ SUPAPLEX.EXE
 `cd supaplex` switches to the Supaplex game folder.
 
 `SUPAPLEX.EXE` runs Supaplex itself.
+
+## Super 3D Noah's Ark
+
+Note: This is for the **GOG Release** of Super 3D Noah's Ark.  
+
+Note 2: Renaming the game folder to something like `noah3d` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd noah3d
+noah3dos.exe
+```
+
+`c:` changes to the C Drive
+
+`cd noah3d` switches to the Super 3D Noah's Ark game folder.
+
+`noah3dos.exe` runs the DOS version of Super 3D Noah's Ark itself. 
 
 ## Tyrian 2000
 
