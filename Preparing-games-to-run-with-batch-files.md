@@ -60,6 +60,8 @@
   - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
   - [Mario Teaches Typing](#mario-teaches-typing)
   - [Math Rescue](#math-rescue-1-2-and-3)
+  - [Mega Man 1 (DOS Game)](#mega-man-1-dos-game)
+  - [Mega Man 3 (DOS Game)](#mega-man-3-dos-game)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
@@ -1486,6 +1488,96 @@ MR3.EXE
 `cd mathres` switches to the Math Rescue game folder.
 
 `MR1.EXE` runs Math Rescue, Episode 1 itself. (`MR2.EXE` and `MR3.EXE` run their respective episodes).
+
+## Mega Man 1 (DOS Game)
+
+Note: Mega Man 1 is [CPU Speed Sensitive](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games), so setting the CPU Cycle **too high** will result in the gameplay being **too fast**.
+
+Note 2: This is **not** the NES / Famicom game known as Mega Man / Rockman.
+
+```
+cycles = 1000
+z:
+autotype -p .5 right right down down down down right down enter space
+c:
+cd megaman
+MM.EXE
+```
+
+`cycles = 1000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 1,000 CPU Cycles per millisecond.
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -p .5 right right down down down down right down enter space` presses the `Right Arrow` key twice, the `Down Arrow` key four times, the `Right Arrow` key once, the `Down Arrow` key once, the `Enter` key, and then the `Space` key sequentially at a pace (`-p .5`) of half a second between each specified keystroke.  This automates setting the Graphics Card to `VGA`, setting the Joystick to `Off`, selecting `Start a New Game` by first pressing `Enter`, then pressing `Space` at the Title Screen to open the game's first level.
+
+`c:` changes to the C Drive.
+
+`cd megaman` changes to the Mega Man 1 game folder.
+
+`MM.EXE` starts Mega Man 1 itself.
+
+In-Game Controls:
+
+```
+F1  = Speed Game Up
+F2  = Slow Game Down
+F9  = Toggle to pause and resume gameplay.
+F10 = Exit to DOS
+Esc = Display Weapons Select Menu
+P, D, S, or V = selects one of your weapons in the Weapons Select Menu.
+Left = Move Left
+Right = Move Right
+Up = Move Up (on Ladders)
+Down = Move Down (on Ladders)
+Space = Start Game (at the Title Screen) / Fire Your Weapon (In-Game)
+J   =  Jump
+```
+
+## Mega Man 3 (DOS Game)
+
+Note: Mega Man 3 is [CPU Speed Sensitive](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games) like its predecessor, so setting the CPU Cycle **too high** will result in the gameplay being **too fast**.
+
+Note 2: This is **not** the NES / Famicom game known as Mega Man 3 / Rockman 3.
+
+(And for anyone wondering, there is no Mega Man 2 DOS game).
+
+```
+cycles = 1000
+z:
+autotype -p .5 right right down down down down right down enter space
+c:
+cd megaman3
+MM.EXE
+```
+
+`cycles = 1000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 1,000 CPU Cycles per millisecond.
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -p .5 right right down down down down right down enter space` presses the `Right Arrow` key twice, the `Down Arrow` key four times, the `Right Arrow` key once, the `Down Arrow` key once, the `Enter` key, and then the `Space` key sequentially at a pace (`-p .5`) of half a second between each specified keystroke.  This automates setting the Graphics Card to `VGA`, setting the Joystick to `Off`, selecting `Start a New Game` by first pressing `Enter`, then pressing `Space` at the Title Screen to open the game's first level.
+
+`c:` changes to the C Drive.
+
+`cd megaman3` changes to the Mega Man 3 game folder.
+
+`MM.EXE` starts Mega Man 3 itself.
+
+In-Game Controls:
+
+```
+F1  = Speed Game Up
+F2  = Slow Game Down
+F9  = Toggle to pause and resume gameplay.
+F10 = Exit to DOS
+Esc = Display Weapons Select Menu
+P, D, S, or V = selects one of your weapons in the Weapons Select Menu.
+Left = Move Left
+Right = Move Right
+Up = Move Up (on Ladders)
+Down = Move Down (on Ladders)
+Space = Start Game (at the Title Screen) / Fire Your Weapon (In-Game)
+J   =  Jump
+```
 
 ## Microsoft Flight Simulator 5.x
 
