@@ -83,6 +83,8 @@
   - [Strife: Quest for the Sigil (1996)](#strife-quest-for-the-sigil-1996)
   - [Supaplex](#supaplex)
   - [Super 3D Noah's Ark](#super-3d-noahs-ark)
+  - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
+  - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
   - [Wacky Wheels](#wacky-wheels)
@@ -2111,6 +2113,93 @@ noah3dos.exe
 `cd noah3d` switches to the Super 3D Noah's Ark game folder.
 
 `noah3dos.exe` runs the DOS version of Super 3D Noah's Ark itself. 
+
+## The Elder Scrolls: Arena
+
+Note: This is for the **GOG Release** of The Elder Scrolls: Arena.
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, then run the commandline tool [Inno-Extract](https://constexpr.org/innoextract/#download) on your The Elder Scrolls: Arena GOG offline installer to extract the game files to a folder. Give the folder a name like `arenadisc`.  Replace **path\to\arenadisc** with wherever you decide to put the folder on your system:
+
+* `inno-extract.exe -d path\to\arenadisc setup_tes_arena_2.0.0.5.exe`
+
+2. Open Dosbox-Staging and run the command: 
+
+* `mount d path\to\arenadisc\app -t cdrom`
+
+* Dosbox-Staging will display a message about limited support for mounting folders as CD-ROM drives. Ignore it and continue with these steps.  
+
+* **Additionally, this folder must remain mounted or the game will not start at all.**
+
+3. Navigate to your D: drive, then run `install.exe`.
+
+4. Configure your sound and music accordingly.  When you exit the installer, it will create a folder in the root directory of your mounted C drive called `c:\arena_cd`.
+
+5. Exit Dosbox-Staging, navigate to your `arena_cd` folder, open `arena.bat` in a text editor, and replace the **@ACD** line with the following:
+
+* `@ACD -Ssbpdig.adv -IOS220 -IRQS7 -DMAS1 -Mgenmidi.adv -IOM330 -IRQM2 -DMAM1`
+
+* **If you run `arena.bat` without adding the above line, The Elder Scrolls: Arena will simply show a black screen and go no further.**
+
+6. Save `arena.bat` after making the change described in step 5.
+
+7. Re-open Dosbox-Staging, navigate to your `arena_cd` game directory, and launch `arena.bat` to run The Elder Scrolls: Arena itself.
+
+8. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z: 
+mount d path\to\arenadisc\app -t cdrom
+c:
+cd arena_cd
+call arena.bat
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`mount d path\to\arenadisc\app -t cdrom` mounts the folder as a CD-ROM which is required to satisfy the CD-ROM check on startup. Replace **path\to\arenadisc\app** with the location of the `app` folder on your system.
+
+`c:` changes to the C drive.
+
+`cd arena_cd` switches to The Elder Scrolls: Arena game folder, the default install location for the game.
+
+`call arena.bat` launches an additional batch script that runs The Elder Scrolls: Arena itself.
+
+## The Elder Scrolls: Daggerfall
+
+Note: This is for the **GOG Release** of The Elder Scrolls: Daggerfall.
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, and run the commandline tool [Inno-Extract](https://constexpr.org/innoextract/#download) on your The Elder Scrolls: Daggerfall GOG offline installer to extract the game files to a folder. Give the folder a name like `dagerf`. Replace **path\to\dagerf** with wherever you decide to put the folder on your system:
+
+* `inno-extract.exe -d path\to\dagerf\ setup_tes_daggerfall_2.0.0.4.exe`
+
+2. Create a copy of the `dagerf\app\` subfolder and put it in the root directory of your mounted C drive where you keep your DOS games on your system.  Rename `app` to something like `dagg_cd`.  When you next start Dosbox-Staging and mount your C drive containing your DOS games, you will then have a mounted C drive folder called `c:\dagg_cd`.
+
+3. While still outside of Dosbox-Staging, navigate to your `dagg_cd` folder, open the file `Z.CFG` in a text editor, and edit the `path` and `pathCD` lines as shown below:
+
+* `path C:\dagg_cd\arena2\`
+* `pathCD C:\dagg_cd\arena2\`
+
+4. Save `Z.CFG` after making the changes described in step 3.  
+
+5. Open Dosbox-Staging, navigate to your `dagg_cd` folder, then run the command `FALL.EXE Z.CFG` to start Daggerfall.
+
+* `FALL.EXE` needs the `Z.CFG` configuration file in order to find Daggerfall's game assets and start Daggerfall itself without needing the CD-ROM inserted or imgmounted.   
+
+* **If you try to run `DAGGER.EXE` by itself, you will receive the error message `Unable to Locate Daggerfall CD. Make sure the CD is in the drive before you start the game.`** 
+
+5. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+c:
+cd dagg_cd
+FALL.EXE Z.CFG
+```
+
+`c:` changes to the C drive.
+
+`cd dagg_cd` switches to the The Elder Scrolls: Daggerfall game folder.
+
+`FALL.EXE Z.CFG` runs The Elder Scrolls: Daggerfall itself.
 
 ## Tyrian 2000
 
