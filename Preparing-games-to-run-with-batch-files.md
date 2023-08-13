@@ -2203,7 +2203,7 @@ FALL.EXE Z.CFG
 
 ## Tyrian 2000
 
-Note: This is for the **GOG Release** of Tyrian 2000.
+Note: This is for the **freeware GOG Release** of Tyrian 2000.
 
 ```
 c:
