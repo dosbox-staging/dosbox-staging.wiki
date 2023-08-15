@@ -12,7 +12,6 @@
   - [Gravis UltraSound](#gravis-ultraSound)
   - [MIDI](#midi)
   - [Mouse](#mouse)
-  - [Mouse (improved driver)](#mouse-improved-driver)
 - [Gaming](#gaming)
   - [CD Audio](#cd-audio)
   - [Config file](#config-file)
@@ -435,46 +434,12 @@ mouse_raw_input = on
 
 You might also need to set the mouse speed to lower than the default or to the minimum setting in **Main / Control Panel / Mouse**.
 
+Alternative mouse drivers are available, allowing for seamless mouse integration in Windows 3.1x:
 
-## Mouse (improved driver)
+[VBADOS package by @javispedro]<br />
+[VMware mouse driver by @NattyNarwhal]
 
-Mouse drivers bundled with Windows have some disadvantages:
-
-- they don't play well with seamless mouse capture settings
-- they don't support the mouse wheel
-
-Both problems can be addressed by installing a third-party mouse driver. It assumes DOS is _NOT_ booted from a disk image, so that the DOSBox Staging built-in DOS mouse driver is available and there is no need to use the dedicated DOS driver from the package. There are two choices utilising the VMware mouse protocol:
-
-[VBADOS package by @javispedro] (mouse wheel support, recommended)<br>
-[VMware mouse driver by @NattyNarwhal] (no mouse wheel support)
-
-**IMPORTANT: Using the VMware mouse driver results in various random crashes and screen corruption in most games. This can happen at startup or later in the game. This driver is just not ready for general use yet. VBADOS seems a lot more stable, but further testing is needed until it can be confidently recommended. Overall, there's not much to gain from these drivers if you only want to play some games—it's best to stay with the default PS/2 mouse driver which is 100% stable.**
-
-* First you need to download the mouse driver of choice from the project home page.
-* Uncompress and copy all files inside your `DRIVERS` directory as `C:\DRIVERS\VBADOS` for example.
-* If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
-* At the DOS `C:\>` prompt go to your Windows directory and type `SETUP` (or `INSTALL`) to run the Windows setup program.
-* Use the arrow keys to navigate to the Mouse section and press `ENTER`:
-
-![VBADOS winsetup driver]
-
-* Scroll to the bottom of the the list with the arrow keys, select `Other` and press `ENTER`:
-
-![VBADOS winsetup list]
-
-* Type the directory where you uncompressed the driver and press `ENTER` to continue:
-
-![VBADOS winsetup dir]
-
-* Pick the driver from the list using the arrows keys and press `ENTER`:
-
-![VBADOS winsetup driver select]
-
-* Complete the installation and exit Windows setup program by pressing `ENTER`:
-
-![VBADOS winsetup final]
-
-* Run Windows by typing `WIN`.
+They are, however, not recommended - incompatibilities and instabilities were observed.
 
 [[Top]]
 
