@@ -1824,6 +1824,8 @@ ROUTE66.EXE
 
 ## Redneck Rampage 2 / Redneck Rampage Rides Again
 
+Note: This is for the **GOG Release** of Redneck Rampage Rides Again as part of the Redneck Rampage Collection.
+
 1. Make a copy of your `Redneck Rides Again` folder.
 
 2. Rename the game folder to `rrra` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
@@ -1848,7 +1850,7 @@ RA.EXE
 
 `mixer cdaudio 40 /noshow` sets the CD Audio volume to 40 (default is 100) and does **not** show the mixer settings on-screen (`/noshow`) after setting the CD Audio's new volume. You will want to lower the CD Audio volume because the default setting is **very loud**.  If you chose not to imgmount the CD music, the mixer command can be omitted from this .bat file.
 
-`c: changes to the C drive.
+`c:` changes to the C drive.
 
 `cd rrra` opens the Redneck Rampage Rides Again game folder.
 
