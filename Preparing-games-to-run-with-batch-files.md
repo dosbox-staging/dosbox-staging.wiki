@@ -1660,7 +1660,7 @@ config -set model cm32l
 config -set mididevice fluidsynth
 ```
 
-Some DOS games are picky on whether Roland MT-32 or Roland CM-32L is selected. An exhaustive list of which one should you use is listed on the [Vogons Wiki](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games).
+Some DOS games are picky on whether Roland MT-32 or Roland CM-32L is selected. An exhaustive list of which model should you use is listed on the [Vogons Wiki](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games).
 
 First we set the MIDI subsystem switch to Munt for Roland MT-32/CM-32L sound. We switch to Roland MT-32 model. We run the game by executing `SIERRA.EXE`. After the game has terminated we switch back to Roland CM-32L model and set the MIDI subsystem switch back to FluidSynth for General MIDI/Roland GS sound.
 
