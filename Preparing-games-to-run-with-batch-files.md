@@ -65,6 +65,7 @@
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
+  - [Police Quest 2](#police-quest-2)
   - [Police Quest 3](#police-quest-3)
   - [Quake 1](#quake-1)
   - [Quake 1 - Mission Pack 1: Scourge of Armagon](#quake-1---mission-pack-1-scourge-of-armagon)
@@ -1648,6 +1649,18 @@ as.exe
 `cd path\to\perfas` switches to the Perfect Assassin game directory.  Change **path\to\perfas** in the .bat script to wherever Perfect Assassin was actually installed.
 
 `as.exe` runs Perfect Assassin itself.
+
+## Police Quest 2
+
+```
+config -set mididevice mt32
+config -set model mt32
+sierra
+config -set model cm32l
+config -set mididevice fluidsynth
+```
+
+Some DOS games are picky on whether Roland MT-32 or Roland CM-32L is selected. An exhaustive list of which one should you use is listed on [Vogons Wiki](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games).
 
 ## Police Quest 3
 
