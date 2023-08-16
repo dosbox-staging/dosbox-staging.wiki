@@ -2376,3 +2376,4 @@ WR3.EXE
 * [Batch file](https://en.wikipedia.org/wiki/Batch_file) — Wikipedia
 * [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM) — Wikipedia
 * [Command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) — Wikipedia
+* [List of MT-32-compatible computer games](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games)
