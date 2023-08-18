@@ -783,7 +783,7 @@ Alternatively, instead of modifying `RUSSELL.DAT` with a hex editor, you can do 
 
 * Alternatively, in either CMD or Powershell, you can run `ATTRIB -H +R RUSSELL.DAT` to make the file read-only.
 
-* For Linux and MacOS users, open Bash or Terminal respectively, navigate to your Lemmings 1991 game folder, then run `sudo chmod 444 RUSSELL.DAT`. If your variety of Linux does **not** use sudo, then **as root**, run `chmod 444 RUSSELL.DAT` instead.
+* For Linux and MacOS users, open Bash or Terminal respectively and navigate to your Lemmings 1991 game folder. MacOS users specifically will need to run `sudo chmod 444 RUSSELL.DAT`. If your variety of Linux does **not** use sudo, then **as root**, run `chmod 444 RUSSELL.DAT`.
 
 6) Press OK to close the Properties window.
 
