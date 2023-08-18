@@ -783,6 +783,8 @@ Alternatively, instead of modifying `RUSSELL.DAT` with a hex editor, you can do 
 
 * Alternatively, in either CMD or Powershell, you can run `ATTRIB -H +R RUSSELL.DAT` to make the file read-only.
 
+* Linux and MacOS do **not** have the **attrib** command, so those users will need to run `chmod 444 RUSSELL.DAT` instead.
+
 6) Press OK to close the Properties window.
 
 7) Run Lemmings in Dosbox Staging as normal.
