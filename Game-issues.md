@@ -834,7 +834,7 @@ In order to install Lemmings 2 via CD image, you will need to do the following.
 
 * When you initially xcopy the CD's contents to your **lem2** folder, every file, folder, and subfolder will be **read-only**. The attrib command as shown above will remove read-only status on everything that exists within the **lem2** folder, which will allow you to hex edit `L2.RKO` in a hex editor or edit `L2.INI` in a text editor later. 
 
-* For Linux and MacOS users, open Bash or Terminal respectively, navigate to the directory level above your **lem2** folder, then run `sudo chmod -R 777 lem2`. If your variety of Linux does **not** use `sudo`, then **as root**, run `chmod -R 777 lem2` instead.
+* For Linux and MacOS users, open Bash or Terminal respectively, navigate to the directory level above your **lem2** folder, and run `chmod -R 777 lem2`. MacOS users specifically will need to run `sudo chmod -R 777 lem2`. If your variety of Linux does **not** use `sudo`, then **as root**, run `chmod -R 777 lem2` instead.
 
 **Game Refuses to Allow You to Play More Than One Level of Each Tribe and Save Your Progress**
 
