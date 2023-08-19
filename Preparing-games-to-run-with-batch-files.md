@@ -44,6 +44,7 @@
   - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
+  - [Hexen: Deathkings of the Dark Citadel](#hexen-deathkings-of-the-dark-citadel)
   - [Hocus Pocus](#hocus-pocus)
   - [Hoyle Casino](#hoyle-casino)
   - [If It Moves, Shoot It!](#if-it-moves-shoot-it)
@@ -1142,6 +1143,59 @@ HEXEN.EXE
 `cd hexen` switches to the Hexen: Beyond Heretic game folder.
 
 `HEXEN.EXE` runs Hexen: Beyond Heretic itself.
+
+## Hexen: Deathkings of the Dark Citadel
+
+Note: [Hexen: Beyond Heretic](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#hexen-beyond-heretic) must be installed before you can install Hexen: Deathkings of the Dark Citadel. The Deathkings installer will search for a valid install of Hexen: Beyond Heretic, such as `c:\hexen`.
+
+Note 2: Hexen: Deathkings of the Dark Citadel does **not** play Redbook CD Audio correctly without being patched first.
+
+Note 3: The Deathkings CD-ROM itself does **not** contain Redbook CD Audio. You will need the original Hexen: Beyond Heretic CD-ROM or equivalent CD-ROM disc image to play Redbook CD Audio in Deathkings. If you previously configured Redbook CD Audio for Hexen: Beyond Heretic via `c:\hexen\setup.exe`, Deathkings will **also** play it.
+
+1. To install Hexen: Deathkings of the Dark Citadel, open Dosbox-Staging and imgmount **HEXENDK_V10.ISO** as your E drive: `imgmount e path\to\HEXENDK_V10.ISO -t cdrom`. Replace **path\to\HEXENDK_V10.ISO** with the location on your system.
+
+2. If your installation of Hexen: Beyond Heretic is already version 1.1, you can skip to step 3. If your version of Hexen: Beyond Heretic is only 1.0, you must patch it to version 1.1 before installing Deathkings. In your E drive, navigate to the `PATCH` directory, and run `install.bat` to update Hexen: Beyond Heretic from version 1.0 to 1.1. Once the patch finishes, type `cd ..` and press `Enter` to navigate to the root directory of your E drive. If you run into a strange issue where the installer refuses to patch your Hexen: Beyond Heretic installation from version 1.0 to 1.1, follow  [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-Tricks#hexen-beyond-heretic-10-to-11). 
+
+3. In the root directory of your E drive, type `install.bat`, and press `Enter` to run the Deathkings installer.  
+
+4. Install Deathkings to the default install location `c:\hexendk`.
+
+5. Close Dosbox-Staging, go to [IDGames](https://www.doomworld.com/idgames/idstuff/hexen/dkpatch), and download `dkpatch.zip`, which contains a patch that will allow Deathkings to play Redbook CD Audio correctly. 
+
+6. Extract both `PATCH.EXE` and `PATCH.RTP` from `dkpatch.zip` into your newly created Deathkings directory. 
+
+7. Re-open Dosbox-Staging, navigate to `c:\hexendk`, type the word "patch" without quotes or capital letters, and press `Enter`.
+
+8. The patcher will run and update `HEXDD.WAD` to version 1.1 and you will now be able to play Hexen's Redbook CD Audio tracks correctly within Dosbox-Staging.
+
+9. Unmount your Deathkings CD-ROM disc image: `imgmount -u e`.
+
+10. Imgmount your **original Hexen: Beyond Heretic CD-ROM disc image** as the **D** drive: `imgmount d path\to\HEXEN11.CUE -t cdrom`.
+
+11. While still in the `c:\hexendk` directory, run `HEXENDK.EXE` to start Hexen: Deathkings of the Dark Citadel itself.
+
+12. For subsequent playthroughs, create a .bat file containing the following commands:
+
+```
+mouse_raw_input = true
+z:
+imgmount d path\to\hexen11.cue -t cdrom
+c:
+cd hexendk
+HEXENDK.EXE
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\hexen11.cue -t cdrom` imgmounts the **original Hexen: Beyond Heretic CD-ROM disc image** that contains Redbook CD Audio. If you previously configured Redbook CD Audio for Hexen: Beyond Heretic via `c:\hexen\setup.exe`, Deathkings will **also** play it.
+
+`c:` changes to the C drive.
+
+`cd hexendk` switches to the Hexen: Deathkings of the Dark Citadel game folder.
+
+`HEXENDK.EXE` runs Hexen: Deathkings of the Dark Citadel itself. Deathkings' game executable `HEXENDK.EXE` first reads a helper file called `LOCATION.STR` which points to wherever `HEXEN.EXE` was previously installed, in this case `c:\hexen\`. Once `HEXEN.EXE` is successfully located and started, `HEXENDK.EXE` then loads `HEXDD.WAD` to run the Deathkings' levels.
 
 ## Hocus Pocus
 
