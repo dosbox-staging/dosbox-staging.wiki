@@ -111,7 +111,7 @@ To run batch files type for example `GAMEPREP.BAT` to execute it on command-line
 
 ## Beneath a Steel Sky
 
-**Important: Beneath a Steel Sky requires the ISO to be imgmounted. Otherwise, the game will not run.**
+**Important: Beneath a Steel Sky requires the CD-ROM to be physically inserted, mounted, or imgmounted. Otherwise, the game will not run.**
 
 Note: Additionally, the game itself is located on the CD-ROM disc image, but the installer will **not** copy it to the C drive at all, making you run it from the D drive.  
 
