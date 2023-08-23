@@ -3,6 +3,7 @@
 
 - [Introduction](#introduction)
 - [Examples](#examples)
+  - [Beneath a Steel Sky](#beneath-a-steel-sky)
   - [Bio Menace 1, 2, and 3](#bio-menace-1-2-and-3)
   - [Blake Stone: Aliens of Gold](#blake-stone-aliens-of-gold)
   - [Blake Stone: Planet Strike](#blake-stone-planet-strike)
@@ -107,6 +108,29 @@ Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating syste
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
 
 # Examples
+
+## Beneath a Steel Sky
+
+**Important: Beneath a Steel Sky requires the ISO to be imgmounted. Otherwise, the game will not run.**
+
+Note: Additionally, the game itself is located on the CD-ROM disc image, but the installer will **not** copy it to the C drive at all, making you run it from the D drive.  
+
+Note 2: **In August 2003**, Revolution Software released Beneath a Steel Sky as **freeware**.
+
+```
+imgmount d path\to\beneath_a_steel_sky.iso -t cdrom
+c:
+cd sky
+call SKY.BAT
+```
+
+`imgmount d path\to\beneath_a_steel_sky.iso -t cdrom` imgmounts the Beneath a Steel Sky ISO.  Replace **path\to\beneath_a_steel_sky.iso** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd sky` switches to the Beneath a Steel Sky game folder.
+
+`call SKY.BAT` launches an additional batch file that runs Beneath a Steel Sky's game executable `SKY.EXE` from the D drive, using the `SKY.CFG` helper file located in your mounted C drive's Beneath a Steel Sky game folder.
 
 ## Bio Menace 1, 2, and 3
 
