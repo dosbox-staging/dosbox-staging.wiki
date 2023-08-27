@@ -1521,7 +1521,7 @@ call MARIOD.BAT
 
 `z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
 
-`imgmount d path\to\mariom.iso -t iso` plays the relevant audio and video files when Mario visits the various cities in-game.
+`imgmount d path\to\mariom.iso -t iso` plays the relevant audio and video files when Mario visits the various cities in-game.  Replace **path\to\mariom.iso** with the location on your system.
 
 `c:` changes to the C drive.
 
