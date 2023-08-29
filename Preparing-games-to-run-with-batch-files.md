@@ -82,6 +82,7 @@
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
+  - [Space Quest 6](#space-quest-6)
   - [Stargunner](#stargunner)
   - [Strife: Quest for the Sigil (1996)](#strife-quest-for-the-sigil-1996)
   - [Supaplex](#supaplex)
@@ -2126,6 +2127,10 @@ SW.EXE
 `cd sw` switches to the Shadow Warrior game folder.
 
 `SW.EXE` runs Shadow Warrior itself.
+
+## Space Quest 6
+
+lorem ipsum
 
 ## Stargunner
 
