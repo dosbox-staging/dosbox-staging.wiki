@@ -2130,7 +2130,25 @@ SW.EXE
 
 ## Space Quest 6
 
-lorem ipsum
+Space Quest 6 will not exit with MIDI set to a clean state so we must reset our MIDI subsystem on exit.
+
+```
+imgmount -u d
+imgmount d y:\sq6.iso -t cdrom
+call CheckCD   D 
+call vesatest 
+if errorlevel 0 goto vesafound 
+echo A VESA driver was not found on your system. Please rerun install 
+echo and check the readme file for help on installing a VESA driver. 
+goto end 
+:vesafound 
+C:\sierra\SQ6\sierra -o C:\sierra\SQ6\resource.cfg 
+config -set mididevice mt32
+config -set mididevice fluidsynth
+:end
+```
+
+First we unmount previous disc image so Space Quest 6 disc image can be mounted and we mount Space Quest 6 CD-ROM disc image. We run CheckCD subroutine to check if game CD is inserted. We run vesatest subroutine to check if SVGA is supported on the system. Since SVGA is found we run vesafound subroutine. In vesafound subroutine we execute the game and on game exit we switch our MIDI subsystem to Roland MT-32/CM-32L and after that we switch back to General MIDI/Roland GS to reinitialise our MIDI subsystem to a clean state.
 
 ## Stargunner
 
