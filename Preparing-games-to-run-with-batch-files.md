@@ -2148,7 +2148,7 @@ config -set mididevice fluidsynth
 :end
 ```
 
-First we unmount previous disc image so Space Quest 6 disc image can be mounted and we mount Space Quest 6 CD-ROM disc image. We run CheckCD to check if game CD is inserted. We run vesatest to check if SVGA is supported on the system. Since SVGA is found we run vesafound subroutine.
+First we unmount previous disc image so Space Quest 6 disc image can be mounted and we mount Space Quest 6 CD-ROM disc image. We run CheckCD to check if game CD is inserted. We run vesatest to check if SVGA is supported on the system. Since SVGA is supported we run vesafound subroutine.
 
 In vesafound subroutine we execute the game and on game exit we switch our MIDI subsystem to Roland MT-32/CM-32L and after that we switch back to General MIDI/Roland GS to reinitialise our MIDI subsystem to a clean state.
 
