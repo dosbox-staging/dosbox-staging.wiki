@@ -4,6 +4,7 @@
 * [(G)ZDoom Discord Channel](https://discord.gg/tmTSDTp)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [Mr. Icarus Youtube Video: The Best DOOM Total Conversion Mods](https://youtu.be/O2Db5O5-xk0)
+* [Mr. Icarus Youtube Video: Even More Great DOOM Total Conversion Mods](https://www.youtube.com/watch?v=w81nemE4oZ0)
 * [Mr. Icarus Youtube Video: Doomed Demo Disk - Doom Mod Madness](https://www.youtube.com/watch?v=p-3eyEpwh4A)
 * [Mr. Icarus Youtube Video: Doomed Demo Disk Vol. 2 - Doom Mod Madness](https://www.youtube.com/watch?v=vFgy_aylSaw)
 * [Mr. Icarus Youtube Video: Doomed Demo Disk Vol. 3 - Doom Mod Madness](https://www.youtube.com/watch?v=Qny0qKYBGfU)
