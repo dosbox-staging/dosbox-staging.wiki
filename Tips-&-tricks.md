@@ -374,6 +374,12 @@ Fightcade\emulator\fbneo\fcadefbneo.exe
 
 * **If you intend on playing any Neo-Geo games, such as King of Fighters, Samurai Shodown, Metal Slug etc, neogeo.zip is required to play them or those games will not run at all.** Neogeo.zip is frequently updated from MAME version to MAME version, so if Mame displays error messages about Neo Geo games not working, you will need to update that BIOS ROM zip file accordingly.  Additionally, Metal Slug 6 is **not** a Neo Geo game. This game requires the Atomiswave BIOS ROM zip file known as **awbios.zip** in order to run in MAME.
 
+5. Once the game has successfully loaded, you will see a summary screen detailing the arcade game's original system specs.  Press `Enter` at this screen.  
+
+6. As the arcade game's attract mode starts, press `Tab` and select the option `Input (This Machine)`. Highlight the input you want to change, press `Enter`, then press the key you want to use for that input. After configuring your inputs, press `Tab` again to close the menu.
+
+7. For Player 1, press `5` (above the `r` key) to insert coins, then press `1` (above the `q` key) to start the game. For Player 2, press `6` (above the `t` key) to insert coins, then press `2` (above the `w` key) to start the game. For more keyboard help, visit [MAME - Default Keyboard Controls](https://docs.mamedev.org/usingmame/defaultkeys.html).
+
 [[Top]]
 
 ---
