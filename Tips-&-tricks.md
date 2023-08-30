@@ -372,7 +372,7 @@ Fightcade\emulator\fbneo\fcadefbneo.exe
 
 * **Please note that Dosbox Staging and MAME cannot and will not provide those ROMs for legal reasons, so you must do that yourself. Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
 
-* **If you intend on playing any Neo-Geo games, such as King of Fighters, Samurai Shodown, Metal Slug etc, neogeo.zip is required to play them or those games will not run at all.** Neogeo.zip is frequently updated from MAME version to MAME version, so if Mame displays error messages about Neo Geo games not working, you will need to update that BIOS ROM zipfile accordingly.  Additionally, Metal Slug 6 is **not** a Neo Geo game. This game requires the Atomiswave BIOS ROM zip file known as **awbios.zip** in order to run in MAME.
+* **If you intend on playing any Neo-Geo games, such as King of Fighters, Samurai Shodown, Metal Slug etc, neogeo.zip is required to play them or those games will not run at all.** Neogeo.zip is frequently updated from MAME version to MAME version, so if Mame displays error messages about Neo Geo games not working, you will need to update that BIOS ROM zip file accordingly.  Additionally, Metal Slug 6 is **not** a Neo Geo game. This game requires the Atomiswave BIOS ROM zip file known as **awbios.zip** in order to run in MAME.
 
 [[Top]]
 
