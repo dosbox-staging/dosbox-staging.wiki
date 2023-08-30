@@ -6,6 +6,7 @@
 - [Corridor 7's CD Music Configuration and CD Check](#corridor-7s-cd-music-configuration-and-cd-check)
 - [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
+- [Don't Run the DOS Ports of MAME: Run MAME for Your Host OS Instead](#dont-run-the-dos-ports-of-mame-run-mame-for-your-host-os-instead)
 - [Patching Games](#patching-games)
 - [Quake 1 - Enabling Mouselook](#quake-1---enabling-mouselook)
 - [Raspberry Pi](#raspberry-pi)
@@ -343,6 +344,35 @@ Fightcade\emulator\fbneo\fcadefbneo.exe
 ```
 
 * If you want to use Fightcade 1, `Fightcade\emulator\ggpofba\ggpofba-ng.exe` is Fightcade 1's offline mode and you will follow the same instructions to configure it as with Fightcade 2.
+
+[[Top]]
+
+---
+# Don't Run the DOS Ports of MAME: Run MAME for Your Host OS Instead
+
+1. Go to https://www.mamedev.org/release.html or https://github.com/mamedev/mame/releases, then download and extract the contents of the zip file to your host operating system. If you are on one of the many varieties of Linux, you can alternatively download and install MAME from the relevant package manager or compile it from source.
+
+2. Find the relevant ROM zip files for the games you want to play and place them in your MAME folder's `roms` subdirectory. 
+
+3. Navigate to your MAME directory and double click on the `mame64.exe` file (or `mame64` for Linux users). 
+
+4. After the game selection menu appears, double click on the game you want to play. If your game does not run at all and displays error messages about missing ROMs, please read:
+
+* [Basic MAME Usage and Configuration](https://docs.mamedev.org/usingmame/index.html)
+
+* [Understanding Arcade Game Romsets](https://docs.mamedev.org/usingmame/aboutromsets.html)
+
+* [Why Do Romsets Change?](https://docs.mamedev.org/usingmame/commonissues.html#old-sets)
+
+* [Why Does the Emulator Report "Missing Files" Even If I Have the ROMs?](https://docs.mamedev.org/usingmame/commonissues.html#missing-roms)
+
+* [MAME Subreddit Thread: Please Read Before Posting for The First Time](https://www.reddit.com/r/MAME/comments/ctqqrm/rmame_faq_please_read_before_posting_for_the/)
+
+* [MAME Subreddit Thread: MAME ROMs & "My game won't play" FAQ. Please Read Before Posting](https://www.reddit.com/r/MAME/comments/enz17s/rmame_roms_my_game_wont_play_faq_please_read/)
+
+* **Please note that Dosbox Staging and MAME cannot and will not provide those ROMs for legal reasons, so you must do that yourself. Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
+
+* **If you intend on playing any Neo-Geo games, such as King of Fighters, Samurai Shodown, Metal Slug etc, neogeo.zip is required to play them or those games will not run at all.** Neogeo.zip is frequently updated from MAME version to MAME version, so if Mame displays error messages about Neo Geo games not working, you will need to update that rom zipfile accordingly.  Additionally, Metal Slug 6 is **not** a Neo Geo game. This game requires the Atomiswave Bios zip file known as **awbios.zip** in order to run in MAME.
 
 [[Top]]
 
