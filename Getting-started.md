@@ -203,7 +203,7 @@ $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
 
 This tutorial covers the basics of configuring DOSBox Staging for running a single game. It gives you recommendations on how to properly organize your DOS environment to keep it clean and easy to maintain. Should you want to add more games or applications, all you have to do is to create anpother `.conf` file next to the two created above and add a few lines to tell DOSBox Staging how to run it. Don't forget to override any settings from the **global** config file ([`dosbox-staging.conf`]) to enforce a specific value.
 
-To go further you could add extra [utilities] or even install an old version of [Windows]. You may assign keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device to improve your gaming experience. There are also [Shaders] to play with. Last, be sure to read the [FAQ] which contains plenty of useful information.
+To go further you could add extra [utilities](https://github.com/dosbox-staging/dosbox-staging/wiki/Adding-utilities) or even install an old version of [Windows]. You may assign keys to your controller/joystick via the [Keymapper] or configure a [MIDI] device to improve your gaming experience. There are also [Shaders] to play with. Last, be sure to read the [FAQ] which contains plenty of useful information.
 
 [[Top]]
 
