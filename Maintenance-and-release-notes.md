@@ -53,7 +53,7 @@
 
 - When pushing to GitHub, inspect the CI results on the 'Actions' page
 - New warnings or new analyzed bugs will block merges
-- Some warnings are acceptable (MAYBE_UNUSED under Clang and deprecated string security warnings under VC2019), in these cases update the allowed warnings under `./github/workflow/*.yml`
+- Some warnings are acceptable (MAYBE_UNUSED under Clang and deprecated string security warnings under MSVC2022), in these cases update the allowed warnings under `./github/workflow/*.yml`
 
 ## 3.4. Pushing / committing
 
