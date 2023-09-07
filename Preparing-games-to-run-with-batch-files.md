@@ -135,6 +135,10 @@ call SKY.BAT
 
 ## Bio Menace 1, 2, and 3
 
+Note:  On **December 23rd, 2005**, Apogee released the full version of Bio Menace as **freeware**. You can download it from [DOS Games Archive](https://www.dosgamesarchive.com/download/bio-menace/) or [Dosgames.com](https://dosgames.com/game/bio-menace/), among others.
+
+Note 2: Renaming the game folder from `bmfreew` to `bm` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is also recommended.
+
 The following three separate .bat files will run their respective Bio Menace episodes:
 
 ```
