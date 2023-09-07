@@ -165,29 +165,37 @@ BMENACE3.EXE
 
 ## Blake Stone: Aliens of Gold
 
+Note: This is for the **GOG Release** of Blake Stone: Aliens of Gold.
+
+Note 2: Renaming the game folder to `blkgold` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
 ```
 c:
-cd path\to\aliens_of_gold
+cd blkgold
 BS_AOG.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\aliens_of_gold` switches to the Blake Stone: Aliens of Gold game folder. Replace **path\to\aliens_of_gold** with the location on your system.
+`cd blkgold` switches to the Blake Stone: Aliens of Gold game folder. 
 
 `BS_AOG.EXE` runs Blake Stone: Aliens of Gold itself.
 
 ## Blake Stone: Planet Strike
 
+Note: This is for the **GOG Release** of Blake Stone: Planet Strike.
+
+Note 2: Renaming the game folder to `blkplan` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
 ```
 c:
-cd path\to\planet_strike
+cd blkplan
 BS_FIRE.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\planet_strike` switches to the Blake Stone: Planet Strike game folder.  Replace **path\to\planet_strike** with the location on your system.
+`cd blkplan` switches to the Blake Stone: Planet Strike game folder.
 
 `BS_FIRE.EXE` runs Blake Stone: Planet Strike itself.
 
