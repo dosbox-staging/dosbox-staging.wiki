@@ -1,6 +1,6 @@
 # Special keys
 
-This page lists the default DOSBox Staging special keys. You can always remap these to your liking using the [Keymapper](wiki/Keymapper).
+This page lists the default DOSBox Staging special keys. You can always remap these to your liking using the [Keymapper] .
 
 Note that there are a few other less important actions that are not assigned to any special keys by default.
 
@@ -63,17 +63,3 @@ On macOS, use **Command** key instead of **Ctrl** key, and the **Option** key in
 
 If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to _System Preferences > Keyboard_, and then enabling the _Use F1, F2, etc. keys as standard function keys_ option. 
 
-
-## References
-
-* [[Reference #1]] 
-* [[Reference #2]]
-
-[[Top]]
-
----
-
-[Keymapper]: Keymapper
-[Reference #1]: https://github.com/dosbox-staging/dosbox-staging/pull/697
-[Reference #2]: https://github.com/dosbox-staging/dosbox-staging/issues/585
-[Top]: Special-Keys
