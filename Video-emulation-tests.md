@@ -57,6 +57,10 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ## PCjr
 
+### 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
+
+- Jumpman
+
 ### 320x200 16-colour (mode 09h, M_TANDY16)
 
 - Adventures in Serenia (PCjr, 1984 version)
