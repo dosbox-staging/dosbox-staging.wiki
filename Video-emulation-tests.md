@@ -47,8 +47,8 @@ TODO
 
 ### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
 
-- Space Quest I (Tandy, intro & in-game)
 - King's Bounty
+- Space Quest I (Tandy, intro & in-game)
 
 
 ## CGA/PCjr/Tandy composite
