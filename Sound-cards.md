@@ -739,7 +739,7 @@ Released in November 1984, the Tandy 1000 began as a clone of the IBM PCjr. It f
 
 Although there are some incompatibilities, many games supporting the IBM PCjr sound and video, also work on the Tandy 1000.
 
-Tandy released many revisions of the Tandy 1000. Later revisions, like the Tandy 1000 SL, TL, TLX, RL and RLX models added an 8bit DAC, up-to 22kHz for digital sample sounds. Few games however support the Tandy DAC.
+Tandy released many revisions of the Tandy 1000. Later revisions, namely the Tandy 1000 SL, TL, TLX, RL and RLX models added an 8bit DAC, up-to 22kHz for digital sample sounds. Few games however support the Tandy DAC.
 
 ## Tandy Configuration
 
