@@ -13,6 +13,8 @@ In addition to covering all video modes, a selection of programs doing non-stand
 - [VGA](#vga)
 - [SVGA](#svga)
 - [VESA](#vesa)
+- [References](#references)
+- [Summary of DOS video modes](##summary-of-dos-video-modes)
 
 
 ## Hercules
@@ -143,3 +145,21 @@ TODO
 ### Graphics modes
 
 TODO
+
+## References
+
+- BIOS Video Modes
+  -  https://minuszerodegrees.net/video/bios_video_modes.htm
+
+- Huge table of all BIOS video modes known to mankind 😎
+  -  https://www.minuszerodegrees.net/video/bios_video_modes.txt
+
+## Summary of DOS video modes
+
+This table lists all BIOS video modes supported by DOSBox Staging and a good selection of custom modes, along with the upscale target dimensions used by the `upscaled` image capture mode (_scaled width_ and _scaled height_ columns).
+
+- PDF — [dos-video-modes.pdf](https://github.com/dosbox-staging/dosbox-staging/files/12567389/dos-video-modes.pdf)
+- OpenOffice document (ODS) – [dos-video-modes.ods](https://github.com/dosbox-staging/dosbox-staging/files/12567388/dos-video-modes.ods)
+
+![dos-video-modes](https://github.com/dosbox-staging/dosbox-staging/assets/698770/8a8a79f5-7b36-462f-91aa-64c489a82560)
+
