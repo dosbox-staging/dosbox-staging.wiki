@@ -59,7 +59,7 @@ Monochrome emulation is only available for the `hercules` and `cga_mono` machine
 | F11           | Cycle through amber, green, white, and paperwhilte monochrome monitor colours |
 
 
-# macOS notes
+## macOS notes
 
 On macOS, use **Command** key instead of **Ctrl** key, and the **Option** key instead of the **Alt** key.
 
