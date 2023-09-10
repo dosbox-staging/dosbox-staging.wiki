@@ -506,7 +506,7 @@ machine = pcjr
 
 The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 line of computers. 
 
-The card provided 3-voice sound along with a noise channel and an 8-bit DAC for digital sounds. The sound quality of the card was very similar to that of the IBM PCjr and Tandy 1000 computers. -- [[pixelatedarcade]]
+The card provided 3-voice FM sound along with a noise channel and an 8-bit DAC for digital samples. The FM sound quality of the card was very similar to that of the IBM PCjr and Tandy 1000 computers. -- [[pixelatedarcade]]
 
 The card's Programmable Sound Generator (PSG) is identical to the Texas Instruments SN76496 used in the IBM PCjr, but with a different input clock rate. For an in-depth comparison of the different incarnations of this chip and how it was used in various machines, see [Nerdy Pleasure's thorough write-up]. 
 
