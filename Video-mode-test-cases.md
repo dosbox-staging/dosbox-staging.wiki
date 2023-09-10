@@ -18,12 +18,19 @@ TODO
 
 ## Tandy
 
-TODO
+### 320x200 16-colour text mode (mode 01h, M_TANDY_TEXT)
+
+- Space Quest I (Tandy, "Welcome Aboard" start screen and inventory screen)
+
+### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
+
+- Space Quest I (Tandy, intro & in-game)
+
 
 ## CGA/PCjr/Tandy composite
 
 Testing the various composite modes can be a confusing affair, so here are a few games to exercise all existing composite modes (tested with the eXoDOS versions).
-
+ 
 Composite emulation is only available for the `cga`, `pcjr`, and `tandy` machine types (e.g., `machine = pcjr`).
 
 Note that with `composite = on`, composite emulation will be auto-enabled for graphics modes only. To enable it in text modes too, use the _CGA Comp_ shortcut to manually enable composite mode (**F12** by default).
@@ -50,6 +57,7 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
   - Bruce Lee / in-game (Tandy, `BRUCELEE.EXE`, composite mode)
   - California Games (CGA, "CGA 16-color mode")
+  - Space Quest I (CGA, composite mode is auto-enabled with `composite = auto`)
 
 ### 640x200 4-colour (M_CGA4_COMPOSITE)
 
