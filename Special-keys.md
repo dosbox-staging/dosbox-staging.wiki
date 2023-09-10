@@ -1,4 +1,3 @@
-<details>
   <summary>Table of contents (click to expand)</summary>
 
 - [Special keys](#special-keys)
@@ -9,7 +8,6 @@
   - [Monochrome emulation](#monochrome-emulation)
 - [macOS notes](#macos-notes)
 
-</details>
 
 ---
 
@@ -78,5 +76,5 @@ Monochrome emulation is only available for the `hercules` and `cga_mono` machine
 
 On macOS, use **Command** key instead of **Ctrl** key, and the **Option** key instead of the **Alt** key.
 
-If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to _System Preferences > Keyboard_, and then enabling the _Use F1, F2, etc. keys as standard function keys_ option. 
+If you're having trouble with the function keys, you may need to set your **F** keys to behave as function keys. You can do this by going to _System Preferences > Keyboard_, and then enabling the _Use F1, F2, etc. keys as standard function keys_ option. 
 
