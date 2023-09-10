@@ -18,10 +18,10 @@ In addition to covering all video modes, a selection of programs doing non-stand
 ## Hercules
 
   - Block Out
+  - King's Bounty (start with `KB.EXE H`)
   - SimCity
   - Starblade
   - Total Eclipse
-  - King's Bounty (start with `KB.EXE H`)
 
 
 ## CGA
