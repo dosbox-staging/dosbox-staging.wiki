@@ -123,6 +123,10 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 ## EGA
 
+### 320x350 16-colour text (mode 01h, M_TEXT)
+
+- Space Quest I ("Welcome Aboard" start screen, inventory screen)
+
 ### 320x200 16-colour graphics (mode 0Dh, M_EGA)
 
 - Catacomb 3D
@@ -134,6 +138,10 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 
 ## VGA
+
+### 360x400 16-colour text mode (mode 01h, M_TEXT)
+
+- Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
 ### 320x200 256-colour graphics (mode 13h, M_VGA)
 
