@@ -8,7 +8,6 @@
   - [Monochrome emulation](#monochrome-emulation)
 - [macOS notes](#macos-notes)
 
----
 
 # Special keys
 
