@@ -1,4 +1,4 @@
-  <summary>Table of contents (click to expand)</summary>
+# Table of contents
 
 - [Special keys](#special-keys)
   - [General](#general)
@@ -7,7 +7,6 @@
   - [Composite emulation ](#composite-emulation)
   - [Monochrome emulation](#monochrome-emulation)
 - [macOS notes](#macos-notes)
-
 
 ---
 
