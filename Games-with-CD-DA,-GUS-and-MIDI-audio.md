@@ -1,7 +1,5 @@
 **Note**: the following list is not exhaustive hence feel free to participate in adding more games. There _was_ a more thorough list available on Wikipedia but it has been deleted ([explanation](https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/List_of_MT-32-compatible_computer_games)). Fortunately a backup has been preserved on [Vogons](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games).
 
-**If you're unsure always give _General Midi_ a preference to get the best audio experience.**
-
 `Ctrl+F` comes in handy to search for specific title(s).
 
 | Game         |     [MT-32]    | [General MIDI] | "[GUS UltraMID]" | "[GUS Native]" |      CDDA     |    Comments   |
