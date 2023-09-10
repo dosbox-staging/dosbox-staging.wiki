@@ -48,7 +48,7 @@
 ### Dev
 * [Audio mixer signal flow diagram](Audio-mixer-signal-flow-diagram)
 * [Coding style guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
-* [Composite mode test cases](Composite-mode-test-cases)
+* [Video emulation tests](Video-emulation-tests)
 * [Development tools](Development-tools)
 * [Intel compiler tips](Intel-compiler-tips)
 * [Maintenance & release notes](Maintenance-and-release-notes)
