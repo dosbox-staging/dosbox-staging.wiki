@@ -22,6 +22,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
   - Block Out
   - King's Bounty (start with `KB.EXE H`)
   - SimCity
+  - Space Quest I
   - Starblade
   - Total Eclipse
 
