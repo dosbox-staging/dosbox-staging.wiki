@@ -29,13 +29,24 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ## CGA
 
+### 320x200 4-colour (mode 04h, CGA – M_TANDY4, EGA/VGA – M_CGA4)
+
+- Ancient Art of War, The
+- Below the Root
+- Bruce Lee (RGB mode)
 - King's Bounty (start with `KB.EXE C`, press `C` then `6` repeatedly in-game to cycle between different CGA palettes)
+- Life and Death (in-game, uses the "unofficial" tweaked cyan-red-white palette)
 - Total Eclipse (the game uses different palettes in different rooms)
 
+### 640x200 monochrome (mode 06h, CGA – M_TANDY2, EGA/VGA – M_CGA2)
+
+- Life and Death (title screen, doctor's profiles in the staff room)
 
 ## PCjr
 
-TODO
+### 320x200 16-colour (mode 09h, M_TANDY16)
+
+- Adventures in Serenia (PCjr, 1984 version)
 
 
 ## Tandy
@@ -44,6 +55,13 @@ TODO
 
 - Space Quest I (Tandy, "Welcome Aboard" start screen and inventory screen)
 
+### 320x200 4-colour graphics mode (mode 04h, M_TANDY4)
+
+- Life and Death (in-game, uses the "unofficial" tweaked cyan-red-white palette)
+
+### 640x200 monochrome (mode 06h, M_TANDY2)
+
+- Life and Death (title screen, doctor's profiles in the staff room)
 
 ### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
 
@@ -62,10 +80,20 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 ### 320x200 4-colour (mode 04h, M_CGA4_COMPOSITE)
 
 - Ancient Art of War, The (CGA, Tandy)
-- Below the Root (Tandy)
+- Below the Root (CGA, Tandy)
 - Bruce Lee (Tandy, `BRUCELEE.EXE`, composite or RGB mode, title screen)
 - California Games (CGA, "CGA 4-color mode", "CGA MORE-color mode")
 - Maniac Mansion Enhanced (CGA)
+
+### 320x200 4-colour (mode 04h, M_CGA16)
+
+- Adventures in Serenia (PCjr, 1982 version)
+- Ancient Art of War, The (PCjr)
+- Below the Root (PCjr)
+- Bruce Lee (PCjr, `BRUCEJR.EXE`, title screen)
+- California Games (PCjr, "CGA 4-color mode", "CGA MORE-color mode")
+- Maniac Mansion Enhanced (PCjr)
+- Zak McKracken Enhanced (PCjr)
 
 ### 640x200 monochrome (mode 06h, M_CGA2_COMPOSITE)
 
@@ -78,16 +106,6 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 - Bruce Lee (Tandy, `BRUCELEE.EXE`, RGB mode, title screen)
 - Maniac Mansion Enhanced (Tandy)
 - Zak McKracken Enhanced (Tandy)
-
-### 320x200 4-colour (mode 0Dh, M_CGA16)
-
-- Adventures in Serenia (PCjr, 1982 version)
-- Ancient Art of War, The (PCjr)
-- Below the Root (PCjr)
-- Bruce Lee (PCjr, `BRUCEJR.EXE`, title screen)
-- California Games (PCjr, "CGA 4-color mode", "CGA MORE-color mode")
-- Maniac Mansion Enhanced (PCjr)
-- Zak McKracken Enhanced (PCjr)
 
 
 ## EGA
@@ -103,6 +121,8 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 
 ## VGA
+
+### 320x200 256-colour graphics (mode 13h, M_VGA)
 
 - King's Bounty
 
