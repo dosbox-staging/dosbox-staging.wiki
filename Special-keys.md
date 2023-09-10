@@ -8,7 +8,6 @@
   - [Monochrome emulation](#monochrome-emulation)
 - [macOS notes](#macos-notes)
 
-
 # Special keys
 
 This page lists the default DOSBox Staging special keys for Windows and Linux. macOS users, please refer to the [macOS notes](#macos-notes) section.
