@@ -1,6 +1,8 @@
 # Special keys
 
-This page lists the default DOSBox Staging special keys. You can always remap these to your liking using the [Keymapper] .
+This page lists the default DOSBox Staging special keys for Windows and Linux. macOS users please refer to the [#macOS] section.
+
+You can always remap these to your liking using the [Keymapper].
 
 Note that there are a few other less important actions that are not assigned to any special keys by default.
 
@@ -57,7 +59,7 @@ Monochrome emulation is only available for the `hercules` and `cga_mono` machine
 | F11           | Cycle through amber, green, white, and paperwhilte monochrome monitor colours |
 
 
-## macOS users
+# macOS notes
 
 On macOS, use **Command** key instead of **Ctrl** key, and the **Option** key instead of the **Alt** key.
 
