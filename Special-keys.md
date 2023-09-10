@@ -1,25 +1,68 @@
+# Special keys
+
+This page lists the default DOSBox Staging special keys. You can always remap these to your liking using the [Keymapper](wiki/Keymapper).
+
+Note that there are a few other less important actions that are not assigned to any special keys by default.
+
+## General
+
 | Key | Action |
 | --- | --- |
-| ALT+ENTER 	| Switch to full-screen (and back) |
-| ALT+PAUSE     | Pause emulation |
-| CTRL+F1 	| Start the [Keymapper] |
-| **CTRL+F4** 	| Update cached information about mounted drives. Useful if you changed something on a mounted drive outside of DOSBox. **Also cycles through disk images mounted using IMGMOUNT** |
-| CTRL+F5 	| Save a screenshot (goes to capture folder) |
-| CTRL+F6 	| Start/Stop recording sound output to a wave file |
-| CTRL+F7 	| Start/Stop recording video output to a zmbv file |
-| CTRL+F8 	| Mute/Unmute audio |
-| **CTRL+F9** 	| **Shutdown DOSBox Staging** |
-| CTRL+F10 	| Capture/Release the mouse |
-| CTRL+F11 	| Decrease DOSBox Staging cycles (slows down the emulation) |
-| CTRL+F12 	| Increase DOSBox Staging cycles (speeds up the emulation) |
-| ALT+F12 	| Unlock speed (turbo button) |
+| Alt+Enter 	| Toggle windowed and fullscreen mode |
+| Ctrl+F10 	    | Capture/release the mouse (you can also middle-click to release the mouse) |
+| Ctrl+F1 	    | Start the [Keymapper] |
+| Ctrl+F4 		| Update filesystem cache of the mounted drives. Useful if you changed something on a mounted drive outside of DOSBox Staging.<br> **Also cycles through multiple disk images mounted with the `IMGMOUNT` command (useful for multi-CD games).** |
+| Ctrl+F8 	    | Mute/unmute all audio output |
+| Ctrl+F9    	| Shut down DOSBox Staging |
 | Ctrl+Alt+Home | Restart DOSBox Staging |
-| F11, Alt+F11  | (machine=cga) change tint in NTSC output modes |
-| F11           | (machine=hercules) cycle through amber, green, white colouring |
+| Ctrl+F2 	    | Reload the current shader from disk (useful for tweaking shader settings) |
+
+
+## Emulation speed
+
+| Key | Action |
+| --- | --- |
+| Ctrl+F11 	    | Decrease the CPU cycles setting (slows down the emulation) |
+| Ctrl+F12 	    | Increase the CPU cycles setting (speeds up the emulation) |
+| Alt+F12 	    | Fast-forward mode ("turbo button", or "unlock speed"). Only active while the special key is held down. |
+| Alt+Pause     | Pause emulation |
+
+
+## Capture screenshot / video / audio / MIDI
+
+All captured files go into the capture folder which is by default within the `DOSBox Staging` folder in your user folder. You can change the capture path with the `capture` config setting in the `[dosbox]` section.
+
+| Key | Action |
+| --- | --- |
+| Ctrl+F5 	    | Save an upscaled screenshot in the correct aspect ratio |
+| Alt+F5 	    | Save a post-shader screenshot—what you see on the screen |
+| Ctrl+F6 	    | Start/stop recording sound output to a 16-bit 44.1kHz WAV file |
+| Ctrl+F7 	    | Start/stop recording video output to a ZMBV file |
+
+## Composite emulation 
+
+Composite emulation is only availble for the `cga`, `pcrj` and `tandy` machine types (e.g., `machine = cga` in the `[dosbox]` section).
+
+| Key | Action |
+| --- | --- |
+| F10           | Select composite control |
+| F11 / Alt+F11 | Increase/decrease the value of the selected composite control |
+
+## Monochrome emulation
+
+Monochrome emulation is only available for the `hercules` and `cga_mono` machine types (e.g., `machine = hercules` in the `[dosbox]` section).
+
+| Key | Action |
+| --- | --- |
+| F11           | Cycle through amber, green, white, and paperwhilte monochrome monitor colours |
+
 
 ## macOS users
 
-On macOS, use Command+F<key> instead of Ctrl+F<key>, and the Option key instead of the Alt key. If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to `System Preferences > Keyboard`, going to the Keyboard area, and checking the `Use all F1, F2, etc` box. 
+On macOS, use **Command** key instead of **Ctrl** key, and the **Option** key instead of the **Alt** key.
+
+If you're having trouble with the function keys, you may need to set your **F** keys to function as function keys. You can do this by going to _System Preferences > Keyboard_, and then enabling the _Use F1, F2, etc. keys as standard function keys_ option. 
+
 
 ## References
 
