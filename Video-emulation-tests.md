@@ -16,6 +16,15 @@ In addition to covering all video modes, a selection of programs doing non-stand
 - [References](#references)
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
 
+## Minimum recommended set of games for regression testing
+
+- Bruce Lee (all CGA, PCjr and Tandy composite modes)
+- King's Bounty (Hercules, CGA, EGA, Tandy and VGA support; custom CGA palettes)
+- Life and Death (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
+- Quake (a good selection of custom VGA and VESA modes)
+- Scorched Earth (a good selection of custom VGA modes)
+- Space Quest I (Hercules, CGA, CGA composite, Tandy; CGA composite auto-detection; 320x200 16-colour text mode)
+- Total Eclipse (Hercules, CGA, EGA, and Tandy support; custom CGA palettes)
 
 ## Hercules
 
@@ -28,6 +37,10 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 
 ## CGA
+
+### 320x200 16-colour text mode (mode 01h, M_TANDY_TEXT)
+
+- Space Quest I ("Welcome Aboard" start screen and inventory screen)
 
 ### 320x200 4-colour (mode 04h, CGA – M_TANDY4, EGA/VGA – M_CGA4)
 
@@ -53,7 +66,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ### 320x200 16-colour text mode (mode 01h, M_TANDY_TEXT)
 
-- Space Quest I (Tandy, "Welcome Aboard" start screen and inventory screen)
+- Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
 ### 320x200 4-colour graphics mode (mode 04h, M_TANDY4)
 
@@ -66,7 +79,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 ### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
 
 - King's Bounty
-- Space Quest I (Tandy, intro & in-game)
+- Space Quest I (intro, in-game)
 
 
 ## CGA/PCjr/Tandy composite
