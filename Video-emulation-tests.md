@@ -19,18 +19,18 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ## Hercules
 
-  - Block Out
-  - King's Bounty (start with `KB.EXE H`)
-  - SimCity
-  - Space Quest I
-  - Starblade
-  - Total Eclipse
+- Block Out
+- King's Bounty (start with `KB.EXE H`)
+- SimCity
+- Space Quest I
+- Starblade
+- Total Eclipse
 
 
 ## CGA
 
-  - King's Bounty (start with `KB.EXE C`, press `C` then `6` repeatedly in-game to cycle between different CGA palettes)
-  - Total Eclipse (the game uses different palettes in different rooms)
+- King's Bounty (start with `KB.EXE C`, press `C` then `6` repeatedly in-game to cycle between different CGA palettes)
+- Total Eclipse (the game uses different palettes in different rooms)
 
 
 ## PCjr
@@ -48,6 +48,7 @@ TODO
 ### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
 
 - Space Quest I (Tandy, intro & in-game)
+- King's Bounty
 
 
 ## CGA/PCjr/Tandy composite
@@ -60,81 +61,81 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 ### 320x200 4-colour (mode 04h, M_CGA4_COMPOSITE)
 
-  - Ancient Art of War, The (CGA, Tandy)
-  - Below the Root (Tandy)
-  - Bruce Lee (Tandy, `BRUCELEE.EXE`, composite or RGB mode, title screen)
-  - California Games (CGA, "CGA 4-color mode", "CGA MORE-color mode")
-  - Maniac Mansion Enhanced (CGA)
+- Ancient Art of War, The (CGA, Tandy)
+- Below the Root (Tandy)
+- Bruce Lee (Tandy, `BRUCELEE.EXE`, composite or RGB mode, title screen)
+- California Games (CGA, "CGA 4-color mode", "CGA MORE-color mode")
+- Maniac Mansion Enhanced (CGA)
 
 ### 640x200 monochrome (mode 06h, M_CGA2_COMPOSITE)
 
-  - Bruce Lee (Tandy, `BRUCELEE.EXE`, composite mode, in-game)
-  - California Games (CGA, "CGA 16-color mode")
-  - Space Quest I (CGA, composite mode is auto-enabled with `composite = auto`)
+- Bruce Lee (Tandy, `BRUCELEE.EXE`, composite mode, in-game)
+- California Games (CGA, "CGA 16-color mode")
+- Space Quest I (CGA, composite mode is auto-enabled with `composite = auto`)
 
 ### 640x200 4-colour (mode 0Eh, M_CGA4_COMPOSITE)
 
-  - Bruce Lee (Tandy, `BRUCELEE.EXE`, RGB mode, title screen)
-  - Maniac Mansion Enhanced (Tandy)
-  - Zak McKracken Enhanced (Tandy)
+- Bruce Lee (Tandy, `BRUCELEE.EXE`, RGB mode, title screen)
+- Maniac Mansion Enhanced (Tandy)
+- Zak McKracken Enhanced (Tandy)
 
 ### 320x200 4-colour (mode 0Dh, M_CGA16)
 
-  - Adventures in Serenia (PCjr, 1982 version)
-  - Ancient Art of War, The (PCjr)
-  - Below the Root (PCjr)
-  - Bruce Lee (PCjr, `BRUCEJR.EXE`, title screen)
-  - California Games (PCjr, "CGA 4-color mode", "CGA MORE-color mode")
-  - Maniac Mansion Enhanced (PCjr)
-  - Zak McKracken Enhanced (PCjr)
+- Adventures in Serenia (PCjr, 1982 version)
+- Ancient Art of War, The (PCjr)
+- Below the Root (PCjr)
+- Bruce Lee (PCjr, `BRUCEJR.EXE`, title screen)
+- California Games (PCjr, "CGA 4-color mode", "CGA MORE-color mode")
+- Maniac Mansion Enhanced (PCjr)
+- Zak McKracken Enhanced (PCjr)
 
 
 ## EGA
 
 ### 320x200 16-colour graphics (mode 0Dh, M_EGA)
 
-  - Catacomb 3D
-  - King's Bounty (start with `KB.EXE E`)
+- Catacomb 3D
+- King's Bounty
 
 ### Custom modes
 
-  - Gauntlet (256x200)
+- Gauntlet (256x200)
 
 
 ## VGA
 
-TODO
+- King's Bounty
 
 
 ### Custom modes (Mode X and variants)
 
-  - Bananoid (360x240)
-  - Blood & Magic (320x400)
-  - Cyril Cyberpunk (288x223)
-  - Earthworm Jim (320x224, 320x240)
-  - Flashback (256x240)
-  - Incredible Machine 1, The (640x471)
-  - Incredible Machine 2, The (640x441)
-  - Jazz Jackrabbit Holiday Hare (320x199)
-  - Jump 'n' Bump (400x256)
-  - Jurassic Park (320x184)
-  - Lost Vikings, The (320x240)
-  - Mario and Luigi (320x191)
-  - Moraff's Monster Memory (360x480)
-  - Pinball Fantasies (320x350, 320x480, 640x240)
-  - Pinball Illusions (304x448, 320x290, 320x400, 336x350)
-  - Prehistorik 2 (312x200)
-  - Quake (320x350, 360x200, 360x240, 360x350, 360x400, 360x480)
-  - Ravenloft - Stone Prophet (320x400)
-  - Ravenloft - Strahd's Posession (320x400)
-  - Scorched Earth (320x240, 320x400, 320x480, 360x480)
-  - System Shock (320x400)
-  - Threat (320x400)
+- Bananoid (360x240)
+- Blood & Magic (320x400)
+- Cyril Cyberpunk (288x223)
+- Earthworm Jim (320x224, 320x240)
+- Flashback (256x240)
+- Incredible Machine 1, The (640x471)
+- Incredible Machine 2, The (640x441)
+- Jazz Jackrabbit Holiday Hare (320x199)
+- Jump 'n' Bump (400x256)
+- Jurassic Park (320x184)
+- Lost Vikings, The (320x240)
+- Mario and Luigi (320x191)
+- Moraff's Monster Memory (360x480)
+- Pinball Fantasies (320x350, 320x480, 640x240)
+- Pinball Illusions (304x448, 320x290, 320x400, 336x350)
+- Prehistorik 2 (312x200)
+- Quake (320x350, 360x200, 360x240, 360x350, 360x400, 360x480)
+- Ravenloft - Stone Prophet (320x400)
+- Ravenloft - Strahd's Posession (320x400)
+- Scorched Earth (320x240, 320x400, 320x480, 360x480)
+- System Shock (320x400)
+- Threat (320x400)
 
 
 ## SVGA
 
-  - Deluxe Paint IIe (select an SVGA driver in the startup menu, then cycle through all supported SVGA modes)
+- Deluxe Paint IIe (select an SVGA driver in the startup menu, then cycle through all supported SVGA modes)
 
 
 ## VESA
