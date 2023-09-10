@@ -73,6 +73,8 @@ DOSBox Staging comes with default settings allowing most games and software of t
 
 The company's original product was the **Voodoo Graphics**, an add-in card that implemented hardware acceleration of 3D graphics. The hardware accelerated only 3D rendering, relying on the PC's current video card for 2D support. Despite this limitation, the Voodoo Graphics product and its follow-up, Voodoo2, were popular. It became standard for 3D games to offer support for the company's Glide API. -- [[Wikipedia](https://en.wikipedia.org/wiki/3dfx_Interactive)]
 
+**NOTE:** the Voodoo Graphics adapter is not a regular video card, but rather an add-on that is only supported by some software titles. It must be paired with a VGA or SVGA adapter.
+
 **3dfx support is implemented from DOSBox Staging 0.81 onwards.** [[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2410)]
 
 ## 3dfx configuration
@@ -552,6 +554,8 @@ vmemsize = auto
 RealMagic (or ReelMagic), from [Sigma Designs], was one of the first fully compliant [MPEG] playback boards on the market in the mid-1990s. RealMagic is a hardware-accelerated MPEG decoder that mixes its video stream into a computer video card's output through the video card's feature connector. It is also a [Sound Blaster]-compatible sound card. [[Wikipedia](https://en.wikipedia.org/wiki/RealMagic)]
 
 **Note**: most ReelMagic MPEG file assets have been encoded in a non-standard way which prevents them from playing in a standard MPEG media player such as [VLC]. In order to get things properly working in DOSBox Staging, a few changes to the MPEG decoder have been introduced.
+
+**NOTE:** the ReelMagic adapter is not a regular video card, but rather an add-on that is only supported by some software titles. It must be paired with a VGA or SVGA adapter.
 
 Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be simply enabled in DOSBox Staging. Feel free to have a look to [Jon Dennis' repository].
 
