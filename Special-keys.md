@@ -12,7 +12,7 @@
 
 This page lists the default DOSBox Staging special keys for Windows and Linux. macOS users, please refer to the [macOS notes](#macos-notes) section.
 
-You can always remap these to your liking using the [Keymapper].
+You can always remap these to your liking using the [Keymapper](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper).
 
 Note that there are a few other less important actions that are not assigned to any keys by default.
 
@@ -22,7 +22,7 @@ Note that there are a few other less important actions that are not assigned to 
 | --- | --- |
 | Alt+Enter 	| Toggle windowed and fullscreen mode |
 | Ctrl+F10 	    | Capture/release the mouse (you can also middle-click to release the mouse) |
-| Ctrl+F1 	    | Start the [Keymapper] |
+| Ctrl+F1 	    | Start the [[Keymapper](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper)] |
 | Ctrl+F4 		| Update filesystem cache of the mounted drives. Useful if you changed something on a mounted drive outside of DOSBox Staging.<br> **Also cycles through multiple disk images mounted with the `IMGMOUNT` command (useful for multi-CD games).** |
 | Ctrl+F8 	    | Mute/unmute all audio output |
 | Ctrl+F9    	| Shut down DOSBox Staging |
