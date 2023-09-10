@@ -1,6 +1,6 @@
 # Special keys
 
-This page lists the default DOSBox Staging special keys for Windows and Linux. macOS users please refer to the [#macOS] section.
+This page lists the default DOSBox Staging special keys for Windows and Linux. macOS users please refer to the [macOS] section.
 
 You can always remap these to your liking using the [Keymapper].
 
