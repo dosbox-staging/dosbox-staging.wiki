@@ -1,10 +1,25 @@
+<details>
+  <summary>Table of contents (click to expand)</summary>
+
+- [Special keys](#special-keys)
+  - [General](#general)
+  - [Captures](#captures)
+  - [Emulation speed](#emulation-speed)
+  - [Composite emulation ](#composite-emulation)
+  - [Monochrome emulation](#monochrome-emulation)
+- [macOS notes](#macos-notes)
+
+</details>
+
+---
+
 # Special keys
 
-This page lists the default DOSBox Staging special keys for Windows and Linux. macOS users please refer to the [macOS] section.
+This page lists the default DOSBox Staging special keys for Windows and Linux. macOS users, please refer to the [macOS notes](#macos-notes) section.
 
 You can always remap these to your liking using the [Keymapper].
 
-Note that there are a few other less important actions that are not assigned to any special keys by default.
+Note that there are a few other less important actions that are not assigned to any keys by default.
 
 ## General
 
@@ -30,7 +45,7 @@ Note that there are a few other less important actions that are not assigned to 
 | Alt+Pause     | Pause emulation |
 
 
-## Capture screenshot / video / audio / MIDI
+## Captures
 
 All captured files go into the capture folder which is by default within the `DOSBox Staging` folder in your user folder. You can change the capture path with the `capture` config setting in the `[dosbox]` section.
 
@@ -59,7 +74,7 @@ Monochrome emulation is only available for the `hercules` and `cga_mono` machine
 | F11           | Cycle through amber, green, white, and paperwhilte monochrome monitor colours |
 
 
-## macOS notes
+# macOS notes
 
 On macOS, use **Command** key instead of **Ctrl** key, and the **Option** key instead of the **Alt** key.
 
