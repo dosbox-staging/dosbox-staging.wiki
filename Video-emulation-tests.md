@@ -83,6 +83,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 ### 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
 
 - Maniac Mansion (v1, download from [here](https://archive.org/details/20220917_20220917_0541))
+- Starflight (RGB mode)
 - Zak McKracken and the Alien Mindbenders (v1.1, download from [here](https://archive.org/details/20220917_20220917_0541))
 
 ### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
