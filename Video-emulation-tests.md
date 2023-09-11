@@ -31,7 +31,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ## Hercules
 
-- Block Out
+- Blockout
 - King's Bounty (start with `KB.EXE H`)
 - SimCity
 - Space Quest I
@@ -41,14 +41,16 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ## CGA
 
-### 320x200 16-colour text mode (mode 01h, M_TANDY_TEXT)
+### 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
 
+- Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen and inventory screen)
 
 ### 320x200 4-colour (mode 04h, CGA – M_TANDY4, EGA/VGA – M_CGA4)
 
 - Ancient Art of War, The
 - Below the Root
+- Blockout (title screen, in-game)
 - Bruce Lee (RGB mode)
 - King's Bounty (start with `KB.EXE C`, press `C` then `6` repeatedly in-game to cycle between different CGA palettes)
 - Life and Death (in-game, uses the custom cyan-red-white palette)
@@ -72,8 +74,9 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ## Tandy
 
-### 320x200 16-colour text mode (mode 01h, M_TANDY_TEXT)
+### 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
 
+- Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
 ### 320x200 4-colour graphics mode (mode 04h, M_TANDY4)
@@ -92,6 +95,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
 
+- Blockout (title screen, in-game)
 - King's Bounty
 - Space Quest I (intro, in-game)
 
@@ -137,14 +141,20 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 ## EGA
 
-### 320x350 16-colour text (mode 01h, M_TEXT)
+### 320x350 16-colour 40-column text mode (mode 01h, M_TEXT)
 
+- Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
 ### 320x200 16-colour graphics (mode 0Dh, M_EGA)
 
+- Blockout
 - Catacomb 3D
 - King's Bounty
+
+### 640x350 16-colour graphics (mode 10h, M_EGA)
+
+- Blockout (title screen, in-game)
 
 ### Custom modes
 
@@ -153,8 +163,9 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 ## VGA
 
-### 360x400 16-colour text mode (mode 01h, M_TEXT)
+### 360x400 16-colour 40-colum text mode (mode 01h, M_TEXT)
 
+- Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
 ### 320x200 256-colour graphics (mode 13h, M_VGA)
