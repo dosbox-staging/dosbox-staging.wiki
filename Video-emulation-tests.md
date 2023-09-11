@@ -18,13 +18,16 @@ In addition to covering all video modes, a selection of programs doing non-stand
 
 ## Minimum recommended set of games for regression testing
 
+- Adventures in Serenia (320x200 16-colour mode on PCjr)
 - Bruce Lee (all CGA, PCjr and Tandy composite modes)
-- King's Bounty (Hercules, CGA, EGA, Tandy and VGA support; custom CGA palettes)
+- Jumpman (160x200 16-colour mode on PCjr)
+- King's Bounty (Hercules; CGA, EGA, Tandy and VGA low-resolution modes; custom CGA palettes)
+- Maniac Mansion v1 (160x200 16-colour mode on Tandy)
 - Life and Death (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
-- Quake (a good selection of custom VGA and VESA modes)
+- Quake (320x200 256-colour VGA; a good selection of custom VGA and VESA modes)
 - Scorched Earth (a good selection of custom VGA modes)
-- Space Quest I (Hercules, CGA, CGA composite, Tandy; CGA composite auto-detection; 320x200 16-colour text mode)
-- Total Eclipse (Hercules, CGA, EGA, and Tandy support; custom CGA palettes)
+- Space Quest I (Hercules, CGA, CGA composite, Tandy modes; CGA composite auto-detection; 320x200 16-colour text mode)
+- Total Eclipse (Hercules, CGA, EGA, and Tandy modes; custom CGA palettes)
 
 ## Hercules
 
