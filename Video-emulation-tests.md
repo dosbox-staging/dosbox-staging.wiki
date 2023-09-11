@@ -53,7 +53,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 - King's Bounty (start with `KB.EXE C`, press `C` then `6` repeatedly in-game to cycle between different CGA palettes)
 - Life and Death (in-game, uses the custom cyan-red-white palette)
 - Total Eclipse (the game uses different palettes in different rooms)
-- Wizardry I: Proving Grounds of the Mad Overlord  (uses the custom cyan-red-white palette with 'machine = cga')
+- Wizardry I: Proving Grounds of the Mad Overlord  (uses the custom cyan-red-white palette with `machine = cga`)
 
 ### 640x200 monochrome (mode 06h, CGA – M_TANDY2, EGA/VGA – M_CGA2)
 
