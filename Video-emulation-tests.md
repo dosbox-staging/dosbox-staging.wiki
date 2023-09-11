@@ -16,7 +16,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 - [References](#references)
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
 
-## Minimum recommended set of games for regression testing
+## Minimum recommended set of programs for regression testing
 
 - Adventures in Serenia (320x200 16-colour mode on PCjr)
 - Blockout (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
