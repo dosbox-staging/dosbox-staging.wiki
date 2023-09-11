@@ -21,6 +21,7 @@ In addition to covering all video modes, a selection of programs doing non-stand
 - Adventures in Serenia (320x200 16-colour mode on PCjr)
 - Blockout (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
 - Bruce Lee (all CGA, PCjr and Tandy composite modes)
+- Deluxe Paint II Enhanced (SVGA modes)
 - Jumpman (160x200 16-colour mode on PCjr)
 - King's Bounty (Hercules; CGA, EGA, Tandy, VGA low-res modes; custom CGA palettes)
 - Maniac Mansion v1 (160x200 16-colour mode on Tandy)
@@ -63,6 +64,10 @@ In addition to covering all video modes, a selection of programs doing non-stand
 - Life and Death (title screen, doctor's profiles in the staff room)
 
 ## PCjr
+
+### 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
+
+- Blockout (menu screen)
 
 ### 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
 
