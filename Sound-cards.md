@@ -733,27 +733,44 @@ pcspeaker_filter    = on
 [[Top]]
 
 ---
-# Tandy 1000
+# Tandy/PCjr
 
-Released in November 1984, the Tandy 1000 began as a clone of the IBM PCjr. It featured a similar TI SN76489 sound chip with 3 channels, plus one noise channel of mono FM sound.
+Released in November 1984, the Tandy 1000 was a clone of the IBM PCjr. It featured a similar TI SN76489 sound chip with 3 channels, plus one noise channel of mono FM sound. This sound synthesiser is referred to as the PSG (Programmable Sound Generator).
 
-Although there are some incompatibilities, many games supporting the IBM PCjr sound and video, also work on the Tandy 1000.
+Although there are some incompatibilities, many games supporting IBM PCjr sound and video, also work on the Tandy 1000.
 
-Tandy released many revisions of the Tandy 1000. Later revisions, namely the Tandy 1000 SL, TL, TLX, RL and RLX models added an 8bit DAC, up-to 22kHz for digital sample sounds. Few games however support the Tandy DAC.
+Tandy released many revisions of the Tandy 1000. Later revisions, namely the Tandy 1000 SL, TL, TLX, RL and RLX models, added an 8-bit DAC, capable of up to 22kHz playback of digital audio. Only a few games support the Tandy DAC.
 
 ## Tandy Configuration
 
-Tandy emulation is enabled by setting `machine=tandy` in the dosbox config file. This will simultaneously also enable Tandy video emulation.
+The Tandy/PCjr sound emulation is controlled by the `tandy` config setting in the the `[speaker]` section. By default, `tandy` is set to `auto`, which auto-enables the Tandy/PCjr PSG and DAC for the `pcjr` and `tandy` machine types (these machine types will also enable PCjr or Tandy video, respectively).
 
-Alternatively, Tandy sound emulation can be enabled for other `machine=` options using the `tandy=on` setting. But this only works for games that do not try to auto-detect a Tandy 1000 machine.
+Alternatively, Tandy PSG and DAC emulation can be enabled for other machine types with the `tandy = on` or the `tandy = psg` settings. But these only work for games that do not try to auto-detect a Tandy machine. 
 
-NOTE: Emulation of the Tandy DAC is only enabled if `sbtype=none` in the dosbox config file, due to resource conflicts.
+The Tandy DAC can only use DMA 1 which conflicts with the default SoundBlaster DMA setting of 1. So if you enable Tandy sound, then the Sound Blaster will be disabled if it uses DMA 1 and vice versa. Moreover, enabling Tandy sound disables the high DMA channels, so it cannot coexist with the Sound Blaster 16 which uses high DMA for 16-bit digital audio playback.
+
+However, you can combine the Tandy PSG with a Sound Blaster DAC by using `sbtype = sbpro2` or earlier (e.g., this is possible in the SSI Gold Box games):
+
+```ini
+[sblaster]
+sbtype = sbpro2
+
+[speaker]
+tandy = psg
+```
+
 
 ```ini
 [speaker]
-#               tandy: Enable Tandy Sound System emulation.
-#                      For 'auto', emulation is present only if machine is set to 'tandy'.
-#                      Possible values: auto, on, off.
+#               tandy: Set the Tandy/PCjr 3 Voice sound emulation:
+#                        auto:  Automatically enable Tandy/PCjr sound for the 'tandy' and 'pcjr'
+#                               machine types only (default).
+#                        on:    Enable Tandy/PCjr sound with DAC support, when possible.
+#                               Most games also need the machine set to 'tandy' or 'pcjr' to work.
+#                        psg:   Only enable the card's three-voice programmable sound generator
+#                               without DAC to avoid conflicts with other cards using DMA 1.
+#                        off:   Disable Tandy/PCjr sound.
+#                      Possible values: auto, on, psg, off.
 #        tandy_filter: Filter for the Tandy synth output:
 #                        on:        Filter the output (default).
 #                        off:       Don't filter the output.
