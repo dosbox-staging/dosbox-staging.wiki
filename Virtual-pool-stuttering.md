@@ -1,2 +1,0 @@
-Virtual pool has small stutters randomly if the cycles are set too high, this only gets worse the higher the fixed count of cycles is, though for some reason there's less of it if using max cycles, but it's still there. 
-Around 40000 cycles seems to be fine in both VGA and SVGA while keeping a playable framerate.
