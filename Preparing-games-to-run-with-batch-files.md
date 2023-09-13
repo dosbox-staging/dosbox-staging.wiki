@@ -34,6 +34,7 @@
   - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
   - [Doom 2: Hell to Pay](#doom-2-hell-to-pay)
   - [Doom 2: Perdition's Gate](#doom-2-perditions-gate)
+  - [DOS Benchmark Pack](#dos-benchmark-pack)
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
   - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
@@ -871,6 +872,24 @@ call PERDGATE.BAT
 `call PERDGATE.BAT` runs an additional .bat file that starts Perdition's Gate.
 
 Note:  Whenever you run this .bat script, Perdition's Gate will display the message `This version of Doom has been modified.` Ignore it and play the game as normal.
+
+## DOS Benchmark Pack
+
+1. Download the `DOS Benchmark Pack` from [here](https://www.philscomputerlab.com/dos-benchmark-pack.html) and extract the `DOSBENCH` folder to your DOS games directory.
+
+2. Create a .bat file that contains the following commands:
+
+```
+c:
+cd DOSBENCH
+DOSBENCH.BAT
+```
+
+`c:` changes to the C drive.
+
+`cd DOSBENCH` switches to the DOS Benchmark Pack folder.
+
+`DOSBENCH.BAT` opens a selection menu for the different DOS Benchmarking tools available in this benchmark pack, such as `3D Bench 1.0` and `PC Player Benchmark` among others.
 
 ## Duke Nukem 1: Episodes 1, 2, and 3
 
