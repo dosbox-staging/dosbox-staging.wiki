@@ -1174,6 +1174,12 @@ C:\>config -set sbtype=sb1
 [[Top]]
 
 ---
+### Virtual Pool stuttering on high cycle count
+The game has both audio and video stutters every so often if the cycles are set too high, 40000 seems to be a stable enough count while keeping a playable framerate in both VGA and SVGA. Another thing to note, the stutters get progressively worse if using high fixed cycle counts, while using max keeps the stutters about as low as at around 80000 cycles.
+
+[[Top]]
+
+---
 
 [CauseWay]: https://open-watcom.github.io/open-watcom-v2-wikidocs/cw.html
 [config file examples]: Config-file-examples
