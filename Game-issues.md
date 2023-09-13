@@ -52,6 +52,7 @@
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Worms](#worms)
+  - [Virtual Pool](#virtual-pool-stuttering-on-high-cycle-count)
 </details>
 
 ---
