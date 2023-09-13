@@ -882,14 +882,14 @@ Note:  Whenever you run this .bat script, Perdition's Gate will display the mess
 ```
 c:
 cd DOSBENCH
-DOSBENCH.BAT
+call DOSBENCH.BAT
 ```
 
 `c:` changes to the C drive.
 
 `cd DOSBENCH` switches to the DOS Benchmark Pack folder.
 
-`DOSBENCH.BAT` opens a selection menu for the different DOS Benchmarking tools available in this benchmark pack, such as `3D Bench 1.0` and `PC Player Benchmark` among others.
+`call DOSBENCH.BAT` opens a selection menu for the different DOS Benchmarking tools available in this benchmark pack, such as `3D Bench 1.0` and `PC Player Benchmark` among others.
 
 ## Duke Nukem 1: Episodes 1, 2, and 3
 
