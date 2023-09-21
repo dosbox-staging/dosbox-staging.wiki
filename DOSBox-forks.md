@@ -34,10 +34,13 @@ List of DOSBox forks:
     - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
       - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
-  - (dead) [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
+  - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
     - [js-dos](https://github.com/caiiiycuk/js-dos)
     - [DOSee](https://github.com/bengarrett/DOSee)
     - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
+  - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
+    - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
+    - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)
   - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
     - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
@@ -58,8 +61,6 @@ List of DOSBox forks:
   - (dead) [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) - SDL2 + some additional Android work
   - (dead) [gulikoza's build](http://www.si-gamer.net/gulikoza/) - source of Voodoo patch
   - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
-  - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
-    - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
   - (dead) [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
   - (dead) [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
   - (dead) [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
