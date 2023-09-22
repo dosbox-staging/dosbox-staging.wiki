@@ -48,6 +48,7 @@
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Supaplex](#supaplex)
+  - [Super Dog Story](#super-dog-story)
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Witchaven I & II](#witchaven-i--ii)
@@ -1105,6 +1106,15 @@ IRQ 7, at will. The base address 220h has not been changed.
 
 [[Top]]
 
+---
+
+### Super Dog Story
+
+**Fixing Slow Gameplay**
+
+Per [this github issue](https://github.com/dosbox-staging/dosbox-staging/issues/2932#issuecomment-1732076485), while inside any of the game's platforming levels (not the overworld map), press the `Escape` key in order to adjust the gameplay speed to a lower (faster) value from the default (slowest) value of 5.
+
+[[Top]]
 
 ---
 ### Tie Fighter
