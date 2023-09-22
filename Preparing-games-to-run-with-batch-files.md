@@ -97,6 +97,7 @@
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 1](#wolfenstein-3d---spear-of-destiny-mission-pack-1)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge](#wolfenstein-3d---spear-of-destiny-mission-pack-3-ultimate-challenge)
+  - [Wolfenstein 3D Mod - Project: Eisenritter](#wolfenstein-3d-mod---project-eisenritter)
   - [Word Rescue](#word-rescue)
 
 - [See also](#see-also)
@@ -2475,6 +2476,26 @@ SPEAR.EXE
 `cd SOD3` switches to the Spear of Destiny, Mission Pack 3: Ultimate Challenge game directory.
 
 `SPEAR.EXE` runs Spear of Destiny, Mission Pack 3: Ultimate Challenge itself.
+
+## Wolfenstein 3D Mod - Project: Eisenritter 
+
+1. Go [here](http://wolfenvault.areyep.com/tcspqr.html) and download **Project: Eisenritter**.
+
+2. Extract the files into a folder called `prjeisen` and copy that folder to your DOS games directory.
+
+3. Create a .bat file that contains the following commands:
+
+```
+c:
+cd prjeisen
+WOLF3D.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd prjeisen` switches to the Project: Eisenritter game mod folder.
+
+`WOLF3D.EXE` runs Project: Eisenritter itself. Since this game is obviously a mod of Wolfenstein 3D, it will run via Wolf3D's game executable accordingly.
 
 ## Word Rescue
 
