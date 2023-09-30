@@ -262,7 +262,7 @@ COMMAND.COM /P
 
 ## Loading device drivers
 
-Here's late DR-DOS DEVICE.COM that works with DOSBox Staging. We can't include it even if if we wanted to since its not GPL2+:
+Here's late DR-DOS DEVICE.COM that works with DOSBox Staging. We can't include it even if we wanted to since its not GPLv2+:
 
 https://anttipeltola.eu/misc/files/DEVICE.COM.zip
 
