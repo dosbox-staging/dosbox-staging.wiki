@@ -20,6 +20,7 @@
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
   - [How to run your command-line interpreter of choice exclusively?](#how-to-run-your-command-line-interpreter-of-choice-exclusively)
+  - [Loading device drivers](#loading-device-drivers)
   - [Disc swapping](#disc-swapping)
   - [DOS Games That Use CD Digital Audio (CDDA) Tracks](#dos-games-that-use-cd-digital-audio-cdda-tracks)
   - [Do Not Use Daemon Tools to Mount CD / Disc Images in Dosbox Staging](#do-not-use-daemon-tools-to-mount-cd--disc-images-in-dosbox-staging)
