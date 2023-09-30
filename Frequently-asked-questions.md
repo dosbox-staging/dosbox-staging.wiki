@@ -264,7 +264,7 @@ COMMAND.COM /P
 
 Here's late DR-DOS DEVICE.COM that works with DOSBox Staging. We can't include it even if we wanted to since its not GPLv2+:
 
-[Download here]
+[Download link]
 
 ## Disc swapping
 
@@ -355,7 +355,7 @@ We include our Windows 32-bit binary download links on our GitHub [releases] pag
 
 ---
 
-[Download here]: https://anttipeltola.eu/misc/files/DEVICE.COM.zip
+[Download link]: https://anttipeltola.eu/misc/files/DEVICE.COM.zip
 [`DIR`]: DOS-commands#dir
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
 [FreeDOS FreeCOM]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/freecom.html
