@@ -26,7 +26,7 @@
 - IBM
   - [IBM Music Feature Card](#ibm-music-feature-card)
   - [IBM PCjr](#ibm-pcjr)
-  - [IBM PS/1](#ibm-ps1)
+  - [IBM PS/1 Audio Card](#ibm-ps1-audio-card)
     - [Supported Games](#ps1-supported-games)
 - [Innovation SSI 2001](#innovation-ssi-2001)
   - [Supported Games](#innovation-ssi-2001-supported-games)
@@ -481,13 +481,13 @@ imfc_filter = on
 ---
 ## IBM PCjr
 
-Released in March 1984, the IBM PCjr features a TI SN76496 sound chip with 3 channels, plus one noise channel of mono FM sound.
+Released in March 1984 as a home computer, the IBM PCjr features a TI SN76496 sound chip with 3 channels, plus one noise channel of mono FM sound.
 
 The PCjr was only on the market for roughly a year, before it was discontinued due to poor sales.
 
 ### IBM PCjr Configuration
 
-This card can be emulated via the following setting. **Note**: This will simultaneously enable PCjr video emulation.
+The PCjr can be emulated via the following setting. **Note**: This will simultaneously enable PCjr video emulation.
 
 ```ini
 [dosbox]
@@ -502,7 +502,7 @@ machine = pcjr
 [[Top]]
 
 ---
-## IBM PS/1
+## IBM PS/1 Audio Card
 
 The PS/1 Audio Card was released in 1990 by IBM exclusively for the IBM PS/1 line of computers. 
 
@@ -733,7 +733,7 @@ pcspeaker_filter    = on
 [[Top]]
 
 ---
-# Tandy/PCjr
+# Tandy 1000
 
 Released in November 1984, the Tandy 1000 was a clone of the IBM PCjr. It featured a similar TI SN76489 sound chip with 3 channels, plus one noise channel of mono FM sound. This sound synthesiser is referred to as the PSG (Programmable Sound Generator).
 
@@ -743,7 +743,13 @@ Tandy released many revisions of the Tandy 1000. Later revisions, namely the Tan
 
 ## Tandy Configuration
 
-The Tandy/PCjr sound emulation is controlled by the `tandy` config setting in the the `[speaker]` section. By default, `tandy` is set to `auto`, which auto-enables the Tandy/PCjr PSG and DAC for the `pcjr` and `tandy` machine types (these machine types will also enable PCjr or Tandy video, respectively).
+The Tandy sound emulation is controlled by the `tandy` config setting in the the `[speaker]` section. By default, `tandy` is set to `auto`, which auto-enables the Tandy PSG and DAC for the `tandy` machine type (this machine type will also enable Tandy video).
+
+To simply enable the Tandy machine type, set the following setting in your dosbox.conf file:
+```ini
+[dosbox]
+machine = tandy
+```
 
 Alternatively, Tandy PSG and DAC emulation can be enabled for other machine types with the `tandy = on` or the `tandy = psg` settings. But these only work for games that do not try to auto-detect a Tandy machine. 
 
