@@ -735,7 +735,7 @@ pcspeaker_filter    = on
 ---
 # Tandy 1000
 
-Released in November 1984, the Tandy 1000 was a clone of the IBM PCjr. It featured a similar TI SN76489 sound chip with 3 channels, plus one noise channel of mono FM sound. This sound synthesiser is referred to as the PSG (Programmable Sound Generator).
+Released in November 1984, the Tandy 1000 when released was in some respects a clone of the IBM PCjr. It featured a similar TI SN76489 sound chip with 3 channels, plus one noise channel of mono FM sound. This sound synthesiser is referred to as the PSG (Programmable Sound Generator).
 
 Although there are some incompatibilities, many games supporting IBM PCjr sound and video, also work on the Tandy 1000.
 
