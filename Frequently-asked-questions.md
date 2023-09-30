@@ -266,8 +266,6 @@ Here's late DR-DOS DEVICE.COM that works with DOSBox Staging. We can't include i
 
 [Download here]
 
-https://anttipeltola.eu/misc/files/DEVICE.COM.zip
-
 ## Disc swapping
 
 Just press `CTRL` and `F4` at the same time while in DOS mode and when asked by the program to cycle through your mounted CD/disc images while relying on [`IMGMOUNT`]. All CD images must have been properly declared in your `[autoexec]` section. Example given of such section with the game [RAMA]:
