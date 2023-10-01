@@ -14,7 +14,7 @@
     - [Output levels](#fluidsynth-output-levels)
   - [mt32emu](#mt32emu)
     - [MT-32 ROMs](#mt-32-roms)
-    - [Change the MT-32 model on-the-fly](#change-the-mt-32-model-on-the-fly)
+    - [Changing the MT-32 model on-the-fly](#changing-the-mt-32-model-on-the-fly)
 - [References](#references)
 
 
