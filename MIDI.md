@@ -249,7 +249,7 @@ romdir = /path/to/mt32-roms
 
 MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not distributable.**_ The ROMs contain PCM samples and are required to get any sound out of the MT-32 device selected.
 
-These ROMs can be stored anywhere as long as the `romdir` setting is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the default `mt32-roms` directory in your DOSBox Staging [configuration directory]. Both interleaved (mt32pi style) and non-interleaved (MAME style) ROM files are supported, and the filenames don't matter as DOSBox Staging identifies them by their checksums.
+These ROMs can be stored anywhere as long as the `romdir` setting is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the default `mt32-roms` directory in your DOSBox Staging [configuration directory]. Both interleaved ([mt32pi](https://github.com/dwhinham/mt32-pi/wiki/MT-32-synthesis) style) and non-interleaved (MAME style) ROM files are supported, and the filenames don't matter as DOSBox Staging identifies them by their checksums.
 
 DOSBox Staging supports both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, CM-32LN, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
 
