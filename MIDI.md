@@ -249,13 +249,13 @@ romdir = /path/to/mt32-roms
 
 MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not distributable.**_ The ROMs contain PCM samples and are required to get any sound out of the MT-32 device selected.
 
-These ROMs can be stored anywhere as long as the `romdir =` parameter is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the `mt32-roms` directory in your DOSBox Staging [configuration directory]. 
+These ROMs can be stored anywhere as long as the `romdir` setting is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the default `mt32-roms` directory in your DOSBox Staging [configuration directory]. Both interleaved (mt32pi style) and non-interleaved (MAME style) ROM files are supported, and the filenames don't matter as DOSBox Staging identifies them by their checksums.
 
-DOSBox Staging supports the loading of both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
+DOSBox Staging supports both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, CM-32LN, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
 
-Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models (eg. Dune 2). Feel free to refer to the table listing the [MT-32-compatible games] as well as the list on [Wikipedia](https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games) to know which model works best.
+Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models (e.g., most of Sierra's early adventure game catalog). Please refer to the table listing the [MT-32-compatible games] as well as the list on [Vogons](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games) to know which model works best for a particular game.
 
-_Unversioned_ ROMs must be named as follows:
+_Unversioned_ ROMs are supported for compatibility with game packs created for older DOSBox forks, but their use is discouraged. These other forks expected the MT-32 ROM files to be present in the game folder; it was the user's task to ensure the correct ROM versions were copied into each game folder. They had to be named as follows:
 
 ```
 CM32L_CONTROL.ROM
@@ -264,28 +264,11 @@ MT32_CONTROL.ROM
 MT32_PCM.ROM
 ```
 
-_Versioned_ ROMs are part of the [MAME] [video game preservation project]. Learn more by searching for _"mt32 mame roms"_ and _"cm32l mame roms"_.  These ROMs support the following models:
-
-|        Model        |       `model = ...`      |       Control ROMs      |
-|         ---         |          ---             |           ---           |
-| CM-32L/LAPC-I v1.02 | `cm32l_102`              | `cm32l_control.rom`     |
-| CM-32L/LAPC-I  1.00 | `cm32l_100`              | `lapc-i.v1.0.0.ic3.bin` |
-| MT-32 v2.04 ("new") | `mt32_204` or `mt32_new` | `mt32_2.0.4.ic28.bin`   |
-| MT-32 v1.07 ("old") | `mt32_107` or `mt32_old` | `mt32_1.0.7.ic26.bin`,` mt32_1.0.7.ic27.bin` |
-| MT-32 v1.06         | `mt32_106`               | `mt32_1.0.6.ic26.bin`, `mt32_1.0.6.ic27.bin` |
-| MT-32 v1.05         | `mt32_105`               | `mt32_1.0.5.ic26.bin`, `mt32_1.0.5.ic27.bin` |
-| MT-32 v1.04         | `mt32_104`               | `mt32_1.0.4.ic26.bin`, `mt32_1.0.4.ic27.bin` |
-| MT-32 BlueRidge     | `mt32_bluer`             | `blue_ridge__mt32a.bin`, `blue_ridge__mt32b.bin` |
-
-| Model | PCM ROMs |
-|  ---  |    ---   |
-| MT-32 (all versions)  | `r15449121.ic37.bin`, `r15179844.ic21.bin`, `r15179845.ic22.bin` |
-| CM-32L (all versions) | `r15179945.ic8.bin` |
+_Versioned_ ROMs are the new and better method: all MT-32 ROM files need to be copied to the `romdir` folder, and the file names don't matter as DOSBox Staging identifies the correct ROM files and their versions by their checksums (plus logs warnings about the ones that it could not identify). Learn more by searching for _"mt32 mame roms"_, _"cm32l mame roms"_, _"mt32pi roms"_, or download the full ROM set ready to be used in Staging [from here](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games).
 
 [Lord Nightmare] on Wikipedia has assembled a thorough document of different types of hardware used by various models of MT-32, which is beyond the scope of this wiki.
 
-
-In DOSBox Staging you'll be able to run the command `mixer /listmidi` to check which ROMs are being detected and currently used. This should translate into:
+In DOSBox Staging, run the command `MIXER /LISTMIDI` to check which ROM versions were auto-detected and which mode is currently in use. Example output:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/1557255/113753268-c0f47480-96c2-11eb-892e-b3107e475bb4.png">
@@ -295,23 +278,26 @@ In the screen above, `mt32_107` is the user's selected model. The green highligh
 
 Note that *both* the control and PCM ROMs need to be present for a given model. If some model could not be detected, or you're getting `Failed to find ROMs for model <model_name>` error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
 
-### Change the MT-32 model on-the-fly
+### Changing the MT-32 model on-the-fly
 
-To load a different ROM the following set of commands comes in handy (at the DOS prompt):
+To load a different ROM, the following set of commands comes in handy (at the DOS prompt):
+
 ```
-config -set "mt32 model=mt32_old"
-config -set "midi mididevice=mt32"
+config -set mt32 model=mt32_old
+config -set midi mididevice=mt32
 ```
+
+Or by using the abbreviated form:
+
+```
+model=mt32_old
+mididevice=mt32
+```
+
+This should result in the following log entries on success:
+
 ```
 MT32: Initialized MT-32 Control v1.07 from ~/.config/dosbox/mt32-roms/
-MIXER: MT32 channel operating at 48000 Hz without resampling
-```
-```
-config -set "mt32 model=cm32l"
-config -set "midi mididevice=mt32"
-```
-```
-MT32: Initialized CM-32L/LAPC-I Control v1.02 from /usr/share//mt32-rom-data/
 MIXER: MT32 channel operating at 48000 Hz without resampling
 ```
 
