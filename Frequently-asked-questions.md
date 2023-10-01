@@ -262,7 +262,7 @@ COMMAND.COM /P
 
 ## Loading device drivers
 
-Here's late DR-DOS `DEVICE.COM` that works with DOSBox Staging. We can't include it even if we wanted to since its not open source:
+Here's late DR-DOS `DEVICE.COM` that works with DOSBox Staging. We can't include it since its not open source:
 
 [Download link]
 
