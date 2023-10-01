@@ -251,20 +251,20 @@ MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not 
 
 These ROMs can be stored anywhere as long as the `romdir` setting is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the default `mt32-roms` directory in your DOSBox Staging [configuration directory]. Both interleaved ([mt32pi](https://github.com/dwhinham/mt32-pi/wiki/MT-32-synthesis) style) and non-interleaved (MAME style) ROM files are supported, and the filenames don't matter as DOSBox Staging identifies them by their checksums.
 
-DOSBox Staging supports both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, CM-32LN, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
-
 Although the vast majority of games are best served by the CM-32L model, there are many games that rely on the older MT-32 models (e.g., most of Sierra's early adventure game catalog). Please refer to the table listing the [MT-32-compatible games] as well as the list on [Vogons](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games) to know which model works best for a particular game.
 
-_Unversioned_ ROMs are supported for compatibility with game packs created for older DOSBox forks, but their use is discouraged. These other forks expected the MT-32 ROM files to be present in the game folder; it was the user's task to ensure the correct ROM versions were copied into each game folder. They had to be named as follows:
+DOSBox Staging supports both _versioned_ and _unversioned_ ROMs (more details below) for the CM-32L, CM-32LN, LAPC-I, MT-32 "new", and MT-32 "old" models. Depending on which ROMs are available, DOSBox Staging's default setting (`model = auto`) will attempt to load ROMs for **CM-32L** first, then **MT-32 "old"**, and finally **MT-32 "new"**. 
 
-```
-CM32L_CONTROL.ROM
-CM32L_PCM.ROM
-MT32_CONTROL.ROM
-MT32_PCM.ROM
-```
+- _Unversioned_ ROMs are supported for compatibility with game packs created for older DOSBox forks, but their use is discouraged. These other forks expected the MT-32 ROM files to be present in the game folder; it was the user's task to ensure the correct ROM versions were copied into each game folder. They had to be named as follows:
 
-_Versioned_ ROMs are the new and better method: all MT-32 ROM files need to be copied to the `romdir` folder, and the file names don't matter as DOSBox Staging identifies the correct ROM files and their versions by their checksums (plus logs warnings about the ones that it could not identify). Learn more by searching for _"mt32 mame roms"_, _"cm32l mame roms"_, _"mt32pi roms"_, or download the full ROM set ready to be used in Staging [from here](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games).
+    ```
+    CM32L_CONTROL.ROM
+    CM32L_PCM.ROM
+    MT32_CONTROL.ROM
+    MT32_PCM.ROM
+    ```
+
+- _Versioned ROMs_ are the new and better method: all MT-32 ROM files need to be copied to the `romdir` folder, and the file names don't matter as DOSBox Staging identifies the correct ROM files and their versions by their checksums (plus logs warnings about the ones that it could not identify). Learn more by searching for _"mt32 mame roms"_, _"cm32l mame roms"_, _"mt32pi roms"_, or download the full ROM set ready to be used in Staging [from here](https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games).
 
 [Lord Nightmare] on Wikipedia has assembled a thorough document of different types of hardware used by various models of MT-32, which is beyond the scope of this wiki.
 
@@ -290,8 +290,8 @@ config -set midi mididevice=mt32
 Or by using the abbreviated form:
 
 ```
-model=mt32_old
-mididevice=mt32
+model mt32_old
+mididevice mt32
 ```
 
 This should result in the following log entries on success:
