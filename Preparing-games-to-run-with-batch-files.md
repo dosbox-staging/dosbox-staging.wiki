@@ -55,6 +55,11 @@
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Ken's Labyrinth](#kens-labyrinth)
+  - [Leisure Suit Larry 1](#leisure-suit-larry-1)
+  - [Leisure Suit Larry 1 (VGA)](#leisure-suit-larry-1-vga)
+  - [Leisure Suit Larry 2](#leisure-suit-larry-2)
+  - [Leisure Suit Larry 3](#leisure-suit-larry-3)
+  - [Leisure Suit Larry 5](#leisure-suit-larry-5)   
   - [Leisure Suit Larry 6 (SVGA)](#leisure-suit-larry-6-svga)
   - [Lemmings 1](#lemmings-1)
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
@@ -1442,6 +1447,96 @@ KENSBFIX.EXE
 `cd kenslab` switches to the Ken's Labyrinth game folder.
 
 `KENSBFIX.EXE` runs Ken's Labyrinth itself and fixes the issue with Sound Blaster crashing the game.
+
+## Leisure Suit Larry 1
+
+Note: This is for the **GOG release** of Leisure Suit Larry 1: In the Land of the Lounge Lizards.
+
+Note 2: Renaming the game folder to `larry1` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd larry1
+SIERRA.COM
+```
+
+`c:` changes to the C drive.
+
+`cd larry1` changes to the Leisure Suit Larry 1 game folder.
+
+`SIERRA.COM` runs Leisure Suit Larry 1: In the Land of the Lounge Lizards itself. Please be aware that `.COM` files are another type of **game executable** file, so this will **not** open a webpage in Dosbox-Staging.
+
+## Leisure Suit Larry 1 (VGA)
+
+Note: This is for the **GOG release** of the **VGA version** of Leisure Suit Larry 1 (VGA): In the Land of the Lounge Lizards.
+
+Note 2: Renaming the game folder to `larr1vga` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd larr1vga
+SCIDHUV.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd larr1vga` changes to the game folder for the **VGA version** of Leisure Suit Larry 1.
+
+`SCIDHUV.EXE` runs Leisure Suit Larry 1 (VGA): In the Land of the Lounge Lizards itself.
+
+## Leisure Suit Larry 2
+
+Note: This is for the **GOG release** of Leisure Suit Larry 2: Looking For Love (In Several Wrong Places).
+
+Note 2: Renaming the game folder to `larry2` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd larry2
+SCIV.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd larry2` changes to the Leisure Suit Larry 2 game folder.
+
+`SCIV.EXE` runs Leisure Suit Larry 2: Looking For Love (In Several Wrong Places) itself.
+
+## Leisure Suit Larry 3
+
+Note: This is for the **GOG release** of Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals!
+
+Note 2: Renaming the game folder to `larry3` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd larry3
+SCIV.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd larry3` changes to the Leisure Suit Larry 3 game folder.
+
+`SCIV.EXE` runs Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals! itself.
+
+## Leisure Suit Larry 5
+
+Note: This is for the **GOG release** of Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work!
+
+Note 2: Renaming the game folder to `larry5` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+c:
+cd larry5
+SCIDHUV.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd larry5` changes to the Leisure Suit Larry 5 game folder.
+
+`SCIDHUV.EXE` runs Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work! itself.
 
 ## Leisure Suit Larry 6 (SVGA)
 
