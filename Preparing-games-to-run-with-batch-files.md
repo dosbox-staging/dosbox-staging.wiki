@@ -2613,13 +2613,13 @@ cd eod
 SPEAR.EXE
 ```
 
-`cycles = 60000` sets the number of instructions DOSBox tries to emulate each millisecond, in this case 60,000 CPU cycles per millisecond. This mod requires more CPU cycles than base Wolfenstein 3D due to the additional game features not normally found in Wolfenstein 3D in general, such as **turrets**, **breakable columns** **barrels that explode when shot** like Doom, and even **sky and falling snow and rain in "outdoor" areas**. If the number of CPU Cycles is less than 60,000 CPU cycles, the gameplay will become choppy. If the number of CPU Cycles is more than 60,000 CPU cycles, although the gameplay will not be choppy, the music will start crackling.
+`cycles = 60000` sets the number of instructions DOSBox tries to emulate each millisecond, in this case 60,000 CPU cycles per millisecond. This mod requires more CPU cycles than base Wolfenstein 3D due to the additional game features not normally found in Wolfenstein 3D in general, such as **turrets**, **breakable columns**, **barrels that explode when shot like Doom**, and even **sky and falling snow and rain in "outdoor" areas**. If the number of CPU Cycles is less than 60,000 CPU cycles, the gameplay will become choppy. If the number of CPU Cycles is more than 60,000 CPU cycles, although the gameplay will not be choppy, the music will start crackling.
 
 `c:` changes to the C drive.
 
-`cd eod` switches to the Spear: End of Destiny game folder.
+`cd eod` switches to the Spear End of Destiny game folder.
 
-`SPEAR.EXE` runs Spear: End of Destiny itself. Please note that this game is a mod for Wolfenstein 3D: Spear of Destiny, which is the reason it runs via this executable.
+`SPEAR.EXE` runs Spear End of Destiny itself. Please note that this game is a mod for Wolfenstein 3D: Spear of Destiny, which is the reason it runs via this executable.
 
 ##  Wolfenstein 3D - Spear of Destiny Mod: Spear Resurrection
 
