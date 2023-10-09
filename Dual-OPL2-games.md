@@ -35,7 +35,7 @@ The list has been collected from various sources and only a small percentage of 
 | Conquests of the Longbow: The Legend of Robin Hood |
 | David Leadbetter's Greens |
 | Death Gate |
-| Der Clou/The Clue! |
+| Der Clou (The Clue!) |
 | Discworld |
 | Dragonsphere |
 | Dune II |
@@ -58,7 +58,7 @@ The list has been collected from various sources and only a small percentage of 
 | Inherit The Earth: Quest For The Orb |
 | Jones in the Fast Lane |
 | King's Quest V |
-| Knights of Xentar/Dragon Knight II | 🟢 |
+| Knights of Xentar (Dragon Knight III) | 🟢 |
 | Legend of Kyrandia Book 1 | 🟢 |
 | Leisure Suit Larry 1 VGA |
 | Leisure Suit Larry 5 |
