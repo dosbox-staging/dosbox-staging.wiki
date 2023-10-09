@@ -103,6 +103,7 @@
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge](#wolfenstein-3d---spear-of-destiny-mission-pack-3-ultimate-challenge)
   - [Wolfenstein 3D Mod - Project: Eisenritter](#wolfenstein-3d-mod---project-eisenritter)
+  - [Wolfenstein 3D - Spear of Destiny Mod: Spear Resurrection](#wolfenstein-3d---spear-of-destiny-mod-spear-resurrection)
   - [Word Rescue](#word-rescue)
 
 - [See also](#see-also)
@@ -2591,6 +2592,31 @@ WOLF3D.EXE
 `cd prjeisen` switches to the Project: Eisenritter game mod folder.
 
 `WOLF3D.EXE` runs Project: Eisenritter itself. Since this game is obviously a mod of Wolfenstein 3D, it will run via Wolf3D's game executable accordingly.
+
+##  Wolfenstein 3D - Spear of Destiny Mod: Spear Resurrection
+
+Note: Reading [Spear Resurrection - Tactics](https://www.areyep.com/RIPandMCS-Spearres-Tactics.html) is also heavily recommended to beat this mod's levels.
+
+1. Go to https://www.areyep.com/RIPandMCS-Spearres-Main.html.
+
+2. At the top of the screen, in the rectangle with **Spear Resurrection** in blue letters, click on **Download** on the lefthand side.
+
+3. Extract the .zip file's contents into a folder called `Spearres` and move the folder to your DOS games directory.
+
+```
+cycles = 60000
+c:
+cd Spearres
+SPEAR.EXE
+```
+
+`cycles = 60000` sets the number of instructions DOSBox tries to emulate each millisecond, in this case 60,000 CPU cycles per millisecond. This mod requires more CPU cycles than base Wolfenstein 3D due to the additional game features not normally found in Wolfenstein 3D in general, such as **breakable columns** and **barrels that explode when shot** like Doom. If the number of CPU Cycles is less than 60,000 CPU cycles, the gameplay will become choppy. If the number of CPU Cycles is more than 60,000 CPU cycles, although the gameplay will not be choppy, the music will start crackling.
+
+`c:` changes to the C drive.
+
+`cd Spearres` switches to the Spear Resurrection game folder.
+
+`SPEAR.EXE` runs Spear Resurrection itself. Please note that this game is a mod for Wolfenstein 3D: Spear of Destiny, which is the reason it runs via this executable.
 
 ## Word Rescue
 
