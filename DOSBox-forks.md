@@ -54,45 +54,45 @@ We are sorting DOSBox forks into four categories:
 
 ## Dead
 
-  - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
-  - (dead) [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
-  - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
-    - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
+  - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
+  - [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
+  - [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
+    - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
     - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)
-  - (dead) PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
+  - PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
     - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
-  - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
+  - [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
     - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) - Maintenance fork, updated against SVN r-4301
-  - (dead) [Boxer](http://boxerapp.com/)
-  - (dead) [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) - port implementing OpenGL ES (!)
-  - (dead) DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X and DOSBox Staging
-  - (dead) [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
-  - (dead) [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
-  - (dead) MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
-    - (dead) [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
-  - (dead) [UBER BUILD](http://www.vogons.org/viewtopic.php?p=193022#193022)
-  - (dead) [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
-  - (dead) [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) - SDL2 + some additional Android work
-  - (dead) [gulikoza's build](http://www.si-gamer.net/gulikoza/) - source of Voodoo patch
-  - (dead) [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
-  - (dead) [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
-  - (dead) [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
-  - (dead) [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
-  - (dead) [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
-    - (dead) [gururise/dosbox](https://github.com/gururise/dosbox) - source dump of DosBox Turbo
-  - (dead) [aDOSBox](https://code.google.com/archive/p/adosbox/) - Android port
-  - (dead) [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
-  - (dead) [DOSBOXDC](http://gpf.dcemu.co.uk/dcdoxbox.shtml) - Sega Dreamcast port
-  - (dead) [Symbian DOSBox](http://sourceforge.net/projects/s60dosbox/) - Symbian port
-  - (dead) [DosBox for the GP2X](https://bjimba.blogspot.com/2006/02/dosbox-for-gp2x.html) ([wiki link](http://wiki.gp2x.org/articles/d/o/s/DOSBox.html)) - GP2X port
-    - (dead) [DosBox for GP2x Wiz](http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198) - GP2X Wiz port
-      - (dead) [Dosbox for GP2x Caanoo](http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826) - GP2x Caanoo port
-  - (dead) DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
-  - (dead) DosBox-Addons ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
-  - (dead) DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
-  - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
-  - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
-  - (dead) [DebugDOSBox](https://github.com/Patedam/DebugDosBox) - build that replaces the debugger UI using the ImGui framework and gl3w. 
+  - [Boxer](http://boxerapp.com/)
+  - [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) - port implementing OpenGL ES (!)
+  - DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X and DOSBox Staging
+  - [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
+  - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
+  - MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
+    - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
+  - [UBER BUILD](http://www.vogons.org/viewtopic.php?p=193022#193022)
+  - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
+  - [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) - SDL2 + some additional Android work
+  - [gulikoza's build](http://www.si-gamer.net/gulikoza/) - source of Voodoo patch
+  - [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
+  - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
+  - [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
+  - [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
+  - [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
+    - [gururise/dosbox](https://github.com/gururise/dosbox) - source dump of DosBox Turbo
+  - [aDOSBox](https://code.google.com/archive/p/adosbox/) - Android port
+  - [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
+  - [DOSBOXDC](http://gpf.dcemu.co.uk/dcdoxbox.shtml) - Sega Dreamcast port
+  - [Symbian DOSBox](http://sourceforge.net/projects/s60dosbox/) - Symbian port
+  - [DosBox for the GP2X](https://bjimba.blogspot.com/2006/02/dosbox-for-gp2x.html) ([wiki link](http://wiki.gp2x.org/articles/d/o/s/DOSBox.html)) - GP2X port
+    - [DosBox for GP2x Wiz](http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198) - GP2X Wiz port
+      - [Dosbox for GP2x Caanoo](http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826) - GP2x Caanoo port
+  - DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
+  - DosBox-Addons ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
+  - DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
+  - DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
+  - DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
+  - [DebugDOSBox](https://github.com/Patedam/DebugDosBox) - build that replaces the debugger UI using the ImGui framework and gl3w. 
 
 ## No status
 
