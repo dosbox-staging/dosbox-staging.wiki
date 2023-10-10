@@ -19,8 +19,6 @@ We are sorting DOSBox forks into four categories:
 - dead - no activity for at least 2 years
 - no status - hard to tell
 
-List of DOSBox forks:
-
 ## Active
 
 - **(active)** [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
