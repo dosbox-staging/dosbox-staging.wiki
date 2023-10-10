@@ -40,6 +40,7 @@ DOSBox forks are sorted into four categories:
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
   - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
   - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
+  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)
 
 ## Dormant
 
@@ -66,7 +67,6 @@ DOSBox forks are sorted into four categories:
   - [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
   - [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
   - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
-  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)
   - PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
   - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
