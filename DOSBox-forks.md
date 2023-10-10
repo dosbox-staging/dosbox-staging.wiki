@@ -100,7 +100,7 @@ We are sorting DOSBox forks into four categories:
 
 ## No status
 
-    - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
+  - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
   - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
