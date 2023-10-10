@@ -14,10 +14,10 @@
 
 We are sorting DOSBox forks into four categories:
 
-- active - the project had significant activity in the last year
-- dormant - no apparent activity for at least 1 year
-- dead - no activity for at least 2 years
-- no status - hard to tell
+- Active - the project had significant activity in the last year
+- Dormant - no apparent activity for at least 1 year
+- Dead - no activity for at least 2 years
+- No status - no status assigned yet
 
 ## Active
 
