@@ -45,7 +45,6 @@ DOSBox forks are sorted into four categories:
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
-  - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
 
 ## Dead
 
