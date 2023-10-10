@@ -42,12 +42,14 @@ DOSBox forks are sorted into four categories:
 
 ## Dormant
 
+ - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
  - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
 
 ## Dead
 
+  - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
@@ -99,8 +101,6 @@ DOSBox forks are sorted into four categories:
 
 ## No status
 
-  - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
-  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
   - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
