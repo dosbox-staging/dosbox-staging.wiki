@@ -43,7 +43,7 @@ We are sorting DOSBox forks into four categories:
 
 ## Dormant
 
-    - (dormant) [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
+ - (dormant) [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
  - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
  - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
