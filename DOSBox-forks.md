@@ -54,6 +54,17 @@ We are sorting DOSBox forks into four categories:
     - [js-dos](https://github.com/caiiiycuk/js-dos)
     - [DOSee](https://github.com/bengarrett/DOSee)
     - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
+
+## Dormant
+
+  - (dormant) [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
+  - (dormant) [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
+  - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
+  - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
+  - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
+
+## Dead
+
   - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
     - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
     - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)
@@ -92,15 +103,6 @@ We are sorting DOSBox forks into four categories:
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
   - (dead) [DebugDOSBox](https://github.com/Patedam/DebugDosBox) - build that replaces the debugger UI using the ImGui framework and gl3w. 
 
-## Dormant
-
-  - (dormant) [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
-  - (dormant) [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
-  - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
-  - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
-  - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
-
-## Dead
 ## No status
 
 # See also
