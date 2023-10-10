@@ -14,7 +14,7 @@
 
 DOSBox forks are sorted into four categories:
 
-- Active - the project had activity in the last year
+- Active - the project had activity in the past year
 - Dormant - no activity for at least 1 year
 - Dead - no activity for at least 2 years
 - No status - no status assigned or status unclear
