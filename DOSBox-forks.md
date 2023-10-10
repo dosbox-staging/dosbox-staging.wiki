@@ -23,12 +23,12 @@ We are sorting DOSBox forks into four categories:
 
   - **[DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social)
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
-  - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
-  - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
-  - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
-  - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
-  - **(active)** [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi
-  - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
+  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
+  - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
+  - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
+  - [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
+  - [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi
+  - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
   - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
    - [js-dos](https://github.com/caiiiycuk/js-dos)
    - [DOSee](https://github.com/bengarrett/DOSee)
