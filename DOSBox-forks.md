@@ -1,9 +1,11 @@
-- **active** - the project had significant activity in the last year
+- active - the project had significant activity in the last year
 - dormant - no apparent activity for at least 1 year
 - dead - no activity for at least 2 years
-- *no status* - hard to tell
+- no status - hard to tell
 
 List of DOSBox forks:
+
+## Active
 
 - **(active)** [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
   - **(very active)** **[DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social) 😊
@@ -79,5 +81,9 @@ List of DOSBox forks:
   - (dead) DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - (dead) DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
   - (dead) [DebugDOSBox](https://github.com/Patedam/DebugDosBox) - build that replaces the debugger UI using the ImGui framework and gl3w. 
+
+## Dormant
+## Dead
+## No status
 
 Equivalent list(s) of old DOSBox wiki: [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports)
