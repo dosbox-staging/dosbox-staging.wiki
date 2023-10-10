@@ -5,7 +5,7 @@
   - [Active](#active)
   - [Dormant](#dormant)
   - [Dead](#dead)
-  - [Dormant](#dormant)
+  - [No status](#no-status)
 - [See also](#see-also)
 
 </details>
