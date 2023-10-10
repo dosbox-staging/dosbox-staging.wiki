@@ -39,14 +39,7 @@ We are sorting DOSBox forks into four categories:
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - **(active)** [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi
   - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
-  - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
-  - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
-  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
-  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
-  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
-  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
-    - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
-  - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
+
     - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
       - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub](https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
