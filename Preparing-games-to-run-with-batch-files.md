@@ -2607,13 +2607,13 @@ Note: Spear End of Destiny is the **direct sequel** to [Spear Resurrection](#wol
 4. Create a .bat file that contains the following commands:
 
 ```
-cycles = 60000
+cycles = 55000
 c:
 cd eod
 SPEAR.EXE
 ```
 
-`cycles = 60000` sets the number of instructions DOSBox tries to emulate each millisecond, in this case 60,000 CPU cycles per millisecond. This mod requires more CPU cycles than base Wolfenstein 3D due to the additional game features not normally found in Wolfenstein 3D in general, such as **turrets**, **breakable columns**, **barrels that explode when shot like Doom**, and even **sky and falling snow and rain in "outdoor" areas**. If the number of CPU Cycles is less than 60,000 CPU cycles, the gameplay will become choppy. If the number of CPU Cycles is more than 60,000 CPU cycles, although the gameplay will not be choppy, the music will start crackling.
+`cycles = 55000` sets the number of instructions DOSBox tries to emulate each millisecond, in this case 55,000 CPU cycles per millisecond. This mod requires more CPU cycles than base Wolfenstein 3D due to the additional game features not normally found in Wolfenstein 3D in general, such as **turrets**, **breakable columns**, **barrels that explode when shot like Doom**, and even **sky and falling snow and rain in "outdoor" areas**. If the number of CPU Cycles is less than 55,000 CPU cycles, the gameplay will become choppy. If the number of CPU Cycles is more than 55,000 CPU cycles, although the gameplay will not be choppy, the music will start crackling.
 
 `c:` changes to the C drive.
 
@@ -2632,13 +2632,13 @@ Note: Reading [Spear Resurrection - Tactics](https://www.areyep.com/RIPandMCS-Sp
 3. Extract the .zip file's contents into a folder called `Spearres` and move the folder to your DOS games directory.
 
 ```
-cycles = 60000
+cycles = 55000
 c:
 cd Spearres
 SPEAR.EXE
 ```
 
-`cycles = 60000` sets the number of instructions DOSBox tries to emulate each millisecond, in this case 60,000 CPU cycles per millisecond. This mod requires more CPU cycles than base Wolfenstein 3D due to the additional game features not normally found in Wolfenstein 3D in general, such as **breakable columns** and **barrels that explode when shot** like Doom. If the number of CPU Cycles is less than 60,000 CPU cycles, the gameplay will become choppy. If the number of CPU Cycles is more than 60,000 CPU cycles, although the gameplay will not be choppy, the music will start crackling.
+`cycles = 55000` sets the number of instructions DOSBox tries to emulate each millisecond, in this case 55,000 CPU cycles per millisecond. This mod requires more CPU cycles than base Wolfenstein 3D due to the additional game features not normally found in Wolfenstein 3D in general, such as **breakable columns** and **barrels that explode when shot** like Doom. If the number of CPU Cycles is less than 55,000 CPU cycles, the gameplay will become choppy. If the number of CPU Cycles is more than 55,000 CPU cycles, although the gameplay will not be choppy, the music will start crackling.
 
 `c:` changes to the C drive.
 
