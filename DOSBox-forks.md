@@ -61,7 +61,6 @@ DOSBox forks are sorted into four categories:
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
 (https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
-  - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
   - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
