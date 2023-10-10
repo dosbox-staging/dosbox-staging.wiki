@@ -14,10 +14,10 @@ List of DOSBox forks:
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
     - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
-  - **(active)** [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
+  - (dead) [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
   - (dead) [Boxer](http://boxerapp.com/)
-    - **(active)** [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
+    - (dormant) [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
   - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
