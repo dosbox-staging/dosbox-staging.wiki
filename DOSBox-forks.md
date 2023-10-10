@@ -21,11 +21,11 @@ We are sorting DOSBox forks into four categories:
 
 ## Active
 
-- **(active)** [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
-  - **(very active)** **[DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social) 😊
+- [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
+  - **[DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social) 😊
     - [MaddTheSane/dosbox-staging](https://github.com/MaddTheSane/dosbox-staging) - backend for MadTheSane's Boxer
     - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
-  - **(very active)** [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
+  - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
     - [DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html) - slightly customized version for use with DOS applications
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
     - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
