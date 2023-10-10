@@ -39,19 +39,18 @@ We are sorting DOSBox forks into four categories:
 
 - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
- - (dormant) [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as backend
- - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
- - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
-  - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
+ - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as backend
+ - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
+ - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
+  - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
 (https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
-  - (dormant) [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
-  - (dormant) [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
-  - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
-  - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
-  - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
-    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
-      - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
-  - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
+  - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
+  - [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
+  - [duganchen/dosbox](https://github.com/duganchen/dosbox)
+  - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
+  - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
+    - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
+      - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
 
 ## Dead
 
