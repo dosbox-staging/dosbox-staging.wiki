@@ -48,8 +48,8 @@ We are sorting DOSBox forks into four categories:
 
 ## Dormant
 
-    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
-      - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
+ - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
+ - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
   - (dormant) [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - (dormant) [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
