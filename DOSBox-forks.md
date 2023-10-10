@@ -1,15 +1,3 @@
-<details>
-  <summary>Table of index (click to expand)</summary>
-
-- [Introduction](#introduction)
-  - [Active](#active)
-  - [Dormant](#dormant)
-  - [Dead](#dead)
-  - [No status](#no-status)
-- [See also](#see-also)
-
-</details>
-
 # Introduction
 
 DOSBox forks are sorted into four categories:
