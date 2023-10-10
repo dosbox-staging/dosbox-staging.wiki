@@ -39,7 +39,6 @@ DOSBox forks are sorted into four categories:
 
 ## Dormant
 
- - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
  - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
 (https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
@@ -53,6 +52,7 @@ DOSBox forks are sorted into four categories:
 
 ## Dead
 
+  - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
   - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
