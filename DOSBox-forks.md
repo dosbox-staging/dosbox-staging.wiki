@@ -44,6 +44,7 @@ DOSBox forks are sorted into four categories:
 
 ## Dormant
 
+ - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox
  - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
