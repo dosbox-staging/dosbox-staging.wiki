@@ -19,6 +19,7 @@
   - [Pipeline Breakdown](#pipeline-breakdown)
   - [Is a scaler needed or ignored if using `windowresolution=large`?](#is-a-scaler-needed-or-ignored-if-using-windowresolution--large)
 - Miscellaneous
+  - [Keyboard shortcut not working in DOS application](#keyboard-shortcut-not-working-in-dos-application)
   - [How to run your command-line interpreter of choice exclusively?](#how-to-run-your-command-line-interpreter-of-choice-exclusively)
   - [Loading device drivers](#loading-device-drivers)
   - [Disc swapping](#disc-swapping)
