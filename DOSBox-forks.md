@@ -108,6 +108,15 @@ We are sorting DOSBox forks into four categories:
 
 ## No status
 
+  - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
+  - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
+  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
+  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
+  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
+  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
+    - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
+  - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
+
 # See also
 
 Equivalent list(s) of old DOSBox wiki: [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports)
