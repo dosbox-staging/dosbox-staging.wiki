@@ -30,22 +30,20 @@ We are sorting DOSBox forks into four categories:
     - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - version focusing on WordPerfect
     - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - Software bundle for running Windows 3.1x inside DOSBox
     - (dead) [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
-  - (dead) [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
   - **(active)** [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
-  - (dead) [Boxer](http://boxerapp.com/)
-    - (dormant) [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
   - **(active)** [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - **(active)** [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - **(active)** [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - **(active)** [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi
   - **(active)** [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
   - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
-    - [js-dos](https://github.com/caiiiycuk/js-dos)
-    - [DOSee](https://github.com/bengarrett/DOSee)
-    - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
+   - [js-dos](https://github.com/caiiiycuk/js-dos)
+   - [DOSee](https://github.com/bengarrett/DOSee)
+   - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
 
 ## Dormant
 
+    - (dormant) [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer)
  - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
  - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
@@ -61,6 +59,7 @@ We are sorting DOSBox forks into four categories:
 
 ## Dead
 
+  - (dead) [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
   - (dead) [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
     - (dead) [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
     - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)
@@ -68,7 +67,7 @@ We are sorting DOSBox forks into four categories:
     - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
   - (dead) [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
     - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) - Maintenance fork, updated against SVN r-4301
-
+  - (dead) [Boxer](http://boxerapp.com/)
   - (dead) [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) - port implementing OpenGL ES (!)
   - (dead) DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X and DOSBox Staging
   - (dead) [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
