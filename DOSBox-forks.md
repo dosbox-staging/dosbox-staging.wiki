@@ -12,7 +12,7 @@
 
 # Introduction
 
-We are sorting DOSBox forks into four categories:
+DOSBox forks are sorted into four categories:
 
 - Active - the project had significant activity in the last year
 - Dormant - no apparent activity for at least 1 year
