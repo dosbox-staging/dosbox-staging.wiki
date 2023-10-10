@@ -25,7 +25,7 @@ DOSBox forks are sorted into four categories:
   - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as the backend
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
   - [DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html) - DOSBox-X fork customized for use with DOS applications
-  - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - DOSBox-X fork customized for use WordPerfect
+  - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - DOSBox-X fork customized for use with WordPerfect
   - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x
   - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
