@@ -42,7 +42,6 @@ DOSBox forks are sorted into four categories:
  - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
   - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
-  - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
@@ -50,6 +49,7 @@ DOSBox forks are sorted into four categories:
 
 ## Dead
 
+  - [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
 (https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
