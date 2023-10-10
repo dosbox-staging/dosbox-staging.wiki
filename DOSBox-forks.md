@@ -39,6 +39,8 @@ DOSBox forks are sorted into four categories:
    - [DOSee](https://github.com/bengarrett/DOSee)
    - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
+  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
+  - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
 
 ## Dormant
 
@@ -103,8 +105,7 @@ DOSBox forks are sorted into four categories:
 
 ## No status
 
-  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
-  - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
+
 
 # See also
 
