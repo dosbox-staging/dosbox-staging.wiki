@@ -2,14 +2,10 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Multiplayer](#multiplayer)
-  - [Host](#host)
-  - [Client](#client)
-- [Serial ports](#serial-ports)
-  - [Defaults](#defaults)
-  - [Examples](#examples)
-  - [Nullmodem options](#nullmodem-options)
-  - [Nullmodem escape characters](#nullmodem-escape-characters)
+  - [Active](#active)
+  - [Dormant](#dormant)
+  - [Dead](#dead)
+  - [Dormant](#dormant)
 - [See also](#see-also)
 
 </details>
