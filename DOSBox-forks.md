@@ -1,3 +1,23 @@
+<details>
+  <summary>Table of index (click to expand)</summary>
+
+- [Introduction](#introduction)
+- [Multiplayer](#multiplayer)
+  - [Host](#host)
+  - [Client](#client)
+- [Serial ports](#serial-ports)
+  - [Defaults](#defaults)
+  - [Examples](#examples)
+  - [Nullmodem options](#nullmodem-options)
+  - [Nullmodem escape characters](#nullmodem-escape-characters)
+- [See also](#see-also)
+
+</details>
+
+# Introduction
+
+We are sorting DOSBox forks into four categories:
+
 - active - the project had significant activity in the last year
 - dormant - no apparent activity for at least 1 year
 - dead - no activity for at least 2 years
