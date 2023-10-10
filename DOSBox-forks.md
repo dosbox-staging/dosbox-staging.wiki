@@ -40,8 +40,6 @@ DOSBox forks are sorted into four categories:
 ## Dormant
 
  - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
-  - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
-(https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
@@ -52,6 +50,8 @@ DOSBox forks are sorted into four categories:
 
 ## Dead
 
+  - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
+(https://github.com/mattiasgustavsson/dosbox-crt)) - custom CRT shader
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
   - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
   - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
