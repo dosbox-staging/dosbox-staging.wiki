@@ -62,6 +62,9 @@ We are sorting DOSBox forks into four categories:
   - (dormant) [duganchen/dosbox](https://github.com/duganchen/dosbox)
   - (dormant) [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - (dormant) [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
+    - (dormant) [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
+      - (dormant) [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
+  - (dormant) [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ([GitHub]
 
 ## Dead
 
