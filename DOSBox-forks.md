@@ -48,6 +48,7 @@ DOSBox forks are sorted into four categories:
 
 ## Dead
 
+  - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
@@ -98,7 +99,6 @@ DOSBox forks are sorted into four categories:
 
 ## No status
 
-  - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
   - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
