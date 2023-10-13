@@ -129,7 +129,7 @@ _Recommended SoundFonts are with gaming in mind._
 | [HEDSound MT32/CM64L as SF2] | 494  | free for personal use  | ✔️ |  | ❌
 | [Cwadge's UHD3]              | 64   | missing license        | ✔️ |  | ❌
 | [Arachno] | 155 | "free" for non-commercial use | ❌ |  | ❌
-| [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | 
+| [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | ✔️
 | [Titanic] | 288 | missing license; "not for commercial use" | ❌ |  | 
 | [Crisis GM]                  | 1570 | "free" for home use, paid otherwise | ❌ |  | 
 | [OmegaGMGS2]                 | 278  | "free" to download     | ❌ |  | 
