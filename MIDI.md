@@ -118,7 +118,7 @@ _All listed SoundFonts are "ok" for personal use. SoundFonts marked "Non-free" h
 _Recommended SoundFonts are with gaming in mind._
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Roland GS
-|--                   | :---:     |--                                          | :---: |    :---:    |--
+|--                   | :---:     |--                                          | :---: |    :---:    |  :---:
 | [GeneralUser]  | 31  | custom license    | ✔️ | ✔️ | ✔️
 | [FatBoy] ([FatBoy mirror]) | 316 | "free" for non-commercial use, share-alike | ❌ | ✔️ | ✔️
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
