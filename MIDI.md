@@ -134,7 +134,7 @@ _Recommended SoundFonts are with gaming in mind._
 | [Crisis GM]                  | 1570 | "free" for home use, paid otherwise | ❌ |  | ❌
 | [OmegaGMGS2]                 | 278  | "free" to download     | ❌ |  | ✔️
 | [Patch93's SC-55]            | 45   | *legally grey area*    | ❌ |  | ❌
-| [Trevor0402's SC-55]         | 10   | *legally grey area*    | ❌ |  | 
+| [Trevor0402's SC-55]         | 10   | *legally grey area*    | ❌ |  | ✔️
 | [SGM-NicePianosGuitarsBass]  | 310  | missing license        | ❌ |  | 
 | [SGM-Sal-Guit-Bass]          | 520  | missing license        | ❌ |  |
 
