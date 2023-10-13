@@ -132,7 +132,7 @@ _Recommended SoundFonts are with gaming in mind._
 | [Timbres of Heaven] | 436 | several contradicting license statements | ❌ |  | ✔️
 | [Titanic] | 288 | missing license; "not for commercial use" | ❌ |  | ✔️
 | [Crisis GM]                  | 1570 | "free" for home use, paid otherwise | ❌ |  | ❌
-| [OmegaGMGS2]                 | 278  | "free" to download     | ❌ |  | 
+| [OmegaGMGS2]                 | 278  | "free" to download     | ❌ |  | ✔️
 | [Patch93's SC-55]            | 45   | *legally grey area*    | ❌ |  | 
 | [Trevor0402's SC-55]         | 10   | *legally grey area*    | ❌ |  | 
 | [SGM-NicePianosGuitarsBass]  | 310  | missing license        | ❌ |  | 
