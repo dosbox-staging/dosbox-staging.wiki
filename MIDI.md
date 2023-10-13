@@ -124,7 +124,7 @@ _Recommended SoundFonts are with gaming in mind._
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
 | 4GMGSMT | 4 | Commercial, distributed by Creative | ❌ | ✔️ | ✔️
 | [VCGS4MV4] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ | ✔️
-| FluidR3        | 148 | custom (MIT-like) | ✔️ |  | 
+| FluidR3        | 148 | custom (MIT-like) | ✔️ |  | ✔️
 | [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | 
 | [HEDSound MT32/CM64L as SF2] | 494  | free for personal use  | ✔️ |  | 
 | [Cwadge's UHD3]              | 64   | missing license        | ✔️ |  | 
