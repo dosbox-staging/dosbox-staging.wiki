@@ -47,7 +47,9 @@ No. According to the [README]:
       DOSBox. AWE32 music is not emulated as you can use MPU-401 instead.
 ```
 
-Further reading and comments available in that [discussion](https://www.vogons.org/viewtopic.php?f=31&t=10705).
+Basically you can often get equivalent or better results by selecting SB16 for digital effects, and General MIDI for music, in the games sound setup. For General MIDI you typically will want to set `mididevice = fluidsynth` in your DOSBox config file and specify a suitable sound-font. See the [MIDI](../MIDI) page for more information.
+
+Further reading and comments available in this vogons forum [discussion](https://www.vogons.org/viewtopic.php?f=31&t=10705).
 
 ## `oplrate`, `gusrate`, and `tandyrate` are gone?
 
@@ -60,6 +62,7 @@ A console message will describe the version of ROM being used, for example:
 ```
 MT32: Initialized CM-32L/LAPC-I Control v1.02
 ```
+Or possibly easier, run the `mixer /listmidi` command from DOSBox Staging.
 
 [[Top]]
 
@@ -68,7 +71,10 @@ MT32: Initialized CM-32L/LAPC-I Control v1.02
 
 ### Where is the config file?
 
+The location of the default `dosbox-staging.conf` config file depends on the host OS and method of packaging.
+
 - **Linux**:  `~/.config/dosbox/`
+- **Linux Flatpak**: `~/.var/app/io.github.dosbox-staging/config/dosbox/`
 - **macOS**: `~/Library/Preferences/DOSBox/`
 - **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
@@ -76,7 +82,7 @@ Linux users can customize the parent (`.config/`) location by setting the `XDG_C
 
 ### Special Keys
 
-When running Dosbox-Staging, press any of the following key combinations below for their respective functions:
+When running DOSBox-Staging, press any of the following key combinations below for their respective functions:
 
 |      Key   | Description | 
 |     :---:    |     :---:  |   
@@ -95,19 +101,21 @@ When running Dosbox-Staging, press any of the following key combinations below f
 | Ctrl + F12| Speed up emulation. |
 | Alt + F12 | Unlock speed (turbo button / fast forward). |
 
-### How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?
+Additional keyboard shortcuts may be available, depending on the machine type being emulated. See the [Video Cards](../Video-cards) section for more details.
 
-You can adjust the number of CPU Cycles that Dosbox-Staging emulates per second in any of the following ways:
+### How Do I Adjust the CPU Cycle Count in the DOSBox Staging Config File?
+
+You can adjust the number of CPU Cycles that DOSBox Staging emulates per second in any of the following ways:
 
 1) Open your `dosbox-staging.conf`, scroll down to **[cpu]**, and change the number next to `cycles` to the number of CPU cycles you want to use.
 
 2) Open your `dosbox-staging.conf`, scroll down to **[autoexec]**, and type `cycles xxxxx`, replacing `xxxxx` with the number of CPU cycles you want to use.
 
-3) In the Dosbox-Staging command prompt, simply type `cycles xxxxx` and press Enter, replacing `xxxxx` with the number of CPU cycles you want to use. Note that if you do this from the Dosbox-Staging command prompt, and then you close Dosbox-Staging, you will have to adjust the cycles again when you open Dosbox-Staging again at a later time.
+3) At the DOSBox Staging command prompt, simply type `cycles xxxxx` and press Enter, replacing `xxxxx` with the number of CPU cycles you want to use. Note that if you do this from the DOSBox Staging command prompt, and then you close DOSBox Staging, you will have to adjust the cycles again when you open DOSBox Staging again at a later time.
 
 4) Adding the line `cycles xxxxx` in your game's [.bat file](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#introduction), replacing `xxxxx` with the number of CPU cycles you want to use.
 
-(Also, please be aware that the = sign is optional, so you can type either `cycles = xxxxx` or `cycles xxxxx` and Dosbox-Staging will recognize it regardless).
+(Also, please be aware that the = sign is optional, so you can type either `cycles = xxxxx` or `cycles xxxxx` and DOSBox Staging will recognize it regardless).
 
 Adjusting the CPU cycle count will be necessary for [CPU Speed Sensitive Games](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games) **that run too fast if the CPU Cycle count is set too high**, such as [Duke Nukem 2](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#duke-nukem-2).  
 
@@ -298,7 +306,7 @@ If you plan on using CD images (CUE / BIN, CUE / GOG, DAT / GOG file pairs, etc)
 
 ## Do Not Use Daemon Tools to Mount CD / Disc Images in Dosbox Staging
 
-**Do not mount CD / disc images in Dosbox Staging using Daemon Tools or other similar programs**. 
+**Do not mount CD / disc images in DOSBox Staging using Daemon Tools or other similar programs**. 
 
 Instead, use Dosbox Staging's [imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command **only**. 
 
