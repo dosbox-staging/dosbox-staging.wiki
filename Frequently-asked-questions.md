@@ -101,7 +101,7 @@ When running DOSBox-Staging, press any of the following key combinations below f
 | Ctrl + F12| Speed up emulation. |
 | Alt + F12 | Unlock speed (turbo button / fast forward). |
 
-Additional keyboard shortcuts may be available, depending on the machine type being emulated. See the [Video Cards](../Video-cards) section for more details.
+Additional keyboard shortcuts may be available, depending on the machine type being emulated. See the [Video Cards](Video-cards) section for more details.
 
 ### How Do I Adjust the CPU Cycle Count in the DOSBox Staging Config File?
 
