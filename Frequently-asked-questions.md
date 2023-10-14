@@ -259,7 +259,7 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 ## Keyboard shortcut not working in DOS application
 If a keyboard combination does not work in a DOS application, it is likely being caught either by DOSBox Staging or even earlier by the host operating system or window manager.
 
-First check if the keyboard shortcut is being caught by DOSBox Staging by checking the [keyboard mapper](../Keymapper). If this is the case, you can use the keyboard mapper to change or delete the mapping to resolve the conflict.
+First check if the keyboard shortcut is being caught by DOSBox Staging by checking the [keyboard mapper](Keymapper). If this is the case, you can use the keyboard mapper to change or delete the mapping to resolve the conflict.
 
 If it is not DOSBox Staging that is catching the keyboard shortcut, it is probably the host OS or window manager. For some host operating systems, such as Linux, you can typically change the keyboard shortcuts to prevent such clashes.
 
