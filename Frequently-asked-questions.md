@@ -47,7 +47,7 @@ No. According to the [README]:
       DOSBox. AWE32 music is not emulated as you can use MPU-401 instead.
 ```
 
-Basically you can often get equivalent or better results by selecting SB16 for digital effects, and General MIDI for music, in the games sound setup. For General MIDI you typically will want to set `mididevice = fluidsynth` in your DOSBox config file and specify a suitable sound-font. See the [MIDI](../MIDI) page for more information.
+Basically you can often get equivalent or better results by selecting SB16 for digital effects, and General MIDI for music, in the games sound setup. For General MIDI you typically will want to set `mididevice = fluidsynth` in your DOSBox config file and specify a suitable sound-font. See the [MIDI](MIDI) page for more information.
 
 Further reading and comments available in this vogons forum [discussion](https://www.vogons.org/viewtopic.php?f=31&t=10705).
 
