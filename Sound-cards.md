@@ -652,9 +652,11 @@ They only feature a DAC for playing (mostly short) sound samples and speech, and
 
 ## Covox Speech Thing
 
-This parallel port dongle was released in 1987. It features a 8-bit mono DAC. Although it can in theory do CD quality sound, the sampling rate is limited by a combination of the parallel-port speed and the speed of the CPU. There is no DMA support or buffering, so high sampling rates will require a high-speed CPU, and use a lot of CPU cycles which can not be used by the game for other purposes.
+This parallel port dongle was released in 1987. It features a 8-bit mono DAC. Although it could in theory approach CD quality sound, the sampling rate was limited by a combination of the parallel-port speed and the speed of the CPU. There is no DMA support or buffering, so high sampling rates will require a high-speed CPU, and use a lot of CPU cycles which can not be used by the game for other purposes.
 
-Various clones were produced, and magazines even featured schematics such that people could make their own. One clone that you may find mentioned in the configuration options of some French produced games is the **Intersound MDO**.
+Various clones were produced, and magazines even featured schematics such that people could make their own. One clone that you may find mentioned in the configuration options of games produced by French developer Coktel Vision, is the **Intersound MDO**.
+
+NOTE: Covox later released the "Covox Sound Master". This is an ISA card, and not compatible with the Covox Speech Thing.
 
 ## Disney Sound Source
 
