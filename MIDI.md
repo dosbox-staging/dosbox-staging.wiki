@@ -117,7 +117,7 @@ _All listed SoundFonts are "ok" for personal use. SoundFonts marked "Non-free" h
 
 _Recommended SoundFonts are with gaming in mind._
 
-_Roland GS is an extension to General MIDI used by a few games. More on [Wikipedia]_.(https://en.wikipedia.org/wiki/Roland_GS)
+_Roland GS is an extension to General MIDI used by a few games. More on [Wikipedia](https://en.wikipedia.org/wiki/Roland_GS)_.
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Roland GS
 |--                   | :---:     |--                                          | :---: |    :---:    |  :---:
