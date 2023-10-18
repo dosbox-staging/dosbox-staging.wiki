@@ -102,6 +102,7 @@
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 1](#wolfenstein-3d---spear-of-destiny-mission-pack-1)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge](#wolfenstein-3d---spear-of-destiny-mission-pack-3-ultimate-challenge)
+  - [Wolfenstein 3D Mod - Coming of the Storm](#wolfenstein-3d-mod---coming-of-the-storm)
   - [Wolfenstein 3D Mod - Project: Eisenritter](#wolfenstein-3d-mod---project-eisenritter)
   - [Wolfenstein 3D - Spear of Destiny Mod: Spear End of Destiny](#wolfenstein-3d---spear-of-destiny-mod-spear-end-of-destiny)
   - [Wolfenstein 3D - Spear of Destiny Mod: Spear Resurrection](#wolfenstein-3d---spear-of-destiny-mod-spear-resurrection)
@@ -2573,6 +2574,26 @@ SPEAR.EXE
 `cd SOD3` switches to the Spear of Destiny, Mission Pack 3: Ultimate Challenge game directory.
 
 `SPEAR.EXE` runs Spear of Destiny, Mission Pack 3: Ultimate Challenge itself.
+
+## Wolfenstein 3D Mod - Coming of the Storm
+
+1. Go [here](https://wolfenvault.areyep.com/tcsabc.html) and download **Coming of the Storm**.
+
+2. Extract the files into a folder called `cstorm` and copy the folder to your DOS games folder.
+
+3. Create a .bat file that contains the following commands:
+
+```
+c:
+cd cstorm
+CSTORM.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd cstorm` changes to the Coming of the Storm game folder.
+
+`CSTORM.EXE` runs Coming of the Storm itself. 
 
 ## Wolfenstein 3D Mod - Project: Eisenritter 
 
