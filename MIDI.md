@@ -121,7 +121,7 @@ _Roland GS is an extension to General MIDI used by a few games. More on [Wikiped
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Roland GS
 |--                   | :---:     |--                                          | :---: |    :---:    |  :---:
-| [GeneralUser]  | 31  | custom license    | ✔️ | ✔️ | ✔️
+| [GeneralUser GS]  | 31  | custom license    | ✔️ | ✔️ | ✔️
 | [FatBoy] ([FatBoy mirror]) | 316 | "free" for non-commercial use, share-alike | ❌ | ✔️ | ✔️
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
 | 4GMGSMT | 4 | Commercial, distributed by Creative | ❌ | ✔️ | ✔️
@@ -154,7 +154,7 @@ _Roland GS is an extension to General MIDI used by a few games. More on [Wikiped
 [Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
 [FatBoy]: https://fatboy.site/
 [FatBoy mirror]: https://web.archive.org/web/20220124174028/https://dl.fatboy.site/FatBoy-latest.7z
-[GeneralUser]: http://schristiancollins.com/generaluser.php
+[GeneralUser GS]: http://schristiancollins.com/generaluser.php
 [HEDSound MT32/CM64L as SF2]: https://www.hedsound.com/2019/06/mt32-cm64l-sf2-for-everyone.html
 [Musyng Kite]: https://www.kvraudio.com/forum/viewtopic.php?t=351893
 [OmegaGMGS2]: https://musescore.org/en/node/109371
