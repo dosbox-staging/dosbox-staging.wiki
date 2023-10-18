@@ -180,7 +180,7 @@ Below are comparison recordings of the **Star Wars: Dark Forces** intro music on
 |-------------------------------|------------
 | Roland SC-55 v1.21 (hardware) | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-sc-55-v1.21.mp3)
 | Creative 4GMGSMT              | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-creative-4gmgsmt.mp3)
-| [GeneralUser]                 | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-generaluser-gs.mp3)
+| [GeneralUser GS]                 | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-generaluser-gs.mp3)
 | FluidR3                       | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fluidr3-gm.mp3)
 | UHD3                          | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-uhd3.mp3)
 | [FatBoy]                      | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fatboy.mp3)
