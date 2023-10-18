@@ -2,6 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
+- [How Do I Create a .bat File?](#how-do-i-create-a-bat-file)
 - [Examples](#examples)
   - [Beneath a Steel Sky](#beneath-a-steel-sky)
   - [Bio Menace 1, 2, and 3](#bio-menace-1-2-and-3)
@@ -117,6 +118,22 @@
 Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) has a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are first parsed and then executed by [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM), the [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) for DOS.
 
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
+
+# How Do I Create a `.bat` File?
+
+1. Outside of Dosbox-Staging, open your text editor of choice, such as Notepad, Notepad++, TextEdit, etc.
+
+* If you are using a command line text editor, such as Gedit, Nano, Vim, etc, first make sure that the `.bat` extension is specified at the end of the file name before creating and opening the file. 
+
+2. Add the relevant DOS commands, **one command per line**, to the `.bat` file.
+
+3. Name your file and save it as a `.bat` file in your DOS games folder. 
+
+* **Note: The file extension must end in `.bat`**, *not* `.txt`, `.cfg`, or `.sh`.
+
+4. Open Dosbox-Staging and navigate to the DOS games folder that contains your `.bat` file(s).
+
+5. Type the name of the `.bat` file you want to run and press `Enter`.  
 
 # Examples
 
