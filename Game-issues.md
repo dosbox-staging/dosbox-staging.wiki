@@ -15,6 +15,7 @@
   - [Albion](#albion)
   - [Alpha Storm](#alpha-storm)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
+  - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
@@ -289,6 +290,58 @@ Should you have a black screen instead of the intro video (sound still plays fin
 ### Atlantis: The Lost Tales
 
 The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+
+[[Top]]
+
+---
+
+### Blake Stone: Aliens of Gold and Planet Strike
+
+**Keyboard and Mouse Setup**
+
+Unlike their FPS contemporaries (such as Wolfenstein 3D, Doom, Heretic, etc), both Blake Stone games strangely **hard-coded** many of the game inputs, unfortunately including the `W` and `S` keys among others, so they cannot be bound to forward or backward movement at all. In place of the `W` and `S` keys, the only other keys that can be bound are the `T` and `G` keys for forward and backward movement respectively.
+
+1. Open Dosbox-Staging and run either Blake Stone: Aliens of Gold or Blake Stone: Planet Strike.
+
+2. In the Main Menu, go to `Game Options`, then `Controls`, then `Customize Controls`.
+
+2. Change your key binds to the following:
+
+```
+Mouse Section
+
+Fire = B0 (left mouse button)
+Strafe = B1 (right mouse button)
+
+Keyboard Section
+
+Run = Space
+Open = Y
+Fwrd = T
+Bkwrd = G
+```
+
+**Blake Stone: Planet Strike - Area 8 Missing Detonator**
+
+1. Open Dosbox-Staging and run the following command in your Blake Stone: Planet Strike folder:
+
+* `bs_fire /POWERBALL`
+
+```
+POWERBALL - Enables debug keys. This also requires that you hold down the left and right shift keys 
+during the JAM Logo intro. Don't hold them down until the white letters start to appear. 
+Once the PC-13 screen is loaded, you can let go. You will hear a "ching" sound 
+during the intro when debug mode has been successfully enabled. The "ching" sound 
+will only happen if you have a sound card. If you have a PC speaker, you won't hear this.
+```
+
+2. Load your Area 8 saved game in the Planet Strike menu.
+
+3. Once you are in game, press the `Backspace` and `W` keys.
+
+4. You will see a level select window. Type in the number `8`, press `Enter`, and it will bring you to Area 9. 
+
+* Yes, pressing the number `8` will take you to Area 9. This is correct.
 
 [[Top]]
 
