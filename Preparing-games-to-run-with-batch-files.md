@@ -104,6 +104,7 @@
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge](#wolfenstein-3d---spear-of-destiny-mission-pack-3-ultimate-challenge)
   - [Wolfenstein 3D Mod - Coming of the Storm](#wolfenstein-3d-mod---coming-of-the-storm)
+  - [Wolfenstein 3D Mod - Operation: Heimzahlung](#wolfenstein-3d-mod---operation-heimzahlung)
   - [Wolfenstein 3D Mod - Project: Eisenritter](#wolfenstein-3d-mod---project-eisenritter)
   - [Wolfenstein 3D - Spear of Destiny Mod: Spear End of Destiny](#wolfenstein-3d---spear-of-destiny-mod-spear-end-of-destiny)
   - [Wolfenstein 3D - Spear of Destiny Mod: Spear Resurrection](#wolfenstein-3d---spear-of-destiny-mod-spear-resurrection)
@@ -2611,6 +2612,26 @@ CSTORM.EXE
 `cd cstorm` changes to the Coming of the Storm game folder.
 
 `CSTORM.EXE` runs Coming of the Storm itself. 
+
+## Wolfenstein 3D Mod - Operation: Heimzahlung
+
+1. Go [here](https://wolfenvault.areyep.com/tcsmno.html) and download **Operation: Heimzahlung**.
+
+2. Extract the files into a folder called `hzahlung` and copy that folder to your DOS games directory.
+
+3. Create a .bat file that contains the following commands:
+
+```
+c:
+cd hzahlung
+HZAHLUNG.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd hzahlung` switches to the Operation: Heimzahlung game folder.
+
+`HZAHLUNG.EXE` runs Operation: Heimzahlung itself.
 
 ## Wolfenstein 3D Mod - Project: Eisenritter 
 
