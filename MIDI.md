@@ -122,7 +122,7 @@ _Roland GS is an extension to General MIDI used by a few games. More on [Wikiped
 | Name                | Size (MiB) | License                                    | Free | Recommended | Roland GS
 |--                   | :---:     |--                                          | :---: |    :---:    |  :---:
 | [GeneralUser GS]  | 31  | custom license    | ✔️ | ✔️ | ✔️
-| [FatBoy] ([FatBoy mirror]) | 316 | "free" for non-commercial use, share-alike | ❌ | ✔️ | ✔️
+| [FatBoy] | 316 | "free" for non-commercial use, share-alike | ❌ | ✔️ | ✔️
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
 | [4GMGSMT] | 4 | Commercial, distributed by Creative | ❌ | ✔️ | ✔️
 | [VCGS4MV4] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ | ✔️
