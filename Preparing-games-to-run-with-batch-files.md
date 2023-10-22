@@ -1624,7 +1624,7 @@ sierra
 mixer fsynth 100 /noshow
 ```
 
-Leisure Suit Larry 6 (SVGA) doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After the game terminates we set FluidSynth back to run at default volume of 100 %. `/noshow` means `MIXER` volume is not shown each time the volume is changed.
+Leisure Suit Larry 6 (SVGA) doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After the game terminates we set FluidSynth back to run at default volume of 100 %. `/noshow` means the `MIXER` volume is not shown each time the volume is changed.
 
 ## Lemmings 1 
 
