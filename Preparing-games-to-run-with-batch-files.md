@@ -36,6 +36,8 @@
   - [Doom 2: Hell to Pay](#doom-2-hell-to-pay)
   - [Doom 2: Perdition's Gate](#doom-2-perditions-gate)
   - [Doom 2 Mod: Alien Vendetta](#doom-2-mod-alien-vendetta)
+  - [Doom 2 Mod: Memento Mori 1](#doom-1-mod-memento-mori-1)
+  - [Doom 2 Mod: Memento Mori 2](#doom-2-mod-memento-mori-2)
   - [DOS Benchmark Pack](#dos-benchmark-pack)
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
@@ -934,6 +936,72 @@ AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD
 `cd doom2` switches to the Doom 2 game folder.
 
 `AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD` runs Alien Vendetta itself via the `-file` switch which is used for loading custom levels into Doom 2. `AV.EXE` needs to be able to find `DOOM2.EXE` in order to run, so `AV.EXE` itself cannot be in the `wads` folder. `AV.DEH` adds custom level names to the Automap, and `AVMOVFIX.WAD` is a fix for demo recordings involving Alien Vendetta map 20.
+
+## Doom 1 Mod: Memento Mori 1
+
+1. Go to [IDGames](https://www.doomworld.com/idgames/themes/mm/mm_allup) and on the right where it says **Select a Download Mirror**, download **mm_allup.zip** to your Doom 2 folder `c:\doom2`.
+
+2. In your Doom 2 folder, create a new subfolder called `wads`. You will now have the folder `c:\doom2\wads\`.
+
+* [What Is a WAD File?](https://en.wikipedia.org/wiki/Doom_modding)
+
+3. Extract the zip file's contents to `c:\doom2\wads\`.
+
+4. Create a .bat file containing the following commands:
+
+```
+mouse_raw_input = true
+z:
+autotype -w 1 enter
+c:
+cd doom2
+DOOM2.EXE -file wads\MM.WAD wads\MMMUS.WAD
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w 1` waits 1 second (`-w 1`) before pressing `Enter`. This automates skipping past the `This version of Doom has been modified` message on game startup.
+
+`c:` changes to the C drive.
+
+`cd doom2` switches to the Doom 2 game folder.
+
+`DOOM2.EXE -file wads\MM.WAD wads\MMMUS.WAD ` runs Memento Mori 1 with custom music via the `-file` switch which is used for loading custom levels into Doom 2.
+
+## Doom 2 Mod: Memento Mori 2
+
+1. Go to [IDGames](https://www.doomworld.com/idgames/themes/mm/mm2) and on the right where it says **Select a Download Mirror**, download **mm2.zip** to your Doom 2 folder `c:\doom2`.
+
+2. In your Doom 2 folder, create a new subfolder called `wads`. You will now have the folder `c:\doom2\wads\`.
+
+* [What Is a WAD File?](https://en.wikipedia.org/wiki/Doom_modding)
+
+3. Extract the zip file's contents to `c:\doom2\wads\`.
+
+4. Create a .bat file containing the following commands:
+
+```
+mouse_raw_input = true
+z:
+autotype -w 1 enter
+c:
+cd doom2
+DOOM2.EXE -file wads\MM2.WAD wads\MM2MUS.WAD 
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w 1` waits 1 second (`-w 1`) before pressing `Enter`. This automates skipping past the `This version of Doom has been modified` message on game startup.
+
+`c:` changes to the C drive.
+
+`cd doom2` switches to the Doom 2 game folder.
+
+`DOOM2.EXE -file wads\MM2.WAD wads\MM2MUS.WAD` runs Memento Mori 2 with custom music via the `-file` switch which is used for loading custom levels into Doom 2.
 
 ## DOS Benchmark Pack
 
