@@ -113,7 +113,7 @@ $ find /usr -name '*fluidsynth*'
 
 Required for General MIDI playback. To put it simply, a SoundFont is a library of instrumental sound samples, instructions and parameters which, when loaded by a compatible synthesizer (either implemented in hardware or in software), will dramatically change the sound of MIDI output. It follows that your choice of SoundFont can have a noticeable impact on your classic video game experience.
 
-_All listed SoundFonts are "ok" for personal use. SoundFonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself._
+_SoundFonts marked "Non-free" have various usage limitations - check licensing info for the font to learn more; sometimes licensing info is embedded in the font file itself._
 
 _Recommended SoundFonts are with gaming in mind._
 
