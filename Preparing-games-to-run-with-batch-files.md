@@ -1522,75 +1522,99 @@ SIERRA.COM
 
 ## Leisure Suit Larry 1 (VGA)
 
-Note: This is for the **GOG release** of the **VGA version** of Leisure Suit Larry 1 (VGA): In the Land of the Lounge Lizards.
+Note: This is for the **GOG release** of the **VGA version** of Leisure Suit Larry 1 (VGA): In the Land of the Lounge Lizards. In this example game is configured to run with optimal Roland MT-32/CM-32L MIDI music.
 
 Note 2: Renaming the game folder to `larr1vga` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
 cd larr1vga
+config -set mididevice mt32
 SCIDHUV.EXE
+config -set mididevice fluidsynth
 ```
 
 `c:` changes to the C drive.
 
 `cd larr1vga` changes to the game folder for the **VGA version** of Leisure Suit Larry 1.
 
+`config -set mididevice mt32` changes to Roland MT-32/CM-32L MIDI.
+
 `SCIDHUV.EXE` runs Leisure Suit Larry 1 (VGA): In the Land of the Lounge Lizards itself.
+
+`config -set mididevice fluidsynth` changes back to FluidSynth MIDI after the game quits.
 
 ## Leisure Suit Larry 2
 
-Note: This is for the **GOG release** of Leisure Suit Larry 2: Looking For Love (In Several Wrong Places).
+Note: This is for the **GOG release** of Leisure Suit Larry 2: Looking For Love (In Several Wrong Places). In this example game is configured to run with optimal Roland MT-32/CM-32L MIDI music.
 
 Note 2: Renaming the game folder to `larry2` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
 cd larry2
+config -set mididevice mt32
 SCIV.EXE
+config -set mididevice fluidsynth
 ```
 
 `c:` changes to the C drive.
 
 `cd larry2` changes to the Leisure Suit Larry 2 game folder.
 
+`config -set mididevice mt32` changes to Roland MT-32/CM-32L MIDI.
+
 `SCIV.EXE` runs Leisure Suit Larry 2: Looking For Love (In Several Wrong Places) itself.
+
+`config -set mididevice fluidsynth` changes back to FluidSynth MIDI after the game quits.
 
 ## Leisure Suit Larry 3
 
-Note: This is for the **GOG release** of Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals!
+Note: This is for the **GOG release** of Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals! In this example game is configured to run with optimal Roland MT-32/CM-32L MIDI music.
 
 Note 2: Renaming the game folder to `larry3` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
 cd larry3
+config -set mididevice mt32
 SCIV.EXE
+config -set mididevice fluidsynth
 ```
 
 `c:` changes to the C drive.
 
 `cd larry3` changes to the Leisure Suit Larry 3 game folder.
 
+`config -set mididevice mt32` changes to Roland MT-32/CM-32L MIDI.
+
 `SCIV.EXE` runs Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals! itself.
+
+`config -set mididevice fluidsynth` changes back to FluidSynth MIDI after the game quits.
 
 ## Leisure Suit Larry 5
 
-Note: This is for the **GOG release** of Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work!
+Note: This is for the **GOG release** of Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work! In this example game is configured to run with optimal Roland MT-32/CM-32L MIDI music.
 
 Note 2: Renaming the game folder to `larry5` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
 cd larry5
+config -set mididevice mt32
 SCIDHUV.EXE
+config -set mididevice fluidsynth
 ```
 
 `c:` changes to the C drive.
 
 `cd larry5` changes to the Leisure Suit Larry 5 game folder.
 
+`config -set mididevice mt32` changes to Roland MT-32/CM-32L MIDI.
+
 `SCIDHUV.EXE` runs Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work! itself.
+
+`config -set mididevice fluidsynth` changes back to FluidSynth MIDI after the game quits.
 
 ## Leisure Suit Larry 6 (SVGA)
 
