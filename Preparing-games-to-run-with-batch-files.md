@@ -911,7 +911,9 @@ Note:  Whenever you run this .bat script, Perdition's Gate will display the mess
 
 3. Extract the zip file's contents to `c:\doom2\wads\`.
 
-4. Create a .bat file containing the following commands:
+4. Move the file `AV.EXE` into your `c:\doom2` folder.
+
+5. Create a .bat file containing the following commands:
 
 ```
 mouse_raw_input = true
@@ -919,7 +921,7 @@ z:
 autotype -w 1 enter
 c:
 cd doom2
-DOOM2.EXE -file wads\AV.WAD
+AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD
 ```
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
@@ -931,7 +933,7 @@ DOOM2.EXE -file wads\AV.WAD
 
 `cd doom2` switches to the Doom 2 game folder.
 
-`DOOM2.EXE -file wads\AV.WAD` runs Alien Vendetta itself via the `-file` switch which is used for loading custom levels into Doom 2. Having a separate folder for custom Doom 2 wads is recommended to avoid cluttering the main Doom 2 game folder with custom level files.
+`AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD` runs Alien Vendetta itself via the `-file` switch which is used for loading custom levels into Doom 2. `AV.EXE` needs to be able to find `DOOM2.EXE` in order to run, so `AV.EXE` itself cannot be in the `wads` folder. `AV.DEH` adds custom level names to the Automap, and `AVMOVFIX.WAD` is a fix for demo recordings involving Alien Vendetta map 20.
 
 ## DOS Benchmark Pack
 
