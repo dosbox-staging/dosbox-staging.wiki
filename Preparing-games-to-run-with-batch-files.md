@@ -36,7 +36,7 @@
   - [Doom 2: Hell to Pay](#doom-2-hell-to-pay)
   - [Doom 2: Perdition's Gate](#doom-2-perditions-gate)
   - [Doom 2 Mod: Alien Vendetta](#doom-2-mod-alien-vendetta)
-  - [Doom 2 Mod: Memento Mori 1](#doom-1-mod-memento-mori-1)
+  - [Doom 2 Mod: Memento Mori 1](#doom-2-mod-memento-mori-1)
   - [Doom 2 Mod: Memento Mori 2](#doom-2-mod-memento-mori-2)
   - [DOS Benchmark Pack](#dos-benchmark-pack)
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
@@ -937,7 +937,7 @@ AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD
 
 `AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD` runs Alien Vendetta itself via the `-file` switch which is used for loading custom levels into Doom 2. `AV.EXE` needs to be able to find `DOOM2.EXE` in order to run, so `AV.EXE` itself cannot be in the `wads` folder. `AV.DEH` adds custom level names to the Automap, and `AVMOVFIX.WAD` is a fix for demo recordings involving Alien Vendetta map 20.
 
-## Doom 1 Mod: Memento Mori 1
+## Doom 2 Mod: Memento Mori 1
 
 1. Go to [IDGames](https://www.doomworld.com/idgames/themes/mm/mm_allup) and on the right where it says **Select a Download Mirror**, download **mm_allup.zip** to your Doom 2 folder `c:\doom2`.
 
