@@ -153,7 +153,7 @@ _Roland GS is an extension to General MIDI used by a few games. More on [Wikiped
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
 [Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
-[FatBoy]: https://fatboy.site/
+[FatBoy]: https://web.archive.org/web/20220107160350/https://fatboy.site/
 [FatBoy mirror]: https://web.archive.org/web/20220124174028/https://dl.fatboy.site/FatBoy-latest.7z
 [GeneralUser GS]: http://schristiancollins.com/generaluser.php
 [HEDSound MT32/CM64L as SF2]: https://www.hedsound.com/2019/06/mt32-cm64l-sf2-for-everyone.html
