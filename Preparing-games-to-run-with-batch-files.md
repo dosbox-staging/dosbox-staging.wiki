@@ -35,6 +35,7 @@
   - [Doom 2: Hell on Earth](#doom-2-hell-on-earth)
   - [Doom 2: Hell to Pay](#doom-2-hell-to-pay)
   - [Doom 2: Perdition's Gate](#doom-2-perditions-gate)
+  - [Doom 2 Mod: Alien Vendetta](#doom-2-mod-alien-vendetta)
   - [DOS Benchmark Pack](#dos-benchmark-pack)
   - [Duke Nukem 1: Episodes 1, 2, and 3](#duke-nukem-1-episodes-1-2-and-3)
   - [Duke Nukem 2](#duke-nukem-2)
@@ -899,6 +900,38 @@ call PERDGATE.BAT
 `call PERDGATE.BAT` runs an additional .bat file that starts Perdition's Gate.
 
 Note:  Whenever you run this .bat script, Perdition's Gate will display the message `This version of Doom has been modified.` Ignore it and play the game as normal.
+
+## Doom 2 Mod: Alien Vendetta
+
+1. Go to [IDGames](https://www.doomworld.com/idgames/levels/doom2/megawads/av) and on the right where it says **Select a Download Mirror**, download **av.zip** to your Doom 2 folder `c:\doom2`.
+
+2. In your Doom 2 folder, create a new subfolder called `wads`. You will now have the folder `c:\doom2\wads\`.
+
+* [What Is a WAD File?](https://en.wikipedia.org/wiki/Doom_modding)
+
+3. Extract the zip file's contents to `c:\doom2\wads\`.
+
+4. Create a .bat file containing the following commands:
+
+```
+mouse_raw_input = true
+z:
+autotype -w 1 enter
+c:
+cd doom2
+DOOM2.EXE -file wads\AV.WAD
+```
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w 1` waits 1 second (`-w 1`) before pressing `Enter`. This automates skipping past the `This version of Doom has been modified` message on game startup.
+
+`c:` changes to the C drive.
+
+`cd doom2` switches to the Doom 2 game folder.
+
+`DOOM2.EXE -file wads\AV.WAD` runs Alien Vendetta itself via the `-file` switch which is used for loading custom levels into Doom 2. Having a separate folder for custom Doom 2 wads is recommended to avoid cluttering the main Doom 2 game folder with custom level files.
 
 ## DOS Benchmark Pack
 
