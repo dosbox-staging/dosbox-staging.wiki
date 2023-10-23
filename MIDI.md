@@ -122,7 +122,7 @@ _Roland GS is an extension to General MIDI used by a few games. More on [Wikiped
 | Name                | Size (MiB) | License                                    | Free | Recommended | Roland GS
 |--                   | :---:     |--                                          | :---: |    :---:    |  :---:
 | [GeneralUser GS]  | 31  | custom license    | ✔️ | ✔️ | ✔️
-| FluidR3        | 148 | custom (MIT-like) | ✔️ | ✔️ | ✔️
+| [FluidR3] | 148 | custom (MIT-like) | ✔️ | ✔️ | ✔️
 | [4GMGSMT] | 4 | Commercial, distributed by Creative | ❌ | ✔️ | ✔️
 | [VCGS4MV4] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ | ✔️
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
@@ -142,7 +142,7 @@ _Roland GS is an extension to General MIDI used by a few games. More on [Wikiped
 
 [arachno status]: https://repology.org/badge/tiny-repos/soundfont-arachno.svg
 [fatboy status]: https://repology.org/badge/tiny-repos/soundfont-fatboy.svg
-[fluidr3 status]: https://repology.org/badge/tiny-repos/fluid-soundfont.svg
+[FluidR3]: https://archive.org/details/fluidr3-gm-gs
 [generaluser status]: https://repology.org/badge/tiny-repos/generaluser-soundfont.svg
 [titanic status]: https://repology.org/badge/tiny-repos/soundfont-titanic.svg
 [toh status]: https://repology.org/badge/tiny-repos/soundfont-toh.svg
@@ -182,7 +182,7 @@ Below are comparison recordings of the **Star Wars: Dark Forces** intro music on
 | Roland SC-55 v1.21 (hardware) | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-sc-55-v1.21.mp3)
 | Creative [4GMGSMT]              | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-creative-4gmgsmt.mp3)
 | [GeneralUser GS]                 | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-generaluser-gs.mp3)
-| FluidR3                       | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fluidr3-gm.mp3)
+| [FluidR3]                       | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fluidr3-gm.mp3)
 | UHD3                          | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-uhd3.mp3)
 | [FatBoy]                      | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fatboy.mp3)
 | [Timbres of Heaven]           | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-timbres-of-heaven.mp3)
