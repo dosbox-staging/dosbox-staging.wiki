@@ -13,6 +13,7 @@
 
 **Game-Specific Issues and Fixes**
   - [Albion](#albion)
+  - [Alien Trilogy](#alien-trilogy)
   - [Alpha Storm](#alpha-storm)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
@@ -277,6 +278,14 @@ Finally, replace all instances of DOS4GW.EXE with DOS32a: rename the DOS32A.EXE 
 With those in place, run the game's setup.exe and select Gravis UltraSound for both music and sound effects, and the launch the game.
 
 Inside the game at the main menu, select options, and then set the music's volume to 100 and SFX's volume to 127 (full). This lets the music play at a comfortable ambient level.
+
+### Alien Trilogy
+
+**Alien Trilogy, Level 25 - How to Climb the Ramps**
+
+*Thanks to orderorder for this information.*
+
+To go up the ramps, you must press the `Shift` key to run.
 
 ### Alpha Storm
 
