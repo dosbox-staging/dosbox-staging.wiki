@@ -149,7 +149,7 @@ _Roland GS is an extension to General MIDI used by a few games. More on [Wikiped
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
 [4GMGSMT]: https://anttipeltola.eu/misc/files/4GMGSMT.txt
-[VCGS4MV4]: https://www.voicecrystal.com/sfengine.mv
+[VCGS4MV4]: https://www.voicecrystal.com/sf4mgm.htm
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
 [Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
