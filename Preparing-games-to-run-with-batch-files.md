@@ -106,6 +106,7 @@
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 1](#wolfenstein-3d---spear-of-destiny-mission-pack-1)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 3: Ultimate Challenge](#wolfenstein-3d---spear-of-destiny-mission-pack-3-ultimate-challenge)
+  - [Wolfenstein 3D Mod - Castle Totenkopf 1.2](#wolfenstein-3d-mod---castle-totenkopf-12)
   - [Wolfenstein 3D Mod - Coming of the Storm](#wolfenstein-3d-mod---coming-of-the-storm)
   - [Wolfenstein 3D Mod - Operation: Heimzahlung](#wolfenstein-3d-mod---operation-heimzahlung)
   - [Wolfenstein 3D Mod - Project: Eisenritter](#wolfenstein-3d-mod---project-eisenritter)
@@ -2719,6 +2720,26 @@ SPEAR.EXE
 `cd SOD3` switches to the Spear of Destiny, Mission Pack 3: Ultimate Challenge game directory.
 
 `SPEAR.EXE` runs Spear of Destiny, Mission Pack 3: Ultimate Challenge itself.
+
+## Wolfenstein 3D Mod - Castle Totenkopf 1.2
+
+1. Go [here](https://wolfenvault.areyep.com/tcsabc.html) and download **Castle Totenkopf 1.2**, *not* the SDL remake. (The SDL remake, which runs in Windows **only**, can be downloaded [here](https://www.mediafire.com/?hjwl59bvsu9qv)).
+
+2. Extract the files into a folder called `tkopfv12` and copy the folder to your DOS games folder.
+
+3. Create a .bat file that contains the following commands:
+
+```
+c:
+cd tkopfv12
+WOLF3D.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd tkopfv12` changes to the Castle Totenkopf 1.2 game folder.
+
+`WOLF3D.EXE` runs Castle Totenkopf 1.2 itself via the Wolfenstein 3D game executable.
 
 ## Wolfenstein 3D Mod - Coming of the Storm
 
