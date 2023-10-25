@@ -102,6 +102,7 @@
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
   - [Wacky Wheels](#wacky-wheels)
+  - [Wizball](#wizball)
   - [Wolfenstein 3D](#wolfenstein-3d)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 1](#wolfenstein-3d---spear-of-destiny-mission-pack-1)
   - [Wolfenstein 3D - Spear of Destiny, Mission Pack 2: Return to Danger](#wolfenstein-3d---spear-of-destiny-mission-pack-2-return-to-danger)
@@ -2652,6 +2653,57 @@ WW.EXE
 `cd wacky` changes to the Wacky Wheels game folder.
 
 `WW.EXE` runs Wacky Wheels itself.
+
+## Wizball
+
+```
+cycles = fixed 320
+core = normal
+xms = false
+ems = false
+umb = false
+machine = cga
+memsize = 1
+rate = 32000
+reverb = small
+chorus = light
+sbtype = none
+oplemu = none
+gus = false
+pcspeaker = impulse
+pcspeaker_filter = hpf 1 400 lpf 2 2500
+c:
+cd WIZBALL
+WIZBALL.EXE
+```
+
+`cycles = fixed 320` sets the number of instructions DOSBox tries to emulate each millisecond, in this case a **fixed** CPU Cycle count of 320 cycles per millisecond.
+
+`core = normal` sets the CPU core used in emulation to **normal**.  
+
+`xms = false`, `ems = false`, and `umb = false` disable any extended memory, expanded memory, or upper memory block features, since this game does not need very much RAM to run.
+
+`machine = cga` sets the type of machine that Dosbox Staging tries to emulate to [CGA (Wikipedia)](https://en.wikipedia.org/wiki/Color_Graphics_Adapter), the machine type best suited to run this game. 
+
+`memsize = 1` sets the amount of RAM available to the game to 1 MB.
+
+`rate = 32000` sets the mixer's sample rate to 32,000 samples per second.
+
+`reverb = small` enables reverb which adds a subtle sense of space to the game's sound and music.
+
+`chorus = light` enables a light chorus effect globally to add a sense of stereo movement to the sound. 
+
+`sbtype = none`, `oplemu = none`, and `gus = false` disable Soundblaster, OPL, and Gravis Ultrasound respectively. Wizball uses PC Speaker, therefore these sound systems are unneccessary here.
+
+`pcspeaker = impulse` changes the pcspeaker emulation from discrete to impulse. 
+
+`pcspeaker_filter = hpf 1 400 lpf 2 2500` sets high-pass and low-pass filter values respectively for PC speaker. The syntax of the command is `TYPE ORDER FREQUENCY`, so in the first half of the previous command, the `TYPE` is HPF, the `ORDER` is 1, and the `FREQUENCY` is 400 Hz. In the second half of the command, the `TYPE` is LPF, the `ORDER` is 2, and the `FREQUENCY` is 2500 Hz.
+
+`c:` changes to the C drive.
+
+`cd WIZBALL` switches to the Wizball game folder.
+
+`WIZBALL.EXE` runs Wizball itself.
 
 ## Wolfenstein 3D
 
