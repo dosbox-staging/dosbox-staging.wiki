@@ -54,6 +54,7 @@
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Witchaven I & II](#witchaven-i--ii)
+  - [Wizball](#wizball)
   - [Worms](#worms)
   - [Virtual Pool](#virtual-pool-stuttering-on-high-cycle-count)
 </details>
@@ -1233,6 +1234,41 @@ This `README.TXT` is a must-read as it also answers the question: _Why were thes
 If the video is playing like a slideshow you'll have to reconfigure your soundcard by running `SETUP.EXE`. When asked pick the **SoundBlaster Pro** instead of **SoundBlaster 16**. Save and exit. Video should now be smooth without any impact on the game.
 
 [[Top]]
+
+### Wizball
+
+In order to run Wizball in Dosbox-Staging with working title screen music, edit the following settings in your `dosbox-staging.conf` file accordingly:
+
+```ini
+[cpu]
+cycles = fixed 320
+core = normal
+
+[dos]
+xms = false
+ems = false
+umb = false
+
+[dosbox]
+machine = cga
+memsize = 1
+
+[mixer]
+rate = 32000
+reverb = small
+chorus = light
+
+[sblaster]
+sbtype = none
+oplemu = none
+
+[gus]
+gus = false
+
+[speaker]
+pcspeaker = impulse
+pcspeaker_filter = hpf 1 400 lpf 2 2500
+```
 
 ### Worms
 
