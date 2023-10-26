@@ -319,7 +319,7 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 
 ---
 
-[some games]: https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games#Games_that_falsely_claim_MT-32_compatibility
+[some games]: https://www.mobygames.com/attributes/attribute/572/
 [CDDA GUS & MIDI compatible games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [configuration files]: Config-file-examples
 [configuration directory]: Frequently-Asked-Questions#where-is-the-config-file
