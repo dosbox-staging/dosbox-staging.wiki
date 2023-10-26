@@ -117,7 +117,7 @@ _SoundFonts marked "Non-free" have various usage limitations - check licensing i
 
 _Recommended SoundFonts are with gaming in mind._
 
-_Roland GS is an extension to General MIDI used by a few games. More on [Wikipedia](https://en.wikipedia.org/wiki/Roland_GS)_.
+_Roland GS is an extension to General MIDI used by [some games]. More on [Wikipedia](https://en.wikipedia.org/wiki/Roland_GS)_.
 
 | Name                | Size (MiB) | License                                    | Free | Recommended | Roland GS
 |--                   | :---:     |--                                          | :---: |    :---:    |  :---:
@@ -319,6 +319,7 @@ MIXER: MT32 channel operating at 48000 Hz without resampling
 
 ---
 
+[some games]: https://www.vogonswiki.com/index.php/List_of_MT-32-compatible_computer_games#Games_that_falsely_claim_MT-32_compatibility
 [CDDA GUS & MIDI compatible games]: Games-with-CD-DA,-GUS-and-MIDI-audio
 [configuration files]: Config-file-examples
 [configuration directory]: Frequently-Asked-Questions#where-is-the-config-file
