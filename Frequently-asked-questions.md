@@ -31,6 +31,7 @@
   - [Translations](#translations)
   - [Where to find patch for a game?](#where-to-find-patch-for-a-game)
   - [Where to download Windows 32-bit binaries?](#where-to-download-windows-32-bit-binaries)
+  - [Enabling UTF-8 Support for Windows CMD](#enabling-utf-8-support-for-windows-cmd)
 
 </details>
 
@@ -367,6 +368,10 @@ Translations files are located under the `resources` directory.
 ## Where to download Windows 32-bit binaries?
 
 We include our Windows 32-bit binary download links on our GitHub [releases] page.
+
+## Enabling UTF-8 Support for Windows CMD
+
+Follow the instructions as shown at https://github.com/dosbox-staging/dosbox-staging/pull/3052#issuecomment-1782134730
 
 [[Top]]
 
