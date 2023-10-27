@@ -371,7 +371,7 @@ We include our Windows 32-bit binary download links on our GitHub [releases] pag
 
 ## Enabling UTF-8 Support for Windows CMD
 
-Follow the instructions as shown at https://github.com/dosbox-staging/dosbox-staging/pull/3052#issuecomment-1782134730
+Follow the instructions as shown at https://github.com/dosbox-staging/dosbox-staging/pull/3052#issuecomment-1782134730.
 
 [[Top]]
 
