@@ -151,7 +151,7 @@ Other games, such as [Perfect Assassin](https://github.com/dosbox-staging/dosbox
 
 (Chart is originally from https://dosbox-x.com/wiki/Guide%3ACPU-settings-in-DOSBox%E2%80%90X#_cycles.)
 
-## Advanced CPU Cycle Count Configuration:
+### Advanced CPU Cycle Count Configuration:
 
 Within your `dosbox-staging.conf` in the **[cpu]** section, the `cycles=auto` and `cycles=max` settings can be parameterized to have different startup defaults. 
 
