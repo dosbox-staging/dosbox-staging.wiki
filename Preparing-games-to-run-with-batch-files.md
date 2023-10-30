@@ -433,7 +433,7 @@ chex.exe
 
 ## Chex Quest 2
 
-Note: Chex Quest 2 is **freeware**. 
+Note 1: Chex Quest 2 is **freeware**. 
 
 Note 2: Chex Quest 2 **requires** a working installation of [Chex Quest 1](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#chex-quest-1) in order to run at all.
 
