@@ -16,6 +16,7 @@
   - [Catacomb Armageddon](#catacomb-armageddon)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
+  - [Chex Quest 1](#chex-quest-1)
   - [Colonization for Windows](#colonization-for-windows)
   - [Commander Keen 1, 2, and 3: Invasion of the Vorticons](#commander-keen-1-2-and-3-invasion-of-the-vorticons)
   - [Commander Keen 4 and 5: Goodbye, Galaxy!](#commander-keen-4-and-5-goodbye-galaxy)
@@ -398,6 +399,36 @@ chasm.exe
 `ctrloop.com` fixes the [CDDA-Audio-Not-Looping-Correctly Bug](https://www.vogons.org/viewtopic.php?p=225579#p225579) as described earlier.
 
 `chasm.exe` runs Chasm: The Rift itself.  
+
+## Chex Quest 1 
+
+Note 1: Chex Quest 1 is **freeware**.
+
+Note 2: Renaming the game folder from `Chexquest` to `chex1` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+Note 3: Make sure that you do **not** run `chex1.bat` in the Chex Quest 1 game folder because that .bat file refers to a non-existent `end.exe` file.
+
+1. Go to http://gallery.xboltz.net/downloads/#Chex_Quest_Compact and download **Chexquest.zip**.
+
+2. Extract the contents into a folder in your DOS games directory.  
+
+3. Open Dosbox-Staging and navigate to your `chex1` folder.
+
+4. Run `setup.exe` to configure your sound, music, and controls because **Chex Quest 1's sound and music are initially disabled, and the game's default controls are not WASD**.
+
+5. Create a .bat file that contains the following commands:
+
+```
+c:
+cd chex1
+chex.exe
+```
+
+`c:` changes to the C drive.
+
+`cd chex1` switches to the Chex Quest 1 game folder.
+
+`chex.exe` runs Chex Quest 1 itself. Again, make sure that you do **not** run `chex1.bat` in the game folder because that .bat file refers to a non-existent `end.exe` file.
 
 ## Colonization for Windows
 
