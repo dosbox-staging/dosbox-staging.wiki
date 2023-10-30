@@ -17,6 +17,7 @@
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chex Quest 1](#chex-quest-1)
+  - [Chex Quest 2](#chex-quest-2)
   - [Colonization for Windows](#colonization-for-windows)
   - [Commander Keen 1, 2, and 3: Invasion of the Vorticons](#commander-keen-1-2-and-3-invasion-of-the-vorticons)
   - [Commander Keen 4 and 5: Goodbye, Galaxy!](#commander-keen-4-and-5-goodbye-galaxy)
@@ -429,6 +430,32 @@ chex.exe
 `cd chex1` switches to the Chex Quest 1 game folder.
 
 `chex.exe` runs Chex Quest 1 itself. Again, make sure that you do **not** run `chex1.bat` in the game folder because that .bat file refers to a non-existent `end.exe` file.
+
+## Chex Quest 2
+
+Note: Chex Quest 2 is **freeware**. 
+
+Note 2: Chex Quest 2 **requires** a working installation of [Chex Quest 1](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#chex-quest-1) in order to run at all.
+
+Note 3: Unfortunately, the Chex Quest 2 installer located at http://gallery.xboltz.net/downloads/#Chex_Quest_2 does **not** run in either Dosbox (0.74-3, Staging, X, etc) or modern versions of Windows, so an alternative download link for Chex Quest 2 will be used below.
+
+1. Go to https://dosgames.com/game/chex-quest-2/ and download the **Original archive (chex2.zip, 2,085k) file**.
+
+2. Extract the contents of the zip file into your **`chex1` folder**.
+
+3. Create a .bat file that contains the following commands:
+
+```
+c:
+cd chex1
+call CHEX2.BAT
+```
+
+`c:` changes to the C drive.
+
+`cd chex1` switches to the Chex Quest 1 game folder.
+
+`call CHEX2.BAT` launches a batch file which runs Chex Quest 2 itself as an additional level pack for Chex Quest 1. If you look inside the .bat file, you will see that Chex Quest 1 and 2 are **Doom-engine** games, so both games use the `-file` parameter to load custom level WAD files.
 
 ## Colonization for Windows
 
