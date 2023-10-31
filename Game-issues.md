@@ -24,6 +24,7 @@
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
+  - [Duke Nukem 3D](#duke-nukem-3d)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [GTA/GTA "London"](#gta)
@@ -525,6 +526,23 @@ If 4500 CPU Cycles still make Duke Nukem 2 run too fast, adjust the number of CP
 [[Top]]
 
 ---
+### Duke Nukem 3D 
+
+**How to Enable Mouse Aiming or Mouselook**
+
+Note: This applies to all versions of Duke Nukem 3D and any subsequent mission packs, such as Duke It Out In DC, Duke Caribbean: Life's A Beach, and Nuclear Winter.
+
+1. Open Dosbox-Staging, navigate to your Duke Nukem 3D installation, and run Duke Nukem 3D.
+
+2. Start either a new or saved game from the main menu.
+
+3. Press the `u` key on your keyboard to enable mouse aiming.  You will see the following message at the top of the screen: `Mouse Aiming On`. 
+
+* Note: If you press `u` again, you will see the following message at the top of the screen: `Mouse Aiming Off`.
+
+[[Top]]
+---
+
 ### Fifa 96
 
 Should the game refuse to install on the hard drive (claiming there's not enough space or more generic error message) then make sure to **disable any EMS memory** by setting this parameter in your `.conf` file. Game will install without issue after setting that up.
