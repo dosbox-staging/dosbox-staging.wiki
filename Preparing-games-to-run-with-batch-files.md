@@ -1724,6 +1724,8 @@ config -set mididevice fluidsynth
 
 ## Leisure Suit Larry 5
 
+[Leisure Suit Larry creator Al Lowe - "Where Is Leisure Suit Larry 4: The Missing Floppies?"](http://allowe.com/games/larry/inside-stories/wheres-lsl4.html)
+
 Note: This is for the **GOG release** of Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work! In this example the game is configured to run with optimal Roland MT-32/CM-32L MIDI music.
 
 Note 2: Renaming the game folder to `larry5` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
