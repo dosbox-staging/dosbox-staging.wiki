@@ -2514,7 +2514,7 @@ In vesafound subroutine we execute the game and on game exit we switch our MIDI 
 
 Steve Meretzky's Spellcasting series is challenging to get to run in optimal sound settings with Sound Blaster audio and Roland MT-32/CM-32L music unless you've read the instruction manuals.
 
-Here's `.BAT` to get you going in no time with MIDI flips to jump from General MIDI/Roland GS to Roland MT-32/CM-32L and back:
+Here's `.BAT` files to get you going in no time with MIDI flips to jump from General MIDI/Roland GS to Roland MT-32/CM-32L and back:
 
 ### Spellcasting 101:
 
