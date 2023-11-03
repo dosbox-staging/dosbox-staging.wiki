@@ -2512,7 +2512,33 @@ In vesafound subroutine we execute the game and on game exit we switch our MIDI 
 
 ## Spellcasting 101, 201 and 301
 
-Lorem Ipsum
+Steve Meretzky's Spellcasting series is challenging to get to run in optimal sound settings with Sound Blaster audio and Roland MT-32/CM-32L music unless you've read the instruction manuals.
+
+Here's `.BAT` to get you going in no time with MIDI flips to jump from General MIDI/Roland GS to Roland MT-32/CM-32L and back:
+
+### Spellcasting 101:
+
+```
+config -set mididevice mt32
+S101 BLASTER 7 MT32 2
+config -set mididevice fluidsynth
+```
+
+### Spellcasting 201:
+
+```
+config -set mididevice mt32
+S201 BLASTER 7 220 MT32 2 330
+config -set mididevice fluidsynth
+```
+
+### Spellcasting 301:
+
+```
+config -set mididevice mt32
+S301 BLASTER 7 220 MT32 2 330
+config -set mididevice fluidsynth
+```
 
 ## Stargunner
 
