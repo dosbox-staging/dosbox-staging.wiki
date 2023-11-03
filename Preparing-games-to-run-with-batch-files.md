@@ -14,6 +14,7 @@
   - [Catacomb Abyss](#catacomb-abyss)
   - [Catacomb Apocalypse](#catacomb-apocalypse)
   - [Catacomb Armageddon](#catacomb-armageddon)
+  - [CD-Man](#cd-man)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chex Quest 1](#chex-quest-1)
@@ -321,6 +322,25 @@ CATARM.EXE
 `cd armagedd` switches to the Catacomb Armageddon game folder.
 
 `CATARM.EXE` runs Catacomb Armageddon.
+
+## CD-Man
+
+Note: CD-Man is a CPU speed sensitive game, so do **not** run CD-Man with `cycles = max` or the game will run **too fast.**
+
+```
+cycles = 4000
+c:
+cd cdman
+CD-MAN.EXE
+```
+
+`cycles = 4000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 4,000 CPU Cycles per millisecond.
+
+`c:` changes to the C drive.
+
+`cd cdman` switches to the CD-Man game folder.
+
+`CD-MAN.EXE` runs CD-Man itself.
 
 ## CHAMP Galagon
 
