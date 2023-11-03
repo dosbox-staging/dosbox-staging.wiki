@@ -96,6 +96,7 @@
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
   - [Space Quest 6](#space-quest-6)
+  - [Spellcasting 101, 201, and 301](#spellcasting-101-201-and-301)
   - [Stargunner](#stargunner)
   - [Strife: Quest for the Sigil (1996)](#strife-quest-for-the-sigil-1996)
   - [Supaplex](#supaplex)
@@ -2508,6 +2509,10 @@ config -set mididevice fluidsynth
 First we unmount previous disc image so Space Quest 6 disc image can be mounted and we mount Space Quest 6 CD-ROM disc image. We run CheckCD to check if game CD is inserted. We run vesatest to check if SVGA is supported on the system. Since SVGA is supported we run vesafound subroutine.
 
 In vesafound subroutine we execute the game and on game exit we switch our MIDI subsystem to Roland MT-32/CM-32L and after that we switch back to General MIDI/Roland GS to reinitialise our MIDI subsystem to a clean state.
+
+## Spellcasting 101, 201, and 301
+
+Lorem Ipsum
 
 ## Stargunner
 
