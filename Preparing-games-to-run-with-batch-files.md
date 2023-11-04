@@ -4,6 +4,7 @@
 - [Introduction](#introduction)
 - [How Do I Create a .bat File?](#how-do-i-create-a-bat-file)
 - [Examples](#examples)
+  - [Alien Carnage / Halloween Harry](#alien-carnage--halloween-harry)
   - [Beneath a Steel Sky](#beneath-a-steel-sky)
   - [Bio Menace 1, 2, and 3](#bio-menace-1-2-and-3)
   - [Blake Stone: Aliens of Gold](#blake-stone-aliens-of-gold)
@@ -148,6 +149,38 @@ To run batch files type for example `GAMEPREP.BAT` to execute it on command-line
 5. Type the name of the `.bat` file you want to run and press `Enter`.  
 
 # Examples
+
+## Alien Carnage / Halloween Harry
+
+Note: On May 24, 2007, Apogee released Alien Carnage / Halloween Harry as **freeware**.
+
+Note 2: Renaming the game folder from `acfreew` to `alicarn` to keep the folder name 8 characters or less per the DOS 8.3 file naming convention is recommended.
+
+1. Go to https://www.dosgames.com/game/alien-carnage/ and download **acfreew.zip**, *not* the beta version.
+
+2. Extract the contents of the zip file into a folder called `alicarn` in your DOS games folder.
+
+3. Open Dosbox-staging, navigate to your `alicarn` folder, and run the command `CARNAGE.EXE /c` to open the sound, music, and controls configuration menu.  Press the corresponding letter key for the option you want to configure.  For example, `s` for Soundblaster, `m` for Music, `k` for keyboard, etc.
+
+4. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z:
+autotype -w 4 -p 2 enter enter enter enter enter
+c:
+cd alicarn
+CARNAGE.EXE
+```
+
+`z:` switches to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w 4 -p 2 enter enter enter enter enter` waits 4 seconds (`-w 4`) before pressing the enter key 5 times at a pace of two seconds (`-p 2`) between each specified keystroke.  This automates skipping past the company logo, intro cutscenes, and title screen.
+
+`c:` changes to the C drive.
+
+`cd alicarn` switches to the Alien Carnage game directory.
+
+`CARNAGE.EXE` runs Alien Carnage / Halloween Harry itself.
 
 ## Beneath a Steel Sky
 
