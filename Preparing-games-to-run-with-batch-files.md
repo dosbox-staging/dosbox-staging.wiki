@@ -9,6 +9,7 @@
   - [Blake Stone: Aliens of Gold](#blake-stone-aliens-of-gold)
   - [Blake Stone: Planet Strike](#blake-stone-planet-strike)
   - [Blood](#blood)
+  - [Boppin](#boppin)
   - [Catacomb](#catacomb)
   - [Catacomb 3-D](#catacomb-3-d)
   - [Catacomb Abyss](#catacomb-abyss)
@@ -249,6 +250,22 @@ config -set "cycles=auto 12000 50%%"
 ```
 
 First we unmount previous disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
+
+## Boppin
+
+Note: In `SETUP.EXE`, the default sound card is **AWE-32**, so make sure to change it to **Soundblaster**. Additionally, after you configure Soundblaster in `SETUP.EXE`, select Soundblaster again, then press `Enter`, and you will return to the DOS prompt.
+
+```
+c:
+cd boppin
+BOPPIN.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd boppin` switches to the Boppin game folder.
+
+`BOPPIN.EXE` runs Boppin itself.
 
 ## Catacomb
 
