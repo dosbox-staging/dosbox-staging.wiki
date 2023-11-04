@@ -71,6 +71,7 @@
   - [Leisure Suit Larry 6 (SVGA)](#leisure-suit-larry-6-svga)
   - [Lemmings 1](#lemmings-1)
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
+  - [Lure of the Temptress](#lure-of-the-temptress)
   - [Major Stryker](#major-stryker)
   - [Mario Brothers VGA](#mario-brothers-vga)
   - [Mario Is Missing! CD Deluxe](#mario-is-missing-cd-deluxe)
@@ -1849,6 +1850,30 @@ L2.EXE
 `cd lem2` switches to the Lemmings 2: The Tribes game folder.
 
 `L2.EXE` runs Lemmings 2: The Tribes itself.
+
+## Lure of the Temptress
+
+Note: On April 1, 2003, Revolution Software released Lure of the Temptress as **freeware**.
+
+Note 2: Renaming the game folder from `luretempt` to `luretemp` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+1. Go to https://www.dosgames.com/game/lure-of-the-temptress and download **luretempt.zip**.
+
+2. Extract the contents of the zip file into a folder called `luretemp` in your DOS games folder.
+
+3. Create a .bat file with the following commands:
+
+```
+c:
+cd luretemp
+LURE.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd luretemp` switches to the Lure of the Temptress game folder.
+
+`LURE.EXE` runs Lure of the Temptress itself.
 
 ## Major Stryker
 
