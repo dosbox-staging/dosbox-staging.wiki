@@ -1457,6 +1457,18 @@ EX.EXE
 
 `EX.EXE` runs Exhumed / Powerslave itself. 
 
+**Fixing the Keyboard Input Mapping Bugs to Enable Proper Strafing and Crouching**
+
+1. Download the [EX / PS DeHacker](http://ctpax-cheater.losthost.org/htmldocs/pefs/expsdehk.zip) and extract its contents, **excluding the `SOURCES` folder**, to your `powslave` folder.
+
+2. Open Dosbox-Staging, navigate to your `powslave` folder, and run `EXPSDEHK.EXE`.
+
+3. In `EXPSDEHK.EXE`'s main menu, open the `HACKS SETUP` submenu, and place checkmarks on `Tweak Strafe Buttons Code` and `Fix C Key to Work Properly` by pressing `Enter`.
+
+4. Press `Escape` to return to the main menu, select `Save Settings and Exit`, and press `Enter`.
+
+5. If you previously mapped `A` and `D` to Strafe_Left and Strafe_Right respectively, you will now be able to strafe left and right with the `A` and `D` keys at normal speed and not in slow motion. If you previously mapped Crouch to the `C` key, you will also now be able to crouch normally, as opposed to before, where the game would not register the `C` keypress properly.
+
 ## Final Doom - The Plutonia Experiment
 
 ```
