@@ -1457,9 +1457,9 @@ EX.EXE
 
 `EX.EXE` runs Exhumed / Powerslave itself. 
 
-**Fixing the Keyboard Input Mapping Bugs to Enable Proper Strafing and Crouching**
+**Running the EX / PS DeHacker Tool to Fix Slow Strafing and Malfunctioning `C` Key Mapping**
 
-1. Download the [EX / PS DeHacker](http://ctpax-cheater.losthost.org/htmldocs/pefs/expsdehk.zip) and extract its contents, **excluding the `SOURCES` folder**, to your `powslave` folder.
+1. Download the [EX / PS DeHacker](http://ctpax-cheater.losthost.org/htmldocs/pefs/expsdehk.zip) zip file and extract its contents, **excluding the `SOURCES` folder**, to your `powslave` folder.
 
 2. Open Dosbox-Staging, navigate to your `powslave` folder, and run `EXPSDEHK.EXE`.
 
