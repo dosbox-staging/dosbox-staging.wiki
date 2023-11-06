@@ -1400,7 +1400,7 @@ call DUNE.BAT
 
 `z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) and [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) commands are located.
 
-`imgmount d path\to\dune.iso -t cdrom` imgmounts the Dune CD ISO file. If the ISO is not mounted, the game will not run at all.
+`imgmount d path\to\dune.iso -t cdrom` imgmounts the Dune CD ISO file. Replace **path\to\dune.iso** with the location on your system. If the ISO is not mounted, the game will not run at all.
 
 `autotype -w 5 esc` waits 5 seconds (`-w 5`) before pressing the `Escape` key. This automates skipping the intro cutscenes and then brings you in-game immediately.
 
