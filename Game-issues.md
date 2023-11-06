@@ -17,6 +17,7 @@
   - [Alpha Storm](#alpha-storm)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
+  - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
@@ -353,6 +354,22 @@ will only happen if you have a sound card. If you have a PC speaker, you won't h
 4. You will see a level select window. Type in the number `8`, press `Enter`, and it will bring you to Area 9. 
 
 * Yes, pressing the number `8` will take you to Area 9. This is correct.
+
+[[Top]]
+
+---
+
+### Blood
+
+Per [this github issue](https://github.com/dosbox-staging/dosbox-staging/issues/3097), when you set the resolution to **640x400** and start an episode that begins with a cutscene, the aspect correction stops working in-game. This is a game bug, but **not** a Dosbox-Staging bug.
+
+To avoid running into this unusual issue, set the resolution to any one of the following:
+
+```
+640x480
+800x600
+1024x768
+```
 
 [[Top]]
 
