@@ -1381,7 +1381,7 @@ Note 2: In order for Dune's installer to properly detect Adlib Gold, you will ne
 
 13. In your mounted C drive, navigate to the newly created `DUNECD` folder, and run `DUNE.BAT` to start the game.
 
-For subsequent playthroughs, create a .bat file that contains the following commands.
+For subsequent playthroughs, create a .bat file that contains the following commands:
 
 ```
 sbtype = sb16
