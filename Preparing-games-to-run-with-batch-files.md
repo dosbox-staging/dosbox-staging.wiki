@@ -49,6 +49,7 @@
   - [Duke Nukem 3D: Atomic Edition](#duke-nukem-3d-atomic-edition)
   - [Duke Nukem 3D: Duke It Out In DC and Duke Caribbean - Life's A Beach](#duke-nukem-3d-duke-it-out-in-dc-and-duke-caribbean---lifes-a-beach)
   - [Duke Nukem 3D: Nuclear Winter](#duke-nukem-3d-nuclear-winter)
+  - [Dune (1992)](#dune-1992)
   - [Epic Pinball](#epic-pinball)
   - [Exhumed / Powerslave](#exhumed--powerslave-1996)
   - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
@@ -1341,6 +1342,75 @@ call NWINTER.BAT
 `cd duke3d` switches to your Duke Nukem 3D game folder.
 
 `call NWINTER.BAT` runs an additional .bat script that launches Duke Nukem 3D: Nuclear Winter itself.
+
+## Dune (1992)
+
+**Important: Dune's CD must be physically inserted, mounted, or imagemounted, or the game will not run at all.**
+
+Note 1: Additionally, the game itself is located on the CD-ROM, but the installer will not copy it to the C drive at all, making you run it from the D drive.
+
+Note 2: In order for Dune's installer to properly detect Adlib Gold, you will need to do the following:
+
+1. Open Dosbox-Staging.
+
+2. **Type `sbtype = sb16` and press `Enter`, then type `oplmode = opl3gold` and press `Enter`.**
+
+* **If these two settings are not specified, the installer will **not** be able to detect the Adlib Gold card.**
+
+3. Imgmount the Dune ISO file as your D drive: `imgmount d path\to\dune.iso -t cdrom`.
+
+4. Navigate to your D drive.
+
+5. Type `install` and press `Enter`.
+
+6. Select `I want to start a new installation` and press `Enter`.
+
+7. Select `Change language and configuration` and press `Enter`, then press `Y` for `Yes`.
+
+8. For the question `Do you want an automatic test?`, press `Y` for `Yes`.
+
+* The installer will then display all of the hardware that it has detected.
+
+9. For the question `Is this correct?`, press `N` for `No`.
+
+10. Select `Music`, then change the sound card to `Adlib Gold` and save your changes. 
+
+11. Now when the installer asks `Is this correct?`, press **`Y`** for `Yes`.
+
+12. The installer will tell you that the settings have been configured, so press `Enter` to return to the Dosbox Staging prompt.
+
+13. In your mounted C drive, navigate to the newly created `DUNECD` folder, and run `DUNE.BAT` to start the game.
+
+For subsequent playthroughs, create a .bat file that contains the following commands.
+
+```
+sbtype = sb16
+oplmode = opl3gold
+z:
+imgmount d path\to\dune.iso -t cdrom
+autotype -w 5 esc
+c:
+cd dunecd
+call DUNE.BAT
+```
+
+`sbtype = sb16` sets the Sound Blaster type to Sound Blaster 16.
+
+`oplmode = opl3gold` sets the OPL mode to Adlib Gold surround sound mode for [Dosbox Staging 0.79 and beyond](https://dosbox-staging.github.io/downloads/release-notes/0.79.0/#adlib-gold-surround-module-emulation). Dune is the **only** game that makes use of this sound card.
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) and [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) commands are located.
+
+`imgmount d path\to\dune.iso -t cdrom` imgmounts the Dune CD ISO file. If the ISO is not mounted, the game will not run at all.
+
+`autotype -w 5 esc` waits 5 seconds (`-w 5`) before pressing the `Escape` key. This automates skipping the intro cutscenes and then brings you in-game immediately.
+
+`c:` changes to the C drive.
+
+`cd dunecd` switches to the Dune game folder.
+
+`call DUNE.BAT` runs a .bat file that launches Dune from the imgmounted ISO image on the D drive.
+
+Tip: Dune's in-game Mixer Panel allows you to control music and speech volume/balance as well as subtitles. Available languages are American, English, Français, Deutsch, Italiano, Español, and Fremen. Yes, you are reading that correctly: there are two **separate** language options for American and English.
 
 ## Epic Pinball
 
