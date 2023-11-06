@@ -57,6 +57,7 @@
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hexen: Deathkings of the Dark Citadel](#hexen-deathkings-of-the-dark-citadel)
   - [Hocus Pocus](#hocus-pocus)
+  - [Hostage: Rescue Mission](#hostage-rescue-mission)
   - [Hoyle Casino](#hoyle-casino)
   - [If It Moves, Shoot It!](#if-it-moves-shoot-it)
   - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
@@ -1542,6 +1543,47 @@ call HOCUSG.BAT
 `cd hocus` switches to the Hocus Pocus game directory.
 
 `call HOCUSG.BAT` runs the game's own specially configured batch file to initialize the Gravis UltraSound sound card and load Hocus Pocus itself. 
+
+## Hostage: Rescue Mission
+
+```
+machine = ega
+cycles = 500
+xms = false
+ems = false
+umb = false
+pcspeaker = impluse
+tandy = on
+z:
+autotype -w 1 f2 enter
+c:
+cd hostager
+HOSTAGE.COM
+```
+
+`machine = ega` sets the machine that Dosbox-Staging tries to emulate to [Enhanced Graphics Adaptor](https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter).
+
+`cycles = 500` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 500 CPU Cycles per millisecond. Per [this Vogons post](https://www.vogons.org/viewtopic.php?p=1202653#p1202653), 500 CPU Cycles per millisecond reduce the flicker in the intro sequence substantially.
+
+`xms = false` disables the [Extended Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Extended_memory).
+
+`ems = false` disables the [Expanded Memory Specification](https://www.vogonswiki.com/index.php/DOS_memory_management#Expanded_memory).
+
+`umb = false` disables the [Upper Memory Blocks](https://www.vogonswiki.com/index.php/DOS_memory_management#Upper_memory).
+
+`pcspeaker = impluse` changes the pcspeaker emulation from discrete to impulse.
+
+`tandy = on` enables Tandy Sound System emulation.
+
+`z:` switches to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w 1 f2 enter` waits 1 second (`-w 1`) before typing the `F2` and `Enter` keys.  This automates pressing `F2` to select EGA mode and pressing `Enter` to bypass the error message about a missing floppy disk.
+
+`c:` changes to the C drive.
+
+`cd hostager` changes to the Hostage: Rescue Mission game folder.
+
+`HOSTAGE.COM` runs Hostage: Rescue Mission itself. Please be aware that `.COM` files are another type of **game executable file**, so this will **not** open a webpage in Dosbox-Staging.
 
 ## Hoyle Casino
 
