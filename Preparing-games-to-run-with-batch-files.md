@@ -1365,7 +1365,7 @@ Note 2: In order for Dune's installer to properly detect Adlib Gold, you will ne
 
 6. Select `I want to start a new installation` and press `Enter`.
 
-7. Select `Change language and configuration` and press `Enter`, then press `Y` for `Yes`.
+7. Select `Change language and configuration` and press `Enter`.
 
 8. For the question `Do you want an automatic test?`, press `Y` for `Yes`.
 
