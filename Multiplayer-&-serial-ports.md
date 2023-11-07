@@ -6,6 +6,7 @@
   - [Host](#host)
   - [Client](#client)
 - [Game specific tweaks for multiplayer](#game-specific-tweaks-for-multiplayer)
+  - [Wacky Wheels](#wacky-wheels)
 - [Serial ports](#serial-ports)
   - [Defaults](#defaults)
   - [Examples](#examples)
@@ -73,7 +74,9 @@ In this final screen before connection is established and players enter the game
 
 # Game specific tweaks for multiplayer
 
-Lorem Ipsum
+## Wacky Wheels
+
+Wacky Wheels needs the Interbyte delay set to 1 in the Setup in order to work.
 
 # Serial ports
 
