@@ -51,7 +51,7 @@
   - [Duke Nukem 3D: Nuclear Winter](#duke-nukem-3d-nuclear-winter)
   - [Dune (1992)](#dune-1992)
   - [Epic Pinball](#epic-pinball)
-  - [Exhumed / Powerslave](#exhumed--powerslave-1996)
+  - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
   - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
