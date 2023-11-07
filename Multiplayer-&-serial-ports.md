@@ -5,7 +5,7 @@
 - [Multiplayer](#multiplayer)
   - [Host](#host)
   - [Client](#client)
-- [Game specific tweaks for multiplayer](#game-specific-tweaks-for-multiplayer])
+- [Game specific tweaks for multiplayer](#game-specific-tweaks-for-multiplayer)
 - [Serial ports](#serial-ports)
   - [Defaults](#defaults)
   - [Examples](#examples)
