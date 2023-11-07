@@ -26,6 +26,7 @@
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
   - [Duke Nukem 3D](#duke-nukem-3d)
+  - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [GTA/GTA "London"](#gta)
@@ -556,6 +557,27 @@ Note: This applies to all versions of Duke Nukem 3D and any subsequent mission p
 3. Press the `u` key on your keyboard to enable mouse aiming.  You will see the following message at the top of the screen: `Mouse Aiming On`. 
 
 * Note: If you press `u` again, you will see the following message at the top of the screen: `Mouse Aiming Off`.
+
+[[Top]]
+
+---
+
+### Exhumed / Powerslave (1996)
+
+Note: To configure sound, music, and controls for Exhumed / Powerslave, you must run **`MENU.EXE`** which is this game's equivalent of the `SETUP.EXE` file for most other DOS games.  
+
+**Running the EX / PS DeHacker Tool to Fix Slow Strafing and Malfunctioning `C` Key Mapping**
+
+1. Download the [EX / PS DeHacker](http://ctpax-cheater.losthost.org/htmldocs/pefs/expsdehk.zip) zip file and extract its contents, **excluding the `SOURCES` folder**, to your `powslave` folder.
+
+2. Open Dosbox-Staging, navigate to your `powslave` folder, and run `EXPSDEHK.EXE`.
+
+3. In `EXPSDEHK.EXE`'s main menu, open the `HACKS SETUP` submenu, and place checkmarks on `Tweak Strafe Buttons Code` and `Fix C Key to Work Properly` by pressing `Enter`.
+
+4. Press `Escape` to return to the main menu, select `Save Settings and Exit`, and press `Enter`.
+
+5. If you previously mapped `A` and `D` to Strafe_Left and Strafe_Right respectively, you will now be able to strafe left and right with the `A` and `D` keys at normal speed and not in slow motion. If you previously mapped Crouch to the `C` key, you will also now be able to crouch normally, as opposed to before, where the game would not register the `C` keypress properly.
+
 
 [[Top]]
 
