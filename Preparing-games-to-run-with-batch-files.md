@@ -1436,6 +1436,8 @@ Note: This is for the **GOG Release** of Exhumed / Powerslave (1996).
 
 Note 2: Renaming the game folder to `powslave` is recommended to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
 
+Note 3: To configure sound, music, and controls for Exhumed / Powerslave, you must run **`MENU.EXE`** which is this game's equivalent of the `SETUP.EXE` file for most other DOS games.  
+
 ```
 z:
 imgmount d path\to\powslave\game.ins -t cdrom
