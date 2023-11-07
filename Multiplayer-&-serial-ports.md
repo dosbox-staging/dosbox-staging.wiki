@@ -5,7 +5,7 @@
 - [Multiplayer](#multiplayer)
   - [Host](#host)
   - [Client](#client)
-- [Game specific fixes for multiplayer](#game-specific-tweaks-for-multiplayer)
+- [Game specific fixes for multiplayer](#game-specific-fixes-for-multiplayer)
   - [Wacky Wheels](#wacky-wheels)
 - [Serial ports](#serial-ports)
   - [Defaults](#defaults)
