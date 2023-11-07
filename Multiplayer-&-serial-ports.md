@@ -5,6 +5,7 @@
 - [Multiplayer](#multiplayer)
   - [Host](#host)
   - [Client](#client)
+- [Game specific tweaks for multiplayer](#game-specific-tweaks-for-multiplayer])
 - [Serial ports](#serial-ports)
   - [Defaults](#defaults)
   - [Examples](#examples)
@@ -69,6 +70,10 @@ We're using Jane's ATF: Advanced Tactical Fighters as an example. Games usually 
 ![atf2]
 
 In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs. Select `Call` and wait for connection to be established.
+
+# Game specific tweaks for multiplayer
+
+Lorem Ipsum
 
 # Serial ports
 
