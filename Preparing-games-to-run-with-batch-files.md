@@ -66,6 +66,7 @@
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Ken's Labyrinth](#kens-labyrinth)
+  - [King's Quest VII](#kings-quest-vii)
   - [Leisure Suit Larry 1](#leisure-suit-larry-1)
   - [Leisure Suit Larry 1 (VGA)](#leisure-suit-larry-1-vga)
   - [Leisure Suit Larry 2](#leisure-suit-larry-2)
@@ -1829,6 +1830,10 @@ KENSBFIX.EXE
 `cd kenslab` switches to the Ken's Labyrinth game folder.
 
 `KENSBFIX.EXE` runs Ken's Labyrinth itself and fixes the issue with Sound Blaster crashing the game.
+
+## King's Quest VII
+
+Lorem Ipsum
 
 ## Leisure Suit Larry 1
 
