@@ -66,7 +66,7 @@
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
   - [Ken's Labyrinth](#kens-labyrinth)
-  - [King's Quest VII](#kings-quest-vii)
+  - [King's Quest 7](#kings-quest-7)
   - [Leisure Suit Larry 1](#leisure-suit-larry-1)
   - [Leisure Suit Larry 1 (VGA)](#leisure-suit-larry-1-vga)
   - [Leisure Suit Larry 2](#leisure-suit-larry-2)
@@ -1831,7 +1831,7 @@ KENSBFIX.EXE
 
 `KENSBFIX.EXE` runs Ken's Labyrinth itself and fixes the issue with Sound Blaster crashing the game.
 
-## King's Quest VII
+## King's Quest 7
 
 ```
 mixer fsynth 50 /noshow         
@@ -1839,7 +1839,7 @@ sierra.exe
 mixer fsynth 100 /noshow
 ```
 
-King's Quest VII doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After the game terminates we set FluidSynth back to run at default volume of 100 %. `/noshow` means the `MIXER` volume is not shown each time the volume is changed.
+King's Quest 7 doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After the game terminates we set FluidSynth back to run at default volume of 100 %. `/noshow` means the `MIXER` volume is not shown each time the volume is changed.
 
 ## Leisure Suit Larry 1
 
