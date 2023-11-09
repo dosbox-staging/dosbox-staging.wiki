@@ -2,7 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [How Do I Create a .bat File?](#how-do-i-create-a-bat-file)
+- [How Do I Create a `.BAT` File?](#how-do-i-create-a-bat-file)
 - [Examples](#examples)
   - [Alien Carnage / Halloween Harry](#alien-carnage--halloween-harry)
   - [Beneath a Steel Sky](#beneath-a-steel-sky)
@@ -135,21 +135,21 @@ Every IBM PC compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating syste
 
 To run batch files type for example `GAMEPREP.BAT` to execute it on command-line interpreter. We're mostly focusing on preparing games to run with batch files requiring minimum user effort by showing examples in this article.
 
-# How Do I Create a `.bat` File?
+# How Do I Create a `.BAT` File?
 
 1. Outside of Dosbox-Staging, open your text editor of choice, such as Notepad, Notepad++, TextEdit, etc.
 
-* If you are using a command line text editor, such as Gedit, Nano, Vim, etc, first make sure that the `.bat` extension is specified at the end of the file name before creating and opening the file. 
+* If you are using a command line text editor, such as Gedit, Nano, Vim, etc, first make sure that the `.BAT` extension is specified at the end of the file name before creating and opening the file. 
 
-2. Add the relevant DOS commands, **one command per line**, to the `.bat` file.
+2. Add the relevant DOS commands, **one command per line**, to the `.BAT` file.
 
-3. Name your file and save it as a `.bat` file in your DOS games folder. 
+3. Name your file and save it as a `.BAT` file in your DOS games folder. 
 
 * **Note: The file extension must end in `.bat`**, *not* `.txt`, `.cfg`, or `.sh`.
 
-4. Open Dosbox-Staging and navigate to the DOS games folder that contains your `.bat` file(s).
+4. Open Dosbox-Staging and navigate to the DOS games folder that contains your `.BAT` file(s).
 
-5. Type the name of the `.bat` file you want to run and press `Enter`.  
+5. Type the name of the `.BAT` file you want to run and press `Enter`.  
 
 # Examples
 
