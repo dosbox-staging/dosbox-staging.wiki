@@ -22,6 +22,7 @@
   - [Chex Quest 1](#chex-quest-1)
   - [Chex Quest 2](#chex-quest-2)
   - [Colonization for Windows](#colonization-for-windows)
+  - [Command & Conquer (1995)](#command--conquer-1995)
   - [Commander Keen 1, 2, and 3: Invasion of the Vorticons](#commander-keen-1-2-and-3-invasion-of-the-vorticons)
   - [Commander Keen 4 and 5: Goodbye, Galaxy!](#commander-keen-4-and-5-goodbye-galaxy)
   - [Commander Keen 6: Aliens Ate My Babysitter!](#commander-keen-6-aliens-ate-my-babysitter)
@@ -541,6 +542,32 @@ win colonize.exe
 ```
 
 First we unmount previous CD-ROM disc image so Colonization for Windows disc image can be mounted and we mount Colonization for Windows CD-ROM disc image. When we execute `WIN COLONIZE.EXE` Windows will start and automatically run Colonization for Windows for us without having to browse around Program Manager to find and click the game icon.
+
+## Command & Conquer (1995)
+
+Note 1: Command & Conquer (1995) was released as **freeware** in 2007.  You can download disc image 1 of 2, the GDI CD, [here](https://cnc-comm.com/command-and-conquer/downloads/the-game/gdi-disc-dos) and disc image 2 of 2, the NOD CD, [here](https://cnc-comm.com/command-and-conquer/downloads/the-game/nod-disc-dos).  
+
+Note 2: GDI stands for the **fictional** [Global Defense Initiative](https://cnc.fandom.com/wiki/Global_Defense_Initiative), while the [Brotherhood of Nod](https://cnc.fandom.com/wiki/Brotherhood_of_Nod) is the GDI's **fictional** nemesis.
+
+Note 3: Command & Conquer (1995) supports the use of **multiple CD-ROM drives**. Having both CD-ROM disc images imgmounted ensures that the game will never ask you to swap discs.
+
+```
+imgmount d path\to\DOSCNC_GDI.iso -t cdrom
+imgmount e path\to\DOSCNC_Nod.iso -t cdrom
+c:
+cd comcon
+C&C.EXE
+```
+
+`imgmount d path\to\DOSCNC_GDI.iso -t cdrom` imgmounts the *first* of two CD-ROM disc images that C&C **requires** in order to run as your D drive. 
+
+`imgmount e path\to\DOSCNC_Nod.iso -t cdrom` imgmounts the *second* of two CD-ROM disc imagesthat C&C **requires** in order to run as your E drive.
+
+`c:` changes to the C drive.
+
+`cd comcon` changes to the Command & Conquer game folder.
+
+`C&C.EXE` runs Command & Conquer itself.
 
 ## Commander Keen 1, 2, and 3: Invasion of the Vorticons
 
