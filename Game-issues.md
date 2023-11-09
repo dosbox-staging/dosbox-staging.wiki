@@ -1136,6 +1136,23 @@ Also make sure that in UltraISO under the File System tab's **ISO 9660 FileName 
 
 To edit the Abstract File line using [AnyBurn Free Portable](http://www.anyburn.com/download.php), go to **Edit Image File**, select your image file, press **Next**, then press the **Advanced** button. Under the **General** tab, click on **More Labels**, then edit the **Abstract ID** accordingly for the version of Pro Pinball that are you using.
 
+#### Smoother playback at 60 Hz
+
+If you notice the ball stuttering, consider running Pro Pinball at 60 Hz with these game-specific conf settings:
+
+```inin
+[dosbox]
+memsize = 32
+vmemsize = 8
+dos_rate = 60
+
+[cpu]
+cycles = 120000
+```
+
+https://github.com/dosbox-staging/dosbox-staging/assets/1557255/35682ed2-bb46-4c07-a3ea-a19d1a9ce088
+
+
 [[Top]]
 
 ---
