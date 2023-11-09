@@ -561,7 +561,7 @@ C&C.EXE
 
 `imgmount d path\to\DOSCNC_GDI.iso -t cdrom` imgmounts the *first* of two CD-ROM disc images that C&C **requires** in order to run as your D drive. 
 
-`imgmount e path\to\DOSCNC_Nod.iso -t cdrom` imgmounts the *second* of two CD-ROM disc imagesthat C&C **requires** in order to run as your E drive.
+`imgmount e path\to\DOSCNC_Nod.iso -t cdrom` imgmounts the *second* of two CD-ROM disc images that C&C **requires** in order to run as your E drive.
 
 `c:` changes to the C drive.
 
