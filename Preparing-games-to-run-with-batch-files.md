@@ -1955,7 +1955,7 @@ config -set mididevice fluidsynth
 
 ```
 mixer fsynth 50 /noshow         
-sierra          
+sierra.exe          
 mixer fsynth 100 /noshow
 ```
 
