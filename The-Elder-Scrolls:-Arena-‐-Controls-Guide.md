@@ -1,3 +1,24 @@
+<details>
+<summary>Table of index (click to expand)</summary>
+
+- [Keyboard Controls](#keyboard-controls)
+- [Mouse Controls](#mouse-controls)
+  - [General Mouse Controls](#general-mouse-controls)
+  - [When Mouse Cursor Is an Arrow](#when-mouse-cursor-is-an-arrow)
+  - [When Mouse Cursor Is a Sword](#when-mouse-cursor-is-a-sword)
+  - [When Mouse Cursor Is an X](#when-mouse-cursor-is-an-x)
+  - [Mouse In Character / Equipment Sheet](#mouse-in-character--equipment-sheet)
+- [On-Screen Buttons](#on-screen-buttons)
+  - [Crossed Swords Icon - Attack Mode](#crossed-swords-icon--attack-mode)
+  - [Sunburst Icon - Cast Mode](#sunburst-icon--cast-mode)
+  - [Fingers Picking Gold Icon - Steal Mode](#fingers-picking-gold-icon--steal-mode)
+  - [Hand Grabbing Icon - Use Mode](#hand-grabbing-icon--use-mode)
+  - [Snake Staff Icon - Player Status](#snake-staff-icon--player-status)
+  - [Parchment with Lines Icon - Logbook](#parchment-with-lines-icon--logbook)
+  - [Campire Icon - Camp](#campfire-icon--camp)
+  - [Automap Icon - Automap / Continental Map](#automap-icon--automapcontinental-map)
+</details>
+
 # The Elder Scrolls: Arena - Controls Guide
 
 The Elder Scrolls: Arena (TESA) uses both keyboard and mouse controls together. This guide paraphrases the control scheme information from TESA's game manual and consolidates it into one guide so that people do not have to read the entire game manual to learn the game's controls.
