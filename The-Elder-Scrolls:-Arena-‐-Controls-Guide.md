@@ -81,6 +81,8 @@ When your mouse cursor is X-shaped and you click the right mouse button on a mon
 
 ### Mouse In Character / Equipment Sheet
 
+Press either `F1` or click on your character's face to open the Character / Equipment Sheet.
+
 The In-Game Character / Equipment Sheet shows your character's stats on page 1 and your inventory of weapons, armor, and items on page 2. On page 1, press the `Next Page` button to go to page 2 in order to view your inventory to be able to equip your character and use items.
 
 Left click equips the item if your character class can use it. 
