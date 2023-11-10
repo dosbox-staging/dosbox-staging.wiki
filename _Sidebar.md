@@ -56,3 +56,4 @@
 ### Misc
 * [DOSBox forks](DOSBox-forks)
 * [Sourceports of classic FPS games](Sourceport-links-of-classic-DOS-first-person-shooters)
+* [The Elder Scrolls: Arena - Controls Guide](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)
