@@ -258,6 +258,8 @@ BS_AOG.EXE
 
 `BS_AOG.EXE` runs Blake Stone: Aliens of Gold itself.
 
+Unforunately, you cannot use a full WASD keyboard configuration for Blake Stone: Aliens of Gold, so please visit the [Blake Stone - Game Issues page](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#blake-stone-aliens-of-gold-and-planet-strike) for a possible workaround.
+
 ## Blake Stone: Planet Strike
 
 Note: This is for the **GOG Release** of Blake Stone: Planet Strike.
@@ -275,6 +277,8 @@ BS_FIRE.EXE
 `cd blkplan` switches to the Blake Stone: Planet Strike game folder.
 
 `BS_FIRE.EXE` runs Blake Stone: Planet Strike itself.
+
+Unforunately, you cannot use a full WASD keyboard configuration for Blake Stone: Planet Strike, so please visit the [Blake Stone - Game Issues page](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#blake-stone-aliens-of-gold-and-planet-strike) for a possible workaround.
 
 Also, please be aware of the [Area 8 - "Missing Detonator" Bug](https://www.gog.com/forum/blake_stone_series/blake_stone_planet_strike_area_8_no_detonator_workaround) so that you do not find yourself stuck on Area 8.
 
