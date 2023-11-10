@@ -559,9 +559,9 @@ cd comcon
 C&C.EXE
 ```
 
-`imgmount d path\to\DOSCNC_GDI.iso -t cdrom` imgmounts the *first* of two CD-ROM disc images that C&C **requires** in order to run as your D drive. 
+`imgmount d path\to\DOSCNC_GDI.iso -t cdrom` imgmounts the *first* of two CD-ROM disc images, that C&C **requires** in order to run, as your D drive. Replace **path\to\DOSCNC_GDI.iso** with the specific location of the iso file on your system.
 
-`imgmount e path\to\DOSCNC_Nod.iso -t cdrom` imgmounts the *second* of two CD-ROM disc images that C&C **requires** in order to run as your E drive.
+`imgmount e path\to\DOSCNC_Nod.iso -t cdrom` imgmounts the *second* of two CD-ROM disc images, that C&C **requires** in order to run, as your E drive. Replace **path\to\DOSCNC_Nod.iso** with the specific location of the iso file on your system.
 
 `c:` changes to the C drive.
 
