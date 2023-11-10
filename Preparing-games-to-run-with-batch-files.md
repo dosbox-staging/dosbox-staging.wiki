@@ -557,12 +557,14 @@ Note 2: GDI stands for the **fictional** [Global Defense Initiative](https://cnc
 Note 3: Command & Conquer (1995) supports the use of **multiple CD-ROM drives**. Having both CD-ROM disc images imgmounted ensures that the game will never ask you to swap discs.
 
 ```
+z:
 imgmount d path\to\DOSCNC_GDI.iso -t cdrom
 imgmount e path\to\DOSCNC_Nod.iso -t cdrom
 c:
 cd comcon
 C&C.EXE
 ```
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
 
 `imgmount d path\to\DOSCNC_GDI.iso -t cdrom` imgmounts the *first* of two CD-ROM disc images, that C&C **requires** in order to run, as your D drive. Replace **path\to\DOSCNC_GDI.iso** with the specific location of the iso file on your system.
 
