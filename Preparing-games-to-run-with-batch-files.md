@@ -105,6 +105,7 @@
   - [Space Quest 6](#space-quest-6)
   - [Spellcasting 101, 201 and 301](#spellcasting-101-201-and-301)
   - [Stargunner](#stargunner)
+  - [Star Wars: Dark Forces](#star-wars-dark-forces)
   - [Strife: Quest for the Sigil (1996)](#strife-quest-for-the-sigil-1996)
   - [Supaplex](#supaplex)
   - [Super 3D Noah's Ark](#super-3d-noahs-ark)
@@ -2804,6 +2805,34 @@ stargun.exe /logo- /intro-
 `stargun.exe /logo- /intro-` runs Stargunner itself, skipping the Apogee Logo (`/logo-`) and intro animation (`/intro-`). Combined with the above autotype command, you will reach the game menu without any manual keypresses.
 
 Tip: If you run `stargun.exe /?` at the Dosbox-Staging command prompt, there are additional video options that can be enabled or disabled as well.
+
+## Star Wars: Dark Forces
+
+Note 1: This is for the **GOG Release** of Star Wars: Dark Forces.
+
+Note 2: The GOG Release does not include a BIN / CUE file pair to satisfy the game's CD Check on startup. 
+
+1. Since the GOG release does not include a BIN / CUE file pair, you will need to follow [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-tricks#star-wars-dark-forces-cd-check---gog-release) to configure Star Wars: Dark Forces to run in Dosbox-Staging.
+
+2. Create a .bat file that contains the following commands:
+
+```
+z:
+mount d c:\dosgames\dark -t cdrom
+c:
+cd dark
+dark.exe
+```
+
+`z:` switches to the Z drive which is where the Mount command is located.
+
+`mount d c:\dosgames\dark -t cdrom` **mounts the Dark Forces game folder itself as a CD-ROM** with drive letter D to satisfy Star Wars: Dark Forces' CD check on startup.
+
+`c:` changes to the C drive.
+
+`cd dark` switches to the Star Wars: Dark Forces game folder. Notice how the Dark Forces game folder is mounted **twice**: once as the CD-ROM drive with drive letter D and once as a hard drive with drive letter C.
+
+`dark.exe` runs Star Wars: Dark Forces itself.
 
 ## Strife: Quest for the Sigil (1996)
 
