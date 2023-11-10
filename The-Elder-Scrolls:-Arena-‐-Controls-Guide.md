@@ -61,6 +61,7 @@ S = Status of character
 
 U = Use
 
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ## Mouse Controls
 
@@ -76,6 +77,7 @@ When your mouse cursor is X-shaped and you right-click on an object, you will id
 
 Right-clicking (without any other mouse keys pressed) will cause you to jump.
 
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### When Mouse Cursor Is An Arrow:
 
@@ -83,10 +85,13 @@ When your mouse cursor is arrow-shaped, you can move in the arrow's direction by
 
 The further towards the top, bottom, sides, or edges of the screen your arrow goes, the faster you will move.
 
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### When Mouse Cursor Is a Sword:
 
 When the arrow is a sword, you can click on icons in the walk-around menu. 
+
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### When Mouse Cursor Is an X:
 
@@ -99,10 +104,11 @@ When your mouse cursor is X-shaped and you click the left mouse button on treasu
 
 When your mouse cursor is X-shaped and you click the right mouse button on a monster or door, you will identify the monster or store. If the door belongs to an equipment store, pressing the right mouse button will show the name of the equipment store, placing that name in your automap for future reference.
 
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Mouse In Character / Equipment Sheet
 
-Press either `F1` or click on your character's face to open the Character / Equipment Sheet.
+Press either `F1` or left-click on your character's face to open the Character / Equipment Sheet.
 
 The In-Game Character / Equipment Sheet shows your character's stats on page 1 and your inventory of weapons, armor, and items on page 2. On page 1, press the `Next Page` button to go to page 2 in order to view your inventory to be able to equip your character and use items.
 
@@ -126,9 +132,9 @@ Magic items that are unidentified are displayed in cyan.
 
 Equipped magic items that are unidentified are displayed in bright cyan.
 
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ## On-Screen Buttons
-
 
 ### Crossed Swords Icon — Attack Mode
 
@@ -142,7 +148,7 @@ The J key allows you jump, while Shift + J performs a standing long jump.
 
 Click on this icon again to sheath your weapon.
 
-
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Sunburst Icon — Cast Mode
 
@@ -152,8 +158,7 @@ In the spellbook, select the spell to be cast as well as the spell's target.
 
 After casting a spell, you can recast it by right clicking the icon again, assuming you have enough remaining spell points to do so.
 
-
-
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Fingers picking gold icon — Steal Mode
 
@@ -167,8 +172,7 @@ If the target is a chest, door, or other barrier, you will try to unlock it.
 
 If you try any of the above actions in a city, be vigilant of guards because you may attract their attention which you obviously will not want.
 
-
-
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Hand grabbing icon — Use Mode
 
@@ -178,8 +182,7 @@ Select the desired item and follow any relevant instructions involving the item 
 
 Note: You can only use an item from the 3D walk-around menu. You must use a healing potion from here and not the character sheet.
 
-
-
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Snake-staff icon — Player Status
 
@@ -190,8 +193,7 @@ at the present location.
 
 Other displayed information can include your present condition, health, spells presently affecting you and presently active spells.
 
-
-
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Parchment with lines icon — Logbook
 
@@ -203,6 +205,8 @@ You can easily manage your promises and priorities via this logbook.
 However, you can only record 16 quests at a time and the logbook itself removes the oldest entry. As a result, you will only see 16 entries here.  
 
 If you do not want to lose any entries that you deem really important, print out the logbook periodically. ‘Getting quests’ for further details.
+
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Campfire icon — Camp
 
@@ -218,7 +222,7 @@ Where you sleep directly affects how great your healing is.
 
 If you sleep in better and more expensive accomodations, you will heal faster per hour.
 
-
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
 
 ### Automap icon — Automap/Continental Map
 
@@ -236,6 +240,8 @@ To center the map on your location, left click the center of the map.
 
 As a note, any locations that are marked automatically by the automap, (ie not by you) will be left of the first character in the sentence. Therefore an inn that is marked on your automap will be to the left of the first character in its name.
 
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
+
 #### Right clicking Map icon:
 
 Right click the Automap icon to display the Continental Map, which allows you to travel to other cities, towns, or villages. 
@@ -244,3 +250,4 @@ You can travel to another place from anywhere outside in the world of Tamriel.
 
 However, you have to exit an interior first to travel to another city.
 
+[[Top](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)]
