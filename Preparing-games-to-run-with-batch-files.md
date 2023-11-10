@@ -3315,6 +3315,7 @@ WR3.EXE
 
 # See also
 
+* [IBM PC](https://en.wikipedia.org/wiki/IBM_Personal_Computer) — Wikipedia
 * [DOS](https://en.wikipedia.org/wiki/DOS) — Wikipedia
 * [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) — Wikipedia
 * [Batch file](https://en.wikipedia.org/wiki/Batch_file) — Wikipedia
