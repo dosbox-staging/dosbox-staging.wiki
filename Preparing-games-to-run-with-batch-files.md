@@ -2944,6 +2944,8 @@ call arena.bat
 
 `call arena.bat` launches an additional batch script that runs The Elder Scrolls: Arena itself.
 
+Tip: For a consolidated guide on The Elder Scrolls: Arena's controls, please read [The Elder Scrolls: Arena - Controls Guide (Dosbox-Staging Wiki)](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide).
+
 ## The Elder Scrolls: Daggerfall
 
 Note: This is for the **GOG Release** of The Elder Scrolls: Daggerfall.
