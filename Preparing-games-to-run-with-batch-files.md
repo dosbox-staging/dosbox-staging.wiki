@@ -135,7 +135,7 @@
 
 Every [IBM PC](https://en.wikipedia.org/wiki/IBM_Personal_Computer) compatible [DOS](https://en.wikipedia.org/wiki/DOS) operating system such as [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) has a handy batch scripting feature to automate user actions from their initial release. [Batch files](https://en.wikipedia.org/wiki/Batch_file) exist in filename extension `.BAT` files and are first parsed and then executed by [COMMAND.COM](https://en.wikipedia.org/wiki/COMMAND.COM), the [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) for DOS.
 
-To run batch files type for example `GAMEPREP.BAT` and hit the `↵ Return` key to execute it on the command-line interpreter. We're mostly focusing on showing examples in this article on how to prepare the games to run with batch files helping to make running games effortless.
+To run batch files type for example `GAMEPREP.BAT` and hit the `↵ Return` key to execute it on the command-line interpreter. We're mostly focusing on showing examples in this article on how to prepare the games to run with batch files helping to make running games in DOSBox Staging like less of a chore.
 
 # How Do I Create a `.BAT` File?
 
