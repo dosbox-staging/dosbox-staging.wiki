@@ -26,6 +26,7 @@
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
   - [Duke Nukem 3D](#duke-nukem-3d)
+  - [Elder Scrolls Adventures: Redguard (1998)](#elder-scrolls-adventures-redguard-1998)
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
@@ -562,7 +563,7 @@ Note: This applies to all versions of Duke Nukem 3D and any subsequent mission p
 
 ---
 
-### Elder Scrolls Adventures: Redguard
+### Elder Scrolls Adventures: Redguard (1998)
 
 For the non-3dfx version, use the following conf settings to avoid crashing at the start when your ship docks:
 
