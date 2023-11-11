@@ -562,6 +562,29 @@ Note: This applies to all versions of Duke Nukem 3D and any subsequent mission p
 
 ---
 
+### Elder Scrolls Adventures: Redguard
+
+For the non-3dfx version, use the following conf settings to avoid crashing at the start when your ship docks:
+
+```ini
+[dosbox]
+memsize = 63
+
+[cpu]
+core = dynamic
+cycles = 120000
+
+[dos]
+xms = false
+ems = false
+umb = false
+```
+
+
+[[Top]]
+
+---
+
 ### Exhumed / Powerslave (1996)
 
 Note: To configure sound, music, and controls for Exhumed / Powerslave, you must run **`MENU.EXE`** which is this game's equivalent of the `SETUP.EXE` file for most other DOS games.  
