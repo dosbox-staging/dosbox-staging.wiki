@@ -14,6 +14,7 @@
 - [Star Wars: Dark Forces' CD Check - GOG Release](#star-wars-dark-forces-cd-check---gog-release)
 - [Ultima Underworld I & II - Fixing Mouse Movement Issues](#ultima-underworld-i--ii---fixing-mouse-movement-issues)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
+- [Prevent macOS from intercepting DOS keystrokes](#prevent-macos-from-intercepting-dos-keystrokes)
 
 </details>
 
@@ -681,6 +682,33 @@ For further information on how to use the `touch` command's `-d` or `-t` switche
 To read the same documentation at the Bash prompt, run `man touch` or `info touch` accordingly.
 
 Windows users will need to read [this](https://www.winhelponline.com/blog/change-accessed-modified-created-file-date-timestamp-windows/) and change all three timestamps, (Created, Modified, and Accessed), to the above date.
+
+[[Top]]
+
+---
+# Prevent macOS from intercepting DOS keystrokes
+
+macOS's default system hotkeys often conflict with DOS controls, making playing most games nearly impossible.
+
+For example: simply holding the left-arrow and tapping Ctrl ("running left and then jumping") will cause macOS to hide current window and show the desktop.
+
+To fix this, disable all the hotkeys except for F13, F14, and F15:
+
+![Screen Shot 2023-11-11 at 11 12 21 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/71ee7878-b261-46f8-be78-e1772226f89d)
+
+![Screen Shot 2023-11-11 at 11 12 31 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/0645edf3-cd84-4e94-a4ba-d7061106c4d1)
+
+![Screen Shot 2023-11-11 at 11 12 37 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/a60657da-3731-4c7c-85c5-877346bd4331)
+
+![Screen Shot 2023-11-11 at 11 12 44 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/8636b971-d7ac-4d9c-aa08-521eb0dbcf18)
+
+![Screen Shot 2023-11-11 at 11 12 49 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/a16518b2-27d5-40ff-8d5b-5c85a4aaa676)
+
+![Screen Shot 2023-11-11 at 11 12 52 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/d9a0b0e6-d5b3-460a-aebf-e72b72c64b56)
+
+![Screen Shot 2023-11-11 at 11 12 57 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/cb38c5e1-d59b-4d98-b3a9-c3a5c09e8f6c)
+
+![Screen Shot 2023-11-11 at 11 13 00 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/702f5218-ae01-4e10-8957-b989c4549ff0)
 
 [[Top]]
 
