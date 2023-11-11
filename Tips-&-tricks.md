@@ -690,7 +690,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 
 macOS's default system hotkeys often conflict with DOS controls, making playing most games nearly impossible.
 
-For example: simply holding the left-arrow and tapping Ctrl ("running left and then jumping") will cause macOS to hide current window and show the desktop.
+For example: simply holding the left-arrow and tapping Ctrl ("running left and then jumping") will cause macOS to hide the DOSBox Staging window and show the desktop.
 
 To fix this, disable all the hotkeys except for F13, F14, and F15:
 
