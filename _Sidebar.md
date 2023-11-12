@@ -10,6 +10,7 @@
 * [Getting started](Getting-started)
 * [Config file examples](Config-file-examples)
 * [Instant launch](Instant-launch)
+* [Joysticks and Gamepads](Joysticks)
 * [Keymapper](Keymapper)
 * [Dual-mouse gaming](Dual-mouse-gaming)
 * [Multiplayer & serial ports](multiplayer-&-serial-ports)
