@@ -1,6 +1,7 @@
 <details>
 <summary>Table of index (click to expand)</summary>
 
+- [Introduction](#introduction)
 - [Keyboard Controls](#keyboard-controls)
 - [Mouse Controls](#mouse-controls)
   - [General Mouse Controls](#general-mouse-controls)
@@ -17,7 +18,12 @@
   - [Parchment with Lines Icon - Logbook](#parchment-with-lines-icon--logbook)
   - [Campire Icon - Camp](#campfire-icon--camp)
   - [Automap Icon - Automap / Continental Map](#automap-icon--automapcontinental-map)
+
 </details>
+
+# Introduction
+
+Some DOS games have fairly complex control mechanics to the point its easier to explain them here than referring to game owners manual.
 
 # The Elder Scrolls: Arena - Controls Guide
 
