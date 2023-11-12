@@ -15,6 +15,7 @@
 - [Ultima Underworld I & II - Fixing Mouse Movement Issues](#ultima-underworld-i--ii---fixing-mouse-movement-issues)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 - [Prevent macOS from intercepting DOS keystrokes](#prevent-macos-from-intercepting-dos-keystrokes)
+- [Force Touch Bar and media keys to operate as function keys when using DOSBox Staging on macOS](#force-touch-bar-and-media-keys-to-operate-as-function-keys-when-using-dosbox-staging-on-macos)
 
 </details>
 
@@ -712,6 +713,17 @@ To fix this, disable all the hotkeys except for F13, F14, and F15:
 
 [[Top]]
 
+# Force Touch Bar and media keys to operate as function keys when using DOSBox Staging on macOS
+
+_New feature in upcoming DOSBox Staging 0.81_
+
+Add DOSBox Staging into macOS Settings/Keyboard/Shortcuts/Function Keys and now Touch Bar operates as function keys when using DOSBox Staging. This functionality can be enabled for normal keyboards by downloading [Fluor for macOS (github.com)](https://github.com/Pyroh/Fluor/releases).
+
+<img width="780" alt="Screenshot 2023-06-02 at 10 48 10" src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/ba80012c-92e9-4665-a55d-30e7c535933b">
+
+
+
+[[Top]]
 ---
 [80s Synthwave Mix]: https://www.youtube.com/watch?v=0QKQlf8r7ls
 [`autoexec` section]: Get-Started#autoexec-section
