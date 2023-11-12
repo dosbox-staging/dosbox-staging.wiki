@@ -1127,6 +1127,18 @@ Version 1.3 installer works without issues.
 ### Privateer 2
 Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
 
+**Disabling the CD Check and Completely Avoiding Disc Swapping**
+
+*Thanks to Lin Kuei Ominae for this information* (https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
+
+1. You can copy all cds into a subfolder on your HDD (e.g. `C:\PRIV` as the main install directory and `C:\PRIV\P2Dcds` as the subfolder for the CDs)
+2. Copy one cd after another in the `P2Dcds` folder and overwrite existing files (only the movies folder should expand)
+3. Then set the CD-path in `dark.cfg` to this subfolder and you don't need a CD-drive anymore. 
+4. You can then open in `P2Dcds` the file `cd.dat` in a text editor and set "1" for CD1, "2" for CD2 and "3" for CD3. 
+5. As an alternative for constant `cd.dat` editing, you can also open the `movies.iff` file in a hex editor and change there in front of each movie the 0x01, 0x02 or 0x03 into a 0x00. This way it's unimportant which CD is set in `cd.dat` and P2D never asks again for a certain cd as all movies are together present in the subfolder (also good if you want to create a privateer 2 dvd) 
+
+In place of step 5, you can simply download an already hex-modified `movies.iff` by Lin Kuei Ominae from [here](https://download.wcnews.com/files/p2/MOVIES.iff) into your Privateer 2 game directory, overwriting the original `movies.iff` file.
+
 [[Top]]
 
 ---
