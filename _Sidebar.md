@@ -56,4 +56,4 @@
 * [DOSBox forks](DOSBox-forks)
 * [Sourceports of classic FPS games](Sourceport-links-of-classic-DOS-first-person-shooters)
 * [Preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files)
-* [The Elder Scrolls: Arena - Controls Guide](https://github.com/dosbox-staging/dosbox-staging/wiki/The-Elder-Scrolls:-Arena-%E2%80%90-Controls-Guide)
+* [Game controls guide](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-controls-guide)
