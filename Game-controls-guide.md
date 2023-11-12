@@ -2,14 +2,15 @@
 <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [Keyboard Controls](#keyboard-controls)
-- [Mouse Controls](#mouse-controls)
+- [The Elder Scrolls: Arena]
+  - [Keyboard Controls](#keyboard-controls)
+  - [Mouse Controls](#mouse-controls)
   - [General Mouse Controls](#general-mouse-controls)
   - [When Mouse Cursor Is an Arrow](#when-mouse-cursor-is-an-arrow)
   - [When Mouse Cursor Is a Sword](#when-mouse-cursor-is-a-sword)
   - [When Mouse Cursor Is an X](#when-mouse-cursor-is-an-x)
   - [Mouse In Character / Equipment Sheet](#mouse-in-character--equipment-sheet)
-- [On-Screen Buttons](#on-screen-buttons)
+  - [On-Screen Buttons](#on-screen-buttons)
   - [Crossed Swords Icon - Attack Mode](#crossed-swords-icon--attack-mode)
   - [Sunburst Icon - Cast Mode](#sunburst-icon--cast-mode)
   - [Fingers Picking Gold Icon - Steal Mode](#fingers-picking-gold-icon--steal-mode)
