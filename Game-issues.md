@@ -1139,6 +1139,24 @@ Freezes right during the main introduction FMV (Privateer 2 logo spinning). This
 
 In place of step 5, you can simply download an already hex-modified `movies.iff` by Lin Kuei Ominae from [here](https://download.wcnews.com/files/p2/MOVIES.iff) into your Privateer 2 game directory, overwriting the original `movies.iff` file.
 
+**Potential Side Effects of the Above Hex Editing Fix for Disc Swapping**
+
+*Thanks to user "Storm" for this information* (Also from https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
+
+> If you use an altered MOVIES.IFF, this DOES change the order of the occurance of the additional cinematic missions. Confirmed; I've done this several times. 
+
+> Actually, a long time ago, I figured out how to do this on my own; except that the CD references in MOVIES.IFF were all changed to "1", and CD.DAT was "1". Additional cinematic missions occured, but they were "severely delayed"; most of them were not activated until AFTER the Main Plot had finished. 
+
+> Just recently I tried using the above MOVIES.IFF whereby all CD references are "0", and NOT BOTHERING to change CD.DAT (was a default "1" at the time). Additional cinematics were NOT activated... ever. So I changed CD.DAT to "0" to match. Again, no additional cinematic situations. 
+
+> It might have been installation-specific; but it SEEMS that the game is "did-the-CD-change?" sensitive, in regards to the ADDITIONAL cinematic missions (not Main Plot missions). 
+
+> But it SEEMS that the best way to is go ahead and use the FIRST procedure that Lin describes... change CD.DAT to "1", "2" or "3", depending (you will need to know in advance before a movie is invoked). I experimented, and the additional cinematic situations SEEM to behave NORMALLY this way... occuring about when they should. 
+
+> On a pure DOS machine (DOS 6.22), if you invoke a movie with CD.DAT set to the wrong CD, the computer freezes up ("Please Insert CD")... can't even reboot it. You have to turn it off/on. 
+
+> Of course, if you have a savegame archive with all cinematic situations saved, THEN it's ok to use an altered MOVIES.IFF just to see all the movies again. Trying to PLAY this archive will cause strange behavior in cinematic mission occurances. Keep 2 copies of MOVIES.IFF; one UNaltered, and an altered one... and copy over to fit whatever situation you are in. 
+
 [[Top]]
 
 ---
