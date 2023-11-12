@@ -26,7 +26,9 @@
 
 Some DOS games have fairly complex control mechanics to the point its simpler to explain them here than referring to the game owners manual.
 
-# The Elder Scrolls: Arena - Controls Guide
+# Games
+
+## The Elder Scrolls: Arena
 
 The Elder Scrolls: Arena (TESA) uses both keyboard and mouse controls together. This guide paraphrases the control scheme information from TESA's game manual and consolidates it into one guide so that people do not have to read the entire game manual to learn the game's controls.
 
