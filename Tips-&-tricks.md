@@ -689,7 +689,7 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 ---
 # Prevent macOS from intercepting DOS keystrokes
 
-Open System Settings/Keyboard/Shortcuts and uncheck or reassign any shortcut that doesn't include ⌘ Command key as DOS doesn't utilise Windows/Command/Meta key. You can also reassign DOSBox Staging internal hotkeys behind ⌘ Command key so they never conflict with DOS. More instructions on how to do that in [Keymapper section](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper).
+Open System Settings/Keyboard/Shortcuts and uncheck or reassign any shortcut that doesn't include `⌘ Command` key as DOS doesn't utilise Windows/Command/Meta key. You can also reassign DOSBox Staging internal hotkeys behind `⌘ Command` key so they never conflict with DOS. More instructions on how to do that in [keymapper section](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper).
 
 <img width="780" alt="Screenshot 2023-11-12 at 9 53 56" src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/724b5f50-8eff-490b-85ef-0d56f9553910">
 
