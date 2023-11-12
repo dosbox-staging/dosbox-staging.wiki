@@ -3,7 +3,7 @@
 
 - [Introduction](#introduction)
 - [Games](#games)
-- [The Elder Scrolls: Arena](the-elder-scrolls-arena)
+- [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [Keyboard Controls](#keyboard-controls)
   - [Mouse Controls](#mouse-controls)
   - [General Mouse Controls](#general-mouse-controls)
