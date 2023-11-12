@@ -689,27 +689,9 @@ Windows users will need to read [this](https://www.winhelponline.com/blog/change
 ---
 # Prevent macOS from intercepting DOS keystrokes
 
-macOS's default system hotkeys often conflict with DOS controls, making playing most games nearly impossible.
+Open System Settings/Keyboard/Shortcuts/Function Keys and uncheck or reassign any shortcut that doesn't include ⌘ Command key as DOS doesn't utilise Windows/Command/Meta key. You can also reassign DOSBox Staging internal hotkeys behind ⌘ Command key so they never conflict with DOS. More instructions on how to do that in [Keymapper section](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper).
 
-For example: simply holding the left-arrow and tapping Ctrl ("running left and then jumping") will cause macOS to hide the DOSBox Staging window and show the desktop.
-
-To fix this, disable all the hotkeys except for F13, F14, and F15:
-
-![Screen Shot 2023-11-11 at 11 12 21 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/71ee7878-b261-46f8-be78-e1772226f89d)
-
-![Screen Shot 2023-11-11 at 11 12 31 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/0645edf3-cd84-4e94-a4ba-d7061106c4d1)
-
-![Screen Shot 2023-11-11 at 11 12 37 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/a60657da-3731-4c7c-85c5-877346bd4331)
-
-![Screen Shot 2023-11-11 at 11 12 44 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/8636b971-d7ac-4d9c-aa08-521eb0dbcf18)
-
-![Screen Shot 2023-11-11 at 11 12 49 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/a16518b2-27d5-40ff-8d5b-5c85a4aaa676)
-
-![Screen Shot 2023-11-11 at 11 12 52 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/d9a0b0e6-d5b3-460a-aebf-e72b72c64b56)
-
-![Screen Shot 2023-11-11 at 11 12 57 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/cb38c5e1-d59b-4d98-b3a9-c3a5c09e8f6c)
-
-![Screen Shot 2023-11-11 at 11 13 00 AM](https://github.com/dosbox-staging/dosbox-staging/assets/1557255/702f5218-ae01-4e10-8957-b989c4549ff0)
+<img width="780" alt="Screenshot 2023-11-12 at 9 53 56" src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/724b5f50-8eff-490b-85ef-0d56f9553910">
 
 [[Top]]
 
