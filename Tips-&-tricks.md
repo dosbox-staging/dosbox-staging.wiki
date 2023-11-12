@@ -718,7 +718,7 @@ To fix this, disable all the hotkeys except for F13, F14, and F15:
 
 _New feature in upcoming DOSBox Staging 0.81_
 
-Add DOSBox Staging into macOS Settings/Keyboard/Shortcuts/Function Keys and now Touch Bar operates as function keys when using DOSBox Staging. This functionality can also be enabled for normal keyboards by installing [Fluor for macOS (github.com)](https://github.com/Pyroh/Fluor/releases).
+Open System Settings/Keyboard/Shortcuts/Function Keys and Add DOSBox Staging to the list. Touch Bar now operates as function keys when using DOSBox Staging. This functionality can also be enabled for normal keyboards by installing [Fluor for macOS (github.com)](https://github.com/Pyroh/Fluor/releases).
 
 <img width="780" alt="Screenshot 2023-06-02 at 10 48 10" src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/ba80012c-92e9-4665-a55d-30e7c535933b">
 
