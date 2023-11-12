@@ -722,6 +722,10 @@ Open System Settings/Keyboard/Shortcuts/Function Keys and Add DOSBox Staging to 
 
 <img width="780" alt="Screenshot 2023-06-02 at 10 48 10" src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/ba80012c-92e9-4665-a55d-30e7c535933b">
 
+Fluor for macOS:
+
+![fluor2](https://github.com/dosbox-staging/dosbox-staging/assets/48192273/3f194a23-bbd3-4543-add2-cd4d40e7590d)
+
 [[Top]]
 
 ---
