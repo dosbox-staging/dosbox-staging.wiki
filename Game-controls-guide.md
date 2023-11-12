@@ -23,7 +23,7 @@
 
 # Introduction
 
-Some DOS games have fairly complex control mechanics to the point its simpler to explain them here than referring to game owners manual.
+Some DOS games have fairly complex control mechanics to the point its simpler to explain them here than referring to the game owners manual.
 
 # The Elder Scrolls: Arena - Controls Guide
 
