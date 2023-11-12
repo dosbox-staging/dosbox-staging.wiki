@@ -713,6 +713,7 @@ To fix this, disable all the hotkeys except for F13, F14, and F15:
 
 [[Top]]
 
+---
 # Force Touch Bar and media keys to operate as function keys when using DOSBox Staging on macOS
 
 _New feature in upcoming DOSBox Staging 0.81_
