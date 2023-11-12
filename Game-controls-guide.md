@@ -2,7 +2,8 @@
 <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-- [The Elder Scrolls: Arena]
+- [Games](#games)
+- [The Elder Scrolls: Arena](the-elder-scrolls:-arena)
   - [Keyboard Controls](#keyboard-controls)
   - [Mouse Controls](#mouse-controls)
   - [General Mouse Controls](#general-mouse-controls)
