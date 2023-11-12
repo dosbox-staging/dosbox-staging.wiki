@@ -722,9 +722,8 @@ Add DOSBox Staging into macOS Settings/Keyboard/Shortcuts/Function Keys and now 
 
 <img width="780" alt="Screenshot 2023-06-02 at 10 48 10" src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/ba80012c-92e9-4665-a55d-30e7c535933b">
 
-
-
 [[Top]]
+
 ---
 [80s Synthwave Mix]: https://www.youtube.com/watch?v=0QKQlf8r7ls
 [`autoexec` section]: Get-Started#autoexec-section
