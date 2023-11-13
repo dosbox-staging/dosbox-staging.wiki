@@ -1141,12 +1141,15 @@ AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD
 7. For subsequent playthroughs, create a .bat file that contains the following commands:
 
 ```
+mouse_raw_input = true
 z:
 autotype -w 1 enter
 c:
 cd batdoom
 BATMAN.EXE -file batman.wad
 ```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
 `z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
 
