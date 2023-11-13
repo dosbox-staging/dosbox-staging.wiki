@@ -1157,6 +1157,59 @@ In place of step 5, you can simply download an already hex-modified `movies.iff`
 
 > Of course, if you have a savegame archive with all cinematic situations saved, THEN it's ok to use an altered MOVIES.IFF just to see all the movies again. Trying to PLAY this archive will cause strange behavior in cinematic mission occurances. Keep 2 copies of MOVIES.IFF; one UNaltered, and an altered one... and copy over to fit whatever situation you are in. 
 
+**HCL's Privateer 2 Patches**
+
+Version 1 -- https://www.wcnews.com/news/2013/10/01/new-privateer-2-patch-adds-deinterlace-feature-numerous-fixes
+
+Download https://download.wcnews.com/files/p2/p2_patch_test1_ogl_sidebyside.zip and extract the contents into your Privateer 2 installation directory. 
+
+This patch will also work with the GOG release of Privateer 2.
+
+```
+Current features include:
+
+Random crashes which froze the game were solved.
+
+Mouse issues were fixed: the mouse tended to become unresponsive in some situations.
+
+More stable digital sound (fixes some sound crackling issues that occured often)
+
+Deinterlace patch: no horizontal black lines, which is a bit more friendly towards modern displays
+
+Speed stabilization: the game plays at acceptable speeds, without slowdowns when near a planet or ship. 
+The gameflow parts (rooms, PAD, and so on) are also slowed down by the current patch.
+
+No-cd patch. (Requires copying all CDs to your Dark directory)
+```
+
+Version 2 -- https://www.wcnews.com/news/2014/09/30/the-darkening-s-enhancement-patch-gets-even-better
+
+Download https://download.wcnews.com/files/p2/p2_patch_test3.zip and extract the contents into your Privateer 2 installation directory. 
+
+This patch will also work with the GOG release of Privateer 2.
+
+```
+Change list from previous version:
+
+- I tweaked the mouse DirectInput wrapper a bit, so it now re-acquires the mouse 
+if it is lost for some reason. That should fix the sporadic mouse freeze.
+
+- Added a toggle to enable / disable video de-interlacing (in darkfix_setup).
+
+- It's now possible to change the default CD number the game assumes is in the drive 
+when the game starts (in darkfix_setup). The nocd patch will still change the CD automatically
+ if the game needs another CD in order to proceed.
+
+- Added support for windowed mode (configurable in darkfix_setup). It seemed to work fairly well 
+in the tests I made so far, but, think of it as experimental in any case, since a couple more tweaks
+may still be necessary. 
+
+(known issue: ALT+TAB'ing away from the game while in a base sometimes caused the background music buffer 
+to fill with static. This came up a couple of times and is being looked into. 
+
+Workaround: Leaving the base room and re-entering should make the problem go away...) 
+```
+
 [[Top]]
 
 ---
