@@ -43,6 +43,7 @@
   - [Doom 2: Hell to Pay](#doom-2-hell-to-pay)
   - [Doom 2: Perdition's Gate](#doom-2-perditions-gate)
   - [Doom 2 Mod: Alien Vendetta](#doom-2-mod-alien-vendetta)
+  - [Doom 2 Mod: Batman Doom](#doom-2-mod-batman-doom)
   - [Doom 2 Mod: Memento Mori 1](#doom-2-mod-memento-mori-1)
   - [Doom 2 Mod: Memento Mori 2](#doom-2-mod-memento-mori-2)
   - [DOS Benchmark Pack](#dos-benchmark-pack)
@@ -1118,6 +1119,44 @@ AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD
 `cd doom2` switches to the Doom 2 game folder.
 
 `AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD` runs Alien Vendetta itself via the `-file` switch which is used for loading custom levels into Doom 2. `AV.EXE` needs to be able to find `DOOM2.EXE` in order to run, so `AV.EXE` itself cannot be in the `wads` folder. `AV.DEH` adds custom level names to the Automap, and `AVMOVFIX.WAD` is a fix for demo recordings involving Alien Vendetta map 20.
+
+## Doom 2 Mod: Batman Doom
+
+1. Outside of Dosbox-Staging, make a copy of your `DOOM2` folder and rename it to `BATDOOM`.
+
+* This will ensure that your original Doom 2 installation (i.e. `C:\DOOM2`) remains untouched and that you can play original Doom 2 as well as other mods.
+
+2. Go to [IDGames](https://www.doomworld.com/idgames/?search) and search using the title **Batman Doom**. The correct zip file is the one with author **ACE Team Software** and a file size of **5.52 MB**.
+
+3. Download and extract the contents of `batman.zip` into your newly created `BATDOOM` folder.
+
+4. Open Dosbox-Staging, navigate to your `BATDOOM` folder, and run `VANILLA.BAT` to install Batman Doom.
+
+* If you open `VANILLA.BAT` in a text editor, you will see that the bat file simply runs [Dehacked](https://doomwiki.org/wiki/DeHackEd) to patch `DOOM2.EXE` with Batman Doom's game assets and ultimately renames `DOOM2.EXE` to `BATMAN.EXE`.
+
+5. Once `VANILLA.BAT` finishes, run `BATMAN.EXE -file batman.wad` to start Batman Doom.
+
+6. When the `This version of Doom has been modified` message appears, press `Enter` to play Batman Doom.
+
+7. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z:
+autotype -w 1 enter
+c:
+cd batdoom
+BATMAN.EXE -file batman.wad
+```
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+
+`autotype -w 1 enter` waits a second (`-w 1`) before pressing the `Enter` key. This automates pressing `Enter` to go past the `This version of Doom has been modified` message. 
+
+`c:` changes to the C drive.
+
+`cd batdoom` changes to the Batman Doom game folder.
+
+`BATMAN.EXE -file batman.wad` runs Batman Doom itself via the `-file` switch which is used for loading custom levels into Doom 2 or in this case, Batman Doom. The Batman Doom executable is itself merely a modified [Dehacked](https://doomwiki.org/wiki/DeHackEd) Doom 2 executable.
 
 ## Doom 2 Mod: Memento Mori 1
 
