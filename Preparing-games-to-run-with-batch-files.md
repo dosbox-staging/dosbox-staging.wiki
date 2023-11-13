@@ -1132,8 +1132,6 @@ AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD
 
 4. Open Dosbox-Staging, navigate to your `BATDOOM` folder, and run `VANILLA.BAT` to install Batman Doom.
 
-* If you open `VANILLA.BAT` in a text editor, you will see that the bat file simply runs [Dehacked](https://doomwiki.org/wiki/DeHackEd) to patch `DOOM2.EXE` with Batman Doom's game assets and ultimately renames `DOOM2.EXE` to `BATMAN.EXE`.
-
 5. Once `VANILLA.BAT` finishes, run `BATMAN.EXE -file batman.wad` to start Batman Doom.
 
 6. When the `This version of Doom has been modified` message appears, press `Enter` to play Batman Doom.
@@ -1159,7 +1157,7 @@ BATMAN.EXE -file batman.wad
 
 `cd batdoom` changes to the Batman Doom game folder.
 
-`BATMAN.EXE -file batman.wad` runs Batman Doom itself via the `-file` switch which is used for loading custom levels into Doom 2 or in this case, Batman Doom. The Batman Doom executable is itself merely a modified [Dehacked](https://doomwiki.org/wiki/DeHackEd) Doom 2 executable.
+`BATMAN.EXE -file batman.wad` runs Batman Doom itself via the `-file` switch which is used for loading custom levels into Doom 2 or in this case, Batman Doom.
 
 ## Doom 2 Mod: Memento Mori 1
 
