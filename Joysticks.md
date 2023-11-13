@@ -63,7 +63,7 @@ While most home computers and game consoles back in the day used digital joystic
 
 This has both advantages and disadvantages. An advantage is that it allows more accurate steering, a disadvantage is that it requires calibration.
 
-NOTE: An exception to this are some late PC gaming joysticks, like the MS SideWinder which encoded digital signals over the analogue connection. This however required special software support. These type of joysticks are not emulated by DOSBox Staging.
+**NOTE:** An exception to this are some late PC gaming joysticks, like the MS SideWinder which encoded digital signals over the analogue connection. This however required special software support. These type of joysticks are not emulated by DOSBox Staging.
 
 PC joysticks often had calibration sliders, or some games would give you the ability to perform calibration.
 Others will silently perform a centre calibration on startup, or may omit it completely.
@@ -76,70 +76,25 @@ Emulated CPU speed can also cause havoc on a games joystick calibration routine.
 
 ## DOSBox Staging config settings
 
-Joystick options can be set in the [joystick] section of the DOSBox Staging config file.
+Joystick options can be set in the `[joystick]` section of the DOSBox Staging config file.
 
 ### joysticktype
 
 - Default value: auto
 - Possible values: auto, 2axis, 4axis, 4axis_2, fcs, ch, hidden, disabled
 
-NOTE: If changing this setting, or if you saved the mapperfile without joystick connected or with a different joystick, remember to reset dosbox's mapperfile.
-Otherwise, the new setting will not work properly (or at all).
+**NOTE:** If changing this setting, or if you saved the mapperfile without joystick connected or with a different joystick, remember to reset dosbox's mapperfile. Otherwise, the new setting will not work properly (or at all).
 
-#### auto
-
-Chooses joystick emulation option depending on real joystick(s) attached when starting DOSBox Staging.
-
-- If only a single gamepad is detected on startup, the option will default to 4axis.
-- If two gamepads are detected on startup, the option will default to 2axis.
-
-TIP: If you're having problems with the game when using a joystick, try setting it explicitly to 2axis mode.
-
-#### 2axis
-
-With this option, you can have two joysticks, but each joystick will only have two axis and two trigger buttons.
-Most PC games with joystick support are compatible with this mode.
-
-With a modern gamepad, the two axis will be mapped to the left analogue stick.
-And the trigger buttons to two of the gamepads face buttons.
-
-#### 4axis
-
-With this option, you can only have a single joystick, but the joystick will have four axis and four trigger buttons.
-Alternatively, depending on the gamepad, you can also have two axis, and six trigger buttons.
-
-Few PC games really support more than 2 axis and 2 trigger buttons. But this mode is, generally, compatible with those games.
-
-With a modern gamepad, the axis will be mapped to both the left and right analogue sticks.
-And the trigger buttons to the four gamepad face buttons.
-
-#### 4axis_2
-
-Same as the 4axis option, but as the second PC joystick.
-
-#### fcs
-
-Emulate an original Thrustmaster FCS (Flight Control Stick). Typically used for flight simulators.
-
-Only select this option, if the game specifically supports this joystick.
-
-Only supports one controller, with 3-axes, 4 buttons and 1 hat.
-
-#### ch
-
-Emulate an original CH Flightstick. Typically used for flight simulators.
-
-Only select this option, if the game specifically supports this joystick.
-
-Only supports one controller, with 4-axes, 6 buttons and 1 hat. But you cannot press more than one button at the same time.
-
-#### hidden
-
-Hide any attached joysticks from DOS programs, but enable them for use by the mapper.
-
-#### disable
-
-Disables joystick emulation.
+| Value    | Description     |
+|----------|-----------------|
+| auto     | Chooses joystick emulation option depending on real joystick(s) attached when starting DOSBox Staging.<br><br>- If only a single gamepad is detected on startup, the option will default to 4axis.<br>- If two gamepads are detected on startup, the option will default to 2axis.<p>TIP: If you're having problems with the game when using a joystick, try setting it explicitly to 2axis mode.|
+| 2axis    | With this option, you can have two joysticks, but each joystick will only have two axis and two trigger buttons.<br>Most PC games with joystick support are compatible with this mode.<br><br>With a modern gamepad, the two axis will be mapped to the left analogue stick.<br>And the trigger buttons to two of the gamepads face buttons. |
+| 4axis    | With this option, you can only have a single joystick, but the joystick will have four axis and four trigger buttons.<br>Alternatively, depending on the gamepad, you can also have two axis, and six trigger buttons.<p>Few PC games really support more than 2 axis and 2 trigger buttons. But this mode is, generally, compatible with those games.<p>With a modern gamepad, the axis will be mapped to both the left and right analogue sticks.<br>And the trigger buttons to the four gamepad face buttons.|
+| 4axis_2  | Same as the 4axis option, but as the second PC joystick. |
+| fcs      | Emulate an original Thrustmaster FCS (Flight Control Stick). Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 3-axes, 4 buttons and 1 hat.|
+| ch       | Emulate an original CH Flightstick. Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 4-axes, 6 buttons and 1 hat. But you cannot press more than one button at the same time. |
+| hidden   | Hide any attached joysticks from DOS programs, but enable them for use by the mapper. |
+| disable  | Disables joystick emulation. |
 
 ### timed
 
@@ -203,7 +158,7 @@ Each tap will report X or Y calibration values you can set below. When you find
 parameters that work, quit the game, switch this setting back to disabled, and
 populate the reported calibration parameters.
 
-**example**
+**Example:**
 
 The output from the DOSBox Staging log will look something like this after pressing the joystick calibration hotkeys:
 
@@ -241,9 +196,9 @@ These controllers can support two modes of operation:
 - Regular Bluetooth attached
   - It will work as a wireless controller. But setting this up can be tricky.
 
-NOTE: If the controller does not work, be sure you pressed the PS button and only one of the player indicator LEDs on the controller is lid.
+**NOTE:** If the controller does not work, be sure you pressed the PS button and only one of the player indicator LEDs on the controller is lid.
 
-NOTE: The way the PS3 DS3 controller connects wireless, is different from typical Bluetooth devices.
+**NOTE:** The way the PS3 DS3 controller connects wireless, is different from typical Bluetooth devices.
 It is necessary to first connect the controller via USB, where the device driver must then write the computers Bluetooth MAC address into the controller.
 The controller will afterwards try to connect to the computers MAC address when turned on in wireless mode.
 The first time the controller tries to connect to the PC, you should get a notification, asking you to allow the device to connect.
@@ -266,7 +221,7 @@ These controllers can support three modes of operation:
 - Sony DUALSHOCK 4 USB Wireless Adapter
   - With this optional (and rather expensive) adapter, it will appear to the operating system as being USB attached with support for both input and audio.
 
-NOTE: Since the DualShock4 has an integrated 3.5mm headphone jack, audio may get redirected to this headphone jack when plugged in.
+**NOTE:** Since the DualShock4 has an integrated 3.5mm headphone jack, audio may get redirected to this headphone jack when plugged in.
 
 **On Linux** the PS4 controller is handled by the hid_sony kernel module, and will immediately work when plugged in over USB, no special configuration is required.
 This includes the headphone jack, and the touchpad which will control the mouse.
@@ -277,7 +232,7 @@ In 2axis mode, the left analogue stick and the X (Button 1) and O (Button 2) but
 
 **On Windows** it is necessary to manually install drivers. See [https://github.com/Ryochan7/DS4Windows](https://github.com/Ryochan7/DS4Windows) for the download and instructions.
 
-NOTE: If the controller does not work, be sure you pressed the PS button and only one of the player indicator LEDs is lid.
+**NOTE:** If the controller does not work, be sure you pressed the PS button and only one of the player indicator LEDs is lid.
 
 ### Xbox 360 controller
 
@@ -308,4 +263,4 @@ Original controller models use a proprietary RF protocol and require the **Xbox 
 
 Later hardware revisions (with a 3.5mm headphone jack on the bottom of the controller), can optionally connect over Bluetooth.
 
-NOTE: The USB Wireless dongles for the Xbox 360 and Xbox One controllers are not interchangeable.
+**NOTE:** The USB Wireless dongles for the Xbox 360 and Xbox One controllers are not interchangeable.
