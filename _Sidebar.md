@@ -49,6 +49,7 @@
 * [Audio mixer signal flow diagram](Audio-mixer-signal-flow-diagram)
 * [Coding style guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
 * [Video emulation tests](Video-emulation-tests)
+* [Manual DOS CLI Testing](Manual-DOS-CLI-Testing)
 * [Development tools](Development-tools)
 * [Intel compiler tips](Intel-compiler-tips)
 * [Maintenance & release notes](Maintenance-and-release-notes)
