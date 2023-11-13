@@ -94,7 +94,7 @@ Joystick options can be set in the `[joystick]` section of the DOSBox Staging co
 | fcs      | Emulate an original Thrustmaster FCS (Flight Control Stick). Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 3-axes, 4 buttons and 1 hat.|
 | ch       | Emulate an original CH Flightstick. Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 4-axes, 6 buttons and 1 hat. But you cannot press more than one button at the same time. |
 | hidden   | Hide any attached joysticks from DOS programs, but enable them for use by the mapper. |
-| disable  | Disables joystick emulation. |
+| disabled | Disables joystick emulation. |
 
 ### timed
 
