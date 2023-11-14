@@ -232,7 +232,7 @@ In 2axis mode, the left analogue stick and the X (Button 1) and O (Button 2) but
 
 **On Windows** it is necessary to manually install drivers. See [https://github.com/Ryochan7/DS4Windows](https://github.com/Ryochan7/DS4Windows) for the download and instructions.
 
-**NOTE:** If the controller does not work, be sure you pressed the PS button and only one of the player indicator LEDs is lid.
+**NOTE:** If the controller does not work, be sure you pressed the PS button and only one of the player indicator LEDs on the controller is lid.
 
 ### Xbox 360 controller
 
@@ -249,10 +249,9 @@ The Xbox 360 Wired controller is not effected, and works when plugged in over US
 **On Linux** the Wired controller, and the Wireless controller (with Wireless Gaming Receiver dongle) typically works out of the box.
 In some cases, like on Fedora it is necessary to manually install the *xpad* kernel module (part of the kernel-modules-extra package).
 
-**On Windows** the controllers will automatically work with Windows 8 and later. For older Windows versions (XP, Vista and Windows 7) a driver will need to be installed. See the following links for more details:
+**On Windows** the controllers will automatically work with Windows 8 and later. See the following links for more details:
 
 - [https://support.xbox.com/help/xbox-360/xbox-on-windows/accessories/xbox-controller-for-windows-setup](https://support.xbox.com/help/xbox-360/xbox-on-windows/accessories/xbox-controller-for-windows-setup)
-- [https://www.microsoft.com/accessories/en-ca/d/xbox-360-controller-for-windows](https://www.microsoft.com/accessories/en-ca/d/xbox-360-controller-for-windows)
 
 ### Xbox One controller
 
