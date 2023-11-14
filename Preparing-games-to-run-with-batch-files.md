@@ -1366,10 +1366,16 @@ Game Add-On Manager: Add-on Menu.
 As far as the .bat file is concerned, create one containing the following commands:
 
 ```
+z:
+imgmount d path\to\ATOMIC15.CUE -t cdrom
 c:
 cd gamer
 GAMER.EXE
 ```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\ATOMIC15.CUE -t cdrom` imgmounts the Duke Nukem 3D: Atomic Edition CD-ROM disc image to satisfy both Duke It Out in DC's and Duke Caribbean's CD-ROM check on startup.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
 
 `c:` changes to the C drive.
 
@@ -1377,6 +1383,61 @@ GAMER.EXE
 
 `GAMER.EXE` loads the **Game Add-On Manager** itself which in turn allows you to play either the `Duke It Out In DC` or `Duke Caribbean - Life's A Beach` add-on.
 
+**Running Duke It Out in DC**
+
+1. After selecting and activating Duke It Out in DC in the **GAMER** menu, press `Escape` to close **GAMER** itself. If the screen does not properly clear itself after you exit **GAMER**, type `cls` and press `Enter` to clear the screen.
+
+* If you have still not already done so by this point, verify that you have properly imgmounted your original Duke Nukem 3D CD-ROM disc image as the D drive, otherwise Duke It Out in DC will not run at all.
+
+2. Navigate to your `c:\duke3d` folder and run `DUKE3D.EXE`. To navigate to your Duke Nukem 3D game folder, type `cd ..` and press `Enter`, then type `cd duke3d` and press `Enter`.
+
+3. Select a New Game and when you reach the episode selection menu, choose `Duke It Out in DC` and press `Enter`.
+
+4. For subsequent playthroughs, create a .bat file in `c:\gamer` that contains the following commands:
+
+```
+c:
+cd ..
+cd duke3d
+DUKE3D.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd ..` switches from the `gamer` directory to the root of the C drive.
+
+`cd duke3d` switches to the Duke Nukem 3D game folder.
+
+`DUKE3D.EXE` runs Duke Nukem 3D itself with Duke It Out in DC now enabled as a selectable option in the episode selection menu.
+
+**Running Duke Caribbean - Life's A Beach**
+
+1. After selecting and activating Duke Caribbean - Life's A Beach in the **GAMER** menu, press `Escape` to close **GAMER** itself. If the screen does not properly clear itself after you exit **GAMER**, type `cls` and press `Enter` to clear the screen.
+
+* If you have still not already done so by this point, verify that you have properly imgmounted your original Duke Nukem 3D CD-ROM disc image as the D drive, otherwise Duke Caribbean - Life's A Beach will not run at all.
+
+2. Navigate to your `c:\duke3d` folder and run **`CARIB.EXE`**. To navigate to your Duke Nukem 3D game folder, type `cd ..` and press `Enter`, then type `cd duke3d` and press `Enter`. Once `CARIB.EXE` loads, select `Single Player` and press `Enter`.
+
+3. Select a New Game and when you reach the episode selection menu, choose `Life's a Beach` and press `Enter`.
+
+4. For subsequent playthroughs, create a .bat file in `c:\gamer` that contains the following commands:
+
+```
+c:
+cd ..
+cd duke3d
+CARIB.EXE
+```
+
+`c:` changes to the C drive.
+
+`cd ..` switches from the `gamer` directory to the root of the C drive.
+
+`cd duke3d` switches to the Duke Nukem 3D game folder.
+
+`CARIB.EXE` runs Duke Caribbean - Life's A Beach itself.
+
+Note: When you de-activate Duke Caribbean - Life's A Beach in the **GAMER** menu, `CARIB.EXE` will be removed automatically by the **GAMER** software. You can re-create `CARIB.EXE` by re-activating Duke Caribbean - Life's A Beach in the **GAMER** menu at a later time if you so choose.
 
 ## Duke Nukem 3D: Nuclear Winter
 
