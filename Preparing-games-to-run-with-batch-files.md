@@ -11,6 +11,8 @@
   - [Blake Stone: Aliens of Gold](#blake-stone-aliens-of-gold)
   - [Blake Stone: Planet Strike](#blake-stone-planet-strike)
   - [Blood](#blood)
+  - [Blood: One Unit Whole Blood (GOG Release)](#blood-one-unit-whole-blood-gog-release)
+  - [Blood: One Unit Whole Blood - Mission Pack: Cryptic Passage (GOG Release)](#blood-one-unit-whole-blood---mission-pack-cryptic-passage-gog-release)
   - [Boppin](#boppin)
   - [Catacomb](#catacomb)
   - [Catacomb 3-D](#catacomb-3-d)
@@ -307,6 +309,94 @@ config -set "cycles=auto 12000 50%%"
 ```
 
 First we unmount previous disc image so Blood disc image can be mounted and we mount Blood CD-ROM disc image. Then we set the game to run at 80 % maximum load of a single client CPU thread for better performance. We run the game by executing `BLOOD.EXE` and after the game has terminated we return to run at 50 % maximum load of a single client CPU thread.
+
+## Blood: One Unit Whole Blood (GOG Release)
+
+Note 1: Blood: One Unit Whole Blood is now sold on GOG as part of https://www.gog.com/en/game/blood_fresh_supply.
+
+Note 2: After purchasing Blood: Fresh Supply from GOG, the `setup_one_unit_whole_blood_1.21_hotfix_(28302).exe` offline installer file can be found in your GOG account in the `Blood: One Unit Whole Blood - Windows` file listed under the Blood: Fresh Supply entry's **Extras** section.
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, then run the commandline tool [Inno-Extract](https://constexpr.org/innoextract/#download) on your Blood: One Unit Whole Blood offline installer. Give the folder a name like `bldgog`.  Replace **path\to\bldgog** with wherever you decide to put the folder on your system:
+
+* `inno-extract.exe -d path\to\bldgog setup_one_unit_whole_blood_1.21_hotfix_(28302).exe`
+
+2. Move the `app` subfolder to your DOS games folder and rename it to `blood`. 
+
+* Delete all of the `DosboxBlood.conf` files in the `blood` folder to remove any possibility of their interference with any Dosbox-Staging config files being used.
+
+3. Open Dosbox-Staging and imgmount `game.ins` as your D drive to enable Blood's CD-Audio:
+
+* `imgmount d path\to\game.ins -t cdrom`
+
+4. Navigate to your Blood: One Unit Whole Blood game folder (`c:\blood`), then run `BLOOD.EXE` to start Blood: One Unit Whole Blood.
+
+5. In the game's main menu, go to `Options -> Controls -> Configure Keys` to configure keyboard controls, such as WASD for movement.
+
+* Blood: One Unit Whole Blood also provides a separate `SETUP.EXE` file where Blood's sound, music, and controls can be configured as necessary.
+
+6. Press `Escape` until you reach the game's main menu, then select `New Game`, the episode you want to play, and the difficulty level.
+
+7. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+mouse_raw_input = true
+z:
+imgmount d path\to\game.ins -t cdrom
+c:
+cd blood
+BLOOD.EXE
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+
+`imgmount d path\to\game.ins -t cdrom` imgmounts Blood's CD-Audio. Replace **path\to\game.ins** with the location on your system. However, leave `game.ins` in the `blood` folder because `game.ins` searches for the `.ogg` files in the `blood` folder itself. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 8 `.ogg` files files after `game.ins` was imgmounted.
+
+`c:` changes to the C drive.
+
+`cd blood` switches to the Blood: One Unit Whole Blood game folder.
+
+`BLOOD.EXE` runs Blood: One Unit Whole Blood itself.
+
+**Blood - Save Game Fix**
+
+*Thanks to Nukeykt for reverse engineering Blood's source code and Tmyqlfpir for creating the difficulty savegame fix.*
+
+Blood has a very serious save game [bug](https://github.com/OpenRift412/Blood-SAVEFIX#readme) that messes up the damage scaling of the current difficulty when a savegame is loaded. The patched file below addresses this issue in DOS:
+
+1. Make a backup of your original `BLOOD.EXE` file and move it somewhere else on your system.
+
+2. Go to https://github.com/OpenRift412/Blood-SAVEFIX/releases and download the patched `BLOOD.EXE` to your `blood` game folder.
+
+3. Run the patched `BLOOD.EXE` in Dosbox-Staging as normal.
+
+## Blood: One Unit Whole Blood - Mission Pack: Cryptic Passage (GOG Release)
+
+Note 1: Cryptic Passage, which is also included with Blood: One Unit Whole Blood, is now sold on GOG as part of https://www.gog.com/en/game/blood_fresh_supply.
+
+Note 2: In the GOG release of Blood: One Unit Whole Blood, `CRYPTIC.EXE` is located in the same folder as `BLOOD.EXE`. All you have to do differently is simply run `CRYPTIC.EXE`, instead of `BLOOD.EXE`.
+
+```
+mouse_raw_input = true
+z:
+imgmount d path\to\game.ins -t cdrom
+c:
+cd blood
+CRYPTIC.EXE
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+
+`imgmount d path\to\game.ins -t cdrom` imgmounts Blood's CD-Audio. Replace **path\to\game.ins** with the location on your system. However, leave `game.ins` in the `blood` folder because `game.ins` searches for the `.ogg` files in the `blood` folder itself. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 8 `.ogg` files files after `game.ins` was imgmounted.
+
+`c:` changes to the C drive.
+
+`cd blood` switches to the Blood: One Unit Whole Blood game folder.
+
+`CRYPTIC.EXE` runs the Cryptic Passage mission pack itself.
 
 ## Boppin
 
