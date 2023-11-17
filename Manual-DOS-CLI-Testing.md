@@ -22,7 +22,7 @@ Wildcards are expanded separately for the name and the extension.
 
 It's a little tricky to explain how it expands the target wildcards so best to show examples.
 
-Examples:
+Examples (these have been tested in both Dosbox Staging and real MS-DOS 6.22 via 86Box):
 
 `ren gamemaps.a test*.b` -> file gets renamed to `testmaps.b`
 
