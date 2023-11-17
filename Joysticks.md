@@ -26,7 +26,7 @@
 
 ## Introduction
 
-While game consoles and most home-computers back in the day had two or more Joystick ports, the IBM PC and its clones typically had none.
+While game consoles and most home-computers back in the day had two or more Joystick ports, the IBM PC and its early clones typically had none.
 IBM did provide a DA-15 game-port adapter option, but few people had it, or a matching PC compatible Joystick.
 As such most PC games are designed to be played with the keyboard, or for later games with the mouse.
 
@@ -37,38 +37,36 @@ And even nowadays games on modern PCs are often played with a keyboard and mouse
 This is also reflected in most DOS games.
 Joystick support is not universal, and even if the game supports a joystick, the game often has to be specifically configured for it.
 
-The game port's DA-15 connector includes inputs for a total of four analogue channels and four buttons.
-These were almost always implemented as two joysticks with two buttons each.
-To connect two joysticks to one game port, a separate Y-splitter cable was needed.
+The game port's DA-15 connector was designed to support two joysticks, via a seperate Y-splitter cable. With each joystick having two-axis and two-trigger buggons. But there are some joysticks with more axis and/or buttons that require the whole port by themselves, and therefore only a single joystick could be attached, this is referred below as "4axis".
 
-DOSBox Staging uses SDL for input, which includes gamepads.
-Any SDL supported gamepads will automatically become available within DOSBox Staging as a joystick.
-Assuming the gamepad is properly attached and recognized by the host OS before DOSBox Staging is started.
+DOSBox Staging uses SDL for input, which includes joysticks and gamepads.
+Any SDL supported joystick or gamepad will automatically become available within DOSBox Staging as a joystick.
+Assuming the joystick or gamepad is properly attached and recognized by the host OS **before** DOSBox Staging is started.
 
-For games that do not support Joysticks themselves, DOSBox Staging provides the possibility to map gamepad inputs to keyboard presses using the [mapper](Keymapper.md).
+For games that do not support Joysticks themselves, DOSBox Staging provides the possibility to map joystick or gamepad inputs to keyboard presses using the [mapper](Keymapper.md).
 
 ## General notes
 
-You will want to try and experiment as on what settings work best for different games, and will probably end up with game-specific DOSBox Staging configurations.
+You may have to experiment with different settings to find the optimal settings for different games, and will probably end up with game-specific DOSBox Staging configurations.
 
-If a game support joystick input, but you cannot get it working properly (e.g., joystick not detected by the game), you may have to play with the `cycles=` setting. Many games are sensitive to CPU speed issues when it comes to their joystick support.
+If a game supports joystick input, but you cannot get it working properly (e.g., joystick not detected by the game), you may have to play with the `cycles=` setting. Many games are sensitive to CPU speed issues when it comes to their joystick support.
 
-Please note that most DOS software supporting joystick input will not react properly when you adjust CPU cycles while they are being run, i.e. either find the appropriate number of CPU cycles it requires first or restart it for a consistent joystick experience.
+Please note that DOS software supporting joystick input may not react properly when you adjust CPU cycles while they are being run, i.e. either find the appropriate number of CPU cycles it requires first or restart it for a consistent joystick experience.
 
-DOSBox Staging supports 6 buttons joysticks, to enable support, set joystick type to 4axis. You will find that 5th and 6th buttons are in fact the negative sides of the 2nd port joystick axes. To remedy this problem and use buttons instead, in the mapper add bindings to 'Axis 3 X-' and 'Axis 4 Y-' to buttons you which to act as 5th and 6th buttons on your device. Note that you can only have a single 6 buttons joystick at any time, this is due to how they are implemented (such device in fact uses both joystick ports).
+DOSBox Staging also supports 6 buttons joysticks, to enable support, set the emulated joystick type to 4axis. You will find that 5th and 6th buttons are in fact the negative sides of the 2nd port joystick axes. To remedy this problem and use buttons instead, in the mapper add bindings to 'Axis 3 X-' and 'Axis 4 Y-' to buttons you which to act as 5th and 6th buttons on your device. Note that you can only have a single 6 buttons joystick at any time, this is due to how they are implemented (such a device in fact uses both joystick ports).
 
 ## Calibration
 
 While most home computers and game consoles back in the day used digital joysticks or controllers, the IBM PC instead used analogue joysticks.
 
-This has both advantages and disadvantages. An advantage is that it allows more accurate steering, a disadvantage is that it requires calibration.
+This has both advantages and disadvantages. An advantage is that it allows for more accurate axis controls, a disadvantage is that it requires calibration.
 
 **NOTE:** An exception to this are some late PC gaming joysticks, like the MS SideWinder which encoded digital signals over the analogue connection. This however required special software support. These type of joysticks are not emulated by DOSBox Staging.
 
-PC joysticks often had calibration sliders, or some games would give you the ability to perform calibration.
+PC joysticks often had physical calibration sliders, or some games would give you the ability to perform software calibration.
 Others will silently perform a centre calibration on startup, or may omit it completely.
 
-DOSBox Staging has some built-in capability to calibrate joysticks using keyboard hotkeys. See the **use_joy_calibration_hotkeys** config option, documented below.
+DOSBox Staging has some built-in capability to calibrate joysticks using keyboard hotkeys. See the [use_joy_calibration_hotkeys](#use_joy_calibration_hotkeys) config option, documented below.
 
 Vogons user jfnagel posted a few [joystick test programs for DOS](https://www.vogons.org/viewtopic.php?p=187168#p187168) that you may want to try in DOSBox Staging to see how your controller behaves with various settings and how accurate the calibration is.
 
@@ -85,16 +83,16 @@ Joystick options can be set in the `[joystick]` section of the DOSBox Staging co
 
 **NOTE:** If changing this setting, or if you saved the mapperfile without joystick connected or with a different joystick, remember to reset dosbox's mapperfile. Otherwise, the new setting will not work properly (or at all).
 
-| Value    | Description     |
-|----------|-----------------|
-| auto     | Chooses joystick emulation option depending on real joystick(s) attached when starting DOSBox Staging.<br><br>- If only a single gamepad is detected on startup, the option will default to 4axis.<br>- If two gamepads are detected on startup, the option will default to 2axis.<p>TIP: If you're having problems with the game when using a joystick, try setting it explicitly to 2axis mode.|
-| 2axis    | With this option, you can have two joysticks, but each joystick will only have two axis and two trigger buttons.<br>Most PC games with joystick support are compatible with this mode.<br><br>With a modern gamepad, the two axis will be mapped to the left analogue stick.<br>And the trigger buttons to two of the gamepads face buttons. |
-| 4axis    | With this option, you can only have a single joystick, but the joystick will have four axis and four trigger buttons.<br>Alternatively, depending on the gamepad, you can also have two axis, and six trigger buttons.<p>Few PC games really support more than 2 axis and 2 trigger buttons. But this mode is, generally, compatible with those games.<p>With a modern gamepad, the axis will be mapped to both the left and right analogue sticks.<br>And the trigger buttons to the four gamepad face buttons.|
-| 4axis_2  | Same as the 4axis option, but as the second PC joystick. |
-| fcs      | Emulate an original Thrustmaster FCS (Flight Control Stick). Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 3-axes, 4 buttons and 1 hat.|
-| ch       | Emulate an original CH Flightstick. Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 4-axes, 6 buttons and 1 hat. But you cannot press more than one button at the same time. |
-| hidden   | Hide any attached joysticks from DOS programs, but enable them for use by the mapper. |
-| disabled | Disables joystick emulation. |
+| Value    | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| auto     | Chooses joystick emulation option depending on real gamepads or joysticks attached when starting DOSBox Staging.<br><br>- If only a single joystick or gamepad is detected on startup, the option will default to 4axis.<br>- If two joysticks or gamepads are detected on startup, the option will default to 2axis.<p>TIP: If you're having problems with the game when using a joystick, try setting it explicitly to 2axis mode.                                                                             |
+| 2axis    | With this option, you can have two joysticks, but each joystick will only have two axis and two trigger buttons.<br>Most PC games with joystick support are compatible with this mode.<br><br>With a modern gamepad, the two axis will be mapped to the left analogue stick.<br>And the trigger buttons to two of the gamepads face buttons.                                                                                                                                                                     |
+| 4axis    | With this option, you can only have a single joystick, but the joystick will have four axis and four trigger buttons.<br>Alternatively, depending on the gamepad, you can also have two axis, and six trigger buttons.<p>Few PC games really support more than 2 axis and 2 trigger buttons. But this mode is, generally, compatible with those games.<p>With a modern gamepad, the axis will be mapped to both the left and right analogue sticks.<br>And the trigger buttons to the four gamepad face buttons. |
+| 4axis_2  | Same as the 4axis option, but as the second PC joystick.                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| fcs      | Emulate an original Thrustmaster FCS (Flight Control Stick). Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 3-axes, 4 buttons and 1 hat.                                                                                                                                                                                                                                                                 |
+| ch       | Emulate an original CH Flightstick. Typically used for flight simulators.<p>Only select this option, if the game specifically supports this joystick.<p>Only supports one controller, with 4-axes, 6 buttons and 1 hat. But you cannot press more than one button at the same time.                                                                                                                                                                                                                              |
+| hidden   | Hide any attached joysticks from DOS programs, but enable them for use by the mapper.                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| disabled | Disables joystick emulation.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 ### timed
 
@@ -131,12 +129,12 @@ Enable button wrapping at the number of emulated buttons.
 
 The deadzone option allows an axis to be at rest when it is below a certain threshold.
 As a result, axis value at rest will stay fairly stable whereas previously a lot of jitter could be seen.
-A default value of 10 will do fine on contemporary gamepads.
+A default value of 10 should do fine on contemporary joysticks or gamepads.
 A higher value might be needed for older devices as they tend to loosen over time.
 
 A value of 100 will turn the stick into a d-pad.
 
-This option will apply to all axis for all attached joysticks.
+This option will apply to all axis for all attached joysticks or gamepads.
 
 ### use_joy_calibration_hotkeys
 
