@@ -132,6 +132,20 @@ GNU/Linux:
 $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/+dosbox.conf
 ```
 
+Windows (CMD):
+
+```console
+dosbox.exe -conf path\to\dosbox.conf
+```
+Note: Replace **path\to\dosbox.conf** with the actual location of dosbox.conf on **your** system.
+
+Windows (Powershell)
+
+```console
+.\dosbox.exe -conf path\to\dosbox.conf
+```
+Note: Replace **path\to\dosbox.conf** with the actual location of dosbox.conf on **your** system.
+
 [[Top]]
 
 ---
