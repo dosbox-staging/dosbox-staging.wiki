@@ -139,7 +139,7 @@ dosbox.exe -conf path\to\dosbox.conf
 ```
 Note: Replace **path\to\dosbox.conf** with the actual location of dosbox.conf on **your** system.
 
-Windows (Powershell)
+Windows (Powershell):
 
 ```console
 .\dosbox.exe -conf path\to\dosbox.conf
@@ -218,7 +218,7 @@ dosbox.exe -conf path\to\comcon.conf
 
 Note: Replace **path\to\comcon.conf** with the actual location of comcon.conf on **your** system.
 
-Windows (Powershell)
+Windows (Powershell):
 
 ```console
 .\dosbox.exe -conf path\to\comcon.conf
