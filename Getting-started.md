@@ -210,6 +210,22 @@ GNU/Linux:
 $ ./home/user/dosbin/dosbox -conf /home/user/dosdata/comcon.conf
 ```
 
+Windows (CMD):
+
+```console
+dosbox.exe -conf path\to\comcon.conf
+```
+
+Note: Replace **path\to\comcon.conf** with the actual location of comcon.conf on **your** system.
+
+Windows (Powershell)
+
+```console
+.\dosbox.exe -conf path\to\comcon.conf
+```
+
+Note: Replace **path\to\comcon.conf** with the actual location of comcon.conf on **your** system.
+
 [[Top]]
 
 ---
