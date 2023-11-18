@@ -70,6 +70,7 @@
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Jetpack](#jetpack)
   - [Jill of the Jungle 1, 2, and 3](#jill-of-the-jungle-1-2-and-3)
+  - [Jurassic Park (1993)](#jurassic-park-1993)
   - [Ken's Labyrinth](#kens-labyrinth)
   - [King's Quest 7](#kings-quest-7)
   - [Leisure Suit Larry 1](#leisure-suit-larry-1)
@@ -2048,6 +2049,34 @@ jill3.exe
 `jill1.exe` runs Jill of the Jungle, Episode 1 itself. (`jill2.exe` and `jill3.exe` run their respective episodes).
 
 Note: When running any of the Jill of the Jungle episodes for the **first time**, press **c** to configure your graphics and sound settings and follow the prompts accordingly. Every subsequent time that you run these episodes, simply press **enter** to run the game, because the game executables will remember the graphics and sound settings you initially configured.
+
+## Jurassic Park (1993)
+
+**Important: Jurassic Park (1993)'s CD-ROM must be physically inserted, mounted, or imgmounted, otherwise the game will not run at all.**
+
+Note: Jurassic Park (1993) runs **only** from the CD-ROM and creates a folder on your mounted C drive containing a single file `CONFIG.DAT`.
+
+1. To install Jurassic Park (1993), follow the instructions on the [Jurassic Park (1993) - Game Issues Section Page](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#jurassic-park-1993).  **If you do not follow those instructions, the game cannot be installed at all due to an installation-breaking bug.**
+
+2. For subsequent playthroughs, create a .bat file containing the following commands:
+
+```
+z:
+autotype -w 3 -p 2 enter enter enter
+imgmount d path\to\JP_CD-ROM.cue -t cdrom
+d:
+JP.EXE
+```
+
+`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) and [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) commands are located.
+
+`autotype -w 3 -p 2 enter enter enter` waits 3 seconds (`-w 3`) before pressing `Enter` 3 consecutive times at a pace of 2 seconds (`-p 2`) between each specified keystroke. This automates skipping 2 company logos and the title screen to reach the game's main menu.
+
+`imgmount d path\to\JP_CD-ROM.cue -t cdrom` imgmounts the CD-ROM so that you can play the game directly from the CD. Replace **path\to\JP_CD-ROM.cue** with the location on your system.
+
+`d:` navigates to the D drive.
+
+`JP.EXE` starts Jurassic Park (1993) directly from the CD.
 
 ## Ken's Labyrinth
 
