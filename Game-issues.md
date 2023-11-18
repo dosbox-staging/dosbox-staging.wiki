@@ -846,7 +846,11 @@ In order to fix this bug:
 
 6. Save your settings and exit the installer.
 
-7. While still in the D drive, type `JP` to start the game.
+7. Close Dosbox-Staging
+
+8. Re-open Dosbox Staging, re-imgmount the Jurassic Park CD-ROM as described in step 2, navigate to the D drive, and run `JP.EXE` to start the game.
+
+* **Important: Do not run `JPFIX.COM` again. This file is only needed for the installation process and can be safely deleted after the game is successfully installed.**
 
 [[Top]]
 
