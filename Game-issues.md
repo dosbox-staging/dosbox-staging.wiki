@@ -38,6 +38,7 @@
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
+  - [Jurassic Park (1993)](#jurassic-park-1993)
   - [Jurassic War](#jurassic-war)
   - [Last Express](#last-express)
   - [Leisure Suit Larry 7](#leisure-suit-larry-7)
@@ -822,6 +823,35 @@ Also having a fixed cycles count will help the game to run at proper speed. Try 
 [[Top]]
 
 ---
+
+### Jurassic Park (1993)
+
+**How to Install the Game from the CD-Rom Despite an Installation-Breaking Bug**
+
+There is a bug in the installer when the highest drive letter is Z. Also happens in real DOS if you set LASTDRIVE=Z in the CONFIG.SYS file.
+
+In order to fix this bug:
+
+1. Download https://www.vogons.org/download/file.php?id=6745 and extract `JPFIX.COM` to the root of your mounted C drive: `C:\JPFIX.COM`.
+
+2. Open Dosbox-Staging and imgmount the Jurassic Park CD-ROM: `imgmount d path\to\JP_CD-ROM.cue -t cdrom`
+
+* Of course, replace **path\to\JP_CD-ROM.cue** with the location on your system.
+
+3. Change to your C drive if you are not already in the C drive, type `JPFIX.COM` and press `Enter`.
+
+4. Navigate to the D drive, then the `JURASSIC` folder, then run `INSTALL.EXE`.
+
+5. The default install path will now show `C:\JURASSIC` **instead of** `:\JURASSIC`.
+
+6. Save your settings and exit the installer.
+
+7. While still in the D drive, type `JP` to start the game.
+
+[[Top]]
+
+---
+
 ### Jurassic War
 
 Game goes straight to a black screen/won't run. Assuming the game has been installed to `JURWAR`, edit the `[autoexec]` section this way:
