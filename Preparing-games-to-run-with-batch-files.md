@@ -2527,7 +2527,7 @@ z:
 imgmount d path\to\BODYCOUNT.CUE -t cdrom
 c:
 cd BCCD
-BC CDMUSIC
+call BC.BAT CDMUSIC
 ```
 
 `z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
@@ -2538,7 +2538,7 @@ BC CDMUSIC
 
 `cd BCCD` changes to the Operation Body Count game folder.
 
-`BC CDMUSIC` runs Operation Body Count with CD music playing in the background. Note: The CD music itself starts playing **only after** you start any new or saved game.  If you do **not** want CD music playing, you can omit `CDMUSIC` from this command.
+`call BC.BAT CDMUSIC` launches a script that runs Operation Body Count with CD music playing in the background. Note: The CD music itself starts playing **only after** you start any new or saved game.  If you do **not** want CD music playing, you can omit `CDMUSIC` from this command.
 
 **BC Error 435: Operation Body Count Crashes to DOS on Level 40 the Final Level**
 
