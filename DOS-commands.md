@@ -2,7 +2,7 @@
   <summary>Table of contents (click to expand)</summary>
 
 - [`AUTOTYPE`](#AUTOTYPE)
-- [`CD`]()
+- [`CD`](#cd)
 - [`DIR`](#dir)
 - [`IMGMOUNT`](#IMGMOUNT)
 - [`ls`](#ls)
