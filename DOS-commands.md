@@ -2,6 +2,7 @@
   <summary>Table of contents (click to expand)</summary>
 
 - [`AUTOTYPE`](#AUTOTYPE)
+- [`CD`]()
 - [`DIR`](#dir)
 - [`IMGMOUNT`](#IMGMOUNT)
 - [`ls`](#ls)
@@ -51,6 +52,28 @@ CALL CONSP.BAT
 [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/940#issuecomment-798978276)]
 
 [[Top]]
+
+---
+# `CD`
+
+Displays or changes the current directory.
+
+```
+Usage:
+  cd DIRECTORY
+  chdir DIRECTORY
+
+Where:
+  DIRECTORY is the name of the directory to change to.
+
+Notes:
+  Running cd without an argument displays the current directory.
+  With DIRECTORY the command only changes the directory, not the current drive.
+
+Examples:
+  cd
+  cd mydir
+```
 
 ---
 # `DIR`
