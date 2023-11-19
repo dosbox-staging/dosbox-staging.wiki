@@ -90,6 +90,7 @@
   - [Mega Man 1 (DOS Game)](#mega-man-1-dos-game)
   - [Mega Man 3 (DOS Game)](#mega-man-3-dos-game)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
+  - [Operation Body Count](#operation-body-count)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
   - [Police Quest 2](#police-quest-2)
@@ -2514,6 +2515,56 @@ config -set "cycles=auto 12000 50%%"
 Microsoft Flight Simulator 5.x is a real mode game with high performance requirements so we have to do couple tricks to get it execute with acceptable performance. First we set core to dynamic for dynamic recompilation in real mode for better host performance. Then we set 250,000 cycles for good performance (this may be too high for your system so lower it if necessary).
 
 We unmount previous CD-ROM disc image so Microsoft Flight Simulator 5.x disc image can be mounted and we mount Microsoft Flight Simulator 5.x CD-ROM disc image. We run the game by executing `FS5 X`. After the game has terminated we set core back to auto and return to run at 12,000 real mode cycles.
+
+## Operation Body Count
+
+**Important: Operation Body Count's CD-ROM must be physically inserted, mounted, or imgmounted, otherwise the game will not run at all.**
+
+Note: When installing Operation Body Count from the CD-ROM, make sure you select **`Maximum/Network`** as the **`Install Type`** in order to be able to play the CD music in game.
+
+```
+z:
+imgmount d path\to\BODYCOUNT.CUE -t cdrom
+c:
+cd BCCD
+BC CDMUSIC
+```
+
+`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+
+`imgmount d path\to\BODYCOUNT.CUE -t cdrom` imgmounts the Operation Body Count CD-ROM disc image which satisfies the CD check on game startup as well as enables the CD Audio to be played if requested. Replace **path\to\BODYCOUNT.CUE** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd BCCD` changes to the Operation Body Count game folder.
+
+`BC CDMUSIC` runs Operation Body Count with CD music playing in the background. Note: The CD music itself starts playing **only after** you start any new or saved game.  If you do **not** want CD music playing, you can omit `CDMUSIC` from this command.
+
+**BC Error 435: Operation Body Count Crashes to DOS on Level 40 the Final Level**
+
+If Operation Body Count crashes to DOS on Level 40, the final level of the game, it will also **corrupt your save game**.
+
+To be able to finish level 40:
+
+1. Open Dosbox-Staging and navigate to your Operation Body Count game folder: `c:\BCCD`.
+
+2. In the game folder, type `BCCD NSR250 CDMUSIC` and press `Enter`.
+
+* If you do **not** want the Operation Body Count's CD music playing, then you can omit `CDMUSIC` from this command.
+
+3. Start a level and press `Left-Shift + Alt + B` to enable the following cheats:
+
+* After pressing `Left-Shift + Alt + B`, you will see the message `Bogus Mode` in the upper lefthand corner of the screen.
+
+```
+Warps to any level			Left-Shift + Alt + W
+Reloads all Weapons			Left-Shift + Alt + R
+Invincibility Toggle			Left-Shift + Alt + I
+Plays current music track		Left-Shift + Alt + P
+Stops current music track		Left-Shift + Alt + S
+```
+
+4. Press `Left-Shift + Alt + W`, type the number `40`, and press `Enter` to warp to level 40, the final level. After level 40 loads, press `Left-Shift + Alt + R` to give yourself all weapons.
 
 ## Paganitzu 1, 2, and 3
 
