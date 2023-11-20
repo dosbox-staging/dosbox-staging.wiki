@@ -31,6 +31,7 @@ The list has been collected from various sources and only a small percentage of 
 | Blackthorne |
 | Body Blows |
 | Castle of Dr. Brain |
+| Cobra Mission | 🟢 |
 | Command Adventures: Starship |
 | Conquests of the Longbow: The Legend of Robin Hood |
 | David Leadbetter's Greens |
