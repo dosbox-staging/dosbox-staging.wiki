@@ -75,6 +75,8 @@ Examples:
   cd mydir
 ```
 
+[[Top]]
+
 ---
 # `DIR`
 Displays a list of files and subdirectories from a directory. It is one of the basic commands to help navigate the file system.
@@ -181,6 +183,8 @@ Mounts a *directory* from the host OS to a drive letter.
 <p align="center">
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/43938622/14811840-06f9-4550-b5fa-863a38b4f0cb" width="630" length="520">
 </p>
+
+[[Top]]
 
 ---
 # `MOUSECTL`
