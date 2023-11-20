@@ -3,6 +3,7 @@
 
 - [`AUTOTYPE`](#AUTOTYPE)
 - [`CD`](#cd)
+- [`CLS`](#cls)
 - [`DIR`](#dir)
 - [`IMGMOUNT`](#IMGMOUNT)
 - [`ls`](#ls)
@@ -74,6 +75,28 @@ Notes:
 Examples:
   cd
   cd mydir
+```
+
+[[Top]]
+
+---
+# `CLS`
+
+Clears the DOS screen.
+
+```
+Usage:
+  cls
+
+Where:
+  This command has no parameters.
+
+Notes:
+  Running cls clears all texts on the DOS screen, except for the command
+  prompt (e.g. Z:\ or C:\GAMES>) on the top-left corner of the screen.
+
+Examples:
+  cls
 ```
 
 [[Top]]
