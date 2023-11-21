@@ -1748,7 +1748,7 @@ DOOM2.EXE -FILE TNT31.WAD
 
 Note: From now on, TNT: Evilution will display the message `This version of Doom has been modified.` Ignore it and press `Enter` to play the game.
 
-# Hacx: Twitch 'n Kill (Standalone DOS Version)
+## Hacx: Twitch 'n Kill (Standalone DOS Version)
 
 Note 1: Hacx is **freeware**. [What Is the Standalone DOS Version? (Doomwiki)](https://doomwiki.org/wiki/Hacx#Standalone_DOS_version)
 
