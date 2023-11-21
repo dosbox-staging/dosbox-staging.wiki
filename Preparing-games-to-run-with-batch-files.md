@@ -59,6 +59,7 @@
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Final Doom - The Plutonia Experiment](#final-doom---the-plutonia-experiment)
   - [Final Doom - TNT: Evilution](#final-doom---tnt-evilution)
+  - [Hacx: Twitch 'n Kill (Standalone DOS Version)](#hacx-twitch-n-kill-standalone-dos-version)
   - [Heretic: Shadow of the Serpent Riders](#heretic-shadow-of-the-serpent-riders)
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hexen: Deathkings of the Dark Citadel](#hexen-deathkings-of-the-dark-citadel)
@@ -1746,6 +1747,32 @@ DOOM2.EXE -FILE TNT31.WAD
 `DOOM2.EXE -FILE TNT31.WAD` runs TNT: Evilution with the fix that re-adds the missing yellow key to Map 31. Go [here](https://github.com/dosbox-staging/dosbox-staging/wiki/Tips-&-tricks#final-doom-tnt---evilution-map-31-yellow-key-card-bug---official-fix-from-teamtnt) to download `TNT31FIX.ZIP` and extract `TNT31.WAD` into your TNT game folder where `DOOM2.EXE` is located. In this specific case, the game will initialize `TNT.WAD` and `TNT31.WAD`, in turn loading the levels for TNT: Evilution and **not** the original 32 levels from Doom 2.
 
 Note: From now on, TNT: Evilution will display the message `This version of Doom has been modified.` Ignore it and press `Enter` to play the game.
+
+# Hacx: Twitch 'n Kill (Standalone DOS Version)
+
+Note 1: Hacx is **freeware**. [What Is the Standalone DOS Version? (Doomwiki)](https://doomwiki.org/wiki/Hacx#Standalone_DOS_version)
+
+Note 2: You do **not** need to run the included Dosbox Staging 0.77 and can simply run `HACX.EXE` in your own install of Dosbox-Staging if you so choose.
+
+Note 3: In Hacx's `SETUP.EXE`, the music device is set to `General Midi`. You can change this to `Sound Blaster` accordingly if desired. 
+
+1. Go [here](https://www.doomworld.com/forum/topic/125304-hacx-twitch-n-kill-now-standalone-on-dos/?tab=comments#comment-2403682) and download `HACKX.ZIP`.  
+
+2. Extract the `HACX` folder into your DOS games directory (`c:\HACX`).
+
+3. Create a .bat file that contains the following commands:
+
+```
+c:
+cd HACX
+dhacx.exe
+```
+
+`c:` changes to the C drive.
+
+`cd HACX` switches to the Hacx folder.
+
+`dhacx.exe` runs Hacx itself.
 
 ## Heretic: Shadow of the Serpent Riders
 
