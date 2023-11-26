@@ -15,7 +15,7 @@
 - [Ultima Underworld I & II - Fixing Mouse Movement Issues](#ultima-underworld-i--ii---fixing-mouse-movement-issues)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 - [Prevent macOS from intercepting DOS keystrokes](#prevent-macos-from-intercepting-dos-keystrokes)
-- [Force Touch Bar and media keys to operate as function keys when using DOSBox Staging on macOS](#force-touch-bar-and-media-keys-to-operate-as-function-keys-when-using-dosbox-staging-on-macos)
+- [Force Touch Bar or media keys to operate as function keys when using DOSBox Staging on macOS](#force-touch-bar-or-media-keys-to-operate-as-function-keys-when-using-dosbox-staging-on-macos)
 
 </details>
 
