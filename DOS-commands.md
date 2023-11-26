@@ -10,6 +10,7 @@
 - [`MORE`](#MORE)
 - [`MOUNT`](#MOUNT)
 - [`MOUSECTL`](#MOUSECTL)
+- [`RESCAN`](#rescan)
 - [`XCOPY`](#xcopy)
 
 </details>
@@ -277,6 +278,31 @@ com_mouse_model     = wheel+msm
 
 
 [[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2000)]
+
+[[Top]]
+
+---
+# `RESCAN`
+
+Scans for changes on mounted DOS drives.
+
+```
+Usage:
+  rescan DRIVE
+  rescan [/a]
+
+Where:
+  DRIVE is the drive to scan for changes.
+
+Notes:
+  - Running rescan without an argument scans for changes of the current drive.
+  - Changes to this drive made on the host will then be reflected inside DOS.
+  - You can also scan for changes on all mounted drives with the /a option.
+
+Examples:
+  rescan c:
+  rescan /a
+```
 
 [[Top]]
 
