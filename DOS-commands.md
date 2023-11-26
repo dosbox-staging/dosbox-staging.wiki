@@ -205,7 +205,7 @@ Output of `ls` in the same directory. This time there's enough screen space to s
 Mounts a *directory* from the host OS to a drive letter.
 
 <p align="center">
-<img src="https://github.com/dosbox-staging/dosbox-staging/assets/43938622/14811840-06f9-4550-b5fa-863a38b4f0cb" width="630" length="520">
+<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/43938622/284093268-14811840-06f9-4550-b5fa-863a38b4f0cb.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231126%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231126T043518Z&X-Amz-Expires=300&X-Amz-Signature=81a49560f97efee8236f320d51b503da6489dd2985a66325b04f42039a821444&X-Amz-SignedHeaders=host&actor_id=43938622&key_id=0&repo_id=208509888" width="630" length="520">
 </p>
 
 [[Top]]
