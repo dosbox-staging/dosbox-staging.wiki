@@ -262,9 +262,11 @@ If a keyboard combination does not work in a DOS application, it is likely being
 
 First check if the keyboard shortcut is being caught by DOSBox Staging by checking the [keyboard mapper](Keymapper). If this is the case, you can use the keyboard mapper to change or delete the mapping to resolve the conflict.
 
-If it is not DOSBox Staging that is catching the keyboard shortcut, it is probably the host OS or window manager. For some host operating systems, such as Linux, you can typically change the keyboard shortcuts to prevent such clashes.
+If it is not DOSBox Staging that is catching the keyboard shortcut, it is probably the host OS or window manager. An example of a key that will typically be caught by the host OS is the Print Screen key, or the CTRL-ALT-DEL combination. For some host operating systems, such as Linux, you can typically change the keyboard shortcuts to prevent such clashes.
 
 If you cannot prevent the clash, you may be able to use the DOSBox Staging keyboard mapper to remap the key combination to something else.
+
+**Note:** If regular function keys (e.g., F1) don't work in DOS applications running under DOSBox Staging, check if your keyboard has an "Fn" key. On many modern keyboards the legacy function keys have been re-used for other functions such as multimedia keys (Mute, Volume, etc), and will not function as regular function keys unless you also press the "Fn" modifier key, e.g., Fn-F1. On some systems, such as ThinkPads, the function keys can be restored to their original function using a BIOS setting to invert the function key functionality, such that F1 is again F1 and the multimedia functions will instead need the Fn key.
 
 ## How to run your command-line interpreter of choice exclusively?
 
