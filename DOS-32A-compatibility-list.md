@@ -4,7 +4,11 @@ Please read that [page] to learn more about the DOS/32A extender. The following 
 
 **Note**: `Ctrl+F` comes in handy to search for specific title(s).
 
-If you still need to download DOS/32A, visit [here](https://web.archive.org/web/20220501133920fw_/https://dos32a.narechk.net/content/download.html) and click on **dos32a-912-bin.zip**.  Within the zip file, open the `binw` folder, extract `dos32a.exe` into your game folder, and follow the instructions [here](https://www.dosbox.com/wiki/TOOLS:DOS32A) accordingly.
+If you still need to download DOS/32A, visit [here](https://web.archive.org/web/20220501133920fw_/https://dos32a.narechk.net/content/download.html) and click on **dos32a-912-bin.zip**. Within the zip file, open the `binw` folder, extract `dos32a.exe` into your game folder, and follow the instructions [here](https://www.dosbox.com/wiki/TOOLS:DOS32A) accordingly.
+
+If the above archive.org download link no longer works, you can also download **dos32a-912-bin.zip** [here](https://github.com/dosbox-staging/dosbox-staging/files/13492731/dos32a-912-bin.zip).
+
+
 
 ---
 
