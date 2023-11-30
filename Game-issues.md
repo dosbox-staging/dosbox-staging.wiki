@@ -1005,7 +1005,7 @@ In order to install Lemmings 2 via CD image, you will need to do the following.
 
 1) In Dosbox-Staging 0.79 and beyond, imgmount the CD image as your D Drive: `imgmount d path\to\lemmings2.iso` and change to the D drive with `D:`.
 
-2) From the root of the CD image, xcopy all files, folders and subfolders to your mounted C drive: `xcopy /e *.* c:\lem2`
+2) From the root of the CD image, xcopy all files, folders and subfolders to your mounted C drive: `xcopy /e /i *.* c:\lem2`
 
 * This will create the folder **lem2** in your mounted C drive with all the files, folders and subfolders from the CD image.
 
