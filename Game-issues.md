@@ -945,7 +945,9 @@ Run Lemmings once (to get the other bytes correct),then on exit, enter ATTRIB -H
 to make the file READ-ONLY, preventing the byte being updated.
 ```
 
-Note: Linux and MacOS do **not** have the **attrib** command, so those users will need to run `chmod 444 RUSSELL.DAT` instead. MacOS users specifically will need to run `sudo chmod 444 RUSSELL.DAT`. If your variety of Linux does **not** use sudo, then **as root**, run `chmod 444 RUSSELL.DAT`.
+Note 1: **In Dosbox-Staging 0.81 and later**, Linux and MacOS users can run the above `ATTRIB` command already included within Dosbox-Staging as normal to modify the file permissions for `RUSSELL.DAT`. 
+
+Note 2: For Dosbox-Staging 0.80.1 or *earlier*, Linux and MacOS users  will need to run `chmod 444 RUSSELL.DAT` outside of Dosbox-Staging because the `ATTRIB` command already included in Dosbox-Staging does **not** support those operating systems. MacOS users specifically will need to run `sudo chmod 444 RUSSELL.DAT`. If your variety of Linux does **not** use sudo, then **as root**, run `chmod 444 RUSSELL.DAT`.
 
 If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
 [Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
@@ -971,6 +973,8 @@ Alternatively, instead of modifying `RUSSELL.DAT` with a hex editor, you can do 
 7) Run Lemmings in Dosbox Staging as normal.
 
 **Fixing Level Introduction Screen's Incorrect Colors**
+
+Note: **In Dosbox Staging 81.0 and later**, per [this Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/2283), you will **no longer** need to change the `machine` setting to `vgaonly`. Leave the `machine` setting as `svga_s3` in `dosbox-staging.conf` and the level introduction screen colors will be correct.
 
 In Dosbox Staging 0.75 through 0.80.1, if you run Lemmings with `machine = svga_s3`, the level introduction screen's colors will be incorrect.
 
