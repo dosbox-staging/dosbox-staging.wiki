@@ -574,7 +574,9 @@ Before creating and running the batch script below, please follow all the steps 
 
 3. Exit Dosbox-Staging and extract [PS10.EXE](http://www.old-games.ru/forum/attachments/ps10-exe-rar.20333/) into your Chasm: The Rift folder. This will overwrite the existing `PS10.EXE` file. Now you can run Chasm: The Rift with either `core = auto` or `core = dynamic` in Dosbox-Staging as normal.
 
-4. Go [here](https://www.vogons.org/download/file.php?id=9107) to download the `CTRLOOP.ZIP`file and extract only `ctrloop.com` from the zip file into the Chasm: The Rift game directory. You will then have `ctrloop.com` in your game folder.
+4. Go [here](https://www.vogons.org/download/file.php?id=9107) to download the `CTRLOOP.ZIP`file and extract only `ctrloop.com` from the zip file into the Chasm: The Rift game directory. You will then have `ctrloop.com` in your game folder.  
+
+* Note: **In Dosbox-Staging 0.81 and later,** per [this merged github pull request](https://github.com/dosbox-staging/dosbox-staging/pull/2622), running `ctrloop.com` will no longer be necessary because Dosbox-Staging directly supports the method that Chasm: The Rift uses to initialize the CD-ROM drive.
 
 5. After completing steps 1 through 4, create a .bat file containing the following commands:
 
@@ -598,6 +600,8 @@ chasm.exe
 `cd chasm` switches to the Chasm: The Rift game directory. By default, Chasm is installed to `c:\chasm`, but if this was installed somewhere else, change that in the .bat script accordingly.
 
 `ctrloop.com` fixes the [CDDA-Audio-Not-Looping-Correctly Bug](https://www.vogons.org/viewtopic.php?p=225579#p225579) as described earlier.
+
+Note: **In Dosbox-Staging 0.81 and later,** per [this merged github pull request](https://github.com/dosbox-staging/dosbox-staging/pull/2622), **you can omit `ctrloop.com` from your .bat file** because Dosbox-Staging directly supports the method that Chasm: The Rift uses to initialize the CD-ROM drive.
 
 `chasm.exe` runs Chasm: The Rift itself.  
 
