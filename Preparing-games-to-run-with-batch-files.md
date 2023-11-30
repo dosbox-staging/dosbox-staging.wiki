@@ -947,66 +947,74 @@ CYBPLUS.EXE
 
 ## Dangerous Dave Goes Nutz!
 
-Note: Abbreviated here as DD-GN. 
+Note 1: This is for the **GOG Release** of Dangerous Dave Goes Nutz! as part of the Dangerous Dave Pack.
 
-Note 2: The actual game executable is `DAVE.EXE`, **not** `DAVEGAME.EXE`.
+Note 2: The actual **game executable** is `DAVE.EXE`, **not** `DAVEGAME.EXE`.
+
+Note 3: Renaming the game folder from `DD GN` to `DD-GN` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
-cd path\to\DD-GN
+cd DD-GN
 DAVE.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\DD-GN` switches to the DD-GN game folder. Replace **path\to\DD-GN** with the location on your system.
+`cd DD-GN` switches to the DD-GN game folder. 
 
 `DAVE.EXE` runs DD-GN itself.
 
 ## Dangerous Dave in the Deserted Pirate's Hangout
 
-Note: Abbreviated here as DD-DH.
+Note 1: This is for the **GOG Release** of Dangerous Dave in the Deserted Pirate's Hangout as part of the Dangerous Dave Pack.
+
+Note 2: Renaming the game folder from `DD DH` to `DD-DH` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
-cd path\to\DD-DH
+cd DD-DH
 DAVE.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\DD-DH` switches to the DD-DH game folder. Replace **path\to\DD-DH** with the location on your system.
+`cd DD-DH` switches to the DD-DH game folder. 
 
 `DAVE.EXE` runs DD-DH itself.
 
 ## Dangerous Dave in the Haunted Mansion
 
-Note: Abbreviated here as DD-HM
+Note 1: This is for the **GOG Release** of Dangerous Dave in the Haunted Mansion as part of the Dangerous Dave Pack.
+
+Note 2: Renaming the game folder from `DD HM` to `DD-HM` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
-cd path\to\DD-HM
+cd DD-HM
 DAVE.EXE
 ```
 `c:` changes to the C drive.
 
-`cd path\to\DD-HM` switches to the DD-HM game folder. Replace **path\to\DD-HM** with the location on your system.
+`cd DD-HM` switches to the DD-HM game folder.
 
 `DAVE.EXE` runs DD-HM itself.
 
 ## Dangerous Dave's Risky Rescue
 
-Note: Abbreviated here as DD-RR
+Note: This is for the **GOG Release** of Dangerous Dave's Risky Rescue as part of the Dangerous Dave Pack.
+
+Note 2: Renaming the game folder from `DD RR` to `DD-RR` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
-cd path\to\DD-RR
+cd DD-RR
 DAVE.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\DD-RR` switches to the DD-RR game folder. Replace **path\to\DD-RR** with the location on your system.
+`cd DD-RR` switches to the DD-RR game folder.
 
 `DAVE.EXE` runs DD-RR itself.
 
