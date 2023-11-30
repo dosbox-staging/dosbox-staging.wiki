@@ -432,6 +432,8 @@ If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`,
 
 **Fix for CDDA Music Not Looping**:
 
+**Note: In Dosbox-Staging 0.81 and later,** per [this merged github pull request](https://github.com/dosbox-staging/dosbox-staging/pull/2622), running `ctrloop.com` will no longer be necessary because Dosbox-Staging directly supports the method that Chasm: The Rift uses to initialize the CD-ROM drive.
+
 1. Download and extract only `ctrloop.com` from [CTRLOOP.ZIP](https://www.vogons.org/download/file.php?id=9107) into your Chasm: The Rift folder.
 
 2. Open Dosbox-Staging and imgmount your Chasm: The Rift's CUE file to enable the game's CDDA music:
