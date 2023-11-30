@@ -1676,19 +1676,23 @@ Tip: Dune's in-game Mixer Panel allows you to control music and speech volume/ba
 
 ## Epic Pinball
 
-Note: This game has **seventeen** executable files, but the actual game executable is `PINBALL.EXE`.
+Note 1: This is for the **GOG Release** of Epic Pinball.
+
+Note 2: This game has **seventeen** executable files, but the actual **game executable** is `PINBALL.EXE`. The various `EP*.EXE` files are for the pinball tables themselves.
+
+Note 3: Renaming the `app` game folder to `epipin` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
-cd path\to\epicpinball
+cd epipin
 PINBALL.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\epicpinball` changes to Epic Pinball's game folder. Change **path\to\epicpinball** to the location of Epic Pinball's game folder on your system.
+`cd epipin` changes to Epic Pinball's game folder.
 
-`PINBALL.EXE` runs Epic Pinball itself.  All of the various `EP*.EXE` files are for the various pinball tables themselves.
+`PINBALL.EXE` runs Epic Pinball itself.
 
 ## Exhumed / Powerslave (1996)
 
