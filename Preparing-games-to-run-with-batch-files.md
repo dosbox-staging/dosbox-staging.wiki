@@ -419,6 +419,10 @@ BOPPIN.EXE
 
 ## Catacomb
 
+Note 1: This is for the **GOG Release** of Catacomb as part of the Catacombs Pack.
+
+Note 2: Renaming the game folder from `catacomb1989` to `cat1989` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
 ```
 c:
 cd cat1989\catacomb
@@ -432,6 +436,8 @@ CATACOMB.EXE
 `CATACOMB.EXE` runs Catacomb itself.
 
 ## Catacomb 3-D
+
+Note: This is for the **GOG Release** of Catacomb 3-D as part of the Catacombs Pack.
 
 ```
 c:
@@ -447,6 +453,8 @@ CAT3D.EXE
 
 ## Catacomb Abyss
 
+Note: This is for the **GOG Release** of Catacomb Abyss as part of the Catacombs Pack.
+
 ```
 c:
 cd abyss
@@ -461,7 +469,9 @@ CATABYSS.EXE
 
 ## Catacomb Apocalypse
 
-Note: Renaming the game folder to something like `apocalyp` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+Note 1: This is for the **GOG Release** of Catacomb Apocalypse as part of the Catacombs Pack.
+
+Note 2: Renaming the game folder to something like `apocalyp` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
@@ -477,7 +487,9 @@ CATAPOC.EXE
 
 ## Catacomb Armageddon
 
-Note: Renaming the game folder to something like `armagedd` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+Note 1: This is for the **GOG Release** of Catacomb Armageddon as part of the Catacombs Pack.
+
+Note 2: Renaming the game folder to something like `armagedd` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
