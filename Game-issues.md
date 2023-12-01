@@ -35,7 +35,7 @@
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
   - [Indiana Jones and His Desktop Adventures (Win3.1)](#indiana-jones-and-his-desktop-adventures-win31)
-  - [Jazz Jackrabbit](#jazz-jackrabbit-1)
+  - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
