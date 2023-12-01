@@ -57,6 +57,7 @@
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
+  - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Virtual Pool](#virtual-pool)
@@ -1414,6 +1415,61 @@ IRQ 7, at will. The base address 220h has not been changed.
 Per [this github issue](https://github.com/dosbox-staging/dosbox-staging/issues/2932#issuecomment-1732076485), while inside any of the game's platforming levels (not the overworld map), press the `Escape` key in order to adjust the gameplay speed to a lower (faster) value from the default (slowest) value of 5.
 
 [[Top]]
+
+---
+### The Elder Scrolls: Daggerfall
+
+**Patching Daggerfall, Improving Game Performance, Enabling Mouselook, Preventing Corrupted Savestates, and Configuring WASD Controls**
+
+*Thanks to UESP.NET for this information.*
+
+*Original links are [here](https://en.uesp.net/wiki/General:Playing_DOS_Installments_under_DOSBox#Daggerfall_.28free_release.29) and [here](https://en.uesp.net/wiki/General:Playing_DOS_Installments_under_DOSBox#Daggerfall_.28original_release.29)*.
+
+1. Outside of Dosbox-Staging, download the [Daggerfall 2.13 patch](https://en.uesp.net/file.shtml?dagger/files/dag213.exe) into your `dagg_cd` folder.
+
+2. In your `dosbox-staging.conf` file, set `memsize` to `63`. **In Dosbox-Staging 0.81 and later**, memsize can now be set to a maximum of **`3072`** or 3 GB.
+
+3. In your `dagg_cd` folder, open `Z.CFG` in a text editor and add the following lines:
+
+```
+texturememory 28000
+objmemsize 28000
+```
+
+* `texturememory 28000` and `objmemsize 28000` improve performance by increasing the cache for both textures and objects respectively to 28 MB each, totalling 56 MB of 64 MB overall RAM used. **In Dosbox-Staging 0.81 and later**, if you increase `memsize` above `63` in `dosbox-staging.conf`, you can also **increase** the `texturememory` and `objmemsize` sizes **beyond** 28 MB each as well. 
+
+
+4. While still in `Z.CFG`, change *`controls betaplyr.dat`* to **`controls viewplyr.dat`**. This enables mouselook as used in FPSes like Doom, Quake, etc, as opposed to using the arrow as a cursor to move in a specified direction like Ultima Underworld.
+
+5. Download [dos32a-912-bin.zip](https://github.com/dosbox-staging/dosbox-staging/files/13492731/dos32a-912-bin.zip) and extract only the files `DOS32A.EXE`, `SB.EXE` and `SVER.EXE` to your `dagg_cd` folder.
+
+6. Open Dosbox-Staging, navigate to `c:\dagg_cd`, and run `dag213.exe`. This will update your Daggerfall install to version 2.13.
+
+7. Make a backup copy of `FALL.EXE` and save it elsewhere on your system.
+
+8. In your `dagg_cd` folder, run `SB.EXE /R FALL.EXE`. This command will replace `FALL.EXE`'s existing **internal** memory extender with DOS32A which will effectively prevent Daggerfall's savestates from being corrupted by memory issues. After the command finishes, you can now delete the standalone `DOS32A.EXE` file because the DOS32A memory extender has now been merged into `FALL.EXE`.
+
+9. To confirm that `SB.EXE /R FALL.EXE` completed successfully, run `SVER FALL.EXE` and the output should now read:
+
+```
+Application Name:
+-----------------
+FALL.EXE
+
+DOS/32 Advanced DOS Extender:
+-----------------------------
+Version: 9.1.2
+```
+
+* After running `SVER.EXE`, delete `SVER.EXE`, `SB.EXE`, and `DAG213.EXE` as well since you will no longer need them.
+
+10. Run Daggerfall itself with `FALL.EXE Z.CFG` as normal.
+
+11. Once you are in-game, press `Escape`, go to the `Mouse` menu, and click on `Reverse Vertical`. Now when you move your mouse forward, you will look up. When you move your mouse backwards, you will look down. If `Reverse Vertical` is **not** enabled, when you move your mouse forward, you will look down, and when you move your mouse backward, you will look up. Adjust the various horizontal, vertical, and turn rate mouse sensitivities according to your personal preferences.
+
+12. Fortunately, unlike The Elder Scrolls: Arena, you can configure WASD keyboard controls in Daggerfall by also pressing `Escape`, then clicking on the `Keyboard` menu accordingly.
+
+13. Enjoy Daggerfall.
 
 ---
 ### Tie Fighter
