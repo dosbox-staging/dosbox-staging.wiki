@@ -3330,6 +3330,8 @@ FALL.EXE Z.CFG
 
 `FALL.EXE Z.CFG` runs The Elder Scrolls: Daggerfall itself.
 
+After verifying that Daggerfall is working correctly in Dosbox-Staging, read the [Patching Daggerfall, Improving Game Performance, Enabling Mouselook, Preventing Corrupted Savestates, and Configuring WASD Controls](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#the-elder-scrolls-daggerfall) section on the Dosbox-Staging Wiki's Game Issues page.
+
 ## Tyrian 2000
 
 Note: This is for the **freeware GOG Release** of Tyrian 2000.
