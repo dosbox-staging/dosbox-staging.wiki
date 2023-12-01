@@ -58,10 +58,10 @@
   - [Super Dog Story](#super-dog-story)
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
+  - [Virtual Pool](#virtual-pool)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
   - [Worms](#worms)
-  - [Virtual Pool](#virtual-pool-stuttering-on-high-cycle-count)
 </details>
 
 ---
@@ -1431,6 +1431,16 @@ For further explanation on mouse sampling rates, visit [here](https://github.com
 [[Top]]
 
 ---
+
+### Virtual Pool 
+
+**Fixing Game Stuttering on High Cycle Count**
+
+The game has both audio and video stutters every so often if the cycles are set too high, 40000 seems to be a stable enough count while keeping a playable framerate in both VGA and SVGA. Another thing to note, the stutters get progressively worse if using high fixed cycle counts, while using max keeps the stutters about as low as at around 80000 cycles.
+
+[[Top]]
+
+---
 ### Witchaven I & II
 
 The games are infamous for being buggy. Fortunately the source code to both games has been made available to public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The file is available on [ETTiNGRiNDER's Fortress]. 
@@ -1457,6 +1467,7 @@ If the video is playing like a slideshow you'll have to reconfigure your soundca
 
 [[Top]]
 
+---
 ### Wizball
 
 In order to run Wizball in Dosbox-Staging with working title screen music, edit the following settings in your `dosbox-staging.conf` file accordingly:
@@ -1492,6 +1503,7 @@ pcspeaker = impulse
 pcspeaker_filter = hpf 1 400 lpf 2 2500
 ```
 
+---
 ### Worms
 
 Worms has a persistent DMA transfer bug we haven't been able to fix with Sound Blaster 16 and other newer Sound Blaster card emulations.
@@ -1501,12 +1513,6 @@ The workaround is setting `sbtype` to Sound Blaster 1.0:
 ```
 C:\>config -set sbtype=sb1
 ```
-
-[[Top]]
-
----
-### Virtual Pool stuttering on high cycle count
-The game has both audio and video stutters every so often if the cycles are set too high, 40000 seems to be a stable enough count while keeping a playable framerate in both VGA and SVGA. Another thing to note, the stutters get progressively worse if using high fixed cycle counts, while using max keeps the stutters about as low as at around 80000 cycles.
 
 [[Top]]
 
