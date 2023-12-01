@@ -4,6 +4,7 @@
 - [Introduction](#introduction)
 - [How Do I Create a `.BAT` File?](#how-do-i-create-a-bat-file)
 - [How Do I Configure a Game's Sound, Music, and Controls?](#how-do-i-configure-a-games-sound-music-and-controls)
+- [What Is Inno-Extract and How Do I Use It?](#what-is-inno-extract-and-how-do-i-use-it)
 - [Examples](#examples)
   - [Alien Carnage / Halloween Harry](#alien-carnage--halloween-harry)
   - [Beneath a Steel Sky](#beneath-a-steel-sky)
@@ -171,6 +172,22 @@ To run batch files type for example `GAMEPREP.BAT` or `GAMEPREP` and hit the `â†
 * Note: Some games have a **different** filename for their setup file, such as Exhumed / Powerslave's `MENU.EXE`. Other games have an **additional** setup file solely for configuring sound and music, such as Rise of the Triad's `SNDSETUP.EXE`. If a game does not have **any** kind of setup file in its game directory, the game's settings will most likely be found in the game executable's main menu itself. Examples of games with internal setup menus include, but are not limited to: Bio Menace, Commander Keen 4 through 6, Major Stryker, and Wolfenstein 3D.
 
 4. After configuring your sound, music, and controls via any of the methods described in the note above, run your game via the relevant `.EXE`, `.BAT`, or `.COM` file.
+
+# What Is Inno-Extract and How Do I Use It?
+
+Inno-Extract allows you to extract folders and files from Inno Setup-based installers without running the actual setup executable under Windows or using Wine. GOG offline installers are Inno Setup-based installers. If you intend on playing DOS games using Dosbox-Staging, you will need to extract the game folder from the GOG offline installer into your own DOS games directory so that Dosbox-Staging can mount the game folder.
+
+Inno-Extract is a command line tool, meaning that you must run CMD or Powershell (Windows), Bash (Linux), or Terminal (MacOS) in order to use this program. Go [here](https://constexpr.org/innoextract/#download) to download Inno-Extract, and then go [here](https://constexpr.org/innoextract/innoextract.1) to become familiar with the program's command line switches. 
+
+[9 Ways to Open the Command Prompt or PowerShell on Windows](https://www.makeuseof.com/windows-open-command-prompt-powershell/)
+
+[How to Start Using the Linux Terminal](https://www.howtogeek.com/140679/beginner-geek-how-to-start-using-the-linux-terminal/)
+
+[Opening Terminal on a Mac](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
+
+**Note: When running Inno-Extract without arguments, the game folder(s) and file(s) will be extracted to the current directory. To avoid this scenario, use the `-d` switch to specify a destination directory. If you use the `-d` switch and the destination directory does not exist, the `-d` switch will create it. However, the parent directory must exist or extracting will fail.** 
+
+`inno-extract.exe -d c:\gamedata\daggerf path\to\setup_tes_daggerfall_2.0.0.4.exe` extracts all the folders and files from `setup_tes_daggerfall_2.0.0.4.exe` into `c:\gamedata\daggerf`.  If the destination directory does not exist, the `-d` switch will create it. However, the parent directory must exist or extracting will fail. Replace **path\to\setup_tes_daggerfall_2.0.0.4.exe** with the location of the GOG offline installer on your system.
 
 # Examples
 
