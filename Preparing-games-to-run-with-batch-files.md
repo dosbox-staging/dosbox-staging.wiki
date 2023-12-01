@@ -3330,7 +3330,7 @@ FALL.EXE Z.CFG
 
 `FALL.EXE Z.CFG` runs The Elder Scrolls: Daggerfall itself.
 
-After verifying that Daggerfall is working correctly in Dosbox-Staging, read the [Patching Daggerfall, Improving Game Performance, Enabling Mouselook, Preventing Corrupted Savestates, and Configuring WASD Controls](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#the-elder-scrolls-daggerfall) section on the Dosbox-Staging Wiki's Game Issues page.
+After verifying that Daggerfall is working correctly in Dosbox-Staging, read the [Recommended Improvements for Daggerfall](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#the-elder-scrolls-daggerfall) section on the Dosbox-Staging Wiki's Game Issues page. After completing the steps listed there, Daggerfall will be patched to its latest official version (2.13), game performance will be improved, mouselook will be enabled,  savestates will no longer be corrupted, and WASD Controls will be configured.
 
 ## Tyrian 2000
 
