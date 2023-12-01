@@ -1419,7 +1419,15 @@ Per [this github issue](https://github.com/dosbox-staging/dosbox-staging/issues/
 ---
 ### The Elder Scrolls: Daggerfall
 
-**Patching Daggerfall, Improving Game Performance, Enabling Mouselook, Preventing Corrupted Savestates, and Configuring WASD Controls**
+**Recommended Improvements for Daggerfall**
+
+```
+Daggerfall patched to its latest official version (2.13)
+Game performance improved 
+Mouselook enabled 
+Corrupted savestates prevented 
+WASD Controls configured 
+```
 
 *Thanks to UESP.NET for this information.*
 
