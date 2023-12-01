@@ -1898,6 +1898,10 @@ HEXENDK.EXE
 
 ## Hocus Pocus
 
+Note 1: This is for the **GOG Release** of Hocus Pocus.
+
+Note 2: Renaming the game folder to `hocus` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
 1) Follow [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-Cards#procedure) to enable Gravis UltraSound in Dosbox-Staging.
 
 2) Create the .bat file below:
