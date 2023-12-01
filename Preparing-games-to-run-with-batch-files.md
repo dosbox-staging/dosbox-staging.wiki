@@ -2003,17 +2003,19 @@ VGASHOOT.EXE
 
 ## Jazz Jackrabbit 1
 
-Note: This is for the **GOG Release** of Jazz Jackrabbit 1.
+Note 1: This is for the **GOG Release** of Jazz Jackrabbit 1.
+
+Note 2: Renaming the game folder to `jazz` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
 
 ```
 c:
-cd path\to\jazz
+cd jazz
 JAZZ.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\jazz` switches to the Jazz Jackrabbit 1 folder. Replace **path\to\jazz** with the location on your system.
+`cd jazz` switches to the Jazz Jackrabbit 1 folder.
 
 `JAZZ.EXE` runs Jazz Jackrabbit 1 itself.
 
