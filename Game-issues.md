@@ -35,6 +35,7 @@
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
   - [Indiana Jones and His Desktop Adventures (Win3.1)](#indiana-jones-and-his-desktop-adventures-win31)
+  - [Jazz Jackrabbit](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
@@ -729,6 +730,19 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 ### Indiana Jones and His Desktop Adventures (Win3.1)
 
 If the dialogue balloons exhibit graphical glitch and are not correctly filled, it is likely you are not using a proper S3 driver. Check the [Wiki](Windows-3.1x#display) for a correct version. In short you need version `1.41B5`. [Source](https://www.vogons.org/viewtopic.php?p=1142282).
+
+[[Top]]
+
+---
+### Jazz Jackrabbit 1
+
+**How to Bypass the Orbitus 2 Level**
+
+The current GOG offline installer `setup_jazz_jackrabbit_collection_2.0_csv2_(51327).exe` **finally** addressed the infamous Orbitus 2 level bug. However, if you still find yourself stuck on the Orbitus 2 level, do the following:
+
+Pause the game with `P`, press `Backspace` then type the word `cstrike`. The `cstrike` cheat gives you a flying surfboard which will allow you to enter the narrow gap in the bounce-pad section. To get rid of the surfboard, repeat the above process again while game is paused.
+
+Alternatively, if you don't want to bother with this level at all, use the cheat `lamer`, which allows you to skip the level entirely, instead of `cstrike`.
 
 [[Top]]
 
