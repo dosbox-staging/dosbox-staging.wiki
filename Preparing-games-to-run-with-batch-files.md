@@ -213,7 +213,7 @@ cd alicarn
 CARNAGE.EXE
 ```
 
-`z:` switches to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` switches to the Z drive which is where the Autotype command is located.
 
 `autotype -w 4 -p 2 enter enter enter enter enter` waits 4 seconds (`-w 4`) before pressing the enter key 5 times at a pace of two seconds (`-p 2`) between each specified keystroke.  This automates skipping past the company logo, intro cutscenes, and title screen.
 
@@ -369,7 +369,7 @@ BLOOD.EXE
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\game.ins -t cdrom` imgmounts Blood's CD-Audio. Replace **path\to\game.ins** with the location on your system. However, leave `game.ins` in the `blood` folder because `game.ins` searches for the `.ogg` files in the `blood` folder itself. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 8 `.ogg` files files after `game.ins` was imgmounted.
 
@@ -408,7 +408,7 @@ CRYPTIC.EXE
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\game.ins -t cdrom` imgmounts Blood's CD-Audio. Replace **path\to\game.ins** with the location on your system. However, leave `game.ins` in the `blood` folder because `game.ins` searches for the `.ogg` files in the `blood` folder itself. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 8 `.ogg` files files after `game.ins` was imgmounted.
 
@@ -704,7 +704,7 @@ c:
 cd comcon
 C&C.EXE
 ```
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\DOSCNC_GDI.iso -t cdrom` imgmounts the *first* of two CD-ROM disc images, that C&C **requires** in order to run, as your D drive. Replace **path\to\DOSCNC_GDI.iso** with the specific location of the iso file on your system.
 
@@ -819,7 +819,7 @@ CD CORR7CD
 call CORR7.BAT
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\Corridor7.cue -t cdrom` imgmounts the CD-ROM disc image to satisfy the game's CD-ROM check on startup. Replace **path\to\Corridor7.cue** with the location on your system.
 
@@ -1081,7 +1081,7 @@ call d2.bat
 
 `cycles = 100000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 100,000 CPU Cycles per millisecond. Descent 2 runs at normal game speed with this number of CPU Cycles.
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\DESCENT2.CUE -t cdrom` imgmounts the CD-ROM disc image to play the CDDA music and satisfy the game's CD-ROM check on startup.  Replace **path\to\DESCENT2.CUE** with the location on your system.
 
@@ -1159,7 +1159,7 @@ call HELL2PAY.BAT
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -w .5 -p 1 9 enter` waits half a second (`-w .5`) before typing the number `9` and `Enter` keys at a pace of one second (`-p 1`) between each specified keystroke. This automates selecting your version of Doom 2 upon launching Hell 2 Pay and then pressing `Enter` to go past the `This version of Doom has been modified` message. 
 
@@ -1208,7 +1208,7 @@ call PERDGATE.BAT
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -w .5 -p 1 9 enter` waits half a second (`-w .5`) before typing the number `9` and `Enter` keys at a pace of one second (`-p 1`) between each specified keystroke. This automates selecting your version of Doom 2 upon launching Perdition's Gate and then pressing `Enter` to go past the `This version of Doom has been modified` message.  
 
@@ -1244,7 +1244,7 @@ AV.EXE -file wads\AV.WAD wads\AV.DEH wads\AVMOVFIX.WAD
 ```
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -w 1` waits 1 second (`-w 1`) before pressing `Enter`. This automates skipping past the `This version of Doom has been modified` message on game startup.
 
@@ -1283,7 +1283,7 @@ BATMAN.EXE -file batman.wad
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -w 1 enter` waits a second (`-w 1`) before pressing the `Enter` key. This automates pressing `Enter` to go past the `This version of Doom has been modified` message. 
 
@@ -1316,7 +1316,7 @@ DOOM2.EXE -file wads\MM.WAD wads\MMMUS.WAD
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -w 1` waits 1 second (`-w 1`) before pressing `Enter`. This automates skipping past the `This version of Doom has been modified` message on game startup.
 
@@ -1349,7 +1349,7 @@ DOOM2.EXE -file wads\MM2.WAD wads\MM2MUS.WAD
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -w 1` waits 1 second (`-w 1`) before pressing `Enter`. This automates skipping past the `This version of Doom has been modified` message on game startup.
 
@@ -1444,7 +1444,7 @@ cd duke3d
 DUKE3D.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\ATOMIC15.CUE -t cdrom` imgmounts the CD-ROM disc image to satisfy the game's CD-ROM check on startup.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
 
@@ -1507,7 +1507,7 @@ cd gamer
 GAMER.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\ATOMIC15.CUE -t cdrom` imgmounts the Duke Nukem 3D: Atomic Edition CD-ROM disc image to satisfy both Duke It Out in DC's and Duke Caribbean's CD-ROM check on startup.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
 
@@ -1616,7 +1616,7 @@ cd duke3d
 call NWINTER.BAT
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\ATOMIC15.CUE -t cdrom` imgmounts the Duke Nukem 3D: Atomic Edition CD-ROM disc image to satisfy Nuclear Winter's CD-ROM check on startup.  Replace **path\to\ATOMIC15.CUE** with the location on your system.
 
@@ -1681,7 +1681,7 @@ call DUNE.BAT
 
 `oplmode = opl3gold` sets the OPL mode to Adlib Gold surround sound mode for [Dosbox Staging 0.79 and beyond](https://dosbox-staging.github.io/downloads/release-notes/0.79.0/#adlib-gold-surround-module-emulation). Dune is the **only** game that makes use of this sound card.
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) and [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) commands are located.
+`z:` changes to the Z drive which is where the Imgmount and Autotype commands are located.
 
 `imgmount d path\to\dune.iso -t cdrom` imgmounts the Dune CD ISO file. Replace **path\to\dune.iso** with the location on your system. If the ISO is not mounted, the game will not run at all.
 
@@ -1734,7 +1734,7 @@ cd powslave
 EX.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) and [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) commands are located.
+`z:` changes to the Z drive which is where the Imgmount and Autotype commands are located.
 
 `imgmount d path\to\powslave\game.ins -t cdrom` imgmounts the CD-Audio for Exhumed / Powerslave and satisfies the CD-ROM check on startup.  Replace **path\to\powslave\game.ins** with the location on your system. However, leave `game.ins` in the `powslave` folder because `game.ins` searches for the `music` subfolder to play Exhumed / Powerslave's CD-Audio. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 18 `.ogg` audio files after `game.ins` was imgmounted.  
 
@@ -1850,7 +1850,7 @@ HEXEN.EXE
 ```
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within `dosbox-staging.conf`, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\HEXEN11.CUE -t cdrom` imgmounts the CD Audio for this game. Replace **path\to\HEXEN11.CUE** with the location on your system.
 
@@ -1903,7 +1903,7 @@ HEXENDK.EXE
 
 `mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\hexen11.cue -t cdrom` imgmounts the **original Hexen: Beyond Heretic CD-ROM disc image** that contains Redbook CD Audio. If you previously configured Redbook CD Audio for Hexen: Beyond Heretic via `c:\hexen\setup.exe`, Deathkings will **also** play it.
 
@@ -1976,7 +1976,7 @@ HOSTAGE.COM
 
 `tandy = on` enables Tandy Sound System emulation.
 
-`z:` switches to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` switches to the Z drive which is where the Autotype command is located.
 
 `autotype -w 1 f2 enter` waits 1 second (`-w 1`) before typing the `F2` and `Enter` keys.  This automates pressing `F2` to select EGA mode and pressing `Enter` to bypass the error message about a missing floppy disk.
 
@@ -2147,7 +2147,7 @@ d:
 JP.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) and [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#IMGMOUNT) commands are located.
+`z:` changes to the Z drive which is where the Autotype and Imgmount commands are located.
 
 `autotype -w 3 -p 2 enter enter enter` waits 3 seconds (`-w 3`) before pressing `Enter` 3 consecutive times at a pace of 2 seconds (`-p 2`) between each specified keystroke. This automates skipping 2 company logos and the title screen to reach the game's main menu.
 
@@ -2436,7 +2436,7 @@ cd mariod
 call MARIOD.BAT
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\mariom.iso -t iso` plays the relevant audio and video files when Mario visits the various cities in-game.  Replace **path\to\mariom.iso** with the location on your system.
 
@@ -2505,7 +2505,7 @@ MM.EXE
 
 `cycles = 1000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 1,000 CPU Cycles per millisecond.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -p .5 right right down down down down right down enter space` presses the `Right Arrow` key twice, the `Down Arrow` key four times, the `Right Arrow` key once, the `Down Arrow` key once, the `Enter` key, and then the `Space` key sequentially at a pace (`-p .5`) of half a second between each specified keystroke.  This automates setting the Graphics Card to `VGA`, setting the Joystick to `Off`, selecting `Start a New Game` by first pressing `Enter`, then pressing `Space` at the Title Screen to open the game's first level.
 
@@ -2551,7 +2551,7 @@ MM.EXE
 
 `cycles = 1000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 1,000 CPU Cycles per millisecond.
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -p .5 right right down down down down right down enter space` presses the `Right Arrow` key twice, the `Down Arrow` key four times, the `Right Arrow` key once, the `Down Arrow` key once, the `Enter` key, and then the `Space` key sequentially at a pace (`-p .5`) of half a second between each specified keystroke.  This automates setting the Graphics Card to `VGA`, setting the Joystick to `Off`, selecting `Start a New Game` by first pressing `Enter`, then pressing `Space` at the Title Screen to open the game's first level.
 
@@ -2608,7 +2608,7 @@ cd BCCD
 call BC.BAT CDMUSIC
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\BODYCOUNT.CUE -t cdrom` imgmounts the Operation Body Count CD-ROM disc image which satisfies the CD check on game startup as well as enables the CD Audio to be played if requested. Replace **path\to\BODYCOUNT.CUE** with the location on your system.
 
@@ -2735,7 +2735,7 @@ cd quake
 QUAKE.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\QUAKE106.CUE -t cdrom` imgmounts the CD audio for this game. Replace **path\to\QUAKE106.CUE** with the location on your system.
 
@@ -2815,7 +2815,7 @@ cd redram
 RR.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount), [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype), and Mixer commands are located.
+`z:` changes to the Z drive which is where the Imgmount, Autotype, and Mixer commands are located.
 
 `imgmount d path\to\REDNECK.inst -t iso -fs -iso` imgmounts the CD-Audio for Redneck Rampage. Replace **path\to\REDNECK.inst**  with the location on your system. Per [this Dosbox-Staging Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/349#issuecomment-704611357), the GOG release of this game apparently uses the `.inst` extension in place of a `.CUE` File.  If you do not like country music, you can also choose to omit this command from the .bat file accordingly. 
 
@@ -2853,7 +2853,7 @@ cd redram66
 ROUTE66.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount), [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype), and Mixer commands are located.
+`z:` changes to the Z drive which is where the Imgmount, Autotype, and Mixer commands are located.
 
 `imgmount d path\to\REDNECK.inst -t iso -fs -iso` imgmounts the CD-Audio for Redneck Rampage. Replace **path\to\REDNECK.inst** with the location on your system. Per [this Dosbox-Staging Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/349#issuecomment-704611357), the GOG releases of the Redneck Rampage games apparently use the `.inst` extension in place of a `.CUE` File. If you do not like country music, you can also choose to omit this command from the .bat file accordingly. 
 
@@ -2887,7 +2887,7 @@ cd rrra
 RA.EXE
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount), [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype), and Mixer commands are located.
+`z:` changes to the Z drive which is where the Imgmount, Autotype, and Mixer commands are located.
 
 `imgmount d path\to\RRRAGAIN.inst -t cdrom` imgmounts the CD-Audio for Redneck Rampage Rides Again. Replace **imgmount d path\to\RRRAGAIN.inst -t cdrom** with the location on your system. Per [this Dosbox-Staging Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/349#issuecomment-704611357), the GOG releases of the Redneck Rampage games apparently use the `.inst` extension in place of a `.CUE` File. If you do not like country music, you can also choose to omit this command from the .bat file accordingly.
 
@@ -2912,7 +2912,7 @@ c:
 cd renegade
 R.EXE
 ```
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmount command is located.
 
 `imgmount d path\to\RENEGADE.CUE -t cdrom` imgmounts the CD audio for this game.  Replace **path\to\RENEGADE.CUE** with the location on your system.
 
@@ -3162,7 +3162,7 @@ cd stargun
 stargun.exe /logo- /intro-
 ```
 
-`z:` changes to the Z drive which is where the [Autotype](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#autotype) command is located.
+`z:` changes to the Z drive which is where the Autotype command is located.
 
 `autotype -w 3 esc` waits three seconds (`-w 3`) to press the `Escape` key. This automates pressing `Escape` to go past the title screen.
 
@@ -3298,7 +3298,7 @@ cd arena_cd
 call arena.bat
 ```
 
-`z:` changes to the Z drive which is where the [Imgmount](https://github.com/dosbox-staging/dosbox-staging/wiki/DOS-commands#imgmount) command is located.
+`z:` changes to the Z drive which is where the Imgmountcommand is located.
 
 `mount d path\to\arenadisc\app -t cdrom` mounts the folder as a CD-ROM which is required to satisfy the CD-ROM check on startup. Replace **path\to\arenadisc\app** with the location of the `app` folder on your system.
 
