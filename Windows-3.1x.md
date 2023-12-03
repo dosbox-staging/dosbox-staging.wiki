@@ -729,7 +729,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [`FAKESHAR.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068869/FAKESHAR.zip
 [fonts]: #fonts
 [games for Windows 3.1]: https://en.wikipedia.org/wiki/List_of_Windows_3.x_games
-[Get Started]: Get-Started
+[Get Started]: Getting-started
 [GSview]: http://pages.cs.wisc.edu/~ghost/
 [Indiana Jones and His Desktop Adventures]: Games-issues#indiana-jones-and-his-desktop-adventures-win31
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
