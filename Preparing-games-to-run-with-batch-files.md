@@ -3054,6 +3054,10 @@ Also, after starting `second.exe`, at the demo's configuration screen, set Sound
 
 ## Secret Agent 1, 2, and 3 
 
+Note 1: This is for the **GOG Release** of Secret Agent.
+
+Note 2: Renaming the game folder to `secagent` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
 The following three separate .bat files will run their respective Secret Agent episodes:
 
 ```
