@@ -2100,6 +2100,10 @@ JETPACK.EXE
 
 ## Jill of the Jungle 1, 2, and 3
 
+Note 1: This is for the **GOG Release** of Jill of the Jungle 1, 2, and 3 as part of Jill of the Jungle: The Complete Trilogy.
+
+Note 2: Renaming the game folder to `jill` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
 The following three separate .bat files will run their respective Jill of the Jungle episodes:
 
 ```
