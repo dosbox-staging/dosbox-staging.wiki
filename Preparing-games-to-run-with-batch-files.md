@@ -2977,6 +2977,10 @@ ROTT.EXE
 
 ## ScubaVenture: The Search for Pirate's Treasure
 
+Note 1: This is for the **GOG Release** of ScubaVenture: The Search for Pirate's Treasure.
+
+Note 2: Renaming the game folder from `C` to `scuba` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
 ```
 c:
 cd scuba
@@ -2995,7 +2999,7 @@ SCUBA.EXE
 
 [Second Reality by Future Crew - Download Link](https://files.scene.org/view/mirrors/hornet/demos/1993/0-9/2ndreal.zip)
 
-*Note: Place the demo files in a directory tree like `C:\2NDREL\`: This demo has a bug where the second half of the demo crashes if the full path is too short, or too long. (e.g. C:\DEMOS\FC\2NDREL is too long and triggers the crash as does putting it directly into C:\).* 
+*Note: Place the demo files in a directory tree like `C:\2NDREL\`: This demo has a bug where the second half of the demo crashes if the full path is too short, or too long. (e.g. `C:\DEMOS\FC\2NDREL` is too long and triggers the crash as does putting it directly into `C:\`.* 
 
 Take the settings listed in [this Github post](https://github.com/dosbox-staging/dosbox-staging/issues/1002#issuecomment-846605312) (*excluding* startup_verbosity) and create a .bat file with the settings below:
 
