@@ -26,7 +26,7 @@ Note that there are a few other less important actions that are not assigned to 
 | Ctrl+F4 		| Update filesystem cache of the mounted drives. Useful if you changed something on a mounted drive outside of DOSBox Staging.<br> **Also cycles through multiple disk images mounted with the `IMGMOUNT` command (useful for multi-CD games).** |
 | Ctrl+F8 	    | Mute/unmute all audio output |
 | Ctrl+F9    	| Shut down DOSBox Staging |
-| Ctrl+Alt+Home | Restart DOSBox Staging & reload the config (Ctrl+Opt+Fn+Left on MacBooks with no Home key) |
+| Ctrl+Alt+Home | Restart DOSBox Staging & reload the config |
 | Ctrl+F2 	    | Reload the current shader from disk (useful for tweaking shader settings) |
 
 
@@ -37,7 +37,7 @@ Note that there are a few other less important actions that are not assigned to 
 | Ctrl+F11 	    | Decrease the CPU cycles setting (slows down the emulation) |
 | Ctrl+F12 	    | Increase the CPU cycles setting (speeds up the emulation) |
 | Alt+F12 	    | Fast-forward mode ("turbo button", or "unlock speed"). Only active while the special key is held down. |
-| Alt+Pause     | Pause/unpause emulation (Cmd+P on macOS) |
+| Alt+Pause     | Pause/unpause emulation |
 
 
 ## Captures
