@@ -26,7 +26,7 @@ Note that there are a few other less important actions that are not assigned to 
 | Ctrl+F4 		| Update filesystem cache of the mounted drives. Useful if you changed something on a mounted drive outside of DOSBox Staging.<br> **Also cycles through multiple disk images mounted with the `IMGMOUNT` command (useful for multi-CD games).** |
 | Ctrl+F8 	    | Mute/unmute all audio output |
 | Ctrl+F9    	| Shut down DOSBox Staging |
-| Ctrl+Alt+Home | Restart DOSBox Staging |
+| Ctrl+Alt+Home | Restart DOSBox Staging & reload the config (Ctrl+Opt+Fn+Left on MacBooks with no Home key) |
 | Ctrl+F2 	    | Reload the current shader from disk (useful for tweaking shader settings) |
 
 
@@ -37,7 +37,7 @@ Note that there are a few other less important actions that are not assigned to 
 | Ctrl+F11 	    | Decrease the CPU cycles setting (slows down the emulation) |
 | Ctrl+F12 	    | Increase the CPU cycles setting (speeds up the emulation) |
 | Alt+F12 	    | Fast-forward mode ("turbo button", or "unlock speed"). Only active while the special key is held down. |
-| Alt+Pause     | Pause emulation |
+| Alt+Pause     | Pause/unpause emulation (Cmd+P on macOS) |
 
 
 ## Captures
@@ -53,7 +53,7 @@ All captured files go into the capture folder which is by default within the `DO
 
 ## Composite emulation 
 
-Composite emulation is only availble for the `cga`, `pcrj` and `tandy` machine types (e.g., `machine = cga` in the `[dosbox]` section).
+Composite emulation is only available for the `cga`, `pcjr` and `tandy` machine types (e.g., `machine = cga` in the `[dosbox]` section).
 
 | Key | Action |
 | --- | --- |
@@ -66,12 +66,17 @@ Monochrome emulation is only available for the `hercules` and `cga_mono` machine
 
 | Key | Action |
 | --- | --- |
-| F11           | Cycle through amber, green, white, and paperwhilte monochrome monitor colours |
+| F11           | Cycle through amber, green, white, and paperwhite monochrome monitor colours |
 
 
 # macOS notes
 
 On macOS, use **Command** key instead of **Ctrl** key, and the **Option** key instead of the **Alt** key.
 
-If you're having trouble with the function keys, you may need to set your **F** keys to behave as function keys. You can do this by going to _System Preferences > Keyboard_, and then enabling the _Use F1, F2, etc. keys as standard function keys_ option. 
+This works for the majority of the special keys, but some have special macOS equivalents:
+
+- Pause/unpause is **Cmd+P**
+- Restart DOSBox Staging & reload the config is **Ctrl+Opt+Fn+Left** on MacBooks with no **Home** key
+
+If you're having trouble with the function keys, you may need to set your **F** keys to behave as function keys. You can do this by going to _System Preferences > Keyboard_, and then enabling the _Use F1, F2, etc. keys as standard function keys_ option.
 
