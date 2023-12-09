@@ -142,6 +142,8 @@ Duke4's discord channel also includes subsections for Nblood and PCExhumed.
 * [Raze - GZDoom Wiki](https://zdoom.org/wiki/Raze)
 * [Raze - Official Discord Channel](https://discord.gg/tmTSDTp)
 * [Zdoom Forums: How to make Build games work with Raze](https://forum.zdoom.org/viewtopic.php?p=1186278#p1186278)
+* [Zdoom Forums: File and Directory Structure for the Redneck Rampage Games](https://forum.zdoom.org/viewtopic.php?p=1247573#p1247573)
+* [Zdoom Forums: How to Run Raze Games from the Command Line or Shortcuts](https://forum.zdoom.org/viewtopic.php?p=1247750#p1247750)
 
 ## Witchaven 1 + 2, TekWar, & Legend of the Seven Paladins:
 
