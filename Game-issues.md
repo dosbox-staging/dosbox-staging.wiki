@@ -52,6 +52,7 @@
   - [Prince of Persia](#prince-of-persia)
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
+  - [Quake 1](#quake-1)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
@@ -1314,6 +1315,26 @@ cycles = 120000
 
 https://github.com/dosbox-staging/dosbox-staging/assets/1557255/35682ed2-bb46-4c07-a3ea-a19d1a9ce088
 
+
+[[Top]]
+
+---
+
+### Quake 1
+
+**Enabling Mouselook**
+
+Mouselook is **not** enabled by default in Quake 1 and also **cannot** be enabled via the game menu.
+
+To enable mouselook, you will have to do the following:
+
+1. In your Quake 1 installation, open the `ID1` folder. (For example: `c:\quake\ID1`).
+
+2. In your `ID1` folder, create a new text file and rename it to `autoexec.cfg`.
+
+3. Open `autoexec.cfg` in a text editor (such as Notepad, Notepad++, Nano, Vim, etc).
+
+4. Type the cvar `+mlook` and save the file.
 
 [[Top]]
 
