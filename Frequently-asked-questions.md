@@ -14,6 +14,7 @@
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
+  - [How Do I Adjust Mouse Sensitivity?](#how-do-i-adjust-mouse-sensitivity)
 
 - Video
   - [Pipeline Breakdown](#pipeline-breakdown)
@@ -217,6 +218,14 @@ You have to run DOSBox Staging first then type in the following command:
 ```console
 C:\>config -wc
 ```
+
+### How Do I Adjust Mouse Sensitivity?
+
+1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, Textedit, Nano, Vi, or Vim.
+
+2. Scroll to **line 328** where you will find the setting `mouse_sensitivity` which has a default value of `100`.
+
+3. Change the value or leave it as is.
 
 [[Top]]
 
