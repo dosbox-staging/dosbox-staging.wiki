@@ -367,6 +367,8 @@ will only happen if you have a sound card. If you have a PC speaker, you won't h
 
 ### Blood
 
+**Avoiding the 640x400 Video Resolution Bug**
+
 Per [this github issue](https://github.com/dosbox-staging/dosbox-staging/issues/3097), when you set the resolution to **640x400** and start an episode that begins with a cutscene, the aspect correction stops working in-game. This is a game bug, but **not** a Dosbox-Staging bug.
 
 To avoid running into this unusual issue, set the resolution to any one of the following:
@@ -376,6 +378,18 @@ To avoid running into this unusual issue, set the resolution to any one of the f
 800x600
 1024x768
 ```
+
+**Save Game Bug Fix**
+
+*Thanks to Nukeykt for reverse engineering Blood's source code and Tmyqlfpir for creating the difficulty savegame fix.*
+
+Blood has a very serious save game [bug](https://github.com/OpenRift412/Blood-SAVEFIX#readme) that messes up the damage scaling of the current difficulty when a savegame is loaded. The patched file below addresses this issue in DOS:
+
+1. Make a backup of your original `BLOOD.EXE` file and move it somewhere else on your system.
+
+2. Go to https://github.com/OpenRift412/Blood-SAVEFIX/releases and download the patched `BLOOD.EXE` to your `blood` game folder.
+
+3. Run the patched `BLOOD.EXE` in Dosbox-Staging as normal.
 
 [[Top]]
 
