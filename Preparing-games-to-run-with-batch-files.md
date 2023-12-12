@@ -112,6 +112,7 @@
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
   - [Shadow Warrior (1997) - GOG Release](#shadow-warrior-1997---gog-release)
   - [Shadow Warrior (1997): Twin Dragon - GOG Release](#shadow-warrior-1997-twin-dragon---gog-release)
+  - [Shadow Warrior (1997): Wanton Destruction - GOG Release](#shadow-warrior-1997-wanton-destruction---gog-release)
   - [Space Quest 6](#space-quest-6)
   - [Spellcasting 101, 201 and 301](#spellcasting-101-201-and-301)
   - [Stargunner](#stargunner)
@@ -3181,6 +3182,39 @@ TDRAGON.EXE
 `cd shwar\DRAGON` switches to the Twin Dragon game subfolder.
 
 `TDRAGON.EXE` runs Twin Dragon itself.
+
+## Shadow Warrior (1997): Wanton Destruction - GOG Release
+
+Note 1: Shadow Warrior (1997): Wanton Destruction is **free** on GOG as part of https://www.gog.com/en/game/shadow_warrior_complete.
+
+Note 2: Shadow Warrior (1997): Wanton Destruction - GOG Release needs `GAME.DAT` imgmounted in order to play Shadow Warrior's CD-Audio. **Additionally, if you start Wanton Destruction without `GAME.DAT` imgmounted, the game will crash**.
+
+1. Navigate to the `shwar` game folder and run `SETUP.EXE` to configure controls and change video resolution as you see fit.
+
+2. Exit `SETUP.EXE` and run **`WANTON.EXE`** to start Wanton Destruction. 
+
+3. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z:
+imgmount d path\to\shwar\GAME.DAT -t cdrom
+autotype -w 1 enter
+c:
+cd shwar
+WANTON.EXE
+```
+
+`z:` changes to the Z drive which is where the Imgmount and Autoype commands are located.
+
+`imgmount d path\to\shwar\GAME.DAT -t cdrom` imgmounts the CD-Audio for Shadow Warrior (1997): Wanton Destruction. However, leave `GAME.DAT` in the `shwar` folder because `GAME.DAT` searches for the `MUSIC` subfolder to play Shadow Warrior's CD-Audio. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 13 .ogg audio files after `GAME.DAT` was imgmounted.
+
+`autotype -w 1 enter` waits 1 second before pressing the `Enter` key. This automates selecting Single Player mode for Wanton Destruction.
+
+`c:` changes to the C drive.
+
+`cd shwar` switches to the Shadow Warrior (1997) game folder which also contains Wanton Destruction as well.
+
+`WANTON.EXE` runs Wanton Destruction itself.
 
 ## Space Quest 6
 
