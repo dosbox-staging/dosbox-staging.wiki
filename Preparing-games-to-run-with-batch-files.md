@@ -110,6 +110,7 @@
   - [Second Reality by Future Crew (Demoscene)](#second-reality-by-future-crew-demoscene)
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
+  - [Shadow Warrior (1997) - GOG Release](#shadow-warrior-1997---gog-release)
   - [Space Quest 6](#space-quest-6)
   - [Spellcasting 101, 201 and 301](#spellcasting-101-201-and-301)
   - [Stargunner](#stargunner)
@@ -3105,6 +3106,50 @@ SW.EXE
 `cd sw` switches to the Shadow Warrior game folder.
 
 `SW.EXE` runs Shadow Warrior itself.
+
+## Shadow Warrior (1997) - GOG Release
+
+Note 1: Shadow Warrior (1997) is **free** on GOG as part of https://www.gog.com/en/game/shadow_warrior_complete.
+
+Note 2: The **GOG release** of Shadow Warrior (1997) needs `GAME.DAT` imgmounted in order to play the game's CD-Audio and does **not** check for the CD-ROM to be inserted on startup.
+
+Note 3:  Renaming the game folder from `app` to `shwar` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, then run the commandline tool Inno-Extract on your Shadow Warrior Classic Complete installer. Give the folder a name like `SW`. Replace **path\to\SW** with wherever you decide to put the folder on your system.
+
+* `inno-extract.exe -d path\to\SW setup_shadow_warrior_complete_2.0.0.7.exe`
+
+2. Move the `app` subfolder to your DOS games folder and rename it to `shwar`.
+
+3. Open Dosbox-Staging and imgmount `GAME.DAT` as your D drive to enable Shadow Warrior's CD-Audio:
+
+* `imgmount d path\to\shwar\GAME.DAT -t cdrom`
+
+4. Navigate to the `shwar` game folder and run `SETUP.EXE` to configure controls and change video resolution as you see fit.
+
+* The `shwar` game folder also contains `WANTON.EXE` for the Wanton Destruction mission pack, as well as the `DRAGON` subfolder which contains `TDRAGON.EXE` for the Twin Dragon mission pack.
+
+5. Exit `SETUP.EXE` and run `SW.EXE` to start Shadow Warrior (1997).
+
+6. For subsequent playthroughs, create a bat file that contains the following commands:
+
+```
+z:
+imgmount d path\to\shwar\GAME.DAT -t cdrom
+c:
+cd shwar
+SW.EXE
+```
+
+`z:` changes to the Z drive which is where the Imgmount command is located.
+
+`imgmount d path\to\shwar\GAME.DAT -t cdrom`  imgmounts the CD-Audio for Shadow Warrior (1997). Replace **path\to\shwar\GAME.DAT** with the location on your system. However, leave `GAME.DAT` in the `shwar` folder because `GAME.DAT` searches for the `MUSIC` subfolder to play Shadow Warrior's CD-Audio. In the Dosbox-Staging Status Window, when you run this .bat file and start the game, you will see Dosbox-Staging loading 13 .ogg audio files after `GAME.DAT` was imgmounted.
+
+`c:` changes to the C drive.
+
+`cd shwar` switches to the Shadow Warrior (1997) game folder.
+
+`SW.EXE` runs Shadow Warrior (1997) itself.
 
 ## Space Quest 6
 
