@@ -111,6 +111,7 @@
   - [Secret Agent 1, 2, and 3](#secret-agent-1-2-and-3)
   - [Shadow Warrior (1997)](#shadow-warrior-1997)
   - [Shadow Warrior (1997) - GOG Release](#shadow-warrior-1997---gog-release)
+  - [Shadow Warrior (1997): Twin Dragon - GOG Release](#shadow-warrior-1997-twin-dragon---gog-release)
   - [Space Quest 6](#space-quest-6)
   - [Spellcasting 101, 201 and 301](#spellcasting-101-201-and-301)
   - [Stargunner](#stargunner)
@@ -3131,7 +3132,7 @@ Note 3:  Renaming the game folder from `app` to `shwar` to keep the folder name 
 
 5. Exit `SETUP.EXE` and run `SW.EXE` to start Shadow Warrior (1997).
 
-6. For subsequent playthroughs, create a bat file that contains the following commands:
+6. For subsequent playthroughs, create a .bat file that contains the following commands:
 
 ```
 z:
@@ -3150,6 +3151,36 @@ SW.EXE
 `cd shwar` switches to the Shadow Warrior (1997) game folder.
 
 `SW.EXE` runs Shadow Warrior (1997) itself.
+
+## Shadow Warrior (1997): Twin Dragon - GOG Release
+
+Note 1: Shadow Warrior (1997): Twin Dragon is now free on GOG as part of https://www.gog.com/en/game/shadow_warrior_complete.
+
+Note 2: Twin Dragon does **not** support the game's CD Audio, so do **not** imgmount `GAME.DAT` at all. 
+
+1. In your `shwar` folder, navigate to the `DRAGON` subfolder, then run that subfolder's `SETUP.EXE` file to configure controls and change video resolution as you see fit.
+
+2. Exit `SETUP.EXE` and run **`TDRAGON.EXE`** to start Shadow Warrior: Twin Dragon.
+
+3. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z:
+autotype -w 9 -p 1 enter 1 y
+c:
+cd shwar\DRAGON
+TDRAGON.EXE
+```
+
+`z:` changes to the Z drive which is where the Autoype command is located.
+
+`autotype -w 9 -p 1 enter 1 y` waits 9 seconds (`-w 9`) before pressing the `Enter` key, the `1` key, and `y` key at a pace of 1 second (`-p 1`) between each specified keystroke. After the Level Infinity logo disappears, this command automates selecting Twin Dragon at the 1st confirmation screen, selecting Single Player mode at the 2nd confirmation screen, and pressing `Y` at the third confirmation screen to start Twin Dragon.
+
+`c:` changes to the C drive.
+
+`cd shwar\DRAGON` switches to the Twin Dragon game subfolder.
+
+`TDRAGON.EXE` runs Twin Dragon itself.
 
 ## Space Quest 6
 
