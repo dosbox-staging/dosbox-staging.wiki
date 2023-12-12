@@ -3326,7 +3326,7 @@ dark.exe
 
 ## Strife: Quest for the Sigil (1996)
 
-Note: This is for the DOS release of **Strife: Quest for the Sigil**, which is included as an **Extra** in the GOG release of **The Original Strife: Veteran Edition (2016)** .
+Note: This is for the DOS release of **Strife: Quest for the Sigil (1996)**, which is included as an **Extra** in the GOG release of **The Original Strife: Veteran Edition (2016)**.
 
 Note 2: Renaming the game folder to `strife` is recommended to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename).
 
