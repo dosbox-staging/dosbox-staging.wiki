@@ -47,6 +47,7 @@
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
+  - [Operation Body Count](#operation-body-count)
   - [Perfect Assassin](#perfect-assassin)
   - [Primal Rage](#primal-rage)
   - [Prince of Persia](#prince-of-persia)
@@ -1155,6 +1156,38 @@ BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in the [DOS/32A] section. Game will now run with `DOS/32A` as extender without crashing.
 
 [[Top]]
+
+---
+### Operation Body Count
+
+**BC Error 435: Operation Body Count Crashes to DOS on Level 40 the Final Level**
+
+If Operation Body Count crashes to DOS on Level 40, the final level of the game, it will also **corrupt your save game**.
+
+To be able to finish level 40:
+
+1. Open Dosbox-Staging and navigate to your Operation Body Count game folder: `c:\BCCD`.
+
+2. In the game folder, type `BCCD NSR250 CDMUSIC` and press `Enter`.
+
+* If you do **not** want the Operation Body Count's CD music playing, then you can omit `CDMUSIC` from this command.
+
+3. Start a level and press `Left-Shift + Alt + B` to enable the following cheats:
+
+* After pressing `Left-Shift + Alt + B`, you will see the message `Bogus Mode` in the upper lefthand corner of the screen.
+
+```
+Warps to any level			Left-Shift + Alt + W
+Reloads all Weapons			Left-Shift + Alt + R
+Invincibility Toggle			Left-Shift + Alt + I
+Plays current music track		Left-Shift + Alt + P
+Stops current music track		Left-Shift + Alt + S
+```
+
+4. Press `Left-Shift + Alt + W`, type the number `40`, and press `Enter` to warp to level 40, the final level. After level 40 loads, press `Left-Shift + Alt + R` to give yourself all weapons.
+
+[[Top]]
+
 
 ---
 ### Perfect Assassin
