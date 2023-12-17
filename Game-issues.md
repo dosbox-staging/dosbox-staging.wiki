@@ -204,6 +204,8 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ---
 # Vertical stripes/lines
 
+**Note: In Dosbox-Staging 0.81 and later, the vertical stripes/lines issue has now been fixed, so you will not need to take the steps below in order to fix it.**
+
 Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. According to the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
 
 <p align="center">
