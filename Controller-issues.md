@@ -3,6 +3,8 @@
 
 - [Mapping left trigger on Sony DualShock 4](#mapping-left-trigger-on-sony-dualshock-4)
 - [Mouse](#mouse)
+- [Adjusting Mouse Sensitivity](#adjusting-mouse-sensitivity)
+- [Enabling Raw Mouse Input](#enabling-raw-mouse-input)
 
 </details>
 
@@ -22,6 +24,26 @@ key_lshift "stick_0 axis 4 1"
 # Mouse
 
 DOSBox strives to emulate the original hardware as closely as possible, which can result in replicating erratic mouse behaviour present in some programs. As these issues are caused by suboptimally coded mouse handlers in the programs' code, usually there's not much to do about them at the emulator level. However, in some cases there are workarounds that can make the mouse behaviour more tolerable, plus it's good to keep track of these programs so we won't waste time on investigating mouse issues that are unfixable without patching the original code.
+
+## Adjusting Mouse Sensitivity 
+
+1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, TextEdit, Nano, Vim, or Vi.
+
+2. Scroll to **line 328** where you will find the `mouse_sensitivity` setting. `100` is the default mouse sensitivity value for Dosbox-Staging.
+
+3. Increase or decrease the value accordingly.
+
+4. Save your changes and close `dosbox-staging.conf`.
+
+## Enabling Raw Mouse Input
+
+1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, TextEdit, Nano, Vim, or Vi.
+
+2. Scroll to **line 329** where you will find the `mouse_raw_input` setting. `false` is the default value for this setting.
+
+3. Change the value from `false` to **`true`**.
+
+4. Save your changes and close `dosbox-staging.conf`.
 
 ---
 ### Azrael's Tear
