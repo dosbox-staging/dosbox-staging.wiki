@@ -15,6 +15,7 @@
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
   - [How Do I Adjust Mouse Sensitivity?](#how-do-i-adjust-mouse-sensitivity)
+  - [How Do I Enable Raw Mouse Input?](#how-do-i-enable-raw-mouse-input)
 
 - Video
   - [Pipeline Breakdown](#pipeline-breakdown)
@@ -226,6 +227,18 @@ C:\>config -wc
 2. Scroll to **line 328** where you will find the setting `mouse_sensitivity` which has a default value of `100`.
 
 3. Change the value or leave it as is.
+
+4. Save your changes and close `dosbox-staging.conf`.
+
+### How Do I Enable Raw Mouse Input?
+
+1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, TextEdit, Nano, Vim, or Vi.
+
+2. Scroll to **line 329** where you will find the `mouse_raw_input` setting. `false` is the default value for this setting.
+
+3. Change the value from `false` to **`true`**.
+
+4. Save your changes and close `dosbox-staging.conf`.
 
 [[Top]]
 
