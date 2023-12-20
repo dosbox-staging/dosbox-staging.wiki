@@ -14,7 +14,7 @@
 - [5. Updating documentation](#5-updating-documentation)
   - [5.1. Generating language files](#51-generating-language-files)
   - [5.2. Update copyright dates](#52-update-copyright-dates)
-  - [5.3. Blog update (for releases)](#53-blog-update-for-releases)
+  - [5.3. Release notes & website updates](#53-release-notes--website-updates)
 - [6. Releasing a new version](#6-releasing-a-new-version)
 
 # 2. Updating dependencies
