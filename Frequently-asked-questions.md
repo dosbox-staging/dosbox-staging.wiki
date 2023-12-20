@@ -11,6 +11,7 @@
   - [Special Keys](#special-keys)
   - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
   - [Advanced CPU Cycle Count Configuration](#advanced-cpu-cycle-count-configuration)
+  - [How Much EMS And XMS RAM Does Dosbox-Staging Support?](#how-much-ems-and-xms-ram-for-dos-games-does-dosbox-staging-support)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
@@ -166,6 +167,12 @@ The syntax is:
 Example:
 
 `cycles=auto 5000 80% limit 20000` will use cycles=5000 for real mode games, 80% CPU throttling for protected mode games along with a hard cycle limit of 20000.
+
+### How Much EMS And XMS RAM for DOS Games Does Dosbox-Staging Support?
+
+**In Dosbox-Staging 0.81 or later**, the maximum supported `memsize` in `dosbox-staging.conf` is `3072`, or 3072 MB. 
+
+*In Dosbox-Staging 0.80.1 or earlier*,  the maximum supported `memsize` in `dosbox-staging.conf` is `63`, or 64 MB. 
 
 ### Can I override just some settings for a game?
 
