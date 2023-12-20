@@ -63,6 +63,8 @@
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Virtual Pool](#virtual-pool)
+  - [Wing Commander: Armada](#wing-commander-armada)
+  - [Wing Commander 2](#wing-commander-2)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
   - [Worms](#worms)
@@ -1585,6 +1587,28 @@ For further explanation on mouse sampling rates, visit [here](https://github.com
 **Fixing Game Stuttering on High Cycle Count**
 
 The game has both audio and video stutters every so often if the cycles are set too high, 40000 seems to be a stable enough count while keeping a playable framerate in both VGA and SVGA. Another thing to note, the stutters get progressively worse if using high fixed cycle counts, while using max keeps the stutters about as low as at around 80000 cycles.
+
+[[Top]]
+
+---
+### Wing Commander: Armada
+
+**Preventing Game Freezing**
+
+To prevent Wing Commander: Armada from freezing in-game, make sure that you run Armada with the following command:
+
+`loadfix -65 ARMADA.EXE`
+
+[[Top]]
+
+---
+### Wing Commander 2
+
+**Preventing Game from Freezing after Completing Second Mission**
+
+To provent Wing Commander 2 (WC2) from freezing in-game after completing the second mission, make sure that you run WC2 with the following command: 
+
+`loadfix -32 WC2.EXE`
 
 [[Top]]
 
