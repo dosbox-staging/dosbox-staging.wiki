@@ -45,6 +45,7 @@
   - [Leisure Suit Larry 7](#leisure-suit-larry-7)
   - [Lemmings (1991)](#lemmings-1991)
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
+  - [Might and Magic: World of Xeen](#might-and-magic-world-of-xeen)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Operation Body Count](#operation-body-count)
@@ -1099,6 +1100,29 @@ If you do not feel confident editing hex files, you can do the following:
 **Important**: Editing the `Bios` and `Boot` values will only work for running Lemmings 2 in Dosbox-Staging. These two values will **not** work in original Dosbox 0.74-3.  
 
 For original Dosbox 0.74-3, you must use `Bios = 732` and `Boot = 0` instead.
+
+[[Top]]
+
+---
+### Might and Magic: World of Xeen
+
+**Preventing the Cursor Disappearing Off-Screen**
+
+Adjust the number of CPU cycles in the range of 10000 to 20000 until the cursor remains on-screen and does not disappear off-screen at all. 
+
+1. Press `Alt + Enter` to put Dosbox-Staging in window mode.
+
+2. While in-game, press `Ctrl + F12` to increase CPU Cycles or press `Ctrl + F11` to decrease CPU Cycles to determine how many CPU cycles you will need. 
+
+* You will see the number of CPU cycles currently being used in Dosbox Staging's title bar.
+
+3. Close Dosbox-Staging.
+
+4.  Once you find the specific number of CPU cycles needed for your system, configure the `cycles` setting in your `dosbox-staging.conf` file or .bat file via a text editor accordingly.
+
+5. Run Might and Magic: World of Xeen as normal.
+
+
 
 [[Top]]
 
