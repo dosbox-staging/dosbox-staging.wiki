@@ -156,8 +156,6 @@ core = normal
 ---
 # Install/Setup process takes forever
 
-Thanks to @GranMinigun and @kcgen for their help.
-
 Should a game take a very long time (eg. more than 30mn) to install or for a patch to apply then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the global config file ([`dosbox-staging.conf`]) to `cycles=max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
 
 ```
@@ -188,7 +186,7 @@ If the whole screen or part of it (like the HUD) is flickering then you'll have 
 
 Should the flickering still be visible - for instance Blood v1.10+ - then try with `machine = svga_paradise` instead.
 
-There might be another case where flickering/jumpiness is occuring. For instance in a game like Prehistorik 2, some in-game screens will flicker quite a lot mostly due to a difference in the refresh rate expected. This is in fact normal behaviour as explained in [that thread](https://github.com/dosbox-staging/dosbox-staging/pull/1826#issuecomment-1201300080) (thanks to @johnnovak!). 
+There might be another case where flickering/jumpiness is occuring. For instance in a game like Prehistorik 2, some in-game screens will flicker quite a lot mostly due to a difference in the refresh rate expected. This is in fact normal behaviour as explained in [that thread](https://github.com/dosbox-staging/dosbox-staging/pull/1826#issuecomment-1201300080) 
 
 [[Reference#1](https://sourceforge.net/p/dosbox/bugs/530/)]  
 [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/366)]
@@ -217,7 +215,7 @@ Vertical stripes/lines may appear on-screen. This is a known problem with the 64
 
 **Games impacted: Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97**
 
-**Workaround for Carmageddon**: thanks to @arrowgent for sharing this. 
+**Workaround for Carmageddon**: 
 
 On powerful devices (eg. not Raspberry Pi) it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
 
@@ -297,8 +295,6 @@ Inside the game at the main menu, select options, and then set the music's volum
 ### Alien Trilogy
 
 **Alien Trilogy, Level 25 - How to Climb the Ramps**
-
-*Thanks to orderorder for this information.*
 
 To go up the ramps, you must press the `Shift` key to run.
 
@@ -387,8 +383,6 @@ To avoid running into this unusual issue, set the resolution to any one of the f
 
 **Save Game Bug Fix**
 
-*Thanks to Nukeykt for reverse engineering Blood's source code and Tmyqlfpir for creating the difficulty savegame fix.*
-
 Blood has a very serious save game [bug](https://github.com/OpenRift412/Blood-SAVEFIX#readme) that messes up the damage scaling of the current difficulty when a savegame is loaded. The patched file below addresses this issue in DOS:
 
 1. Make a backup of your original `BLOOD.EXE` file and move it somewhere else on your system.
@@ -402,11 +396,9 @@ Blood has a very serious save game [bug](https://github.com/OpenRift412/Blood-SA
 ---
 ### CHAMP Galagon
 
-*Thanks to @kcgen for his help.*
-
 **Reducing the Probability of the Name Entry Screen Crashing the Game**
 
-Per [this issue](https://github.com/dosbox-staging/dosbox-staging/issues/2483), Champ Galagon randomly crashes at the Name Entry screen. To reduce the probably of this occurring (but not entirely eliminating it), edit the following settings in your `dosbox-staging.conf` file accordingly:
+Champ Galagon randomly crashes at the Name Entry screen. To reduce the probably of this occurring (but not entirely eliminating it), edit the following settings in your `dosbox-staging.conf` file accordingly:
 
 ```ini
 [cpu]
@@ -479,8 +471,6 @@ Game launches and exits just after a few seconds with a `Critical Error! Hardwar
 
 ---
 ### Conquest of the New World
-
-Thanks to @GranMinigun and @Grounded0 for sharing.
 
 The below is valid for the Deluxe version as well. Should the game run poorly (slowdowns, delay with sound effects, etc) then try one of the following option.
 
@@ -706,7 +696,7 @@ A patch as well as a more detailed explanation can be found at this [location](h
 ---
 ### Heroes of Might & Magic
 
-Thanks to @GranMinigun it's possible to enforce 16-bit audio which should eliminate any hissing sound. **Be sure to select 16-bit music during setup**.
+It's possible to enforce 16-bit audio which should eliminate any hissing sound. **Be sure to select 16-bit music during setup**.
 
 Get a Hex editor (eg. [HxD]) then search and replace the following bytes at the specified offset in `HEROES.EXE` according to your version. Please be aware that offset might be different if you have patched the executable with [DOS/32A] extender. In that case simply search for the bytes sequence. 
 
@@ -800,8 +790,6 @@ The game screen simply goes black. As always thanks to @ripsaw8080 for providing
 "The game wants to see a busy status reported for the cdrom drive, and it's prepared to wait forever for that to happen. While it's waiting, it periodically issues an init command, but I don't know if that should cause the busy status. Something that may or may not be relevant is that the game is intended to run off the cdrom without installation, so file access and playing audio tend to conflict under those conditions. As it is now, DOSBox will only report the busy status when the drive is playing audio. The "wait for busy" loop is bypassed when the device status parameters indicate raw reading is not supported and prefetch requests are supported, but I'm not confident that exploiting the exception would be a good workaround.
 
 A simple workaround for the time being is to start an audio track playing before running the game. The freeware [TRKPLAY] utility works nicely for displaying a track listing and playing tracks from the command line."
-
-Thanks to @eXo for the below trick.
 
 The game runs straight from CD yet a file containing your sound setup is created on the `C:` drive into a specific directory after you ran `SETUP.EXE`. Below that directory is refered as `JB`. Download the [TRKPLAY] binary and copy it over `JB`. Then edit your `[autoexec]` section as follows:
 
@@ -1046,8 +1034,6 @@ In order to install Lemmings 2 via CD image, you will need to do the following.
 
 **Game Refuses to Allow You to Play More Than One Level of Each Tribe and Save Your Progress**
 
-*Thanks to Vogons user Wbahnassi and Usenet user Lam Chi-Fung for this information.*
-
 After a fresh install of Lemmings 2, if you find yourself unable to play more than the first level of each tribe and unable to save your game, you have triggered Lemmings 2's copy protection. To be able to play the game normally, you must do the following:
 
 1) Outside of Dosbox-Staging, navigate to your Lemmings 2 folder and open the file `L2.RKO` inside of a hex editor.  
@@ -1069,8 +1055,6 @@ To learn more about Lemmings 2's copy protection, truly one of the strangest in 
 **Alternative Method: Editing the Bios and Boot Values in L2.INI to Be Able to Run Lemmings 2 Properly**
 
 If you do not feel confident editing hex files, you can do the following:
-
-*Thanks to Nicknine for this information.*
 
 1) Outside of Dosbox-Staging, navigate to your Lemmings 2: The Tribes game folder.
 
@@ -1111,8 +1095,6 @@ MT-32 sound support is also super crash-prone; it will invariably hard-crash aft
 
 **Framerate issue**
 
-_Thanks to @Silanda for reporting this trick and for sharing._
-
 The game runs at a very odd framerate by default which makes it very choppy. While UniVBE is able to create a driver for DOSBox Staging's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. 
 
 Hereafter one way to prevent UniVBE from ever running again. Should you not feel comfortable with hex editing then other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216). Also the [UniVBE](UniVBE) page on the Wiki offers two alternative solutions.
@@ -1133,13 +1115,11 @@ C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 
 **Need for Speed: Special Edition FMV video glitch**
 
-💡 Note: this FMV issue is not an issue with DOSBox Staging's default settings (_Thanks to @NicknineTheEagle for this fix._). However, the hack is still retained for completeness and users on affected systems.
+💡 Note: this FMV issue is not an issue with DOSBox Staging's default settings. However, the hack is still retained for completeness and users on affected systems.
 
 Get a Hex editor (eg. [HxD]) then look for the byte at offset 607E6(h) in `NFS.EXE` (dated 6-17-96, size 1,254,591 bytes). After changing it from 0 (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
 **DOS/32A compatibility**
-
-_Thanks to @GranMinigun for reporting this trick and for taking time to provide great explanation._
 
 Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265,420 bytes (265,396 bytes in case of **NFS:SE**). `DOS/32A` binary is 27,504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal editing. 
 
@@ -1200,8 +1180,6 @@ Stops current music track		Left-Shift + Alt + S
 ---
 ### Perfect Assassin
 
-*Thanks to @kcgen for this information.*
-
 **Do not** run Perfect Assassin with `cycles = max` in your dosbox-staging.conf **[autoexec]** section  or in a .bat file. If you do, the game [will crash](https://github.com/dosbox-staging/dosbox-staging/issues/2475) upon entering the first cave where you talk to the dying alien. 
 
 Instead, run this game with a CPU cycle count in the range of **60000** to **100000** accordingly.
@@ -1240,7 +1218,7 @@ Freezes right during the main introduction FMV (Privateer 2 logo spinning). This
 
 **Disabling the CD Check and Completely Avoiding Disc Swapping**
 
-*Thanks to Lin Kuei Ominae for this information* (https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
+(https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
 
 1. You can copy all cds into a subfolder on your HDD (e.g. `C:\PRIV` as the main install directory and `C:\PRIV\P2Dcds` as the subfolder for the CDs)
 2. Copy one cd after another in the `P2Dcds` folder and overwrite existing files (only the movies folder should expand)
@@ -1252,7 +1230,7 @@ In place of step 5, you can simply download an already hex-modified `movies.iff`
 
 **Potential Side Effects of the Above Hex Editing Fix for Disc Swapping**
 
-*Thanks to user "Storm" for this information* (Also from https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
+(Also from https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
 
 > If you use an altered MOVIES.IFF, this DOES change the order of the occurance of the additional cinematic missions. Confirmed; I've done this several times. 
 
@@ -1411,16 +1389,12 @@ Once you're done simply revert back to any previous values you had otherwise the
 ---
 ### Screamer 2 - Italian version
 
-_Thanks to @Kappa971 for reporting._
-
 The Italian version predates the English release, and its 16-bit high-colour (65k) video modes are limited to VBE 1.2. To use these high-colour video modes, set `machine = vesa_oldvbe`.
 
 [[Top]]
 
 ---
 ### Star Wars Dark Forces
-
-_Thanks to @brandonrobertz for reporting._
 
 Some versions might crash either in-game or during the express audio setup phase during installation. Setting the soundblaster to IRQ 5 is the main fix, however the following full configuration should provide stable and smooth performance:
 
@@ -1462,8 +1436,6 @@ How to Bypass the CD Check for the GOG Release of Star Wars: Dark Forces without
 
 **How to Resolve Mouse Movement Hanging the Game Menu**
 
-*Thanks to @FeralChild64 for discovering this information.*
-
 1. Download either the full version or original version of Suplex itself from [here](https://www.dosgamesarchive.com/download/supaplex/) and extract it to the folder of your choice.
 
 2. Download the [Supaplex Soundfix](http://www.bd-fans.com/Files/Classic_Supaplex/Bugs/SndFix.zip) zip file.
@@ -1504,8 +1476,6 @@ Mouselook enabled
 Corrupted savestates prevented 
 WASD Controls configured 
 ```
-
-*Thanks to UESP.NET for this information.*
 
 *Original links are [here](https://en.uesp.net/wiki/General:Playing_DOS_Installments_under_DOSBox#Daggerfall_.28free_release.29) and [here](https://en.uesp.net/wiki/General:Playing_DOS_Installments_under_DOSBox#Daggerfall_.28original_release.29)*.
 
@@ -1557,8 +1527,6 @@ Version: 9.1.2
 
 ---
 ### Tie Fighter
-
-_Thanks to @Burrito78 for reporting._
 
 The following applies to **Star Wars: TIE Fighter German Floppy** version. At least this is the only version known to us as of typing. _If you're aware of other versions impacted please raise a ticket or add it to this section._
 
