@@ -1106,23 +1106,18 @@ For original Dosbox 0.74-3, you must use `Bios = 732` and `Boot = 0` instead.
 ---
 ### Might and Magic: World of Xeen
 
-**Preventing the Cursor Disappearing Off-Screen**
+Set `cycles` in the 50000 to 60000 range to stop the mouse cursor from disappearing when you move it to the top the inventory screens.
 
-Adjust the number of CPU cycles in the range of 10000 to 20000 until the cursor remains on-screen and does not disappear off-screen at all. 
+```ini
+[cpu]
+cycles = 60000
+```
 
-1. Press `Alt + Enter` to put Dosbox-Staging in window mode.
+The mouse cursor will still disappear if you move it to the very top, but there's nothing to click there anyway. You can either live with this or you can use the keyboard shortcuts instead.
 
-2. While in-game, press `Ctrl + F12` to increase CPU Cycles or press `Ctrl + F11` to decrease CPU Cycles to determine how many CPU cycles you will need. 
+Note the game is very badly coded so the mouse pointer will always be jerky, no matter what. This is how the game behaves on real hardware too.
 
-* You will see the number of CPU cycles currently being used in Dosbox Staging's title bar.
-
-3. Close Dosbox-Staging.
-
-4.  Once you find the specific number of CPU cycles needed for your system, configure the `cycles` setting in your `dosbox-staging.conf` file or .bat file via a text editor accordingly.
-
-5. Run Might and Magic: World of Xeen as normal.
-
-
+MT-32 sound support is also super crash-prone; it will invariably hard-crash after a few minutes of playing, so it's essentially unusable. This is a problem as the music was composed for the MT-32. You might want to play the Macintosh version instead that has pre-recorded MT-32 music and features a lot more voice acting (much of the voice acting has been cut from the DOS port as the porting team could not figure out a way to compress the audio...)
 
 [[Top]]
 
