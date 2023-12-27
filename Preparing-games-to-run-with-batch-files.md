@@ -586,7 +586,7 @@ galagon.exe
 
 ## Chasm: The Rift
 
-Before creating and running the batch script below, please follow all the steps as written here. If you do not follow these steps and try to run Chasm: The Rift with either `core = auto` or `core = dynamic`, Chasm's executable will display the error message `Runtime error 200 at 0002:1524`. T
+Before creating and running the batch script below, please follow all the steps as written here. If you do not follow these steps and try to run Chasm: The Rift with either `core = auto` or `core = dynamic`, Chasm's executable will display the error message `Runtime error 200 at 0002:1524`.
 
 1. Download [CSMTCPIP.EXE](https://web.archive.org/web/20090410053211/http://action-forms.com/files/patches/chasm/csmtcpip.exe) and move it into your Chasm: The Rift folder.
 
