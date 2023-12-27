@@ -115,7 +115,7 @@ Click on the utility's name to get to the download page.
 [DOSKEY]: http://paulhoule.com/doskey/
 [FAQ]: Frequently-Asked-Questions
 [FreeDOS **BonusCD**]: https://www.freedos.org/download/
-[Get Started]: Get-Started
+[Getting Started]: Getting-started
 [global config file]: Config-file-examples#global-config-file
 [Gravis UltraSound]: Sound-Cards#gravis-ultrasound
 [ibiblio.org FreeDOS repository]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/
