@@ -1591,11 +1591,15 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 ---
 ### Ultima Underworld I & II
 
-For **Dosbox-Staging 0.79 and beyond**, use the command `mousectl dos -r 125` in your `dosbox-staging.conf` file under the `[autoexec]` section or in a .bat file. 
+The mouse pointer has a weird jerky behaviour with the default settings. You cannot move it just a little, you need go over a certain "minimum movement speed threshold" to move it at all. This makes it very hard to make fine movements. The behaviour is present on real hardware too, so the game's mouse handling is simply badly coded.
 
-Ultima Underworld I & II do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better.
+It's possible to achieve better-than-hardware mouse behaviour with the below settings (tested on Windows 10). `mouse_sensitivity` needs to be at least 150 (you can go higher as well). `mouse_raw_input = off` is not strictly necessary but it improves precision when moving the pointer slowly. If the resulting mouse sensitivity is too high, you can try lowering the OS-level mouse sensitivity to compensate (remember, you need `mouse_sensitivity` to be at 150 or higher for the fix to work).
 
-For further explanation on mouse sampling rates, visit [here](https://github.com/dosbox-staging/dosbox-staging/issues/1722#issuecomment-1204378913).
+```ini
+[mouse]
+mouse_raw_input = off
+mouse_sensitivity = 150
+```
 
 [[Top]]
 
