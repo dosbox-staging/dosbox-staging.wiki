@@ -3483,20 +3483,24 @@ TYRIAN.EXE
 Note: `game.gog` is found within the Underworld 1 and 2 GOG offline installer and can be extracted from that installer using the [innoextract](https://constexpr.org/innoextract/innoextract.1) command. If you install Ultima Underworld 1 and 2 from the CD image `game.gog`, both games must be run from the CD image itself. You will also find two newly created folders called `UNDEROM1` and `UNDEROM2` in your mounted DOS games directory. 
 
 ```
-mousectl dos -r 125
+mouse_raw_input = off
+mouse_sensitivity = 150
 imgmount d path\to\game.gog -t cdrom
 d:
 uw.exe
 ```
 
 ```
-mousectl dos -r 125
+mouse_raw_input = off
+mouse_sensitivity = 150
 imgmount d path\to\game.gog -t cdrom
 d:
 uw2.exe
 ```
 
-`mousectl dos -r 125` sets the mouse's sampling rate to 125 Hz. Ultima Underworld 1 and 2 do not work well with high mouse sampling rates, so the lower the mouse's sampling rate is set, the better. For further explanation on mouse sampling rates, visit [here](https://github.com/dosbox-staging/dosbox-staging/issues/1722#issuecomment-1204378913).
+`mouse_raw_input = off` is not strictly necessary but it improves precision when moving the pointer slowly.
+
+`mouse_sensitivity = 150` increases mouse sensitivity to 150 (default `mouse_sensitivity` value is `100`).
 
 `imgmount d path\to\game.gog -t cdrom` imgmounts the Ultima Underworld 1 and 2 CD image from which both games are run. 
 
