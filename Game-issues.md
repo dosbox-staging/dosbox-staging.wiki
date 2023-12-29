@@ -1075,18 +1075,39 @@ For original Dosbox 0.74-3, you must use `Bios = 732` and `Boot = 0` instead.
 ---
 ### Might and Magic: World of Xeen
 
-Set `cycles` in the 50000 to 60000 range to stop the mouse cursor from disappearing when you move it to the top the inventory screens.
+## Mouse cursor issues 
+
+The game is sensitive to CPU speed; the mouse pointer has various problems depending on the cycles setting. 
+
+There are two options to fix this:
+
+1. `cycles = 7000`. With this setting, the mouse pointer never disappears on any screen, but movement becomes jerky. This is especially noticeable on the main game world screen.
+
+2. `cycles = 50000`. Mouse pointer movement becomes much smoother, but the cursor starts disappearing in the top 5% of the character attribute screens. Other screens are fine. This is not a problem as there's nothing to click there anyway. 
+
+Disabling `mouse_raw_input` might also make cursor movement a bit smoother depending on your host OS and mouse.
+
+Alternatively, prefer keyboard shortcuts and only use the mouse when necessary. 
+
+To sum up:
 
 ```ini
 [cpu]
+core = dynamic
 cycles = 60000
+# on weak hardware, use cycles = 7000
+
+[mouse]
+mouse_raw_input = off
 ```
 
-The mouse cursor will still disappear if you move it to the very top, but there's nothing to click there anyway. You can either live with this or you can use the keyboard shortcuts instead.
+## MT-32 sound support
 
-Note the game is very badly coded so the mouse pointer will always be jerky, no matter what. This is how the game behaves on real hardware too.
+The game's MT-32 driver is super crash-prone; the game will invariably hard-crash after a few minutes of playing when configured for MT-32 sound, so that'ss essentially unusable. Use General MIDI instead, that works.
 
-MT-32 sound support is also super crash-prone; it will invariably hard-crash after a few minutes of playing, so it's essentially unusable. This is a problem as the music was composed for the MT-32. You might want to play the Macintosh version instead that has pre-recorded MT-32 music and features a lot more voice acting (much of the voice acting has been cut from the DOS port as the porting team could not figure out a way to compress the audio...)
+This is a problem as the music was composed for the MT-32. You might want to play the Macintosh version instead that has pre-recorded MT-32 music and features a lot more voice acting (much of the voice acting has been cut from the DOS port as the porting team could not figure out a way to compress the
+audio...)
+
 
 [[Top]]
 
