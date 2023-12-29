@@ -297,7 +297,7 @@ Inside the game at the main menu, select options, and then set the music's volum
 
 ## Alien Trilogy
 
-**Alien Trilogy, Level 25 - How to Climb the Ramps**
+### How to climb the ramps on Level 25
 
 To go up the ramps, you must press the `Shift` key to run.
 
@@ -324,7 +324,7 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 ## Blake Stone: Aliens of Gold and Planet Strike
 
-**Keyboard and Mouse Setup**
+### Keyboard and mouse setup
 
 Unlike their FPS contemporaries (such as Wolfenstein 3D, Doom, Heretic, etc), both Blake Stone games strangely **hard-coded** many of the game inputs, unfortunately including the `W` and `S` keys among others, so they cannot be bound to forward or backward movement at all. In place of the `W` and `S` keys, the only other keys that can be bound are the `T` and `G` keys for forward and backward movement respectively.
 
@@ -348,7 +348,7 @@ Fwrd = T
 Bkwrd = G
 ```
 
-**Blake Stone: Planet Strike - Area 8 Missing Detonator**
+### Blake Stone: Planet Strike - Area 8 Missing Detonator**
 
 1. Open Dosbox-Staging and run the following command in your Blake Stone: Planet Strike folder:
 
@@ -564,7 +564,7 @@ If 4500 CPU Cycles still make Duke Nukem 2 run too fast, adjust the number of CP
 
 ## Duke Nukem 3D 
 
-## How to enable mouse aiming or mouselook
+### How to enable mouse aiming or mouselook
 
 Note: This applies to all versions of Duke Nukem 3D and any subsequent mission packs, such as Duke It Out In DC, Duke Caribbean: Life's A Beach, and Nuclear Winter.
 
@@ -1012,23 +1012,11 @@ Alternatively, instead of modifying `RUSSELL.DAT` with a hex editor, you can do 
 
 7) Run Lemmings in Dosbox Staging as normal.
 
-### Fixing Level Introduction Screen's Incorrect Colors
+### Fixing level introduction screen's incorrect colors
 
 Note: **In Dosbox Staging 81.0 and later**, per [this Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/2283), you will **no longer** need to change the `machine` setting to `vgaonly`. Leave the `machine` setting as `svga_s3` in `dosbox-staging.conf` and the level introduction screen colors will be correct.
 
 In Dosbox Staging 0.75 through 0.80.1, if you run Lemmings with `machine = svga_s3`, the level introduction screen's colors will be incorrect.
-
-To remedy this issue, you must do the following:
-
-1) Open `dosbox-staging.conf` in your text editor of choice.
-
-2) Scroll down to the `[dosbox]` section.
-
-3) Change the `machine` setting to **vgaonly**.
-
-4) Save `dosbox-staging.conf` and close the file.
-
-5) Run Lemmings in Dosbox Staging as normal.
 
 [[Top]]
 
@@ -1084,7 +1072,7 @@ After a fresh install of Lemmings 2, if you find yourself unable to play more th
 
 To learn more about Lemmings 2's copy protection, truly one of the strangest in DOS, visit [this Vogons thread](https://www.vogons.org/viewtopic.php?p=1025446#p1025446). 
 
-**Alternative Method: Editing the Bios and Boot Values in L2.INI to Be Able to Run Lemmings 2 Properly**
+#### Alternative Method: Editing the BIOS and boot values in `L2.INI` to Be Able to Run Lemmings 2 Properly**
 
 If you do not feel confident editing hex files, you can do the following:
 
@@ -1169,7 +1157,7 @@ C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 
 ## Need for Speed
 
-**Need for Speed: Special Edition FMV video glitch**
+### Special Edition FMV video glitch
 
 💡 Note: this FMV issue is not an issue with DOSBox Staging's default settings. However, the hack is still retained for completeness and users on affected systems.
 
@@ -1290,7 +1278,7 @@ Freezes right during the main introduction FMV (Privateer 2 logo spinning). This
 
 In place of step 5, you can simply download an already hex-modified `movies.iff` by Lin Kuei Ominae from [here](https://download.wcnews.com/files/p2/MOVIES.iff) into your Privateer 2 game directory, overwriting the original `movies.iff` file.
 
-**Potential Side Effects of the Above Hex Editing Fix for Disc Swapping**
+### Potential Side Effects of the Above Hex Editing Fix for Disc Swapping
 
 (Also from https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
 
