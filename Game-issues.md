@@ -105,7 +105,9 @@ One workaround involves using the improved [HX memory extender](https://github.c
 
 However, if that [doesn't fix it](https://www.vogons.org/viewtopic.php?t=35656), then simply shutdown DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (eg. `SETSOUND.EXE`).
 
-**Games impacted: Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
+### Games impacted
+
+Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championshi**
 
 [[Top]]
 
@@ -213,9 +215,11 @@ Vertical stripes/lines may appear on-screen. This is a known problem with the 64
   <img src="https://user-images.githubusercontent.com/8100500/131256393-151d6015-7494-47fc-b082-3afba019b652.jpg">
 </p>
 
-**Games impacted: Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97**
+### Games impacted
 
-**Workaround for Carmageddon**: 
+Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97
+
+### Workaround for Carmageddon
 
 On powerful devices (eg. not Raspberry Pi) it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
 
