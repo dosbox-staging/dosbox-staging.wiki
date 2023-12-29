@@ -30,6 +30,7 @@
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
+  - [Future Wars](#future-wars)
   - [GTA/GTA "London"](#gta)
   - [Hammer of the Gods](#hammer-of-the-gods)
   - [Heroes of Might & Magic](#heroes-of-might--magic)
@@ -49,6 +50,7 @@
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Operation Body Count](#operation-body-count)
+  -	[Operation Stealth (USA: James Bond 007: The Stealth Affair)](#operation-stealth-usa-james-bond-007-the-stealth-affair)
   - [Perfect Assassin](#perfect-assassin)
   - [Primal Rage](#primal-rage)
   - [Prince of Persia](#prince-of-persia)
@@ -677,6 +679,18 @@ cycles = 6500
 
 ---
 
+## Future Wars
+
+The graphics flicker quite badly if you choose the EGA or VGA options in the setup utility. Only the MCGA option works without flicker and it gives the same output as VGA.
+
+The flicker issues have been confirmed on real hardware using an S3 VGA card.
+
+All Delphine software games are similarly affected.
+
+[[Top]]
+
+---
+
 ## GTA
 
 ### Grand Theft Auto & Grand Theft Auto: London 1969
@@ -1225,6 +1239,18 @@ Stops current music track		Left-Shift + Alt + S
 
 [[Top]]
 
+---
+
+## Operation Stealth (USA: James Bond 007: The Stealth Affair)
+
+The graphics flicker quite badly if you choose the EGA or VGA options in the
+setup utility. Only the MCGA option works without flicker and it gives the same output as VGA.
+
+The flicker issues have been confirmed on real hardware using an S3 VGA card.
+
+All Delphine software games are similarly affected.
+
+[[Top]]
 
 ---
 
