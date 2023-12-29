@@ -1075,7 +1075,7 @@ For original Dosbox 0.74-3, you must use `Bios = 732` and `Boot = 0` instead.
 ---
 ### Might and Magic: World of Xeen
 
-## Mouse cursor issues 
+**Mouse cursor issues**
 
 The game is sensitive to CPU speed; the mouse pointer has various problems depending on the cycles setting. 
 
@@ -1101,7 +1101,7 @@ cycles = 60000
 mouse_raw_input = off
 ```
 
-## MT-32 sound support
+**MT-32 sound support**
 
 The game's MT-32 driver is super crash-prone; the game will invariably hard-crash after a few minutes of playing when configured for MT-32 sound, so that'ss essentially unusable. Use General MIDI instead, that works.
 
