@@ -1,7 +1,7 @@
 <details>
   <summary>Table of contents (click to expand)</summary>
 
-**Common Issues and Fixes**
+*Common issues and fixes**
 - [64-bit builds](#64-bit-builds)
 - [Crash during setup](#crash-during-setup)
 - [Game is too fast/slow](#game-is-too-fastslow)
@@ -11,7 +11,7 @@
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Vertical stripes/lines](#vertical-stripeslines)
 
-**Game-Specific Issues and Fixes**
+**Game-specific issues and fixes**
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
   - [Alpha Storm](#alpha-storm)
@@ -1776,7 +1776,7 @@ C:\>config -set sbtype=sb1
 [protected mode]: https://en.wikipedia.org/wiki/Protected_mode
 [real-mode]: https://en.wikipedia.org/wiki/Real_mode
 [The Patches Scrolls]: https://www.patches-scrolls.de/
-[Top]: Games-issues
+[Top]: Game-issues
 [TRKPLAY]: http://cd.textfiles.com/multimediamania/PLAYERS/TRKPLA/
 [TSR]: https://en.wikipedia.org/wiki/Terminate_and_stay_resident_program
 [`U:` drive]: Add-Utilities#u-drive
