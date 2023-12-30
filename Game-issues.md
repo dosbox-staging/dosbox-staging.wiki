@@ -1032,7 +1032,7 @@ Alternatively, instead of modifying `RUSSELL.DAT` with a hex editor, you can do 
 
 ### Fixing level introduction screen's incorrect colors
 
-Note: **In Dosbox Staging 81.0 and later**, per [this Github issue](https://github.com/dosbox-staging/dosbox-staging/issues/2283), you will **no longer** need to change the `machine` setting to `vgaonly`. Leave the `machine` setting as `svga_s3` in `dosbox-staging.conf` and the level introduction screen colors will be correct.
+Note: **In Dosbox Staging 81.0 and later**, you will **no longer** need to change the `machine` setting to `vgaonly`. Leave the `machine` setting as `svga_s3` in `dosbox-staging.conf` and the level introduction screen colors will be correct.
 
 In Dosbox Staging 0.75 through 0.80.1, if you run Lemmings with `machine = svga_s3`, the level introduction screen's colors will be incorrect.
 
