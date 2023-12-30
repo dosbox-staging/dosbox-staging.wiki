@@ -77,7 +77,7 @@ The list has been collected from various sources and only a small percentage of 
 | Return of the Phantom |
 | Settlers II |
 | Sid Meier's Civilization |
-| Sid Meier's Railroad Tycoon Deluxe |
+| Sid Meier's Railroad Tycoon Deluxe | 🟢 |
 | Silpheed |
 | Space Quest 3 | 🟢 |
 | Space Quest I VGA |
