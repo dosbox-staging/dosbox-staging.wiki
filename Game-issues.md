@@ -384,7 +384,7 @@ will only happen if you have a sound card. If you have a PC speaker, you won't h
 
 ### Avoiding the 640x400 video resolution bug
 
-Per [this github issue](https://github.com/dosbox-staging/dosbox-staging/issues/3097), when you set the resolution to **640x400** and start an episode that begins with a cutscene, the aspect correction stops working in-game. This is a game bug, but **not** a Dosbox-Staging bug.
+When you set the resolution to **640x400** and start an episode that begins with a cutscene, the aspect correction stops working in-game. This is a game bug, but **not** a Dosbox-Staging bug.
 
 To avoid running into this unusual issue, set the resolution to any one of the following:
 
