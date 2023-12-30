@@ -1546,7 +1546,7 @@ IRQ 7, at will. The base address 220h has not been changed.
 
 ### Fixing Slow Gameplay
 
-Per [this github issue](https://github.com/dosbox-staging/dosbox-staging/issues/2932#issuecomment-1732076485), while inside any of the game's platforming levels (not the overworld map), press the `Escape` key in order to adjust the gameplay speed to a lower (faster) value from the default (slowest) value of 5.
+While inside any of the game's platforming levels (not the overworld map), press the `Escape` key in order to adjust the gameplay speed to a lower (faster) value from the default (slowest) value of 5.
 
 [[Top]]
 
