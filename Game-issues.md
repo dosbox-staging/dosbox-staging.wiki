@@ -354,7 +354,7 @@ Fwrd = T
 Bkwrd = G
 ```
 
-### Blake Stone: Planet Strike - Area 8 Missing Detonator**
+### Blake Stone: Planet Strike - Area 8 Missing Detonator
 
 1. Open Dosbox-Staging and run the following command in your Blake Stone: Planet Strike folder:
 
