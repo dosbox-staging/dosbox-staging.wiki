@@ -136,6 +136,7 @@
   - [Wolfenstein 3D Mod - Project: Eisenritter](#wolfenstein-3d-mod---project-eisenritter)
   - [Wolfenstein 3D - Spear of Destiny Mod: Spear End of Destiny](#wolfenstein-3d---spear-of-destiny-mod-spear-end-of-destiny)
   - [Wolfenstein 3D - Spear of Destiny Mod: Spear Resurrection](#wolfenstein-3d---spear-of-destiny-mod-spear-resurrection)
+  - [Wolfenstein 3D Super Upgrades: WolfMaster 2.0](#wolfenstein-3d-super-upgrades-wolfmaster-20)
   - [Word Rescue](#word-rescue)
 
 - [See also](#see-also)
@@ -3772,6 +3773,47 @@ SPEAR.EXE
 `cd Spearres` switches to the Spear Resurrection game folder.
 
 `SPEAR.EXE` runs Spear Resurrection itself. Please note that this game is a mod for Wolfenstein 3D: Spear of Destiny, which is the reason it runs via this executable.
+
+## Wolfenstein 3D Super Upgrades: WolfMaster 2.0 
+
+**Important: Make sure you are running Dosbox-Staging 0.81 RC or later, otherwise WolfMaster 2.0 will crash whenever you try to load any of the included levels.**
+
+Note 1: Despite the message shown at the Dosbox-Staging command prompt when you exit `WOLFM.BAT`, Apogee released WolfMaster 2.0 as **freeware** in May 2006. As a result, WolfMaster 2.0 may be distributed freely. [What Is WolfMaster 2.0? - Wolfenstein Wiki](https://wolfenstein.fandom.com/wiki/WolfMaster)
+
+Note 2: Unlike most other DOS games, WolfMaster 2.0's `SETUP.EXE` does **not** configure sound, music, or controls, but actually **installs** WolfMaster instead. 
+
+1. Outside of Dosbox-Staging, make a copy of your `wolf3d` folder and rename it to `wolf3dsu`.
+
+* This will ensure that your original Wolfenstein 3D installation (i.e. `c:\wolf3d`) remains untouched and that you can play original Wolfenstein 3D as well as other mods.
+
+2. If you use Windows, press `Windows Key + R` to open the Run Menu, type `powershell`, and press `Enter` to open Powershell. In the newly opened Powershell window, type `cd desktop` and press `Enter` to navigate to your Desktop. Next, type `curl.exe -O ftp://ftp.3drealms.com/freeware/wolf3dsu.zip` and press `Enter` to download `wolf3dsu.zip` to your computer. The command-line switch `-O` uses an uppercase `O` like `Othello`, not a zero. 
+
+* Linux and MacOS users can change directories to their respective Desktop / Home folders and run `curl -O ftp://ftp.3drealms.com/freeware/wolf3dsu.zip` in Bash or Terminal respectively.
+
+3. Extract the contents of `wolf3dsu.zip` into your newly created `wolf3dsu` folder.
+
+4. Open Dosbox-Staging, navigate to your `wolf3dsu` folder, and run `SETUP.EXE` to **install** WolfMaster 2.0. 
+
+5. After the installer completes, run `WOLFM.BAT` to open WolfMaster 2.0's main menu. Press `1` and `Enter` to read WolfMaster 2.0's Instructions, then `5` and `Enter` to learn how to load the specific level packs included with WolfMaster 2.0.
+
+6. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+mouse_raw_input = true
+c:
+cd wolf3dsu
+call WOLFM.BAT
+```
+
+`mouse_raw_input = true` bypasses your operating system's mouse acceleration and sensitivity settings. If you have a gaming mouse with a high polling rate (higher than 1,000 Dots Per Inch [DPI]), you will want this setting enabled. Alternatively, if you want to use it for all DOS games and not just FPS-es, this setting can also be enabled within dosbox-staging.conf, instead of in this .bat file.
+
+`c:` changes to the C drive.
+
+`cd wolf3dsu` changes to the WolfMaster 2.0 game folder.
+
+`call WOLFM.BAT` opens WolfMaster 2.0's main menu.
+
+Optional: If you do not want to see the `Please Do Not Distribute this Registered Program` message at the Dosbox-Staging command prompt after exiting WolfMaster 2.0, make sure to add `cls` as the final line of your batch file. 
 
 ## Word Rescue
 
