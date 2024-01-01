@@ -3813,7 +3813,7 @@ call WOLFM.BAT
 
 `call WOLFM.BAT` opens WolfMaster 2.0's main menu.
 
-Optional: If you do not want to see the `Please Do Not Distribute this Registered Program` message at the Dosbox-Staging command prompt after exiting WolfMaster 2.0, make sure to add `cls` as the final line of your batch file. 
+Optional: If you do not want to see the `Please Do Not Distribute this Registered Program` message at the Dosbox-Staging command prompt after exiting WolfMaster 2.0, make sure to add `cls` as the final line of your batch file. If you also want to suppress the beep that plays after exiting WolfMaster 2.0, add `pcspeaker = off` as the first line of your .bat file.
 
 ## Word Rescue
 
