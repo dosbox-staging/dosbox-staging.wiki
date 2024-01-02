@@ -70,6 +70,7 @@
   - [Wing Commander 2](#wing-commander-2)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
+  - [Wolfenstein 3D Super Upgrades: WolfMaster 2.0](#wolfenstein-3d-super-upgrades-wolfmaster-20)
   - [Worms](#worms)
 </details>
 
@@ -1743,6 +1744,14 @@ gus = false
 pcspeaker = impulse
 pcspeaker_filter = hpf 1 400 lpf 2 2500
 ```
+
+---
+
+## Wolfenstein 3D Super Upgrades: WolfMaster 2.0
+
+In **Map Pack C (aka Wolfenstein 3D: The Renovation), Episode 1, Floor 4**, the silver key does not open the column room's white door that needs to be opened in order to progress.
+
+To resolve this issue, press the `i`, `l`, and `m` keys simultaneously to give you both keys which will allow you to complete the level.
 
 ---
 
