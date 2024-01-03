@@ -3465,17 +3465,19 @@ After verifying that Daggerfall is working correctly in Dosbox-Staging, read the
 
 ## Tyrian 2000
 
-Note: This is for the **freeware GOG Release** of Tyrian 2000.
+Note 1: This is for the **freeware GOG Release** of Tyrian 2000.
+
+Note 2: Renaming the game folder to `tyr2k` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is also recommended. 
 
 ```
 c:
-cd path\to\tyrian2000
+cd tyr2k
 TYRIAN.EXE
 ```
 
 `c:` changes to the C drive.
 
-`cd path\to\tyrian2000` switches to the Tyrian 2000 game folder. Replace **path\to\tyrian2000** with the location on your system.
+`cd tyr2k` switches to the Tyrian 2000 game folder.
 
 `TYRIAN.EXE` runs Tyrian 2000 itself.
 
