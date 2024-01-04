@@ -1749,7 +1749,7 @@ pcspeaker_filter = hpf 1 400 lpf 2 2500
 
 ## Wolfenstein 3D Super Upgrades: WolfMaster 2.0
 
-In **Map Pack C (aka Wolfenstein 3D: The Renovation), Episode 1, Floor 4**, the silver key does not open the column room's white door that needs to be opened in order to progress.  To resolve this issue, press the `i`, `l`, and `m` keys simultaneously to give you both keys which will allow you to complete the level.
+In **Map Pack C (aka Wolfenstein 3D: The Renovation), Episode 1, Floor 4**, the gold key is a *mandatory secret* hidden behind a pushwall in one of the wood-paneled rooms before the white pillar room. If you do not have the gold key, you cannot open the white door in the white pillar room.
 
 In **Map Pack C, Episode 2, Floor 6**, the gold key is a *mandatory secret* hidden behind a white-brick pushwall section near a bunch of green barrels with enemies behind them. This is the same area where there are three grey doors which need the gold key in order to be opened.
 
