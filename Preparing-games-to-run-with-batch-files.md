@@ -2675,7 +2675,21 @@ We unmount previous CD-ROM disc image so Microsoft Flight Simulator 5.x disc ima
 
 ## Miles Sound System
 
-Lorem Ipsum
+Miles Sound System will have reversed stereo by default when using Sound Blaster 16. Thankfully a workaround has been added to DOSBox Staging.
+
+If the game doesn't have reverse stereo option that is stored across game sessions you can do a .BAT batch file like this:
+
+```
+MIXER SB REVERSE /NOSHOW
+GAME.EXE
+MIXER SB STEREO /NOSHOW
+```
+
+This will reverse stereo when the game is run and switch back to stereo once the game has stopped running. This is a well known issue and will not be fixed as Miles Sound System behaves in the opposite way than specified.
+
+List of DOS games using Miles Sound System according to MobyGames (maybe incomplete):
+
+https://www.mobygames.com/game/group:13047/platform:dos/sort:title/page:1/
 
 ## Operation Body Count
 
