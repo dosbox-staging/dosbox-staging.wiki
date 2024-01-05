@@ -75,6 +75,8 @@
   - [Jurassic Park (1993)](#jurassic-park-1993)
   - [Ken's Labyrinth](#kens-labyrinth)
   - [King's Quest 7](#kings-quest-7)
+  - [Lands of Lore 1: The Throne of Chaos](#lands-of-lore-1-the-throne-of-chaos)
+  - [Lands of Lore 2: Guardians of Destiny](#lands-of-lore-2-guardians-of-destiny)
   - [Leisure Suit Larry 1](#leisure-suit-larry-1)
   - [Leisure Suit Larry 1 (VGA)](#leisure-suit-larry-1-vga)
   - [Leisure Suit Larry 2](#leisure-suit-larry-2)
@@ -2185,6 +2187,83 @@ mixer fsynth 100 /noshow
 ```
 
 King's Quest 7 doesn't store its MIDI volume setting across game sessions so this fixes it. First we set FluidSynth volume to 50 %. Then we run the game by executing `SIERRA.EXE`. After the game terminates we set FluidSynth back to run at default volume of 100 %. `/noshow` means the `MIXER` volume is not shown each time the volume is changed.
+
+## Lands of Lore 1: The Throne of Chaos
+
+Note 1: This is for the **GOG Release** of Lands of Lore 1: The Throne of Chaos.
+
+Note 2: **`GAME.DAT` must be imgmounted or Lands of Lore 1: The Throne of Chaos will not start at all.** 
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, and run the commandline tool [Inno-Extract](https://constexpr.org/innoextract/#download) on your Lands of Lore 1: The Throne of Chaos GOG offline installer to extract the game files to a folder. Give the folder a name like `LORE1`. 
+
+* `inno-extract.exe -d .\LORE1 setup_lands_of_lore_-_the_throne_of_chaos_1.02d_(28044).exe`
+
+2. Move the `LORE1` folder into the root directory of your mounted C drive where you keep your DOS games on your system. When you next start Dosbox-Staging and mount your C drive containing your DOS games, you will then have a mounted C drive folder called `c:\LORE1`.
+
+3. Open Dosbox-Staging, navigate to your `LORE1` game folder and run `SETUP.EXE` to configure music and sound accordingly.
+
+4. After configuring music and sound, imgmount `GAME.DAT` as your CD-ROM with drive letter D, then run `LOLCD.EXE` to play Lands of Lore 1: The Throne of Chaos.
+
+* For anybody wondering: Yes, the game executable is actually named `LOLCD.EXE`.
+
+5. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z:
+imgmount d path\to\LORE1\GAME.DAT -t cdrom
+c:
+cd LORE1
+LOLCD.EXE
+```
+
+`z:` switches to the Z drive which is where the Autotype command is located.
+
+`imgmount d path\to\LORE1\GAME.DAT -t cdrom` imgmounts the Lands of Lore 1: The Throne of Chaos DAT file as an ISO to satisfy the game's CD-ROM check on game startup. Replace **path\to\LORE1\GAME.DAT** with the location on your system. 
+
+`c:` changes to the C drive.
+
+`cd LORE1` switches to the Lands of Lore 1: The Throne of Chaos game folder.
+
+`LOLCD.EXE` runs Lands of Lore 1: The Throne of Chaos itself.
+
+
+## Lands of Lore 2: Guardians of Destiny
+
+Note 1: This is for the **GOG Release** of Lands of Lore 2: Guardians of Destiny.
+
+**Note 2: You must specify `LOLG.EXE -CD c:\lore2` to run Lands of Lore 2 or the game will not start at all.** Also, the `-CD` parameter itself must be completely capitalized and will **not** work in lowercase. The directory path that follows `-CD`, however, is **not** case-sensitive.
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, and run the commandline tool [Inno-Extract](https://constexpr.org/innoextract/#download) on your Lands of Lore 2: Guardians of Destiny GOG offline installer to extract the game files to a folder. Give the folder a name like `LR2`. 
+
+* `inno-extract.exe -d .\LR2 setup_lands_of_lore2_2.1.0.17.exe`
+
+2. Move the `LR2\app` subfolder to your DOS game folder and rename `app` to `LORE2`.
+
+3. Open Dosbox-Staging and navigate to the `LORE2` folder.
+
+4. Type `LOLG.EXE -CD c:\lore2` and press `Enter` to run Lands of Lore 2: Guardians of Destiny.
+
+* For anybody wondering: Yes, the game executable is actually named `LOLG.EXE`.
+
+5. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+c:
+cd LORE2
+LOLG.EXE -CD c:\lore2
+```
+
+`c:` changes to the C drive.
+
+`cd LORE2` switches to the Lands of Lore 2: Guardians of Destiny game folder.
+
+`LOLG.EXE -CD c:\lore2` runs Lands of Lore 2: Guardians of Destiny itself. The `-CD c:\lore2` parameter tells the game to look for the "CD-ROM" in the game folder itself in order to satisfy the game's CD-ROM check on startup. 
+
+**Running Lands of Lore 2's `SETUP.EXE`**
+
+1. In Dosbox-Staging, mount the Lands of Lore 2 game folder as a CD-ROM by running `mount d path\to\LORE2 -t cdrom`. Replace **path\to\LORE2** with the location your system. You will now have the Lands of Lore 2 game folder mounted in your C drive as a hard drive and in your D drive as a CD-ROM.
+
+2. Navigate to your `LORE2` game folder located on your **mounted C drive**, then run `SETUP.EXE`. You will then see a long intro animation and then the actual setup menu will appear.
 
 ## Leisure Suit Larry 1
 
