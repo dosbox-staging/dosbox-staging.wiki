@@ -200,7 +200,7 @@ There might be another case where flickering/jumpiness is occuring. For instance
 
 ---
 # Setup reports "not enough space"
-A larger `C:` drive is required to install full/complete version of games like Fallout, M.A.X, KKND, etc. Configure DOSBox Staging with a hard-drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (**mind the quotes!**):
+A larger `C:` drive is required to install full/complete version of games like Fallout, M.A.X, KKND, William Shatner's TekWar, etc. Configure DOSBox Staging with a hard-drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (**mind the quotes!**):
 ```
 $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
