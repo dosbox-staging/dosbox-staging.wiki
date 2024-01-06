@@ -635,6 +635,8 @@ Adobe provided PostScript 3 support in 1997 for Windows 3.1x with Adobe PostScri
 
 You can download it here: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
 
+Download Adobe Acrobat 9.0 PPD (exposes massive amount of functionality for the driver): [Adobe Acrobat 9.0 PPD]
+
 Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and press Install with the printer driver selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel. Remember to configure printer port as `FILE:` so print to file is always offered:
 
 ![adobeps3printerconf]
@@ -818,6 +820,8 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [adobeps3printerconf]: https://user-images.githubusercontent.com/48192273/229403456-fd138a1e-0326-45dd-b435-867c85e6dafe.png
 [adobeps3printerdone]: https://user-images.githubusercontent.com/48192273/232307118-96bda904-b3f6-4183-ac4b-03eed7877270.png
 [Adobe PostScript 3.1.2 driver for Windows 3.1x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
+[Adobe Acrobat 9.0 PPD]: https://github.com/dosbox-staging/dosbox-staging/files/13848590/ADPDF9.zip
+
 
 [codepage mismatch]: https://user-images.githubusercontent.com/48332137/206916827-042e8e97-7f7e-49f3-ada4-783ede92d8c6.png
 [list of code pages]: https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/resources/freedos-cpi/DOC/CODEPAGE.TXT
