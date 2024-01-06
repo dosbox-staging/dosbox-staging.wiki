@@ -830,7 +830,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [adobeps3printerconf]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/0e6a1b52-ed31-440a-b1e8-e3b7ea14bac6.png
 [adobeps3printerdone]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/03403e37-e7b0-422b-83bc-a8b0926f1606.png
 [adobeps3printerport]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/b58ff123-3e19-4e76-b795-56f81842736f.png
-[adobeps3printerhelp]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/e868bd2f-8a3b-4104-8305-dfc7e38ba028.png
+[adobeps3printerhelp]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/aa3ee041-897b-43a7-9831-fe678e40ddb5.png
 
 [Adobe PostScript 3.1.2 driver for Windows 3.1x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
 [Adobe Acrobat 9.0 PPD]: https://github.com/dosbox-staging/dosbox-staging/files/13848590/ADPDF9.zip
