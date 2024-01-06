@@ -633,9 +633,9 @@ Adobe provided PostScript 3 support in 1997 for Windows 3.1x with Adobe PostScri
 
 ![adobeps3printmenu]
 
-You can download it here: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
+Download: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
 
-Download Adobe Acrobat 9.0 PPD: [Adobe Acrobat 9.0 PPD]
+Download: [Adobe Acrobat 9.0 PPD]
 
 [PostScript Printer Descriptions (PPDs) - Wikipedia](https://en.wikipedia.org/wiki/PostScript_Printer_Description)
 
