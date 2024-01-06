@@ -635,7 +635,7 @@ Adobe provided PostScript 3 support in 1997 for Windows 3.1x with Adobe PostScri
 
 You can download it here: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
 
-Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and press Install with the printer driver selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel. Remember to configure printer port as FILE: so print to file is always offered:
+Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and press Install with the printer driver selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel. Remember to configure printer port as `FILE:` so print to file is always offered:
 
 ![adobeps3printerconf]
 ![adobeps3printerdone]
