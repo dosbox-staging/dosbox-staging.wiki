@@ -814,7 +814,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [print paper select]: https://user-images.githubusercontent.com/17701098/227501055-3790abc4-6cee-4434-bf61-88b009901678.png
 [print application]: https://user-images.githubusercontent.com/17701098/227497008-4adf727b-4d11-4082-a2ff-b6e8b6cd04ff.png
 [print krnl386004]: https://user-images.githubusercontent.com/17701098/227497817-2796d349-32df-4915-9936-4cba7252aa0a.png
-[adobeps3printmenu]: src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/3dfd103f-0413-4ab2-949e-d101f6312a86">
+[adobeps3printmenu]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/3dfd103f-0413-4ab2-949e-d101f6312a86.png
 [adobeps3printerconf]: https://user-images.githubusercontent.com/48192273/229403456-fd138a1e-0326-45dd-b435-867c85e6dafe.png
 [adobeps3printerdone]: https://user-images.githubusercontent.com/48192273/232307118-96bda904-b3f6-4183-ac4b-03eed7877270.png
 [Adobe PostScript 3.1.2 driver for Windows 3.1x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
