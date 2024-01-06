@@ -662,7 +662,9 @@ A `Print To File` box will now open asking for an `Output File Name:`. Enter pat
 
 ![print krnl386004]
 
-You can now open the file on the host and either print it, or convert it to PDF. This is easy on GNU/Linux and macOS given those OSes typically have the necessary tools already installed. On Windows it will be necessary to install something like [GSview].
+You can now open the file on the host and either print it, or convert it to PDF. This is easy on GNU/Linux given that the necessary tools are typically already installed. On Windows it will be necessary to install something like [GSview].
+
+For macOS hosts, starting with macOS Ventura (13) PostScript support was removed from the Preview application. With this edition it is still possible to drag a PostScript file to the printer icon, but this support was also removed in macOS Sonoma (14). With recent macOS versions it is necessary to install ghostscript via brew to get the "ps2pdf" CLI utility to allow converting a PostScript file to PDF.
 
 [[Top]]
 
