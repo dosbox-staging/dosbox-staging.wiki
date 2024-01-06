@@ -308,8 +308,9 @@ It is recommended to use the file extension `.ps` as it will be saved as a PostS
 ![Printing to FILE](https://user-images.githubusercontent.com/17701098/208149797-3e953989-62b4-4f64-9651-75e9dceb1247.png)
 
 You can now open the file on the host and either print it, or convert it to PDF.
-This is easiest on Linux and macOS, as they normally have the necessary tools installed.
-For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/)
+This is easiest on Linux, as it normally has the necessary tools installed.
+For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/).
+For macOS hosts, starting with macOS Ventura (13) PostScript support was removed from the Preview application. With this edition it is still possible to drag a PostScript file to the printer icon, but this support was also removed in macOS Sonoma (14). With recent macOS versions it is necessary to install ghostscript via brew to get the "ps2pdf" CLI utility to allow converting a PostScript file to PDF.
 
 [[Top]]
 
