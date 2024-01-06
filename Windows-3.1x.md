@@ -639,11 +639,12 @@ Download: [Adobe Acrobat 9.0 PPD]
 
 [PostScript Printer Description (PPD) - Wikipedia](https://en.wikipedia.org/wiki/PostScript_Printer_Description)
 
-Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and press Install with the PPD selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel. Remember to configure printer port as `FILE:` so print to file is always offered:
+Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and press Install with the PPD selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel. Remember to configure printer port as `FILE:` so print to file is always offered. Press Help on the print pane to see help on the various options:
 
 ![adobeps3printerconf]
 ![adobeps3printerdone]
 ![adobeps3printerport]
+![adobeps3printerhelp]
 
 ## Print from applications
 
@@ -823,6 +824,7 @@ For completeness sake, there is another tool known as [`NOSHARE.COM`] which achi
 [adobeps3printerconf]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/0e6a1b52-ed31-440a-b1e8-e3b7ea14bac6.png
 [adobeps3printerdone]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/03403e37-e7b0-422b-83bc-a8b0926f1606.png
 [adobeps3printerport]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/b58ff123-3e19-4e76-b795-56f81842736f.png
+[adobeps3printerhelp]: https://github.com/dosbox-staging/dosbox-staging/assets/48192273/eed28d9f-a922-4a51-810c-98d70107dff6.png
 
 [Adobe PostScript 3.1.2 driver for Windows 3.1x]: https://github.com/dosbox-staging/dosbox-staging/files/11134473/adbps312.zip
 [Adobe Acrobat 9.0 PPD]: https://github.com/dosbox-staging/dosbox-staging/files/13848590/ADPDF9.zip
