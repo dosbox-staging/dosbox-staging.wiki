@@ -639,6 +639,8 @@ Download: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
 
 Download: [Adobe Acrobat 9.0 PPD]
 
+[PostScript - Wikipedia](https://en.wikipedia.org/wiki/PostScript)
+
 [PostScript Printer Description (PPD) - Wikipedia](https://en.wikipedia.org/wiki/PostScript_Printer_Description)
 
 Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and select Install with the PPD selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel.
