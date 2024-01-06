@@ -629,7 +629,7 @@ Alternatively a printer can be configured after Windows is installed by launchin
 
 ## Adobe PostScript 3 printer driver
 
-Adobe provided PostScript 3 support in 1997 for Windows 3.1x with Adobe PostScript 3.1.2 driver on their website for download. It was used mainly for professional DTP applications with Mac OS and Windows. This driver is superior to Windows 3.1x generic PostScript Level 2 driver by offering impeccable pathway to PDF and offers a wide selection of features and options:
+Adobe provided PostScript 3 support in 1997 for Windows 3.1x with Adobe PostScript 3.1.2 driver on their website for download. PostScript is used mainly for professional DTP applications with macOS and Windows and more generally on Unix. This driver is superior to Windows 3.1x generic PostScript Level 2 driver by offering impeccable pathway to PDF and offers a wide selection of features and options:
 
 ![adobeps3printmenu]
 
@@ -639,9 +639,9 @@ Download: [Adobe Acrobat 9.0 PPD]
 
 [PostScript Printer Description (PPD) - Wikipedia](https://en.wikipedia.org/wiki/PostScript_Printer_Description)
 
-Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and press Install with the PPD selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel.
+Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and select Install with the PPD selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel.
 
-Remember to configure printer port as `FILE:` so print to file is always offered. Press `Help` on the print pane to see help on the various options available and press `Contents` in Adobe Printer Driver Help to see the help index:
+Remember to configure printer port as `FILE:` so print to file is always offered. Select `Help` on the print pane to see help on the various options available and select `Contents` in Adobe Printer Driver Help to see the help index:
 
 ![adobeps3printerconf]
 ![adobeps3printerdone]
