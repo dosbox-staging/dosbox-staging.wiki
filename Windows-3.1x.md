@@ -635,7 +635,7 @@ This driver is superior to Windows 3.1x generic PostScript Level 2 driver by off
 
 ![adobeps3printmenu]
 
-Download: [Adobe PostScript 3.1.2 driver for Windows 3.1x]
+Download: [PostScript Printer Driver AdobePS 3.1.2 for Windows 3.1]
 
 Download: [Adobe Acrobat 9.0 PPD]
 
