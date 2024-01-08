@@ -130,6 +130,59 @@ Ultima Underworld I & II do not work well with high mouse sampling rates, so the
 
 For further explanation on mouse sampling rates, visit [here](https://github.com/dosbox-staging/dosbox-staging/issues/1722#issuecomment-1204378913).
 
+---
+### Ultimate Doom
+
+Note: This also applies to Doom 2 and the other Doom engine games, such as Chex Quest, Heretic, Hexen 1, and Strife: Quest for the Sigil, etc.
+
+`NOVERT.COM` is **not needed** for Dosbox-Staging because Dosbox-Staging already has its own tools to handle this situation.
+
+**Setting NOVERT using mouse_sensitivity or mousectl**
+
+1. Set `mouse_sensitivity = 100,0` in your `dosbox-staging.conf`'s `[mouse]` section or .bat file such as the one below (the zero disables the Y axis):
+
+(Default X mouse sensitivity value is already 100)
+
+```
+mouse_sensitivity = 100,0
+c:
+cd doom
+doom.exe
+```
+
+
+OR
+
+2. You can use Dosbox-Staging's built-in `MOUSECTL` program to accomplish the same thing in a .bat file such as the one below:
+
+(Default X mouse sensitivity value is already 100)
+
+```
+mousectl dos -sx 100
+mousectl dos -sy 0
+c:
+cd doom
+doom.exe
+```
+
+**Mouse Inversion**
+
+Another tip: Using either `mouse_sensitivity` or `mousectl`, you can invert the mouse axis by setting the Y axis to a negative value, like 100,-100:
+
+`mouse_sensitivity = 100,-100`
+
+`mousectl dos -sx 100`
+
+`mousectl dos -sy -100`
+
+Or dampen it by 50% but still invert it with 100,-50:
+
+`mouse_sensitivity = 100,-50`
+
+`mousectl dos -sx 100`
+
+`mousectl dos -sy -50`
+
 [[Top]]
 
 ---
