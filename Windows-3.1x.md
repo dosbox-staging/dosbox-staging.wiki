@@ -631,7 +631,7 @@ Alternatively a printer can be configured after Windows is installed by launchin
 
 Adobe provided PostScript 3 support in 1997 with PostScript Printer Driver AdobePS 3.1.2 for Windows 3.1 on their website for download. PostScript is still used as a high-end printing solution on macOS, Windows and more generally on Unix.
 
-This driver is superior to Windows 3.1x generic PostScript Level 2 driver by offering impeccable pathway to PDF via `LanguageLevel: 3` and offers a wide selection of features and capabilities when used with Adobe Acrobat 9.0 PPD:
+This driver is superior to Windows 3.1x generic PostScript Level 2 driver by offering impeccable pathway to PDF via `LanguageLevel 3` and offers a wide selection of features and capabilities when used with Adobe Acrobat 9.0 PPD:
 
 ![adobeps3printmenu]
 
