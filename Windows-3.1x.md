@@ -643,7 +643,7 @@ Download: [Adobe Acrobat 9.0 PPD]
 
 [PostScript Printer Description (PPD) - Wikipedia](https://en.wikipedia.org/wiki/PostScript_Printer_Description)
 
-Adobe Acrobat 9.0 PPD should also work with any DOS application that has PostScript driver with PPD support. It will always dial in the maximum `LanguageLevel` and feature set supported by the DOS application PostScript driver. 
+Adobe Acrobat 9.0 PPD should also work with any DOS application that has PostScript driver with PPD support. It will always dial in the maximum `LanguageLevel` and feature set supported by the DOS applications PostScript driver. 
 
 Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and select Install with the PPD selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel.
 
