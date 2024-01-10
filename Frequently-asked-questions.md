@@ -8,7 +8,6 @@
     - [How can I tell what CM32 rom file version I have?](#how-can-i-tell-what-cm32-rom-file-version-i-have)
 - Configuration
   - [Where is the config file?](#where-is-the-config-file)
-  - [Special Keys](#special-keys)
   - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
   - [Advanced CPU Cycle Count Configuration](#advanced-cpu-cycle-count-configuration)
   - [How Much EMS And XMS RAM Does Dosbox-Staging Support?](#how-much-ems-and-xms-ram-for-dos-games-does-dosbox-staging-support)
@@ -17,6 +16,7 @@
   - [Update the global config file](#update-the-global-config-file)
   - [How Do I Adjust Mouse Sensitivity?](#how-do-i-adjust-mouse-sensitivity)
   - [How Do I Enable Raw Mouse Input?](#how-do-i-enable-raw-mouse-input)
+  - [Special Keys](#special-keys)
 
 - Video
   - [Pipeline Breakdown](#pipeline-breakdown)
@@ -83,29 +83,6 @@ The location of the default `dosbox-staging.conf` config file depends on the hos
 - **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
 Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
-
-### Special Keys
-
-When running DOSBox-Staging, press any of the following key combinations below for their respective functions:
-
-|      Key   | Description | 
-|     :---:    |     :---:  |   
-| Alt + Enter | Switch between fullscreen and window mode. |
-| Alt + Pause | Pause / Unpause emulator. |
-| Ctrl + F1 | Start the [keymapper](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper). |
-| Ctrl + F4 | Swap mounted disk image, scan for changes on all drives. |
-| Alt + F5 | Save a screenshot of the rendered image. |
-| Ctrl + F5 | Save a screenshot of the DOS pre-rendered image. |
-| Ctrl + F6 | Start / Stop recording sound output to a wave file. |
-| Ctrl + F7 | Start / Stop recording video output to a zmbv file. |
-| Ctrl + F8 | Mute / Unmute the audio. |
-| Ctrl + F9 | Shutdown emulator. |
-| Ctrl + F10| Capture / Release the mouse. |
-| Ctrl + F11| Slow down emulation. |
-| Ctrl + F12| Speed up emulation. |
-| Alt + F12 | Unlock speed (turbo button / fast forward). |
-
-Additional keyboard shortcuts may be available, depending on the machine type being emulated. See the [Video Cards](Video-cards) section for more details.
 
 ### How Do I Adjust the CPU Cycle Count in the DOSBox Staging Config File?
 
@@ -246,6 +223,29 @@ C:\>config -wc
 3. Change the value from `false` to **`true`**.
 
 4. Save your changes and close `dosbox-staging.conf`.
+
+### Special Keys
+
+When running DOSBox-Staging, press any of the following key combinations below for their respective functions:
+
+|      Key   | Description | 
+|     :---:    |     :---:  |   
+| Alt + Enter | Switch between fullscreen and window mode. |
+| Alt + Pause | Pause / Unpause emulator. |
+| Ctrl + F1 | Start the [keymapper](https://github.com/dosbox-staging/dosbox-staging/wiki/Keymapper). |
+| Ctrl + F4 | Swap mounted disk image, scan for changes on all drives. |
+| Alt + F5 | Save a screenshot of the rendered image. |
+| Ctrl + F5 | Save a screenshot of the DOS pre-rendered image. |
+| Ctrl + F6 | Start / Stop recording sound output to a wave file. |
+| Ctrl + F7 | Start / Stop recording video output to a zmbv file. |
+| Ctrl + F8 | Mute / Unmute the audio. |
+| Ctrl + F9 | Shutdown emulator. |
+| Ctrl + F10| Capture / Release the mouse. |
+| Ctrl + F11| Slow down emulation. |
+| Ctrl + F12| Speed up emulation. |
+| Alt + F12 | Unlock speed (turbo button / fast forward). |
+
+Additional keyboard shortcuts may be available, depending on the machine type being emulated. See the [Video Cards](Video-cards) section for more details.
 
 [[Top]]
 
