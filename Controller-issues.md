@@ -6,6 +6,19 @@
 - [Adjusting Mouse Sensitivity](#adjusting-mouse-sensitivity)
 - [Enabling Raw Mouse Input](#enabling-raw-mouse-input)
 
+**Game-specific controller issues and fixes**
+
+- [Azrael's Tear](#azraels-tear)
+- [Bedlam](#bedlam)
+- [Eric the Unready](#eric-the-unready)
+- [FastTracker II](#fasttracker-ii)
+- [Knights of Xentar](#knights-of-xentar)
+- [Might & Magic 4-5, World of Xeen](#might--magic-4-5-world-of-xeen)
+- [Settlers & Settlers II](#settlers--settlers-ii)
+- [Shannara](#shannara)
+- [Ultima Underworld I & II](#ultima-underworld-i--ii)
+- [Ultimate Doom](#ultimate-doom)
+
 </details>
 
 ---
