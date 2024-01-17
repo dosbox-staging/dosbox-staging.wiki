@@ -93,6 +93,8 @@
   - [Math Rescue](#math-rescue-1-2-and-3)
   - [Mega Man 1 (DOS Game)](#mega-man-1-dos-game)
   - [Mega Man 3 (DOS Game)](#mega-man-3-dos-game)
+  - [Megarace 1](#megarace-1)
+  - [Megarace 2](#megarace-2)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
   - [Miles Sound System](#miles-sound-system)
   - [Operation Body Count](#operation-body-count)
@@ -2656,6 +2658,102 @@ Down = Move Down (on Ladders)
 Space = Start Game (at the Title Screen) / Fire Your Weapon (In-Game)
 J   =  Jump
 ```
+
+## Megarace 1
+
+Note 1: This is for the **GOG Release** of Megarace 1.
+
+**Note 2: Before playing Megarace 1, run `INSTALL.EXE` in the game's folder first to configure music and sound settings. If you do not run `INSTALL.EXE` first, the game will not have any music or sound configured at all. In addition, the Lance Boyle cutscenes will also be silent. Additonally, after configuring music and sound, Megarace creates a .BAT file in the game folder that you must launch in order to start Megarace 1.**
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, and run the commandline tool [Inno-Extract](https://constexpr.org/innoextract/#download) on your Megarace 1 GOG offline installer to extract the game files to a folder. Give the folder a name like `MRACE1`. 
+
+* `inno-extract.exe -d .\MRACE1 setup_megarace_1.0_(28044).exe`
+
+2. Move the `MRACE1` folder into the root directory of your mounted C drive where you keep your DOS games on your system. When you next start Dosbox-Staging and mount your C drive containing your DOS games, you will then have a mounted C drive folder called `c:\MRACE1`.
+
+3. Open Dosbox-Staging, navigate to your `MRACE1` folder, and run `INSTALL.EXE`. Despite its name, `INSTALL.EXE` actually serves as Megarace 1's **Setup** tool.
+
+4. `INSTALL.EXE` will display the message `Previously stored configuration has not been found on drive C:`. Click on the option `I want to start a new installation`.
+
+5. At the next screen, click on `Manual Installation`.
+
+6. Under the message `Make changes if necessary`, type `c:\MRACE1` as the Megarace 1 game directory and click on OK. Doing this will create a .BAT file in the Megarace 1 game folder called `MEGARACE.BAT` which you will use later to run your fully configured game on subsequent playthroughs.
+
+7. Do not worry when the installer displays the message `Sorry... the system that I use to measure time doesn't seem to be reliable on your machine`. Click OK to manually configure Megarace 1's music and sound settings.
+
+8. On the `Game Configuration` screen, choose the following settings and press OK at the bottom of the window:
+
+```
+Language: No Subtitles
+Graphics: 256 colors VGA
+Music: Sound Blaster Pro
+Sound: Sound Blaster Pro
+Mouse: Microsoft compatible Mouse
+Joystick: Don't use joystick
+Extra Memory: Extra Memory (HIMEM XMS)
+Processor: 80386 (or better)
+```
+
+9. When you see the message `Your selections have been saved`, click on `I want to start the game now`.
+
+10. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z:
+autotype -w 1 esc
+c:
+cd MRACE1
+call MEGARACE.BAT
+```
+
+`z:` switches to the Z drive which is where the Autotype command is located.
+
+`autotype -w 1 esc` waits 1 second before pressing the `Escape` key to skip the Lance Boyle cutscenes and immediately launch the main menu.  Of course, if you want to watch the ultra-campy Lance Boyle cutscenes, you can **omit** both this line and the `z:` line from the .bat file.
+
+`c:` changes to the C drive.
+
+`cd MRACE1` switches to the Megarace 1 game folder.
+
+`call MEGARACE.BAT` launches the .bat script mentioned in step 6 above to run Megarace 1 with your previously configured music and sound settings.
+
+
+## Megarace 2
+
+Note 1: This is for the **GOG Release** of Megarace 2.
+
+**Note 2: MEGARACE2.gog must be imgmounted or Megarace 2 will not start at all.**
+
+1. Outside of Dosbox-Staging, open CMD or Powershell, and run the commandline tool [Inno-Extract](https://constexpr.org/innoextract/#download) on your Megarace 2 GOG offline installer to extract the game files to a folder. Give the folder a name like `MR2`. 
+
+* `inno-extract.exe -d .\MR2 setup_megarace_1.0_(28044).exe`
+
+2. Move the `MR2\app` folder to your DOS game folder and rename `app` to `MRACE2`.
+
+3. Navigate to your `MRACE2` game folder, run `SETUP.EXE`, click `Creative Lab Sound Blaster Pro or 100% Compatible`, then click `Auto-detect sound card paremeter's`. 
+
+4. `SETUP.EXE` will tell you that the card has successfully been detected. Click anywhere on the window and you will return to the Dosbox-Staging command prompt.
+
+5. Imgmount `MEGARACE2.gog` as your CD drive with drive letter D, then run `MEGARACE.EXE` to start Megarace 2.
+
+6. For subsequent playthroughs, create a .bat file that contains the following commands:
+
+```
+z:
+imgmount d path\to\MEGARACE2.gog -t cdrom
+c:
+cd MRACE2
+MEGARACE.EXE
+```
+
+`z:` switches to the Z drive which is where the Autotype command is located.
+
+`imgmount d path\to\MEGARACE2.gog -t cdrom` imgmounts the Megarace 2 ISO file to satisfy Megarace 2's CD-ROM check on game startup. Replace **path\to\MEGARACE2.gog** with the location on your system.
+
+`c:` changes to the C drive.
+
+`cd MRACE2` switches to the Megarace 2 game folder.
+
+`MEGARACE.EXE` runs Megarace 2 itself. Yes, the game executable is named **`MEGARACE.EXE`**, despite it being for the **second** Megarace game.
 
 ## Microsoft Flight Simulator 5.x
 
