@@ -50,7 +50,7 @@
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Operation Body Count](#operation-body-count)
-  -	[Operation Stealth (USA: James Bond 007: The Stealth Affair)](#operation-stealth-usa-james-bond-007-the-stealth-affair)
+  - [Operation Stealth (USA: James Bond 007: The Stealth Affair)](#operation-stealth-usa-james-bond-007-the-stealth-affair)
   - [Perfect Assassin](#perfect-assassin)
   - [Primal Rage](#primal-rage)
   - [Prince of Persia](#prince-of-persia)
@@ -70,6 +70,7 @@
   - [Wing Commander 2](#wing-commander-2)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
+  - [Wolfenstein 3D and the Spear of Destiny Mission Packs](#wolfenstein-3d-and-the-spear-of-destiny-mission-packs)
   - [Wolfenstein 3D Super Upgrades: WolfMaster 2.0](#wolfenstein-3d-super-upgrades-wolfmaster-20)
   - [Worms](#worms)
 </details>
@@ -1744,6 +1745,22 @@ gus = false
 pcspeaker = impulse
 pcspeaker_filter = hpf 1 400 lpf 2 2500
 ```
+
+---
+
+## Wolfenstein 3D and the Spear of Destiny Mission Packs
+
+**Skipping the title screen and starting the game at the main menu**
+
+1. Open Dosbox-Staging.
+
+2. Navigate to your `WOLF3D` (or `SPEAR`) game folder. For example: `c:\WOLF3D` or `c:\SPEAR`.
+
+3. In the `WOLF3D` (or `SPEAR`) game folder, type the command `WOLF3D.EXE NOWAIT` or `SPEAR.EXE NOWAIT` and press `Enter`.
+
+4. Wolfenstein 3D or Spear of Destiny will now start directly at the main menu, skipping the title screen entirely. 
+
+Tip: You can also optionally add the `NOWAIT` commandline switch to a Wolfenstein 3D or Spear of Destiny .bat file to always start the game at the main menu.
 
 ---
 
