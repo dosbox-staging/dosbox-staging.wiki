@@ -1766,9 +1766,19 @@ Tip: You can also optionally add the `NOWAIT` commandline switch to a Wolfenstei
 
 ## Wolfenstein 3D Super Upgrades: WolfMaster 2.0
 
-In **Map Pack C (aka Wolfenstein 3D: The Renovation), Episode 1, Floor 4**, the gold key is a *mandatory secret* hidden behind a pushwall in one of the wood-paneled rooms before the white pillar room. If you do not have the gold key, you cannot open the white door in the white pillar room.
+**Map pack C - Wolfenstein 3D: the renovation**
 
-In **Map Pack C, Episode 2, Floor 6**, the gold key is a *mandatory secret* hidden behind a white-brick pushwall section near a bunch of green barrels with enemies behind them. This is the same area where there are three grey doors which need the gold key in order to be opened.
+In Map Pack C, Episode 1, Floor 4, the gold key is a *mandatory secret* hidden behind a pushwall in the first wood-paneled room you enter before the white pillar room. If you do not have the gold key, you cannot open the white door in the white pillar room.
+
+In Map Pack C, Episode 2, Floor 6, the gold key is a *mandatory secret* hidden behind a white-brick pushwall section near a bunch of green barrels with enemies behind them. This is the same area where there are three grey doors which need the gold key in order to be opened.
+
+In Map Pack C, Episode 3, Floor 1, from the starting point of the level, go out the door, turn right and go past the three white pillars. At the end of the wall on your left, turn left and press the first tile of the next wall (**not** the tile that joins the two walls together) to reach the mini-area that contains the level exit elevator. 
+
+In Map Pack C, Episode 3, Floor 2, the **actual** level exit elevator is in a sub-room of a room with two green barrels in it. The green barrels are actually **fake** and you can move through them to get to the sub-room with the level exit elevator.
+
+In Map Pack C, Episode 3, Floor 6, at the first grey and white door intersection you reach, fire one of your guns once (a couple of bullets at most). After firing your gun, the two doors' respective guards will open their respective doors. Kill both guards as they stand in their respective doorways, which keeps both doors open after they are killed.
+
+In Map Pack C, Episode 4, Floor 8, to find the silver key, enter the room with 2 yellow chandeliers in the center of the room and 2 white pillars on the left.  Turn left, go straight towards the wall and touch it. Move along the wall and keep pressing the open door key until you open a secret pushwall. Enter the secret area and on the right wall, press that pushwall to open yet another secret. In this new room, open the grey door to get the silver key.
 
 ---
 
