@@ -4,6 +4,7 @@
 - [Introduction](#introduction)
 - [How Do I Create a `.BAT` File?](#how-do-i-create-a-bat-file)
 - [How Do I Configure a Game's Sound, Music, and Controls?](#how-do-i-configure-a-games-sound-music-and-controls)
+- [How Do I Enable a Game's CD Audio?](#how-do-i-enable-a-games-cd-audio)
 - [What Is Inno-Extract and How Do I Use It?](#what-is-inno-extract-and-how-do-i-use-it)
 - [Examples](#examples)
   - [Alien Carnage / Halloween Harry](#alien-carnage--halloween-harry)
@@ -181,6 +182,20 @@ To run batch files type for example `GAMEPREP.BAT` or `GAMEPREP` and hit the `â†
 * Note: Some games have a **different** filename for their setup file, such as Exhumed / Powerslave's `MENU.EXE`. Other games have an **additional** setup file solely for configuring sound and music, such as Rise of the Triad's `SNDSETUP.EXE`. If a game does not have **any** kind of setup file in its game directory, the game's settings will most likely be found in the game executable's main menu itself. Examples of games with internal setup menus include, but are not limited to: Bio Menace, Commander Keen 4 through 6, Major Stryker, and Wolfenstein 3D. A smaller subset of games will have **`INSTALL.EXE`** in their respective game directories as their setup file instead, such as Megarace 1 and Lemmings 2: The Tribes.
 
 4. After configuring your sound, music, and controls via any of the methods described in the note above, run your game via the relevant `.EXE`, `.BAT`, or `.COM` file.
+
+# How Do I Enable a Game's CD Audio?
+
+1. If you are using a BIN-CUE file pair, open Dosbox-Staging and run the command `imgmount d path\to\game.cue -t cdrom`. Replace **path\to\game.cue** with the CUE file's location on your system. Be aware that both the CUE and BIN file must be located in the same folder before using this command.  
+
+* Alternatively, if you are inserting a physical CD-ROM into an optical disc drive, open Dosbox-Staging and instead run the command `mount d d:\ -t cdrom`. If your physical optical disc drive's letter **is not** D, then replace **`d:\`** with your physical optical disc drive's actual drive letter, such as `e:\`, `f:\`, etc.
+
+* [Vogons Thread: List of Games Specifically Using CD Audio](https://www.vogons.org/viewtopic.php?f=7&t=58868&p=673031#p673031)
+
+2. Navigate to your game directory and check if you have a `SETUP.EXE` file or a similar music and sound configuration utility, such as `INSTALL.EXE`, `SNDSETUP.EXE`, etc. Run `SETUP.EXE` and in the music configuration section, make sure that you specifically enable `CD Music`, `CD Audio`, `CDDA Music`, or another similarly named option. DOS Games in this category include, but are not limited to Corridor 7, Hexen: Beyond Heretic, and Operation Body Count.
+
+* Please note however, that some DOS games which use CD Audio **do not** need to be configured in this way. Quake 1 will play the CD audio as long as the CD-ROM CUE file is imgmounted or the physical CD-ROM is inserted into the optical disc drive and mounted in Dosbox-Staging. Other games in this category include, but are not limited to Blood, Exhumed / Powerslave, and Shadow Warrior.
+
+3. After you save your settings and quit to DOS prompt, run the game accordingly.
 
 # What Is Inno-Extract and How Do I Use It?
 
