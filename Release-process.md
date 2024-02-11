@@ -1,3 +1,21 @@
+TODO add TOC links
+
+- Plan the next release
+- Creating a release candidate
+    - Preparatory steps
+    - Create the release branch
+    - Tag the release candidate
+    - Test internally
+    - Update an existing release candidate (optional)
+    - Publish the release candidate
+    - Post-release actions
+    - Rollback (optional)
+- Create further release candidates (optional)
+- Create the final release
+- Create a patch release (optional)
+
+---
+
 # Overview
 
 We are aiming to release at least one major stable release every 12 months.
@@ -57,21 +75,6 @@ created with the patch version incremented (e.g., `v0.81.1`,
 The below sections contain detailed step-by-step instructions for the various release actions.
 
 _Note: The `0.81.x` version is just an example. Don't forget to replace `0.81.x` with the actual release version as you perform these steps._
-
-- Plan the next release
-- Creating a release candidate
-    - Preparatory steps
-    - Create the release branch
-    - Tag the release candidate
-    - Test internally
-    - Update an existing release candidate (optional)
-    - Publish the release candidate
-    - Post-release actions
-    - Rollback (optional)
-- Create further release candidates (optional)
-- Create the final release
-- Create a patch release (optional)
-
 
 ## Plan the next release
 
@@ -137,7 +140,7 @@ _When: 2-3 days before the planned release date of the RC_
 
 	```
 	git tag -a v0.81.0-rc1 -m "DOSBox Staging 0.81.0-rc1 release"
-	git push origin v0.81.0
+	git push origin v0.81.0-rc1
 	```
 
 4. **Verify the new tag exists** on the [Tags page](https://github.com/dosbox-staging/dosbox-staging/tags).
@@ -292,9 +295,14 @@ from the [Tag the release candidate]() subsection.
 
 ## Create the final release
 
-1. On the release branch, create an annotated git-tag `git tag -a v0.81.0 -m "DOSBox Staging 0.81.0 release"` and push it: `git push origin v0.81.0`
+1. **Create an annotated tag** for the release on the release branch and push it up:
 
-2. **Update the download pages** on the release branch. Update the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages so the latest release 
+	```
+	git tag -a v0.81.0 -m "DOSBox Staging 0.81.0 release"
+	git push origin v0.81.0
+	```
+
+2. **Update the download pages** on the release branch. Update the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages so the latest release TODO
 
 TODO
 
