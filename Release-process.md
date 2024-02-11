@@ -131,7 +131,7 @@ _When: 2-3 days before the planned release date of the RC_
 
 2. Change all occurrences `--abbrev=4` (or 5) to `--abbrev=0` to keep the
    release artifact names free from the commit postfix (use `git grep
-   '\-\-abbrev=` to find them).
+   '\-\-abbrev='` to find them).
 
 3. **Create an annotated tag** for the release candidate and push up the new tag:
 
