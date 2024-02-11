@@ -1,18 +1,16 @@
-# Release process
-
-## Overview
+# Overview
 
 We are aiming to release at least one major stable release every 12 months.
 
 Here is a detailed description of our release process:
 
-#### `main` branch
+### `main` branch
 
 The `main` branch always contains the current development version. Assuming
 the current stable version is `v0.80.1`, the `main` branchs corresponds to
 `v0.81.0-alpha` (the alpha version of the _next_ release).
 
-#### Release branches
+### Release branches
 
 When the time comes to release the next version, the `release/0.81.x` release
 branch needs to be created off `main` first. Every `v0.81.x` artifact is built from the release
@@ -21,7 +19,7 @@ branch, and each published version is marked by annotated Git tags (e.g., `v0.81
 
 After creating the release branch, `main` holds the next alpha release, `v0.82.0-alpha`.
 
-#### Release candidates
+### Release candidates
 
 The purpose of the release candidates (RC) is to ensure quality and minimise the
 risk of bugs and regressions creeping into the next release. Early adopters
@@ -32,7 +30,7 @@ comprehensive regression testing.
 We always release at least one RC first (`v0.81.0-rc1`),
 optionally followed by more RCs if we need to gain more confidence (`v0.81.0-rc2`, `v0.81.0-rc3`, etc.)
 
-#### Code freeze period
+### Code freeze period
 
 Once the first RC is out, we're in code freeze period until the final version
 is released. Only regression fixes or very straightforward, surgical fixes of existing
@@ -44,7 +42,7 @@ possible.
 
 The code freeze period should ideally be between 1 and 2 months.
 
-#### Patch releases
+### Patch releases
 
 If serious regressions are found in the first few months after releasing 
 the next stable version, we'll need to fix them in path releases. The fixes need to be
@@ -54,7 +52,7 @@ created with the patch version incremented (e.g., `v0.81.1`,
 
 ---
 
-## Detailed instructions
+# Detailed instructions
 
 The below sections contain detailed step-by-step instructions for the various release actions.
 
@@ -75,7 +73,7 @@ _Note: The `0.81.x` version is just an example. Don't forget to replace `0.81.x`
 - Create a patch release (optional)
 
 
-### Plan the next release
+## Plan the next release
 
 _When: 1-3 months before the planned release date of the RC (Release Candidate), depending on the scope_
 
@@ -83,9 +81,9 @@ _When: 1-3 months before the planned release date of the RC (Release Candidate),
 - Keep updating the [project board](TODO) accordingly
 
 
-### Create a release candidate
+## Create a release candidate
 
-#### Preparatory steps
+### Preparatory steps
 
 _When: 2-3 weeks before the planned release date of the RC_
 
@@ -104,7 +102,7 @@ _When: 2-3 weeks before the planned release date of the RC_
     _preview_ website off `main` to show the release notes to the team.
 
 
-#### Create the release branch
+### Create the release branch
 
 _When: 2-3 days before the planned release date of the RC_
 
@@ -115,7 +113,7 @@ _When: 2-3 days before the planned release date of the RC_
 3. **Add the release candidate download links** to the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages. Use an [earlier commit](TODO) as a template and update the version in the download links. Leave the SHA256 hashes empty for now.
 
 
-#### Tag the release candidate
+### Tag the release candidate
 
 _When: 2-3 days before the planned release date of the RC_
 
@@ -145,7 +143,7 @@ _When: 2-3 days before the planned release date of the RC_
 4. **Verify the new tag exists** on the [Tags page](https://github.com/dosbox-staging/dosbox-staging/tags).
 
 
-#### Test internally
+### Test internally
 
 _When: 2-3 days before the planned release date of the RC_
 
@@ -174,7 +172,7 @@ What to test specifically:
   - Make sure the statically compiled binary works.
 
 
-#### Update an existing release candidate (optional)
+### Update an existing release candidate (optional)
 
 _**WARNING: You should NOT do this after the RC has been released to the public!<br>This is only for
 fixing up mistakes or adding last minute changes BEFORE the public release!**_
@@ -195,7 +193,7 @@ fixing up mistakes or adding last minute changes BEFORE the public release!**_
 	git push origin v0.81.0-rc1
 	```
 
-#### Publish the release candidate
+### Publish the release candidate
 
 _When: On the release date_
 
@@ -251,7 +249,7 @@ the RC to the public.
 7. If all is fine, deploy the _main_ website off the `release/0.81.x` branch, then announce the release. Time to open a beer or something :)
 
 
-#### Post-release actions
+### Post-release actions
 
 _When: In the next few days after publishing the RC_ 
 
@@ -267,7 +265,7 @@ Additionally, update the version number in the following files:
 - `.github/ISSUE_TEMPLATE/question.yml`
 
 
-#### Rollback (optional)
+### Rollback (optional)
 
 Sometimes mistakes happen, in which case you might want to delete the newly created release and roll back the website to its previous state.
 
@@ -280,7 +278,7 @@ Sometimes mistakes happen, in which case you might want to delete the newly crea
     - Run the ["Deploy website" GitHub workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9) again to deploy the _dev preview_ page off `main` (which is now identical to the release branch): use `main` as the source branch and enter `dev` for the deploy path prefix.
 
 
-### Create further release candidates (optional)
+## Create further release candidates (optional)
 
 To gain more confidence in the bug and regression fixes made after releasing
 the RC, further public release candidates might be necessary. To release a new
@@ -292,7 +290,7 @@ RC:
 from the [Tag the release candidate]() subsection.
 
 
-### Create the final release
+## Create the final release
 
 1. On the release branch, create an annotated git-tag `git tag -a v0.81.0 -m "DOSBox Staging 0.81.0 release"` and push it: `git push origin v0.81.0`
 
@@ -301,8 +299,7 @@ from the [Tag the release candidate]() subsection.
 TODO
 
 
-
-### Create a patch release (optional)
+## Create a patch release (optional)
 
 TODO
 
