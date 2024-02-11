@@ -1,0 +1,308 @@
+# Release process
+
+## Overview
+
+We are aiming to release at least one major stable release every 12 months.
+
+Here is a detailed description of our release process:
+
+#### `main` branch
+
+The `main` branch always contains the current development version. Assuming
+the current stable version is `v0.80.1`, the `main` branchs corresponds to
+`v0.81.0-alpha` (the alpha version of the _next_ release).
+
+#### Release branches
+
+When the time comes to release the next version, the `release/0.81.x` release
+branch needs to be created off `main` first. Every `v0.81.x` artifact is built from the release
+branch, and each published version is marked by annotated Git tags (e.g., `v0.81.0-rc1`, `v0.81.0`,
+`v0.81.1`, etc).
+
+After creating the release branch, `main` holds the next alpha release, `v0.82.0-alpha`.
+
+#### Release candidates
+
+The purpose of the release candidates (RC) is to ensure quality and minimise the
+risk of bugs and regressions creeping into the next release. Early adopters
+are encouraged to try the RC and report issues if they run into any. This is
+of crucial importance as we're a small team with limited resources to perform
+comprehensive regression testing.
+
+We always release at least one RC first (`v0.81.0-rc1`),
+optionally followed by more RCs if we need to gain more confidence (`v0.81.0-rc2`, `v0.81.0-rc3`, etc.)
+
+#### Code freeze period
+
+Once the first RC is out, we're in code freeze period until the final version
+is released. Only regression fixes or very straightforward, surgical fixes of existing
+bugs are allowed to be merged to `main` until the final is out.
+
+The core team's focus is testing during this period to ensure the quality of our next
+stable release. The idea is to prevent the need for patch releases as much as
+possible.
+
+The code freeze period should ideally be between 1 and 2 months.
+
+#### Patch releases
+
+If serious regressions are found in the first few months after releasing 
+the next stable version, we'll need to fix them in path releases. The fixes need to be
+backported to the `release/0.81.x` branch and a new release tag needs to be
+created with the patch version incremented (e.g., `v0.81.1`,
+`v0.81.2`, etc.)
+
+---
+
+## Detailed instructions
+
+The below sections contain detailed step-by-step instructions for the various release actions.
+
+_Note: The `0.81.x` version is just an example. Don't forget to replace `0.81.x` with the actual release version as you perform these steps._
+
+- Plan the next release
+- Creating a release candidate
+    - Preparatory steps
+    - Create the release branch
+    - Tag the release candidate
+    - Test internally
+    - Update an existing release candidate (optional)
+    - Publish the release candidate
+    - Post-release actions
+    - Rollback (optional)
+- Create further release candidates (optional)
+- Create the final release
+- Create a patch release (optional)
+
+
+### Plan the next release
+
+_When: 1-3 months before the planned release date of the RC (Release Candidate), depending on the scope_
+
+- TODO
+- Keep updating the [project board](TODO) accordingly
+
+
+### Create a release candidate
+
+#### Preparatory steps
+
+_When: 2-3 weeks before the planned release date of the RC_
+
+1. **Set a planned date for the release candidate** about 3 weeks from the current date. The purpose of this is _not_ to put
+  unnecessary stress on the team; it's just easier to work backwards from a concrete date for the preparatory steps. We shouldn't try _too_ hard to hit an arbitrary date if there are complications; in that case, we will allow the release to slip. 
+
+2. **Finalise the scope** of the release. Only bugfixes and translations should be committed to `main` 1-2 weeks prior to the release date. You can think of it as a "soft code freeze" period.
+
+3. **Create the release notes** for the release candidate. Use the output of
+    the release drafter and follow the conventions established in the previous
+    release notes. Give the team at least 4-5 days before the release date to review
+    the notes and make changes if necessary.
+
+    The `main` branch always contains the website and documentation sources for the
+    _next_ release, so the new release notes need to go into `main`. Deploy the
+    _preview_ website off `main` to show the release notes to the team.
+
+
+#### Create the release branch
+
+_When: 2-3 days before the planned release date of the RC_
+
+1. **Create a new release branch** off `main`, e.g., `release/0.81.x`. You'll need to perform all further steps on this release branch.
+
+2. **Update the ["Deploy website" GitHub workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9)** on `main` so it points to the new release branch `release/0.81.x`. 
+
+3. **Add the release candidate download links** to the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages. Use an [earlier commit](TODO) as a template and update the version in the download links. Leave the SHA256 hashes empty for now.
+
+
+#### Tag the release candidate
+
+_When: 2-3 days before the planned release date of the RC_
+
+1. **Update/add the new version** in the following places. You can also check out an earlier "Bump 0.XX.X version to 0.XX.X" commit for a concrete example.
+
+    - `README`
+    - `meson.build` 
+    - `src/platform/visualc/config.h`
+    - `src/winres.rc`
+    - `tests/files/dosbox-staging-tests.conf`
+    - `vcpkg.json`
+    - Add the new release to `contrib/linux/dosbox-staging.metainfo.xml` with today's date (the date cannot be in the future!)
+    - Update the year in the "Copyright 2024 The DOSBox Staging Team" string in `contrib/macos/Info.plist.template`
+	- Commit these changes as "Bump 0.80.1 version to 0.81.0" then push them up.
+
+2. Change all occurrences `--abbrev=4` (or 5) to `--abbrev=0` to keep the
+   release artifact names free from the commit postfix (use `git grep
+   '\-\-abbrev=` to find them).
+
+3. **Create an annotated tag** for the release candidate and push up the new tag:
+
+	```
+	git tag -a v0.81.0-rc1 -m "DOSBox Staging 0.81.0-rc1 release"
+	git push origin v0.81.0
+	```
+
+4. **Verify the new tag exists** on the [Tags page](https://github.com/dosbox-staging/dosbox-staging/tags).
+
+
+#### Test internally
+
+_When: 2-3 days before the planned release date of the RC_
+
+Download the release builds under the `0.81.0-rc1` release tag and test them
+briefly on all platforms. Make sure the correct version string (`0.81.0-rc1`)
+shows up at startup and in the logs.
+
+What to test specifically:
+
+**Windows**
+
+- Test both the ZIP package and the installer.
+- Make sure the installer shows the correct version string.
+- Make sure the installed context menus work.
+- Confirm that uninstalling works.
+- Ideally, peform the tests on both Windows 10 and 11.
+
+**macOS**
+
+  - Make sure the image in the DMG installer looks as it should.
+  - Make sure to test on the lowest supported OS version (e.g., Catalina).
+  - Ideally, test on both Intel and ARM machines, but at least test the Intel binary on ARM Macs via Rosetta (right-click on the DOSBox Staging icon, then tick the **Open using Rosetta** option).
+
+**Linux**
+
+  - Make sure the statically compiled binary works.
+
+
+#### Update an existing release candidate (optional)
+
+_**WARNING: You should NOT do this after the RC has been released to the public!<br>This is only for
+fixing up mistakes or adding last minute changes BEFORE the public release!**_
+
+1. **Delete the release tag:** Go the [Tags tab](https://github.com/dosbox-staging/dosbox-staging/tags) of the **Releases** page, click on the release candidate you want to update (e.g. `v0.81.0-rc1`), the click on the **Delete** button (there will be a confirmation dialog).
+
+2. **Move the existing tag forward** on your local branch with the following command (assuming you have new commits in the release branch, so you want the updated tag point to the last commit):
+
+	```
+	git tag -fa v0.81.0-rc1
+	```
+
+	Your default editor will open with the existing tag annotation; just save it and exit.
+
+3. **Push the updated tag** to the repo:
+
+	```
+	git push origin v0.81.0-rc1
+	```
+
+#### Publish the release candidate
+
+_When: On the release date_
+
+Once the team is happy with the builds on all platforms, it's time to release
+the RC to the public.
+
+1. **Download the release builds** under the `0.81.0-rc1` release tag.
+
+2. **Repackage the release builds:**
+
+    **Windows**
+
+      - Unzip the installer version, so you're left with an `.exe` file.
+
+      - Use `scripts/repackage-windows-zip.sh` to repackage the ZIP package, then verify the resulting ZIP file with `zip -sf`. The output should look like this:
+
+        ```
+        Archive contains:
+          dosbox-staging-x86_64-v0.81.0-rc2/
+          dosbox-staging-x86_64-v0.81.0-rc2/SDL2_net.dll
+          dosbox-staging-x86_64-v0.81.0-rc2/libvorbisenc-2.dll
+          ...
+          dosbox-staging-x86_64-v0.81.0-rc2/resources/
+          dosbox-staging-x86_64-v0.81.0-rc2/resources/mapping/
+          dosbox-staging-x86_64-v0.81.0-rc2/resources/mapping/DECOMPOSITION.TXT
+          ...
+        ```
+
+    **macOS**
+
+      - Unzip the ZIP file generated by the CI workflow, so you're left with a `.dmg` file.
+
+    **Linux**
+
+      - Unzip the ZIP file generated by the CI workflow, so you're left with a `.tar.xz` file.
+
+    At this point, you should have the following four files:
+
+    - `dosbox-staging-linux-v0.81.0-rc1.tar.xz`
+    - `dosbox-staging-macOS-v0.81.0-rc1.dmg`
+    - `dosbox-staging-v0.81.0-rc1-setup.exe`
+    - `dosbox-staging-windows-v0.81.0-rc1.zip`
+
+3. Run `sha256sum` against the final packages, and update the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages with the SHA256 checksums on the `release/0.81.x` branch.
+
+4. On GitHub, create a new release from the releases area of GitHub using the existing tag, and drag the binaries onto the release (TODO clarify). _**You should perform the remaining few steps quickly (ideally within a hour) as the release is technically publicly available at this point.**_
+
+5. Redeploy the _preview_ website off the `release/0.81.x` branch, then verify
+   that all the download links work.
+
+6. At least double-check the SHA256 hashes of the downloaded artifacts against the hashes on the website. Ideally, also quickly smoke test the releases one more time.
+
+7. If all is fine, deploy the _main_ website off the `release/0.81.x` branch, then announce the release. Time to open a beer or something :)
+
+
+#### Post-release actions
+
+_When: In the next few days after publishing the RC_ 
+
+After the release candidate has been published, the `main` branch needs to point to the
+next alpha release.
+
+Perform the steps described in the [Tag the release candidate](TODO) section but use the `v0.82.0-alpha` tag.
+
+Additionally, update the version number in the following files:
+
+- `.github/ISSUE_TEMPLATE/bug_report.yml`
+- `.github/ISSUE_TEMPLATE/feature_request.yml`
+- `.github/ISSUE_TEMPLATE/question.yml`
+
+
+#### Rollback (optional)
+
+Sometimes mistakes happen, in which case you might want to delete the newly created release and roll back the website to its previous state.
+
+- **Roll back the website**: Deploy the _main_ website off the _previous_ (!) release branch, so `release/0.80.x` in this case (pay attention to the version number). This is because the `main` branch always contains the state of the website for the _next_ release.
+
+1. Deploy the current and dev preview websites manually (more info in [DOCUMENTATION.md](https://github.com/dosbox-staging/dosbox-staging/blob/main/DOCUMENTATION.md)):
+
+    - Run the ["Deploy website" GitHub workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9) with the default parameters to deploy the _current website_ (that includes the release notes and the updated download pages). Double-check that the "Branch to deploy the website from" contains the name of the new release branch.
+
+    - Run the ["Deploy website" GitHub workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9) again to deploy the _dev preview_ page off `main` (which is now identical to the release branch): use `main` as the source branch and enter `dev` for the deploy path prefix.
+
+
+### Create further release candidates (optional)
+
+To gain more confidence in the bug and regression fixes made after releasing
+the RC, further public release candidates might be necessary. To release a new
+RC:
+
+1. **Backport the fixes** merged to `main` since the RC was released into the release branch. We usually do this via cherry-picking.
+
+2. **Repeat the RC process:** Perform the steps in the [Creating a release candidate]() section, starting
+from the [Tag the release candidate]() subsection.
+
+
+### Create the final release
+
+1. On the release branch, create an annotated git-tag `git tag -a v0.81.0 -m "DOSBox Staging 0.81.0 release"` and push it: `git push origin v0.81.0`
+
+2. **Update the download pages** on the release branch. Update the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages so the latest release 
+
+TODO
+
+
+
+### Create a patch release (optional)
+
+TODO
+
