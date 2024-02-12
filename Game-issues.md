@@ -505,10 +505,13 @@ This requires the following conditions to be simultaneously met:
 - The machine has to be **slow enough** for the graphics engine
 
 According to my online research, this is the fastest CPU setting that will work:
-```[cpu]
+```
+[cpu]
 cputype       = 386_slow
 cycles        = fixed 2400
 ```
+
+[[Top]]
 
 ---
 
