@@ -489,6 +489,29 @@ Game launches and exits just after a few seconds with a `Critical Error! Hardwar
 
 ---
 
+## Commander Keen 4-6
+
+While Commander Keen 4 and the following titles run in EGA/VGA mode, the code was written with VGA systems in mind. This results in the graphics engine acting out both on real EGA hardware, and in Dosbox under `machine = ega` mode, with really bad visual artifacts during horizontal scrolling.
+
+### The easy fix
+
+Just use an SVGA emulation, maybe with an EGA CRT shader according to preference. ;)
+
+### The real fix
+
+This requires the following conditions to be simultaneously met:
+- **Version 1.4** of the game executables. These are the latest bugfix versions that have been released of all three titles.
+- The fix added in version 1.4 has to be toggled on, either in the Options menu under "Fix Jerky Motion", or with the command line parameter `/JERK`
+- The machine has to be **slow enough** for the graphics engine
+
+According to my online research, this is the fastest CPU setting that will work:
+```[cpu]
+cputype       = 386_slow
+cycles        = fixed 2400
+```
+
+---
+
 ## Conquest of the New World
 
 The below is valid for the Deluxe version as well. Should the game run poorly (slowdowns, delay with sound effects, etc) then try one of the following option.
