@@ -50,6 +50,7 @@
 * [Intel compiler tips](Intel-compiler-tips)
 * [Maintenance & release notes](Maintenance-and-release-notes)
 * [Manual DOS CLI Testing](Manual-DOS-CLI-Testing)
+* [Release process](Release-process)
 * [Video emulation tests](Video-emulation-tests)
 
 ### Misc
