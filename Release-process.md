@@ -104,7 +104,7 @@ _When: 2-3 weeks before the planned release date of the RC_
     _next_ release, so the new release notes need to go into `main`. Deploy the
     _preview_ website off `main` to show the release notes to the team.
 
-    To compile the list of sponsors, supporters and backers, export the CSV of all transactions for the release period from [OpenCollective](https://opencollective.com/dashboard/dosbox-staging/transactions) and check the list of active [GitHub sponsors](https://github.com/sponsors/dosbox-staging/dashboard/your_sponsors).
+    To compile the list of sponsors, supporters and backers, export the CSV of all transactions from [OpenCollective](https://opencollective.com/dashboard/dosbox-staging/transactions) and check the list of active [GitHub sponsors](https://github.com/sponsors/dosbox-staging/dashboard/activity) for the release period.
 
 
 ### Create the release branch
