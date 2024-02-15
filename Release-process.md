@@ -1,18 +1,13 @@
-TODO add TOC links
+Make sure to read the [Overview](#overview) first to familiarise yourself with
+out release process and terms we use.
 
-- Plan the next release
-- Creating a release candidate
-    - Preparatory steps
-    - Create the release branch
-    - Tag the release candidate
-    - Test internally
-    - Update an existing release candidate (optional)
-    - Publish the release candidate
-    - Post-release actions
-    - Rollback (optional)
-- Create further release candidates (optional)
-- Create the final release
-- Create a patch release (optional)
+Then follow the [detailed instructions](#detiled-instructions) when it's time
+to carry out of of the release tasks:
+
+- [Plan the next release](#plan-the-next-release)
+- [Create a release candidate](#create-a-release-candidate)
+- [Create the final release](#create-the-final-release)
+- [Create a patch release (optional)](#create-a-patch-release-optional)
 
 ---
 
@@ -304,9 +299,36 @@ from the [Tag the release candidate]() subsection.
 	git push origin v0.81.0
 	```
 
-2. **Update the download pages** on the release branch. Update the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages so the latest release TODO
+2. **Download & repackage the final release artifacts** from CI. Make sure to download the artifacts tagged as `v0.81.0`, then follow the repackaging and hash generation steps from the [Publish release candidate](#publish-the-release-candidate) section (steps 2 and 3).
 
-TODO
+3. **Update the download pages** for the release. Update the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages with the correct download hashes and links, and make sure the website, various guides, and the manual is fully updated for the new release. Merge these changes to `main` (we'll cherry pick them to the release branch a bit later), deploy the preview website and verify that everything looks as it should.
+
+4. **Create the new release** by opening the new tag on the [Tags](https://github.com/dosbox-staging/dosbox-staging/tags) page in GitHub (it should be the topmost tag, **v0.81.0** in this case). Click the _Create release from tag_ button and drag the release packages into the "attach binaries" area. There should be four files:
+
+	- `dosbox-staging-linux-v0.81.0.tar.xz`
+	- `dosbox-staging-macOS-v0.81.0.dmg`
+	- `dosbox-staging-windows-v0.81.0-setup.exe`
+	- `dosbox-staging-windows-v0.81.0.zip`
+
+   _Set as pre-release_ should be unchecked, _Set as the latest release_ should be checked, and leave _Create a discussion for this release_ unchecked.
+
+   Enter `0.81.0 Release` for the title and link to the release notes in the description:
+
+	```
+	0.81.0 release notes: https://dosbox-staging.github.io/releases/release-notes/0.81.0/
+	```
+
+   Press the _Publish release_ button.
+
+5. **Make the release branch the source for the main website**: update the default `source_branch` value to `release/0.81.x` in [.github/workflows/deploy-website.yml](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9) in `main`. _**Now the `release/0.81.x` branch is where the main website should be deployed until the next release!**_
+
+6. **Deploy the main website**: cherry-pick the website updates from `main` to the `release/0.81.x` release branch, then run the [Deploy website](https://github.com/dosbox-staging/dosbox-staging/actions/workflows/deploy-website.yml) workflow with the default parameters. Confirm that `release/0.81.x` is pre-filled in the first "source branch" text field.
+    
+    Wait a few minutes until the new website becomes online (this can take up to half an hour if GitHub is under load). Confirm that the website looks as it should.
+
+7. **Double-check the new release packages** by downloading all of them and, ideally, quickly smoke-testing them one last time.
+
+8. **Announce the release** via the usual channels. Congratulations, you're done! :tada:
 
 
 ## Create a patch release (optional)
