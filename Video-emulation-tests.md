@@ -1,9 +1,10 @@
 # Video emulation tests
 
-This page lists games and applications that can be used for testing the full range of supported video modes of all graphics adapters emulated by DOSBox. For easy reproducibility, the eXoDOS v5 versions were used unless otherwise noted.
+This page lists games and applications to test all video modes on all emulated graphics adapters. Games are from eXoDOS v6 unless otherwise noted.
 
-In addition to covering all video modes, a selection of programs doing non-standard things to the video hardware are also listed; testing these periodically can help avoid obscure video emulation regressions.
+A good selection of programs doing non-standard things to VGA hardware is also included. These exercise specific areas of the VGA code; testing them periodically can help avoid video emulation regressions.
 
+- [Minimum recommended regression tests](#minimum-recommended-regression-tests)
 - [Hercules](#hercules)
 - [CGA](#cga)
 - [PCjr](#pcjr)
@@ -16,20 +17,30 @@ In addition to covering all video modes, a selection of programs doing non-stand
 - [References](#references)
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
 
-## Minimum recommended set of programs for regression testing
 
-- Adventures in Serenia (320x200 16-colour mode on PCjr)
-- Blockout (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
-- Bruce Lee (all CGA, PCjr and Tandy composite modes)
-- Deluxe Paint II Enhanced (SVGA modes)
-- Jumpman (160x200 16-colour mode on PCjr)
-- King's Bounty (Hercules; CGA, EGA, Tandy, VGA low-res modes; custom CGA palettes)
-- Maniac Mansion v1 (160x200 16-colour mode on Tandy)
-- Life and Death (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
-- Quake (320x200 256-colour VGA; a good selection of custom VGA and VESA modes)
-- Scorched Earth (a good selection of custom VGA modes)
-- Space Quest I (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
-- Total Eclipse (Hercules, CGA, EGA Tandy low-res modes; custom CGA palettes)
+## Minimum recommended regression tests
+
+### Non-VGA tests
+
+These exercise all important non-VGA video modes:
+
+- **Adventures in Serenia** (320x200 16-colour mode on PCjr)
+- **Blockout** (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
+- **Bruce Lee** (all CGA, PCjr and Tandy composite modes)
+- **Deluxe Paint II Enhanced** (SVGA modes)
+- **Jumpman** (160x200 16-colour mode on PCjr)
+- **King's Bounty** (Hercules; CGA, EGA, Tandy, VGA low-res modes; custom CGA palettes)
+- **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
+- **Life and Death** (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
+- **Quake** (320x200 256-colour VGA; a good selection of custom VGA and VESA modes)
+- **Scorched Earth** (a good selection of custom VGA modes)
+- **Space Quest I** (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
+- **Total Eclipse** (Hercules, CGA, EGA Tandy low-res modes; custom CGA palettes)
+
+### VGA tests
+
+Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections.
+
 
 ## Hercules
 
@@ -178,7 +189,6 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 - King's Bounty
 
-
 ### Custom modes (Mode X and variants)
 
 - Bananoid (360x240)
@@ -203,6 +213,87 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 - Scorched Earth (320x240, 320x400, 320x480, 360x480)
 - System Shock (320x400)
 - Threat (320x400)
+
+### Deluxe Paint II Enhanced
+
+Test all video modes. Use `machine = cga`, `ega`, `tandy`, etc.
+
+Hercules works too but the program will display a warning that can be ignored & bypassed.
+
+This is an easy way to test some of the `svga_paradise` and `svga_et3000` and
+`svga_et4000` modes too. Press Space at the startup screen to select the VGA
+driver.
+
+
+### Quake timedemo (VGA, VESA)
+
+Use `vesa_modes = all` and change the video mode in the options menu. This is
+a quick way to test a good selection of unusual 256-colour VESA modes and some
+custom tweaked modes.
+
+Example of  custom tweaked VGA modes: 320x350, 360x240, 360x400.
+Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
+
+The logs will tell you which is which.
+
+
+### Second Reality by Future Crew (VGA)
+
+Watch the whole demo without using pause or fast-foward (this is important;
+fast-forwarding can "fix" some bugs in some circumstances) and make sure
+everything looks correct (no corrupted graphics, no doubling, etc).
+
+The palette flash bug in the intro when the spaceship appears is "normal" and
+happens on real hardware too.
+
+
+### Catacomb 3D (EGA)
+
+Press enter a few times to start the game and make sure both the 3D viewport
+and the bottom HUD are visible and not stretched.
+
+Test both with `machine = vga` and `machine = ega`. There should be zero
+flickering with `vga`, but with `ega` the horizontal line between the 3D area
+and the bottom HUD flickers in all DOSBox variants.
+
+
+### The Legend of Kyrandia: Book One
+
+Watch the intro and wait until the screen scrolls down vertically from the sky. There
+should be no flickering visual glitches.
+
+
+### Wing Commander 3
+
+Watch the intro and make sure nothing appears stretched vertically.
+
+
+### Pinball Fantasies, Pinball Illusions (VGA)
+
+Both games go through a variety of super bizarre custom VGA modes during the
+intro. Make sure they appear "correct".
+
+
+### Ravenloft - Stone Prophet, Ravenloft - Strahd's Possession (VGA)
+
+320x400 tweaked mode
+
+
+### Incredible Machines 1, The (VGA)
+
+640x441 with 1:1 PAR
+640x448 with 1:1 PAR
+
+
+### Incredible Machines 2, The (VGA)
+
+640x441 with 1:1 PAR
+
+
+### Mario and Luigi (VGA)
+
+320x191 with 1:1.2 PAR
+
 
 
 ## SVGA
