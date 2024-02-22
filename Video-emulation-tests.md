@@ -180,7 +180,7 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 ## VGA
 
-### 360x400 16-colour 40-colum text mode (mode 01h, M_TEXT)
+### 360x400 16-colour 40-column text mode (mode 01h, M_TEXT)
 
 - Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
@@ -188,31 +188,6 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 ### 320x200 256-colour graphics (mode 13h, M_VGA)
 
 - King's Bounty
-
-### Custom modes (Mode X and variants)
-
-- Bananoid (360x240)
-- Blood & Magic (320x400)
-- Cyril Cyberpunk (288x223)
-- Earthworm Jim (320x224, 320x240)
-- Flashback (256x240)
-- Incredible Machine 1, The (640x471)
-- Incredible Machine 2, The (640x441)
-- Jazz Jackrabbit Holiday Hare (320x199)
-- Jump 'n' Bump (400x256)
-- Jurassic Park (320x184)
-- Lost Vikings, The (320x240)
-- Mario and Luigi (320x191)
-- Moraff's Monster Memory (360x480)
-- Pinball Fantasies (320x350, 320x480, 640x240)
-- Pinball Illusions (304x448, 320x290, 320x400, 336x350)
-- Prehistorik 2 (312x200)
-- Quake (320x350, 360x200, 360x240, 360x350, 360x400, 360x480)
-- Ravenloft - Stone Prophet (320x400)
-- Ravenloft - Strahd's Posession (320x400)
-- Scorched Earth (320x240, 320x400, 320x480, 360x480)
-- System Shock (320x400)
-- Threat (320x400)
 
 ### Deluxe Paint II Enhanced
 
@@ -233,7 +208,7 @@ Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
 The logs will tell you which is which.
 
 
-### Second Reality by Future Crew (VGA)
+### Second Reality by Future Crew
 
 Watch the whole demo without using pause or fast-forward (this is important;
 fast-forwarding can "fix" some bugs in some circumstances) and make sure
@@ -288,6 +263,30 @@ intro. Make sure they appear "correct".
 
 320x191 with 1:1.2 PAR
 
+### Custom modes (Mode X and variants)
+
+- Bananoid (360x240)
+- Blood & Magic (320x400)
+- Cyril Cyberpunk (288x223)
+- Earthworm Jim (320x224, 320x240)
+- Flashback (256x240)
+- Incredible Machine 1, The (640x471)
+- Incredible Machine 2, The (640x441)
+- Jazz Jackrabbit Holiday Hare (320x199)
+- Jump 'n' Bump (400x256)
+- Jurassic Park (320x184)
+- Lost Vikings, The (320x240)
+- Mario and Luigi (320x191)
+- Moraff's Monster Memory (360x480)
+- Pinball Fantasies (320x350, 320x480, 640x240)
+- Pinball Illusions (304x448, 320x290, 320x400, 336x350)
+- Prehistorik 2 (312x200)
+- Quake (320x350, 360x200, 360x240, 360x350, 360x400, 360x480)
+- Ravenloft - Stone Prophet (320x400)
+- Ravenloft - Strahd's Posession (320x400)
+- Scorched Earth (320x240, 320x400, 320x480, 360x480)
+- System Shock (320x400)
+- Threat (320x400)
 
 
 ## SVGA
@@ -314,6 +313,13 @@ Examples of  custom tweaked VGA modes: 320x350, 360x240, 360x400.
 Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
 
 The logs will tell you which is which.
+
+### QPV
+
+Use `vesa_modes = all` and test all 15/16-bit high colour and 24/32-bit true colour VESA modes in QPV with at least `svga_s3`.
+
+TODO custom configs
+
 
 ## References
 
