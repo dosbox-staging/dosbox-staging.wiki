@@ -284,7 +284,7 @@ intro. Make sure they appear "correct".
 640x441 with 1:1 PAR
 
 
-### Mario and Luigi (VGA)
+### Mario and Luigi
 
 320x191 with 1:1.2 PAR
 
