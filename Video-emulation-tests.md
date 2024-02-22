@@ -39,7 +39,7 @@ These exercise all important non-VGA video modes:
 
 ### VGA tests
 
-Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections.
+Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections. Start from the top and perform as many as you can.
 
 
 ## Hercules
@@ -313,6 +313,7 @@ Examples of  custom tweaked VGA modes: 320x350, 360x240, 360x400.
 Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
 
 The logs will tell you which is which.
+
 
 ### QPV
 
