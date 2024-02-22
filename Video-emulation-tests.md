@@ -217,7 +217,7 @@ everything looks correct (no corrupted graphics, no doubling, etc).
 The palette flash bug in the intro when the spaceship appears is "normal" and happens on real hardware too.
 
 
-### Catacomb 3D (EGA)
+### Catacomb 3D
 
 Press enter a few times to start the game and make sure both the 3D viewport
 and the bottom HUD are visible and not stretched.
