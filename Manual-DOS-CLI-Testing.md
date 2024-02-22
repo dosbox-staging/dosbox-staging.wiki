@@ -10,6 +10,16 @@ This page is for manual internal command line interface (the shell, the builtin 
 - Run `CONFIG -GET DOS VER`
 - `SET CONFIG` should display the currently set DOS version
 
+# DIR Command
+
+## DIRCMD
+
+- Run `SET DIRCMD=` to clear the environment variable
+- Run `DIR` and note how it displays timestamps
+- Run `DIR /B` and note how it does not display timestamps
+- Run `SET DIRCMD=/B`
+- Run `DIR` again and note how there are no timestamps, as with `DIR /B`
+
 # FOR Command
 
 ## Wildcard Matching
