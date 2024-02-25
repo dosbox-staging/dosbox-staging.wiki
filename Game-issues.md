@@ -68,6 +68,7 @@
   - [Virtual Pool](#virtual-pool)
   - [Wing Commander: Armada](#wing-commander-armada)
   - [Wing Commander 2](#wing-commander-2)
+  - [Wing Commander 3](#wing-commander-3)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
   - [Wolfenstein 3D and the Spear of Destiny Mission Packs](#wolfenstein-3d-and-the-spear-of-destiny-mission-packs)
@@ -1701,12 +1702,25 @@ To prevent Wing Commander: Armada from freezing in-game, make sure that you run 
 
 ### Preventing game from freezing after completing second mission
 
-To provent Wing Commander 2 (WC2) from freezing in-game after completing the second mission, make sure that you run WC2 with the following command: 
+To prevent Wing Commander 2 (WC2) from freezing in-game after completing the second mission, make sure that you run WC2 with the following command: 
 
 `loadfix -32 WC2.EXE`
 
 [[Top]]
 
+---
+## Wing Commander 3
+
+### Reducing stuttering and popping during cutscenes ###
+
+Settings cycles to fixed 75000 for Wing Commander 3 should reduce the severity of the issue.
+
+```
+[cpu]
+cycles = fixed 75000
+```
+
+[[Top]]
 ---
 
 ## Witchaven I & II
