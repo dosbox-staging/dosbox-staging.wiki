@@ -175,3 +175,11 @@ Consectutive Repetition
 - Run `ECHO 2` three times
 - Pressing the up arrow should give `ECHO 2`
 - Pressing up again should give `ECHO 1`
+
+## New History File
+
+- Check that DOSBox is not open
+- Delete `$DOSBOX_CONFIG/shell_history.txt`
+- Open DOSBox
+- Close DOSBox
+- Check that a new `$DOSBOX_CONFIG/shell_history.txt` has been made 
