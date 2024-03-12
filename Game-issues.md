@@ -974,19 +974,17 @@ Let the game use 60+ MB of real RAM instead of swapping half the memory to the H
 
 #### Method 2
 
-Use this patched `LOLG.EXE`:
+Use this patched `LOLG.EXE`: [LOLG.zip](https://github.com/dosbox-staging/dosbox-staging/files/14566930/LOLG.zip)
 
-[LOLG.zip](https://github.com/dosbox-staging/dosbox-staging/files/14566930/LOLG.zip)
-
-Instructions on patching `LOLG.EXE` yourself:
-
-Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use WSL( Windows Subsystem for Linux) to gain access to this command. `sed` is a command line tool, so you will need to use it in `CMD.EXE`, Powershell, or any other Windows command prompt.
+**Instructions on patching `LOLG.EXE` yourself**
 
 Run the command below to patch the `WESTWOOD/LOLG/LOLG.EXE` executable (it's recommended to create a backup of the EXE file first):
 
 `sed -b -i -e "s/24\(M,Swap\)/32\1/" WESTWOOD/LOLG/LOLG.EXE`
 
 This command will modify the game executable value `VirtualSize:24M` to `VirtualSize:32M`.
+
+Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use WSL( Windows Subsystem for Linux) to gain access to this command. `sed` is a command line tool, so you will need to use it in `CMD.EXE`, Powershell, or any other Windows command prompt.
 
 ### Avoiding swapping CD-ROMs
 
