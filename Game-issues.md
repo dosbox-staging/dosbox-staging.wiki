@@ -962,18 +962,13 @@ EXIT
 
 **Fixing the Baccata tavern dialogue crash in 3DFX mode**
 
-Follow the instructions as specified at https://github.com/kjliew/qemu-3dfx/issues/20#issuecomment-1984851882.
-
 Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use Windows Subsystem for Linux to gain access to this command. `sed` itself is a **commandline tool**, so you will need to open CMD, Powershell, or any other relevant Windows OS-oriented command prompts accordingly.
 
-If you want to know what to do without clicking on the above link, simply run the command below, replacing **WESTWOOD/LOLG/LOLG.EXE** with the relevant game executable location on your system:
+Run the command below, replacing **WESTWOOD/LOLG/LOLG.EXE** with the relevant game executable location on your system:
 
 `sed -b -i -e "s/24\(M,Swap\)/32\1/" WESTWOOD/LOLG/LOLG.EXE`
 
 This command will modify the game executable value `VirtualSize:24M` to `VirtualSize:32M` which ultimately fixes the Baccata tavern dialogue crash.
-
-
-
 
 [[Top]]
 
