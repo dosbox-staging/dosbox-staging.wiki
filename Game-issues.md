@@ -967,18 +967,20 @@ EXIT
 
 #### Method 1
 
-Increase the Voodoo's RAM size to 12 MB with `voodoo_memsize = 12` in the `[voodoo]` config section.
-
-#### Method 2
-
 Let the game use 60+ MB of real RAM instead of swapping half the memory to the HDD:
 
 1. Set `memsize = 64` in the `[dosbox]` section in the game's dosbox.conf
-2. Place [LOLG.VMC.ZIP](https://github.com/dosbox-staging/dosbox-staging/files/14566097/LOLG.VMC.ZIP) beside `LOLG.EXE`, and add `set DOS4GVM=@LOLG.VMC` in `WESTWOOD/LOLG3D/run.bat` before running the game.
+2. Place [LOLG.VMC](https://github.com/dosbox-staging/dosbox-staging/files/14566925/LOLG.VMC.ZIP) beside `LOLG.EXE`, and add `set DOS4GVM=@LOLG.VMC` in `WESTWOOD/LOLG3D/run.bat` before running the game.
 
-#### Method 3
+#### Method 2
 
-Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use WSL( Windows Subsystem for Linux) to gain access to this command. `sed` is a command line tool, so you will need to open `CMD.EXE`, Powershell, or any other Windows command prompts accordingly.
+Use this patched `LOLG.EXE`:
+
+[LOLG.zip](https://github.com/dosbox-staging/dosbox-staging/files/14566930/LOLG.zip)
+
+Instructions on patching `LOLG.EXE` yourself:
+
+Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use WSL( Windows Subsystem for Linux) to gain access to this command. `sed` is a command line tool, so you will need to use it in `CMD.EXE`, Powershell, or any other Windows command prompt.
 
 Run the command below to patch the `WESTWOOD/LOLG/LOLG.EXE` executable (it's recommended to create a backup of the EXE file first):
 
