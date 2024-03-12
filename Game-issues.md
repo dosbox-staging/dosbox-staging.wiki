@@ -79,7 +79,8 @@
 
 ---
 # 64-bit builds
-If you cannot run the 64-bit builds of DOSBox Staging and got the following error message:
+
+If you cannot run the 64-bit builds of DOSBox Staging and get the following error message:
 
 ```
 The code execution cannot proceed because VCRUNTIME140_1.dll was not found. 
@@ -99,21 +100,21 @@ Should your game installation stop/crash while entering the _sound setup_ it's l
   <img src="https://user-images.githubusercontent.com/8100500/138279613-d7f1761c-55c7-4cb2-b967-f7de7cb8b872.png">
 </p>
 
-You can try finding reference to that buggy [CauseWay] extender simply by opening the sound setup program (ie. `SETSOUND.EXE`) in a text editor. Search for the following string:
+You can try finding a reference to that buggy [CauseWay] extender simply by opening the sound setup program (i.e. `SETSOUND.EXE`) in a text editor. Search for the following string:
 
 ```
 CauseWay DOS Extender v3.14 Copyright 1992-96 Michael Devore. All rights reserved.
 ```
 
-Apparently the **3.14** version is buggy for sure although later versions may run just fine.
+Apparently, the **3.14** version is buggy for sure, although later versions may run just fine.
 
 One workaround involves using the improved [HX memory extender](https://github.com/Baron-von-Riedesel/HX/releases/tag/v2.20): `DPMILD32.EXE SETUP.EXE`. The `DPMILD32.EXE` file is located in the `BIN` folder in **HXRT220.zip**.
 
-However, if that [doesn't fix it](https://www.vogons.org/viewtopic.php?t=35656), then simply shutdown DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (eg. `SETSOUND.EXE`).
+However, if that [doesn't fix it](https://www.vogons.org/viewtopic.php?t=35656), then simply shut down DOSBox (by pressing `CTRL+F9`) and launch the sound setup directly (e.g. `SETSOUND.EXE`).
 
 ### Games impacted
 
-Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championshi**
+Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 
 [[Top]]
 
@@ -121,13 +122,14 @@ Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championshi**
 # Game is too fast/slow
 
 ### `cycles = auto`
-By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of [`dosbox-staging.conf`]. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. Meaning you have to manually set a **fixed amount of cycles** in the `.conf` file associated to the game (eg. `cycles = 15000` for Alone in the Dark will allow the game to properly run).
+By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of [`dosbox-staging.conf`]. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. This means you have to manually set a **fixed amount of cycles** in game's dosbox.conf. (e.g., `cycles = 15000` for Alone in the Dark will allow the game to run properly).
 
 Feel free to have a look at some [config file examples].
 
 ### Sound card
 
-Other options to check for are the ones related to the sound card configuration. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below work great with Another World/Out of this World.
+Other options to check for are the ones related to the sound card configuration. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below works great with Another World/Out of this World.
+
 ``` ini
 [mixer]
 rate = 22050
@@ -147,9 +149,9 @@ sbtype = sbpro1
 
 ### DOS/32A
 
-Should your games suffer from choppy FMVs, crashes, freezes, messy colors, distorted sound or even make your keyboard unresponsive (eg. Screamer 2) there's a chance you're relying on the [DOS/32A] extender. If that's the case simply revert back to the [DOS/4GW] extender packaged with the game. This should do the trick.
+Should your games suffer from choppy FMVs, crashes, freezes, messy colours, distorted sound, or even make your keyboard unresponsive (e.g. Screamer 2), there's a chance you're relying on the [DOS/32A] extender. If that's the case simply revert back to the [DOS/4GW] extender packaged with the game. This should do the trick.
 
-Keep an eye to the [DOS/32A compatibility list].
+Keep an eye on the [DOS/32A compatibility list].
 
 ### `core = normal`
 
@@ -164,20 +166,20 @@ core = normal
 ---
 # Install/Setup process takes forever
 
-Should a game take a very long time (eg. more than 30mn) to install or for a patch to apply then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the global config file ([`dosbox-staging.conf`]) to `cycles=max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
+Should a game take a very long time (e.g. more than 30mn) to install or for a patch to apply, then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the global config file ([`dosbox-staging.conf`]) to `cycles=max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
 
 ```
 C:\>cycles max
 C:\>INSTALL.EXE
 ```
 
-Games impacted: **Blood**, **Conquest of the new World**, **Redneck Rampage**, **Redneck Rampage Rides Again**, etc.
+Games impacted: **Blood**, **Conquest of the New World**, **Redneck Rampage**, **Redneck Rampage Rides Again**, etc.
 
-To dive a bit deeper, in that specific scenario having `cycles=auto` is not producing expected result given (most) installation executables do run in [real-mode]. For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
+To dive a bit deeper, in that specific scenario, having `cycles=auto` is not producing the expected result given (most) installation executables do run in [real-mode]. For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
 * Is DOS running in [real-mode]? Yes > then `cycles=3000`
 * Is DOS in [protected mode]? (ie. [DOS/32A] or [DOS/4GW]) then `cycles=max`
 
-Below you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set the cycles count to `3000` (the executable is running in [real-mode]).
+Below, you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set `cycles` to `3000` (the executable is running in [real-mode]).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/8100500/133436536-29610550-a518-4c1a-beae-6bc26e17f212.png">
@@ -192,9 +194,9 @@ Below you can see that launching an installation with `cycles=auto` will have DO
 
 If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine =` setting from the `[dosbox]` section of the conf file to `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc). 
 
-Should the flickering still be visible - for instance Blood v1.10+ - then try with `machine = svga_paradise` instead.
+Should the flickering still be visible — for instance, in Blood v1.10+ — then try with `machine = svga_paradise` instead.
 
-There might be another case where flickering/jumpiness is occuring. For instance in a game like Prehistorik 2, some in-game screens will flicker quite a lot mostly due to a difference in the refresh rate expected. This is in fact normal behaviour as explained in [that thread](https://github.com/dosbox-staging/dosbox-staging/pull/1826#issuecomment-1201300080) 
+There might be another case where flickering/jumpiness is occurring. For instance, in a game like Prehistorik 2, some in-game screens will flicker quite a lot, mostly due to a difference in the refresh rate expected. This is in fact normal behaviour as explained in [that thread](https://github.com/dosbox-staging/dosbox-staging/pull/1826#issuecomment-1201300080) 
 
 [[Reference#1](https://sourceforge.net/p/dosbox/bugs/530/)]  
 [[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/366)]
@@ -203,7 +205,7 @@ There might be another case where flickering/jumpiness is occuring. For instance
 
 ---
 # Setup reports "not enough space"
-A larger `C:` drive is required to install full/complete version of games like Fallout, M.A.X, KKND, William Shatner's TekWar, etc. Configure DOSBox Staging with a hard-drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (**mind the quotes!**):
+A larger `C:` drive is required to install full/complete versions of games like Fallout, M.A.X, KKND, William Shatner's TekWar, etc. Configure DOSBox Staging with a hard drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (**mind the quotes!**):
 ```
 $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
@@ -215,7 +217,7 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 **Note: In Dosbox-Staging 0.81 and later, the vertical stripes/lines issue has now been fixed, so you will not need to take the steps below in order to fix it.**
 
-Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. According to the devs: "on non-x86 we emulate the fpu using doubles which are 64 bit." The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
+Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. According to the devs: "on non-x86 we emulate the FPU using doubles which are 64-bit." The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/8100500/131256393-151d6015-7494-47fc-b082-3afba019b652.jpg">
@@ -227,7 +229,7 @@ Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97
 
 ### Workaround for Carmageddon
 
-On powerful devices (eg. not Raspberry Pi) it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or at loading screen though. Edit your config file this way:
+On powerful devices (e.g. not Raspberry Pi), it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or on the loading screen, though. Edit your config file this way:
 
 ```ini
 [autoexec]
@@ -245,7 +247,7 @@ EXIT
 
 ## Albion
 
-Albion can be tricky to setup with Gravis UltraSound music and sound effects.
+Albion can be tricky to set up with Gravis UltraSound music and sound effects.
 
 Start with this game-specific local configuration (tailored for GUS):
 
@@ -297,7 +299,7 @@ ultrasnd/
 
 Finally, replace all instances of DOS4GW.EXE with DOS32a: rename the DOS32A.EXE to DOS4GW.EXE, and overwrite the original files. The new files will be 27 KB in size. Do this in the game's root directory (along size the `albion.exe` file), and inside the `drivers/` directory (along side the `main.exe` file). 
 
-With those in place, run the game's setup.exe and select Gravis UltraSound for both music and sound effects, and the launch the game.
+With those in place, run the game's `setup.exe`, select Gravis UltraSound for both music and sound effects and launch the game.
 
 Inside the game at the main menu, select options, and then set the music's volume to 100 and SFX's volume to 127 (full). This lets the music play at a comfortable ambient level.
 
@@ -317,7 +319,7 @@ To go up the ramps, you must press the `Shift` key to run.
 
 ## Alpha Storm
 
-Should you have a black screen instead of the intro video (sound still plays fine though) you'll have to rely on a small utility to get it back. As always thanks to @ripsaw8080 for providing such fix. Get it from [that page](https://www.vogons.org/viewtopic.php?p=299150#p299150).
+Should you have a black screen instead of the intro video (the sound still plays fine, though), you'll have to rely on a small utility to get it back. As always thanks to @ripsaw8080 for providing such fix. Get it from [that page](https://www.vogons.org/viewtopic.php?p=299150#p299150).
 
 **Note**: there's another fix available coded by a user from [old-games.ru](https://www.old-games.ru) named Werta. It's a Windows tool automatically patching a bunch of the game files.
 
@@ -326,7 +328,7 @@ Should you have a black screen instead of the intro video (sound still plays fin
 ---
 ## Atlantis: The Lost Tales
 
-The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]) game cursor will barely move. Thanks to @ripsaw8080 there's a fine workaround. Everything you need including a thorough explanation can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]), the game cursor will barely move. Thanks to @ripsaw8080, there's a fine workaround. Everything you need, including a thorough explanation, can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
 
 [[Top]]
 
@@ -374,7 +376,7 @@ will only happen if you have a sound card. If you have a PC speaker, you won't h
 
 2. Load your Area 8 saved game in the Planet Strike menu.
 
-3. Once you are in game, press the `Backspace` and `W` keys.
+3. Once you are in the game, press the `Backspace` and `W` keys.
 
 4. You will see a level select window. Type in the number `8`, press `Enter`, and it will bring you to Area 9. 
 
@@ -388,7 +390,7 @@ will only happen if you have a sound card. If you have a PC speaker, you won't h
 
 ### Avoiding the 640x400 video resolution bug
 
-When you set the resolution to **640x400** and start an episode that begins with a cutscene, the aspect correction stops working in-game. This is a game bug, but **not** a Dosbox-Staging bug.
+When you set the resolution to **640x400** and start an episode that begins with a cutscene, the aspect correction stops working in-game. This is a game bug but **not** a Dosbox-Staging bug.
 
 To avoid running into this unusual issue, set the resolution to any one of the following:
 
@@ -400,7 +402,7 @@ To avoid running into this unusual issue, set the resolution to any one of the f
 
 ### Savegame bug fix
 
-Blood has a very serious save game [bug](https://github.com/OpenRift412/Blood-SAVEFIX#readme) that messes up the damage scaling of the current difficulty when a savegame is loaded. The patched file below addresses this issue in DOS:
+Blood has a very serious save game [bug](https://github.com/OpenRift412/Blood-SAVEFIX#readme) that messes up the damage scaling of the current difficulty when a save game is loaded. The patched file below addresses this issue in DOS:
 
 1. Make a backup of your original `BLOOD.EXE` file and move it somewhere else on your system.
 
@@ -485,7 +487,7 @@ chasm.exe
 
 ## Chessmaster 3000
 
-Game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/902)]
+The game launches and exits just after a few seconds with a `Critical Error! Hardware configuration has changed, please reinstall` message. It looks to be due to a "corrupted" version of the game. You'll have to pick another version if you ever get that error message. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/902)]
 
 [[Top]]
 
@@ -493,7 +495,7 @@ Game launches and exits just after a few seconds with a `Critical Error! Hardwar
 
 ## Commander Keen 4-6
 
-While Commander Keen 4 and the following titles run in EGA/VGA mode, the code was written with VGA systems in mind. This results in the graphics engine acting out both on real EGA hardware, and in Dosbox under `machine = ega` mode, with really bad visual artifacts during horizontal scrolling.
+While Commander Keen 4 and the following titles run in EGA/VGA mode, the code was written with VGA systems in mind. This results in the graphics engine acting out both on real EGA hardware and in Dosbox under `machine = ega` mode, with really bad visual artifacts during horizontal scrolling.
 
 ### The easy fix
 
@@ -502,8 +504,8 @@ Just use an SVGA emulation, maybe with an EGA CRT shader according to preference
 ### The real fix
 
 This requires the following conditions to be simultaneously met:
-- **Version 1.4** of the game executables. These are the latest bugfix versions that have been released of all three titles.
-- The fix added in version 1.4 has to be toggled on, either in the Options menu under "Fix Jerky Motion", or with the command line parameter `/JERK`
+- **Version 1.4** of the game executables. These are the latest bugfix versions of all three titles.
+- The fix added in version 1.4 has to be toggled on, either in the Options menu under "Fix Jerky Motion" or with the command line parameter `/JERK`
 - The machine has to be **slow enough** for the graphics engine
 
 According to my online research, this is the fastest CPU setting that will work:
@@ -519,7 +521,7 @@ cycles        = fixed 2400
 
 ## Conquest of the New World
 
-The below is valid for the Deluxe version as well. Should the game run poorly (slowdowns, delay with sound effects, etc) then try one of the following option.
+The below is valid for the Deluxe version as well. If the game runs poorly (slowdowns, delay with sound effects, etc.), try one of the following options.
 
 1. comment out the first line of `CONQUEST.BAT` (in DOS it's done by adding `REM` at the beginning of a line):
 ```ini
@@ -534,7 +536,7 @@ cnwmain
 
 ## Dark Seed 2 (Win3.1)
 
-If you can't see any cut scenes/FMVs, it's likely you did a full install of the game. Go with the minimum install instead. The game requests 640x480 at 256 color. [[Reference](https://www.vogons.org/viewtopic.php?p=369615#p369615)]
+If you can't see any cut scenes/FMVs, it's likely you did a full install of the game. Go with the minimum install instead. The game requests 640x480 at 256 colours. [[Reference](https://www.vogons.org/viewtopic.php?p=369615#p369615)]
 
 [[Top]]
 
@@ -545,9 +547,10 @@ If you can't see any cut scenes/FMVs, it's likely you did a full install of the 
 It's actually impossible to install that game provided there's a divide-by-zero error (thrown by `DOS/4GW`). In short, this is due to the installer trying to guess the CD drive speed. If you're relying on an _ISO image_ it's way faster than expected hence the crash. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
 
 You can either:
-1. run the game straight out of the CD though you won't be able to save progress.
-2. get a [TSR] program that adds a one second delay to the sector read function. This should result in a much lower transfer rate of around 700kb/s according to the installer. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
-3. copy the required folders/files from the **first CD** to the hard drive. Those are the ones you need:
+
+1. Run the game straight out of the CD though you won't be able to save progress.
+2. Get a [TSR] program that adds a one-second delay to the sector read function. This should result in a much lower transfer rate of around 700kb/s according to the installer. [[Reference](https://www.vogons.org/viewtopic.php?p=160371#p160371)]
+3. Copy the required folders/files from the **first CD** to the hard drive. Those are the ones you need:
 
 ```
 CHANGECD <= directory
@@ -559,7 +562,7 @@ HMIDRV.386
 PLAYDID.BAT
 ```
 
-Next download and place all files from the [didsound patch] into the same directory. Execute `HMISETUP.EXE` to setup sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
+Next download and place all files from the [didsound patch] into the same directory. Execute `HMISETUP.EXE` to set up the sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
 
 [[Top]]
 
@@ -604,7 +607,7 @@ If 4500 CPU Cycles still make Duke Nukem 2 run too fast, adjust the number of CP
 
 Note: This applies to all versions of Duke Nukem 3D and any subsequent mission packs, such as Duke It Out In DC, Duke Caribbean: Life's A Beach, and Nuclear Winter.
 
-1. Open Dosbox-Staging, navigate to your Duke Nukem 3D installation, and run Duke Nukem 3D.
+1. Open Dosbox-Staging, navigate to your Duke Nukem 3D installation and run Duke Nukem 3D.
 
 2. Start either a new or saved game from the main menu.
 
@@ -661,7 +664,7 @@ Note: To configure sound, music, and controls for Exhumed / Powerslave, you must
 
 ## Fifa 96
 
-Should the game refuse to install on the hard drive (claiming there's not enough space or more generic error message) then make sure to **disable any EMS memory** by setting this parameter in your `.conf` file. Game will install without issue after setting that up.
+Should the game refuse to install on the hard drive (claiming there's not enough space or a more generic error message), then make sure to **disable any EMS memory** by setting this parameter in your `.conf` file. The game will install without issue after setting that up.
 
 ```ini
 [dos]
@@ -685,18 +688,18 @@ EXIT
 
 ## Flashback
 
-To install the game you will need the [`XCOPY.EXE`] utility otherwise the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
+To install the game, you will need the [`XCOPY.EXE`] utility; otherwise, the install process will hang. This is true for **Flashback CD** but it's likely the disks version is impacted as well.
 
-**Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in this Wiki and comes with several utilities including `XCOPY.EXE`. The files stored on `Y:` can be found under the `resources` directory. 
+**Note #1:** Starting with **DOSBox Staging 0.79**, a new drive `Y:` is available, _automounted_ by default. This plays the same role as the [`U:` drive] described in this Wiki and comes with several utilities, including `XCOPY.EXE`. The files stored on `Y:` can be found under the `resources` directory. 
 
-Put the binary to your utilities folder on the [`U:` drive] for instance. Then add the following line to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section:
+Put the binary to your utilities folder on the [`U:` drive], for instance. Then add the following line to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section:
 ```
 SET PATH=U:;Z:
 ```
 
 Make sure this [`U:` drive] is mounted before running the installation process once again without issue this time.
 
-**Note #2**: it's fine to remove the utility and the aforementioned line once the installation completes.
+**Note #2**: it's fine to remove the utility and the aforementioned line once the installation is completed.
 
 The game needs the CPU cycles to be set around 6500 _before_ starting the game to run at the correct speed (if you start it with the default setting of 3000 cycles, the music and the intro animation will play in slow motion and increasing the cycles setting while the game running has no effect).
 
@@ -729,7 +732,7 @@ It's likely both games will have the in-game screen overstretched or cut off som
 
 ### Grand Theft Auto: London 1969
 
-To install the addon you'll have to get the [`XCOPY.EXE`] utility otherwise the install process will freeze. 
+To install the add-on, you'll need to get the [`XCOPY.EXE`] utility; otherwise, the installation process will freeze. 
 
 **Note #1:** with **DOSBox Staging 0.79** a new drive `Y:` is available, _automounted_ by default. It plays the same role as the [`U:` drive] described in this Wiki and comes with several utilities including `XCOPY.EXE`. The files stored on `Y:` can be found under the `resources` directory.
 
@@ -749,13 +752,13 @@ Make sure this [`U:` drive] is mounted before running the installation process o
 
 ## Hammer of the Gods
 
-NetBIOS multiplayer doesn't work. Hammer of the Gods for some reason doesn't detect loaded [Novell NetBIOS] driver. From the game's installation manual:
+NetBIOS multiplayer doesn't work. Hammer of the Gods, for some reason, doesn't detect loaded [Novell NetBIOS] driver. From the game's installation manual:
 ```
 Network play is supported solely with a NETBIOS driver loaded. Novell users can type `netbios` at 
-the command line to load this driver, if their network drivers are on path and fully installed.
+the command line to load this driver if their network drivers are on the path and fully installed.
 ```
 
-A patch as well as a more detailed explanation can be found at this [location](https://www.vogons.org/viewtopic.php?p=948712#p948712) thanks to @ripsaw8080. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1077)]
+A patch, as well as a more detailed explanation, can be found at this [location](https://www.vogons.org/viewtopic.php?p=948712#p948712) thanks to @ripsaw8080. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/1077)]
 
 [[Top]]
 
@@ -787,7 +790,7 @@ DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 
 ## Hi-Octane
 
-Freeze will occur right after the introduction and whenever General MIDI is selected as music card. This is due to **a game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
+Freeze will occur right after the introduction and whenever General MIDI is selected as the music card. This is due to **a game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
 
 [[Top]]
 
@@ -795,7 +798,7 @@ Freeze will occur right after the introduction and whenever General MIDI is sele
 
 ## Indiana Jones and His Desktop Adventures (Win3.1)
 
-If the dialogue balloons exhibit graphical glitch and are not correctly filled, it is likely you are not using a proper S3 driver. Check the [Wiki](Windows-3.1x#display) for a correct version. In short you need version `1.41B5`. [Source](https://www.vogons.org/viewtopic.php?p=1142282).
+If the dialogue balloons exhibit a graphical glitch and are not correctly filled, it is likely you are not using a proper S3 driver. Check the [Wiki](Windows-3.1x#display) for the correct version. In short, you need version `1.41B5`. [Source](https://www.vogons.org/viewtopic.php?p=1142282).
 
 [[Top]]
 
@@ -807,7 +810,7 @@ If the dialogue balloons exhibit graphical glitch and are not correctly filled, 
 
 The current GOG offline installer `setup_jazz_jackrabbit_collection_2.0_csv2_(51327).exe` **finally** addressed the infamous Orbitus 2 level bug. However, if you still find yourself stuck on the Orbitus 2 level, do the following:
 
-Pause the game with `P`, press `Backspace` then type the word `cstrike`. The `cstrike` cheat gives you a flying surfboard which will allow you to enter the narrow gap in the bounce-pad section. To get rid of the surfboard, repeat the above process again while game is paused.
+Pause the game with `P`, press `Backspace`, and type the word `cstrike`. The `cstrike` cheat gives you a flying surfboard, which allows you to enter the narrow gap in the bounce-pad section. To get rid of the surfboard, repeat the above process again while the game is paused.
 
 Alternatively, if you don't want to bother with this level at all, use the cheat `lamer`, which allows you to skip the level entirely, instead of `cstrike`.
 
@@ -859,11 +862,11 @@ Restart Jetfighter: the Adventure by typing and running `JF.EXE b` in Dosbox Sta
 
 The game screen simply goes black. As always thanks to @ripsaw8080 for providing the following explanation and workaround. [Source](https://www.vogons.org/viewtopic.php?p=295977#p295977)
 
-"The game wants to see a busy status reported for the cdrom drive, and it's prepared to wait forever for that to happen. While it's waiting, it periodically issues an init command, but I don't know if that should cause the busy status. Something that may or may not be relevant is that the game is intended to run off the cdrom without installation, so file access and playing audio tend to conflict under those conditions. As it is now, DOSBox will only report the busy status when the drive is playing audio. The "wait for busy" loop is bypassed when the device status parameters indicate raw reading is not supported and prefetch requests are supported, but I'm not confident that exploiting the exception would be a good workaround.
+"The game wants to see a busy status reported for the CD-ROM drive, and it's prepared to wait forever for that to happen. While it's waiting, it periodically issues an init command, but I don't know if that should cause the busy status. Something that may or may not be relevant is that the game is intended to run off the CD-ROM without installation, so file access and playing audio tend to conflict under those conditions. As it is now, DOSBox will only report the busy status when the drive is playing audio. The "wait for busy" loop is bypassed when the device status parameters indicate raw reading is not supported and prefetch requests are supported, but I'm not confident that exploiting the exception would be a good workaround.
 
 A simple workaround for the time being is to start an audio track playing before running the game. The freeware [TRKPLAY] utility works nicely for displaying a track listing and playing tracks from the command line."
 
-The game runs straight from CD yet a file containing your sound setup is created on the `C:` drive into a specific directory after you ran `SETUP.EXE`. Below that directory is refered as `JB`. Download the [TRKPLAY] binary and copy it over `JB`. Then edit your `[autoexec]` section as follows:
+The game runs straight from CD, yet a file containing your sound setup is created on the `C:` drive into a specific directory after you run `SETUP.EXE`. Below that directory is referred to as `JB`. Download the [TRKPLAY] binary and copy it over `JB`. Then edit your `[autoexec]` section as follows:
 
 ```ini
 [autoexec]
@@ -883,13 +886,13 @@ EXIT
 
 ## Judge Dredd
 
-On first launch is likely you'll get the following error message: 
+On the first launch it's likely you'll get the following error message: 
 
 ```
 Judge Dredd needs an extended memory manager to run. See the technical documentation for more details.
 ```
 
-You'll have to specify the extra parameter `SET DOS16M=:4M` either from the command-line or by adding it to the `[autoexec]` section. This way:
+You'll have to specify the extra parameter `SET DOS16M=:4M` either from the command line or by adding it to the `[autoexec]` section. This way:
 
 ```ini
 [autoexec]
@@ -902,7 +905,7 @@ LAW.EXE
 EXIT
 ```
 
-Also having a fixed cycles count will help the game to run at proper speed. Try with `cycles=fixed 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
+Also, configure fixed `cycles` will help the game to run at the proper speed. Try with `cycles=fixed 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
 
 [[Top]]
 
@@ -932,7 +935,7 @@ In order to fix this bug:
 
 7. Close Dosbox-Staging
 
-8. Re-open Dosbox Staging, re-imgmount the Jurassic Park CD-ROM as described in step 2, navigate to the D drive, and run `JP.EXE` to start the game.
+8. Re-open Dosbox Staging, re-mount the Jurassic Park CD-ROM as described in step 2, navigate to the D drive, and run `JP.EXE` to start the game.
 
 * **Important: Do not run `JPFIX.COM` again. This file is only needed for the installation process and can be safely deleted after the game is successfully installed.**
 
@@ -942,7 +945,7 @@ In order to fix this bug:
 
 ## Jurassic War
 
-Game goes straight to a black screen/won't run. Assuming the game has been installed to `JURWAR`, edit the `[autoexec]` section this way:
+The game goes straight to a black screen/won't run. Assuming the game has been installed to `JURWAR`, edit the `[autoexec]` section this way:
 
 ```ini
 [autoexec]
@@ -960,15 +963,34 @@ EXIT
 
 ## Lands of Lore 2: Guardians of Destiny
 
-**Fixing the Baccata tavern dialogue crash in 3DFX mode**
+### Fixing the Baccata tavern dialogue crash in 3DFX mode
 
-Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use Windows Subsystem for Linux to gain access to this command. `sed` itself is a **commandline tool**, so you will need to open CMD, Powershell, or any other relevant Windows OS-oriented command prompts accordingly.
+#### Method 1
 
-Run the command below, replacing **WESTWOOD/LOLG/LOLG.EXE** with the relevant game executable location on your system:
+Increase the Voodoo's RAM size to 12 MB with `voodoo_memsize = 12` in the `[voodoo]` config section.
+
+#### Method 2
+
+Let the game use 60+ MB of real RAM instead of swapping half the memory to the HDD:
+
+1. Set `memsize = 64` in the `[dosbox]` section in the game's dosbox.conf
+2. Place [LOLG.VMC.ZIP](https://github.com/dosbox-staging/dosbox-staging/files/14566097/LOLG.VMC.ZIP) beside `LOLG.EXE`, and add `set DOS4GVM=@LOLG.VMC` in `WESTWOOD/LOLG3D/run.bat` before running the game.
+
+#### Method 3
+
+Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use WSL( Windows Subsystem for Linux) to gain access to this command. `sed` is a command line tool, so you will need to open `CMD.EXE`, Powershell, or any other Windows command prompts accordingly.
+
+Run the command below to patch the `WESTWOOD/LOLG/LOLG.EXE` executable (it's recommended to create a backup of the EXE file first):
 
 `sed -b -i -e "s/24\(M,Swap\)/32\1/" WESTWOOD/LOLG/LOLG.EXE`
 
-This command will modify the game executable value `VirtualSize:24M` to `VirtualSize:32M` which ultimately fixes the Baccata tavern dialogue crash.
+This command will modify the game executable value `VirtualSize:24M` to `VirtualSize:32M`.
+
+### Avoiding swapping CD-ROMs
+
+- You can do this by manually copying `D:\*.MIX` from all four CD-ROMs into `WESTWOOD/LOLG3D`.
+- Alternatively, run [fullinst.bat.zip](https://github.com/dosbox-staging/dosbox-staging/files/14566102/fullinst.bat.zip) inside DOSBox within the game's top-level `LLGD` directory, which performs the mounting and copies as a one-time task and will skip on subsequent runs.
+- With the data files installed, update `WESTWOOD/LOLG3D/run.bat` with new launch statements `@LOLG -CD .` which tells the game to find the data files in the current directory instead of labelled CD-ROMs.
 
 [[Top]]
 
@@ -978,7 +1000,7 @@ This command will modify the game executable value `VirtualSize:24M` to `Virtual
 
 If you receive the `Hard drive cache not found (please reinstall)` message on running `EXPRESS.EXE` then you'll have to copy a missing file to your installation folder. There are quite many different versions of the game (for Mac, Windows, MS-Dos) but the file you're looking for is named **HD.HPF** and has a size of roughly 30MB. You can find it within the `data1.cab` file from the `WINDOWS` directory of the first CD. It's possible to open that file with some specific tool but the easiest way would be to install the game normally using Windows. The **HD.HPF** file should be also available uncompressed on the Mac portion of the CD directory structure (if you have the hybrid Mac/Windows release). 
 
-Once **HD.HPF** has been copied over, content of the game folder should look like this:
+Once **HD.HPF** has been copied over, the content of the game folder should look like this:
 
 ```
 C:\EXPRESS\
@@ -999,7 +1021,7 @@ More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=2
 
 ### Intermittent garbled audio
 
-**NOTE: Changing `SIER.EXE` to different version than your saved games will invalidate your saved games!**
+**NOTE: Changing `SIER.EXE` to a different version than your saved games will invalidate your saved games!**
 
 **Fix for version 1.01 (`SIER.EXE` dated October 1996):**
 
@@ -1017,7 +1039,7 @@ Find variable `audioSize` and set it to value `32k`:
 
 `audioSize = 32k`
 
-This is a well functioning audio buffer value from SCI 2.1 engine (LSL7 is a SCI 3 engine game) and will significantly reduce occurrence of intermittent garbled audio making the game more playable.
+This is a well-functioning audio buffer value from SCI 2.1 engine (LSL7 is an SCI 3 engine game) and will significantly reduce the occurrence of intermittent garbled audio, making the game more playable.
 
 [[Top]]
 
@@ -1038,20 +1060,20 @@ For all with the error "Lemmings Disk 1 not found" or "Lemmings Disk 1 Not found
 insert into drive A or B and retry":
 
 The Error occurs because of the Copy Protection "keydisk" on the floppy disks. You can handle the Error 
-by editing the file "Russel.dat" with an HexEdior at your installation folder. The important byte is
+by editing the file "Russel.dat" with a hex editor in your installation folder. The important byte is
 the first byte 0000. This contains a switch to determine if the "keydisk" check is needed or not. 
 A Value of 09 indicates a floppy check, it the normal value after the first installation. 
 If you have unexact copies of your Lemmings Disks, the Error occurs. A value of 00 to 08 indicates 
 a "keydisk" check is not needed. To fix the game, use the Hex Editor to change the byte to 00. 
 Fixing this Byte lasts for the the first time you start the game, but each time you run Lemmings, 
-the program adds 1 to this byte, until 09 is reached and the "keydisk" check will then be required again. 
-Run Lemmings once (to get the other bytes correct),then on exit, enter ATTRIB -H +R RUSSELL.DAT at the DOS prompt
-to make the file READ-ONLY, preventing the byte being updated.
+the program adds 1 to this byte until 09 is reached and the "keydisk" check will then be required again. 
+Run Lemmings once (to get the other bytes correct), then on exit, enter ATTRIB -H +R RUSSELL.DAT at the DOS prompt
+to make the file READ-ONLY, preventing the byte from being updated.
 ```
 
 Note 1: **In Dosbox-Staging 0.81 and later**, Linux and MacOS users can run the above `ATTRIB` command already included within Dosbox-Staging as normal to modify the file permissions for `RUSSELL.DAT`. 
 
-Note 2: For Dosbox-Staging 0.80.1 or *earlier*, Linux and MacOS users  will need to run `chmod 444 RUSSELL.DAT` outside of Dosbox-Staging because the `ATTRIB` command already included in Dosbox-Staging does **not** support those operating systems. MacOS users specifically will need to run `sudo chmod 444 RUSSELL.DAT`. If your variety of Linux does **not** use sudo, then **as root**, run `chmod 444 RUSSELL.DAT`.
+Note 2: For Dosbox-Staging 0.80.1 or *earlier*, Linux and MacOS users will need to run `chmod 444 RUSSELL.DAT` outside of Dosbox-Staging because the `ATTRIB` command already included in Dosbox-Staging does **not** support those operating systems. MacOS users specifically will need to run `sudo chmod 444 RUSSELL.DAT`. If your variety of Linux does **not** use sudo, then **as root**, run `chmod 444 RUSSELL.DAT`.
 
 If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
 [Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
@@ -1076,11 +1098,11 @@ Alternatively, instead of modifying `RUSSELL.DAT` with a hex editor, you can do 
 
 7) Run Lemmings in Dosbox Staging as normal.
 
-### Fixing level introduction screen's incorrect colors
+### Fixing the level introduction screen's incorrect colors
 
-Note: **In Dosbox Staging 81.0 and later**, you will **no longer** need to change the `machine` setting to `vgaonly`. Leave the `machine` setting as `svga_s3` in `dosbox-staging.conf` and the level introduction screen colors will be correct.
+Note: **In Dosbox Staging 81.0 and later**, you will **no longer** need to change the `machine` setting to `vgaonly`. Leave the `machine` setting as `svga_s3` in `dosbox-staging.conf` and the level introduction screen colours will be correct.
 
-In Dosbox Staging 0.75 through 0.80.1, if you run Lemmings with `machine = svga_s3`, the level introduction screen's colors will be incorrect.
+In Dosbox Staging 0.75 through 0.80.1, if you run Lemmings with `machine = svga_s3`, the level introduction screen's colours will be incorrect.
 
 [[Top]]
 
@@ -1112,7 +1134,7 @@ In order to install Lemmings 2 via CD image, you will need to do the following.
 
 4) In your CMD or Powershell window, make sure you are in the **lem2** folder, then run `attrib -r /s *.*`. 
 
-* When you initially xcopy the CD's contents to your **lem2** folder, every file, folder, and subfolder will be **read-only**. The attrib command as shown above will remove read-only status on everything that exists within the **lem2** folder, which will allow you to hex edit `L2.RKO` in a hex editor or edit `L2.INI` in a text editor later. 
+* When you initially xcopy the CD's contents to your **lem2** folder, every file, folder, and subfolder will be **read-only**. The attrib command, as shown above, will remove the read-only status on everything within the **lem2** folder, which will allow you to hex edit `L2.RKO` in a hex editor or edit `L2.INI` in a text editor later. 
 
 * For Linux and MacOS users, open Bash or Terminal respectively, navigate to the directory level above your **lem2** folder, and run `chmod -R 777 lem2`. MacOS users specifically will need to run `sudo chmod -R 777 lem2`. If your variety of Linux does **not** use `sudo`, then **as root**, run `chmod -R 777 lem2` instead.
 
@@ -1132,7 +1154,7 @@ After a fresh install of Lemmings 2, if you find yourself unable to play more th
 
 5) Save `L2.RKO` in the hex editor.
 
-6) Open Dosbox-Staging, navigate to your Lemmings 2 folder, and run the game executable `L2.EXE` as normal.
+6) Open Dosbox-Staging, navigate to your Lemmings 2 folder and run the game executable `L2.EXE` as normal.
 
 To learn more about Lemmings 2's copy protection, truly one of the strangest in DOS, visit [this Vogons thread](https://www.vogons.org/viewtopic.php?p=1025446#p1025446). 
 
@@ -1144,11 +1166,11 @@ If you do not feel confident editing hex files, you can do the following:
 
 2) Open the file `L2.INI` in your text editor of choice.
 
-3) Change the `Bios` value to `732`, and the `Boot` value to `63`.
+3) Change the `Bios` value to `732` and the `Boot` value to `63`.
 
 4) Save `L2.INI` and close the file.
 
-5) Open Dosbox-Staging, navigate to your Lemmings 2: The Tribes game folder, and run `L2.EXE` as normal.
+5) Open Dosbox-Staging, navigate to your Lemmings 2: The Tribes game folder and run `L2.EXE` as normal.
 
 **Important**: Editing the `Bios` and `Boot` values will only work for running Lemmings 2 in Dosbox-Staging. These two values will **not** work in original Dosbox 0.74-3.  
 
@@ -1188,9 +1210,9 @@ mouse_raw_input = off
 
 ### MIDI support
 
-The game's MT-32 driver is super crash-prone; the game will invariably hard-crash after a few minutes of playing when configured for MT-32 sound, so that'ss essentially unusable. Use General MIDI instead, that works.
+The game's MT-32 driver is super crash-prone; when configured for MT-32 sound, the game will invariably hard-crash after a few minutes of playing, making it essentially unusable. Use General MIDI instead; that works.
 
-This is a problem as the music was composed for the MT-32. You might want to play the Macintosh version instead that has pre-recorded MT-32 music and features a lot more voice acting (much of the voice acting has been cut from the DOS port as the porting team could not figure out a way to compress the
+This is a problem as the music was composed for the MT-32. You might want to play the Macintosh version instead which has pre-recorded MT-32 music and features a lot more voice acting (much of the voice acting has been cut from the DOS port as the porting team could not figure out a way to compress the
 audio...)
 
 
@@ -1202,11 +1224,11 @@ audio...)
 
 ### Framerate issues
 
-The game runs at a very odd framerate by default which makes it very choppy. While UniVBE is able to create a driver for DOSBox Staging's emulated graphics hardware, for some reason loading this driver seems to cut the frame rate in half. 
+The game runs at a very odd framerate by default, which makes it very choppy. While UniVBE is able to create a driver for DOSBox Staging's emulated graphics hardware, loading this driver seems to cut the frame rate in half. 
 
-Hereafter one way to prevent UniVBE from ever running again. Should you not feel comfortable with hex editing then other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216). Also the [UniVBE](UniVBE) page on the Wiki offers two alternative solutions.
+Hereafter one way to prevent UniVBE from ever running again. Should you not feel comfortable with hex editing then other methods do exist and have been documented [here](https://www.vogons.org/viewtopic.php?p=662216#p662216). Also, the [UniVBE](UniVBE) page on the Wiki offers two alternative solutions.
 
-Get a Hex editor (eg. [HxD]) then search and replace the following bytes at the specified offset in `MKTRIL.EXE`. 
+Get a Hex editor (e.g. [HxD]), then search and replace the following bytes at the specified offset in `MKTRIL.EXE`. 
 
 **Note**: _[HxD] will backup the edited file by default but it can't hurt to make another backup of_ `MKTRIL.EXE`.
 
@@ -1223,15 +1245,15 @@ C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 
 ### Special Edition FMV video glitch
 
-💡 Note: this FMV issue is not an issue with DOSBox Staging's default settings. However, the hack is still retained for completeness and users on affected systems.
+💡 Note: This FMV issue is not with DOSBox Staging's default settings. However, the hack is still retained for completeness and users on affected systems.
 
-Get a Hex editor (eg. [HxD]) then look for the byte at offset 607E6(h) in `NFS.EXE` (dated 6-17-96, size 1,254,591 bytes). After changing it from 0 (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
+Get a Hex editor (e.g., [HxD]) then look for the byte at offset 607E6(h) in `NFS.EXE` (dated 6-17-96, size 1,254,591 bytes). After changing it from 0 (`00`) to 8 (`08`), the in-game videos will play smoothly. Read this [post](http://www.os2museum.com/wp/need-for-speed-se-video-glitch/) for a very thorough and interesting explanation. Also [this ticket](https://github.com/joncampbell123/dosbox-x/issues/1363).
 
 ### DOS/32A compatibility
 
-Need for Speed (including the Special Edition) by default cannot work with `DOS/32A` because game executable checks for correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265,420 bytes (265,396 bytes in case of **NFS:SE**). `DOS/32A` binary is 27,504 bytes. If you intend to rely on `DOS/32A` extender then you'll have to do some hexadecimal editing. 
+Need for Speed (including the Special Edition), by default, cannot work with `DOS/32A` because the game executable checks for the correct version of the extender currently being used. The check is pretty simple though: the game expects a file named `DOS4GW.EXE` with a size of 265,420 bytes (265,396 bytes in case of **NFS:SE**). `DOS/32A` binary is 27,504 bytes. If you intend to rely on the `DOS/32A` extender, then you'll have to do some hexadecimal editing. 
 
-Get a Hex editor (eg. [HxD]) then search and replace the following bytes at the specified offset in `NFS.EXE` based on your version. 
+Get a Hex editor (e.g., [HxD]), and search for and replace the following bytes at the specified offset in `NFS.EXE` based on your version. 
 
 Note: _[HxD] will backup the edited file by default but it can't hurt to make another backup of_ `NFS.EXE`.
 
@@ -1249,7 +1271,7 @@ BF62E(h) B4 0C 04 00 => 70 6B 00 00 // Actual value for checking
 BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 ```
 
-Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender as explained in the [DOS/32A] section. Game will now run with `DOS/32A` as extender without crashing.
+Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender, as explained in the [DOS/32A] section. The game will now run with `DOS/32A` as the extender without crashing.
 
 [[Top]]
 
@@ -1267,7 +1289,7 @@ To be able to finish level 40:
 
 2. In the game folder, type `BCCD NSR250 CDMUSIC` and press `Enter`.
 
-* If you do **not** want the Operation Body Count's CD music playing, then you can omit `CDMUSIC` from this command.
+* If you do **not** want Operation Body Count's CD music playing, then you can omit `CDMUSIC` from this command.
 
 3. Start a level and press `Left-Shift + Alt + B` to enable the following cheats:
 
@@ -1320,7 +1342,7 @@ as.exe
 
 ## Primal Rage
 
-The game may refuse to run after it has been properly installed. Download the patch from [Patches-Scrolls.de](https://www.patches-scrolls.de/patch/3219/7/48634/download) and drop the `PRAGE.EXE` executable in your installation directory. This will replace the original hence it's usually wise to make a backup first by renaming existing file to `PRAGE.BAK` for instance. Game should now run smoothly.
+The game may refuse to run after it has been properly installed. Download the patch from [Patches-Scrolls.de](https://www.patches-scrolls.de/patch/3219/7/48634/download) and drop the `PRAGE.EXE` executable in your installation directory. This will replace the original, so it's usually wise to make a backup first by renaming the existing file to `PRAGE.BAK`, for instance. The game should now run smoothly.
 
 [[Top]]
 
@@ -1340,17 +1362,17 @@ Version 1.3 installer works without issues.
 
 ## Privateer 2
 
-Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
+Freezes right during the main introduction FMV (Privateer 2 logo spinning). This happens whenever General MIDI is selected as the music card during setup. Similar to [Hi-Octane](#hi-octane): it's a **game bug with the MPU401 MIDI driver**. The fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524). Just copy over the "padded" `MPU401.MDI` to your game installation folder.
 
 ### Disabling the CD check and completely avoiding disc swapping
 
 (https://www.wcnews.com/news/2011/03/10/privateer-2-no-cd-procedure-developed)
 
-1. You can copy all cds into a subfolder on your HDD (e.g. `C:\PRIV` as the main install directory and `C:\PRIV\P2Dcds` as the subfolder for the CDs)
-2. Copy one cd after another in the `P2Dcds` folder and overwrite existing files (only the movies folder should expand)
-3. Then set the CD-path in `dark.cfg` to this subfolder and you don't need a CD-drive anymore. 
+1. You can copy all CDs into a subfolder on your HDD (e.g. `C:\PRIV` as the main install directory and `C:\PRIV\P2Dcds` as the subfolder for the CDs)
+2. Copy one CD after another in the `P2Dcds` folder and overwrite existing files (only the movies folder should expand)
+3. Then set the CD path in `dark.cfg` to this subfolder, and you don't need a CD drive anymore. 
 4. You can then open in `P2Dcds` the file `cd.dat` in a text editor and set "1" for CD1, "2" for CD2 and "3" for CD3. 
-5. As an alternative for constant `cd.dat` editing, you can also open the `movies.iff` file in a hex editor and change there in front of each movie the 0x01, 0x02 or 0x03 into a 0x00. This way it's unimportant which CD is set in `cd.dat` and P2D never asks again for a certain cd as all movies are together present in the subfolder (also good if you want to create a privateer 2 dvd) 
+5. As an alternative for constant `cd.dat` editing, you can also open the `movies.iff` file in a hex editor and change there in front of each movie the 0x01, 0x02 or 0x03 into a 0x00. This way it's unimportant which CD is set in `cd.dat` and P2D never asks again for a certain cd as all movies are together present in the subfolder (also good if you want to create a Privateer 2 DVD) 
 
 In place of step 5, you can simply download an already hex-modified `movies.iff` by Lin Kuei Ominae from [here](https://download.wcnews.com/files/p2/MOVIES.iff) into your Privateer 2 game directory, overwriting the original `movies.iff` file.
 
@@ -1360,17 +1382,17 @@ In place of step 5, you can simply download an already hex-modified `movies.iff`
 
 > If you use an altered MOVIES.IFF, this DOES change the order of the occurance of the additional cinematic missions. Confirmed; I've done this several times. 
 
-> Actually, a long time ago, I figured out how to do this on my own; except that the CD references in MOVIES.IFF were all changed to "1", and CD.DAT was "1". Additional cinematic missions occured, but they were "severely delayed"; most of them were not activated until AFTER the Main Plot had finished. 
+> Actually, a long time ago, I figured out how to do this on my own, except that the CD references in MOVIES.IFF were all changed to "1," and CD.DAT was "1." Additional cinematic missions occurred, but they were "severely delayed"; most of them were not activated until after the Main Plot had finished. 
 
 > Just recently I tried using the above MOVIES.IFF whereby all CD references are "0", and NOT BOTHERING to change CD.DAT (was a default "1" at the time). Additional cinematics were NOT activated... ever. So I changed CD.DAT to "0" to match. Again, no additional cinematic situations. 
 
-> It might have been installation-specific; but it SEEMS that the game is "did-the-CD-change?" sensitive, in regards to the ADDITIONAL cinematic missions (not Main Plot missions). 
+> It might have been installation-specific, but it SEEMS that the game is "did-the-CD-change?" sensitive in regards to the ADDITIONAL cinematic missions (not Main Plot missions). 
 
-> But it SEEMS that the best way to is go ahead and use the FIRST procedure that Lin describes... change CD.DAT to "1", "2" or "3", depending (you will need to know in advance before a movie is invoked). I experimented, and the additional cinematic situations SEEM to behave NORMALLY this way... occuring about when they should. 
+> But it SEEMS that the best way to is go ahead and use the FIRST procedure that Lin describes... change CD.DAT to "1", "2" or "3", depending (you will need to know in advance before a movie is invoked). I experimented, and the additional cinematic situations SEEM to behave NORMALLY this way... occurring about when they should. 
 
 > On a pure DOS machine (DOS 6.22), if you invoke a movie with CD.DAT set to the wrong CD, the computer freezes up ("Please Insert CD")... can't even reboot it. You have to turn it off/on. 
 
-> Of course, if you have a savegame archive with all cinematic situations saved, THEN it's ok to use an altered MOVIES.IFF just to see all the movies again. Trying to PLAY this archive will cause strange behavior in cinematic mission occurances. Keep 2 copies of MOVIES.IFF; one UNaltered, and an altered one... and copy over to fit whatever situation you are in. 
+> Of course, if you have a savegame archive with all cinematic situations saved, THEN it's ok to use altered MOVIES.IFF just to see all the movies again. Trying to PLAY this archive will cause strange behaviour in cinematic mission occurrences. Keep 2 copies of MOVIES.IFF; one UNaltered, and an altered one... and copy over to fit whatever situation you are in. 
 
 ### HCL's Privateer 2 patches
 
@@ -1383,11 +1405,11 @@ This patch will also work with the GOG release of Privateer 2.
 ```
 Current features include:
 
-Random crashes which froze the game were solved.
+Random crashes that froze the game were solved.
 
 Mouse issues were fixed: the mouse tended to become unresponsive in some situations.
 
-More stable digital sound (fixes some sound crackling issues that occured often)
+More stable digital sound (fixes some sound crackling issues that occurred often)
 
 Deinterlace patch: no horizontal black lines, which is a bit more friendly towards modern displays
 
@@ -1404,19 +1426,19 @@ Download https://download.wcnews.com/files/p2/p2_patch_test3.zip and extract the
 This patch will also work with the GOG release of Privateer 2.
 
 ```
-Change list from previous version:
+Change list from the previous version:
 
 - I tweaked the mouse DirectInput wrapper a bit, so it now re-acquires the mouse 
 if it is lost for some reason. That should fix the sporadic mouse freeze.
 
-- Added a toggle to enable / disable video de-interlacing (in darkfix_setup).
+- Added a toggle to enable/disable video de-interlacing (in darkfix_setup).
 
 - It's now possible to change the default CD number the game assumes is in the drive 
-when the game starts (in darkfix_setup). The nocd patch will still change the CD automatically
+when the game starts (in darkfix_setup). The no-CD patch will still change the CD automatically
  if the game needs another CD in order to proceed.
 
 - Added support for windowed mode (configurable in darkfix_setup). It seemed to work fairly well 
-in the tests I made so far, but, think of it as experimental in any case, since a couple more tweaks
+in the tests I made so far, but think of it as experimental in any case since a couple more tweaks
 may still be necessary. 
 
 (known issue: ALT+TAB'ing away from the game while in a base sometimes caused the background music buffer 
@@ -1455,7 +1477,7 @@ Alternatively, you can open the game's disc image in [UltraISO](https://www.ultr
 * For Big Race USA, add the line **Pro_Pinball_3** 
 * For Fantastic Journey, add the line **Pro_Pinball_4** 
 
-Also make sure that in UltraISO under the File System tab's **ISO 9660 FileName Format** section, the **Allow lower case** checkbox is also checked.
+Also, make sure that in UltraISO, under the File System tab's **ISO 9660 FileName Format** section, the **Allow lower case** checkbox is also checked.
 
 To edit the Abstract File line using [AnyBurn Free Portable](http://www.anyburn.com/download.php), go to **Edit Image File**, select your image file, press **Next**, then press the **Advanced** button. Under the **General** tab, click on **More Labels**, then edit the **Abstract ID** accordingly for the version of Pro Pinball that are you using.
 
@@ -1510,7 +1532,7 @@ cputype = 486_slow
 core    = normal
 ```
 
-Once you're done simply revert back to any previous values you had otherwise the games won't properly run.
+Once you're done, simply revert back to any previous values you had; otherwise, the games will not run properly.
 
 
 [[Top]]
@@ -1527,7 +1549,7 @@ The Italian version predates the English release, and its 16-bit high-colour (65
 
 ## Star Wars Dark Forces
 
-Some versions might crash either in-game or during the express audio setup phase during installation. Setting the soundblaster to IRQ 5 is the main fix, however the following full configuration should provide stable and smooth performance:
+Some versions might crash either in-game or during the express audio setup phase during installation. Setting the SoundBlaster to IRQ 5 is the main fix, however the following full configuration should provide stable and smooth performance:
 
 ``` ini
 [cpu]
@@ -1568,17 +1590,17 @@ How to Bypass the CD Check for the GOG Release of Star Wars: Dark Forces without
 
 ### How to resolve mouse movement hanging the game menu
 
-1. Download either the full version or original version of Suplex itself from [here](https://www.dosgamesarchive.com/download/supaplex/) and extract it to the folder of your choice.
+1. Download either the full version or the original version of Suplex itself from [here](https://www.dosgamesarchive.com/download/supaplex/) and extract it to the folder of your choice.
 
 2. Download the [Supaplex Soundfix](http://www.bd-fans.com/Files/Classic_Supaplex/Bugs/SndFix.zip) zip file.
 
-* Note: If either Firefox or Chrome refuse to download the SndFix.zip file, saying that the file is insecure, ignore that message and download the file.
+* Note: If either Firefox or Chrome refuses to download the SndFix.zip file, saying that it is insecure, ignore that message and download the file.
 
-3. Extract the included **blaster.snd** file from SndFix.zip to your game installation's folder where the original **blaster.snd** is located.  This will overwrite the existing **blaster.snd** in your game folder.
+3. Extract the included **blaster.snd** file from SndFix.zip to your game installation folder where the original **blaster.snd** is located.  This will overwrite the existing **blaster.snd** in your game folder.
 
 > The Sound Blaster base address is fixed by Supaplex at 220h, and used either
 IRQ 2, IRQ 3, IRQ5 or IRQ 7. Checking for the used IRQ, this sub-program
-crashes many new PC's when IRQ 2 is tested. This patched version (from SndFix.zip) does not
+crashes many new PCs when IRQ 2 is tested. This patched version (from SndFix.zip) does not
 test for IRQ 2 anymore, but the Sound Blaster can still use IRQ 3, IRQ 5 or
 IRQ 7, at will. The base address 220h has not been changed.
 
@@ -1623,7 +1645,7 @@ texturememory 28000
 objmemsize 28000
 ```
 
-* `texturememory 28000` and `objmemsize 28000` improve performance by increasing the cache for both textures and objects respectively to 28 MB each, totalling 56 MB of 64 MB overall RAM used. **In Dosbox-Staging 0.81 and later**, if you increase `memsize` above `63` in `dosbox-staging.conf`, you can also **increase** the `texturememory` and `objmemsize` sizes **beyond** 28 MB each as well. 
+* `texturememory 28000` and `objmemsize 28000` improve performance by increasing the cache for both textures and objects, respectively, to 28 MB each, totalling 56 MB of 64 MB overall RAM used. **In Dosbox-Staging 0.81 and later**, if you increase `memsize` above `63` in `dosbox-staging.conf`, you can also **increase** the `texturememory` and `objmemsize` sizes **beyond** 28 MB each as well. 
 
 
 4. While still in `Z.CFG`, change *`controls betaplyr.dat`* to **`controls viewplyr.dat`**. This enables mouselook as used in FPSes like Doom, Quake, etc, as opposed to using the arrow as a cursor to move in a specified direction like Ultima Underworld.
@@ -1664,7 +1686,7 @@ Version: 9.1.2
 
 The following applies to **Star Wars: TIE Fighter German Floppy** version. At least this is the only version known to us as of typing. _If you're aware of other versions impacted please raise a ticket or add it to this section._
 
-The install process will call an external utility for patching a file. The utility in question is [`DEBUG.EXE`]. Therefore it is required for the game to be properly installed. Even if you don't have the [`DEBUG.EXE`] utility in your environment the install process will complete without errors though you might end up with issues while in game.
+The install process will call an external utility for patching a file. The utility in question is [`DEBUG.EXE`]. Therefore it is required for the game to be properly installed. Even if you don't have the [`DEBUG.EXE`] utility in your environment, the install process will complete without errors, though you might end up with issues while in the game.
 
 Content of `fix.bat` which the installer silently calls:
 ```
@@ -1679,7 +1701,7 @@ Simply get and copy the [`DEBUG.EXE`] utility to your environment as described i
 
 ## Ultima Underworld I & II
 
-The mouse pointer has a weird jerky behaviour with the default settings. You cannot move it just a little, you need go over a certain "minimum movement speed threshold" to move it at all. This makes it very hard to make fine movements. The behaviour is present on real hardware too, so the game's mouse handling is simply badly coded.
+The mouse pointer has a weird jerky behaviour with the default settings. You cannot move it just a little; you need to go over a certain "minimum movement speed threshold" to move it at all. This makes it very hard to make fine movements. The behaviour is present on real hardware too, so the game's mouse handling is simply badly coded.
 
 It's possible to achieve better-than-hardware mouse behaviour with the below settings (tested on Windows 10). `mouse_sensitivity` needs to be at least 150 (you can go higher as well). `mouse_raw_input = off` is not strictly necessary but it improves precision when moving the pointer slowly. If the resulting mouse sensitivity is too high, you can try lowering the OS-level mouse sensitivity to compensate (remember, you need `mouse_sensitivity` to be at 150 or higher for the fix to work).
 
@@ -1697,7 +1719,7 @@ mouse_sensitivity = 150
 
 ### Fixing game stuttering on high cycle count
 
-The game has both audio and video stutters every so often if the cycles are set too high, 40000 seems to be a stable enough count while keeping a playable framerate in both VGA and SVGA. Another thing to note, the stutters get progressively worse if using high fixed cycle counts, while using max keeps the stutters about as low as at around 80000 cycles.
+The game has occasional audio and video stutters if the cycles are set too high. 40000 seems to be a stable enough count while keeping a playable framerate in both VGA and SVGA. Another thing to note is that the stutters get progressively worse if using high fixed cycle counts, while using max keeps the stutters about as low as around 80000 cycles.
 
 [[Top]]
 
@@ -1705,7 +1727,7 @@ The game has both audio and video stutters every so often if the cycles are set 
 
 ## Wing Commander: Armada
 
-### Preventing game from freezing
+### Preventing the game from freezing
 
 To prevent Wing Commander: Armada from freezing in-game, make sure that you run Armada with the following command:
 
@@ -1717,7 +1739,7 @@ To prevent Wing Commander: Armada from freezing in-game, make sure that you run 
 
 ## Wing Commander 2
 
-### Preventing game from freezing after completing second mission
+### Preventing the game from freezing after completing the second mission
 
 To prevent Wing Commander 2 (WC2) from freezing in-game after completing the second mission, make sure that you run WC2 with the following command: 
 
@@ -1742,7 +1764,7 @@ cycles = fixed 75000
 
 ## Witchaven I & II
 
-The games are infamous for being buggy. Fortunately the source code to both games has been made available to public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The file is available on [ETTiNGRiNDER's Fortress]. 
+The games are infamous for being buggy. Fortunately, the source code to both games has been made available to the public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The file is available on [ETTiNGRiNDER's Fortress]. 
 
 From the `README.TXT` included:
 ```txt
@@ -1762,7 +1784,7 @@ This `README.TXT` is a must-read as it also answers the question: _Why were thes
 
 **Witchaven II introduction FMV**
 
-If the video is playing like a slideshow you'll have to reconfigure your soundcard by running `SETUP.EXE`. When asked pick the **SoundBlaster Pro** instead of **SoundBlaster 16**. Save and exit. Video should now be smooth without any impact on the game.
+If the video is playing like a slideshow, you'll have to reconfigure your soundcard by running `SETUP.EXE`. When asked, pick the **SoundBlaster Pro** instead of **SoundBlaster 16**. Save and exit. The video should now be smooth without any impact on the game.
 
 [[Top]]
 
@@ -1817,7 +1839,7 @@ pcspeaker_filter = hpf 1 400 lpf 2 2500
 
 4. Wolfenstein 3D or Spear of Destiny will now start directly at the main menu, skipping the title screen entirely. 
 
-Tip: You can also optionally add the `NOWAIT` commandline switch to a Wolfenstein 3D or Spear of Destiny .bat file to always start the game at the main menu.
+Tip: You can also optionally add the `NOWAIT` command line switch to a Wolfenstein 3D or Spear of Destiny .bat file to always start the game at the main menu.
 
 ---
 
@@ -1825,9 +1847,9 @@ Tip: You can also optionally add the `NOWAIT` commandline switch to a Wolfenstei
 
 **Map pack C - Wolfenstein 3D: the renovation**
 
-In Map Pack C, Episode 1, Floor 4, the gold key is a *mandatory secret* hidden behind a pushwall in the first wood-paneled room you enter before the white pillar room. If you do not have the gold key, you cannot open the white door in the white pillar room.
+In Map Pack C, Episode 1, Floor 4, the gold key is a *mandatory secret* hidden behind a pushwall in the first wood-panelled room you enter before the white pillar room. If you do not have the gold key, you cannot open the white door in the white pillar room.
 
-In Map Pack C, Episode 2, Floor 6, the gold key is a *mandatory secret* hidden behind a white-brick pushwall section near a bunch of green barrels with enemies behind them. This is the same area where there are three grey doors which need the gold key in order to be opened.
+In Map Pack C, Episode 2, Floor 6, the gold key is a mandatory secret hidden behind a white-brick pushwall section near a bunch of green barrels with enemies behind them. In the same area, there are three grey doors that need the gold key to open.
 
 In Map Pack C, Episode 3, Floor 1, from the starting point of the level, go out the door, turn right and go past the three white pillars. At the end of the wall on your left, turn left and press the first tile of the next wall (**not** the tile that joins the two walls together) to reach the mini-area that contains the level exit elevator. 
 
@@ -1835,7 +1857,7 @@ In Map Pack C, Episode 3, Floor 2, the **actual** level exit elevator is in a su
 
 In Map Pack C, Episode 3, Floor 6, at the first grey and white door intersection you reach, fire one of your guns once (a couple of bullets at most). After firing your gun, the two doors' respective guards will open their respective doors. Kill both guards as they stand in their respective doorways, which keeps both doors open after they are killed.
 
-In Map Pack C, Episode 4, Floor 8, to find the silver key, enter the room with 2 yellow chandeliers in the center of the room and 2 white pillars on the left.  Turn left, go straight towards the wall and touch it. Move along the wall and keep pressing the open door key until you open a secret pushwall. Enter the secret area and on the right wall, press that pushwall to open yet another secret. In this new room, open the grey door to get the silver key.
+In Map Pack C, Episode 4, Floor 8, to find the silver key, enter the room with 2 yellow chandeliers in the centre of the room and 2 white pillars on the left.  Turn left, go straight towards the wall and touch it. Move along the wall and keep pressing the open door key until you open a secret pushwall. Enter the secret area and on the right wall, press that pushwall to open yet another secret. In this new room, open the grey door to get the silver key.
 
 ---
 
