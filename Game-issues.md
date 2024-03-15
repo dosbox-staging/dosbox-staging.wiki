@@ -984,6 +984,8 @@ Run the command below to patch the `WESTWOOD/LOLG/LOLG.EXE` executable (it's rec
 
 This command will modify the game executable value `VirtualSize:24M` to `VirtualSize:32M`.
 
+Alternatively, use a hex editor (e.g., HxD) to patch `LOLG.EXE`. Do a search for "VirtualSize", and change the 24M you see next to it to 32M, and save (e.g., change offset `000004A6` and `000004A7` from `32 34` to `33 32`.)
+
 Note: Windows users will need to download the `sed` binary from [here](https://gnuwin32.sourceforge.net/packages/sed.htm), install [Cygwin](https://cygwin.com/install.html), or use WSL( Windows Subsystem for Linux) to gain access to this command. `sed` is a command line tool, so you will need to use it in `CMD.EXE`, Powershell, or any other Windows command prompt.
 
 ### Avoiding swapping CD-ROMs
