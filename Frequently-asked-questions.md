@@ -301,7 +301,7 @@ If you cannot prevent the clash, you may be able to use the DOSBox Staging keybo
 
 This usually refers to running in permanent mode. The command-line interpreter process fully takes over instead of being nested under DOSBox Staging's own `COMMAND.COM`.
 
-To start DOSBox Staging with [FreeDOS FreeCOM] running in permanent mode add these lines to your global config file ([`dosbox-staging.conf`]) under the `[autoexec]` section (assuming FreeCOM is installed to `C:\`):
+To start DOSBox Staging with FreeDOS [FreeCOM] running in permanent mode add these lines to your global config file [`dosbox-staging.conf`] under the `[autoexec]` section (assuming FreeCOM is installed to `C:\`):
 
 ```ini
 [autoexec]
@@ -411,7 +411,7 @@ Follow the instructions as shown at https://github.com/dosbox-staging/dosbox-sta
 [Download link]: https://anttipeltola.eu/misc/files/DEVICE.COM.zip
 [`DIR`]: DOS-commands#dir
 [`dosbox-staging.conf`]: Config-file-examples#global-config-file
-[FreeDOS FreeCOM]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/freecom.html
+[FreeCOM]: https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/pkg-html/freecom.html
 [`IMGMOUNT`]: DOS-commands#IMGMOUNT
 [key-combination]: Special-Keys
 [RAMA]: https://en.wikipedia.org/wiki/Rama_(video_game)
