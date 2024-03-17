@@ -42,6 +42,7 @@
   - [Judge Dredd](#judge-dredd)
   - [Jurassic Park (1993)](#jurassic-park-1993)
   - [Jurassic War](#jurassic-war)
+  - [King's Quest 4](#kings-quest-4)
   - [Lands of Lore 2: Guardians of Destiny](#lands-of-lore-2-guardians-of-destiny)
   - [Last Express](#last-express)
   - [Leisure Suit Larry 7](#leisure-suit-larry-7)
@@ -956,6 +957,24 @@ CD JURWAR
 LOADHIGH PWAR.EXE
 EXIT
 ```
+
+[[Top]]
+
+---
+
+## King's Quest 4
+
+### Fixing the `This directory / disk can hold no more saved games` error message
+
+The above error message occurs because King's Quest 4 cannot detect how much free space your C drive has. 
+
+To resolve the free space issue, mount your C drive with the `-freesize 50` parameter:
+
+`mount c path\to\kingsquest4 -freesize 50`
+
+`-freesize 50` specifies that 50 Megabytes are available to any programs that need them.
+
+Of course, make sure to replace **path\to\kingsquest4** with the relevant location on your system.
 
 [[Top]]
 
