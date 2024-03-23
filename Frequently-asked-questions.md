@@ -84,6 +84,15 @@ The location of the default `dosbox-staging.conf` config file depends on the hos
 
 Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
 
+If you still cannot find `dosbox-staging.conf` on your system, open the relevant command prompt for your system, change to the Dosbox-Staging directory, then run one of the commands below accordingly:
+
+- **Windows - CMD**: `dosbox.exe --printconf`
+- **Windows - Powershell**: `./dosbox.exe --printconf`
+- **Linux - Bash**: `./dosbox --printconf`
+- **MacOS - Terminal**: `./dosbox --printconf` 
+
+Instead of starting Dosbox-Staging, the `--printconf` switch will only display where `dosbox-staging.conf` is located on your system. After finding the location of `dosbox-staging.conf`, make a shortcut to this file so that you will be able to change Dosbox-Staging's settings as needed.
+
 ### How Do I Adjust the CPU Cycle Count in the DOSBox Staging Config File?
 
 You can adjust the number of CPU Cycles that DOSBox Staging emulates per second in any of the following ways:
