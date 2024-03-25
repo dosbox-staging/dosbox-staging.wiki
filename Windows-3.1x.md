@@ -439,7 +439,7 @@ Alternative mouse drivers are available, allowing for seamless mouse integration
 - [VBADOS package by @javispedro](https://git.javispedro.com/cgit/vbados.git/about/) - supports mouse wheel, but the DOSBox Staging is not 100% compatible with this driver yet, in particular the mouse will stop working once the DOS command prompt window is opened; this can be mitigated by using the supplied `VBMOUSE.EXE` driver
 - [VMware mouse driver by @NattyNarwhal](https://github.com/NattyNarwhal/vmwmouse) - works, but it is not recommended at this moment due to instabilities
 
-It is also possible to use the [A4 Tech 3D Mouse driver](https://archive.org/details/a4tmousedriver) with either serial wheel mouse emulation or the _IntelliMouse Explorer_ PS/2 mouse emulation. The driver currently allows to use the wheel and up to 3 button, but - again - not much testing was done yet. The _4D Mouse_ drivers do not work at this moment.
+It is also possible to use the [A4 Tech 3D Mouse driver](https://archive.org/details/a4tmousedriver) (_iWheelWorks_ software version 7.0) with either serial wheel mouse emulation or the _IntelliMouse Explorer_ PS/2 mouse emulation. The driver currently allows to use the wheel and up to 3 buttons, but - again - not much testing was done yet. The _4D Mouse_ drivers do not work at this moment.
 
 
 [[Top]]
