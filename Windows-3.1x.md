@@ -435,11 +435,12 @@ mouse_raw_input = on
 You might also need to set the mouse speed to lower than the default or to the minimum setting in **Main / Control Panel / Mouse**.
 
 Alternative mouse drivers are available, allowing for seamless mouse integration in Windows 3.1x:
+- [VirtualBox mouse driver by @javispedro](https://git.javispedro.com/cgit/vbmouse.git/about/) - seems to be stable, but not much testing was done
+- [VBADOS package by @javispedro](https://git.javispedro.com/cgit/vbados.git/about/) - supports mouse wheel, but the DOSBox Staging is not 100% compatible with this driver yet, in particular the mouse will stop working once the DOS command prompt window is opened; this can be mitigated by using the supplied `VBMOUSE.EXE` driver
+- [VMware mouse driver by @NattyNarwhal](https://github.com/NattyNarwhal/vmwmouse) - works, but it is not recommended at this moment due to instabilities
 
-[VBADOS package by @javispedro]<br />
-[VMware mouse driver by @NattyNarwhal]
+It is also possible to use the [A4 Tech 3D Mouse driver](https://archive.org/details/a4tmousedriver) with either serial wheel mouse emulation or the _IntelliMouse Explorer_ PS/2 mouse emulation. The driver currently allows to use the wheel and up to 3 button, but - again - not much testing was done yet. The _4D Mouse_ drivers do not work at this moment.
 
-They are, however, not recommended - incompatibilities and instabilities were observed.
 
 [[Top]]
 
