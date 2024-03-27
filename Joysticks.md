@@ -37,7 +37,7 @@ And even nowadays games on modern PCs are often played with a keyboard and mouse
 This is also reflected in most DOS games.
 Joystick support is not universal, and even if the game supports a joystick, the game often has to be specifically configured for it.
 
-The game port's DA-15 connector was designed to support two joysticks, via a seperate Y-splitter cable. With each joystick having two-axis and two-trigger buggons. But there are some joysticks with more axis and/or buttons that require the whole port by themselves, and therefore only a single joystick could be attached, this is referred below as "4axis".
+The game port's DA-15 connector was designed to support two joysticks, via a seperate Y-splitter cable. With each joystick having two-axis and two-trigger buttons. But there are some joysticks with more axis and/or buttons that require the whole port by themselves, and therefore only a single joystick could be attached, this is referred below as "4axis".
 
 DOSBox Staging uses SDL for input, which includes joysticks and gamepads.
 Any SDL supported joystick or gamepad will automatically become available within DOSBox Staging as a joystick.
@@ -238,7 +238,7 @@ The Xbox 360 Wireless controller does not work when plugged in over USB, and can
 
 This is a limitation of the Xbox 360 Wireless controller.
 Its special USB cable can only be used for charging and identification.
-All controller inputs are transmitted wireless using a proprietary RF protocol. As such, when used with a PC requires the **Xbox 360 Wireless Gaming Receiver** USB dongle, which was sold seperately.
+All controller inputs are transmitted wireless using a proprietary RF protocol. As such, when used with a PC requires the **Xbox 360 Wireless Gaming Receiver** USB dongle, which was sold separately.
 
 Due to its proprietary wireless protocol, it will also not work with other Bluetooth wireless dongles like the 8BitDo Wireless USB Adapter.
 
