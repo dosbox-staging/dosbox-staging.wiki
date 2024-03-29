@@ -494,6 +494,18 @@ The game launches and exits just after a few seconds with a `Critical Error! Har
 
 ---
 
+[[Top]]
+
+---
+
+## Chrono Master
+
+When the musical puzzle with the Glifnod object occurs, it is necessary to set the cycles to 10000 to be able to see the flashing of the instrument lights and click at the right moment.
+
+[[Top]]
+
+---
+
 ## Commander Keen 4-6
 
 While Commander Keen 4 and the following titles run in EGA/VGA mode, the code was written with VGA systems in mind. This results in the graphics engine acting out both on real EGA hardware and in Dosbox under `machine = ega` mode, with really bad visual artifacts during horizontal scrolling.
