@@ -86,10 +86,10 @@ Linux users can customize the parent (`.config/`) location by setting the `XDG_C
 
 If you still cannot find `dosbox-staging.conf` on your system, open the relevant command prompt for your system, change to the Dosbox-Staging directory, then run one of the commands below accordingly:
 
-- **Windows - CMD**: `dosbox.exe --printconf`
-- **Windows - Powershell**: `./dosbox.exe --printconf`
 - **Linux - Bash**: `./dosbox --printconf`
 - **MacOS - Terminal**: `./dosbox --printconf` 
+- **Windows - CMD**: `dosbox.exe --printconf`
+- **Windows - Powershell**: `./dosbox.exe --printconf`
 
 Instead of starting Dosbox-Staging, the `--printconf` switch will only display where `dosbox-staging.conf` is located on your system. After finding the location of `dosbox-staging.conf`, make a shortcut to this file so that you will be able to change Dosbox-Staging's settings as needed.
 
