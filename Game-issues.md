@@ -21,6 +21,7 @@
   - [CHAMP Galagon](#champ-galagon)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
+  - [Chrono Master](#chrono-master)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Down in the Dumps](#down-in-the-dumps)
