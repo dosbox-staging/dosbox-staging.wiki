@@ -8,6 +8,7 @@
     - [How can I tell what CM32 rom file version I have?](#how-can-i-tell-what-cm32-rom-file-version-i-have)
 - Configuration
   - [Where is the config file?](#where-is-the-config-file)
+  - [How do I run Dosbox-Staging in portable mode?](#how-do-i-run-dosbox-staging-in-portable-mode)
   - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
   - [Advanced CPU Cycle Count Configuration](#advanced-cpu-cycle-count-configuration)
   - [How Much EMS And XMS RAM Does Dosbox-Staging Support?](#how-much-ems-and-xms-ram-for-dos-games-does-dosbox-staging-support)
@@ -92,6 +93,21 @@ If you still cannot find `dosbox-staging.conf` on your system, open the relevant
 - **Windows - Powershell**: `./dosbox.exe --printconf`
 
 Instead of starting Dosbox-Staging, the `--printconf` switch will only display where `dosbox-staging.conf` is located on your system. After finding the location of `dosbox-staging.conf`, make a shortcut to this file so that you will be able to change Dosbox-Staging's settings as needed.
+
+### How do I run Dosbox-Staging in portable mode?
+
+1. Download and extract [Dosbox-Staging](https://dosbox-staging.github.io/releases/windows/) to a folder of your choice.
+
+2. Open the relevant command prompt for your system, change to your newly created Dosbox-Staging directory, and create an empty file called `dosbox-staging.conf`:
+
+* **Linux - Bash**: `touch dosbox-staging.conf`
+* **MacOS - Terminal**: `touch dosbox-staging.conf`
+* **Windows - CMD**: `type nul > dosbox-staging.conf`
+* **Windows - Powershell**: `New-Item dosbox-staging.conf`
+
+3. Double-click on Dosbox-Staging's executable to start Dosbox-Staging.   
+
+4. Open `dosbox-staging.conf` in a text editor. You will see that `dosbox-staging.conf` has now been populated with Dosbox-Staging's default program values.
 
 ### How Do I Adjust the CPU Cycle Count in the DOSBox Staging Config File?
 
