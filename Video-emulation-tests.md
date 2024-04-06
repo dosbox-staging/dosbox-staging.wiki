@@ -301,7 +301,18 @@ driver.
 
 ### Text modes
 
-TODO
+VESA text modes can be easily tested in DOS Navigator v1.51.
+
+1. Open **Options / Configuration / System Setup**.
+2. Enter the decimal VESA mode number in the **Video Mode 1** or **2** field.
+3. Press **Alt+F10** to toggle **Video Mode 1** or **Ctrl+F10** to toggle **Video Mode 2**. 
+
+These modes are _not_ supposed to fill a 4:3 CRT like most non-VESA text modes. The 132-column text modes should appear pillarboxed to various degrees (in other words, they are widescreen-ish).
+
+- 132x43 text mode (mode 10Ah, M_TEXT) — Use the decimal value 266
+- 132x50 text mode (mode 10Bh, M_TEXT) — Use the decimal value 267
+- 132x60 text mode (mode 10Ch, M_TEXT) — Use the decimal value 268
+
 
 ### Quake timedemo
 
