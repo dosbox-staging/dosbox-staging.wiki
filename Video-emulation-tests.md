@@ -28,7 +28,9 @@ These exercise all important non-VGA video modes:
 - **Blockout** (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
 - **Bruce Lee** (all CGA, PCjr and Tandy composite modes)
 - **Deluxe Paint II Enhanced** (SVGA modes)
+- **DOS Navigator 1.51** (132-column VESA text modes)
 - **Jumpman** (160x200 16-colour mode on PCjr)
+- **Indenture** (custom double-scanned 80x25 VGA text mode) 
 - **King's Bounty** (Hercules; CGA, EGA, Tandy, VGA low-res modes; custom CGA palettes)
 - **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
 - **Life and Death** (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
@@ -188,6 +190,11 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 ### 320x200 256-colour graphics (mode 13h, M_VGA)
 
 - King's Bounty
+
+### 640x200 custom double-scanned 16-colour 80x25 text mode (M_TEXT)
+
+- Indenture
+
 
 ### Deluxe Paint II Enhanced
 
