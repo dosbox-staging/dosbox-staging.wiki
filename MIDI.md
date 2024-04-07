@@ -124,7 +124,7 @@ _Roland GS is an extension to General MIDI used by [some games]. More on [Wikipe
 | [GeneralUser GS]  | 31  | custom license    | ✔️ | ✔️ | ✔️
 | [FluidR3] | 148 | custom (MIT-like) | ✔️ | ✔️ | ✔️
 | [4GMGSMT] | 4 | Commercial, distributed by Creative | ❌ | ✔️ | ✔️
-| [Voice Crystal 4 Meg General Midi GM/GS Set] | 4 | Commercial, sold by Voice Crystal | ❌ | ✔️ | ✔️
+| [Voice Crystal 4 Meg General Midi GM/GS Set] | 4 | Commercial, sold by EYE & I Productions | ❌ | ✔️ | ✔️
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
 | [FatBoy] | 316 | "free" for non-commercial use, share-alike | ❌ |  | ✔️
 | [Musyng Kite]                | 990  | [CC BY-SA 3.0]         | ✔️ |  | ✔️
