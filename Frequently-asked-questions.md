@@ -94,6 +94,8 @@ If you still cannot find `dosbox-staging.conf` on your system, open the relevant
 
 Instead of starting Dosbox-Staging, the `--printconf` switch will only display where `dosbox-staging.conf` is located on your system. After finding the location of `dosbox-staging.conf`, make a shortcut to this file so that you will be able to change Dosbox-Staging's settings as needed.
 
+The third way to find the location of `dosbox-staging.conf` on your system is to open Dosbox-Staging, then click on the `DOSbox Status Window`. At the top of the `DOSbox Status Window`, look for the line `CONFIG: Loaded primary config file ''`. The location of `dosbox-staging.conf` will be displayed between the two single-quotation marks on that line.
+
 ### How do I run Dosbox-Staging in portable mode?
 
 1. Download and extract [Dosbox-Staging](https://dosbox-staging.github.io/releases/windows/) to a folder of your choice.
