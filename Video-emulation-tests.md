@@ -8,7 +8,7 @@ To test things thoroughly, all three allow/force double scanning and pixel doubl
 
 Test cases for all three double scanning and pixel doubling permutations:
 
-- `glshader = none` or `crt-auto` — allow pixel doubling, allow single scanning (**WARNING!** Must test on 1440p or higher resolution in fullscreen with `crt-auto`! At 1080p, single scanning is forced by the `vga-1080p-fake-double-scan` shader.)
+- `glshader = none` or `crt-auto` — allow pixel doubling, allow single scanning (**WARNING!** With `crt-auto` you must test on 1440p or higher resolution in fullscreen! At 1080p, single scanning is forced by the `vga-1080p-fake-double-scan` shader.)
 
 - `glshader = crt-auto-arcade-sharp` — allow pixel doubling, force single scanning
 - `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force single scanning
