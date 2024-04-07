@@ -28,9 +28,7 @@ These exercise all important non-VGA video modes:
 - **Blockout** (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
 - **Bruce Lee** (all CGA, PCjr and Tandy composite modes)
 - **Deluxe Paint II Enhanced** (SVGA modes)
-- **DOS Navigator 1.51** (132-column VESA text modes)
 - **Jumpman** (160x200 16-colour mode on PCjr)
-- **Indenture** (custom double-scanned 80x25 VGA text mode) 
 - **King's Bounty** (Hercules; CGA, EGA, Tandy, VGA low-res modes; custom CGA palettes)
 - **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
 - **Life and Death** (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
@@ -185,7 +183,30 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 ### 360x400 16-colour 40-column text mode (mode 01h, M_TEXT)
 
 - Blockout (menu screen)
+- Caves of Thor (1990)
+- Chase (1990)
+- Dr. Mario (1992) (uses custom font)
+- Quiltrex (1992)
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
+
+### 720x400 16-colour 80-column text mode (mode 03h, M_TEXT)
+
+- Dungeons of Drakklor (uses custom font)
+- Gravedigger (2002) (uses custom font)
+- International Soccer Management Game, The (1994) (uses custom font)
+- Majik (1990) (uses the 8x8 font)
+- Voyage to the Planet Earth (uses custom font)
+- Wizard's Lair (uses custom font)
+
+### 640x350 16-colour 80-column text mode (mode 03h, M_TEXT_
+
+- Labyrinth of Zeux
+- MegaZeux
+
+## 640x400 16-colour custom 80-column text mode
+
+- Excelsior — Phase One: Lysandia (uses custom fonts too)
+
 
 ### 320x200 256-colour graphics (mode 13h, M_VGA)
 
@@ -308,7 +329,7 @@ driver.
 
 ### Text modes
 
-VESA text modes can be easily tested in DOS Navigator v1.51.
+VESA text modes can be easily tested in **DOS Navigator v1.51**.
 
 1. Open **Options / Configuration / System Setup**.
 2. Enter the decimal VESA mode number in the **Video Mode 1** or **2** field.
