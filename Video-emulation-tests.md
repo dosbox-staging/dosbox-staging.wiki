@@ -1,8 +1,19 @@
 # Video emulation tests
 
-This page lists games and applications to test all video modes on all emulated graphics adapters. Games are from eXoDOS v6 unless otherwise noted.
+This page lists games and applications for testing all video modes on all emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
 
 A good selection of programs doing non-standard things to VGA hardware is also included. These exercise specific areas of the VGA code; testing them periodically can help avoid video emulation regressions.
+
+To test things thoroughly, all three allow/force double scanning and pixel doubling permutations need to be tested. Moreover, CGA and EGA modes need to be tested both on `machine = vga` and the machine type they originally appeared on (`machine = cga` or `ega), so that's six tests per video mode in total.
+
+Test cases for all three double scanning and pixel doubling permutations:
+
+- `glshader = none` or `crt-auto` — allow pixel doubling, allow single scanning (**WARNING!** Must test on 1440p or higher resolution in fullscreen with `crt-auto`! At 1080p, single scanning is forced by the `vga-1080p-fake-double-scan` shader.)
+
+- `glshader = crt-auto-arcade-sharp` — allow pixel doubling, force single scanning
+- `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force single scanning
+
+## Table of contents
 
 - [Minimum recommended regression tests](#minimum-recommended-regression-tests)
 - [Hercules](#hercules)
@@ -59,6 +70,7 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections. Start from 
 - Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen and inventory screen)
 
+
 ### 320x200 4-colour (mode 04h, CGA – M_TANDY4, EGA/VGA – M_CGA4)
 
 - Ancient Art of War, The
@@ -70,9 +82,11 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections. Start from 
 - Total Eclipse (the game uses different palettes in different rooms)
 - Wizardry I: Proving Grounds of the Mad Overlord  (uses the custom cyan-red-white palette with `machine = cga`)
 
+
 ### 640x200 monochrome (mode 06h, CGA – M_TANDY2, EGA/VGA – M_CGA2)
 
 - Life and Death (title screen, doctor's profiles in the staff room)
+
 
 ## PCjr
 
@@ -80,9 +94,11 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections. Start from 
 
 - Blockout (menu screen)
 
+
 ### 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
 
 - Jumpman
+
 
 ### 320x200 16-colour (mode 09h, M_TANDY16)
 
@@ -119,7 +135,7 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections. Start from 
 
 ## CGA/PCjr/Tandy composite
 
-Testing the various composite modes can be a confusing affair, so here are a few games to exercise all existing composite modes (tested with the eXoDOS versions).
+Testing the various composite modes can be confusing, so here are a few games that exercise all existing composite modes (tested with the eXoDOS versions).
 
 Composite emulation is only available for the `cga`, `pcjr`, and `tandy` machine types (e.g., `machine = pcjr`).
 
@@ -180,48 +196,16 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 ## VGA
 
-### 360x400 16-colour 40-column text mode (mode 01h, M_TEXT)
-
-- Blockout (menu screen)
-- Caves of Thor (1990)
-- Chase (1990)
-- Dr. Mario (1992) (uses custom font)
-- Quiltrex (1992)
-- Space Quest I ("Welcome Aboard" start screen, inventory screen)
-
-### 720x400 16-colour 80-column text mode (mode 03h, M_TEXT)
-
-- Dungeons of Drakklor (uses custom font)
-- Gravedigger (2002) (uses custom font)
-- International Soccer Management Game, The (1994) (uses custom font)
-- Majik (1990) (uses the 8x8 font)
-- Voyage to the Planet Earth (uses custom font)
-- Wizard's Lair (uses custom font)
-
-### 640x350 16-colour 80-column text mode (mode 03h, M_TEXT_
-
-- Labyrinth of Zeux
-- MegaZeux
-
-## 640x400 16-colour custom 80-column text mode
-
-- Excelsior — Phase One: Lysandia (uses custom fonts too)
-
-
 ### 320x200 256-colour graphics (mode 13h, M_VGA)
 
 - King's Bounty
-
-### 640x200 custom double-scanned 16-colour 80x25 text mode (M_TEXT)
-
-- Indenture
 
 
 ### Deluxe Paint II Enhanced
 
 Test all video modes. Use `machine = cga`, `ega`, `tandy`, etc.
 
-Hercules works too but the program will display a warning that can be ignored & bypassed.
+Hercules works too, but the program will display a warning that can be ignored & bypassed.
 
 
 ### Quake timedemo
@@ -230,7 +214,7 @@ Use `vesa_modes = all` and change the video mode in the options menu. This is
 a quick way to test a good selection of unusual 256-colour VESA modes and some
 custom tweaked modes.
 
-Examples of  custom tweaked VGA modes: 320x350, 360x240, 360x400.
+Examples of custom tweaked VGA modes: 320x350, 360x240, 360x400.
 Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
 
 The logs will tell you which is which.
@@ -238,27 +222,21 @@ The logs will tell you which is which.
 
 ### Second Reality by Future Crew
 
-Watch the whole demo without using pause or fast-forward (this is important;
-fast-forwarding can "fix" some bugs in some circumstances) and make sure
-everything looks correct (no corrupted graphics, no doubling, etc).
+Watch the whole demo without using pause or fast-forward (this is important; fast-forwarding can "fix" some bugs in some circumstances) and make sure everything looks correct (no corrupted graphics, no doubling, etc).
 
 The palette flash bug in the intro when the spaceship appears is "normal" and happens on real hardware too.
 
 
 ### Catacomb 3D
 
-Press enter a few times to start the game and make sure both the 3D viewport
-and the bottom HUD are visible and not stretched.
+Press enter a few times to start the game and make sure both the 3D viewport and the bottom HUD are visible and not stretched.
 
-Test both with `machine = vga` and `machine = ega`. There should be zero
-flickering with `vga`, but with `ega` the horizontal line between the 3D area
-and the bottom HUD flickers in all DOSBox variants.
+Test both with `machine = vga` and `machine = ega`. With' vga', there should be zero flickering, but with `ega`, the horizontal line between the 3D area and the bottom HUD flickers in all DOSBox variants.
 
 
 ### The Legend of Kyrandia: Book One
 
-Watch the intro and wait until the screen scrolls down vertically from the sky. There
-should be no flickering visual glitches.
+Watch the intro and wait until the screen scrolls down vertically from the sky. There should be no flickering visual glitches.
 
 
 ### Wing Commander 3
@@ -268,8 +246,7 @@ Watch the intro and make sure nothing appears stretched vertically.
 
 ### Pinball Fantasies, Pinball Illusions
 
-Both games go through a variety of super bizarre custom VGA modes during the
-intro. Make sure they appear "correct".
+Both games go through a variety of super bizarre custom VGA modes during the intro. Make sure they appear "correct".
 
 ### Ravenloft - Stone Prophet, Ravenloft - Strahd's Possession
 
@@ -317,13 +294,51 @@ intro. Make sure they appear "correct".
 - Threat (320x400)
 
 
+## Text modes
+
+Test with `vga_8dot_font` enabled as well.
+
+#### 360x400 16-colour 40x25 text mode (mode 01h, M_TEXT)
+
+- Blockout (menu screen)
+- Caves of Thor (1990)
+- Chase (1990)
+- Dr. Mario (1992) (uses custom font)
+- Quiltrex (1992)
+- Space Quest I ("Welcome Aboard" start screen, inventory screen)
+
+
+#### 640x200 custom double-scanned 16-colour 80x25 text mode (M_TEXT)
+
+- Indenture (uses 8x8 CGA font)
+
+
+#### 720x400 16-colour 80x25 text mode (mode 03h, M_TEXT)
+
+- Dungeons of Drakklor (uses custom font)
+- Gravedigger (2002) (uses custom font)
+- International Soccer Management Game, The (1994) (uses custom font)
+- Majik (1990) (uses 8x8 CGA font)
+- Voyage to the Planet Earth (uses custom font)
+- Wizard's Lair (uses custom font)
+
+
+#### 640x350 16-colour 80x25 text mode (tweaked mode 03h, M_TEXT)
+
+- Labyrinth of Zeux (uses 8x14 EGA font)
+- MegaZeux (uses 8x14 EGA font)
+
+
+#### 640x400 16-colour custom 80x25 text mode (M_TEXT)
+
+- Excelsior — Phase One: Lysandia (uses custom font)
+
+
 ## SVGA
 
 ### Deluxe Paint II Enhanced
 
-This is an easy way to test some of the `svga_paradise` and `svga_et3000` and
-`svga_et4000` modes too. Press Space at the startup screen to select the SVGA
-driver.
+This is an easy way to test some of the `svga_paradise` and `svga_et3000` and `svga_et4000` modes too. Press Space at the startup screen to select the SVGA driver.
 
 ## VESA
 
@@ -344,9 +359,7 @@ These modes are _not_ supposed to fill a 4:3 CRT like most non-VESA text modes. 
 
 ### Quake timedemo
 
-Use `vesa_modes = all` and change the video mode in the options menu. This is
-a quick way to test a good selection of unusual 256-colour VESA modes and some
-custom tweaked modes.
+Use `vesa_modes = all` and change the video mode in the options menu. This is a quick way to test a good selection of unusual 256-colour VESA modes and some custom tweaked modes.
 
 Examples of  custom tweaked VGA modes: 320x350, 360x240, 360x400.
 Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
