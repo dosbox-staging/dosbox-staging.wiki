@@ -153,6 +153,7 @@ _Roland GS is an extension to General MIDI used by [some games]. More on [Wikipe
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
 [Cwadge's UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
+[UHD3]: https://forums.scummvm.org/viewtopic.php?t=14541
 [FatBoy]: https://web.archive.org/web/20220107160350/https://fatboy.site/
 [FatBoy mirror]: https://web.archive.org/web/20220124174028/https://dl.fatboy.site/FatBoy-latest.7z
 [GeneralUser GS]: http://schristiancollins.com/generaluser.php
@@ -180,7 +181,7 @@ Below are comparison recordings of the **Star Wars: Dark Forces** intro music on
 | Name                          | Recording
 |-------------------------------|------------
 | Roland SC-55 v1.21 (hardware) | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-sc-55-v1.21.mp3)
-| Creative [4GMGSMT]              | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-creative-4gmgsmt.mp3)
+| [Creative 4GMGSMT]              | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-creative-4gmgsmt.mp3)
 | [GeneralUser GS]                 | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-generaluser-gs.mp3)
 | [FluidR3]                       | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fluidr3-gm.mp3)
 | UHD3                          | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-uhd3.mp3)
