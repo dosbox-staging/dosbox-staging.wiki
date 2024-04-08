@@ -123,7 +123,7 @@ _Roland GS is an extension to General MIDI used by [some games]. More on [Wikipe
 |--                   | :---:     |--                                          | :---: |    :---:    |  :---:
 | [GeneralUser GS]  | 31  | custom license    | ✔️ | ✔️ | ✔️
 | [FluidR3] | 148 | custom (MIT-like) | ✔️ | ✔️ | ✔️
-| [4GMGSMT] | 4 | Commercial, distributed by Creative | ❌ | ✔️ | ✔️
+| [Creative 4GMGSMT] | 4 | Commercial, distributed by Creative | ❌ | ✔️ | ✔️
 | [Voice Crystal GM/GS Set] | 4 | Commercial, sold by EYE & I Productions | ❌ | ✔️ | ✔️
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
 | [FatBoy] | 316 | "free" for non-commercial use, share-alike | ❌ |  | ✔️
@@ -148,7 +148,7 @@ _Roland GS is an extension to General MIDI used by [some games]. More on [Wikipe
 [toh status]: https://repology.org/badge/tiny-repos/soundfont-toh.svg
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
-[4GMGSMT]: https://anttipeltola.eu/docs/4GMGSMT.txt
+[Creative 4GMGSMT]: https://anttipeltola.eu/docs/4GMGSMT.txt
 [Voice Crystal GM/GS Set]: https://www.voicecrystal.com/sf4mgm.htm
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
