@@ -20,6 +20,26 @@ This page is for manual internal command line interface (the shell, the builtin 
 - Run `SET DIRCMD=/B`
 - Run `DIR` again and note how there are no timestamps, as with `DIR /B`
 
+# ECHO Command
+
+## Batch File Inheritance
+
+- Create two files with the following contents in the same directory:
+```
+:: file1.bat
+
+echo off
+file2.bat
+```
+```
+:: file2.bat
+
+REM THIS SHOULDN'T BE PRINTED VIA FILE1.BAT
+```
+- Run `ECHO ON`
+- Upon running `FILE1.BAT`, the contents of `FILE2.BAT` should not be printed
+
+
 # FOR Command
 
 ## Wildcard Matching
@@ -31,27 +51,6 @@ Examples:
 `FOR %C IN (*.TXT) DO ECHO %C` -> Echoes all .TXT files in the current directory.
 
 `FOR %C IN (A??.*) DO ECHO %C` -> Echoes all files in the current directory which start with 'A', and which have a name of at MOST 3 characters and an extension.
-
-# MOUNT Command
-
-## -Z Flag
-This flag changes the letter of the drive with the default DOS commands (`Z:` by default). Note that you can't run this more than once per session. This was a hack for WINE, since there was a conflict with the WINE Z drive.
-
-Path environment variable update
-
-- Reset DOSBox
-- Run `PATH` to make sure `Z:\` is part of the PATH
-- Run `MOUNT -Z E`
-- Run `PATH` to ensure `Z:\` has been replaced with `E:\`
-
-Environment variable changes propagate up shells
-
-- Reset DOSBox
-- Run `COMMAND` to enter a subshell
-- Run `PATH` to make sure `Z:\` is part of the PATH
-- Run `MOUNT -Z E`
-- Run `EXIT` to exit the subshell
-- Run `PATH` to ensure `Z:\` has been replaced with `E:\`
 
 # PATH Command
 The output of `PATH` and `SET PATH` should display the same contents, except that the `PATH` command doesn't display the preceeding `PATH=` before the directories
