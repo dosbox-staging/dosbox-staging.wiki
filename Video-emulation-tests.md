@@ -1,17 +1,30 @@
 # Video emulation tests
 
-This page lists games and applications for testing all video modes on all emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
+This page lists games and applications for testing all video modes on all
+emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
 
-A good selection of programs doing non-standard things to VGA hardware is also included. These exercise specific areas of the VGA code; testing them periodically can help avoid video emulation regressions.
+A good selection of programs doing non-standard things to VGA hardware is also
+included. These exercise specific areas of the VGA code; testing them
+periodically can help avoid video emulation regressions.
 
-To test things thoroughly, all three allow/force double scanning and pixel doubling permutations need to be tested. Moreover, CGA and EGA modes need to be tested both on `machine = vga` and the machine type they originally appeared on (`machine = cga` or `ega), so that's six tests per video mode in total.
+To test things thoroughly, all three allow/force double scanning and pixel
+doubling permutations need to be tested. Moreover, CGA and EGA modes need to
+be tested both on `machine = vga` and the machine type they originally
+appeared on (`machine = cga` or `ega), so that's six tests per video mode in
+total.
 
 Test cases for all three double scanning and pixel doubling permutations:
 
-- `glshader = none` or `crt-auto` — allow pixel doubling, allow single scanning (**WARNING!** With `crt-auto` you must test on 1440p or higher resolution in fullscreen! At 1080p, single scanning is forced by the `vga-1080p-fake-double-scan` shader.)
+- `glshader = none` or `crt-auto` — allow pixel doubling, allow single
+  scanning (**WARNING!** With `crt-auto` you must test on 1440p or higher
+  resolution in fullscreen! At 1080p, single scanning is forced by the
+  `vga-1080p-fake-double-scan` shader.)
 
-- `glshader = crt-auto-arcade-sharp` — allow pixel doubling, force single scanning
-- `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force single scanning
+- `glshader = crt-auto-arcade-sharp` — allow pixel doubling, force single
+  scanning
+
+- `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force
+  single scanning
 
 ## Table of contents
 
@@ -25,6 +38,8 @@ Test cases for all three double scanning and pixel doubling permutations:
 - [VGA](#vga)
 - [SVGA](#svga)
 - [VESA](#vesa)
+- [`crt-auto` tests](#crt-auto-tests)
+- [Confusing "enhanced" VGA versions](#confusing-enhanced-vga-versions)
 - [References](#references)
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
 
@@ -374,6 +389,267 @@ Use `vesa_modes = all` and test all 15/16-bit high colour and 24/32-bit true col
 TODO custom configs
 
 
+## `crt-auto` tests
+
+In the automatic "video mode specific" CRT emulation mode (glshader =
+crt-auto), we want "true EGA" games on emulated VGA adapters to use the
+single scanline EGA shader. "True EGA" games set up an EGA mode and
+don't change the palette to use 18-bit VGA colours. These games look
+identical on VGA and EGA, except for the VGA double scanning.
+
+Some games (most notably Amiga and Atari ST ports) "repurpose" the
+16-colour EGA modes on VGA: they set up an EGA mode first, then change
+the default CGA/EGA palette to a custom set of sixteen 18-bit RGB
+colours (many Amiga and Atari ST games used a 16-colour palette out of
+4096 (Amiga) or 512 (Atari ST) colours). As these games can only run on
+VGA adapters, we double scan them in 'crt-auto' mode (although it can
+be argued that this case calls for single scanning to mimic the
+single-scanned home computer monitor look. But we're emulating PC
+compatibles here and how people experienced these games on PC hardware,
+so double scanning it is).
+
+
+### 320x200 0Dh EGA mode with default colours
+
+These games use the default 16-colour CGA palette, so single-scanned EGA
+shaders should be selected for them on an emulated VGA adapter with `glshader
+= crt-auto`.
+
+- 2400 A.D.
+- Arachnophobia
+- Bard's Tale 1, The - Tales Of The Unknown
+- Bard's Tale 2, The - The Destiny Knight
+- Bard's Tale 3, The - Thief Of Fate
+- Bard's Tale I
+- California Games
+- Castle Master
+- Catacomb 3D
+- Champions of Krynn
+- Chip's Challenge
+- Commander Keen - Keen Dreams
+- Commander Keen 1 - Marooned on Mars
+- Commander Keen 2 - The Earth Explodes
+- Commander Keen 3 - Keen Must Die!
+- Commander Keen 4 - Secret of the Oracle
+- Cosmo's Cosmic Adventure - Forbidden Planet
+- Death Knights of Krynn
+- Defender of the Crown
+- Dragon Wars
+- Drakkhen
+- Duke Nukem - Episode 1 - Shrapnel City
+- Eye of the Beholder I
+- Fountain of Dreams
+- It Came From The Desert
+- King's Bounty
+- Leisure Suit Larry 2
+- Out of This World (EGA mode)
+- Pool of Radiance
+- Quest for Glory I
+- Quest for Glory II
+- Rings of Medusa
+- Space Quest 3
+- Street Rod
+- Total Eclipse
+- Ultima IV - Quest of the Avatar
+- Ultima V - Warriors of Destiny
+- Wasteland
+- Wizardry VI - Bane of the Cosmic Forge
+- Zak McKracken and the Alien Mindbenders (Enhanced)
+
+
+#### Dragon Wars
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/50f07f03-fedd-4ced-b589-7ce576d73b5c" width="80%">
+
+#### Champions of Krynn
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/782b6367-b433-4bc6-abcc-f94047a802be" width="80%">
+
+
+### 320x200 0Dh EGA mode with VGA colours
+
+These games use custom 18-bit VGA colours. They require a VGA card (most
+won't even start up with `machine = ega`), therefore they must appear
+double-scanned with `glshader = crt-auto`.
+
+- Blues Brothers
+- Cadaver
+- Cadaver - The Payoff
+- Duke Nukem II
+- Gods
+- Heimdall
+- Immortal, The
+- Knightmare
+- Magic Pockets
+- Metal Mutant
+- Out of this World (Another World)
+- Prehistorik 2
+- Rastan
+- Might and Magic II (on VGA it redefines the skin tone colour, in-game only)
+- Rick Dangerous 2
+- Speedball 2
+- Starblade
+- Xenon 2 - Megablast
+- Zool
+
+
+#### Cadaver 
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/76394dd5-e22c-47ad-8610-415f4ea01f87" width="80%">
+
+#### Gods
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/56047237-1f6a-4201-86c2-839016ed4539" width="80%">
+
+
+### 640x200 0Eh EGA mode with VGA colours
+
+These games use custom 18-bit VGA colours. They require a VGA card, therefore they must appear
+double-scanned with `glshader = crt-auto`.
+
+- Rusty
+
+#### Double-scanned, correct (VGA shader)
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/27766424-4377-4b17-a816-9a26841bbd08" width="80%">
+
+#### Single-scanned, incorrect (EGA shader)
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/cfc13dc1-e366-41bb-9785-7fed0eef3956" width="80%">
+
+
+### 640x350 10h EGA mode with default colours
+
+These games pick 16 colours from the standard 64-colour EGA palette, hence EGA shaders will be picked (single-scanned, but it makes no difference as 350-line modes are always single-scanned on VGA anyway).
+
+- Chuck Yeager's Advanced Flight Trainer 2.0
+- Corruption
+- EGA Trek
+- Fish!
+- Gateway
+- Jet
+- Jinxter
+- Pawn, The
+- Sierra's 3-D Helicopter Simulator
+- SimAnt
+- SimCity
+- SimFarm
+- Spellcasting 101
+- Spellcasting 201
+- Sub Battle Simulator The Masters Collection
+- Timequest
+- UFO
+
+
+#### Spellcasting 201
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/f2398885-2b57-4f5c-ba11-67f239ba4701" width="80%">
+
+#### SimCity
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/fd5c684a-6fb7-40ed-b5f8-d9cfbd244edb" width="80%">
+
+
+### 640x350 0Eh EGA mode with custom VGA palette
+
+These games set up 16 custom 18-bit VGA colours so they must pick the VGA
+shader.
+
+- Darkseed
+- Daughter of Serpents (character creation screen only)
+
+
+#### Darkseed
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/a5b651e9-d0a6-433f-8fab-902b9e6be63a" width="80%">
+
+
+## Confusing "enhanced" VGA versions
+
+Some games have the "EGA look" but still trigger double scanning on VGA
+adapters because of some slightly tweaked colours.
+
+### Might and Magic 2 - Gates to Another World
+
+On VGA adapters, you can run the game in VGA mode with `loadfix mm2 M` to get EGA graphics with a minimally enhanced palette but in the 320x200 256-colour 13h VGA mode, or with `loadfix mm2 E` to run it in pure EGA mode.
+
+#### Character creation
+
+No difference between the two modes in terms of colours; skin tones are always purple.
+
+**EGA mode**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/9c44c236-0a55-43df-86dd-ddd873a0caf2" width="80%">
+
+**VGA mode**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/d4d34072-a70c-46b5-a2f5-2c0b796914cb" width="80%">
+
+#### In-game
+
+The purple colour used for skin tones in the EGA version has a proper skin
+tone colour in VGA mode. This is the only difference.
+
+**EGA mode**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/84c1193a-c242-4868-b5c7-c5b169c4dd68" width="80%">
+
+**VGA mode**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/4fc9dd47-7354-4064-816d-64a46baec290" width="80%">
+
+
+### Windwalker
+
+#### EGA
+
+This is how the game looks with `machine = ega`:
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/c25f6f7d-084e-46fe-adb2-065afa80b441" width="80%">
+
+#### VGA
+
+On VGA adapters, the intro screens are a bit different because they use a 256-colour palette, but the actual game uses the same EGA graphics.
+
+- Running the game with `WIND.EXE` or `WIND.EXE EGA` results in identical looking results, but the former uses mode 13h (VGA), and the latter 0dh (EGA).
+- The pink is replaced with brown in VGA mode; that's the only difference.
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/c823f059-5577-4c03-b216-29d2bcd651be" width="80%">
+
+
+### It Came From the Desert
+
+Run `DESERT /I` to reconfigure the game.
+
+#### Title screen
+
+This might look like the standard EGA palette, but it's actually not.
+
+**VGA**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/78b8216e-9b49-4031-9c1d-93c34842b120" width="80%">
+</p>
+
+**EGA**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/5f91b5e7-1524-47d7-9010-c1c8bcee131a" width="80%">
+
+
+#### In-game
+
+The blue is a bit darker in VGA mode, therefore it's technically not the standard 16-colour CGA palette anymore.
+
+**VGA**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/40827bb9-ed76-4c00-84ef-b84f9d6f092d" width="80%">
+
+**EGA**
+
+<img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/31d88b8a-50ad-459f-afe2-00f98d125984" width="80%">
+
+
+
+
 ## References
 
 - BIOS Video Modes
@@ -384,7 +660,10 @@ TODO custom configs
 
 ## Summary of DOS video modes
 
-This table lists all BIOS video modes supported by DOSBox Staging and a good selection of custom modes, along with the upscale target dimensions used by the `upscaled` image capture mode (_scaled width_ and _scaled height_ columns).
+This table lists all BIOS video modes supported by DOSBox Staging and a good
+selection of custom modes, along with the upscale target dimensions used by
+the `upscaled` image capture mode (_scaled width_ and _scaled height_
+columns).
 
 - PDF — [dos-video-modes.pdf](https://github.com/dosbox-staging/dosbox-staging/files/12567389/dos-video-modes.pdf)
 - OpenOffice document (ODS) – [dos-video-modes.ods](https://github.com/dosbox-staging/dosbox-staging/files/12567388/dos-video-modes.ods)
