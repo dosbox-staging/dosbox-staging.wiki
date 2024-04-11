@@ -68,6 +68,7 @@
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
+  - [Viper (1998)](#viper-1998)
   - [Virtual Pool](#virtual-pool)
   - [Wing Commander: Armada](#wing-commander-armada)
   - [Wing Commander 2](#wing-commander-2)
@@ -1744,6 +1745,30 @@ It's possible to achieve better-than-hardware mouse behaviour with the below set
 mouse_raw_input = off
 mouse_sensitivity = 150
 ```
+
+[[Top]]
+
+---
+
+## Viper (1998)
+
+### Fixing freezing on game startup 
+
+1. Open `dosbox-staging.conf` in a text editor (such as Notepad, Notepad++, Nano, Vim, etc).
+
+2. Scroll to line 521 and set `dos_mouse_driver = false`.
+
+3. Save and close `dosbox-staging.conf`. 
+
+4. Open Dosbox-Staging, navigate to Viper's game folder, and run Viper as normal.
+
+OR
+
+1. Open Dosbox-Staging. 
+
+2. Type `dos_mouse_driver = false` at the Dosbox-Staging command prompt and press `Enter`.
+
+3. Navigate to Viper's game folder, and run Viper as normal.
 
 [[Top]]
 
