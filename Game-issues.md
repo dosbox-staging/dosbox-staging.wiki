@@ -1754,21 +1754,7 @@ mouse_sensitivity = 150
 
 ### Fixing freezing on game startup 
 
-1. Open `dosbox-staging.conf` in a text editor (such as Notepad, Notepad++, Nano, Vim, etc).
-
-2. Scroll to line 521 and set `dos_mouse_driver = false`.
-
-3. Save and close `dosbox-staging.conf`. 
-
-4. Open Dosbox-Staging, navigate to Viper's game folder, and run Viper as normal.
-
-OR
-
-1. Open Dosbox-Staging. 
-
-2. Type `dos_mouse_driver = false` at the Dosbox-Staging command prompt and press `Enter`.
-
-3. Navigate to Viper's game folder, and run Viper as normal.
+Disable the built-in DOS mouse driver by setting `dos_mouse_driver = off` in the `[mouse]` section of `dosbox-staging.conf`.
 
 [[Top]]
 
