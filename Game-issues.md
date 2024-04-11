@@ -1334,17 +1334,11 @@ All Delphine software games are similarly affected.
 
 ## Perfect Assassin
 
-**Do not** run Perfect Assassin with `cycles = max` in your dosbox-staging.conf **[autoexec]** section  or in a .bat file. If you do, the game [will crash](https://github.com/dosbox-staging/dosbox-staging/issues/2475) upon entering the first cave where you talk to the dying alien. 
+### Fixing game crashing upon entering the first cave where you talk to the dying alien
 
-Instead, run this game with a CPU cycle count in the range of **60000** to **100000** accordingly.
+Set `cycles = 60000` in `dosbox-staging.conf`.
 
-```ini
-[autoexec]
-cycles = 60000
-c:
-cd path\to\perfas
-as.exe
-```
+Perfect Assassin also runs normally with any CPU cycle count in the range of **60000** to **100000**.
 
 [[Top]]
 
