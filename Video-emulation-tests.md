@@ -391,8 +391,8 @@ TODO custom configs
 
 ## `crt-auto` tests
 
-In the automatic "video mode specific" CRT emulation mode (glshader =
-crt-auto), we want "true EGA" games on emulated VGA adapters to use the
+In the automatic "video mode-specific" CRT emulation mode (`glshader =
+crt-auto`), we want "true EGA" games on emulated VGA adapters to use the
 single scanline EGA shader. "True EGA" games set up an EGA mode and
 don't change the palette to use 18-bit VGA colours. These games look
 identical on VGA and EGA, except for the VGA double scanning.
@@ -402,12 +402,13 @@ Some games (most notably Amiga and Atari ST ports) "repurpose" the
 the default CGA/EGA palette to a custom set of sixteen 18-bit RGB
 colours (many Amiga and Atari ST games used a 16-colour palette out of
 4096 (Amiga) or 512 (Atari ST) colours). As these games can only run on
-VGA adapters, we double scan them in 'crt-auto' mode (although it can
+VGA adapters, we double scan them in `crt-auto` mode (although it can
 be argued that this case calls for single scanning to mimic the
 single-scanned home computer monitor look. But we're emulating PC
 compatibles here and how people experienced these games on PC hardware,
 so double scanning it is).
 
+Note that `crt-auto-machine` should always double scan when using an emulated VGA adapter—the auto-switching to a single-scanline shader for "true EGA" modes should only happen on `crt-auto`.
 
 ### 320x200 0Dh EGA mode with default colours
 
