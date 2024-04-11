@@ -130,6 +130,7 @@
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
+  - [Viper (1998)](#viper-1998)
   - [Wacky Wheels](#wacky-wheels)
   - [Wizball](#wizball)
   - [Wolfenstein 3D](#wolfenstein-3d)
@@ -3721,6 +3722,25 @@ uw2.exe
 `d:` changes to the D drive where `game.gog` is imgmounted.
 
 `uw.exe` runs Ultima Underworld 1 itself. (`uw2.exe` is for Ultima Underworld 2).
+
+## Viper (1998)
+
+Note: Naming the game folder `viper98` to keep the folder name 8 characters or less per the [DOS 8.3 file naming convention](https://en.wikipedia.org/wiki/8.3_filename) is recommended.
+
+```
+dos_mouse_driver = off
+c:
+cd viper98
+VIPER.EXE
+```
+
+`dos_mouse_driver = off` disables Dosbox-Staging's mouse driver to prevent the game from freezing, since Viper crashes when this driver is enabled.  
+
+`c:` changes to the C drive.
+
+`cd viper98` changes to the Viper game folder.
+
+`VIPER.EXE` runs Viper (1998) itself.
 
 ## Wacky Wheels
 
