@@ -581,32 +581,11 @@ Next download and place all files from the [didsound patch] into the same direct
 
 ## Duke Nukem 2
 
-Unfortunately, Duke Nukem 2 is [CPU Speed Sensitive](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games), unlike its many 1990s DOS platformer contemporaries (Commander Keen Series, Jill of the Jungle, etc). 
+### Fixing game running too fast
 
-As a result, you **cannot** use `cycles = max` for Duke Nukem 2, otherwise it will run too fast.
+Set `cycles = 4500` in `dosbox-staging.conf`.
 
-To remedy this issue, you can either:
-
-1. Add the following commands to the **[autoexec]** section of your `dosbox-staging.conf` file:
-
-```.ini
-[autoexec]
-cycles = 4500
-c:
-cd duke2
-nukem2
-```
-
-2. Create a **.bat** file and add the following commands to it:
-
-```
-cycles = 4500
-c:
-cd duke2
-nukem2
-```
-
-If 4500 CPU Cycles still make Duke Nukem 2 run too fast, adjust the number of CPU Cycles between 3000 and 4500 in order to run the game at a playable speed.
+If `cycles = 4500` still makes Duke Nukem 2 run too fast on your system, adjust the number between 3000 and 4500 to run the game at a playable speed.
 
 [[Top]]
 
