@@ -496,10 +496,6 @@ The game launches and exits just after a few seconds with a `Critical Error! Har
 
 ---
 
-[[Top]]
-
----
-
 ## Chrono Master
 
 When the musical puzzle with the Glifnod object occurs, it is necessary to set the cycles to 10000 to be able to see the flashing of the instrument lights and click at the right moment.
