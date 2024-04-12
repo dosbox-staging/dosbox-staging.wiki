@@ -122,7 +122,7 @@ Duke Nukem I also has its own source port, albeit a recreation of the original g
 
 ## Blood, Redneck Rampage, & Exhumed / Powerslave:
 
-* [Nblood, Rednukem, and PCExhumed Download Links](https://lerppu.net/wannabethesis/)
+* [Nblood, Rednukem, and PCExhumed Download Links](https://github.com/nukeykt/NBlood/releases/)
 * [NBlood Sourcecode](https://github.com/nukeykt/NBlood)
 * [BuildGDX: PowerslaveGDX](https://m210.duke4.net/)
 * [BuildGDX (Duke3D, Shadow Warrior, Blood) Discord Channel](https://discord.com/invite/kTVu6KU)
