@@ -235,23 +235,13 @@ C:\>config -wc
 
 ### How Do I Adjust Mouse Sensitivity?
 
-1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, Textedit, Nano, Vi, or Vim.
+Modify the `mouse_sensitivity = 100` setting in the `[mouse]` section of `dosbox-staging.conf` as you see fit.
 
-2. Scroll to **line 328** where you will find the setting `mouse_sensitivity` which has a default value of `100`.
-
-3. Change the value or leave it as is.
-
-4. Save your changes and close `dosbox-staging.conf`.
+Increasing the number increases the mouse sensitivity, while decreasing the number does the opposite.
 
 ### How Do I Enable Raw Mouse Input?
 
-1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, TextEdit, Nano, Vim, or Vi.
-
-2. Scroll to **line 329** where you will find the `mouse_raw_input` setting. `false` is the default value for this setting.
-
-3. Change the value from `false` to **`true`**.
-
-4. Save your changes and close `dosbox-staging.conf`.
+Set `mouse_raw_input = true` in the `[mouse]` section of `dosbox-staging.conf`. 
 
 ### Special Keys
 
