@@ -145,24 +145,7 @@ Refer to the table in the [Finding the correct speed for a
 game](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#finding-the-correct-speed-for-a-game)
 to set period-accurate cycles values for a given CPU.
 
-Also, have a look at the [config file examples] on this page.
-
-
-### Sound card
-
-Other options to check for are the ones related to the sound card configuration. For instance, try with those settings **instead of** the usual _**Sound Blaster 16**_ defaults. The below works great with Another World/Out of this World.
-
-``` ini
-[mixer]
-rate = 22050
-
-[midi]
-mpu401 = none
-mididevice = none
-
-[sblaster]
-sbtype = sbpro1
-```
+Also, have a look at the game-specific config recommendations on this page.
 
 [[Top]]
 
