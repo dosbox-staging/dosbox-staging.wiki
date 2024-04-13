@@ -1,15 +1,15 @@
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 
-*Common issues and fixes**
+**Common issues and fixes**
 - [64-bit builds](#64-bit-builds)
 - [Crash during setup](#crash-during-setup)
-- [Game is too fast/slow](#game-is-too-fastslow)
+- [Game is too slow or fast](#game-is-too-slow-or-fast)
 - [Games with unexpected behaviour](#games-with-unexpected-behaviour)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
-- [Vertical stripes/lines](#vertical-stripeslines)
 
 **Game-specific issues and fixes**
   - [Albion](#albion)
@@ -23,6 +23,7 @@
   - [Chessmaster 3000](#chessmaster-3000)
   - [Chrono Master](#chrono-master)
   - [Conquest of the New World](#conquest-of-the-new-world)
+  - [Corncub 3-D & Corncub Deluxe](corncub-3-d-&-corncub-deluxe)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
@@ -32,10 +33,12 @@
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [Future Wars](#future-wars)
+  - [Gold of the Aztecs, The](#gold-of-the-aztecs-the)
   - [GTA/GTA "London"](#gta)
   - [Hammer of the Gods](#hammer-of-the-gods)
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
+  - [Hostages (USA: Hostage: Rescue Mission)](#hostages-usa-hostage-rescue-mission)
   - [Indiana Jones and His Desktop Adventures (Win3.1)](#indiana-jones-and-his-desktop-adventures-win31)
   - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
@@ -60,6 +63,7 @@
   - [Privateer 2](#privateer-2)
   - [Pro Pinball](#pro-pinball)
   - [Quake 1](#quake-1)
+  - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
@@ -122,12 +126,27 @@ Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 [[Top]]
 
 ---
-# Game is too fast/slow
+# Game is too slow or fast
 
-### `cycles = auto`
-By default DOSBox Staging will try to "guess" how many cycles your application does require thanks to the `cycles = auto` parameter under `[cpu]` section of [`dosbox-staging.conf`]. It works most of the time but there are cases where it fails. When this happens the game will play too slow/fast. This means you have to manually set a **fixed amount of cycles** in game's dosbox.conf. (e.g., `cycles = 15000` for Alone in the Dark will allow the game to run properly).
+By default, DOSBox Staging uses 3000 cycles for real mode programs, and 100%
+(as fast as your host CPU can handle it) for protected mode programs.
 
-Feel free to have a look at some [config file examples].
+This can give you OK results for most programs and will get the games running,
+but for optimal results, you'll often need to manually tweak the `cycles`
+setting per game. Some real mode games will run either too fast or too slow at
+3000 cycles, then some protected mode games will run either too fast, will
+misbehave or crash, or you'll get audio glitches and dropouts.
+
+Read the [Real and protected
+mode](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#real-and-protected-mode)
+section of the Getting Started guide for more info.
+
+Refer to the table in the [Finding the correct speed for a
+game](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#finding-the-correct-speed-for-a-game)
+to set period-accurate cycles values for a given CPU.
+
+Also, have a look at the [config file examples] on this page.
+
 
 ### Sound card
 
@@ -193,16 +212,15 @@ Below, you can see that launching an installation with `cycles=auto` will have D
 ---
 # Screen flickering
 
-**Note**: such issue should no longer occur on DOSBox Staging **version 0.78 and above**. If that's still the case you may have to load/unload the [UniVBE] driver.
+1. If the whole screen or part of it (like the HUD) is flickering in late-90s
+   games, try using `machine = vesa_nolfb`. This fixes flickerin issues in Build
+   engine games (e.g., **Blood**, **Duke Nukem 3D**, etc). 
 
-If the whole screen or part of it (like the HUD) is flickering then you'll have to change the `machine =` setting from the `[dosbox]` section of the conf file to `machine = vesa_nolfb`. This issue does appear mostly on Build engine games (Blood, Duke Nukem 3D, etc). 
+   In some games, such as **Blood v1.10+**, you might need to use `machine = svga_paradise` instead.
 
-Should the flickering still be visible — for instance, in Blood v1.10+ — then try with `machine = svga_paradise` instead.
-
-There might be another case where flickering/jumpiness is occurring. For instance, in a game like Prehistorik 2, some in-game screens will flicker quite a lot, mostly due to a difference in the refresh rate expected. This is in fact normal behaviour as explained in [that thread](https://github.com/dosbox-staging/dosbox-staging/pull/1826#issuecomment-1201300080) 
-
-[[Reference#1](https://sourceforge.net/p/dosbox/bugs/530/)]  
-[[Reference#2](https://github.com/dosbox-staging/dosbox-staging/issues/366)]
+2. In Hercules, CGA, PCjr/Tandy, EGA, and older VGA titles, try setting
+   `vmem_delay = on` and a low period-accurate `cycles` setting (see [this
+   table](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#finding-the-correct-speed-for-a-game)).
 
 [[Top]]
 
@@ -211,37 +229,6 @@ There might be another case where flickering/jumpiness is occurring. For instanc
 A larger `C:` drive is required to install full/complete versions of games like Fallout, M.A.X, KKND, William Shatner's TekWar, etc. Configure DOSBox Staging with a hard drive of **at least 1GB** to proceed. To do that ensure to pass the `-freesize` parameter to DOSBox Staging (**mind the quotes!**):
 ```
 $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
-```
-
-[[Top]]
-
----
-# Vertical stripes/lines
-
-**Note: In Dosbox-Staging 0.81 and later, the vertical stripes/lines issue has now been fixed, so you will not need to take the steps below in order to fix it.**
-
-Vertical stripes/lines may appear on-screen. This is a known problem with the 64-bit and non-x86 versions of DOSBox. According to the devs: "on non-x86 we emulate the FPU using doubles which are 64-bit." The solution is to use a 32-bit DOSBox build instead. [Source](https://www.vogons.org/viewtopic.php?p=188733#p188733) 
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/8100500/131256393-151d6015-7494-47fc-b082-3afba019b652.jpg">
-</p>
-
-### Games impacted
-
-Carmageddon, Motor Mash, Oddworld: Abe's Oddysee, Pete Sampras Tennis 97
-
-### Workaround for Carmageddon
-
-On powerful devices (e.g. not Raspberry Pi), it's possible to prevent lines from showing up during the race/gameplay by running the game with the `-HIRES` parameter. Lines may still appear in menus or on the loading screen, though. Edit your config file this way:
-
-```ini
-[autoexec]
-imgmount d <path_to>/carma.cue -t cdrom
-mount c /my/pc/games
-C:
-CD CARMA
-CARMA.EXE -HIRES
-EXIT
 ```
 
 [[Top]]
@@ -545,6 +532,22 @@ cnwmain
 
 ---
 
+## Corncub 3-D & Corncub Deluxe
+
+Use this config to get rid of the in-game flicker:
+
+```ini
+[dosbox]
+vmem_delay = on
+
+[cpu]
+cycles = 3000
+```
+
+[[Top]]
+
+---
+
 ## Dark Seed 2 (Win3.1)
 
 If you can't see any cut scenes/FMVs, it's likely you did a full install of the game. Go with the minimum install instead. The game requests 640x480 at 256 colours. [[Reference](https://www.vogons.org/viewtopic.php?p=369615#p369615)]
@@ -704,11 +707,30 @@ cycles = 6500
 
 ## Future Wars
 
-The graphics flicker quite badly if you choose the EGA or VGA options in the setup utility. Only the MCGA option works without flicker and it gives the same output as VGA.
+Use this config to get rid of the graphics flickering when the game is
+configured for EGA or VGA graphics. The MCGA option works without flickering
+with the default config.
 
-The flicker issues have been confirmed on real hardware using an S3 VGA card.
+```ini
+[dosbox]
+vmem_delay = on
 
-All Delphine software games are similarly affected.
+[cpu]
+cycles = 1000
+```
+
+[[Top]]
+
+---
+
+## Gold of the Aztecs, The
+
+Use this config to get rid of the graphics flickering in the intro:
+
+```ini
+[dosbox]
+vmem_delay = on
+```
 
 [[Top]]
 
@@ -781,6 +803,22 @@ DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ## Hi-Octane
 
 Freeze will occur right after the introduction and whenever General MIDI is selected as the music card. This is due to **a game bug with the MPU401 MIDI driver**. A fix is available [here](https://www.vogons.org/viewtopic.php?t=33173#p276524).
+
+[[Top]]
+
+---
+
+## Hostages (USA: Hostage: Rescue Mission)
+
+Use this config to get rid of the graphics flickering:
+
+```ini
+[dosbox]
+vmem_delay = on
+
+[cpu]
+cycles = 1500
+```
 
 [[Top]]
 
@@ -1317,12 +1355,17 @@ Stops current music track		Left-Shift + Alt + S
 
 ## Operation Stealth (USA: James Bond 007: The Stealth Affair)
 
-The graphics flicker quite badly if you choose the EGA or VGA options in the
-setup utility. Only the MCGA option works without flicker and it gives the same output as VGA.
+Use this config to get rid of the graphics flickering when the game is
+configured for EGA or VGA graphics. The MCGA option works without flickering
+with the default config.
 
-The flicker issues have been confirmed on real hardware using an S3 VGA card.
+```ini
+[dosbox]
+vmem_delay = on
 
-All Delphine software games are similarly affected.
+[cpu]
+cycles = 3000
+```
 
 [[Top]]
 
@@ -1517,6 +1560,24 @@ To enable mouselook, you will have to do the following:
 3. Open `autoexec.cfg` in a text editor (such as Notepad, Notepad++, Nano, Vim, etc).
 
 4. Type the cvar `+mlook` and save the file.
+
+[[Top]]
+
+---
+
+## Quest for Glory II: Trial by Fire
+
+Use this config to fix the vertical scrolling of the entire screen in the
+intro, which starts when the magic carpet leaves the top of the desert scene
+(it is ultra-fast and barely noticeable without `vmem_delay`).
+
+```ini
+[dosbox]
+vmem_delay = on
+
+[cpu]
+cycles = 2400
+```
 
 [[Top]]
 
