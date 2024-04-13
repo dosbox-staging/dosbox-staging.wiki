@@ -23,7 +23,7 @@
   - [Chessmaster 3000](#chessmaster-3000)
   - [Chrono Master](#chrono-master)
   - [Conquest of the New World](#conquest-of-the-new-world)
-  - [Corncub 3-D & Corncub Deluxe](corncub-3-d-&-corncub-deluxe)
+  - [Corncub 3-D & Corncub Deluxe](corncub-3-d--corncub-deluxe)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
