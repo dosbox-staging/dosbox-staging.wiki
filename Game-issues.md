@@ -24,6 +24,7 @@
   - [Chrono Master](#chrono-master)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Corncub 3-D & Corncub Deluxe](#corncub-3-d--corncub-deluxe)
+  - [Crazy Brix](#crazy-brix)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
@@ -525,6 +526,22 @@ vmem_delay = on
 
 [cpu]
 cycles = 3000
+```
+
+[[Top]]
+
+---
+
+## Crazy Brix
+
+Use this config to get the game to run at a constant smooth speed:
+
+```ini
+[dosbox]
+vmem_delay = 2000
+
+[cpu]
+cycles = 70000
 ```
 
 [[Top]]
