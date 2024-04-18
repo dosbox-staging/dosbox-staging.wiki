@@ -83,6 +83,8 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
 * [D2X-XL](http://www.descent2.de/d2x.html)
+* [DXX-Redux](https://dxx-redux.com/)
+* [Chocolate Descent](https://github.com/InsanityBringer/ChocolateDescent/releases)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
 * [Descent Mission Database: Custom Descent Levels](https://www.enspiar.com/dmdb/)
 * [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaigns)
