@@ -17,7 +17,7 @@ Test cases for all three double scanning and pixel doubling permutations:
 
 ## Table of contents
 
-- [Minimum recommended regression tests](#minimum-recommended-regression-tests)
+- [Minimum recommended set of tests](#minimum-recommended-set-of-tests)
 - [Hercules](#hercules)
 - [CGA](#cga)
 - [PCjr](#pcjr)
@@ -42,7 +42,9 @@ Test cases for all three double scanning and pixel doubling permutations:
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
 
 
-## Minimum recommended regression tests
+## Minimum recommended set of tests
+
+Whenever you change _anything_ related to VGA emulation or the BIOS video stuff, make sure to run _at least_ these tests. It's super easy to introduce regressions without realising because there are lots of subtle edge cases that only affect a handful of games!
 
 - **Adventures in Serenia** (320x200 16-colour mode on PCjr)
 - **Blockout** (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
