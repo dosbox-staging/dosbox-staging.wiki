@@ -65,6 +65,7 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 - Starblade
 - Total Eclipse
 
+---
 
 ## CGA
 
@@ -90,6 +91,7 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 
 - Life and Death (title screen, doctor's profiles in the staff room)
 
+---
 
 ## PCjr
 
@@ -107,6 +109,7 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 
 - Adventures in Serenia (PCjr, 1984 version)
 
+---
 
 ## Tandy
 
@@ -135,6 +138,7 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 - King's Bounty
 - Space Quest I (intro, in-game)
 
+---
 
 ## CGA/PCjr/Tandy composite
 
@@ -174,6 +178,7 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 - Maniac Mansion Enhanced (Tandy)
 - Zak McKracken Enhanced (Tandy)
 
+---
 
 ## EGA
 
@@ -351,6 +356,7 @@ Test with `vga_8dot_font` enabled as well.
 
 - Excelsior — Phase One: Lysandia (uses custom font)
 
+---
 
 ## SVGA
 
@@ -391,6 +397,7 @@ Use `vesa_modes = all` and test all 15/16-bit high colour and 24/32-bit true col
 
 TODO custom configs
 
+---
 
 ## `crt-auto` tests
 
