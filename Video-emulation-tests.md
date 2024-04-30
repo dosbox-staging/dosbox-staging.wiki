@@ -35,6 +35,8 @@ Test cases for all three double scanning and pixel doubling permutations:
   - [640x200 0Eh EGA mode with VGA colours](#640x200-0eh-ega-mode-with-vga-colours)
   - [640x350 10h EGA mode with default colours](#640x350-10h-ega-mode-with-default-colours)
   - [640x350 0Eh EGA mode with VGA colours](#640x350-0eh-ega-mode-with-vga-colours)
+  - [`crt-auto` tests using QPV](#crt-auto-tests-using-qpv)
+  - [`crt-auto` tests using Deluxe Paint IIe](#crt-auto-tests-using-deluxe-paint-iie)
 - [Confusing "enhanced" VGA versions](#confusing-enhanced-vga-versions)
 - [References](#references)
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
@@ -638,7 +640,7 @@ The blue is a bit darker in VGA mode, therefore it's technically not the standar
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/31d88b8a-50ad-459f-afe2-00f98d125984" width="80%">
 
 
-## Additional `crt-auto` tests
+## `crt-auto` tests using QPV
 
 Use the following specially prepared test pics in QPV: [test-pics.zip](https://github.com/dosbox-staging/dosbox-staging/files/14071021/test-pics.zip)
 
@@ -729,14 +731,15 @@ Repeat the above tests with different `glshader` and `machine` settings:
 - `glshader = crt-auto-arcade` & `crt-auto-arcade-sharp` — The single-scanned arcade shaders should always be picked.
 - `glshader = crt-auto-machine` & `machine = vga` — Always the VGA shader should be picked.
 
-### Test 4
+
+## `crt-auto` tests using Deluxe Paint IIe
 
 - Use `glshader = crt-auto`.
 - Start Deluxe Paint in EGA 640x350 16 colors mode (option "e").
-- And EGA shader should be picked.
+- An EGA shader should be picked.
 - Open the palette editor with the **P** key, then start dragging the RGB sliders around.
 - Deluxe Paint snaps the colours to the 64-colour EGA palette, so no shader switching should take place.
-- Repeat the test in the VGA 640x350 16-colour mode (option "j"). This mode allows setting VGA colours for this EGA screen mode.
+- Repeat the test in the VGA 640x350 16-colour mode (option "j"). This mode allows you to set VGA colours for this EGA screen mode.
 - The EGA shader should be picked initially, but once you start dragging the RGB sliders, the shader should auto-switch to VGA.
 - Repeat the steps in the 320x200 16-colour mode on EGA and VGA.
 
