@@ -48,7 +48,7 @@ Test cases for all three double scanning and pixel doubling permutations:
 - **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
 - **Quake** (320x200 256-colour VGA, plus a good selection of custom VGA and VESA modes)
 - **Scorched Earth** (a good selection of custom VGA modes)
-- **Space Quest I** (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
+- **Space Quest I** (Hercules, CGA digital and composite with auto-detection, Tandy low-res modes; 40-column text modes)
 - **Spell it Plus!** (320x200 VGA; must use `machine = svga_paradise` otherwise the graphics is tinted pink)
 - **Total Eclipse** (Hercules, CGA with custom palettes, EGA & Tandy low-res modes)
 
