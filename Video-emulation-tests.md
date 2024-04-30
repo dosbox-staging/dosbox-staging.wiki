@@ -1,3 +1,4 @@
+
 # Video emulation tests
 
 This page lists games and applications for testing all video modes on all emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
@@ -24,9 +25,16 @@ Test cases for all three double scanning and pixel doubling permutations:
 - [CGA/PCjr/Tandy composite](#cgapcjrtandy-composite)
 - [EGA](#ega)
 - [VGA](#vga)
+  - [Custom modes (Mode X and variants)](#custom-modes-mode-x-and-variants)
+  - [Text modes](#text-modes)
 - [SVGA](#svga)
 - [VESA](#vesa)
 - [`crt-auto` tests](#crt-auto-tests)
+  - [320x200 0Dh EGA mode with default colours](#320x200-0dh-ega-mode-with-default-colours)
+  - [320x200 0Dh EGA mode with VGA colours](#320x200-0dh-ega-mode-with-vga-colours)
+  - [640x200 0Eh EGA mode with VGA colours](#640x200-0eh-ega-mode-with-vga-colours)
+  - [640x350 10h EGA mode with default colours](#640x350-10h-ega-mode-with-default-colours)
+  - [640x350 0Eh EGA mode with VGA colours](#640x350-0eh-ega-mode-with-vga-colours)
 - [Confusing "enhanced" VGA versions](#confusing-enhanced-vga-versions)
 - [References](#references)
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
@@ -48,7 +56,7 @@ Test cases for all three double scanning and pixel doubling permutations:
 - **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
 - **Quake** (320x200 256-colour VGA, plus a good selection of custom VGA and VESA modes)
 - **Scorched Earth** (a good selection of custom VGA modes)
-- **Space Quest I** (Hercules, CGA composite with auto-detection, Tandy low-res modes; 40-column text modes)
+- **Space Quest I** (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
 - **Spell it Plus!** (320x200 VGA; must use `machine = svga_paradise` otherwise the graphics is tinted pink)
 - **Total Eclipse** (Hercules, CGA with custom palettes, EGA & Tandy low-res modes)
 
@@ -65,7 +73,6 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 - Starblade
 - Total Eclipse
 
----
 
 ## CGA
 
@@ -91,7 +98,6 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 
 - Life and Death (title screen, doctor's profiles in the staff room)
 
----
 
 ## PCjr
 
@@ -109,7 +115,6 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 
 - Adventures in Serenia (PCjr, 1984 version)
 
----
 
 ## Tandy
 
@@ -138,7 +143,6 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 - King's Bounty
 - Space Quest I (intro, in-game)
 
----
 
 ## CGA/PCjr/Tandy composite
 
@@ -178,7 +182,6 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 - Maniac Mansion Enhanced (Tandy)
 - Zak McKracken Enhanced (Tandy)
 
----
 
 ## EGA
 
@@ -317,7 +320,7 @@ Must use `machine = svga_paradise` to revert to the legacy "non-vgaonly" palette
 - Threat (320x400)
 
 
-## Text modes
+### Text modes
 
 Test with `vga_8dot_font` enabled as well.
 
@@ -356,15 +359,12 @@ Test with `vga_8dot_font` enabled as well.
 
 - Excelsior — Phase One: Lysandia (uses custom font)
 
----
 
 ## SVGA
 
 ### Deluxe Paint II Enhanced
 
 This is an easy way to test some of the `svga_paradise` and `svga_et3000` and `svga_et4000` modes too. Press Space at the startup screen to select the SVGA driver.
-
----
 
 ## VESA
 
@@ -399,7 +399,6 @@ Use `vesa_modes = all` and test all 15/16-bit high colour and 24/32-bit true col
 
 TODO custom configs
 
----
 
 ## `crt-auto` tests
 
@@ -545,7 +544,7 @@ These games pick 16 colours from the standard 64-colour EGA palette, hence EGA s
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/fd5c684a-6fb7-40ed-b5f8-d9cfbd244edb" width="80%">
 
 
-### 640x350 0Eh EGA mode with custom VGA palette
+### 640x350 0Eh EGA mode with VGA colours
 
 These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader.
 
@@ -556,11 +555,6 @@ These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader
 #### Darkseed
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/a5b651e9-d0a6-433f-8fab-902b9e6be63a" width="80%">
-
-
-### Extra `crt-auto` tests
-
-TODO
 
 
 ## Confusing "enhanced" VGA versions
@@ -643,7 +637,6 @@ The blue is a bit darker in VGA mode, therefore it's technically not the standar
 **EGA**
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/31d88b8a-50ad-459f-afe2-00f98d125984" width="80%">
-
 
 
 
