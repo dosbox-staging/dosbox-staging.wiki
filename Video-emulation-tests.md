@@ -364,6 +364,8 @@ Test with `vga_8dot_font` enabled as well.
 
 This is an easy way to test some of the `svga_paradise` and `svga_et3000` and `svga_et4000` modes too. Press Space at the startup screen to select the SVGA driver.
 
+---
+
 ## VESA
 
 ### Text modes
@@ -554,6 +556,11 @@ These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader
 #### Darkseed
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/a5b651e9-d0a6-433f-8fab-902b9e6be63a" width="80%">
+
+
+### Extra `crt-auto` tests
+
+TODO
 
 
 ## Confusing "enhanced" VGA versions
