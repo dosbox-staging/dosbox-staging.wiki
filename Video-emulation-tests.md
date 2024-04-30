@@ -46,14 +46,13 @@ Test cases for all three double scanning and pixel doubling permutations:
 
 ## Minimum recommended regression tests
 
-### Non-VGA tests
-
-These exercise all important non-VGA video modes:
-
 - **Adventures in Serenia** (320x200 16-colour mode on PCjr)
 - **Blockout** (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
 - **Bruce Lee** (all CGA, PCjr and Tandy composite modes)
-- **Deluxe Paint II Enhanced** (SVGA modes)
+- **Deluxe Paint II Enhanced** (Hercules, CGA, EGA, VGA, Tandy, and SVGA modes)
+- **Drakkhen** (320x200 16-colour EGA mode; `crt-auto` should pick an EGA shader)
+- **Gods** (320x200 16-colour EGA mode with VGA colours; `crt-auto` should pick a VGA shader)
+- **Indenture** (640x200 custom double-scanned 16-colour 80x25 text mode on VGA; uses 8x8 CGA font)
 - **Jumpman** (160x200 16-colour mode on PCjr)
 - **King's Bounty** (Hercules; CGA, EGA, Tandy, VGA low-res modes; custom CGA palettes)
 - **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
@@ -64,10 +63,9 @@ These exercise all important non-VGA video modes:
 - **Space Quest I** (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
 - **Total Eclipse** (Hercules, CGA, EGA Tandy low-res modes; custom CGA palettes)
 
-### VGA tests
+Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further tests. Start from the top and perform as many as you can.
 
-Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections. Start from the top and perform as many as you can.
-
+---
 
 ## Hercules
 
@@ -470,9 +468,7 @@ shaders should be selected for them on an emulated VGA adapter with `glshader
 
 ### 320x200 0Dh EGA mode with VGA colours
 
-These games use custom 18-bit VGA colours. They require a VGA card (most
-won't even start up with `machine = ega`), therefore they must appear
-double-scanned with `glshader = crt-auto`.
+These games use custom 18-bit VGA colours. They require a VGA card (most won't even start up with `machine = ega`), therefore they must appear double-scanned with `glshader = crt-auto`.
 
 - Blues Brothers
 - Cadaver
