@@ -1,30 +1,18 @@
 # Video emulation tests
 
-This page lists games and applications for testing all video modes on all
-emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
+This page lists games and applications for testing all video modes on all emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
 
-A good selection of programs doing non-standard things to VGA hardware is also
-included. These exercise specific areas of the VGA code; testing them
-periodically can help avoid video emulation regressions.
+A good selection of programs doing non-standard things to VGA hardware is also included. These exercise specific areas of the VGA code; testing them periodically can help avoid video emulation regressions.
 
-To test things thoroughly, all three allow/force double scanning and pixel
-doubling permutations need to be tested. Moreover, CGA and EGA modes need to
-be tested both on `machine = vga` and the machine type they originally
-appeared on (`machine = cga` or `ega), so that's six tests per video mode in
-total.
+To test things thoroughly, all three allow/force double scanning and pixel doubling permutations need to be tested. Moreover, CGA and EGA modes need to be tested both on `machine = vga` and the machine type they originally appeared on (`machine = cga` or `ega), so that's six tests per video mode in total.
 
 Test cases for all three double scanning and pixel doubling permutations:
 
-- `glshader = none` or `crt-auto` — allow pixel doubling, allow single
-  scanning (**WARNING!** With `crt-auto` you must test on 1440p or higher
-  resolution in fullscreen! At 1080p, single scanning is forced by the
-  `vga-1080p-fake-double-scan` shader.)
+- `glshader = none` or `crt-auto` — allow pixel doubling, allow single scanning (**WARNING!** With `crt-auto` you must test on 1440p or higher resolution in fullscreen! At 1080p, single scanning is forced by the `vga-1080p-fake-double-scan` shader.)
 
-- `glshader = crt-auto-arcade-sharp` — allow pixel doubling, force single
-  scanning
+- `glshader = crt-auto-arcade-sharp` — allow pixel doubling, force single scanning
 
-- `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force
-  single scanning
+- `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force single scanning
 
 ## Table of contents
 
@@ -51,17 +39,18 @@ Test cases for all three double scanning and pixel doubling permutations:
 - **Bruce Lee** (all CGA, PCjr and Tandy composite modes)
 - **Deluxe Paint II Enhanced** (Hercules, CGA, EGA, VGA, Tandy, and SVGA modes)
 - **Drakkhen** (320x200 16-colour EGA mode; `crt-auto` should pick an EGA shader)
-- **Gods** (320x200 16-colour EGA mode with VGA colours; `crt-auto` should pick a VGA shader)
-- **Indenture** (640x200 custom double-scanned 16-colour 80x25 text mode on VGA; uses 8x8 CGA font)
+- **Exobius** (320x200 256-colour VGA mode; does some weird trickery can result in the wrong VGA palette)
+- **Gods** (320x200 16-colour EGA mode with VGA colours; `glshader = crt-auto` should pick a VGA shader)
+- **Indenture** (640x200 custom double-scanned 16-colour 80x25 text mode on VGA)
 - **Jumpman** (160x200 16-colour mode on PCjr)
-- **King's Bounty** (Hercules; CGA, EGA, Tandy, VGA low-res modes; custom CGA palettes)
-- **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
+- **King's Bounty** (Hercules, CGA with custom palette support, EGA, Tandy, 320x200 256-colour VGA mode)
 - **Life and Death** (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
-- **Quake** (320x200 256-colour VGA; a good selection of custom VGA and VESA modes)
-- **Exobius** (320x200 256-colour VGA; does some weird trickery can result in the wrong VGA palette)
+- **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
+- **Quake** (320x200 256-colour VGA, plus a good selection of custom VGA and VESA modes)
 - **Scorched Earth** (a good selection of custom VGA modes)
 - **Space Quest I** (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
-- **Total Eclipse** (Hercules, CGA, EGA Tandy low-res modes; custom CGA palettes)
+- **Spell it Plus!** (320x200 VGA; must use `machine = svga_paradise` otherwise the graphics is tinted pink)
+- **Total Eclipse** (Hercules, CGA with custom palettes, EGA & Tandy low-res modes)
 
 Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further tests. Start from the top and perform as many as you can.
 
@@ -207,6 +196,7 @@ Note that with `composite = on`, composite emulation will be auto-enabled for gr
 
 - Gauntlet (256x200)
 
+---
 
 ## VGA
 
@@ -224,9 +214,7 @@ Hercules works too, but the program will display a warning that can be ignored &
 
 ### Quake timedemo
 
-Use `vesa_modes = all` and change the video mode in the options menu. This is
-a quick way to test a good selection of unusual 256-colour VESA modes and some
-custom tweaked modes.
+Use `vesa_modes = all` and change the video mode in the options menu. This is a quick way to test a good selection of unusual 256-colour VESA modes and some custom tweaked modes.
 
 Examples of custom tweaked VGA modes: 320x350, 360x240, 360x400.
 Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
@@ -262,9 +250,25 @@ Watch the intro and make sure nothing appears stretched vertically.
 
 Both games go through a variety of super bizarre custom VGA modes during the intro. Make sure they appear "correct".
 
+
 ### Ravenloft - Stone Prophet, Ravenloft - Strahd's Possession
 
 320x400 tweaked mode
+
+
+### Exobius
+
+320x200 256-colour custom VGA mode. The game uses some weird trickery which can result in the wrong VGA palette.
+
+
+### Spong
+
+320x200 256-colour custom VGA mode. The game uses some weird trickery which can result in the wrong VGA palette.
+
+
+### Spell it Plus!
+
+Must use `machine = svga_paradise` to revert to the legacy "non-vgaonly" palette behaviour. The background of the "Please enter your name" dialog should be white (correct). With any other VGA machine type, it will appear pink (incorrect).
 
 
 ### Incredible Machines 1, The
@@ -390,30 +394,15 @@ TODO custom configs
 
 ## `crt-auto` tests
 
-In the automatic "video mode-specific" CRT emulation mode (`glshader =
-crt-auto`), we want "true EGA" games on emulated VGA adapters to use the
-single scanline EGA shader. "True EGA" games set up an EGA mode and
-don't change the palette to use 18-bit VGA colours. These games look
-identical on VGA and EGA, except for the VGA double scanning.
+In the automatic "video mode-specific" CRT emulation mode (`glshader = crt-auto`), we want "true EGA" games on emulated VGA adapters to use the single scanline EGA shader. "True EGA" games set up an EGA mode and don't change the palette to use 18-bit VGA colours. These games look identical on VGA and EGA, except for the VGA double scanning.
 
-Some games (most notably Amiga and Atari ST ports) "repurpose" the
-16-colour EGA modes on VGA: they set up an EGA mode first, then change
-the default CGA/EGA palette to a custom set of sixteen 18-bit RGB
-colours (many Amiga and Atari ST games used a 16-colour palette out of
-4096 (Amiga) or 512 (Atari ST) colours). As these games can only run on
-VGA adapters, we double scan them in `crt-auto` mode (although it can
-be argued that this case calls for single scanning to mimic the
-single-scanned home computer monitor look. But we're emulating PC
-compatibles here and how people experienced these games on PC hardware,
-so double scanning it is).
+Some games (most notably Amiga and Atari ST ports) "repurpose" the 16-colour EGA modes on VGA: they set up an EGA mode first, then change the default CGA/EGA palette to a custom set of sixteen 18-bit RGB colours (many Amiga and Atari ST games used a 16-colour palette out of 4096 (Amiga) or 512 (Atari ST) colours). As these games can only run on VGA adapters, we double scan them in `crt-auto` mode (although it can be argued that this case calls for single scanning to mimic the single-scanned home computer monitor look. But we're emulating PC compatibles here and how people experienced these games on PC hardware, so double scanning it is).
 
 Note that `crt-auto-machine` should always double scan when using an emulated VGA adapter—the auto-switching to a single-scanline shader for "true EGA" modes should only happen on `crt-auto`.
 
 ### 320x200 0Dh EGA mode with default colours
 
-These games use the default 16-colour CGA palette, so single-scanned EGA
-shaders should be selected for them on an emulated VGA adapter with `glshader
-= crt-auto`.
+These games use the default 16-colour CGA palette, so single-scanned EGA shaders should be selected for them on an emulated VGA adapter with `glshader = crt-auto`.
 
 - 2400 A.D.
 - Arachnophobia
@@ -562,8 +551,7 @@ These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader
 
 ## Confusing "enhanced" VGA versions
 
-Some games have the "EGA look" but still trigger double scanning on VGA
-adapters because of some slightly tweaked colours.
+Some games have the "EGA look" but still trigger double scanning on VGA adapters because of some slightly tweaked colours.
 
 ### Might and Magic 2 - Gates to Another World
 
@@ -583,8 +571,7 @@ No difference between the two modes in terms of colours; skin tones are always p
 
 #### In-game
 
-The purple colour used for skin tones in the EGA version has a proper skin
-tone colour in VGA mode. This is the only difference.
+The purple colour used for skin tones in the EGA version has a proper skin tone colour in VGA mode. This is the only difference.
 
 **EGA mode**
 
@@ -656,10 +643,7 @@ The blue is a bit darker in VGA mode, therefore it's technically not the standar
 
 ## Summary of DOS video modes
 
-This table lists all BIOS video modes supported by DOSBox Staging and a good
-selection of custom modes, along with the upscale target dimensions used by
-the `upscaled` image capture mode (_scaled width_ and _scaled height_
-columns).
+This table lists all BIOS video modes supported by DOSBox Staging and a good selection of custom modes, along with the upscale target dimensions used by the `upscaled` image capture mode (_scaled width_ and _scaled height_ columns).
 
 - PDF — [dos-video-modes.pdf](https://github.com/dosbox-staging/dosbox-staging/files/12567389/dos-video-modes.pdf)
 - OpenOffice document (ODS) – [dos-video-modes.ods](https://github.com/dosbox-staging/dosbox-staging/files/12567388/dos-video-modes.ods)
