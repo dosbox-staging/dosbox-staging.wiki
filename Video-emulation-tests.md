@@ -59,6 +59,7 @@ These exercise all important non-VGA video modes:
 - **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
 - **Life and Death** (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
 - **Quake** (320x200 256-colour VGA; a good selection of custom VGA and VESA modes)
+- **Exobius** (320x200 256-colour VGA; does some weird trickery can result in the wrong VGA palette)
 - **Scorched Earth** (a good selection of custom VGA modes)
 - **Space Quest I** (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
 - **Total Eclipse** (Hercules, CGA, EGA Tandy low-res modes; custom CGA palettes)
@@ -480,13 +481,12 @@ double-scanned with `glshader = crt-auto`.
 - Gods
 - Heimdall
 - Immortal, The
-- Knightmare
 - Magic Pockets
 - Metal Mutant
 - Out of this World (Another World)
 - Prehistorik 2
 - Rastan
-- Might and Magic II (on VGA it redefines the skin tone colour, in-game only)
+- Might and Magic II (on VGA, it redefines the skin tone colour, but only in the in-game images; people have purple skin in the title and character generation screens)
 - Rick Dangerous 2
 - Speedball 2
 - Starblade
@@ -553,8 +553,7 @@ These games pick 16 colours from the standard 64-colour EGA palette, hence EGA s
 
 ### 640x350 0Eh EGA mode with custom VGA palette
 
-These games set up 16 custom 18-bit VGA colours so they must pick the VGA
-shader.
+These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader.
 
 - Darkseed
 - Daughter of Serpents (character creation screen only)
