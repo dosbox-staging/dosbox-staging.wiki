@@ -97,6 +97,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 
 * [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
 * [Knossos - Hard Light Forums' Official Support Thread](https://www.hard-light.net/forums/index.php?topic=94068.0)
+* [Knossos.Net - Launcher for Freespace 1 and 2](https://github.com/KnossosNET/Knossos.NET/releases)
 * [Hard Light Discord Channel](http://discord.gg/YNVP3WR)
 
 ## Duke Nukem 3D, Shadow Warrior, & Ion Fury:
