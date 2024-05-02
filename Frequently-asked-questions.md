@@ -174,6 +174,8 @@ Example:
 
 `cycles=auto 5000 80% limit 20000` will use cycles=5000 for real mode games, 80% CPU throttling for protected mode games along with a hard cycle limit of 20000.
 
+Note: If you run the above command **from a .BAT file**, you must type it as `cycles=auto 5000 80%% limit 20000` because `%%` is for variables.
+
 ### How Much EMS And XMS RAM for DOS Games Does Dosbox-Staging Support?
 
 **In Dosbox-Staging 0.81 or later**, the maximum supported `memsize` in `dosbox-staging.conf` is `3072`, or 3072 MB. 
