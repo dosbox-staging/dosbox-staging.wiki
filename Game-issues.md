@@ -65,6 +65,7 @@
   - [Pro Pinball](#pro-pinball)
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
+  - [Rocky's Boots](#rockys-boots)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
@@ -1577,6 +1578,36 @@ vmem_delay = on
 
 [cpu]
 cycles = 2400
+```
+
+[[Top]]
+
+---
+
+## Rocky's Boots (1982)
+
+The DOS version of Rocky's Boots uses Shift and the arrow keys for precise movement commands. While the standard arrow keys on modern keyboards work for normal movement, they do not work for precise movement. 
+
+One solution is to use the keymapper and configure the arrow keys trigger numpad arrow key events in dosbox-staging.
+
+Sample map file: https://files.curby.net/rocky.map
+
+The key lines:
+```
+key_up
+key_left
+key_down
+key_right
+key_kp_8 "key 96" "key 82"
+key_kp_4 "key 92" "key 80"
+key_kp_6 "key 94" "key 79"
+key_kp_2 "key 90" "key 81"
+```
+
+Reference the map file in the `sdl` section of your game's configuration.
+```
+[sdl]
+mapperfile = rocky.map
 ```
 
 [[Top]]
