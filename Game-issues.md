@@ -65,7 +65,7 @@
   - [Pro Pinball](#pro-pinball)
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
-  - [Rocky's Boots](#rockys-boots)
+  - [Rocky's Boots](#rockys-boots-1982)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
@@ -1605,7 +1605,7 @@ key_kp_2 "key 90" "key 81"
 ```
 
 Reference the map file in the `sdl` section of your game's configuration.
-```
+``` ini
 [sdl]
 mapperfile = rocky.map
 ```
