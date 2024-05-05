@@ -68,6 +68,7 @@
   - [Rocky's Boots](#rockys-boots-1982)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
+  - [SimCity 2000](#foo)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
@@ -1634,6 +1635,25 @@ Once you're done, simply revert back to any previous values you had; otherwise, 
 ## Screamer 2 - Italian version
 
 The Italian version predates the English release, and its 16-bit high-colour (65k) video modes are limited to VBE 1.2. To use these high-colour video modes, set `machine = vesa_oldvbe`.
+
+[[Top]]
+
+---
+
+## SimCity 2000
+
+To prevent bugs on exit (ex. hangs, subsequent launches not working, WillTV not working), use the loadfix command.  The default 64kb allocation is sufficient.
+
+```
+loadfix sc2k.exe
+```
+
+If launching the batch file, you must execute a standalone loadfix command first (see issue #3655).  The batch file is needed for the WillTV button to work.
+
+```
+loadfix
+sc2000.bat
+```
 
 [[Top]]
 
