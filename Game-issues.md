@@ -68,7 +68,7 @@
   - [Rocky's Boots](#rockys-boots-1982)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
-  - [SimCity 2000](#foo)
+  - [SimCity 2000](#simcity-2000)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
