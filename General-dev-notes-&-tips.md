@@ -194,23 +194,4 @@ Before a release:
 
 # 6. Releasing a new version
 
-_Note: don't forget to replace `0.80.x` with the actual release version._
-
-1. Test the tentative release for some weeks, update documentation, finalise the release notes, and get translations finished up.
-1. Update the ["Deploy website" GitHub workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9) so it points to the new release branch `release/0.80.x`. 
-1. Create a new release branch off main `release/0.80.x` or backport fixes from `main` (if doing a maintenance release).
-1. Update the download URLs on the [Windows](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/windows.md), [Linux](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/linux.md) and [macOS](https://github.com/dosbox-staging/dosbox-staging/blob/main/website/docs/downloads/macos.md) download pages with the new release versions (above), but leave the SHA256 sums empty.
-1. On the release branch, update all metadata on the branch; find them with: `git grep '0..80..0'`
-    - Update the version in `src/winres.rc`
-    - Add the new `<release>` to `contrib/linux/dosbox-staging.metainfo.xml` (date cannot be in the future!)
-1. On the release branch, change the first instance of `--abbrev=4` (or 5) to `--abbrev=0` to keep the release artifact names free from the commit postfix.
-1. On the release branch, create an annotated git-tag `git tag -a v0.80.0 -m "DOSBox Staging 0.80.0 release"` and push it: `git push origin v0.80.0`
-1. Push the branch and check that the binaries are nicely named (when running them, inspect the console output).
-1. Download and unpack the Linux, macOS, and Windows setup ZIP files (which are unnecessarily zipped).
-1. Run them and ensure the package shows the version tag without the commit behind it.
-1. Re-zip the Windows portable ZIP with a parent directory (because the ZIP doesn't contain a directory; look at the 0.79.1 release ZIP for an example).
-1. Run `sha256sum` against all the tentative release packages, and update the Windows, Linux, and macOS download pages with the SHA256 checksums.
-1. On GitHub, create a new release from the releases area of GitHub using the existing tag, and drag the binaries onto the release.
-1. Deploy the current and dev preview websites manually (more info in [DOCUMENTATION.md](https://github.com/dosbox-staging/dosbox-staging/blob/main/DOCUMENTATION.md)):
-    - Run the ["Deploy website" GitHub workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9) with the default parameters to deploy the _current website_ (that includes the release notes and the updated download pages). Double-check that the "Branch to deploy the website from" contains the name of the new release branch.
-    - Run the ["Deploy website" GitHub workflow](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/deploy-website.yml#L9) again to deploy the _dev preview_ page off `main` (which is now identical to the release branch): use `main` as the source branch and enter `dev` for the deploy path prefix.
+See the [Release process](https://github.com/dosbox-staging/dosbox-staging/wiki/Release-process) page.
