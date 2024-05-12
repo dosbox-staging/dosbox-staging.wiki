@@ -247,7 +247,7 @@ the RC to the public.
 
 6. At least double-check the SHA256 hashes of the downloaded artifacts against the hashes on the website. Ideally, also quickly smoke test the releases one more time.
 
-7. If all is fine, deploy the _main_ website off the `release/0.81.x` branch, then announce the release. Time to open a beer or something :)
+7. If all is fine, deploy the _main_ website off the `release/0.81.x` branch, then announce the release. Time to open a beer or something 🥳 🍻 
 
 
 ### Post-release actions
@@ -281,14 +281,11 @@ Sometimes mistakes happen, in which case you might want to delete the newly crea
 
 ## Create further release candidates (optional)
 
-To gain more confidence in the bug and regression fixes made after releasing
-the RC, further public release candidates might be necessary. To release a new
-RC:
+To gain more confidence in the bug and regression fixes made after releasing the RC, further public release candidates might be necessary. To release a new RC:
 
 1. **Backport the fixes** merged to `main` since the RC was released into the release branch. We usually do this via cherry-picking.
 
-2. **Repeat the RC process:** Perform the steps in the [Creating a release candidate]() section, starting
-from the [Tag the release candidate]() subsection.
+2. **Repeat the RC process:** Perform the steps in the [Creating a release candidate]() section, starting from the [Tag the release candidate]() subsection.
 
 
 ## Create the final release
@@ -327,12 +324,14 @@ from the [Tag the release candidate]() subsection.
     
     Wait a few minutes until the new website becomes online (this can take up to half an hour if GitHub is under load). Confirm that the website looks as it should.
 
-7. **Double-check the new release packages** by downloading all of them and, ideally, quickly smoke-testing them one last time.
+7. **Forward port the Linux release metadata XML** to the `main` branch ([contrib/linux/dosbox-staging.metainfo.xml](https://github.com/dosbox-staging/dosbox-staging/blob/main/contrib/linux/dosbox-staging.metainfo.xml)).
 
-8. **Announce the release** via the usual channels. Congratulations, you're done! :tada:
+8. **Double-check the new release packages** by downloading all of them and, ideally, quickly smoke-testing them one last time.
+
+9. **Announce the release** via the usual channels. Congratulations, you've made it! :tada:
 
 
 ## Create a patch release (optional)
 
-TODO
+Basically the same process as [creating a patch release](#create-a-patch-release-optional).
 
