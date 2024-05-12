@@ -35,9 +35,9 @@ An inventory of tools used by the DOSBox Staging Team and community.
 
 ## Formatting
 
-| Name | Icon | Role | Refs  |
-|---|---|---|---|
-|Clang-format | <img src="https://llvm.org/img/DragonMedium.png" height="27">  | Formats changes per guidelines  |   |
+| Name | Icon | Role |
+|---|---|---|
+|ClangFormat | <img src="https://llvm.org/img/DragonMedium.png" height="27">  | Tool to automatically format C/C++ code |
 
 ## Building
 
