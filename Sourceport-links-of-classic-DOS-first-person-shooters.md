@@ -90,7 +90,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [DXX-Redux](https://dxx-redux.com/)
 * [Chocolate Descent](https://github.com/InsanityBringer/ChocolateDescent/releases)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
-* [Descent Mission Database: Custom Descent Levels](https://www.enspiar.com/dmdb/)
+* [Descent Mission Archive - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/dxma/)
 * [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaigns)
 
 ## Freespace 1 & 2:
