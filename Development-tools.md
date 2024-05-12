@@ -103,7 +103,6 @@ An inventory of tools used by the DOSBox Staging Team and community.
 
 | Name | Icon | Role | Refs  |
 |---|---|---|---|
-| x86-64 | <img src="https://upload.wikimedia.org/wikipedia/en/1/1a/AMD64_Logo.svg" height="27"> | Primary development and test platform  |   |
+| x86-64 | <img src="https://en.wikipedia.org/wiki/X86-64#/media/File:AMD64_Logo.svg" height="27"> | Primary development and test platform  |   |
 | Raspberry Pi  | <img src="https://elinux.org/images/c/cb/Raspberry_Pi_Logo.svg" height="27">  | Runtime test environment for ARM and OpenGLES |   |
-OSes such as Windows XP  |   |
 | PPC-32 | <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/PowerPC_logo.svg" height="27">  | Runtime test environment for big-endian branches  |   |
