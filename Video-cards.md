@@ -80,7 +80,7 @@ The company's original product was the **Voodoo Graphics**, an add-in card that 
 ## 3dfx configuration
 
 ```ini
-[pci]
+[voodoo]
 voodoo      = 12mb
 voodoo_perf = 1
 ```
