@@ -34,6 +34,7 @@
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [Future Wars](#future-wars)
+  - [Ghostbusters II](#ghostbusters-ii)
   - [Gold of the Aztecs, The](#gold-of-the-aztecs-the)
   - [GTA/GTA "London"](#gta)
   - [Hammer of the Gods](#hammer-of-the-gods)
@@ -720,6 +721,19 @@ vmem_delay = on
 [cpu]
 cycles = 1000
 ```
+
+[[Top]]
+
+---
+
+## Ghostbusters II
+
+The game freezing when using the SoundBlaster is a bug in the actual game, not DOSBox. It has this behaviour on a real DOS machine with SB, too. 
+
+To fix this bug, hexedit `GB.EXE`, search for `0B C9 75 FC` (offset `0xC6BF` for me) and replace with `0B C9 75 F8`. Repeat this for `SHELL.EXE` (offset `0x9391`).
+
+If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
+[Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
 
 [[Top]]
 
