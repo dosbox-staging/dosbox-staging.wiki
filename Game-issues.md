@@ -732,6 +732,8 @@ The game freezing when using the SoundBlaster is a bug in the actual game, not D
 
 To fix this bug, hexedit `GB.EXE`, search for `0B C9 75 FC` (offset `0xC6BF`) and replace with `0B C9 75 F8`. Repeat this for `SHELL.EXE` (offset `0x9391`).
 
+In-game dialog also sounds better with less static when patched and `sbtype` is `sb16`.
+
 If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
 [Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
 
