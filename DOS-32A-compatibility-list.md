@@ -73,7 +73,7 @@ If the above archive.org download link no longer works, you can also download **
 | Dreams to Reality | CD | `dos4gw.exe` | ✔️ |
 | Duke Nukem 3D | CD | `duke3d.exe` | ❌ | Crash if General MIDI selected. Disable MIDI, pick SB16/GUS or don't use DOS/32A |
 | Dungeon Keeper | CD/GoG | `dos4gw.exe` | ✔️ |
-| Dunkel Schatten 2 | CD | `dos4gw.exe` | ✔️ | 
+| Dunkle Schatten 2 | CD | `dos4gw.exe` | ✔️ | 
 | Earth 2140 | CD | `dos4gw.exe` | ✔️ |
 | Earthworm Jim | CD/GoG | `ewj1.exe` | ✔️ |
 | Earthworm Jim 2 | CD | `ewj2.exe` | ✔️ |
