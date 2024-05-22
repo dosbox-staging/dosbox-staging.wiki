@@ -30,6 +30,7 @@
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
   - [Duke Nukem 3D](#duke-nukem-3d)
+  - [Dunkle Schatten 2](#dunkle-schatten-2)
   - [Elder Scrolls Adventures: Redguard (1998)](#elder-scrolls-adventures-redguard-1998)
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fifa 96](#fifa-96)
@@ -624,6 +625,17 @@ Note: This applies to all versions of Duke Nukem 3D and any subsequent mission p
 3. Press the `u` key on your keyboard to enable mouse aiming.  You will see the following message at the top of the screen: `Mouse Aiming On`. 
 
 * Note: If you press `u` again, you will see the following message at the top of the screen: `Mouse Aiming Off`.
+
+[[Top]]
+
+---
+## Dunkle Schatten 2
+
+### Game hangs at startup and goes no further
+
+*In Dosbox-Staging 0.81.1 and earlier*, Dunkle Schatten 2 does not run **at all** due to [this issue](https://github.com/dosbox-staging/dosbox-staging/commit/201950e3111afcb7a3fda1e1e606e911de598798).
+
+In order to play Dunkle Schatten 2, you will need to run the game in **Dosbox-Staging 0.82 or later**.
 
 [[Top]]
 
