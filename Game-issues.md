@@ -15,6 +15,7 @@
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
   - [Alpha Storm](#alpha-storm)
+  - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
   - [Blood](#blood)
@@ -299,6 +300,19 @@ To go up the ramps, you must press the `Shift` key to run.
 Should you have a black screen instead of the intro video (the sound still plays fine, though), you'll have to rely on a small utility to get it back. As always thanks to @ripsaw8080 for providing such fix. Get it from [that page](https://www.vogons.org/viewtopic.php?p=299150#p299150).
 
 **Note**: there's another fix available coded by a user from [old-games.ru](https://www.old-games.ru) named Werta. It's a Windows tool automatically patching a bunch of the game files.
+
+[[Top]]
+
+---
+## Around the World - Christmas (1999)
+
+### Fixing the static noise produced by sound effects
+
+Around the World - Christmas (1999) produces a burst of static during gameplay every time one of the sound effects triggers.
+
+To fix this issue, run Around the World - Christmas (1999) with the following command:
+
+`loadfix -25 XATW.EXE`
 
 [[Top]]
 
