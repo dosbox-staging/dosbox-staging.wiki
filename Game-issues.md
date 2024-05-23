@@ -37,6 +37,7 @@
   - [Flashback](#flashback)
   - [Future Wars](#future-wars)
   - [Ghostbusters II](#ghostbusters-ii)
+  - [Gods](#gods)
   - [Gold of the Aztecs, The](#gold-of-the-aztecs-the)
   - [GTA/GTA "London"](#gta)
   - [Hammer of the Gods](#hammer-of-the-gods)
@@ -762,6 +763,16 @@ In-game dialog also sounds better with less static when patched and `sbtype` is 
 
 If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
 [Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
+
+[[Top]]
+
+---
+
+## Gods
+
+To fix the game getting stuck at the intro screen, run Gods with the following command:
+
+`loadfix GODS.EXE`
 
 [[Top]]
 
