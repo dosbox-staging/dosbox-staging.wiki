@@ -332,7 +332,7 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 ### Flight Shop Addon fails to install in Windows 3.1
 
-1. Outside of Dosbox-Staging, set `allow_write_protected_files = false` in `dosbox-staging.conf` which allows the installer to remove several files during the installation process and to complete the game installation as normal.
+1. Outside of Dosbox-Staging, set `allow_write_protected_files = false` in `dosbox-staging.conf` which allows the installer to complete the game installation as normal.
 2. Open Dosbox-Staging.
 3. Install Microsoft Flight Simulator 5 which can be done from DOS or Windows 3.1.
 4. Install the Flight Shop Addon in Windows 3.1 **only**.
