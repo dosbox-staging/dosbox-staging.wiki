@@ -17,6 +17,7 @@
   - [Alpha Storm](#alpha-storm)
   - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
+  - [BAO Flight Simulator - Flight Shop Addon](#bao-flight-simulator---flight-shop-addon)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
   - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
@@ -322,6 +323,19 @@ To fix this issue, run Around the World - Christmas (1999) with the following co
 ## Atlantis: The Lost Tales
 
 The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]), the game cursor will barely move. Thanks to @ripsaw8080, there's a fine workaround. Everything you need, including a thorough explanation, can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+
+[[Top]]
+
+---
+
+## BAO Flight Simulator - Flight Shop Addon
+
+### Flight Shop Addon fails to install in Windows 3.1
+
+1. Outside of Dosbox-Staging, set `allow_write_protected_files = false` in `dosbox-staging.conf` which allows the installer to remove several files during the installation process and to complete the game installation as normal.
+2. Open Dosbox-Staging.
+3. Install Microsoft Flight Simulator 5 which can be done from DOS or Windows 3.1.
+4. Install the Flight Shop Addon in Windows 3.1 **only**.
 
 [[Top]]
 
