@@ -74,6 +74,7 @@
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [SimCity 2000](#simcity-2000)
+  - [SFPD Homicide](#sfpd-homicide)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
@@ -1721,6 +1722,20 @@ If launching the batch file, you must execute a standalone loadfix command first
 loadfix
 sc2000.bat
 ```
+
+[[Top]]
+
+---
+
+## SFPD Homicide
+
+Game menus become increasing slow to navigate as the game progresses to the point it starts to reach unplayability.
+
+Go to game directory and open file `SFPD.INI` and edit value `Wing` from `0` to `1`. This will enable game's internal WinG acceleration support which will make rendering game menus 20x faster.
+
+WinG must be installed in order for this to work and can be downloaded from here:
+
+[wing10.zip](https://github.com/dosbox-staging/dosbox-staging/files/15445689/wing10.zip)
 
 [[Top]]
 
