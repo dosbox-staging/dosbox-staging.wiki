@@ -1733,7 +1733,7 @@ Game menus become increasing slow to navigate as the game progresses to the poin
 
 Go to game directory and open file `SFPD.INI` and edit value `Wing` from `0` to `1`. This will enable game's internal WinG acceleration support which will make rendering game menus 20x faster.
 
-WinG must be installed in order for this to work and can be downloaded from here:
+[WinG](https://en.wikipedia.org/wiki/WinG) must be installed in order for this to work and can be downloaded from here:
 
 [wing10.zip](https://github.com/dosbox-staging/dosbox-staging/files/15445689/wing10.zip)
 
