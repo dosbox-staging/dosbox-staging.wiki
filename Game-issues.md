@@ -1729,7 +1729,7 @@ sc2000.bat
 
 ## SFPD Homicide
 
-Game menus become increasing slow to navigate as the game progresses to the point it starts to reach unplayability.
+Game menus become increasingly slow to navigate as the game progresses to the point it starts to reach unplayability.
 
 Go to game directory and open file `SFPD.INI` and edit value `Wing` from `0` to `1`. This will enable game's internal WinG acceleration support which will make rendering game menus 20x faster.
 
