@@ -32,6 +32,7 @@
   - [Duke Nukem 2](#Duke-Nukem-2)
   - [Duke Nukem 3D](#duke-nukem-3d)
   - [Dunkle Schatten 2](#dunkle-schatten-2)
+  - [Eddy and Co (1995)](#eddy-and-co-1995)
   - [Elder Scrolls Adventures: Redguard (1998)](#elder-scrolls-adventures-redguard-1998)
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fifa 96](#fifa-96)
@@ -652,6 +653,20 @@ Note: This applies to all versions of Duke Nukem 3D and any subsequent mission p
 *In Dosbox-Staging 0.81.1 and earlier*, Dunkle Schatten 2 does not run **at all** due to [this issue](https://github.com/dosbox-staging/dosbox-staging/commit/201950e3111afcb7a3fda1e1e606e911de598798).
 
 In order to play Dunkle Schatten 2, you will need to run the game in **Dosbox-Staging 0.82 or later**.
+
+[[Top]]
+
+---
+
+## Eddy and Co (1995)
+
+To run Eddy and Co with functioning sound, use the minimal config below:
+
+```ini
+[cpu]
+core = normal
+cycles = 8000
+```
 
 [[Top]]
 
