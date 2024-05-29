@@ -13,6 +13,8 @@
 - [Eric the Unready](#eric-the-unready)
 - [FastTracker II](#fasttracker-ii)
 - [Knights of Xentar](#knights-of-xentar)
+- [Mega Man 1 (DOS Game)](#mega-man-1-dos-game)
+- [Mega Man 3 (DOS Game)](#mega-man-3-dos-game)
 - [Might & Magic 4-5, World of Xeen](#might--magic-4-5-world-of-xeen)
 - [Settlers & Settlers II](#settlers--settlers-ii)
 - [Shannara](#shannara)
@@ -100,6 +102,49 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 [sdl]
 sensitivity = 50, 100
 ```
+
+---
+
+### Mega Man 1 (DOS Game)
+
+**Note: These are the controls for the DOS game called Mega Man 1, not the NES / Famicom game.**
+
+```
+F1  = Speed Game Up
+F2  = Slow Game Down
+F9  = Toggle to pause and resume gameplay.
+F10 = Exit to DOS
+Esc = Display Weapons Select Menu
+P, D, S, or V = selects one of your weapons in the Weapons Select Menu.
+Left = Move Left
+Right = Move Right
+Up = Move Up (on Ladders)
+Down = Move Down (on Ladders)
+Space = Start Game (at the Title Screen) / Fire Your Weapon (In-Game)
+J   =  Jump
+```
+
+---
+
+### Mega Man 3 (DOS Game)
+
+**Note: These are the controls for the DOS game called Mega Man 3, not the NES / Famicom game.**
+
+```
+F1  = Speed Game Up
+F2  = Slow Game Down
+F9  = Toggle to pause and resume gameplay.
+F10 = Exit to DOS
+Esc = Display Weapons Select Menu
+P, D, S, or V = selects one of your weapons in the Weapons Select Menu.
+Left = Move Left
+Right = Move Right
+Up = Move Up (on Ladders)
+Down = Move Down (on Ladders)
+Space = Start Game (at the Title Screen) / Fire Your Weapon (In-Game)
+J   =  Jump
+```
+
 
 ---
 ### Might & Magic 4-5, World of Xeen
