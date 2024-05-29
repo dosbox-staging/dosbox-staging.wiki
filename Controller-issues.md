@@ -18,6 +18,7 @@
 - [Shannara](#shannara)
 - [Ultima Underworld I & II](#ultima-underworld-i--ii)
 - [Ultimate Doom](#ultimate-doom)
+- [X-men: Madness in Murderworld](#x-men-madness-in-murderworld)
 
 </details>
 
@@ -190,6 +191,16 @@ Or dampen it by 50% but still invert it with 100,-50:
 `mousectl dos -sx 100`
 
 `mousectl dos -sy -50`
+
+[[Top]]
+
+---
+
+### X-Men: Madness in Murderworld
+
+**Number pad keys** `1` ,`3`, `7`, and `9` are used for attacks.
+
+The number pad keys are located on your keyboard to the right of the `Page Up` and `Page Down` keys.
 
 [[Top]]
 
