@@ -45,7 +45,7 @@ DOSBox strives to emulate the original hardware as closely as possible, which ca
 
 1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, TextEdit, Nano, Vim, or Vi.
 
-2. Scroll to **line 328** where you will find the `mouse_sensitivity` setting. `100` is the default mouse sensitivity value for Dosbox-Staging.
+2. Locate the `mouse_sensitivity` setting. `100` is the default mouse sensitivity value for Dosbox-Staging.
 
 3. Increase or decrease the value accordingly.
 
@@ -55,16 +55,20 @@ DOSBox strives to emulate the original hardware as closely as possible, which ca
 
 1. Open `dosbox-staging.conf` in a text editor, such as Notepad, Notepad++, TextEdit, Nano, Vim, or Vi.
 
-2. Scroll to **line 329** where you will find the `mouse_raw_input` setting. `false` is the default value for this setting.
+2. Locate the `mouse_raw_input` setting. `false` is the default value for this setting.
 
 3. Change the value from `false` to **`true`**.
 
 4. Save your changes and close `dosbox-staging.conf`.
 
+[[Top]]
+
 ---
 ### Azrael's Tear
 
 The mouse pointer jumps two pixels at a time when moved vertically. There is no workaround for this, but luckily it doesn't affect the gameplay at all.
+
+[[Top]]
 
 ---
 ### Bedlam
@@ -76,6 +80,8 @@ The mouse pointer movement becomes very laggy and "sticky" when using a cycles s
 cycles = fixed 10000
 ```
 
+[[Top]]
+
 ---
 ### Eric the Unready
 
@@ -86,12 +92,16 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 sensitivity = 50, 100
 ```
 
+[[Top]]
+
 ---
 ### FastTracker II
 
 The mouse needs to be moved with a certain minimum speed for the movement to be registered rightwards or downwards. You need to stay above this threshold to maintain a smooth continuous movement, otherwise you'll get a "stuck" mouse pointer or a weird "start/stop" behaviour once the speed falls below the threshold.
 
 The issue is not present when moving the pointer leftwards or upwards.
+
+[[Top]]
 
 ---
 ### Knights of Xentar
@@ -102,6 +112,8 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 [sdl]
 sensitivity = 50, 100
 ```
+
+[[Top]]
 
 ---
 
@@ -124,6 +136,8 @@ Space = Start Game (at the Title Screen) / Fire Your Weapon (In-Game)
 J   =  Jump
 ```
 
+[[Top]]
+
 ---
 
 ### Mega Man 3 (DOS Game)
@@ -145,6 +159,7 @@ Space = Start Game (at the Title Screen) / Fire Your Weapon (In-Game)
 J   =  Jump
 ```
 
+[[Top]]
 
 ---
 ### Might & Magic 4-5, World of Xeen
@@ -156,10 +171,14 @@ The mouse pointer has a tendency to disappear in some menu screens in the upper 
 cycles = fixed 20000
 ```
 
+[[Top]]
+
 ---
 ### Settlers & Settlers II
 
 _The Settlers_ and _The Settlers II: Gold_ can now be played by two human players on a _single_ computer, each controlling the game with their own mouse. See [here](Dual-Mouse-Gaming) for details.
+
+[[Top]]
 
 ---
 ### Shannara
@@ -170,6 +189,8 @@ The mouse movement is about twice as sensitive horizontally than vertically. The
 [sdl]
 sensitivity = 50, 100
 ```
+
+[[Top]]
 
 ---
 ### Ultima Underworld I & II
@@ -183,6 +204,8 @@ It's possible to achieve better-than-hardware mouse behaviour with the below set
 mouse_raw_input = off
 mouse_sensitivity = 150
 ```
+
+[[Top]]
 
 ---
 ### Ultimate Doom
