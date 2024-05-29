@@ -20,7 +20,7 @@
 - [Shannara](#shannara)
 - [Ultima Underworld I & II](#ultima-underworld-i--ii)
 - [Ultimate Doom](#ultimate-doom)
-- [X-men: Madness in Murderworld](#x-men-madness-in-murderworld)
+- [X-Men: Madness in Murderworld](#x-men-madness-in-murderworld)
 
 </details>
 
