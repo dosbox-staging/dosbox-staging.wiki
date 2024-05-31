@@ -708,7 +708,7 @@ TODO
 [mixer]
 reverb = medium
 chorus = normal
-crossfeed = 60
+crossfeed = strong
 
 [sblaster]
 oplmode = cms
