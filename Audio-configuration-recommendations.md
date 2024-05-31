@@ -691,7 +691,7 @@ chorus = normal
 
 ```ini
 [sblaster]
-oplmode = cms
+cms = on
 
 [mixer]
 reverb = medium
@@ -711,7 +711,7 @@ chorus = normal
 crossfeed = strong
 
 [sblaster]
-oplmode = cms
+cms = on
 ```
 
 ## Times of Lore
