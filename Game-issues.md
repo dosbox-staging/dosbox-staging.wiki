@@ -164,7 +164,7 @@ Also, have a look at the game-specific config recommendations on this page.
 
 # Game is choppy in full screen mode
 
-If you run your games in full screen mode and discover that the video is choppy, open `dosbox-staging.conf` and set `glshader = none`. 
+If you run your games in full screen mode and discover that the video is choppy, open `dosbox-staging.conf` and set either `glshader = none` or `glshader = sharp`. 
 
 [[Top]]
 
