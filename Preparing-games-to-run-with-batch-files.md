@@ -3599,7 +3599,7 @@ vmem_delay = 10000
 dos_rate = 60
 c:
 cd e_teddy2
-LOADFIX teddy.exe
+loadfix teddy.exe
 ```
 
 `cycles = 100000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 100,000 CPU Cycles per millisecond.
