@@ -3591,11 +3591,12 @@ noah3dos.exe
 
 [Teddybear's Revenge by Eclipse - Download Link](https://files.scene.org/get/parties/1996/saturne96a/in64/e_teddy2.zip)
 
-Create a .bat file containing the following settings:
+Open `dosbox-staging.conf` and set `vmem_delay = 10000`, which sets video memory access delay emulation to 10,0000 nanoseconds.  This setting cannot be changed from the command line or in a .bat file.
+
+Create a .bat file containing the following settings and run the .bat file while in Dosbox-Staging:
 
 ```
 cycles = 100000
-vmem_delay = 10000
 dos_rate = 60
 c:
 cd e_teddy2
@@ -3603,8 +3604,6 @@ loadfix teddy.exe
 ```
 
 `cycles = 100000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 100,000 CPU Cycles per millisecond.
-
-`vmem_delay = 10000` sets video memory access delay emulation to a number measured in nanoseconds, in this case 10,000 nanoseconds.
 
 `dos_rate = 60` sets the emulated video mode's frame rate to 60 Hertz (Hz).  (Note: Setting the `dos_rate` is optional).
 
