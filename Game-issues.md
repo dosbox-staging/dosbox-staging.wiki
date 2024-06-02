@@ -6,6 +6,7 @@
 - [64-bit builds](#64-bit-builds)
 - [Crash during setup](#crash-during-setup)
 - [Game is too slow or fast](#game-is-too-slow-or-fast)
+- [Game is choppy in full screen mode](#game-is-choppy-in-full-screen-mode)
 - [Games with unexpected behaviour](#games-with-unexpected-behaviour)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Screen flickering](#screen-flickering)
@@ -156,6 +157,14 @@ game](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#find
 to set period-accurate cycles values for a given CPU.
 
 Also, have a look at the game-specific config recommendations on this page.
+
+[[Top]]
+
+---
+
+# Game is choppy in full screen mode
+
+If you run your games in full screen mode and discover that the video is choppy, open `dosbox-staging.conf` and set `glshader = none`. 
 
 [[Top]]
 
