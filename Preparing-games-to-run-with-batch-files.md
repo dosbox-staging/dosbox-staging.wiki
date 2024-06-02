@@ -126,6 +126,7 @@
   - [Strife: Quest for the Sigil (1996)](#strife-quest-for-the-sigil-1996)
   - [Supaplex](#supaplex)
   - [Super 3D Noah's Ark](#super-3d-noahs-ark)
+  - [Teddybear's Revenge by Eclipse (Demoscene)](#teddybears-revenge-by-eclipse-demoscene)
   - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tyrian 2000](#tyrian-2000)
@@ -3583,6 +3584,35 @@ noah3dos.exe
 `cd noah3d` switches to the Super 3D Noah's Ark game folder.
 
 `noah3dos.exe` runs the DOS version of Super 3D Noah's Ark itself. 
+
+## Teddybear's Revenge by Eclipse (Demoscene)
+
+[What Is Demoscene? (Wikipedia Article)](https://en.wikipedia.org/wiki/Demoscene)
+
+[Teddybear's Revenge by Eclipse - Download Link](https://files.scene.org/get/parties/1996/saturne96a/in64/e_teddy2.zip)
+
+Create a .bat file containing the following settings:
+
+```
+cycles = 100000
+vmem_delay = 10000
+dos_rate = 60
+c:
+cd e_teddy2
+LOADFIX teddy.exe
+```
+
+`cycles = 100000` sets the number of instructions Dosbox-Staging tries to emulate each millisecond, in this case 100,000 CPU Cycles per millisecond.
+
+`vmem_delay = 10000` sets video memory access delay emulation to a number measured in nanoseconds, in this case 10,000 nanoseconds.
+
+`dos_rate = 60` sets the emulated video mode's frame rate to 60 Hertz (Hz).  (Note: Setting the `dos_rate` is optional).
+
+`c:` changes to the C drive.
+
+`cd e_teddy2` switches to the Teddybear's Revenge directory.
+
+`loadfix teddy.exe` runs Teddybear's Revenge itself and prevents the demo from freezing.
 
 ## The Elder Scrolls: Arena
 
