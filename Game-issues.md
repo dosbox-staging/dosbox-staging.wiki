@@ -708,9 +708,9 @@ umb = false
 
 The MT-32 driver of early Legend Entertainment games does weird things to the MPU-401 MIDI interface, which results in tempo fluctuations in the MT-32 music under DOSBox (the music slows down or speeds up occasionally).
 
-The fix is to run the **LEGMPU.COM **utility before starting the game: [LEGMPU.zip](https://github.com/user-attachments/files/15544342/LEGMPU.zip)
+The fix is to run the **LEGMPU.COM** utility before starting the game. Unzip this into your Eric the Unready installation folder on the emulated C drive (typically **ERIC**): [LEGMPU.zip](https://github.com/user-attachments/files/15544342/LEGMPU.zip)
 
-You must use at least 10,000 cycles for the fix to be effective.
+You must use _at least_ 10,000 cycles for the fix to be effective.
 
 **LEGMPU.COM** can be used to fix MT-32 music in all early Legend Entertainment games (e.g., Spellcasting 101, Gateway, etc.)
 
