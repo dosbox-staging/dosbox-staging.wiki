@@ -35,6 +35,7 @@
   - [Dunkle Schatten 2](#dunkle-schatten-2)
   - [Eddy and Co (1995)](#eddy-and-co-1995)
   - [Elder Scrolls Adventures: Redguard (1998)](#elder-scrolls-adventures-redguard-1998)
+  - [Eric the Unready](#eric-the-unready)
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
@@ -697,6 +698,37 @@ cycles = 120000
 xms = false
 ems = false
 umb = false
+```
+
+[[Top]]
+
+---
+
+## Eric the Unready
+
+The MT-32 driver of early Legend Entertainment games does weird things to the MPU-401 MIDI interface, which results in tempo fluctuations in the MT-32 music under DOSBox (the music slows down or speeds up occasionally).
+
+The fix is to run the **LEGMPU.COM **utility before starting the game: [LEGMPU.zip](https://github.com/user-attachments/files/15544342/LEGMPU.zip)
+
+You must use at least 10,000 cycles for the fix to be effective.
+
+**LEGMPU.COM** can be used to fix MT-32 music in all early Legend Entertainment games (e.g., Spellcasting 101, Gateway, etc.)
+
+Example full config:
+
+```ini
+[cpu]
+cpu_cycles = 10000
+
+[midi]
+mididevice = mt32
+
+[autoexec]
+imgmount d cd/eric.cue -t iso
+c:
+cd ERIC
+LEGMPU
+ERIC XGA XMOUSE BLASTER 7 220 MT32 2 330
 ```
 
 [[Top]]
