@@ -712,7 +712,7 @@ The fix is to run the **LEGMPU.COM** utility before starting the game. Unzip thi
 
 You must use _at least_ 10,000 cycles for the fix to be effective.
 
-**LEGMPU.COM** can be used to fix MT-32 music in all early Legend Entertainment games (e.g., Spellcasting 101, Gateway, etc.)
+**LEGMPU.COM** can be used to fix the MT-32 music in all early Legend Entertainment titles (e.g., Spellcasting 101, Gateway, etc.)
 
 Example full config:
 
