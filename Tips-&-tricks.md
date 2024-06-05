@@ -9,7 +9,6 @@
 - [Don't Run the DOS Ports of MAME: Run MAME for Your Host OS Instead](#dont-run-the-dos-ports-of-mame-run-mame-for-your-host-os-instead)
 - [Patching Games](#patching-games)
 - [Playing Tracker Music Files with FastTracker 2](#playing-tracker-music-files-with-fasttracker-2)
-- [Quake 1 - Enabling Mouselook](#quake-1---enabling-mouselook)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
 - [Star Wars: Dark Forces' CD Check - GOG Release](#star-wars-dark-forces-cd-check---gog-release)
@@ -549,23 +548,6 @@ Drag your Doom Engine-based IWAD onto the running Omniscient program's window an
 * To stop playing the song, click on the `Stop` button.
 
 * To exit FastTracker 2, press `Esc` on your keyboard and click on `Yes`.
-
-[[Top]]
-
----
-# Quake 1 - Enabling Mouselook
-
-Note: Mouselook is **not** enabled by default in Quake 1 and also **cannot** be enabled via the game menu.
-
-In order to enable mouselook, you must follow the instructions below:
-
-1) In your Quake 1 installation, open the `ID1` folder. (For example: `c:\quake\ID1`).
-
-2) In your `ID1` folder, create a new text file and rename it to `autoexec.cfg`.
-
-3) Open `autoexec.cfg` in a text editor (such as Notepad, Notepad++, Nano, Vim, etc).
-
-4) Type the cvar `+mlook` and save the file.
 
 [[Top]]
 
