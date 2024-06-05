@@ -8,6 +8,7 @@
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
 - [Don't Run the DOS Ports of MAME: Run MAME for Your Host OS Instead](#dont-run-the-dos-ports-of-mame-run-mame-for-your-host-os-instead)
 - [Patching Games](#patching-games)
+- [Playing Tracker Music Files with FastTracker 2](#playing-tracker-music-files-with-fasttracker-2)
 - [Quake 1 - Enabling Mouselook](#quake-1---enabling-mouselook)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
@@ -525,6 +526,29 @@ Omniscient: Another Program that Can Unofficially Patch Doom, Heretic, Hexen 1, 
 * [Omniscient - Official Doomworld Thread]
 
 Drag your Doom Engine-based IWAD onto the running Omniscient program's window and patch accordingly.
+
+[[Top]]
+
+---
+# Playing Tracker Music Files with FastTracker 2
+
+1. Go to https://16-bits.org/other.php, download `FT212.ZIP`, and extract its contents to a folder named `FT212` in your mounted C drive.
+
+* [What Are Tracker Music Files? - (Wikipedia Article)](https://en.wikipedia.org/wiki/Module_file)
+
+* [Mod Archive - One of the World's Largest Collections of Tracker Music Files](https://modarchive.org/) 
+
+2. Open Dosbox-Staging, navigate to your `FT212` folder, and run `FT2.EXE`.
+
+3. In FastTracker 2, click on the `Disk Op.` button. 
+
+4. In the upper left-hand corner of the screen, click on the `..\` button to navigate to the folder containing your tracker music files in your mounted C drive.
+
+5. Click on a tracker music file (`.MOD`, `.XM`, `.S3M` files etc), then click on the `Play sng.` button.  
+
+* To stop playing the song, click on the `Stop` button.
+
+* To exit FastTracker 2, press `Esc` on your keyboard and click on `Yes`.
 
 [[Top]]
 
