@@ -11,7 +11,6 @@
 - [Playing Tracker Music Files with FastTracker 2](#playing-tracker-music-files-with-fasttracker-2)
 - [Raspberry Pi](#raspberry-pi)
 - [Shortcuts](#shortcuts)
-- [Star Wars: Dark Forces' CD Check - GOG Release](#star-wars-dark-forces-cd-check---gog-release)
 - [Using `touch` for Patchers That Require Specific Timestamps](#Using-Touch-for-Patchers-That-Require-Specific-Timestamps)
 - [Prevent macOS from intercepting DOS keystrokes](#prevent-macos-from-intercepting-dos-keystrokes)
 - [Force Touch Bar or media keys to operate as function keys when using DOSBox Staging on macOS](#force-touch-bar-or-media-keys-to-operate-as-function-keys-when-using-dosbox-staging-on-macos)
@@ -603,49 +602,6 @@ You can **change disk** with: Control + F4
 
 ---
 
-# Star Wars: Dark Forces' CD Check - GOG Release
-
-Now you are probably wondering, "Why not just use a Dark Forces disc image and imgmount that, instead?" Unfortunately, **GOG does not provide a Dark Forces disc image with this game's offline installer.** Mounting the Dark Forces game folder as a cdrom allows you to bypass the CD check without having a proper disc image on hand to imgmount in Dosbox Staging.
-
-Assuming your mountpoint in Dosbox Staging for all your DOS games is `mount c c:\dosgames` and the Dark Forces' game directory itself is `c:\dosgames\dark`:
-
-1) In `c:\dosgames\dark`, create a file called `DRIVE.ID` and open it in a text editor.  Type a **single uppercase letter D** in the file and save the file.  Also make sure that you open file `DRIVE.CD` from the same folder in a text editor, add a **single uppercase letter D** to it, and save that file as well.
-2) In Dosbox Staging, mount your Dark Forces folder **itself** as a **cdrom** with drive letter **D** (either lowercase or uppercase) with the following command: 
-
-* `mount d c:\dosgames\dark -t cdrom`
-
-**Note:** You will see a warning message from Dosbox Staging, saying that mounting folders as cdroms has limited support. This warning message is normal, but you will still bypass the CD check regardless, provided that you confirmed that you already mounted the dark forces folder as a cdrom **before** you start the game.
-
-* At this point, you should now have the following two mount points successfully created and running:
-
-* `mount c c:\dosgames`
-* `mount d c:\dosgames\dark -t cdrom`
-
-3) While still in Dosbox Staging, go to your C drive, change directory into the darkforces directory, and run `DARK.EXE`, the executable for Dark Forces.
-
-4) `DARK.EXE` will display an error message, saying that it cannot find the CD and that you must press the `Space` key to scan for the CD drive.
-
-5) Press the `Space` key and `DARK.EXE` will then scan for the CD, finding it mounted as the D Drive that you just mounted previously.
-
-6) Dark Forces will then load as normal, first displaying the LucasArts logo.
-
-7) When you play this game in the future, make sure you mount the `dark` folder as a cdrom before running the game in order to bypass the CD Check.
-
-For example, create a .BAT file with the following commands included (assuming you already have dosgames mounted as your emulated C drive in your `dosbox.conf` autoexec section):
-
-```
-z:
-mount d c:\dosgames\dark -t cdrom
-c:
-cd dark
-dark.exe
-```
-
-**Essentially, the Dark Forces folder is mounted twice: First as the emulated C drive and second as the emulated CD drive with drive letter D to bypass the CD Check.**  You can still access all your other DOS games (if any) in your emulated C drive without issues.
-
-[[Top]]
-
----
 # Using `touch` for Patchers That Require Specific Timestamps
 
 ## Hexen: Beyond Heretic 1.0 to 1.1
