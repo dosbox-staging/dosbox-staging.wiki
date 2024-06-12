@@ -4,6 +4,8 @@ This page is a collection of tips and learning materials to get started with DOS
 
 Learning at least the fundamentals of DOS programming is not only useful for writing new DOS programs. If you want to troubleshoot, debug, or reverse engineer old DOS programs, you need to be able to read x86 assembly code and be familiar with the BIOS interrupts at the very minimum.
 
+Once you're fluent in x86 assembly, the other big learning area is becoming familiar with the workings of various graphics and audio adapters at the register level. Most DOS games and demos program to the bare metal, without any driver or API between the DOS program and the hardware.  In the '90s, various audio middleware started appearing that simplified this task at least on the audio front (e.g., the Miles Sound System), but graphics programming has 99.9% of the time been been accomplished by hitting the VGA hardware directly at the lowest possible level.
+
 ## Learning x86 assembly
 
 Most modern x86 assembly learning materials are not relevant to DOS and are way more complicated than need to be. It's best to use assembly books and tutorials written before 2000.
@@ -11,8 +13,6 @@ Most modern x86 assembly learning materials are not relevant to DOS and are way 
 While you're still a beginner, ignore protected mode completely and just focus on the 8086 stuff. After you've got the basics down, you'll only need to familiarise yourself with the more common 386 instructions and the extended 32-bit registers to understand real-mode programs.
 
 The overwhelming majority of DOS programs only use 386 instruction set at most, and outside of scientific and engineering software and perhaps a few late DOS era flight simulators and Quake, the FPU is not used by DOS programs at all.
-
-Once you're fluent in x86 assembly, the other big learning area is becoming familiar with the workings of various graphics and audio adapters at the register level. Most DOS games and demos program to the bare metal, without any driver or API between the DOS program and the hardware.  In the '90s, various audio middleware started appearing that simplified this task at least on the audio front (e.g., the Miles Sound System), but graphics programming has 99.9% of the time been been accomplished by hitting the VGA hardware directly at the lowest possible level.
 
 
 ### Suggested study plan for beginners
