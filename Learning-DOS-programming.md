@@ -33,5 +33,5 @@ https://docs.huihoo.com/help-pc/
 
 ### Further learning materials
 
-- [The PC Game Programmer's Encyclopedia](https://www.oocities.org/siliconvalley/2151/pcgpe.html)
+- [The PC Game Programmer's Encyclopedia](http://qzx.com/pc-gpe/)
 - [Assembly Programming Journals](https://mattst88.com/AssemblyProgrammingJournal/issue/1/)
