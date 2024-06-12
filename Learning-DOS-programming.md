@@ -4,7 +4,7 @@ This page is a collection of tips and learning materials to get started with DOS
 
 Learning at least the fundamentals of DOS programming is not only useful for writing new DOS programs. If you want to troubleshoot, debug, or reverse engineer old DOS programs, you need to be able to read x86 assembly code and be familiar with the BIOS interrupts at the very minimum.
 
-Once you're fluent in x86 assembly, the other big learning area is becoming familiar with the workings of various graphics and audio adapters at the register level. Most DOS games and demos program to the bare metal, without any driver or API between the DOS program and the hardware.  In the '90s, various audio middleware started appearing that simplified this task at least on the audio front (e.g., the Miles Sound System), but graphics programming has 99.9% of the time been been accomplished by hitting the VGA hardware directly at the lowest possible level.
+Once you're fluent in x86 assembly, the other big learning area is becoming familiar with the workings of various graphics and audio adapters at the register level. Most DOS games and demos program to the bare metal, without any driver or API between the DOS program and the hardware.  In the '90s, various audio middleware started appearing that simplified this task at least on the audio front (e.g., the Miles Sound System), but graphics programming has 99.9% of the time been accomplished by hitting the VGA hardware directly at the lowest possible level.
 
 ## Learning x86 assembly
 
