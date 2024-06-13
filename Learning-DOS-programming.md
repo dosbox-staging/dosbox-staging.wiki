@@ -35,3 +35,4 @@ https://docs.huihoo.com/help-pc/
 
 - [The PC Game Programmer's Encyclopedia](http://qzx.com/pc-gpe/)
 - [Assembly Programming Journals](https://mattst88.com/AssemblyProgrammingJournal/issue/1/)
+- [Phat Code](https://www.phatcode.net/) – Quality resources for hobbyist and oldskool game and demo programmers
