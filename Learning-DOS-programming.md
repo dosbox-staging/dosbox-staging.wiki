@@ -31,7 +31,7 @@ http://textfiles.com/programming/asmtutor.pro
 5. Refer to the short instruction descriptions in Help-PC as you work on some assembly code. This guide contains opcodes descriptions and timings up to the 486.
 https://docs.huihoo.com/help-pc/
 
-### Further learning materials
+## Further learning materials
 
 - [The PC Game Programmer's Encyclopedia](http://qzx.com/pc-gpe/)
 - [Assembly Programming Journals](https://mattst88.com/AssemblyProgrammingJournal/issue/1/)
