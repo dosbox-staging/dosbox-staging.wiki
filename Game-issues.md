@@ -37,6 +37,7 @@
   - [Elder Scrolls Adventures: Redguard (1998)](#elder-scrolls-adventures-redguard-1998)
   - [Eric the Unready](#eric-the-unready)
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
+  - [Fallout](#fallout)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [Future Wars](#future-wars)
@@ -751,6 +752,14 @@ Note: To configure sound, music, and controls for Exhumed / Powerslave, you must
 
 5. If you previously mapped `A` and `D` to Strafe_Left and Strafe_Right respectively, you will now be able to strafe left and right with the `A` and `D` keys at normal speed and not in slow motion. If you previously mapped Crouch to the `C` key, you will also now be able to crouch normally, as opposed to before, where the game would not register the `C` keypress properly.
 
+
+[[Top]]
+
+---
+
+## Fallout
+
+Background music plays only once and fails to loop unless cycles are fixed and set to 150000 together with the memsize set to 128. Cutscenes can also be stutter sometimes depending on the hardware, changing to the normal core might fix this.
 
 [[Top]]
 
