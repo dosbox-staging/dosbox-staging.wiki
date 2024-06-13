@@ -31,8 +31,17 @@ http://textfiles.com/programming/asmtutor.pro
 5. Refer to the short instruction descriptions in Help-PC as you work on some assembly code. This guide contains opcodes descriptions and timings up to the 486.
 https://docs.huihoo.com/help-pc/
 
+## Video
+
+- [Common BIOS video modes](https://www.minuszerodegrees.net/video/bios_video_modes.htm)
+- [Comprehensive list of all BIOS video modes](https://www.minuszerodegrees.net/video/bios_video_modes.txt)
+- [VESA BIOS Extension 1.2](http://qzx.com/pc-gpe/vesasp12.txt)
+- [VESA BIOS Extension 2.0](https://github.com/nathanpeck/euphoria/blob/master/Compression/Vbe20.txt)
+
 ## Further learning materials
 
-- [The PC Game Programmer's Encyclopedia](http://qzx.com/pc-gpe/)
 - [Assembly Programming Journals](https://mattst88.com/AssemblyProgrammingJournal/issue/1/)
+- [HelpPC Reference Library](https://stanislavs.org/helppc/) – Includes DOS/BIOS/EMS/Mouse interrupt services documentation [[mirror1](https://helppc.netcore2k.net/), [mirror2](https://docs.huihoo.com/help-pc/helppcdoc.html), [mirror3](https://panthema.net/2006/helppc21/HelpPC-2.10-HTML/)]
+- [IBM 51xx PC Reference](https://www.minuszerodegrees.net/)
+- [PC Game Programmer's Encyclopedia, The](http://qzx.com/pc-gpe/)
 - [Phat Code](https://www.phatcode.net/) – Quality resources for hobbyist and oldskool game and demo programmers
