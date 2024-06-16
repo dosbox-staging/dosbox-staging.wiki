@@ -221,7 +221,7 @@ Note: Replace **path\to\comcon.conf** with the actual location of comcon.conf on
 Windows (Powershell):
 
 ```console
-.\dosbox.exe -conf path\to\comcon.conf
+./dosbox.exe -conf path\to\comcon.conf
 ```
 
 Note: Replace **path\to\comcon.conf** with the actual location of comcon.conf on **your** system.
