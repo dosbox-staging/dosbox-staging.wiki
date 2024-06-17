@@ -328,6 +328,16 @@ For example:
 * *mk2* = Mortal Kombat 2
 * *umk3* = Ultimate Mortal Kombat 3
 
+Other fighting game examples:
+
+* *cota* = X-Men: Children of the Atom
+* *kof2002* = The King of Fighters 2002
+* *mvsc* = Marvel vs Capcom 1
+* *samsho2* = Samurai Shodown II
+* *sfiii3* = Street Fighter III: Third Strike
+* *vsav* = Vampire Savior
+
+
 ## In case of issues
 
 * When playing online with Fightcade 2, use a **wired** connection to your router, and **not** Wi-fi, because Wi-fi is subject to interference, and thus has high jitter.  As a result, you will have a much more stable and consistent gameplay experience using a wired connection than with Wi-fi.  Powerline Ethernet Adapters are also viable if your house / apartment / flat etc does not allow you to wire Ethernet cables to your router.
