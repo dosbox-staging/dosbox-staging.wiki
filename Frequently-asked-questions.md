@@ -90,7 +90,7 @@ If you still cannot find `dosbox-staging.conf` on your system, open the relevant
 - **Linux - Bash**: `./dosbox --printconf`
 - **MacOS - Terminal**: `./dosbox --printconf` 
 - **Windows - CMD**: `dosbox.exe --printconf`
-- **Windows - Powershell**: `./dosbox.exe --printconf`
+- **Windows - Powershell**: `.\dosbox.exe --printconf`
 
 Instead of starting Dosbox-Staging, the `--printconf` switch will only display where `dosbox-staging.conf` is located on your system. 
 
