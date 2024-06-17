@@ -15,7 +15,6 @@ DOSBox forks are sorted into four categories:
   - [DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html) - DOSBox-X fork customized for use with DOS applications
   - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - DOSBox-X fork customized for use with WordPerfect
   - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x
-  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
   - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
   - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
@@ -32,6 +31,7 @@ DOSBox forks are sorted into four categories:
 
 ## Dormant
 
+ - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
  - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox
  - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
