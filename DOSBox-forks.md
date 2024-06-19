@@ -9,7 +9,7 @@ DOSBox forks are sorted into four categories:
 
 ## Active
 
-  - **[DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social)
+  - **[DOSBox Staging](https://www.dosbox-staging.org/) ([GitHub](https://github.com/dosbox-staging/dosbox-staging))** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social)
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
   - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
   - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/m/caiiiycuk/js-dos?style=social)
