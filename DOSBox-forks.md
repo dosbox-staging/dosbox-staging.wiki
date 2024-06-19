@@ -12,6 +12,7 @@ DOSBox forks are sorted into four categories:
   - **[DOSBox Staging](https://www.dosbox-staging.org/) ([GitHub](https://github.com/dosbox-staging/dosbox-staging))** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social)
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
   - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
+  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
   - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/m/caiiiycuk/js-dos?style=social)
   - [DOSee](https://github.com/bengarrett/DOSee) ![](https://img.shields.io/github/commit-activity/m/bengarrett/DOSee?style=social)
   - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
@@ -30,10 +31,9 @@ DOSBox forks are sorted into four categories:
 
 ## Dormant
 
- - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
- - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
- - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
- - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
+  - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
+  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
+  - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
 
 ## Dead
 
