@@ -10,22 +10,22 @@ DOSBox forks are sorted into four categories:
 ## Active
 
   - **[DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social)
-  - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as the backend
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
+  - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
+  - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/m/caiiiycuk/js-dos?style=social)
+  - [DOSee](https://github.com/bengarrett/DOSee) ![](https://img.shields.io/github/commit-activity/m/bengarrett/DOSee?style=social)
+  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
+  - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as the backend ![](https://img.shields.io/github/commit-activity/m/MaddTheSane/Boxer?style=social)
+  - [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi (Uses DOSBox Staging as of version 2.5)
   - [DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html) - DOSBox-X fork customized for use with DOS applications
   - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - DOSBox-X fork customized for use with WordPerfect
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
-  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
   - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
-  - [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi
-  - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
-  - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/m/caiiiycuk/js-dos?style=social)
-  - [DOSee](https://github.com/bengarrett/DOSee)
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
   - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
   - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
-  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)
+  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox) - Rewrite in Java
 
 ## Dormant
 
