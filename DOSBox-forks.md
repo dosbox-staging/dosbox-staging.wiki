@@ -32,7 +32,6 @@ DOSBox forks are sorted into four categories:
 ## Dormant
 
  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
- - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox
  - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
@@ -45,6 +44,7 @@ DOSBox forks are sorted into four categories:
 
   - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
+  - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
