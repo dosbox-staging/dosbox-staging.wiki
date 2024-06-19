@@ -26,25 +26,25 @@ DOSBox forks are sorted into four categories:
   - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
   - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
   - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox) - Rewrite in Java
+  - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
 
 ## Dormant
 
  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/))
  - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
- - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
- - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
- - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
- - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html))
-  - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
-  - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
+ - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
 
 ## Dead
 
   - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
-  - [DOSBox Staging](https://pyra-handheld.com/repo/apps/38) - Pyra Port
+  - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
+  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
+  - [DOSBox Staging - Pyra Port](https://pyra-handheld.com/repo/apps/38)
+  - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
   - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
+  - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html)); no source code, no releases since 2019
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
   - [duganchen/dosbox](https://github.com/duganchen/dosbox)
