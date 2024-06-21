@@ -82,6 +82,7 @@
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
+  - [Swing / Marble Madness](#swing--marble-madness)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
@@ -1915,6 +1916,29 @@ While inside any of the game's platforming levels (not the overworld map), press
 
 ---
 
+## Swing / Marble Madness
+
+### Fixing the `you can't start a game. You started the game as network client.` error message
+
+If the Swing CDROM is not inserted, mounted, or imgmounted, and you try to start a new single-player game, Swing will start in network mode. 
+
+To fix this issue, do the following:
+
+1. Open Dosbox-Staging.
+
+2. In Dosbox-Staging, mount your Swing game folder. For example: `mount c /home/me/Dosgames/swing`
+
+3. Mount the same game folder a **second time**, but now as the **CDROM**: `mount d /home/me/Dosgames/swing -t cdrom`
+
+* You will now have two mount points: one for the mounted C drive and one for the D drive mounted as a CDROM.
+
+4. Navigate to your mounted C drive and run `SWING.EXE` as normal.
+
+[[Top]]
+
+
+---
+
 ## The Elder Scrolls: Daggerfall
 
 ### Recommended improvements
@@ -1974,6 +1998,8 @@ Version: 9.1.2
 12. Fortunately, unlike The Elder Scrolls: Arena, you can configure WASD keyboard controls in Daggerfall by also pressing `Escape`, then clicking on the `Keyboard` menu accordingly.
 
 13. Enjoy Daggerfall.
+
+[[Top]]
 
 ---
 
