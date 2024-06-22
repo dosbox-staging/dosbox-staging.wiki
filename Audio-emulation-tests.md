@@ -1,0 +1,274 @@
+# Audio emulation tests
+
+## Table of contents
+
+- [General tests](#general-tests)
+- [Audio device tests](#audio-device-tests)
+  - [AdLib / OPL / ESFM](#adlib-opl-esfm)
+  - [CD Audio](#cd-audio)
+  - [FluidSynth](#fluidsynth)
+  - [Game Blaster / Creative Music System (CMS)](#game-blaster-creative-music-system-cms)
+  - [Gravis UltraSound](#gravis-ultrasound)
+  - [IBM Music Feature Card (IMFC)](#ibm-music-feature-card-imfc)
+  - [Innovation SSI-2001](#innovation-ssi-2001)
+  - [LPT DAC](#lpt-dac)
+  - [PC Speaker](#pc-speaker)
+  - [PS/1 Audio](#ps1-audio)
+  - [Roland MT-32](#roland-mt-32)
+  - [Sound Blaster (DAC)](#sound-blaster-dac)
+  - [Tandy 3-Voice](#tandy-3-voice)
+
+
+# General tests
+
+TODO
+
+
+# Audio device tests
+
+TODO upload test pack
+
+
+## AdLib / OPL / ESFM
+
+
+### Cybersphere
+
+TODO
+
+### Dune
+
+**Dune** is the only game that uses the AdLib Gold's Surround Module that Staging emulates. Use `oplmode = opl3gold`.
+
+The floppy version is much louder than the CD-ROM version; it overloads the master channel into clipping with the default volume levels without the master compressor (which is enabled by default, but then this results in volume-pumping).
+
+### Ultima Underworld
+
+TODO
+
+### koolnESS
+
+- `--conf esfm.conf`
+- `--conf esfm.conf --set rate=8000`
+- `--conf esfm.conf --set rate=96000`
+
+### Other ESFM games
+
+Use `sbtype = ess` and configure the **ESS Technology ES1688, ES1788, ES1888 Enhanced FM Audio** MIDI music driver in the game's setup utility.
+
+Recommended games to test are in **bold**.
+
+- 11th Hour, The
+- Advanced Civilization
+- Callahan's Crosstime Saloon
+- **Gene Machine, The**
+- **Heaven's Dawn**
+- **Heroes of Might and Magic II**
+- Magic Carpet 2
+- **Settlers II, The**
+- Shannara
+- Theme Hospital
+- WarCraft II
+- **Z**
+
+
+## CD Audio
+
+TODO
+
+
+## FluidSynth
+
+TODO
+
+
+## Game Blaster / Creative Music System (CMS)
+
+### Prince of Persia (demo)
+
+- `--conf gb.conf` — filter should be on by default
+- `--conf gb.conf --set cms_filter=off` — more high-end sparkle
+- `--conf gb.conf --set "cms_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf gb.conf --set rate=8000`
+- `--conf gb.conf --set rate=96000 `
+
+
+## Gravis UltraSound
+
+### Pinball Dreams
+
+TODO
+
+
+## IBM Music Feature Card (IMFC)
+
+### Police Quest 2 (demo)
+
+- `--conf imfc.conf` — filter should be on by default
+- `--conf imfc.conf --set imfc_filter=off` — annoyingly harsh sound, especially the drums
+- `--conf imfc.conf --set "imfc_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf imfc.conf --set rate=8000 `
+- `--conf imfc.conf --set rate=96000`
+
+
+## Innovation SSI-2001
+
+### Ultima IV – The False Prophet
+
+Use `sidmodel = auto` and configure the game for Innovation sound.
+
+
+### Windwalker
+
+The music uses the Innovation, but the digital sound effect are always played via the PC Speaker.
+
+```ini
+[dosbox]
+machine = ega
+
+[innovation]
+sidmodel = auto
+
+[sblaster]
+oplmode = off
+
+[autoexec]
+c:
+```
+
+## LPT DAC
+
+TODO
+
+
+## PC Speaker
+
+Do all tests with both `pcspeaker = discrete` and `pcspeaker = impulse`.
+
+
+### FastTracker II
+
+Both discrete and impulse style PC Speaker playback is supported. Load some of the included modules.
+
+
+### Grand Monster Slam
+
+The game plays digital audio through the PC Speaker during the intro. The speed of the music is CPU cycle dependent; it sounds about right at 630 cycles.
+
+
+### Spellcasting 201
+
+Start the game with `S201 REAL` for RealSound digital audio via the PC Speaker. 
+
+
+### Windwalker
+
+The digital sound effects are always played via the PC Speaker.
+
+
+## PS/1 Audio
+
+### Sierra Christmas Card 1990
+
+The demo plays speech samples periodically via the PS/1 Audio DAC.
+
+- `--conf ps1audio.conf` — filters should be on by default
+- `--conf ps1audio.conf --set ps1audio_filter=off --set ps1audio_dac_filter=off` — you should hear lots of ugly sounding high frequency content
+- `--conf ps1audio.conf --set "ps1audio_filter=hpf 8 300 lpf 8 3000" --set "ps1audio_dac_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf ps1audio.conf --set rate=8000`
+- `--conf ps1audio.conf --set rate=96000`
+
+
+## Roland MT-32
+
+### Space Quest III (demo)
+
+- `--conf mt32.conf`
+- `--conf mt32.conf --set "mt32_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf mt32.conf --set rate=8000`
+- `--conf mt32.conf --set rate=96000`
+
+### Eric the Unready
+
+Loading the `LEGMPU` TSR before starting the game _and_ using 10k cycles is important. The music will play at a lower and uneven tempo unless you do _both_.
+
+```ini
+[cpu]
+cpu_cycles = 10000
+
+[midi]
+mididevice = mt32
+
+[autoexec]
+imgmount d cd/eric.cue -t iso
+c:
+cd ERIC
+LEGMPU
+ERIC XGA XMOUSE BLASTER 7 220 MT32 2 330
+```
+
+
+### Bumpy's Arcade Fantasy
+
+TODO
+
+
+## Sound Blaster (DAC)
+
+### Conquests of the Longbow: The Legend of Robin Hood (demo)
+
+OPL output is muted in these tests to better hear the high-frequency content of the Sound Blaster DAC output better.
+
+- `--conf sb16.conf --set sb_filter=modern -c "mixer opl 0"` — more treble and voice legibility
+- `--conf sb16.conf -c "mixer opl 0"` — as above (`modern` should be the default)
+- `--conf sb16.conf --set sb_filter=off -c "mixer opl 0"` — lots of ugly high-frequency content
+- `--conf sb16.conf --set sb_filter=auto -c "mixer opl 0"` — more boxy "phone speaker" sound and less voice legibility
+- `--conf sb16.conf --set "sb_filter=hpf 8 300 lpf 8 3000" -c "mixer opl 0"` — very strong boxy "phone speaker" sound
+
+- `--conf sb16.conf --set rate=8000`
+- `--conf sb16.conf --set rate=96000`
+
+
+### Alone in the Dark (floppy version)
+
+This game can use the Sound Blaster in "direct DAC" mode, similarly to LPTDAC
+devices, via the "no DMA" option in the game's sound configuration. This exercises a
+different path in the emulation than the normal DMA-based digital audio playback.
+
+- Run `mixer opl 0` to hear only the Sound Blaster digital sound.
+- Set `sbtype = sb16`.
+- Start the game, then enter the **Configuration** menu, set **Sound Blaster** for the music and **Sound Blaster (no DMA)** for the sound effects.
+- Start the game, confirm the the lighting sound can be heard in the intro and the crickets in the intro.
+
+Repeat with `sbtype = sb1` and `sb2`. The `sbpro1` and `sbpro2` options hang the game.
+
+
+## Tandy 3-Voice
+
+### Quest for Glory 2 (demo)
+
+The dragon laugh sample is played via the Tandy DAC at the beginning of the intro.
+
+- `--conf tandy.conf` — filters should be on by default
+- `--conf tandy.conf --set tandy_filter=off --set tandy_dac_filter=off ` — lots of ugly sounding high frequencies
+- `--conf tandy.conf --set "tandy_filter=hpf 8 300 lpf 8 3000" --set "tandy_dac_filter=hpf 8 300 lpf 8 3000"`  — boxy "phone speaker" sound
+- `--conf tandy.conf --set rate=8000`
+- `--conf tandy.conf --set rate=96000`
+
+### Space Quest I (PCjr)
+
+TODO
+
+### Leisure Suit Larry I (PCjr)
+
+TODO
+
+### Manhunter 1 - New York (PCjr)
+
+TODO
+
+### Zak McKracken and the Alien Mindbenders Enhanced (Tandy)
+
+TODO
+
+
