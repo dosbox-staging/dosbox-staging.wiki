@@ -56,20 +56,20 @@ TODO
 
 Use `sbtype = ess` and configure the **ESS Technology ES1688, ES1788, ES1888 Enhanced FM Audio** MIDI music driver in the game's setup utility.
 
-Recommended games to test are in **bold**.
+Recommended games for testing are marked with 🟢.
 
 - 11th Hour, The
 - Advanced Civilization
 - Callahan's Crosstime Saloon
-- **Gene Machine, The**
-- **Heaven's Dawn**
-- **Heroes of Might and Magic II**
+- Gene Machine, The 🟢 
+- Heaven's Dawn
+- Heroes of Might and Magic II 🟢 
 - Magic Carpet 2
-- **Settlers II, The**
+- Settlers II, The 🟢 
 - Shannara
 - Theme Hospital
 - WarCraft II
-- **Z**
+- Z 🟢 
 
 
 ## CD Audio
