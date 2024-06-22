@@ -1511,9 +1511,13 @@ cycles = 3000
 
 ### Fixing game crashing upon entering the first cave where you talk to the dying alien
 
-Set `cycles = 60000` in `dosbox-staging.conf`.
+**In Dosbox-Staging 0.81.1 and earlier**, set `cycles = 60000` in `dosbox-staging.conf`.
 
 Perfect Assassin also runs normally with any CPU cycle count in the range of **60000** to **100000**.
+
+**In Dosbox-Staging 0.82 and later**, the default number of CPU cycles for protected mode games like Perfect Assassin is already 60000.  
+
+As a protected mode game, Perfect Assassin can be run out of the box in Dosbox-Staging 0.82 and later without any CPU cycle count adjustment.
 
 [[Top]]
 
