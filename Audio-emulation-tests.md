@@ -31,22 +31,30 @@ TODO upload test pack
 
 ## AdLib / OPL / ESFM
 
+### Prince of Persia (demo) [OPL2]
 
-### Cybersphere
+- `--conf opl2.conf`
+- `--conf opl2.conf --set opl_filter=off`
+- `--conf opl2.conf --set "opl_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf opl2.conf --set rate=8000`
+- `--conf opl2.conf --set rate=96000`
+
+
+### Cybersphere [OPL3]
 
 TODO
 
-### Dune
+### Dune [AdLib Gold]
 
 **Dune** is the only game that uses the AdLib Gold's Surround Module that Staging emulates. Use `oplmode = opl3gold`.
 
 The floppy version is much louder than the CD-ROM version; it overloads the master channel into clipping with the default volume levels without the master compressor (which is enabled by default, but then this results in volume-pumping).
 
-### Ultima Underworld
+### Ultima Underworld [Dual OPL2]
 
 TODO
 
-### koolnESS
+### koolnESS [ESFM]
 
 - `--conf esfm.conf`
 - `--conf esfm.conf --set rate=8000`
