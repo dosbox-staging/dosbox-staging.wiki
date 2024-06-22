@@ -4,10 +4,10 @@
 
 - [General tests](#general-tests)
 - [Audio device tests](#audio-device-tests)
-  - [AdLib / OPL / ESFM](#adlib-opl-esfm)
+  - [AdLib / OPL / ESFM](#adlib--opl--esfm)
   - [CD Audio](#cd-audio)
   - [FluidSynth](#fluidsynth)
-  - [Game Blaster / Creative Music System (CMS)](#game-blaster-creative-music-system-cms)
+  - [Game Blaster / Creative Music System (CMS)](#game-blaster--creative-music-system-cms)
   - [Gravis UltraSound](#gravis-ultrasound)
   - [IBM Music Feature Card (IMFC)](#ibm-music-feature-card-imfc)
   - [Innovation SSI-2001](#innovation-ssi-2001)
@@ -94,6 +94,14 @@ TODO
 
 
 ## Gravis UltraSound
+
+## CapaMod
+
+- `--conf gus.conf`
+- `--conf gus.conf --set "gus_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf gus.conf --set rate=8000`
+- `--conf gus.conf --set rate=96000`
+
 
 ### Pinball Dreams
 
