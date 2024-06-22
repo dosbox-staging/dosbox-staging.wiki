@@ -173,7 +173,7 @@ The digital sound effects are always played via the PC Speaker.
 The demo plays speech samples periodically via the PS/1 Audio DAC.
 
 - `--conf ps1audio.conf` — filters should be on by default
-- `--conf ps1audio.conf --set ps1audio_filter=off --set ps1audio_dac_filter=off` — you should hear lots of ugly sounding high frequency content
+- `--conf ps1audio.conf --set ps1audio_filter=off --set ps1audio_dac_filter=off` — lots of ugly sounding high-frequency content
 - `--conf ps1audio.conf --set "ps1audio_filter=hpf 8 300 lpf 8 3000" --set "ps1audio_dac_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
 - `--conf ps1audio.conf --set rate=8000`
 - `--conf ps1audio.conf --set rate=96000`
@@ -224,7 +224,6 @@ OPL output is muted in these tests to better hear the high-frequency content of 
 - `--conf sb16.conf --set sb_filter=off -c "mixer opl 0"` — lots of ugly high-frequency content
 - `--conf sb16.conf --set sb_filter=auto -c "mixer opl 0"` — more boxy "phone speaker" sound and less voice legibility
 - `--conf sb16.conf --set "sb_filter=hpf 8 300 lpf 8 3000" -c "mixer opl 0"` — very strong boxy "phone speaker" sound
-
 - `--conf sb16.conf --set rate=8000`
 - `--conf sb16.conf --set rate=96000`
 
