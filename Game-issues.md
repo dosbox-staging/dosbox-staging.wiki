@@ -1729,7 +1729,7 @@ The DOS version of Rocky's Boots uses Shift and the arrow keys for precise movem
 
 One solution is to use the keymapper and configure the arrow keys trigger numpad arrow key events in dosbox-staging.
 
-Sample map file: https://files.curby.net/rocky.map
+Sample map file: https://gist.github.com/curby/fe1b9e3058d09b7c2c170202560d8ef7
 
 The key lines:
 ```
