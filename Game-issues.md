@@ -2107,6 +2107,8 @@ Per [this bug](https://github.com/dosbox-staging/dosbox-staging/issues/3742#issu
 
 To fix the issue, set `sbtype = sbpro2` in `dosbox-staging.conf`.
 
+[[Top]]
+
 ---
 
 ## Witchaven I & II
@@ -2172,6 +2174,8 @@ pcspeaker = impulse
 pcspeaker_filter = hpf 1 400 lpf 2 2500
 ```
 
+[[Top]]
+
 ---
 
 ## Wolfenstein 3D and the Spear of Destiny Mission Packs
@@ -2187,6 +2191,8 @@ pcspeaker_filter = hpf 1 400 lpf 2 2500
 4. Wolfenstein 3D or Spear of Destiny will now start directly at the main menu, skipping the title screen entirely. 
 
 Tip: You can also optionally add the `NOWAIT` command line switch to a Wolfenstein 3D or Spear of Destiny .bat file to always start the game at the main menu.
+
+[[Top]]
 
 ---
 
@@ -2205,6 +2211,8 @@ In Map Pack C, Episode 3, Floor 2, the **actual** level exit elevator is in a su
 In Map Pack C, Episode 3, Floor 6, at the first grey and white door intersection you reach, fire one of your guns once (a couple of bullets at most). After firing your gun, the two doors' respective guards will open their respective doors. Kill both guards as they stand in their respective doorways, which keeps both doors open after they are killed.
 
 In Map Pack C, Episode 4, Floor 8, to find the silver key, enter the room with 2 yellow chandeliers in the centre of the room and 2 white pillars on the left.  Turn left, go straight towards the wall and touch it. Move along the wall and keep pressing the open door key until you open a secret pushwall. Enter the secret area and on the right wall, press that pushwall to open yet another secret. In this new room, open the grey door to get the silver key.
+
+[[Top]]
 
 ---
 
