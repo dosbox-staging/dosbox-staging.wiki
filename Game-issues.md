@@ -91,6 +91,7 @@
   - [Wing Commander: Armada](#wing-commander-armada)
   - [Wing Commander 2](#wing-commander-2)
   - [Wing Commander 3](#wing-commander-3)
+  - [Wingstar](#wingstar)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
   - [Wolfenstein 3D and the Spear of Destiny Mission Packs](#wolfenstein-3d-and-the-spear-of-destiny-mission-packs)
@@ -2095,6 +2096,17 @@ cycles = fixed 75000
 ```
 
 [[Top]]
+
+---
+
+## Wingstar
+
+### Preventing the game decreasing the CD audio volume
+
+Per [this bug](https://github.com/dosbox-staging/dosbox-staging/issues/3742#issuecomment-2191032411), Sound Blaster 16 decreases Wingstar's CD Audio volume. 
+
+To fix the issue, set `sbtype = sbpro2` in `dosbox-staging.conf`.
+
 ---
 
 ## Witchaven I & II
