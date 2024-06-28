@@ -79,6 +79,7 @@
   - [Screamer 2](#screamer-2---italian-version)
   - [SFPD Homicide](#sfpd-homicide)
   - [SimCity 2000](#simcity-2000)
+  - [Skynet / The Terminator: SkyNET](#skynet--the-terminator-skynet)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
@@ -1809,6 +1810,16 @@ sc2000.bat
 ```
 
 [[Top]]
+
+---
+
+## Skynet / The Terminator: SkyNET
+
+### Fixing game crashes after leaving Cyberdyne building and finishing third mission
+
+1. Download the [SkyNET Unofficial Patch 2017.zip](https://github.com/user-attachments/files/16029788/SkyNET.Unofficial.Patch.2017.zip). 
+
+2. Extract the patch's files and folders to your SkyNET game folder, overwriting the ones already there. 
 
 ---
 
