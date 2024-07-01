@@ -97,9 +97,9 @@ The GOG Release of Tyrian 2000 does not initially include online multiplayer cap
  
 * For the IPX Client: `ipxnet connect <IP_Address_of_IPX_Server> [UDP_Port]` and press `Enter`.
 
-7) Navigate to your Tyrian 2000 game folder and launch `multi.bat` to start up the Epic Mega Games Arena and challenge the other connected player.
+7) Navigate to your Tyrian 2000 game folder and launch `multi.bat` to open the Epic Mega Games Arena and challenge the other connected player.
 
-8) In Tyrian 2000 itself, select `New Game`, then `2 Player Arcade`.
+8) In Tyrian 2000 itself, select the `Game Episode` you both want to play, `Game difficulty`, then `Start Level`.
 
 ## Wacky Wheels
 
