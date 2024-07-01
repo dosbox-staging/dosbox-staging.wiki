@@ -6,6 +6,7 @@
   - [Host](#host)
   - [Client](#client)
 - [Game specific fixes for multiplayer](#game-specific-fixes-for-multiplayer)
+  - [Tyrian 2000 - GOG Release](#tyrian-2000---gog-release)
   - [Wacky Wheels](#wacky-wheels)
 - [Serial ports](#serial-ports)
   - [Defaults](#defaults)
@@ -73,6 +74,32 @@ We're using Jane's ATF: Advanced Tactical Fighters as an example. Games usually 
 In this final screen before connection is established and players enter the game lobby its usually enough to select the correct serial port in this case `COM1` and leave the rest of the settings alone. This avoids potential issues like baud rate mismatch between the UARTs. Select `Call` and wait for connection to be established.
 
 # Game specific fixes for multiplayer
+
+## Tyrian 2000 - GOG Release
+
+The GOG Release of Tyrian 2000 does not initially include online multiplayer capability. Fortunately, this issue can be fixed by doing the following:
+
+1) Open the game folder on your system for the GoG version of Tyrian 2000.
+
+2) Download [T2kMulti.zip](https://github.com/user-attachments/files/16046605/T2kMulti.zip) containing the missing multiplayer files from the shareware version.
+
+3) Extract **ALL** of the files from `T2kMulti.zip` into the Tyrian2000 game folder where `tyrian.exe` is located.
+
+4) Launch Dosbox-Staging.
+
+5) Type `ipx = true` and press `Enter` to enable IPX emulation.
+
+6) Connect to another Dosbox-Staging via the IPX emulation:
+
+* For the IPX Server: `ipxnet startserver [UDP_Port]` and press `Enter`.
+
+* OR
+ 
+* For the IPX Client: `ipxnet connect <IP_Address_of_IPX_Server> [UDP_Port]` and press `Enter`.
+
+7) Navigate to your Tyrian 2000 game folder and launch `multi.bat` to start up the Epic Mega Games Arena and challenge the other connected player.
+
+8) In Tyrian 2000 itself, select `New Game`, then `2 Player Arcade`.
 
 ## Wacky Wheels
 
