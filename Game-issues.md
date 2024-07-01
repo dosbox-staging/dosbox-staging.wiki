@@ -604,7 +604,7 @@ cycles = 70000
 
 1. Open Dosbox-Staging and run the command `loadfix /f`.
 
-2. Navigate to your Cyber Rider's game folder and run `cyber.exe` as normal.
+2. Navigate to your Cyber Riders game folder and run `cyber.exe` as normal.
 
 [[Top]]
 
