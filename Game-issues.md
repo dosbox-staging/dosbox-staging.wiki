@@ -28,6 +28,7 @@
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Corncub 3-D & Corncub Deluxe](#corncub-3-d--corncub-deluxe)
   - [Crazy Brix](#crazy-brix)
+  - [Cyber Riders](#cyber-riders)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
@@ -592,6 +593,18 @@ vmem_delay = 2000
 [cpu]
 cycles = 70000
 ```
+
+[[Top]]
+
+---
+
+## Cyber Riders
+
+### Fixing game music not playing
+
+1. Open Dosbox-Staging and run the command `loadfix /f`.
+
+2. Navigate to your Cyber Rider's game folder and run `cyber.exe` as normal.
 
 [[Top]]
 
