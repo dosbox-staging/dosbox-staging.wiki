@@ -12,7 +12,7 @@
   * [Eye of the Beholder II](#eye-of-the-beholder-ii)
   * [Gods](#gods)
   * [Inca (floppy version)](#inca-floppy-version)
-  * [Indiana Jones and the Last Crusade](#indiana-jones-and-the-last-crusade-ega)
+  * [Indiana Jones and the Last Crusade](#indiana-jones-and-the-last-crusade)
   * [Laser Squad](#laser-squad)
   * [Prince of Persia](#prince-of-persia)
   * [Secret of Monkey Island, The (floppy version)](#secret-of-monkey-island-the-ega)
