@@ -55,8 +55,8 @@
 
 - **Creative Music System (CMS)**
   * [Budokan — The Martial Spirit](#budokan--the-martial-spirit-2)
-  * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1--the-colonel-s-bequest)
-  * [Secret of Monkey Island, The (floppy version)](#secret-of-monkey-island-the-ega-1)
+  * [Laura Bow 1 — The Colonel's Bequest](#laura-bow-1--the-colonels-bequest)
+  * [Secret of Monkey Island, The (floppy version)](#secret-of-monkey-island-the-floppy-version-1)
   * [Times of Lore](#times-of-lore)
   * [EcoQuest](#ecoquest)
 
