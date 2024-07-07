@@ -25,6 +25,7 @@
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Chrono Master](#chrono-master)
+  - [Command & Conquer 1: Tiberian Dawn](#command--conquer-1-tiberian-dawn)
   - [Command & Conquer: Red Alert 1](#command--conquer-red-alert-1)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Corncub 3-D & Corncub Deluxe](#corncub-3-d--corncub-deluxe)
@@ -521,6 +522,16 @@ The game launches and exits just after a few seconds with a `Critical Error! Har
 ## Chrono Master
 
 When the musical puzzle with the Glifnod object occurs, it is necessary to set the cycles to 10000 to be able to see the flashing of the instrument lights and click at the right moment.
+
+[[Top]]
+
+---
+
+## Command & Conquer 1: Tiberian Dawn
+
+### Removing the need to swap discs during gameplay
+
+CCTD supports mounting or imgmounting both discs at the same time on separate drives, so mount or imgmount the GDI disc as drive D, and mount or imgmount the NOD disc as drive E.
 
 [[Top]]
 
