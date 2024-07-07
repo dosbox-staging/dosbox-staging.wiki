@@ -25,6 +25,7 @@
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Chrono Master](#chrono-master)
+  - [Command & Conquer: Red Alert 1](#command--conquer-red-alert-1)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Corncub 3-D & Corncub Deluxe](#corncub-3-d--corncub-deluxe)
   - [Crazy Brix](#crazy-brix)
@@ -520,6 +521,16 @@ The game launches and exits just after a few seconds with a `Critical Error! Har
 ## Chrono Master
 
 When the musical puzzle with the Glifnod object occurs, it is necessary to set the cycles to 10000 to be able to see the flashing of the instrument lights and click at the right moment.
+
+[[Top]]
+
+---
+
+## Command & Conquer: Red Alert 1
+
+### Fixing `Obsolete saved game` error message
+
+CCRA supports mounting or imgmounting all 4 discs at the same time on separate drives, so mount or imgmount all 4 discs in Dosbox-Staging as the D, E, F, and G drives respectively.
 
 [[Top]]
 
