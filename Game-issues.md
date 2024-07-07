@@ -541,7 +541,14 @@ CCTD supports mounting or imgmounting both discs at the same time on separate dr
 
 ### Fixing `Obsolete saved game` error message
 
-CCRA supports mounting or imgmounting all 4 discs at the same time on separate drives, so mount or imgmount all 4 discs in Dosbox-Staging as the D, E, F, and G drives respectively.
+CCRA supports mounting or imgmounting all 4 discs at the same time on separate drives, so mount or imgmount all 4 discs as the D, E, F, and G drives respectively:
+
+```
+Drive D --> Red Alert (Allied Disc 1)
+Drive E --> Red Alert (Soviet Disc 2)
+Drive F --> Aftermatch (Disc 3)
+Drive G --> Conterstrike (Disc 4)
+```
 
 [[Top]]
 
