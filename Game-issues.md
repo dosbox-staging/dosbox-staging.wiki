@@ -541,7 +541,9 @@ CCTD supports mounting or imgmounting both discs at the same time on separate dr
 
 ### Fixing `Obsolete saved game` error message
 
-CCRA supports mounting or imgmounting all 4 discs at the same time on separate drives, so mount or imgmount all 4 discs as the D, E, F, and G drives respectively:
+To fix this issue, you must mount or imgmount all 4 discs at the same time as separate drives.
+
+Fortunately, CCRA supports mounting or imgmounting all 4 discs at the same time on separate drives, so mount or imgmount all 4 discs as the D, E, F, and G drives respectively:
 
 ```
 Drive D --> Red Alert (Allied Disc 1)
