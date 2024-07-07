@@ -14,6 +14,7 @@
   - [Nullmodem options](#nullmodem-options)
   - [Nullmodem escape characters](#nullmodem-escape-characters)
 - [See also](#see-also)
+- [TCP/IP](#tcpip)
 
 </details>
 
@@ -248,3 +249,32 @@ The protocol is not formally described and may change in future, but for develop
 [serialclient2]: https://user-images.githubusercontent.com/48192273/230207051-285cb316-af36-453f-b4e5-bcb164163db9.png
 [atf1]: https://user-images.githubusercontent.com/48192273/229958882-48a0a2f0-7bb3-4cbd-9655-c9d7405c5649.png
 [atf2]: https://user-images.githubusercontent.com/48192273/229962538-aa5559e6-a69f-4e8f-84d5-ee9708969cbb.png
+
+# TCP/IP
+
+1. Open `dosbox-staging.conf` and verify that the setting `ne2000` in the `[ethernet]` section is set to `true`. 
+
+2. Download http://www.brutman.com/mTCP/download/mTCP_2023-03-31.zip and http://www.georgpotthast.de/sioux/pktdrv/ne2000.zip to your system.
+
+* Alternate links: [mTCP_2023-03-31.zip](https://github.com/user-attachments/files/16120431/mTCP_2023-03-31.zip) and [ne2000.zip](https://github.com/user-attachments/files/16120434/ne2000.zip)
+
+3. In your DOS game folder to be mounted as Dosbox-Staging's C drive, extract the contents of `mTCP_2023-03-31.zip` into a folder called `mtcp`.
+
+4. Also, extract **only** the file `ne2000.com` from `ne2000.zip` into the same `mtcp` folder.
+
+5. In `dosbox-staging.conf` in the `[autoexec]` section, add the following lines and save the file:
+
+ ```
+mount c c:\dosgames
+set path=c:\mtcp\
+set mtcpcfg=c:\mtcp\samples\sample.cfg
+ne2000.com 0x60 3 0x300
+dhcp.exe
+```
+* The lines above will mount your `c:\dosgames` folder as Dosbox-Staging's C drive, add the `mtcp` folder to your `PATH`, specify DHCP settings for `dhcp.exe` to use to query the DHCP server, start the NE2000 packet driver (`ne2000.com`), and then run DHCP (`dhcp.exe`) to assign Dosbox-Staging an IP address.
+
+* Of course, if your DOS games folder is **not** `c:\dosgames`, replace it in the above `mount` command with the actual location on your system.
+
+6. Open Dosbox-Staging. If all went well, the NE2000 packet driver will start and then DHCP will display the IP address at the Dosbox-Staging command prompt.  
+
+* You will also be able to check internet connectivity by running `ping google.com` from the Dosbox-Staging command prompt accordingly. 
