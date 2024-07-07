@@ -548,7 +548,7 @@ Fortunately, CCRA supports mounting or imgmounting all 4 discs at the same time 
 ```
 Drive D --> Red Alert (Allied Disc 1)
 Drive E --> Red Alert (Soviet Disc 2)
-Drive F --> Aftermatch (Disc 3)
+Drive F --> Aftermath (Disc 3)
 Drive G --> Conterstrike (Disc 4)
 ```
 
