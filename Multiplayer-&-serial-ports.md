@@ -266,12 +266,13 @@ The protocol is not formally described and may change in future, but for develop
 
  ```
 mount c c:\dosgames
+c:
 set path=c:\mtcp\
 set mtcpcfg=c:\mtcp\samples\sample.cfg
 ne2000.com 0x60 3 0x300
 dhcp.exe
 ```
-* The lines above will mount your `c:\dosgames` folder as Dosbox-Staging's C drive, add the `mtcp` folder to your `PATH`, specify DHCP settings for `dhcp.exe` to use to query the DHCP server, start the NE2000 packet driver (`ne2000.com`), and then run DHCP (`dhcp.exe`) to assign Dosbox-Staging an IP address.
+* The lines above will mount your `c:\dosgames` folder as Dosbox-Staging's C drive, change the current working directory to the mounted C drive, add the `mtcp` folder to your `PATH`, specify DHCP settings for `dhcp.exe` to use to query the DHCP server, start the NE2000 packet driver (`ne2000.com`), and then run DHCP (`dhcp.exe`) to assign Dosbox-Staging an IP address.
 
 * Of course, if your DOS games folder is **not** `c:\dosgames`, replace it in the above `mount` command with the actual location on your system.
 
