@@ -539,7 +539,7 @@ CCTD supports mounting or imgmounting both discs at the same time on separate dr
 
 ## Command & Conquer: Red Alert 1
 
-### Fixing `Obsolete saved game` error message
+### Fixing the `Obsolete saved game` error message
 
 To fix this issue, you must mount or imgmount all 4 discs at the same time as separate drives.
 
@@ -549,7 +549,7 @@ Fortunately, CCRA supports mounting or imgmounting all 4 discs at the same time 
 Drive D --> Red Alert (Allied Disc 1)
 Drive E --> Red Alert (Soviet Disc 2)
 Drive F --> Aftermath (Disc 3)
-Drive G --> Conterstrike (Disc 4)
+Drive G --> Counterstrike (Disc 4)
 ```
 
 [[Top]]
