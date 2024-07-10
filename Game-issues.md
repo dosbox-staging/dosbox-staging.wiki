@@ -1769,6 +1769,16 @@ cycles = 2400
 
 ---
 
+## Retribution (1994)
+
+The installer performs a CD speed test and will crash with a divide error if run from the ISO.
+
+To skip the CD speed test, run `install /c`.
+
+[[Top]]
+
+---
+
 ## Rocky's Boots (1982)
 
 The DOS version of Rocky's Boots uses Shift and the arrow keys for precise movement commands. While the standard arrow keys on modern keyboards work for normal movement, they do not work for precise movement. 
