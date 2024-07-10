@@ -96,7 +96,7 @@ The GOG Release of Tyrian 2000 does not initially include online multiplayer cap
 
 * OR
  
-* For the IPX Client: `ipxnet connect <IP_Address_of_IPX_Server> [UDP_Port]` and press `Enter`.
+* For the IPX Client: `ipxnet connect <IP_Address_of_IPX_Server> [UDP_Port_of_IPX_Server]` and press `Enter`.
 
 7) Navigate to your Tyrian 2000 game folder and launch `multi.bat` to open the Epic Mega Games Arena and challenge the other connected player.
 
