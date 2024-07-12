@@ -11,6 +11,7 @@
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
+- [Reversed stereo in games with Sound Blaster 16`](#reversed-stereo-in-games-with-sound-blaster-16)
 
 **Game-specific issues and fixes**
   - [Albion](#albion)
@@ -240,6 +241,27 @@ A larger `C:` drive is required to install full/complete versions of games like 
 ```
 $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 ```
+
+[[Top]]
+
+---
+# Reversed stereo in games with Sound Blaster 16
+
+Miles Sound System or MSS will have reversed stereo by default when using Sound Blaster 16. Thankfully a workaround has been added to DOSBox Staging.
+
+If the game doesn't have reverse stereo option that is stored across game sessions you can do a .BAT batch file like this:
+
+```
+MIXER SB REVERSE /NOSHOW
+GAME.EXE
+MIXER SB STEREO /NOSHOW
+```
+
+This will reverse stereo when the game is run and switch back to stereo once the game has stopped running. This is a well known issue and will not be fixed as Miles Sound System behaves in the opposite way than it should with SB16.
+
+List of DOS games using Miles Sound System according to MobyGames (maybe incomplete):
+
+https://www.mobygames.com/game/group:13047/platform:dos/sort:title/page:1/
 
 [[Top]]
 
