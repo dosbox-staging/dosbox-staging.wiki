@@ -249,7 +249,7 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 Miles Sound System or MSS will have reversed stereo by default when using Sound Blaster 16. Sound Blaster Pro apparently also suffers from reversed stereo issues. Thankfully a workaround has been added to DOSBox Staging.
 
-If the game doesn't have reverse stereo option that is stored across game sessions you can do a .BAT batch file like this:
+If the game doesn't have reverse stereo option that is stored across game sessions you can do a `.BAT` batch file like this:
 
 ```
 MIXER SB REVERSE /NOSHOW
