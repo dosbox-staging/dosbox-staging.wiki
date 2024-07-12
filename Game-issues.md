@@ -11,7 +11,7 @@
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
-- [Reversed stereo in games with Sound Blaster 16`](#reversed-stereo-in-games-with-sound-blaster-16)
+- [Reversed stereo in games with Sound Blaster 16](#reversed-stereo-in-games-with-sound-blaster-16)
 
 **Game-specific issues and fixes**
   - [Albion](#albion)
