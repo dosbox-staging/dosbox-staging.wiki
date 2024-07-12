@@ -59,6 +59,8 @@ This will reverse stereo when the game is running and switch back to stereo once
 
 [List of DOS games using Miles Sound System according to MobyGames (probably incomplete)](https://www.mobygames.com/game/group:13047/platform:dos/sort:title/page:1/).
 
+[Preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files)
+
 [[Top]]
 
 ---
