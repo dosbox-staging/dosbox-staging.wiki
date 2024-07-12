@@ -97,7 +97,6 @@
   - [Megarace 1](#megarace-1)
   - [Megarace 2](#megarace-2)
   - [Microsoft Flight Simulator 5.x](#microsoft-flight-simulator-5x)
-  - [Miles Sound System](#miles-sound-system)
   - [Operation Body Count](#operation-body-count)
   - [Paganitzu 1, 2, and 3](#paganitzu-1-2-and-3)
   - [Perfect Assassin](#perfect-assassin)
@@ -2787,24 +2786,6 @@ config -set "cycles=auto 12000 50%%"
 Microsoft Flight Simulator 5.x is a real mode game with high performance requirements so we have to do couple tricks to get it execute with acceptable performance. First we set core to dynamic for dynamic recompilation in real mode for better host performance. Then we set 250,000 cycles for good performance (this may be too high for your system so lower it if necessary).
 
 We unmount previous CD-ROM disc image so Microsoft Flight Simulator 5.x disc image can be mounted and we mount Microsoft Flight Simulator 5.x CD-ROM disc image. We run the game by executing `FS5 X`. After the game has terminated we set core back to auto and return to run at 12,000 real mode cycles.
-
-## Miles Sound System
-
-Miles Sound System or MSS will have reversed stereo by default when using Sound Blaster 16. Thankfully a workaround has been added to DOSBox Staging.
-
-If the game doesn't have reverse stereo option that is stored across game sessions you can do a .BAT batch file like this:
-
-```
-MIXER SB REVERSE /NOSHOW
-GAME.EXE
-MIXER SB STEREO /NOSHOW
-```
-
-This will reverse stereo when the game is run and switch back to stereo once the game has stopped running. This is a well known issue and will not be fixed as Miles Sound System behaves in the opposite way than it should with SB16.
-
-List of DOS games using Miles Sound System according to MobyGames (maybe incomplete):
-
-https://www.mobygames.com/game/group:13047/platform:dos/sort:title/page:1/
 
 ## Operation Body Count
 
