@@ -57,7 +57,7 @@ MIXER SB STEREO /NOSHOW
 
 This will reverse stereo when the game is running and switch back to stereo once the game has stopped running. This is a well-known issue and will not be fixed, as the Miles Sound System behaves in the opposite way than it should with SB16.
 
-[List of DOS games using Miles Sound System according to MobyGames (maybe incomplete)](https://www.mobygames.com/game/group:13047/platform:dos/sort:title/page:1/).
+[List of DOS games using Miles Sound System according to MobyGames (probably incomplete)](https://www.mobygames.com/game/group:13047/platform:dos/sort:title/page:1/).
 
 [[Top]]
 
