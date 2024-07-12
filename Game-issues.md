@@ -11,7 +11,7 @@
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
-- [Reversed stereo in games with Sound Blaster 16](#reversed-stereo-in-games-with-sound-blaster-16)
+- [Reversed stereo in games](#reversed-stereo-in-games)
 
 **Game-specific issues and fixes**
   - [Albion](#albion)
@@ -245,9 +245,9 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 [[Top]]
 
 ---
-# Reversed stereo in games with Sound Blaster 16
+# Reversed stereo in games
 
-Miles Sound System or MSS will have reversed stereo by default when using Sound Blaster 16. Thankfully a workaround has been added to DOSBox Staging.
+Miles Sound System or MSS will have reversed stereo by default when using Sound Blaster 16. Thankfully a workaround has been added to DOSBox Staging. Sound Blaster Pro apparently also suffers from reverse stereo issues so this is a universal fix if you encounter this issue.
 
 If the game doesn't have reverse stereo option that is stored across game sessions you can do a .BAT batch file like this:
 
