@@ -249,7 +249,7 @@ $ ./dosbox -c "mount C /home/dosbox/games -freesize 1024" -c "C:"
 
 This is so common issue we're including it here. For a workaround read this:
 
-[Sound issues: Reversed stereo](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#reversed-stereo).
+[Sound issues: reversed stereo](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-issues#reversed-stereo).
 
 [[Top]]
 
