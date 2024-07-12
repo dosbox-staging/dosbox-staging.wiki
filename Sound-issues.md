@@ -43,39 +43,21 @@ After this the setup utility should automatically detect GUS at port 240.
 [[Top]]
 
 ---
-# Reverse stereo
+# Reversed stereo
 
-In some games, the stereo channels are reversed probably due to a coding error in the game's audio driver. The easiest way to fix this is to change the lineout mode of the affected audio channels to `reverse` with a `MIXER` command. The following line can be added to the `[autoexec]` section of an affected game.
+Miles Sound System or MSS will have reversed stereo by default when using Sound Blaster 16. Sound Blaster Pro apparently also suffers from reversed stereo issues. Thankfully a workaround has been added to DOSBox Staging.
 
-```ini
-mixer sb reverse
+If the game doesn't have reverse stereo option that is stored across game sessions you can do a `.BAT` batch file like this:
+
+```
+MIXER SB REVERSE /NOSHOW
+GAME.EXE
+MIXER SB STEREO /NOSHOW
 ```
 
-An alternative solution is to use a little utility called [swapfix] to patch the game's audio driver.
+This will reverse stereo when the game is run and switch back to stereo once the game has stopped running. This is a well known issue and will not be fixed as Miles Sound System behaves in the opposite way than it should with SB16.
 
-List of games that reverse the stereo channels due to bugs in their sound driver implementations:
-
-|     Game    |  Status | `SB16.DIG` location | Comments |
-|    :---:    | :---:   |     :---:     |  :---:     |
-| ACiD Tetris | :question: |
-| Albion | ✔️ |  `<gamedir>/DRIVERS/` |
-| Archimedean Dynasty | ✔️ | `<gamedir>/SFX/DRV/` | Alt Name: Schleichfahrt |
-| Dungeon Keeper | ✔️ |  `<gamedir>/SOUND/` |
-| Elder Scrolls Legend: Battlespire | :question: |
-| Fade to Black | ✔️ |  `<gamedir>/DATA/DRIVERS/` |
-| Genewars | ✔️ |  `<gamedir>/SOUND/` |
-| GTA | ✔️ |  `<gamedir>/GTADOS/` |
-| Magic Carpet 1 | :question: |
-| Magic Carpet 2 | ✔️ |  `<gamedir>/GTADOS/` |
-| MechWarrior 2 | ✔️ |  `<gamedir>/SND/` |
-| Mortal Kombat 3 | ✔️ |  `<gamedir>/DRIVERS/` |
-| Mortal Kombat Trilogy | ✔️ |  `<gamedir>/` |
-| Settlers 2 | ✔️ |  `<gamedir>/DRIVERS/` |
-| Star Wars Tie Fighter | ❌ |   | No patching required. Got a persistent setting to swap channels (run `imuse.exe`). |
-| System Shock | ✔️ |  `<gamedir>/SOUND/` | Game does include an option to swap stereo channels yet it will not be saved for next launch. |
-| Terra Nova | ✔️ |  `<gamedir>/SOUND/` |
-| X-COM Apocalypse | ❌ |   | No patching required. Got a persistent setting to swap channels. |
-| X-Men: Children of the Atom | ✔️ |  `<gamedir>/` |
+[List of DOS games using Miles Sound System according to MobyGames (maybe incomplete)](https://www.mobygames.com/game/group:13047/platform:dos/sort:title/page:1/).
 
 [[Top]]
 
