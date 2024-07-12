@@ -3,7 +3,7 @@
 
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loud--cant-hear-sound-effects)
 - [HMI setup with GUS](#hmi-setup-with-gus)
-- [Reverse stereo](#reverse-stereo)
+- [Reversed stereo](#reversed-stereo)
 - [Sound Blaster-specific](#sound-blaster-specific)
 - [Sound drivers](#sound-drivers)
 
