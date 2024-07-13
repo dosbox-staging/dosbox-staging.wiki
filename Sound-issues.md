@@ -45,7 +45,7 @@ After this the setup utility should automatically detect GUS at port 240.
 ---
 # Reversed stereo
 
-The [Miles Sound System](https://en.wikipedia.org/wiki/Miles_Sound_System) (MSS) will have reversed stereo by default when using Sound Blaster 16. Sound Blaster Pro series also suffers from reversed stereo issue. Many more games besides the ones using the MSS are impacted due to the game developers not understanding the developer documentation correctly or having bad programming practices. Thankfully a workaround has been added to DOSBox Staging.
+The [Miles Sound System](https://en.wikipedia.org/wiki/Miles_Sound_System) (MSS) will have reversed stereo by default when using Sound Blaster 16. Sound Blaster Pro series also suffers from reversed stereo issue. Many more games besides the ones using the MSS are impacted due to the game developers not understanding the developer documentation correctly or implementing it incorrectly. Thankfully a workaround has been added to DOSBox Staging.
 
 If the game doesn't have a reverse stereo option that is stored across game sessions, you can create a `.BAT` batch file like this ([preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files)):
 
