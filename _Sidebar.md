@@ -52,6 +52,7 @@
 * [Manual DOS CLI Testing](Manual-DOS-CLI-Testing)
 * [Release process](Release-process)
 * [Video emulation tests](Video-emulation-tests)
+* [Audio emulation tests](Audio-emulation-tests)
 * [Learning DOS programming](Learning-DOS-programming)
 
 ### Misc
