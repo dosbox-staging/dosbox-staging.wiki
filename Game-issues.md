@@ -78,6 +78,7 @@
   - [Pro Pinball](#pro-pinball)
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
+  - [Retribution](#retribution-1994)
   - [Rocky's Boots](#rockys-boots-1982)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
