@@ -44,6 +44,7 @@
   - [Fallout](#fallout)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
+  - [Formula One Grand Prix](#formula-one-grand-prix)
   - [Future Wars](#future-wars)
   - [Ghostbusters II](#ghostbusters-ii)
   - [Gods](#gods)
@@ -870,6 +871,16 @@ cycles = 6500
 ```
 
 [[Top]]
+
+---
+
+## Formula One Grand Prix
+
+### Fixing smoothness issue in fullscreen where parts of the screen are not updated
+
+If your system has an AMD graphics card, you can fix the smoothness issue by disabling the "Radeon Chill" setting.
+
+To disable Radeon Chill, open AMD Software, go to the Graphics menu, click on the Custom button, then set Radeon Chill to `Disabled`.
 
 ---
 
