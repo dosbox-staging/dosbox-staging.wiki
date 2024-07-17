@@ -882,6 +882,8 @@ If your system has an AMD graphics card, you can fix the smoothness issue by dis
 
 To disable Radeon Chill, open AMD Software, go to the Graphics menu, click on the Custom button, then set Radeon Chill to `Disabled`.
 
+[[Top]]
+
 ---
 
 ## Future Wars
