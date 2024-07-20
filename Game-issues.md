@@ -33,6 +33,7 @@
   - [Crazy Brix](#crazy-brix)
   - [Cyber Riders](#cyber-riders)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
+  - [Descent 1 and 2](#descent-1-and-2)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
   - [Duke Nukem 3D](#duke-nukem-3d)
@@ -656,6 +657,16 @@ cycles = 70000
 ## Dark Seed 2 (Win3.1)
 
 If you can't see any cut scenes/FMVs, it's likely you did a full install of the game. Go with the minimum install instead. The game requests 640x480 at 256 colours. [[Reference](https://www.vogons.org/viewtopic.php?p=369615#p369615)]
+
+[[Top]]
+
+---
+
+## Descent 1 and 2
+
+### Fixing Descent 1 and 2 running too fast
+
+Set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a playable speed.
 
 [[Top]]
 
