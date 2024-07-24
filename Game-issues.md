@@ -28,6 +28,7 @@
   - [Chrono Master](#chrono-master)
   - [Command & Conquer 1: Tiberian Dawn](#command--conquer-1-tiberian-dawn)
   - [Command & Conquer: Red Alert 1](#command--conquer-red-alert-1)
+  - [Constructor](#constructor)
   - [Conquest of the New World](#conquest-of-the-new-world)
   - [Corncub 3-D & Corncub Deluxe](#corncub-3-d--corncub-deluxe)
   - [Crazy Brix](#crazy-brix)
@@ -564,6 +565,15 @@ Drive E --> Red Alert (Soviet Disc 2)
 Drive F --> Aftermath (Disc 3)
 Drive G --> Counterstrike (Disc 4)
 ```
+
+[[Top]]
+
+---
+
+## Constructor
+
+While starting the game, Dosbox will freeze and spew a bunch of "Illegal Write" errors in the status window for a couple seconds until actually launching the game. To bypass this, you can use this modified UniVBE driver which tricks the game into thinking it's already loaded but instead just runs as is.
+https://www.dosdays.co.uk/topics/graphics_drivers.php
 
 [[Top]]
 
@@ -1497,6 +1507,8 @@ Get a Hex editor (e.g. [HxD]), then search and replace the following bytes at th
 (offset) (bytes to search for) => (new bytes value)
 C90D2(h) E8 A6 03 00 00 => 90 90 90 90 90
 ```
+
+Another method which doesn't involve hex editing is using this modified UniVBE driver which bypasses the game's own built-in UniVBE driver and simply runs as is. https://www.dosdays.co.uk/topics/graphics_drivers.php
 
 [[Top]]
 
