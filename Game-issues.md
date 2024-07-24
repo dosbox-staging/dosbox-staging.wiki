@@ -574,6 +574,7 @@ Drive G --> Counterstrike (Disc 4)
 
 While starting the game, Dosbox will freeze and spew a bunch of "Illegal Write" errors in the status window for a couple seconds until actually launching the game. To bypass this, you can use this modified UniVBE driver which tricks the game into thinking it's already loaded but instead just runs as is.
 https://www.dosdays.co.uk/topics/graphics_drivers.php
+To use this, make a backup first of the original "univbe.drv" which the game made and then replace it with the one from the link above. The file is located in your installation folder > settings
 
 [[Top]]
 
