@@ -572,7 +572,7 @@ Drive G --> Counterstrike (Disc 4)
 
 ## Constructor
 
-While starting the game, Dosbox will freeze and spew a bunch of "Illegal Write" errors in the status window for a couple seconds until actually launching the game. To fix this, you must delete files `UNIVBE.DRV` and `UVCONFIG.DAT` from directory `<GAME DIRECTORY>\SETTINGS`. This forces UNIVBE to do another discovery process which fixes the issue.
+While starting the game, Dosbox will freeze and spew a bunch of "Illegal Write" errors in the status window for a couple seconds until actually launching the game. To fix this, you must delete files `UNIVBE.DRV` and `UVCONFIG.DAT` from directory `<GAME DIRECTORY>\SETTINGS`. This forces UNIVBE to do another video card discovery process which fixes the issue.
 
 [[Top]]
 
