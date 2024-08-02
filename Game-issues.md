@@ -20,6 +20,7 @@
   - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [BAO Flight Simulator - Flight Shop Addon](#bao-flight-simulator---flight-shop-addon)
+  - [Beneath a Steel Sky](#beneath-a-steel-sky)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
   - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
@@ -369,6 +370,45 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 2. Open Dosbox-Staging.
 3. Install Microsoft Flight Simulator 5 which can be done from DOS or Windows 3.1.
 4. Install the Flight Shop Addon in Windows 3.1 **only**.
+
+[[Top]]
+
+---
+
+## Beneath a Steel Sky
+
+### Running Beneath a Steel Sky without the CDROM
+
+
+1. Download [skydrv.zip](https://github.com/user-attachments/files/16470781/skydrv.zip) and extract the file `skydrv.com` into your Beneath a Steel Sky game folder:  
+
+* For example: `c:\sky`
+
+2. Open Dosbox-Staging and imgmount the Beneath the Steel Sky CDROM: 
+
+* `imgmount d path\to\steelsky.iso`
+
+* Replace **path\to\steelsky.iso** with the location of the game ISO on your system.
+
+3. Copy the CDROM's contents to your `c:\sky` folder: 
+
+* `copy d:\ c:\sky`
+
+4. Unmount the Beneath a Steel Sky game CDROM:
+
+* `imgmount -u d`
+
+5. Navigate to your Beneath a Steel Sky game folder and run `skydrv.com cfg=.`
+
+* The `skydrv.com` program will search for the game files in your `c:\sky` folder and then run Beneath a Steel Sky without needing the CDROM in order to start the game. 
+
+For subsequent playthroughs, create a batch file that includes the following commands to run Beneath a Steel Sky without needing the CDROM:
+
+```
+c:
+cd sky
+skydrv.com cfg=.
+```
 
 [[Top]]
 
