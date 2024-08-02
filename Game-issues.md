@@ -380,13 +380,13 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 ### Running Beneath a Steel Sky without the CDROM
 
 
-1. Download [skydrv.zip](https://github.com/user-attachments/files/16470781/skydrv.zip) and extract the file `skydrv.com` into your Beneath a Steel Sky game folder:  
+1. Download [skydrv.zip](https://github.com/user-attachments/files/16470781/skydrv.zip) and extract the file `skydrv.com` into your Beneath a Steel Sky game folder on your C drive to be mounted:  
 
 * For example: `c:\sky`
 
-2. Open Dosbox-Staging and imgmount the Beneath the Steel Sky CDROM: 
+2. Open Dosbox-Staging and imgmount the Beneath the Steel Sky CDROM image as the D drive: 
 
-* `imgmount d path\to\steelsky.iso`
+* `imgmount d path\to\steelsky.iso -t cdrom`
 
 * Replace **path\to\steelsky.iso** with the location of the game ISO on your system.
 
