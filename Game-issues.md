@@ -392,7 +392,7 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 3. Copy the CDROM's contents to your `c:\sky` folder: 
 
-* `copy d:\ c:\sky`
+* `copy d:\*.* c:\sky`
 
 4. Unmount the Beneath a Steel Sky game CDROM:
 
