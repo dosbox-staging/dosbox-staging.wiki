@@ -21,13 +21,14 @@
 
 # General notes
 
-Apart from confirming there are no audio glitches, also make sure all the following features work:
+Apart from confirming the audio sounds correct and there are no glitches, also make sure all the following features work:
 
+- Switching back and forth between fullscreen & windowed mode
 - Manual pause/unpause
 - Automatic pausing via `pause_when_inactive = on` (in the `[sdl]` section)
 - Fast-forwarding with the **Alt+F12** hotkey
-- Switching back and forth between fullscreen & windowed mode
-- Capturing audio with the **Ctrl+F6** (**Cmd+F6**) hotkey
+- Capturing the audio output with the **Ctrl+F6** (**Cmd+F6**) hotkey
+- Capturing the MIDI output
 
 # Audio device tests
 
