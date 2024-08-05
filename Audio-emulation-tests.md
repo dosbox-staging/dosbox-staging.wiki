@@ -52,7 +52,16 @@ Also uses the Sound Blaster for sound effects.
 
 ### Cybersphere [OPL3]
 
-TODO
+This game writes to the OPL3 registers constantly, so the OPL emulation consumes a lot more CPU power than plain OPL games like DOOM.
+
+Make sure to test fast-forwarding thoroughly as well.
+
+- `--conf opl3.conf`
+- `--conf opl3.conf --set opl_filter=off`
+- `--conf opl3.conf --set "opl_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf opl3.conf --set rate=8000`
+- `--conf opl3.conf --set rate=96000`
+
 
 ### Dune [AdLib Gold]
 
@@ -97,7 +106,14 @@ TODO
 
 ## FluidSynth
 
-TODO
+### Gabriel Knight: Sins of the Fathers
+
+Also tests the Disney Sound Source: select Play in the main menu; there will be digital sound effects in the short intro animation before entering the bookstore.
+
+- `--conf fluidsynth-disney.conf`
+- `--conf fluidsynth-disney.conf --set "fsynth_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
+- `--conf fluidsynth-disney.conf --set rate=8000`
+- `--conf fluidsynth-disney.conf --set rate=96000`
 
 
 ## Game Blaster / Creative Music System (CMS)
@@ -143,7 +159,7 @@ Currently, fast-forwarding doesn't work correctly with the IMFC emulation.
 
 ### Ultima IV – The False Prophet
 
-Use `sidmodel = auto` and configure the game for Innovation sound.
+Use `sidmodel = auto` and configure the game for Innovation sound with `INSTALL.EXE`.
 
 
 ### Windwalker
