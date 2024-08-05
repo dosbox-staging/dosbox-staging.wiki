@@ -128,6 +128,8 @@ TODO
 
 ## IBM Music Feature Card (IMFC)
 
+Currently, fast-forwarding doesn't work correctly with the IMFC emulation.
+
 ### Police Quest 2 (demo)
 
 - `--conf imfc.conf` — filter should be on by default
