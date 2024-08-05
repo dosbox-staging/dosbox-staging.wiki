@@ -235,7 +235,7 @@ TODO
 
 ## Sound Blaster (DAC)
 
-## Panic by Future Crew [SB Pro 1]
+### Panic by Future Crew [SB Pro 1]
 
 - `--conf sbpro.conf --set sb_filter=modern` — lots of treble
 - `--conf sbpro.conf — as above (`modern` should be the default)
