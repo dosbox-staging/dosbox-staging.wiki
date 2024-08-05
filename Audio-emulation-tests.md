@@ -34,7 +34,7 @@ Apart from confirming the audio sounds correct and there are no glitches, also m
 
 This test pack contains the game demos and demoscene productions used in the below tests. To run the test cases, start Staging from the root directory of the test pack and pass the command line parameters starting with `--conf ...` for each test case.
 
-[#audio-tests.zip](https://github.com/user-attachments/files/15935678/audio-tests.zip)
+[audio-tests.zip](https://github.com/user-attachments/files/16490388/audio-tests.zip)
 
 
 ## AdLib / OPL / ESFM
