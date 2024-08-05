@@ -35,6 +35,8 @@ This test pack contains the game demos and demoscene productions used in the bel
 
 ### Prince of Persia (demo) [OPL2]
 
+Also uses the Sound Blaster for sound effects.
+
 - `--conf opl2.conf`
 - `--conf opl2.conf --set opl_filter=off`
 - `--conf opl2.conf --set "opl_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
@@ -233,7 +235,17 @@ TODO
 
 ## Sound Blaster (DAC)
 
-### Conquests of the Longbow: The Legend of Robin Hood (demo)
+## Panic by Future Crew [SB Pro 1]
+
+- `--conf sbpro.conf --set sb_filter=modern` — lots of treble
+- `--conf sbpro.conf — as above (`modern` should be the default)
+- `--conf sbpro.conf --set sb_filter=off` — lots of ugly high-frequency content
+- `--conf sbpro.conf --set sb_filter=auto` — dark sound with much less treble
+- `--conf sbpro.conf --set "sb_filter=hpf 8 300 lpf 8 3000"` — very strong boxy "phone speaker" sound
+- `--conf sbpro.conf --set rate=8000`
+- `--conf sbpro.conf --set rate=96000`
+
+### Conquests of the Longbow: The Legend of Robin Hood (demo) [SB16]
 
 OPL output is muted in these tests to better hear the high-frequency content of the Sound Blaster DAC output better.
 
