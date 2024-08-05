@@ -19,10 +19,15 @@
   - [Tandy 3-Voice](#tandy-3-voice)
 
 
-# General tests
+# General notes
 
-TODO
+Apart from confirming there are no audio glitches, also make sure all the following features work:
 
+- Manual pause/unpause
+- Automatic pausing via `pause_when_inactive = on` (in the `[sdl]` section)
+- Fast-forwarding with the **Alt+F12** hotkey
+- Switching back and forth between fullscreen & windowed mode
+- Capturing audio with the **Ctrl+F6** (**Cmd+F6**) hotkey
 
 # Audio device tests
 
