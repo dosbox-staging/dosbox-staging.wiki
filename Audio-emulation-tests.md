@@ -238,7 +238,7 @@ TODO
 ### Panic by Future Crew [SB Pro 1]
 
 - `--conf sbpro.conf --set sb_filter=modern` — lots of treble
-- `--conf sbpro.conf — as above (`modern` should be the default)
+- `--conf sbpro.conf` — as above (`modern` should be the default)
 - `--conf sbpro.conf --set sb_filter=off` — lots of ugly high-frequency content
 - `--conf sbpro.conf --set sb_filter=auto` — dark sound with much less treble
 - `--conf sbpro.conf --set "sb_filter=hpf 8 300 lpf 8 3000"` — very strong boxy "phone speaker" sound
