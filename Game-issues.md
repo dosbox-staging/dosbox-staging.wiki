@@ -93,6 +93,8 @@
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
   - [Swing / Marble Madness](#swing--marble-madness)
+  - [Tex Murphy: The Pandora Directive](#tex-murphy-the-pandora-directive)
+  - [Tex Murphy: Under a Killing Moon](#tex-murphy-under-a-killing-moon)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tie Fighter](#tie-fighter)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
@@ -2089,6 +2091,42 @@ To fix this issue, do the following:
 * You will now have two mount points: one for the mounted C drive and one for the D drive mounted as a CDROM.
 
 4. Navigate to your mounted C drive and run `SWING.EXE` as normal.
+
+[[Top]]
+
+---
+
+## Tex Murphy: The Pandora Directive
+
+### Playing The Pandora Directive without needing to swap discs
+
+Mount or imgmount all 6 discs as the D, E, F, G, H, and I drives respectively:
+
+```
+Drive D --> Disc 1
+Drive E --> Disc 2
+Drive F --> Disc 3
+Drive G --> Disc 4
+Drive H --> Disc 5
+Drive I --> Disc 6
+```
+
+[[Top]]
+
+---
+
+## Tex Murphy: Under a Killing Moon
+
+### Playing Under a Killing Moon without needing to swap discs
+
+Mount or imgmount all 4 discs as the D, E, F, and G drives respectively:
+
+```
+Drive D --> Disc 1
+Drive E --> Disc 2
+Drive F --> Disc 3
+Drive G --> Disc 4
+```
 
 [[Top]]
 
