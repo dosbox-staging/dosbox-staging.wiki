@@ -101,8 +101,21 @@ Recommended games for testing are marked with 🟢.
 
 ## CD Audio
 
-TODO
+### Pro Pinball - Timeshock!
 
+Use the below config and make sure there are no CD Audio glitches in the main menu, when loading the table, or in-game while playing.
+
+```ini
+[dosbox]
+memsize = 32
+vmemsize = 8
+
+[autoexec]
+c:
+imgmount d cd/*.cue -t iso
+cd tshock
+pinball
+```
 
 ## FluidSynth
 
@@ -135,11 +148,6 @@ Also tests the Disney Sound Source: select Play in the main menu; there will be 
 - `--conf gus.conf --set "gus_filter=hpf 8 300 lpf 8 3000"` — boxy "phone speaker" sound
 - `--conf gus.conf --set rate=8000`
 - `--conf gus.conf --set rate=96000`
-
-
-### Pinball Dreams
-
-TODO
 
 
 ## IBM Music Feature Card (IMFC)
@@ -254,8 +262,19 @@ ERIC XGA XMOUSE BLASTER 7 220 MT32 2 330
 
 ### Bumpy's Arcade Fantasy
 
-TODO
+Use the following config and make sure the game uses the correct instruments (the main melody should be played with a marimba like percussive instrument, and the background chords are played on a harpsichord).
 
+The few initial notes of the music are cut off, this is a known unsolved issue.
+
+```ini
+[midi]
+mididevice = mt32
+
+[autoexec]
+c:
+autotype -w 0.5 f3 f8
+bumpy
+```
 
 ## Sound Blaster (DAC)
 
