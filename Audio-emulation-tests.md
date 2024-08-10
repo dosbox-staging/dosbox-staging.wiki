@@ -310,18 +310,50 @@ The dragon laugh sample is played via the Tandy DAC at the beginning of the intr
 
 ### Space Quest I (PCjr)
 
-TODO
+Use the following config:
+
+```ini
+[dosbox]
+machine = pcjr
+
+[mixer]
+reverb = tiny
+```
 
 ### Leisure Suit Larry I (PCjr)
 
-TODO
+Use the following config:
+
+```ini
+[dosbox]
+machine = pcjr
+
+[mixer]
+reverb = tiny
+```
 
 ### Manhunter 1 - New York (PCjr)
 
-TODO
+Use the following config:
+
+```ini
+[dosbox]
+machine = pcjr
+
+[mixer]
+reverb = tiny
+```
 
 ### Zak McKracken and the Alien Mindbenders Enhanced (Tandy)
 
-TODO
+Use either verion 1 or 2 of the game with the following config:
+
+```ini
+[dosbox]
+machine = tandy
+
+[mixer]
+reverb = tiny
+```
 
 
