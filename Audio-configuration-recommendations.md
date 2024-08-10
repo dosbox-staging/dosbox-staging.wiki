@@ -102,6 +102,8 @@ chorus = normal
 
 ## Alone in the Dark
 
+You need to configure the game for **Sound Blaster** / **Sound Blaster (DMA)** sound with this config (it would before starting the intro if you select the Sound Blaster Pro option).
+
 ```ini
 [sblaster]
 sbtype = sbpro1
