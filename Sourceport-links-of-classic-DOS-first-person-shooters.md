@@ -83,7 +83,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 
 * [The Force Engine](https://theforceengine.github.io/)
 
-## Descent 1 2 3:
+## Descent 1 2:
 
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
 * [D2X-XL](http://www.descent2.de/d2x.html)
@@ -91,8 +91,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [Chocolate Descent](https://github.com/InsanityBringer/ChocolateDescent/releases)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
 * [Descent Mission Archive - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/dxma/)
-* [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaigns)
-* [Descent 3 Engine, GPL 3] (https://github.com/DescentDevelopers/Descent3)
+* [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaignx
 ## Freespace 1 & 2:
 
 * [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
@@ -256,9 +255,14 @@ Although Shadow Warrior is also offered free on GOG, the free version does not c
 * [Blake Stone: Planet Strike](https://www.gog.com/game/blake_stone_planet_strike)
 * [Rise of the Triad: Dark War](https://www.gog.com/game/rise_of_the_triad__dark_war)
 
+
+* marathon
+
 All of the following games are also freeware and/or not actively being sold, so you will **not** find them on GOG either:
 
 * TekWar
 * Legend of the Seven Paladins
 * Ken's Labyrinth 
 * In Pursuit of Greed
+
+not dos descent3  https://github.com/DescentDevelopers/Descent3
