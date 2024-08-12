@@ -83,7 +83,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 
 * [The Force Engine](https://theforceengine.github.io/)
 
-## Descent 1 & 2:
+## Descent 1 2 3:
 
 * [DXX-Rebirth](https://www.dxx-rebirth.com/download-dxx-rebirth/)
 * [D2X-XL](http://www.descent2.de/d2x.html)
@@ -92,7 +92,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
 * [Descent Mission Archive - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/dxma/)
 * [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaigns)
-
+* [Descent 3 Engine, GPL 3] (https://github.com/DescentDevelopers/Descent3)
 ## Freespace 1 & 2:
 
 * [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
