@@ -256,7 +256,7 @@ Although Shadow Warrior is also offered free on GOG, the free version does not c
 * [Rise of the Triad: Dark War](https://www.gog.com/game/rise_of_the_triad__dark_war)
 
 
-* marathon
+
 
 All of the following games are also freeware and/or not actively being sold, so you will **not** find them on GOG either:
 
@@ -264,5 +264,5 @@ All of the following games are also freeware and/or not actively being sold, so 
 * Legend of the Seven Paladins
 * Ken's Labyrinth 
 * In Pursuit of Greed
-
-not dos descent3  https://github.com/DescentDevelopers/Descent3
+* 2097: One Must Fall
+* OpenMRac
