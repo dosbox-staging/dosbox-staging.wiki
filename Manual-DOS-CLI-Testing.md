@@ -124,6 +124,11 @@ Testing to make sure that these environment variables work involves looking at a
 
 - `ECHO %PATH%` should print the contents of the `PATH` environment variable
 
+# Shell Redirection
+
+- `echo foo > test.txt` should overwrite the contents of `test.txt` with `foo` or create `test.txt` if it does not exist.
+- `echo foo >> test.txt` should append a new line containing `foo` to `test.txt` or create `test.txt` it it does not exist.
+
 # Shell History
 
 ## Encoding
