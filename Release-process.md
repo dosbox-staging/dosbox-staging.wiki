@@ -92,28 +92,23 @@ _When: 2-3 days before the planned release date of the RC_
 
 _When: 2-3 days before the planned release date of the RC_
 
-1. **Update/add the new version** in the following places. You can also check out an earlier "Bump 0.XX.X version to 0.XX.X" commit for a concrete example.
+1. **Update/add the new version** in the following places. You can also check out an earlier "Bump 0.XX.X version to 0.XX.X" commit for a concrete example. Commit these changes as "Bump version to 0.81.0"
 
     - `README`
-    - `meson.build` 
-    - `src/platform/visualc/config.h`
-    - `src/winres.rc`
+    - `src/winres.rc` (update the year too)
     - `tests/files/dosbox-staging-tests.conf`
     - `vcpkg.json`
     - Add the new release to `contrib/linux/dosbox-staging.metainfo.xml` with today's date (the date cannot be in the future!)
     - Update the year in the "Copyright 2024 The DOSBox Staging Team" string in `contrib/macos/Info.plist.template`
-	- Commit these changes as "Bump 0.80.1 version to 0.81.0" then push them up.
 
-2. Change all occurrences `--abbrev=4` (or 5) to `--abbrev=0` to keep the release artifact names free from the commit postfix (use `git grep '\-\-abbrev='` to find them).
-
-3. **Create an annotated tag** for the release candidate and push up the new tag:
+2. **Create an annotated tag** for the release candidate and push up the new tag:
 
 	```
 	git tag -a v0.81.0-rc1 -m "DOSBox Staging 0.81.0-rc1 release"
 	git push origin v0.81.0-rc1
 	```
 
-4. **Verify the new tag exists** on the [Tags page](https://github.com/dosbox-staging/dosbox-staging/tags).
+3. **Verify the new tag exists** on the [Tags page](https://github.com/dosbox-staging/dosbox-staging/tags).
 
 
 ### Test internally
@@ -134,13 +129,13 @@ What to test specifically:
 
 **macOS**
 
-  - Make sure the image in the DMG installer looks as it should.
-  - Make sure to test on the lowest supported OS version (e.g., Catalina).
-  - Ideally, test on both Intel and ARM machines, but at least test the Intel binary on ARM Macs via Rosetta (right-click on the DOSBox Staging icon, then tick the **Open using Rosetta** option).
+- Make sure the image in the DMG installer looks as it should.
+- Make sure to test on the lowest supported OS version (e.g., Catalina).
+- Ideally, test on both Intel and ARM machines, but at least test the Intel binary on ARM Macs via Rosetta (right-click on the DOSBox Staging icon, then tick the **Open using Rosetta** option).
 
 **Linux**
 
-  - Make sure the statically compiled binary works.
+- Make sure the statically compiled binary works.
 
 
 ### Update an existing release candidate (optional)
