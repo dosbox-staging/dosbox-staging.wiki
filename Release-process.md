@@ -125,7 +125,7 @@ What to test specifically:
 - Make sure the installer shows the correct version string.
 - Make sure the installed context menus work.
 - Confirm that uninstalling works.
-- Ideally, peform the tests on both Windows 10 and 11.
+- Ideally, perform the tests on both Windows 10 and 11.
 
 **macOS**
 
