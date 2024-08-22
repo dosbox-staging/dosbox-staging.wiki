@@ -648,7 +648,7 @@ Adobe Acrobat 9.0 PPD should also work with any DOS applications that have PostS
 
 Refer to included `README.WRI` for information and instructions, run `SETUP.EXE` installer, restart Windows and select Install with the PPD selected in PostScript Printers Control Panel and it will be added as an installed printer to your Printers Control Panel.
 
-Remember to configure printer port as `FILE:` so print to file is always offered. Select `Help` on the print pane to see help on the various options available and select `Contents` in Adobe Printer Driver Help to see the help index:
+Remember to configure printer port as `FILE:` so print to file is always offered. Select `Help` on the print pane to see help on the various options available and select `Contents` in Adobe Printer Driver 3.1 Help to see the help index:
 
 ![adobeps3printerconf]
 ![adobeps3printerdone]
