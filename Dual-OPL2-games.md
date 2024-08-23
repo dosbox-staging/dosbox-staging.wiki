@@ -28,6 +28,7 @@ The list has been collected from various sources and only a small percentage of 
 | Azrael's Tear |
 | B-17 Flying Fortress |
 | Battle Isle 2200 |
+| BattleTech: The Crescent Hawks' Revenge | | Select "Sound Blaster" as Music Device |
 | Blackthorne |
 | Body Blows |
 | Castle of Dr. Brain |
