@@ -717,7 +717,17 @@ If you can't see any cut scenes/FMVs, it's likely you did a full install of the 
 
 ### No mouse with Descent II 3dfx Voodoo update
 
-WORK IN PROGRESS
+Descent II 3dfx Voodoo update uses a method our integrated mouse driver doesn't support yet. To use mouse with Descent II 3dfx Voodoo update you should follow these instructions: 
+
+1. Disable integrated mouse driver by setting `dos_mouse_driver = false` in the DOSBox config file.
+
+2. Download and unzip `MOUSE.COM` driver from the archive below.
+
+3. Run `MOUSE.COM` so the mouse driver becomes available for the game.
+
+4. Run Descent II with 3dfx Voodoo.
+
+Download Microsoft Mouse driver v8.20a:
 
 [msmouse.zip](https://github.com/user-attachments/files/16739163/msmouse.zip)
 
