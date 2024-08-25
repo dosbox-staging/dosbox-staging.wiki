@@ -715,6 +715,12 @@ If you can't see any cut scenes/FMVs, it's likely you did a full install of the 
 
 ## Descent 1 and 2
 
+### No mouse with Descent II 3dfx Voodoo update
+
+WORK IN PROGRESS
+
+[msmouse.zip](https://github.com/user-attachments/files/16739163/msmouse.zip)
+
 ### Fixing Descent 1 and 2 running too fast
 
 Set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a playable speed.
