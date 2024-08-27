@@ -721,6 +721,9 @@ Descent II 3dfx Voodoo update v1.2 uses a mouse detection method our integrated 
 
 https://www.patches-scrolls.de/patch/1212/7/41505/download
 
+GitHub hosted download link: [d2vood_a.zip](https://github.com/user-attachments/files/16754961/d2vood_a.zip)
+
+
 ### Fixing Descent 1 and 2 running too fast
 
 Set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a playable speed.
