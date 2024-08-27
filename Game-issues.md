@@ -715,21 +715,11 @@ If you can't see any cut scenes/FMVs, it's likely you did a full install of the 
 
 ## Descent 1 and 2
 
-### No mouse with Descent II 3dfx Voodoo update
+### No mouse with Descent II 3dfx Voodoo update v1.2
 
-Descent II 3dfx Voodoo update uses a method our integrated mouse driver doesn't support yet. To use mouse with Descent II 3dfx Voodoo update you should follow these instructions: 
+Descent II 3dfx Voodoo update v1.2 uses a mouse detection method our integrated mouse driver doesn't support. To use mouse with Descent II 3dfx Voodoo update v1.2 you should install this unofficial Voodoo update v1.06b on top of your existing game to fix the mouse issue with the game:
 
-1. Disable integrated mouse driver by setting `dos_mouse_driver = false` in the DOSBox config file.
-
-2. Download and unzip `MOUSE.COM` driver from the archive below.
-
-3. Run `MOUSE.COM` so the mouse driver becomes available for the game.
-
-4. Run Descent II with 3dfx Voodoo.
-
-Download Microsoft Mouse driver v8.20a:
-
-[msmouse.zip](https://github.com/user-attachments/files/16739163/msmouse.zip)
+https://www.patches-scrolls.de/patch/1212/7/41505/download
 
 ### Fixing Descent 1 and 2 running too fast
 
