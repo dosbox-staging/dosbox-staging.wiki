@@ -715,9 +715,9 @@ If you can't see any cut scenes/FMVs, it's likely you did a full install of the 
 
 ## Descent 1 and 2
 
-### No mouse with Descent II 3dfx Voodoo update v1.2
+### Descent II 3dfx Voodoo update v1.2 is close to unplayable due to instability
 
-Descent II 3dfx Voodoo update v1.2 uses a mouse detection method our integrated mouse driver doesn't support. To use mouse with Descent II 3dfx Voodoo update v1.2 you should install this unofficial Voodoo update v1.06b on top of your existing game to fix the mouse issue with the game:
+Descent II 3dfx Voodoo update v1.2 was a buggy release by Parallax Software to bring initial Voodoo support for the game. 3dfx issued an unofficial update to fix many of the issues with v1.2 update that can be obtained from here:
 
 https://www.patches-scrolls.de/patch/1212/7/41505/download
 
