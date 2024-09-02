@@ -36,6 +36,7 @@
   - [Cyber Riders](#cyber-riders)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
   - [Descent 1 and 2](#descent-1-and-2)
+  - [Doom 1 and 2](#doom-1-and-2)
   - [Down in the Dumps](#down-in-the-dumps)
   - [Duke Nukem 2](#Duke-Nukem-2)
   - [Duke Nukem 3D](#duke-nukem-3d)
@@ -726,6 +727,24 @@ GitHub hosted alternative download link: [d2vood_a.zip](https://github.com/user-
 ### Fixing Descent 1 and 2 running too fast
 
 Set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a playable speed.
+
+[[Top]]
+
+---
+
+## Doom 1 and 2
+
+### Doom 1 and 2's sound and music do not play at all
+
+1. Open Dosbox-Staging and navigate to either your Doom 1 or Doom 2 folder. Note that the setup process is the same for both games.
+
+2. Run `SETUP.EXE` and in the Main Menu, select `Choose Music Sound Card`, then `Soundblaster` and save your settings.
+
+3. Now in the `SETUP.EXE` Main Menu, select `Choose Sound FX Card`,  then `Soundblaster`.
+
+4. Set `Port Address` to **220**, `IRQ` to **7**, then `DMA` to **1**, since these values are the default hardware values from `dosbox-staging.conf`.
+
+5. After returning to the Main Menu, go to the bottom of the list and depending on the game, select either `Save Parameters and Launch Doom` or `Save Parameters and Launch Doom II`.
 
 [[Top]]
 
