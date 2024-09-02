@@ -1897,6 +1897,8 @@ To skip the CD speed test, run `install /c`.
 
 ## Rise of the Triad: Dark War
 
+### Enabling GUS audio for ROTT
+
 1. Follow [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-Cards#procedure) to enable Gravis UltraSound in Dosbox-Staging.
 
 2. Open Dosbox-Staging, navigate to your `ROTT` folder, and run **`SNDSETUP.EXE`**.
