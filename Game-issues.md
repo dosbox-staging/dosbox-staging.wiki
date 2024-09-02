@@ -742,9 +742,9 @@ Set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a
 
 3. Now in the `SETUP.EXE` Main Menu, select `Choose Sound FX Card`,  then `Soundblaster`.
 
-4. Set `Port Address` to **220**, `IRQ` to **7**, then `DMA` to **1**, since these values are the default hardware values from `dosbox-staging.conf`.
+4. Set `Port Address` to **220**, `IRQ` to **7**, then `DMA` to **1**, since these values are the default hardware values from `dosbox-staging.conf`.  You can then set the number of sound effects to however many or few you want.
 
-5. After returning to the Main Menu, go to the bottom of the list and depending on the game, select either `Save Parameters and Launch Doom` or `Save Parameters and Launch Doom II`.
+5. After returning to the `SETUP.EXE` Main Menu, go to the bottom of the list and depending on the game, select either `Save Parameters and Launch Doom` or `Save Parameters and Launch Doom II`.
 
 [[Top]]
 
