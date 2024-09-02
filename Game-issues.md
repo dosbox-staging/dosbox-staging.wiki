@@ -84,6 +84,7 @@
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
   - [Retribution](#retribution-1994)
+  - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
   - [Rocky's Boots](#rockys-boots-1982)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
@@ -1889,6 +1890,22 @@ cycles = 2400
 The installer performs a CD speed test and will crash with a divide error if run from the ISO.
 
 To skip the CD speed test, run `install /c`.
+
+[[Top]]
+
+---
+
+## Rise of the Triad: Dark War
+
+1. Follow [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-Cards#procedure) to enable Gravis UltraSound in Dosbox-Staging.
+
+2. Open Dosbox-Staging, navigate to your `ROTT` folder, and run **`SNDSETUP.EXE`**.
+
+3. Open the `SETUP SOUND FX` submenu, select `ULTRASOUND`, then press `Enter` to save your changes. 
+
+4. For ROTT's music, enter the `SETUP MUSIC` submenu, select `ULTRASOUND` again, and press `Enter` to save your changes. 
+
+5. Press `Escape`, select `YES`, and press `Enter` to save your changes, then run `ROTT.EXE` as normal.
 
 [[Top]]
 
