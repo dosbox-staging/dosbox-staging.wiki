@@ -908,7 +908,19 @@ Note: To configure sound, music, and controls for Exhumed / Powerslave, you must
 
 ## Fallout
 
+### Fixing background music only playing once
+
 Background music plays only once and fails to loop unless cycles are fixed and set to 150000 together with the memsize set to 128. Cutscenes can also be stutter sometimes depending on the hardware, changing to the normal core might fix this.
+
+### Setup reports `not enough space` when selecting `Humongous Installation`
+
+The Fallout installer expects **at least 661 MB of space** in order to complete the `Humongous Installation`. As a result, you must mount your C drive with the `-freesize` parameter set to any number greater than `661` to satisfy the installer's free space requirement. 
+
+For example, the `mount` command below declares to Dosbox and by extension the Fallout installer that your mounted C drive has 1024 MB or 1 GB of space free:
+
+`mount c path\to\fallout1 -freesize 1024` 
+
+Replace **path\to\fallout1** with the relevant location on your system.
 
 [[Top]]
 
