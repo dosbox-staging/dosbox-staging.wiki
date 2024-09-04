@@ -1993,7 +1993,7 @@ The Italian version predates the English release, and its 16-bit high-colour (65
 
 Game menus become increasingly slow to navigate as the game progresses to the point it starts to reach unplayability.
 
-Go to game directory and open file `SFPD.INI` and edit value `Wing` from `0` to `1`. This will enable game's internal WinG acceleration support which will make rendering game menus 20x faster.
+Go to the game directory, open file `SFPD.INI` and edit value `Wing` from `0` to `1`. This will enable the game's internal WinG acceleration support, which will make rendering game menus 20x faster.
 
 [WinG](https://en.wikipedia.org/wiki/WinG) must be installed in order for this to work and can be downloaded from here:
 
