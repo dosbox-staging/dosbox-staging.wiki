@@ -19,3 +19,7 @@ If you use `cputype=pentium_mmx` to run the application with Pentium MMX, make
 <img width="1392" alt="Screenshot 2024-09-04 at 9 13 28" src="https://github.com/user-attachments/assets/31dad8d7-cdf6-4efe-bac4-de690ea7d95b">
 
 [[Top]]
+
+---
+
+[Top]: Application-issues
