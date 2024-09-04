@@ -415,6 +415,10 @@ cd sky
 skydrv.com cfg=.
 ```
 
+### Preventing audio stuttering in Beneath a Steel Sky's intro sequence
+
+For Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 4000` in `dosbox-staging.conf`.
+
 [[Top]]
 
 ---
