@@ -18,9 +18,9 @@ Working with disc images in Windows 3.x is done with batch files. More about how
 
 ## Setting the environment right
 
-By default Windows 3.x launches batch files in full screen DOS Prompt which is annoying. You can fix this by configuring batch files to launch in a window with these steps:
+By default Windows 3.x runs batch files in full screen DOS Prompt which is annoying. You can fix this by configuring batch files to run in a window with these steps:
 
-1. From Program Manager open Main Program Group and launch PIF Editor.
+1. From Program Manager open Main Program Group and run PIF Editor.
 
 2. Select File menu and select Open...
 
@@ -54,7 +54,7 @@ Now we must add the icon for the batch file to game Program Group like this:
 
 <img width="903" alt="Screenshot 2024-09-04 at 21 12 09" src="https://github.com/user-attachments/assets/6dba3522-969a-4dce-afad-8ad9bd518fba">
 
-6. The icon has been created. Double click the icon to run the batch file and launch the game with correct disc image(s) loaded:
+6. The icon has been created. Double click the batch file icon and double click the game icon to run the game with correct disc image(s) loaded:
 
 <img width="1047" alt="Screenshot 2024-09-04 at 21 16 50" src="https://github.com/user-attachments/assets/268a8262-2c78-41b7-ab6f-6f2cd34e1ece">
 
