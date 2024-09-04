@@ -916,7 +916,7 @@ Background music plays only once and fails to loop unless cycles are fixed and s
 
 The Fallout installer expects **at least 661 MB of space** in order to complete the `Humongous Installation`. As a result, you must mount your C drive with the `-freesize` parameter set to any number greater than `661` to satisfy the installer's free space requirement. 
 
-For example, the `mount` command below declares to Dosbox and by extension the Fallout installer that your mounted C drive has 1024 MB or 1 GB of space free:
+For example, the `mount` command below declares to Dosbox-Staging and by extension the Fallout installer that your mounted C drive has 1024 MB or 1 GB of space free:
 
 `mount c path\to\fallout1 -freesize 1024` 
 
