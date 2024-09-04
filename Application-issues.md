@@ -16,7 +16,7 @@ Adobe Photoshop 4.x will not run by clicking the application icon after install.
 
 If you use `cputype=pentium_mmx` to run the application with Pentium MMX, make sure you have updated to version 4.0.1, as it includes significant stability improvements for the application when running on MMX-enabled processors. This update is highly recommended to anyone using Adobe Photoshop 4.0.
 
-<img width="1392" alt="Screenshot 2024-09-04 at 9 13 28" src="https://github.com/user-attachments/assets/31dad8d7-cdf6-4efe-bac4-de690ea7d95b">
+<img width="1392" alt="Screenshot 2024-09-04 at 10 23 47" src="https://github.com/user-attachments/assets/4cdaf224-aac9-45f7-a70a-2497601d7f09">
 
 [[Top]]
 
