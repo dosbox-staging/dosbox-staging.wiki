@@ -56,6 +56,8 @@ Now we must add the icon for the batch file to game Program Group like this:
 
 <img width="1047" alt="Screenshot 2024-09-04 at 21 16 50" src="https://github.com/user-attachments/assets/268a8262-2c78-41b7-ab6f-6f2cd34e1ece">
 
+[[Top]]
+
 ---
 
 [Top]: Working-with-disc-images-in-Windows-3.x
