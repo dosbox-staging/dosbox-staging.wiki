@@ -14,7 +14,7 @@
 
 ## Basics before starting
 
-Working with disc images in Windows 3.x is done with batch files. More about how to author batch files to prepare your games run can be found in article [Preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files).
+Working with disc images in Windows 3.x is done with batch files. More about how to author batch files to prepare your games to run can be found in article [preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files).
 
 ## Setting the environment right
 
