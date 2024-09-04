@@ -40,6 +40,15 @@ Now we must add the icon for the batch file to game Program Group like this:
 
 <img width="1048" alt="Screenshot 2024-09-04 at 21 01 21" src="https://github.com/user-attachments/assets/6ea9601f-c828-4357-bc06-d4567fa2634c">
 
+1. With the correct Program Group active select File and select New...
+
+2. Select Program Item and select OK.
+
+3. To description box type name of the icon for example Image Mounter and select Browse...
+
+4. Select the batch file you created and select OK:
+
+<img width="951" alt="Screenshot 2024-09-04 at 21 11 05" src="https://github.com/user-attachments/assets/90a62355-c89d-43d9-b7d0-0141b5f1e2f1">
 
 
 ---
