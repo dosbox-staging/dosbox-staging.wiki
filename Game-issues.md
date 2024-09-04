@@ -58,6 +58,7 @@
   - [Heroes of Might & Magic](#heroes-of-might--magic)
   - [Hi-Octane](#hi-octane)
   - [Hostages (USA: Hostage: Rescue Mission)](#hostages-usa-hostage-rescue-mission)
+  - [In the 1st Degree](#in-the-1st-degree)
   - [Indiana Jones and His Desktop Adventures (Win3.1)](#indiana-jones-and-his-desktop-adventures-win31)
   - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
@@ -1127,6 +1128,14 @@ vmem_delay = on
 [cpu]
 cycles = 1500
 ```
+
+[[Top]]
+
+---
+
+## In the 1st Degree
+
+If the game won't run with a message that at least 256 colours are required you are running Windows 3.x at 16 colours or 16.7 million colours. Set Windows 3.x display driver to run at 640x480 with 64K colours for optimal experience with this game.
 
 [[Top]]
 
