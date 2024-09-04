@@ -1135,7 +1135,7 @@ cycles = 1500
 
 ## In the 1st Degree
 
-If the game won't run with a message that at least 256 colours are required you are running Windows 3.x at 16 colours or 16.7 million colours. Set Windows 3.x display driver to run at 640x480 with 64K colours for optimal experience with this game.
+If the game won't run with a message that at least 256 colours are required you are running Windows 3.x at 16 colours or 16.7 million colours. Set Windows 3.x display driver to 640x480 resolution with 64K colours for optimal experience with this game.
 
 [[Top]]
 
