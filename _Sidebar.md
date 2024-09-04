@@ -40,6 +40,7 @@
 * [Video cards](Video-cards)
 
 ### Issues
+* [Application issues](Application-issues)
 * [Controller issues](Controller-issues)
 * [Game issues](Game-issues)
 * [Sound issues](Sound-issues)
