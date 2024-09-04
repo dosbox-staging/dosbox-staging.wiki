@@ -14,7 +14,7 @@
 
 ## Basics before starting
 
-Working with disc images in Windows 3.x is done with batch files. More about how to author batch files to prepare your games run can be found in article [Preparing games to run with batch files].
+Working with disc images in Windows 3.x is done with batch files. More about how to author batch files to prepare your games run can be found in article [Preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files).
 
 Adobe Photoshop 4.x will not run by clicking the application icon after install. To run Adobe Photoshop 4.x, you must open File Manager and run `PHOTOSHP.EXE` manually. The first attempt to run after starting a fresh Windows session will always fail with no warning provided, and the second attempt will run the program successfully.
 
