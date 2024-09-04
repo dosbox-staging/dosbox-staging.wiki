@@ -1999,6 +1999,8 @@ Go to game directory and open file `SFPD.INI` and edit value `Wing` from `0` to 
 
 [wing10.zip](https://github.com/dosbox-staging/dosbox-staging/files/15445689/wing10.zip)
 
+Set Windows 3.x display driver to 640x480 resolution with 256 colours for optimal experience with this game.
+
 [[Top]]
 
 ---
