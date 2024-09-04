@@ -18,11 +18,19 @@ Working with disc images in Windows 3.x is done with batch files. More about how
 
 ## Setting the environment right
 
+By default Windows 3.x launches batch files in full screen DOS Prompt which is annoying. You can fix this by configuring batch files to launch in a window with these steps:
 
+1. From Program Manager open Main icon group and launch PIF Editor.
 
+2. Select File menu and select Open...
 
+3. Select file `_DEFAULT.PIF` and click OK.
 
+4. Set Video Memory to High Graphics and Display Usage to Windowed:
 
+<img width="910" alt="Screenshot 2024-09-04 at 20 49 20" src="https://github.com/user-attachments/assets/d217f20e-c2d8-496f-bc82-8851c6aa93d3">
+
+5. Select File menu, select Save and then close the window.
 
 ## Adding icons for batch files
 
