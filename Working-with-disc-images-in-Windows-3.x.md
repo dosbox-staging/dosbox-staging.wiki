@@ -54,7 +54,7 @@ Now we must add the icon for the batch file to game Program Group like this:
 
 <img width="903" alt="Screenshot 2024-09-04 at 21 12 09" src="https://github.com/user-attachments/assets/6dba3522-969a-4dce-afad-8ad9bd518fba">
 
-6. The icon has been created. Double click the icon to run the batch file and launch the game with correct disc image(s):
+6. The icon has been created. Double click the icon to run the batch file and launch the game with correct disc image(s) loaded:
 
 <img width="1047" alt="Screenshot 2024-09-04 at 21 16 50" src="https://github.com/user-attachments/assets/268a8262-2c78-41b7-ab6f-6f2cd34e1ece">
 
