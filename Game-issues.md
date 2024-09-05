@@ -100,6 +100,7 @@
   - [Tex Murphy: Under a Killing Moon](#tex-murphy-under-a-killing-moon)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tie Fighter](#tie-fighter)
+  - [Tomb Raider 1](#tomb-raider-1)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Viper (1998)](#viper-1998)
   - [Virtual Pool](#virtual-pool)
@@ -2282,6 +2283,16 @@ debug mission\b2m4gw.tie < fix.key > fix.out
 ```
 
 Simply get and copy the [`DEBUG.EXE`] utility to your environment as described in the [Utilities] section of the Wiki.
+
+[[Top]]
+
+---
+
+## Tomb Raider 1
+
+### Fixing Tomb Raider crashing when accessing the inventory in `ems` mode
+
+The inventory crash does **not** happen in `xms` mode, so you will need to set `ems = false` ***and*** `xms = true` in `dosbox-staging.conf`.
 
 [[Top]]
 
