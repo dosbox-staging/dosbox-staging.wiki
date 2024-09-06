@@ -855,4 +855,4 @@ You must set `DOSPRMPT.PIF` with the PIF Editor to Video Memory: High Graphics a
 [codepage windows missing support]: https://user-images.githubusercontent.com/48332137/206917358-0a6c1821-5c02-4021-9d08-979c7aafb9d3.png
 [codepage remove tool startup]: https://user-images.githubusercontent.com/48332137/206917477-cbac693f-5052-437b-a34c-198a274ff9d5.png
 [driver override Polish font issue]: https://user-images.githubusercontent.com/48332137/206917917-fd429e0b-fae9-48d0-9cf0-128095dd9098.png
-[windows 3.x pif editor]: https://github.com/user-attachments/assets/4270109f-c4b8-481e-a302-d698a9ba8f22.png
+[windows 3.x pif editor]: https://github.com/user-attachments/assets/4270109f-c4b8-481e-a302-d698a9ba8f22
