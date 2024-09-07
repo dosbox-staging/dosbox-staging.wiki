@@ -914,6 +914,12 @@ Note: To configure sound, music, and controls for Exhumed / Powerslave, you must
 
 ## Fallout
 
+### Fallout v1.2 semi-official patch
+
+Patch v1.2 of the game was released by Interplay on game discs manufactured after January 1998 but never distributed as an installable patch. The game requires this patch version to run smoothly without issues and can be obtained from here:
+
+https://www.nma-fallout.com/resources/fallout-v-1-2-patch-by-teamx-unofficial.54/
+
 ### Fixing background music only playing once
 
 Background music plays only once and fails to loop unless cycles are fixed and set to 150000 together with the memsize set to 128. Cutscenes can also be stutter sometimes depending on the hardware, changing to the normal core might fix this.
