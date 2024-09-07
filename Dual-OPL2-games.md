@@ -28,7 +28,7 @@ The list has been collected from various sources and only a small percentage of 
 | Azrael's Tear |
 | B-17 Flying Fortress |
 | Battle Isle 2200 |
-| BattleTech: The Crescent Hawks' Revenge | | Select "Sound Blaster" as Music Device |
+| BattleTech: The Crescent Hawks' Revenge | 🟢 | Select "Sound Blaster" as Music Device |
 | Blackthorne |
 | Body Blows |
 | Castle of Dr. Brain |
@@ -58,6 +58,7 @@ The list has been collected from various sources and only a small percentage of 
 | Hoyle's Official Book of Games Volume 3 |
 | Indiana Jones and the Fate of Atlantis |
 | Inherit The Earth: Quest For The Orb |
+| Jill of the Jungle | 🟢 | Select "Sound Blaster" as Music Device |
 | Jones in the Fast Lane |
 | King's Quest V |
 | Knights of Xentar (Dragon Knight III) | 🟢 |
