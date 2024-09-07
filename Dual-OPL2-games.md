@@ -35,6 +35,7 @@ The list has been collected from various sources and only a small percentage of 
 | Cobra Mission | 🟢 |
 | Command Adventures: Starship |
 | Conquests of the Longbow: The Legend of Robin Hood |
+| Darklands |
 | David Leadbetter's Greens |
 | Death Gate |
 | Der Clou (The Clue!) |
@@ -46,6 +47,7 @@ The list has been collected from various sources and only a small percentage of 
 | Elvira: Mistress of the Dark | 🟢 |
 | F-117A Nighthawk Stealth Fighter 2.0 |
 | F-15 Strike Eagle III |
+| Fleet Defender |
 | Formula One Grand Prix |
 | Gobliins 2 |
 | Gods |
@@ -69,6 +71,7 @@ The list has been collected from various sources and only a small percentage of 
 | Lord of the Rings Volume 1 |
 | Lord of the Rings Volume 2 |
 | Master of Magic |
+| Master of Orion |
 | Mixed-Up Mother Goose |
 | Mixed-up Fairy Tales |
 | Pirates! Gold |
@@ -79,6 +82,7 @@ The list has been collected from various sources and only a small percentage of 
 | Return of the Phantom |
 | Settlers II |
 | Sid Meier's Civilization |
+| Sid Meier's Colonization |
 | Sid Meier's Railroad Tycoon Deluxe | 🟢 |
 | Silpheed |
 | Space Quest 3 | 🟢 |
