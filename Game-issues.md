@@ -920,7 +920,7 @@ Patch v1.2 of the game was released by Interplay on game discs manufactured afte
 
 https://www.nma-fallout.com/resources/fallout-v-1-2-patch-by-teamx-unofficial.54/
 
-### Fixing background music only playing once
+### Fixing background music only playing once (Fallout v1.2 should fix this)
 
 Background music plays only once and fails to loop unless cycles are fixed and set to 150000 together with the memsize set to 128. Cutscenes can also be stutter sometimes depending on the hardware, changing to the normal core might fix this.
 
