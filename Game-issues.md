@@ -914,7 +914,7 @@ Note: To configure sound, music, and controls for Exhumed / Powerslave, you must
 
 ## Fallout
 
-### Fallout v1.2 semi-official patch
+### Fallout v1.2 patch (semi-official)
 
 Fallout v1.2 was released by Interplay on game discs manufactured after January 1998 but never distributed as an installable patch. The game requires v1.2 patch release to run without issues and can be obtained from here:
 
