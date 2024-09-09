@@ -275,7 +275,7 @@ How to run 1942: The Pacific Air War (including Gold):
 ```
 [mouse]
 vmware_mouse = false
-``
+```
 2.  Install game on Windows.
 3.  Sound selection doesn't seem to have any importance.
 4.  Copy INSTALL.EXE and INSTALL.INF from the CD to the installation directory (C:\MPS\PAWGOLD by default).
