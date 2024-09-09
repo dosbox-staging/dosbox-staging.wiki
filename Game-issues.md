@@ -269,7 +269,7 @@ This is a common issue so we're including it here. For a workaround read this:
 
 ## 1942: The Pacific Air War including Gold
 
-A workaround for 1942: The Pacific Air War or 1942: The Pacific Air War Gold:
+A workaround for 1942: The Pacific Air War including Gold:
 
 1.  Install game on Windows.
 2.  Sound selection doesn't seem to have any importance.
