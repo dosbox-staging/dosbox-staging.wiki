@@ -269,7 +269,24 @@ This is a common issue so we're including it here. For a workaround read this:
 
 ## 1942: The Pacific Air War
 
-Lorem ipsum lorem ipsum lorem ipsum.
+A workaround for 1942: The Pacific Air War or 1942: The Pacific Air War Gold:
+
+1.  Install game on Windows.
+2.  Sound selection doesn't seem to have any importance.
+3.  Copy INSTALL.EXE and INSTALL.INF from the CD to the installation directory (C:\MPS\PAWGOLD by default).
+4.  Exit Windows and run INSTALL.EXE and chose the appropriate sound hardware.
+5.  Download Jemm 5.84 from https://github.com/Baron-von-Riedesel/Jemm.
+6.  Unpack the archive's content to a directory.
+7.  Make sure that xms=false, ems=false and umb=false.
+8.  Install Jemm: jemmex.exe d=128 frame=e000 noinvlpg noram load.
+9.  Run PAW with 1942FULL.EXE.
+10. Remove JemmEx from memory with jemmex.exe unload.
+
+If UMBs are enabled by removing "noram" and a TSR is loaded there, Jemm won't be able to remove itself from memory and Staging will have to be restarted to run other games that don't tolerate an EMM (Ultima VII, Sperpent Isle, Comanche etc.).
+
+The "noinvlpg" parameter is apparently required when Jemm is running inside emulators (QEMU, 86Box, PCEm etc.).
+
+The Windows side of PAW is semi-working. I wasn't able to run the game from Windows, but the ships/planes database is functional.
 
 [[Top]]
 
