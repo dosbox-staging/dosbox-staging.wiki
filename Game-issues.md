@@ -291,7 +291,7 @@ If UMBs are enabled by removing "noram" and a TSR is loaded there, Jemm won't be
 
 The "noinvlpg" parameter is apparently required when Jemm is running inside emulators (QEMU, 86Box, PCEm etc.).
 
-The Windows side of PAW is semi-working. I wasn't able to run the game from Windows, but the ships/planes database is functional.
+The Windows side of PAW is semi-working. I wasn't able to run the game from Windows, but the extra content included with Gold is functional.
 
 [[Top]]
 
