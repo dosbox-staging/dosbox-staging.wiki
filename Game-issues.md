@@ -282,7 +282,7 @@ How to run 1942: The Pacific Air War including Gold:
 9.  Run PAW with 1942FULL.EXE.
 10. Remove JemmEx from memory with jemmex.exe unload.
 
-If UMBs are enabled by removing "noram" and a TSR is loaded there, Jemm won't be able to remove itself from memory and Staging will have to be restarted to run other games that don't tolerate an EMM (Ultima VII, Sperpent Isle, Comanche etc.).
+If UMBs are enabled by removing "noram" and a TSR is loaded there, Jemm won't be able to remove itself from memory and Staging will have to be restarted to run other games that don't tolerate an EMM (Ultima VII, Serpent Isle, Comanche etc.).
 
 The "noinvlpg" parameter is apparently required when Jemm is running inside emulators (QEMU, 86Box, PCEm etc.).
 
