@@ -14,7 +14,7 @@
 - [Reversed stereo in game](#reversed-stereo-in-game)
 
 **Game-specific issues and fixes**
-  - [1942: The Pacific Air War including Gold](#1942-the-pacific-air-war-including-gold)
+  - [1942: The Pacific Air War (including Gold)](#1942-the-pacific-air-war-(including-gold))
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
   - [Alpha Storm](#alpha-storm)
@@ -267,7 +267,7 @@ This is a common issue so we're including it here. For a workaround read this:
 
 ---
 
-## 1942: The Pacific Air War including Gold
+## 1942: The Pacific Air War (including Gold)
 
 How to run 1942: The Pacific Air War including Gold:
 
