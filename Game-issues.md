@@ -278,9 +278,9 @@ How to run 1942: The Pacific Air War (including Gold):
 5.  Download Jemm 5.84 from https://github.com/Baron-von-Riedesel/Jemm.
 6.  Unpack the archive's content to a directory.
 7.  Make sure that xms=false, ems=false and umb=false.
-8.  Install Jemm: jemmex.exe d=128 frame=e000 noinvlpg noram load.
+8.  Load Jemm to memory: jemmex.exe d=128 frame=e000 noinvlpg noram load.
 9.  Run PAW with 1942FULL.EXE.
-10. Remove JemmEx from memory with jemmex.exe unload.
+10. Remove Jemm from memory with jemmex.exe unload.
 
 If UMBs are enabled by removing "noram" and a TSR is loaded there, Jemm won't be able to remove itself from memory and Staging will have to be restarted to run other games that don't tolerate an EMM (Ultima VII, Serpent Isle, Comanche etc.).
 
