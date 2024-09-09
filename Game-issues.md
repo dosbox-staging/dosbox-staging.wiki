@@ -272,7 +272,7 @@ This is a common issue so we're including it here. For a workaround read this:
 How to run 1942: The Pacific Air War (including Gold):
 
 1.  DOSBox Staging's integrated VMWare mouse interface conflicts with Jemm. To fix this set your config file to:
-``
+```
 [mouse]
 vmware_mouse = false
 ``
