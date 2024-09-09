@@ -271,16 +271,21 @@ This is a common issue so we're including it here. For a workaround read this:
 
 How to run 1942: The Pacific Air War (including Gold):
 
-1.  Install game on Windows.
-2.  Sound selection doesn't seem to have any importance.
-3.  Copy INSTALL.EXE and INSTALL.INF from the CD to the installation directory (C:\MPS\PAWGOLD by default).
-4.  Exit Windows and run INSTALL.EXE and chose the appropriate sound hardware.
-5.  Download Jemm 5.84 from https://github.com/Baron-von-Riedesel/Jemm.
-6.  Unpack the archive's content to a directory.
-7.  Make sure that xms=false, ems=false and umb=false.
-8.  Load Jemm to memory: jemmex.exe d=128 frame=e000 noinvlpg noram load.
-9.  Run PAW with 1942FULL.EXE.
-10. Remove Jemm from memory: jemmex.exe unload.
+1.  DOSBox Staging's integrated VMWare mouse interface conflicts with Jemm. To fix this set your config file to:
+`
+[mouse]
+vmware_mouse = false
+`
+2.  Install game on Windows.
+3.  Sound selection doesn't seem to have any importance.
+4.  Copy INSTALL.EXE and INSTALL.INF from the CD to the installation directory (C:\MPS\PAWGOLD by default).
+5.  Exit Windows and run INSTALL.EXE and chose the appropriate sound hardware.
+6.  Download Jemm 5.84 from https://github.com/Baron-von-Riedesel/Jemm.
+7.  Unpack the archive's content to a directory.
+8.  Make sure that xms=false, ems=false and umb=false.
+9.  Load Jemm to memory: jemmex.exe d=128 frame=e000 noinvlpg noram load.
+10.  Run PAW with 1942FULL.EXE.
+11. Remove Jemm from memory: jemmex.exe unload.
 
 If UMBs are enabled by removing "noram" and a TSR is loaded there, Jemm won't be able to remove itself from memory and Staging will have to be restarted to run other games that don't tolerate an EMM (Ultima VII, Serpent Isle, Comanche etc.).
 
