@@ -14,6 +14,7 @@
 - [Reversed stereo in game](#reversed-stereo-in-game)
 
 **Game-specific issues and fixes**
+  - [1942: The Pacific Air War](#1942:-the-pacific-air-war)
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
   - [Alpha Storm](#alpha-storm)
@@ -265,6 +266,12 @@ This is a common issue so we're including it here. For a workaround read this:
 [[Top]]
 
 ---
+
+## 1942: The Pacific Air War
+
+Lorem ipsum lorem ipsum lorem ipsum.
+
+[[Top]]
 
 ## Albion
 
