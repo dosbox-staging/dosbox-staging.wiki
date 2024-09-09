@@ -14,7 +14,7 @@
 - [Reversed stereo in game](#reversed-stereo-in-game)
 
 **Game-specific issues and fixes**
-  - [1942: The Pacific Air War](#1942:-the-pacific-air-war)
+  - [1942: The Pacific Air War](#1942-the-pacific-air-war)
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
   - [Alpha Storm](#alpha-storm)
