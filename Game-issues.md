@@ -86,7 +86,7 @@
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
   - [Retribution](#retribution-1994)
-  - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not:-the-riddle-of-master-lu)
+  - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripley's-believe-it-or-not!:-the-riddle-of-master-lu)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
   - [Rocky's Boots](#rockys-boots-1982)
   - [Screamer](#screamer)
