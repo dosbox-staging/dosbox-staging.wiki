@@ -86,6 +86,7 @@
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
   - [Retribution](#retribution-1994)
+  - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not!-the-riddle-of-master-lu)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
   - [Rocky's Boots](#rockys-boots-1982)
   - [Screamer](#screamer)
@@ -1951,6 +1952,20 @@ cycles = 2400
 The installer performs a CD speed test and will crash with a divide error if run from the ISO.
 
 To skip the CD speed test, run `install /c`.
+
+[[Top]]
+
+---
+
+## Ripley's Believe It or Not!: The Riddle of Master Lu
+
+General MIDI music cannot be selected with Sound Blaster 16:
+
+1. Open file `RIDDLE.CFG`.
+
+2. Set `MIDI_TYPE` to value `a001`.
+
+3. Make sure `MIDI_PORT` is set to value `330` or the configured address of your MIDI interface.
 
 [[Top]]
 
