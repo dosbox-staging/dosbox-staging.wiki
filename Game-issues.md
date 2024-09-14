@@ -282,7 +282,7 @@ More about DOS/32: https://en.wikipedia.org/wiki/DOS/32
 
 More about DOS extenders: https://en.wikipedia.org/wiki/DOS_extender
 
-More about LaserLock copy protection: https://en.wikipedia.org/wiki/LaserLock
+More about LaserLock: https://en.wikipedia.org/wiki/LaserLock
 
 [[Top]]
 
