@@ -1965,7 +1965,9 @@ General MIDI music cannot be selected with Sound Blaster 16:
 
 2. Set `MIDI_TYPE` to value `a001`.
 
-3. Make sure `MIDI_PORT` is set to value `330` or the configured address of your MIDI interface.
+3. Set `MIDI_TYPE_NAME` to value `General Midi`.
+
+4. Make sure `MIDI_PORT` is set to value `330` or the configured address of your MIDI interface.
 
 [[Top]]
 
