@@ -276,7 +276,7 @@ LaserLock also known as LaserLok is a CD-ROM copy protection scheme introduced i
 
 To defeat LaserLock you must replace DOS/4GW with a different DOS extender like open source DOS/32 as LaserLock depends on DOS/4GW for its disc integrity checks. With Orion Burger (1996) simply download DOS/32 from the link below, place it into the game directory and run the game with `DOS32A.EXE BURGER.EXE -c` and the game runs normally. The same approach should apply to all DOS games with LaserLock.
 
-Download DOS/32: [dos32a.zip](https://github.com/user-attachments/files/17004012/dos32a.zip)
+Download DOS/32: [dos32a-912-bin.zip](https://github.com/user-attachments/files/17004258/dos32a-912-bin.zip)
 
 More about DOS/32: https://en.wikipedia.org/wiki/DOS/32
 
