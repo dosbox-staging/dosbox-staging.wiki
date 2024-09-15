@@ -274,7 +274,9 @@ This is a common issue so we're including it here. For a workaround read this:
 
 LaserLock also known as LaserLok is a CD-ROM copy protection scheme introduced in 1995. When you run a game with LaserLock its presence can be observed from a cryptic text: "Checking CD-ROM. This will take 10 to 25 seconds depending on your CD drive..." followed by some kind of error message like "Stack fault.".
 
-To defeat LaserLock you must replace DOS/4GW with a different DOS extender like open source DOS/32 as LaserLock depends on DOS/4GW for its disc integrity checks. With Orion Burger (1996) simply download DOS/32 from the link below, place it into the game directory and run the game with `DOS32A.EXE BURGER.EXE -c` and the game runs normally. The same approach should apply to all DOS games with LaserLock.
+To defeat LaserLock you must replace DOS/4GW with a different DOS extender like open source DOS/32 as LaserLock depends on DOS/4GW for its disc integrity checks. With Orion Burger (1996) simply download DOS/32 from the link below, place it into the game directory and run the game with `DOS32A.EXE BURGER.EXE -c` and the game runs normally.
+
+The same approach should apply to all DOS games with LaserLock, however some games may come with the DOS extender bundled into the main executable. In these cases use `SB.EXE` that comes with DOS/32. Running `SB.EXE /?` will show you help how to replace DOS/4GW with DOS/32. Please make a backup of your executable before attempting to replace the DOS extender.
 
 Download DOS/32: [dos32a-912-bin.zip](https://github.com/user-attachments/files/17004258/dos32a-912-bin.zip)
 
