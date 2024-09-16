@@ -3,6 +3,7 @@
 
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loud--cant-hear-sound-effects)
 - [HMI setup with GUS](#hmi-setup-with-gus)
+- [No sound or music at all in any game](#no-sound-or-music-at-all-in-any-game)
 - [Reversed stereo](#reversed-stereo)
 - [Sound Blaster-specific](#sound-blaster-specific)
 - [Sound drivers](#sound-drivers)
@@ -39,6 +40,35 @@ Open `SETUP.INI` and under `[MIDISETTINGS]` change the line that contains `Devic
 
 **Don't run ULTRAMID.EXE!** Always run `LOADPATS.EXE` located in game folder first before running the setup utility or the game. 
 After this the setup utility should automatically detect GUS at port 240.
+
+[[Top]]
+
+---
+
+# No sound or music at all in any game
+
+By default, Dosbox-Staging uses the following default hardware values for sound and music:
+
+```ini
+[sblaster]
+sbtype      = sb16
+sbbase      = 220
+irq         = 7
+dma         = 1
+```
+
+```ini
+[gus]
+gus        = true
+gusbase    = 240
+gusirq     = 5
+```
+
+Note: GUS needs to be [configured and enabled first](https://github.com/dosbox-staging/dosbox-staging/wiki/Sound-Cards#procedure) before configuring any game to use it.
+
+To make sure your game's music and sound are working correctly, open Dosbox-Staging, navigate to your game's folder, run your game's setup file, and set the appropriate hardware values for the sound card you want the game to use. 
+
+Filenames for this setup file can include, but are not limited to `SETUP.EXE`, `INSTALL.EXE`, `SNDSETUP.EXE`, `MENU.EXE`, etc. Also be aware that some games only need Hardware I/O Address, IRQ, and DMA configuration in the game itself without requiring a separate setup file.  
 
 [[Top]]
 
