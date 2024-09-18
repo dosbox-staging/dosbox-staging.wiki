@@ -59,7 +59,7 @@ dma         = 1
 
 ```ini
 [gus]
-gus        = true
+gus        = false
 gusbase    = 240
 gusirq     = 5
 ```
