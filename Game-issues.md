@@ -21,6 +21,7 @@
   - [Alpha Storm](#alpha-storm)
   - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
+  - [Bad Cat](#bad-cat)
   - [BAO Flight Simulator - Flight Shop Addon](#bao-flight-simulator---flight-shop-addon)
   - [Beneath a Steel Sky](#beneath-a-steel-sky)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
@@ -415,6 +416,18 @@ To fix this issue, run Around the World - Christmas (1999) with the following co
 ## Atlantis: The Lost Tales
 
 The game is unresponsive to mouse movement in DOSBox. Even after increasing mouse sensitivity in the global config file ([`dosbox-staging.conf`]), the game cursor will barely move. Thanks to @ripsaw8080, there's a fine workaround. Everything you need, including a thorough explanation, can be found [there](https://www.vogons.org/viewtopic.php?p=155723#p155723).
+
+[[Top]]
+
+---
+
+## Bad Cat
+
+### Fixing the `Missing startup file!` error message
+
+1. Navigate to your game folder and first run the command `loadfix -1`.
+
+2. Run `START.EXE` as normal.
 
 [[Top]]
 
