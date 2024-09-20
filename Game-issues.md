@@ -425,7 +425,7 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 ### Fixing the `Missing startup file!` error message
 
-1. Navigate to your game folder and first run the command `loadfix -1`.
+1. Navigate to your Bad Cat game folder and first run the command `loadfix -1`.
 
 2. Run `START.EXE` as normal.
 
