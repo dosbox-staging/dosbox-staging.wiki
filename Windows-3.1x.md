@@ -183,7 +183,7 @@ vmemsize = 4
 
 **Note #2**: same steps can be performed from Windows. Yet it's recommended to proceed as per below. Otherwise there will be trouble especially on a localized version of Windows as explained in the [fonts] section.
 
-* Download [S3 Vision 964] driver.
+* Download [S3 Vision 964 v1.41B5] driver.
 * Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
 * At the DOS `C:\>` prompt go to `C:\WINDOWS` and type `SETUP` (or `INSTALL`) to run the Windows setup program.
