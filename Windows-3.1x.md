@@ -772,7 +772,7 @@ You must set `DOSPRMPT.PIF` with the PIF Editor to Video Memory: High Graphics a
 [Windows 3.0 section]: Windows-3.0#windows-30-installation
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 
-[S3 Vision 964]: https://github.com/dosbox-staging/dosbox-staging/files/11050083/s3-964-141B5.ZIP
+[S3 Vision 964 v1.41B5]: https://github.com/dosbox-staging/dosbox-staging/files/11050083/s3-964-141B5.ZIP
 [S3 Trio 64V+]: https://github.com/dosbox-staging/dosbox-staging/files/11099841/S3_Trio64V%2B_Binary-775-785__Win_3.1_English_v._1.70.04_-_PROD.zip
 [win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
 [Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
