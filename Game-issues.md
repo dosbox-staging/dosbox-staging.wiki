@@ -24,6 +24,7 @@
   - [Bad Cat](#bad-cat)
   - [BAO Flight Simulator - Flight Shop Addon](#bao-flight-simulator---flight-shop-addon)
   - [Beneath a Steel Sky](#beneath-a-steel-sky)
+  - [Big Red Racing](#big-red-racing)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
   - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
@@ -484,6 +485,17 @@ skydrv.com cfg=.
 ### Preventing audio stuttering in Beneath a Steel Sky's intro sequence
 
 For Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 4000` in `dosbox-staging.conf`.
+
+[[Top]]
+
+---
+## Big Red Racing
+
+### Fixing wobbly camera in Big Red Racing
+
+In Dosbox-Staging 0.81.1 and earlier, set `cycles = fixed 166000` in `dosbox-staging.conf`.
+
+In Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 166000` in `dosbox-staging.conf`.
 
 [[Top]]
 
