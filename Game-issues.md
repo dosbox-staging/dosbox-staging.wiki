@@ -294,29 +294,25 @@ More about LaserLock: https://en.wikipedia.org/wiki/LaserLock
 
 ## 1942: The Pacific Air War (including Gold)
 
-How to run 1942: The Pacific Air War (including Gold):
+To get sound, you need to use the third-party JEMM memory manager instead of Staging's built-in EMS memory support.
 
-1.  DOSBox Staging's integrated VMWare mouse interface conflicts with Jemm. To fix this set your config file to:
+Download JEMM [from here](https://github.com/Baron-von-Riedesel/Jemm), then copy `JEMM.EXE` into the game folder (e.g., `C:\MPS\1942`).
+
+The config should look like this (make sure JEMM is loaded _before_ starting the game):
+
+```ini
+[dos]
+xms = off
+ems = off
+umb = off
+
+[autoexec]
+C:
+CD \MPS\1942
+JEMMEX.EXE FRAME=E000 LOAD
+1942
 ```
-[mouse]
-vmware_mouse = false
-```
-2.  Install game on Windows.
-3.  Sound selection doesn't seem to have any importance.
-4.  Copy INSTALL.EXE and INSTALL.INF from the CD to the installation directory (C:\MPS\PAWGOLD by default).
-5.  Exit Windows and run INSTALL.EXE and chose the appropriate sound hardware.
-6.  Download Jemm 5.84 from https://github.com/Baron-von-Riedesel/Jemm.
-7.  Unpack the archive's content to a directory.
-8.  Make sure that xms=false, ems=false and umb=false.
-9.  Load Jemm to memory: jemmex.exe d=128 frame=e000 noinvlpg noram load.
-10.  Run PAW with 1942FULL.EXE.
-11. Remove Jemm from memory: jemmex.exe unload.
 
-If UMBs are enabled by removing "noram" and a TSR is loaded there, Jemm won't be able to remove itself from memory and Staging will have to be restarted to run other games that don't tolerate an EMM (Ultima VII, Serpent Isle, Comanche etc.).
-
-The "noinvlpg" parameter is apparently required when Jemm is running inside emulators (QEMU, 86Box, PCEm etc.).
-
-The Windows side of PAW is semi-working. I wasn't able to run the game from Windows, but the extra content included with Gold is functional.
 
 [[Top]]
 
