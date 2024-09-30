@@ -2030,6 +2030,26 @@ General MIDI music cannot be selected with Sound Blaster 16:
 
 5. Press `Escape`, select `YES`, and press `Enter` to save your changes, then run `ROTT.EXE` as normal.
 
+### Loading and playing Extreme Rise of the Triad
+
+1. Open Dosbox-Staging.
+
+2. Navigate to your `ROTT` game folder.
+
+3. Run `SETUP.EXE`.
+
+4. At the Main Menu, select `Use Modified Stuff` and press `Enter`.
+
+5. Select `Choose Alternate Game Levels` and press `Enter`.
+
+6. Press the :arrow_down: key until you reach the filename `EXTREME.RTL`.
+
+7. Select `EXTREME.RTL` with the `Space` key, then keep pressing `Escape` until you return to the Main Menu.
+
+8. At the Main Menu, select `Save and Run ROTT`.
+
+9. Start a new Extreme Rise of the Triad game, then save your game in a new save slot. Now for any subsequent playthroughs of Extreme Rise of the Triad, all you will have to is run Rise of the Triad as normal and then load that saved game **without having to run `SETUP.EXE` first**.
+
 [[Top]]
 
 ---
