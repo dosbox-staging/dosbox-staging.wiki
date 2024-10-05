@@ -98,6 +98,7 @@
   - [SimCity 2000](#simcity-2000)
   - [Skynet / The Terminator: SkyNET](#skynet--the-terminator-skynet)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
+  - [Stargunner](#stargunner)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
   - [Swing / Marble Madness](#swing--marble-madness)
@@ -2226,6 +2227,21 @@ dark.exe
 **Essentially, the Dark Forces folder is mounted twice: First as the emulated C drive and second as the emulated CD drive with drive letter D to bypass the CD Check.**  You can still access all your other DOS games (if any) in your emulated C drive without issues.
 
 [[Top]]
+
+---
+
+## Stargunner
+
+The in-game HUD at the bottom of the screen is corrupted with the default config.
+
+1. **Bad workaround:** You can either disable VESA 2.0 in the setup utility and use the default `svga_s3` adapter, or use `svga_oldvbe`. This fixes the graphics corruption, but the scrolling becomes jump and the music stuttery on Sound Blaster (GUS is fine).
+
+2. **Good workaround**: Force single-scanning by manually setting `glshader` to either of the below shaders. This way you get smooth scrolling and no audio hiccups even on the Sound Blaster (but using the GUS is better for this game anyway).
+    - `crt-auto-arcade`
+    - `sharp`
+    - `nearest`
+    - `interpolation/catmull-rom`
+    - any of the `scaler/*` shaders (e.g., `scaler/xbr-lv3`) 
 
 ---
 
