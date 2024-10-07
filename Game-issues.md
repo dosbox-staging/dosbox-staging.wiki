@@ -1721,6 +1721,12 @@ BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender, as explained in the [DOS/32A] section. The game will now run with `DOS/32A` as the extender without crashing.
 
+### Fixing netplay frames per second rapidly decreasing to single digits
+
+NFS and NFSSE **netplay** becomes unplayable when the CPU cycle count is greater than 60000. 
+
+To fix this **netplay** issue, set `cpu_cycles_protected = 60000` in `dosbox-staging.conf` accordingly.
+
 [[Top]]
 
 ---
