@@ -490,7 +490,7 @@ For Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 4000` in `d
 
 ### Fixing wobbly camera in Big Red Racing
 
-In Dosbox-Staging 0.81.1 and earlier, set `cycles = fixed 166000` in `dosbox-staging.conf`.
+In Dosbox-Staging 0.81.2 and earlier, set `cycles = fixed 166000` in `dosbox-staging.conf`.
 
 In Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 166000` in `dosbox-staging.conf`.
 
@@ -1721,11 +1721,13 @@ BF654(h) B4 0C 04 00 => 70 6B 00 00 // Value for error message; optional
 
 Once edited, save the file and replace `DOS4GW.EXE` from the game directory with the `DOS/32A` extender, as explained in the [DOS/32A] section. The game will now run with `DOS/32A` as the extender without crashing.
 
-### Fixing netplay frames per second rapidly decreasing to single digits
+### FPS rapidly decreasing to single digits during modem play in Special Edition
 
-NFS and NFSSE **netplay** becomes unplayable when the CPU cycle count is greater than 60000. 
+Need for Speed: Special Edition **modem multiplayer** becomes unplayable if the CPU cycle count is too high (the breaking point is somewhere around 80000 cycles). This issue seems to be exclusive to Special Edition.
 
-To fix this **netplay** issue, set `cpu_cycles_protected = 60000` in `dosbox-staging.conf` accordingly.
+**In Dosbox-Staging 0.81.2 and earlier**, set `cycles = 60000` in `dosbox-staging.conf`.
+
+**In Dosbox-Staging 0.82 and later**, the default number of CPU cycles for protected mode games like Need for Speed is already 60000. 
 
 [[Top]]
 
@@ -1785,7 +1787,7 @@ cycles = 3000
 
 ### Fixing game crashing upon entering the first cave where you talk to the dying alien
 
-**In Dosbox-Staging 0.81.1 and earlier**, set `cycles = 60000` in `dosbox-staging.conf`.
+**In Dosbox-Staging 0.81.2 and earlier**, set `cycles = 60000` in `dosbox-staging.conf`.
 
 Perfect Assassin also runs normally with any CPU cycle count in the range of **60000** to **100000**.
 
