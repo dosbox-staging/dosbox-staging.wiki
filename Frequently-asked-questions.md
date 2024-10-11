@@ -437,7 +437,7 @@ Each partition in the hard disk image must use the **FAT16** filesystem, while t
 
 ## How do I view the Dosbox-Staging status window after Dosbox-Staging crashes?
 
-1. Open your operating system's command line:
+1. Open your operating system's command line interface:
 
 * [Windows 11, 10, 8, and 7 - How to Open Command Prompt / CMD](https://www.lifewire.com/how-to-open-command-prompt-2618089)
 
