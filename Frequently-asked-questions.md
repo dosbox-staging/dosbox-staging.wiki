@@ -37,6 +37,7 @@
   - [Where to download Windows 32-bit binaries?](#where-to-download-windows-32-bit-binaries)
   - [Enabling UTF-8 Support for Windows CMD](#enabling-utf-8-support-for-windows-cmd)
   - [Hard disk image requirements](#hard-disk-image-requirements)
+  - [How do I view the Dosbox-Staging status window after Dosbox-Staging crashes?](#how-do-i-view-the-dosbox-staging-status-window-after-dosbox-staging-crashes)
 
 </details>
 
@@ -431,6 +432,24 @@ Follow the instructions as shown at https://github.com/dosbox-staging/dosbox-sta
 ## Hard disk image requirements
 
 Each partition in the hard disk image must use the **FAT16** filesystem, while the size of each partition must be **2 GB or less**.
+
+[[Top]]
+
+## How do I view the Dosbox-Staging status window after Dosbox-Staging crashes?
+
+1. Open your operating system's command line:
+
+* [Windows 11, 10, 8, and 7 - How to Open Command Prompt / CMD](https://www.lifewire.com/how-to-open-command-prompt-2618089)
+
+* [Windows - How to Open Powershell](https://www.howtogeek.com/662611/9-ways-to-open-powershell-in-windows-10/)
+
+* [Linux - How to Open Bash](https://www.howtogeek.com/686955/how-to-launch-a-terminal-window-on-ubuntu-linux/)
+
+* [MacOS - How to Open Terminal](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac) 
+
+2. In the command prompt window that opens, navigate to your Dosbox-Staging folder and run Dosbox-Staging.
+
+3. If Dosbox-Staging crashes, the Dosbox-Staging status window will not disappear.
 
 [[Top]]
 
