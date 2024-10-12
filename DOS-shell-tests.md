@@ -79,7 +79,7 @@ Examples (these have been tested in both Dosbox Staging and real MS-DOS 6.22 via
 
 `ren gamemaps.a ?test?.*` -> file gets renamed to `gtesta.a`(`?` expands to a single character from the source in the same position. `.*` keeps the file extension the same).
 
-## SET Command
+## SET command
 
 ### Add a variable
 
