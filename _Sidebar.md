@@ -50,11 +50,11 @@
 * [Development tools](Development-tools)
 * [Intel compiler tips](Intel-compiler-tips)
 * [Maintenance & release notes](Maintenance-and-release-notes)
-* [Manual DOS CLI Testing](Manual-DOS-CLI-Testing)
 * [Release process](Release-process)
-* [Video emulation tests](Video-emulation-tests)
 * [Audio emulation tests](Audio-emulation-tests)
+* [Video emulation tests](Video-emulation-tests)
 * [CPU settings tests](CPU-settings-tests)
+* [DOS shell tests](DOS-shell-tests)
 * [Learning DOS programming](Learning-DOS-programming)
 
 ### Misc
