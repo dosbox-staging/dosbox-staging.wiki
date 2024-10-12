@@ -54,6 +54,7 @@
 * [Release process](Release-process)
 * [Video emulation tests](Video-emulation-tests)
 * [Audio emulation tests](Audio-emulation-tests)
+* [CPU settings tests](CPU-settings-tests)
 * [Learning DOS programming](Learning-DOS-programming)
 
 ### Misc
