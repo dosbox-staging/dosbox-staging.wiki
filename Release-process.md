@@ -263,11 +263,12 @@ Further public release candidates might be necessary to gain more confidence in 
 
 1. **Remove the release candidate suffix** from the version:
 
-  - Remove the "-rc1" suffix from the following files:
-    - `include/version.h`
-    - `vcpkg.json`
-    - `contrib/linux/org.dosbox-staging.dosbox-staging.metainfo.xml` (update the release date too)
-    - `README`
+    - Remove the "-rc1" suffix from the following files:
+
+      - `include/version.h`
+      - `vcpkg.json`
+      - `contrib/linux/org.dosbox-staging.dosbox-staging.metainfo.xml` (update the release date too)
+      - `README`
 
 2. **Create an annotated tag** for the release on the release branch and push it up:
 
