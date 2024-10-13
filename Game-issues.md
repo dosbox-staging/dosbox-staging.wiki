@@ -111,6 +111,7 @@
   - [Viper (1998)](#viper-1998)
   - [Virtual Pool](#virtual-pool)
   - [Wing Commander: Armada](#wing-commander-armada)
+  - [Wing Commander 1](#wing-commander-1)
   - [Wing Commander 2](#wing-commander-2)
   - [Wing Commander 3](#wing-commander-3)
   - [Wingstar](#wingstar)
@@ -2480,6 +2481,18 @@ The game has occasional audio and video stutters if the cycles are set too high.
 To prevent Wing Commander: Armada from freezing in-game, make sure that you run Armada with the following command:
 
 `loadfix -65 ARMADA.EXE`
+
+[[Top]]
+
+---
+
+## Wing Commander 1
+
+### Fix game running too fast
+
+Set `cpu_cycles = 4000` in `dosbox-staging.conf`.
+
+Note: This also applies to both WC1 mission packs `The Secret Missions` and `The Secret Missions 2: Crusade`.
 
 [[Top]]
 
