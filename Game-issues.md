@@ -114,6 +114,7 @@
   - [Wing Commander 1](#wing-commander-1)
   - [Wing Commander 2](#wing-commander-2)
   - [Wing Commander 3](#wing-commander-3)
+  - [Wing Commander 4](#wing-commander-4)
   - [Wingstar](#wingstar)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
@@ -2519,6 +2520,16 @@ Settings cycles to fixed 75000 for Wing Commander 3 should reduce the severity o
 [cpu]
 cycles = fixed 75000
 ```
+
+[[Top]]
+
+---
+
+## Wing Commander 4
+
+### Optimal CPU cycles
+
+Set `cpu_cycles_protected = 50000` in `dosbox-staging.conf`.
 
 [[Top]]
 
