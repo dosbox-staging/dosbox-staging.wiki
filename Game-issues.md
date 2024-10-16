@@ -1067,9 +1067,15 @@ cycles = 6500
 
 ## Fleet Defender: The F14 Tomcat Simulation
 
-The game uses **Alt+F-Key** shortcuts to give orders to the wingman. However, **Alt-F4** closes DOSBox Staging on Windows.
+The game uses **Alt+F-Key** shortcuts to give orders to the wingman. However, **Alt-F4** closes DOSBox Staging on most systems.
+
+### Windows host
 
 The workaround is to launch DOSBox Staging from a batch file where you set `set SDL_WINDOWS_NO_CLOSE_ON_ALT_F4=1` prior to launching `dosbox.exe`.
+
+### Linux host
+
+The workaround is to disable the **Alt-F4** keyboard shortcut in the window manager. The steps for this vary depending on the window manager (e.g., Gnome, KDE, etc). This will however affect ALL applications, not just DOSBox Staging.
 
 [[Top]]
 
