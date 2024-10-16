@@ -52,6 +52,7 @@
   - [Fallout](#fallout)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
+  - [Fleet Defender: The F14 Tomcat Simulation](#fleet-defender-the-f14-tomcat-simulation)
   - [Formula One Grand Prix](#formula-one-grand-prix)
   - [Future Wars](#future-wars)
   - [Ghostbusters II](#ghostbusters-ii)
@@ -1059,6 +1060,16 @@ The game needs the CPU cycles to be set around 6500 _before_ starting the game t
 [cpu]
 cycles = 6500
 ```
+
+[[Top]]
+
+---
+
+## Fleet Defender: The F14 Tomcat Simulation
+
+The game uses **Alt+F-Key** shortcuts to give orders to the wingman. However, **Alt-F4** closes DOSBox Staging on Windows.
+
+The workaround is to launch DOSBox Staging from a batch file where you set `set SDL_WINDOWS_NO_CLOSE_ON_ALT_F4=1` prior to launching `dosbox.exe`.
 
 [[Top]]
 
