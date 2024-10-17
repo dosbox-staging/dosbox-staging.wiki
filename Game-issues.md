@@ -1075,7 +1075,7 @@ The workaround is to launch DOSBox Staging from a batch file where you set `set 
 
 ### Linux host
 
-The workaround is to disable the **Alt-F4** keyboard shortcut in the window manager. The steps for this vary depending on the window manager (e.g., Gnome, KDE, etc). This will however affect ALL applications, not just DOSBox Staging.
+The workaround is to disable or change the **Close window** keyboard shortcut in the window manager, which by default will map to **Alt-F4**. The steps for this vary depending on the window manager (e.g., Gnome, KDE, etc). This will however affect ALL applications, not just DOSBox Staging.
 
 [[Top]]
 
