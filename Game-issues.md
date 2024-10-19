@@ -862,11 +862,13 @@ Next download and place all files from the [didsound patch] into the same direct
 
 ## Duke Nukem 2
 
-### Fixing game running too fast
+### Fixing Duke Nukem 2 running too fast
 
-Set `cycles = 4500` in `dosbox-staging.conf`.
+For Dosbox-Staging 0.81.2 and *earlier*, set `cycles = 4500` in `dosbox-staging.conf`.
 
-If `cycles = 4500` still makes Duke Nukem 2 run too fast on your system, adjust the number between 3000 and 4500 to run the game at a playable speed.
+For Dosbox-Staging 0.82 RC and **later**, set `cpu_cycles = 4500` in `dosbox-staging.conf`.
+
+If 4500 CPU cycles still make Duke Nukem 2 run too fast on your system, adjust the number between 3000 and 4500 to run the game at a playable speed.
 
 [[Top]]
 
