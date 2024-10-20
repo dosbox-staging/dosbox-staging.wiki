@@ -119,15 +119,13 @@ After finding the location of `dosbox-staging.conf`, make a shortcut to this fil
 
 You can adjust the number of CPU Cycles that DOSBox Staging emulates per second in any of the following ways:
 
-1) Open your `dosbox-staging.conf`, scroll down to **[cpu]**, and change the number next to `cycles` to the number of CPU cycles you want to use.
+1) Open your `dosbox-staging.conf`, scroll down to **[cpu]**, and change the number next to `cpu_cycles` or `cpu_cycles_protected` to the number of CPU cycles you want to use.
 
-2) Open your `dosbox-staging.conf`, scroll down to **[autoexec]**, and type `cycles xxxxx`, replacing `xxxxx` with the number of CPU cycles you want to use.
+2) Open your `dosbox-staging.conf`, scroll down to **[autoexec]**, and type `cpu_cycles xxxxx` or `cpu_cycles_protected xxxxx`, replacing `xxxxx` with the number of CPU cycles you want to use.
 
-3) At the DOSBox Staging command prompt, simply type `cycles xxxxx` and press Enter, replacing `xxxxx` with the number of CPU cycles you want to use. Note that if you do this from the DOSBox Staging command prompt, and then you close DOSBox Staging, you will have to adjust the cycles again when you open DOSBox Staging again at a later time.
+3) At the DOSBox Staging command prompt, simply type `cpu_cycles xxxxx` or `cpu_cycles_protected xxxxx` and press Enter, replacing `xxxxx` with the number of CPU cycles you want to use. Note that if you do this from the DOSBox Staging command prompt, and then you close DOSBox Staging, you will have to adjust the cycles again when you open DOSBox Staging again at a later time.
 
-4) Adding the line `cycles xxxxx` in your game's [.bat file](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#introduction), replacing `xxxxx` with the number of CPU cycles you want to use.
-
-(Also, please be aware that the = sign is optional, so you can type either `cycles = xxxxx` or `cycles xxxxx` and DOSBox Staging will recognize it regardless).
+4) Adding the line `cpu_cycles xxxxx` or `cpu_cycles_protected xxxxx` in your game's [.bat file](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#introduction), replacing `xxxxx` with the number of CPU cycles you want to use.
 
 Adjusting the CPU cycle count will be necessary for [CPU Speed Sensitive Games](https://www.vogonswiki.com/index.php/List_of_CPU_speed_sensitive_games) **that run too fast if the CPU Cycle count is set too high**, such as [Duke Nukem 2](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#duke-nukem-2).  
 
