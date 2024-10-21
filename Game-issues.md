@@ -53,6 +53,7 @@
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [Fleet Defender: The F14 Tomcat Simulation](#fleet-defender-the-f14-tomcat-simulation)
+  - [Flight of the Amazon Queen](#flight-of-the-amazon-queen)
   - [Formula One Grand Prix](#formula-one-grand-prix)
   - [Future Wars](#future-wars)
   - [Ghostbusters II](#ghostbusters-ii)
@@ -1078,6 +1079,42 @@ The workaround is to launch DOSBox Staging from a batch file where you set `set 
 ### Linux host
 
 The workaround is to disable or change the **Close window** keyboard shortcut in the window manager, which by default will map to **Alt-F4**. The steps for this vary depending on the window manager (e.g., Gnome, KDE, etc). This will however affect ALL applications, not just DOSBox Staging.
+
+[[Top]]
+
+---
+
+## Flight of the Amazon Queen
+
+### Playing Flight of the Amazon Queen without the CDROM
+
+1. Open Dosbox-Staging and imgmount the relevant ISO file as your D drive:
+
+* `imgmount d path\to\amazonqueen.iso -t cdrom`
+
+* Replace **path\to\amazonqueen.iso** with the location of the game ISO on your system.
+
+2. Xcopy the contents of the D drive's `ENGLISH` subfolder to your mounted C drive:
+
+* `xcopy d:\ENGLISH c:\flamq /i`
+
+* Xcopy will create a new folder on your mounted C drive called `flamq`.  Additionally, the `/i` switch means that if the destination does not exist and xcopy copies more than one file, xcopy assumes that the destination must be a directory. If this switch is not specified in the above command, xcopy will ask you to confirm if the destination is a file or a directory.
+
+3. Unmount the Flight of the Amazon Queen CDROM:
+
+* `imgmount -u d`
+
+4. Navigate to the newly created `flamq` folder and run `SETUP.EXE` to configure music and sound effects accordingly, otherwise the game's music **and** sound effects will be **disabled**.
+
+5. After configuring music and sound effects, run `QUEEN.EXE` from the same `flamq` folder to play Flight of the Amazon Queen.
+
+For subsequent playthroughs, create a batch file that includes the following commands to run Flight of the Amazon Queen without needing the CDROM:
+
+```
+c:
+cd flamq
+QUEEN.EXE
+```
 
 [[Top]]
 
