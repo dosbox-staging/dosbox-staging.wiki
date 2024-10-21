@@ -1116,6 +1116,10 @@ cd flamq
 QUEEN.EXE
 ```
 
+### `QUEEN.EXE` takes 14 to 15 seconds to load after setting music to Roland
+
+After setting the game's music to Roland in `SETUP.EXE` and then running `QUEEN.EXE` to start the game, you will see the message `Downloading Roland sounds, please wait.` This message is normal for Flight of the Amazon Queen when game music is set to Roland. After that message is displayed on-screen, the game will take 14 to 15 seconds to load, regardless of how many CPU cycles are set.
+
 [[Top]]
 
 ---
