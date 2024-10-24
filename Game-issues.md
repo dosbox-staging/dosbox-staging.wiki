@@ -84,6 +84,7 @@
   - [Operation Body Count](#operation-body-count)
   - [Operation Stealth (USA: James Bond 007: The Stealth Affair)](#operation-stealth-usa-james-bond-007-the-stealth-affair)
   - [Perfect Assassin](#perfect-assassin)
+  - [Pinball Dreams](#pinball-dreams)
   - [Primal Rage](#primal-rage)
   - [Prince of Persia](#prince-of-persia)
   - [Privateer 2](#privateer-2)
@@ -1856,6 +1857,24 @@ Perfect Assassin also runs normally with any CPU cycle count in the range of **6
 **In Dosbox-Staging 0.82 and later**, the default number of CPU cycles for protected mode games like Perfect Assassin is already 60000.  
 
 As a protected mode game, Perfect Assassin can be run out of the box in Dosbox-Staging 0.82 and later without any CPU cycle count adjustment.
+
+[[Top]]
+
+---
+
+## Pinball Dreams
+
+### Pinball Dreams runs too slowly
+
+`cycles = auto` or `cpu_cycles = auto` (default 3000 CPU cycles) do not run the game at full speed.
+
+In order to fix the issue:
+
+In **Dosbox-Staging 0.81.2 and earlier**, set `cycles = 4000` in `dosbox-staging.conf`.
+
+In **Dosbox-Staging 0.82 RC and later**, set `cpu_cycles = 4000` in `dosbox-staging.conf`.
+
+Pinball Dreams also runs normally with any CPU cycle count in the range of **4000** to **20000**.
 
 [[Top]]
 
