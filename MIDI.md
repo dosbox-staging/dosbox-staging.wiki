@@ -170,7 +170,7 @@ _Roland GS is an extension to General MIDI used by [some games]. More on [Wikipe
 [Titanic]: https://www.dropbox.com/s/5yzhvlrkf7s3tb2/titanic.sf2=
 [Trevor0402's SC-55]: https://www.doomworld.com/forum/topic/118828-the-most-accurate-sc-55-soundfont-out-now/
 
-You can also download most of the above SoundFonts from this [Internet Archive collection](https://archive.org/download/free-soundfonts-sf2-2019-04).
+You can also download most of the above SoundFonts from this [Internet Archive collection](https://archive.org/download/free-soundfonts-sf2-2019-04) or from [this collection](https://files.dosbox-staging.org/Files/SoundFonts/) hosted by us.
 
 For more SoundFonts, the [SynthFont website] maintains a meta-list of download pages.
 
@@ -251,7 +251,7 @@ romdir = /path/to/mt32-roms
 
 ### MT-32 ROMs
 
-MT-32 and CM-32L ROMs are copyrighted by Roland Corporation and _**thus are not distributable.**_ The ROMs contain PCM samples and are required to get any sound out of the MT-32 device selected.
+MT-32 and CM-32L ROMs are copyrighted by Roland Corporation. The ROMs contain PCM samples and are required to get any sound out of the MT-32 device selected. You can download the ROM files from [here](https://archive.org/download/Roland-MT-32-ROMs/) or [here](https://files.dosbox-staging.org/Files/ROMs/roland-mt-32-roms.zip) (for personal use only).
 
 These ROMs can be stored anywhere as long as the `romdir` setting is pointing to the correct location. The directory can be absolute or relative, or you may leave it blank to use the default `mt32-roms` directory in your DOSBox Staging [configuration directory]. Both interleaved ([mt32pi](https://github.com/dwhinham/mt32-pi/wiki/MT-32-synthesis) style) and non-interleaved (MAME style) ROM files are supported, and the filenames don't matter as DOSBox Staging identifies them by their checksums.
 
@@ -281,6 +281,7 @@ In DOSBox Staging, run the command `MIXER /LISTMIDI` to check which ROM versions
 In the screen above, `mt32_107` is the user's selected model. The green highlighted **'y'** additionally indicates which directory will be used during the actual loading.
 
 Note that *both* the control and PCM ROMs need to be present for a given model. If some model could not be detected, or you're getting `Failed to find ROMs for model <model_name>` error at startup, make sure that both ROM sets have been copied to your ROM directory for that model.
+
 
 ### Changing the MT-32 model on-the-fly
 
