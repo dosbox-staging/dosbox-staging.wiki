@@ -171,13 +171,15 @@ Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 # Game is too slow or fast
 
 By default, DOSBox Staging uses 3000 cycles for real mode programs, and 100%
-(as fast as your host CPU can handle it) for protected mode programs.
+(as fast as your host CPU can handle it) for protected mode programs.  
 
 This can give you OK results for most programs and will get the games running,
 but for optimal results, you'll often need to manually tweak the `cycles`
 setting per game. Some real mode games will run either too fast or too slow at
 3000 cycles, then some protected mode games will run either too fast, will
 misbehave or crash, or you'll get audio glitches and dropouts.
+
+Note that although **Dosbox-Staging 0.82 RC and later** still use 3000 cycles as the default for *real mode* programs, the default number of CPU cycles for **protected mode** games is now **60000** and not 100% or max cycles. 60000 cycles will greatly decrease the probability of protected mode games running too fast, misbehaving, crashing, or experiencing audio glitches and dropouts.
 
 Read the [Real and protected
 mode](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#real-and-protected-mode)
