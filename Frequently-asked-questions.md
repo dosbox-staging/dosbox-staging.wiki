@@ -9,6 +9,7 @@
 - Configuration
   - [Where is the config file?](#where-is-the-config-file)
   - [How do I run Dosbox-Staging in portable mode?](#how-do-i-run-dosbox-staging-in-portable-mode)
+  - [What is the default CPU cycle count for real and protected mode programs in Dosbox-Staging?](#what-is-the-default-cpu-cycle-count-for-real-and-protected-mode-programs-in-dosbox-staging)
   - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
   - [Advanced CPU Cycle Count Configuration](#advanced-cpu-cycle-count-configuration)
   - [How Much EMS And XMS RAM Does Dosbox-Staging Support?](#how-much-ems-and-xms-ram-for-dos-games-does-dosbox-staging-support)
@@ -114,6 +115,13 @@ After finding the location of `dosbox-staging.conf`, make a shortcut to this fil
 3. Double-click on Dosbox-Staging's executable to start Dosbox-Staging.   
 
 4. Open `dosbox-staging.conf` in a text editor. You will see that `dosbox-staging.conf` has now been populated with Dosbox-Staging's default program values.
+
+### What is the default CPU cycle count for real and protected mode programs in Dosbox-Staging?
+
+**Dosbox-Staging 0.81.2 and earlier** use a default of 3000 cycles for real mode programs, and 100% (as fast as your host CPU can handle it) for protected mode programs. Examples of real mode games include but are not limited to Crystal Caves, Epic Pinball, Jetpack, Lemmings, and Wolfenstein 3D. 
+
+**Dosbox-Staging 0.82 RC and later** also use a default of *3000* cycles for *real mode* programs, but a default of **60000** cycles for **protected mode** programs. Examples of protected mode games include but are not limited to Blood, Doom II, Duke Nukem 3D, Jazz Jackrabbit, and Quake.
+
 
 ### How Do I Adjust the CPU Cycle Count in the DOSBox Staging Config File?
 
