@@ -28,7 +28,7 @@
 
 ### Audio
 * [Audio mixer signal flow diagram](Audio-mixer-signal-flow-diagram)
-* [Configuration recommendations](Audio-configuration-recommendations)
+* [Audio configuration recommendations](Audio-configuration-recommendations)
 * [GUS enhancements](Gravis-UltraSound-enhancements)
 * [MIDI](MIDI)
 * [Sound cards](Sound-cards)
