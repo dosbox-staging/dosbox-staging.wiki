@@ -814,7 +814,9 @@ GitHub hosted alternative download link: [d2vood_a.zip](https://github.com/user-
 
 ### Fixing Descent 1 and 2 running too fast
 
-Set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a playable speed.
+For Dosbox-Staging 0.81.2 and *earlier*, set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a playable speed.
+
+For Dosbox-Staging 0.82 RC and **later**, set `cpu_cycles_protected = 100000` in `dosbox-staging.conf` instead.
 
 [[Top]]
 
