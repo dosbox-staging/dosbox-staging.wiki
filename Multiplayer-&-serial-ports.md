@@ -279,3 +279,9 @@ dhcp.exe
 6. Open Dosbox-Staging. If all went well, the NE2000 packet driver will start and then DHCP will display the IP address at the Dosbox-Staging command prompt.  
 
 * You will also be able to check internet connectivity by running `ping google.com` from the Dosbox-Staging command prompt accordingly. 
+
+* **Note: You might also need port-forwarding from the host into the Dosbox-Staging guest, and from your router to your host when acting as the server for multiplayer games.  As a result, in the `[ethernet]` section of `dosbox-staging.conf`, make sure that you then configure `tcp_port_forwards =` and/or `udp_port_forwards =` with the relevant IP address port number(s) for the games you want to play.**
+
+* [Portforward.com: How do I configure port forwarding on my router?](https://portforward.com/how-to-port-forward/)
+
+* [Portforward.com: Port forwarding instructions for specific routers sorted by manufacturer](https://portforward.com/router.htm)
