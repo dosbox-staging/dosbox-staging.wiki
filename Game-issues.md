@@ -55,6 +55,7 @@
   - [Fleet Defender: The F14 Tomcat Simulation](#fleet-defender-the-f14-tomcat-simulation)
   - [Flight of the Amazon Queen](#flight-of-the-amazon-queen)
   - [Formula One Grand Prix](#formula-one-grand-prix)
+  - [Frederik Pohl's Gateway](#frederik-pohls-gateway)
   - [Future Wars](#future-wars)
   - [Ghostbusters II](#ghostbusters-ii)
   - [Gods](#gods)
@@ -1137,6 +1138,41 @@ If your system has an AMD graphics card, you can fix the smoothness issue by dis
 
 To disable Radeon Chill, open AMD Software, go to the Graphics menu, click on the Custom button, then set Radeon Chill to `Disabled`.
 
+[[Top]]
+
+---
+
+## Frederik Pohl's Gateway
+
+### Potential Fix for Roland MT-32 Sound Issues
+
+Please see the [[Eric the Unready]] entry for the Roland MT-32 fix.
+
+### Enabling SVGA Mode
+
+Enabling SVGA Mode is possible with the following config:
+
+Example full config:
+
+```ini
+[dosbox]
+machine = svga_et4000
+
+[cpu]
+# Speed of a 33 MHz 486DX
+cpu_cycles           = 12500
+cpu_cycles_protected = 12500
+
+[midi]
+mididevice = mt32
+
+[autoexec]
+C:
+cd GATEWAY
+# See Eric the Unready entry for LEGMPU fix.
+LEGMPU
+LOADFIX GATE SVGA XMOUSE MT32
+```
 [[Top]]
 
 ---
