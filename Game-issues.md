@@ -1146,7 +1146,7 @@ To disable Radeon Chill, open AMD Software, go to the Graphics menu, click on th
 
 ### Potential Fix for Roland MT-32 Sound Issues
 
-Please see the [[Eric the Unready]] entry for the Roland MT-32 fix.
+Please see the Eric the Unready entry for the Roland MT-32 fix.
 
 ### Enabling SVGA Mode
 
