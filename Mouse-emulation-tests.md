@@ -1,6 +1,6 @@
 ## Mouse interfaces
 
-### DOS mouse driver
+### Emulated DOS mouse driver
 
 - TODO
 
@@ -33,6 +33,8 @@
 - TODO
 
 ## Games which were known to be problematic in the past
+
+The following games are worth retesting when doing changes to the emulated DOS mouse driver:
 
 ### Master of Orion II
 TODO
