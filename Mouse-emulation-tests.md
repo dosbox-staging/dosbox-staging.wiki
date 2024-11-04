@@ -10,10 +10,12 @@
 
 ### PS/2 mouse - BIOS-level access
 
+You can use _CtMouse_ driver version **2.1b4** to test PS/2 mouse emulation at the BIOS level.
 - TODO
 
 ### PS/2 mouse - register-level access
 
+You can use _CtMouse_ driver version **2.0a4** to test PS/2 mouse emulation at register level.
 - TODO
 
 ### VirtualBox mouse interface
@@ -54,4 +56,4 @@ _DOSBox Staging_ now limits the mouse refresh rates perceived by games, by defau
 
 `mousectl DOS -r 100`
 
-With these settings, games should be playable even when using a modern gaming mice.
+With these settings, both games should be playable even when using a modern gaming mice.
