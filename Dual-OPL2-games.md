@@ -24,7 +24,7 @@ The list has been collected from various sources and only a small percentage of 
 | :---: |  :---:   | :---:    |
 | 11th Hour, The |
 | 1990 Christmas Card |
-| Amberstar |
+| Amberstar | 🟢 |
 | Azrael's Tear |
 | B-17 Flying Fortress |
 | Battle Isle 2200 |
