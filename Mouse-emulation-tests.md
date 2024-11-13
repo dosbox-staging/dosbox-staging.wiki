@@ -54,7 +54,7 @@ The following games are worth retesting when doing changes to the emulated DOS m
 
 The game used to skip mouse events when using the emulated DOS mouse driver.
 
-### Ultima Underworld 1 and 2
+### Ultima Underworld I and II
 
 For this test you need a gaming mouse with a high refresh rate - as these are the mice that exhibit issues with the _Ultima Underworld_ mouse handling code.
 
