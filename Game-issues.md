@@ -125,6 +125,7 @@
   - [Wolfenstein 3D and the Spear of Destiny Mission Packs](#wolfenstein-3d-and-the-spear-of-destiny-mission-packs)
   - [Wolfenstein 3D Super Upgrades: WolfMaster 2.0](#wolfenstein-3d-super-upgrades-wolfmaster-20)
   - [Worms](#worms)
+  - [X-COM: Terror from the Deep](#x-com-terror-from-the-deep)
 </details>
 
 ---
@@ -2766,6 +2767,18 @@ In Map Pack C, Episode 3, Floor 2, the **actual** level exit elevator is in a su
 In Map Pack C, Episode 3, Floor 6, at the first grey and white door intersection you reach, fire one of your guns once (a couple of bullets at most). After firing your gun, the two doors' respective guards will open their respective doors. Kill both guards as they stand in their respective doorways, which keeps both doors open after they are killed.
 
 In Map Pack C, Episode 4, Floor 8, to find the silver key, enter the room with 2 yellow chandeliers in the centre of the room and 2 white pillars on the left.  Turn left, go straight towards the wall and touch it. Move along the wall and keep pressing the open door key until you open a secret pushwall. Enter the secret area and on the right wall, press that pushwall to open yet another secret. In this new room, open the grey door to get the silver key.
+
+[[Top]]
+
+---
+
+## X-COM: Terror from the Deep
+
+If the game freezes at launch at a black screen, that's most likely because the startup batch script tries to run an executable called `INTRO` not present in the game's directory.
+
+What happens then is the built-in DOSBox `INTRO` command is launched instead which waits for user input, so the game remains stuck at the black screen.
+
+The workaround is to remove the`Z:\` drive from the path which contains the `INTRO` command. Run `SET PATH=Y:\DOS` before the game's startup script (any `PATH` will do that doesn't contains the `Z:\` drive). You can restore the default `SET PATH=Z:\;Y:\DOS` setting after exiting the game.
 
 [[Top]]
 
