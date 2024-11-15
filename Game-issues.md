@@ -3,7 +3,7 @@
   <summary>Table of contents (click to expand)</summary>
 
 **Common issues and fixes**
-- [64-bit builds](#64-bit-builds)
+- [64-bit Windows builds](#64-bit-windows-builds)
 - [Crash during setup](#crash-during-setup)
 - [Game is too slow or fast](#game-is-too-slow-or-fast)
 - [Game is choppy in full screen mode](#game-is-choppy-in-full-screen-mode)
@@ -129,9 +129,9 @@
 </details>
 
 ---
-# 64-bit builds
+# 64-bit Windows builds
 
-If you cannot run the 64-bit builds of DOSBox Staging and get the following error message:
+If you cannot run the 64-bit builds of DOSBox Staging on Windows because of the following error message:
 
 ```
 The code execution cannot proceed because VCRUNTIME140_1.dll was not found. 
