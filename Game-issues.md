@@ -2778,7 +2778,9 @@ If the game freezes at launch at a black screen, that's most likely because the 
 
 What happens then is the built-in DOSBox `INTRO` command is launched instead which waits for user input, so the game remains stuck at the black screen.
 
-The workaround is to remove the`Z:\` drive from the path which contains the `INTRO` command. Run `SET PATH=Y:\DOS` before the game's startup script (any `PATH` will do that doesn't contains the `Z:\` drive). You can restore the default `SET PATH=Z:\;Y:\DOS` setting after exiting the game.
+The workaround is to remove the`Z:\` drive from the path which contains the `INTRO` command. Execute `SET PATH=Y:\DOS` before running the game's startup script (any `PATH` will do that doesn't contains the `Z:\` drive).
+
+You can restore the default path with `SET PATH=Z:\;Y:\DOS` after exiting the game.
 
 [[Top]]
 
