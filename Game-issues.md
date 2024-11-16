@@ -1892,6 +1892,15 @@ call pathsave.bat
 del pathsave.bat
 ```
 
+If you have other variables 10+ chraracter in length with semicolons, you add them to this batch file like this:
+
+```
+echo set path=%path% > pathsave.bat
+echo set myvar=%myvar% >> pathsave.bat
+echo set othervar=%othervar% >> pathsave.bat
+(and so on)
+```
+
 Then launch your game with `START.BAT`.
 
 [[Top]]
