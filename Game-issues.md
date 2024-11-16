@@ -1876,7 +1876,7 @@ Stops current music track		Left-Shift + Alt + S
 
 (Also known as Another World)
 
-Audio corruption occurs (can be heard in the intro during the storm scene) if any DOS environment variable is ≥ 10 characters and contains a semicolon. The `PATH` variable typically triggers this bug.
+Audio corruption occurs (can be heard in the intro during the storm scene) if any DOS environment variable is ≥ 10 characters and contains a semicolon. The `PATH` variable is typically affected.
 
 To check your environment, run `SET` in DOSBox. To prevent the issue, create a `START.BAT` with the following content alongside `WORLD.EXE`:
 
