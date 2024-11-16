@@ -19,6 +19,7 @@
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
   - [Alpha Storm](#alpha-storm)
+  - [Another World / Out of This World (1991)](#out-of-this-world)
   - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Bad Cat](#bad-cat)
@@ -84,6 +85,7 @@
   - [Need for Speed](#need-for-speed)
   - [Operation Body Count](#operation-body-count)
   - [Operation Stealth (USA: James Bond 007: The Stealth Affair)](#operation-stealth-usa-james-bond-007-the-stealth-affair)
+  - [Out of This World / Another World (1991)](#out-of-this-world)
   - [Perfect Assassin](#perfect-assassin)
   - [Pinball Dreams](#pinball-dreams)
   - [Primal Rage](#primal-rage)
@@ -407,6 +409,7 @@ Should you have a black screen instead of the intro video (the sound still plays
 [[Top]]
 
 ---
+
 ## Around the World - Christmas (1999)
 
 ### Fixing the static noise produced by sound effects
@@ -1864,6 +1867,32 @@ Stops current music track		Left-Shift + Alt + S
 ```
 
 4. Press `Left-Shift + Alt + W`, type the number `40`, and press `Enter` to warp to level 40, the final level. After level 40 loads, press `Left-Shift + Alt + R` to give yourself all weapons.
+
+[[Top]]
+
+---
+
+## Out of This World
+
+(Also known as Another World)
+
+Audio corruption occurs (can be heard in the intro during the storm scene) if any DOS environment variable is ≥ 10 characters and contains a semicolon. The `PATH` variable typically triggers this bug.
+
+To check your environment, run `SET` in DOSBox. To prevent the issue, create a `START.BAT` with the following content alongside `WORLD.EXE`:
+
+```shell
+@echo off
+
+echo set path=%path% > pathsave.bat
+
+set path=
+world %1 %2 %3 %4 %5 %6 %7 %8 %9
+
+call pathsave.bat
+del pathsave.bat
+```
+
+Then launch your game with `START.BAT`.
 
 [[Top]]
 
