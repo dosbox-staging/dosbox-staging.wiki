@@ -2309,6 +2309,8 @@ loadfix
 sc2000.bat
 ```
 
+Note: **In Dosbox-Staging 0.82 and later**, the `loadfix` command can now be run from batch files like other DOS commands.
+
 [[Top]]
 
 ---
