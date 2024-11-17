@@ -4,13 +4,14 @@ General note regarding mouse wheel: not many DOS software supports it, but it ca
 
 ### Emulated DOS mouse driver
 
-Just set `dos_mouse_driver = true` in the configuration file.
+Just set `dos_mouse_driver = true` in the configuration file. The driver also provides a mouse wheel API.
 
 ### Serial mouse
 
 You can use _CtMouse_ driver version **2.1b4** to test serial mouse:
 - set `serial1 = mouse` in the cofiguration file, make sure `com_mouse_model` is set to the model you want to test
 - start the driver with `CTMOUSE.EXE /V` command to make sure it is going to use serial port interface; for testing mouse wheel use `CTMOUSE.EXE /P /O` command, for testing a _Mouse Systems_ mouse use `CTMOUSE.EXE /V /M` command
+- wheel movement is far less smooth than using PS/2 driver or internal emulated DOS driver; this is normal
 
 ### PS/2 mouse - BIOS-level access
 
