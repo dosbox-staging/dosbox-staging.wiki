@@ -19,7 +19,7 @@
   - [Tandy 3-Voice](#tandy-3-voice)
 
 
-# General notes
+# General tests
 
 Apart from confirming the audio sounds correct and there are no glitches, also make sure all the following features work:
 
