@@ -1,22 +1,30 @@
 ## Mouse interfaces
 
+General note regarding mouse wheel: not many DOS software supports it, but it can be tested, for example, using _Mpxplay_ media player for DOS; mouse wheel can be user in the file browser.
+
 ### Emulated DOS mouse driver
 
-- TODO
+Just set `dos_mouse_driver = true` in the configuration file.
 
 ### Serial mouse
 
-- TODO
+You can use _CtMouse_ driver version **2.1b4** to test serial mouse:
+- set `serial1 = mouse` in the cofiguration file, make sure `com_mouse_model` is set to the model you want to test
+- start the driver with `CTMOUSE.EXE /V` command to make sure it is going to use serial port interface; for testing mouse wheel use `CTMOUSE.EXE /P /O` command, for testing a _Mouse Systems_ mouse use `CTMOUSE.EXE /V /M` command
 
 ### PS/2 mouse - BIOS-level access
 
-You can use _CtMouse_ driver version **2.1b4** to test PS/2 mouse emulation at the BIOS level.
-- TODO
+You can use _CtMouse_ driver version **2.1b4** to test PS/2 mouse emulation at the BIOS level:
+- make sure `ps2_mouse_model` is set to something other than `none`
+- start the driver with `CTMOUSE.EXE /P` command to make sure it is going to use PS/2 interface; for testing mouse wheel use `CTMOUSE.EXE /P /O` command
 
 ### PS/2 mouse - register-level access
 
-You can use _CtMouse_ driver version **2.0a4** to test PS/2 mouse emulation at register level.
-- TODO
+You can use _CtMouse_ driver version **2.0a4** to test PS/2 mouse emulation at register level:
+- make sure `ps2_mouse_model` is set to something other than `none`
+- it is recommended to set `dos_mouse_driver = false`, as this version has problems running correctly when our internal mouse driver was started
+- start the driver with `CTMOUSE.EXE /P` command to make sure it is going to use PS/2 interface
+
 
 ### VirtualBox mouse interface
 
