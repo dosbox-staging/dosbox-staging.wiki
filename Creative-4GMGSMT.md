@@ -1,4 +1,4 @@
-* 4GMGSMT.SF2 (3.98 MB)
+- 4GMGSMT.SF2 (3.98 MB)
 - Internal name: 4MB GMGSMT
 - Designer: Tim Swartz, Mike Struble, Ed Dickie
 - Copyright: E-mu Systems, Inc. 1996
