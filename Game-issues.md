@@ -657,6 +657,16 @@ cd chasm
 chasm.exe
 ```
 
+### Fix for in-game sound stuttering
+
+Changing Chasm: The Rift's **video resolution** to `640 * 480` fixes the in-game sound stuttering, so you will need to do the following:
+
+1. Open Dosbox-Staging, navigate to your Chasm: the Rift game folder, and run `CHASM.EXE` to start the game.
+
+2. Press `Esc` to open the `Options` menu.
+
+3. In the `Options` menu, open the `Video Modes` sub-menu, select `640 * 480` resolution, and press `Enter`.
+
 [[Top]]
 
 ---
