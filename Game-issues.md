@@ -1034,6 +1034,37 @@ For example, the `mount` command below declares to Dosbox-Staging and by extensi
 
 Replace **path\to\fallout1** with the relevant location on your system.
 
+
+### Fixing the `Could not find the master datafile` error message
+
+If you try to run Fallout and receive the `Could not find the master datafile` message, you will need to edit `fallout.cfg` to point to the correct locations of Fallout's game assets on your system.
+
+1. Outside of Dosbox-Staging, open `fallout.cfg` in a text editor and find the following lines:
+
+```
+music_path1=
+music_path2=
+critter_dat=
+critter_patches=
+master_dat=
+master_patches=
+```
+
+2. Edit the lines to reflect their proper locations on your mounted C drive. Using relative paths as shown below is recommended so that no matter where the Fallout game directory is located, the game's executable will always search the Fallout game directory and subdirectories for the required game assets accordingly:
+
+```
+music_path1=data\sound\music\
+music_path2=data\sound\music\
+critter_dat=critter.dat
+critter_patches=data
+master_dat=master.dat
+master_patches=data
+```
+
+3. Save `fallout.cfg` and close the file.
+
+4. Open Dosbox-Staging and run Fallout as normal.
+
 [[Top]]
 
 ---
