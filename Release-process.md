@@ -5,7 +5,6 @@ Then follow the [detailed instructions](#detiled-instructions) when it's time to
 - [Plan the next release](#plan-the-next-release)
 - [Create a release candidate](#create-a-release-candidate)
 - [Create the final release](#create-the-final-release)
-- [Post-release actions](#post-release-actions)
 - [Create a patch release (optional)](#create-a-patch-release-optional)
 
 
@@ -313,24 +312,25 @@ Further public release candidates might be necessary to gain more confidence in 
 10. **Announce the release** via the usual channels. Congratulations, you've made it! :tada:
 
 
-## Post-release actions
+### Post-release actions
 
-### Update the current website
+1. Execute the following on `main` to **figure out the exact date of the latest release tag** (replace `v0.81.0` with the tag of the latest release):
 
-TODO
+    ```
+    TZ=UTC git show --date='format-local:%Y-%m-%dT%H:%M:%SZ' --format="%cd" --summary tags/v0.81.0
+    ```
 
-### Update the release drafter
+2. Open `.github/workflows/draft-release-notes.yml` to **update the release drafter** to the new alpha version. Copy the ISO timestamp printed out by the command and replace the timestamp after `RELEASE_START_TIME` with it. Also change `DRAFT_RELEASE_TAG` to that of the current alpha version (e.g., `0.82.0-alpha`).
 
-1. Execute the following on `main` to figure out the exact date of the latest release tag (replace `v0.82.0` with the tag of the latest release):
+3. Push the change to `main`, then **verify the release notes draft** at https://github.com/dosbox-staging/dosbox-staging/releases in a few minutes.
 
-```
-TZ=UTC git show --date='format-local:%Y-%m-%dT%H:%M:%SZ' --format="%cd" --summary tags/v0.82.0
-```
+4. **Merge any website related changes** from the release branch to `main`. The `website/` folder in the release branch and `main` should be in perfect sync at the start of the new release cycle. You can verify this with the following command:
 
-2. Open `.github/workflows/draft-release-notes.yml` and copy the ISO timestamp printed out by the command and replace the timestamp after `RELEASE_START_TIME` with it. Also change `DRAFT_RELEASE_TAG` to that of the current alpha version (e.g., `0.83.0-alpha`).
+   ```
+   git diff release/0.81.x..main -- website
+   ```
 
-3. Push the change to `main`.
-
+5. After you've synced the `website` folder in `main`, **deploy the preview website** off `main` for good measure.
 
 
 ## Create a patch release (optional)
