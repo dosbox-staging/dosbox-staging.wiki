@@ -5,7 +5,9 @@ Then follow the [detailed instructions](#detiled-instructions) when it's time to
 - [Plan the next release](#plan-the-next-release)
 - [Create a release candidate](#create-a-release-candidate)
 - [Create the final release](#create-the-final-release)
+- [Post-release actions](#post-release-actions)
 - [Create a patch release (optional)](#create-a-patch-release-optional)
+
 
 ---
 
