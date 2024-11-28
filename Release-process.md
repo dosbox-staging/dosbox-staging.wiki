@@ -320,9 +320,9 @@ Further public release candidates might be necessary to gain more confidence in 
     TZ=UTC git show --date='format-local:%Y-%m-%dT%H:%M:%SZ' --format="%cd" --summary tags/v0.81.0
     ```
 
-2. Open `.github/workflows/draft-release-notes.yml` to **update the release drafter** to the new alpha version. Copy the ISO timestamp printed out by the command and replace the timestamp after `RELEASE_START_TIME` with it. Also change `DRAFT_RELEASE_TAG` to that of the current alpha version (e.g., `0.82.0-alpha`).
+2. Open [.github/workflows/draft-release-notes.yml](https://github.com/dosbox-staging/dosbox-staging/blob/main/.github/workflows/draft-release-notes.yml#L10-L11) to **update the release drafter** to the new alpha version. Copy the ISO timestamp printed out by the command and replace the timestamp after `RELEASE_START_TIME` with it. Also change `DRAFT_RELEASE_TAG` to that of the current alpha version (e.g., `0.82.0-alpha`).
 
-3. Push the change to `main`, then **verify the release notes draft** at https://github.com/dosbox-staging/dosbox-staging/releases in a few minutes.
+3. Push the change to `main`, then **verify the release notes draft** on the [releases](https://github.com/dosbox-staging/dosbox-staging/releases) page in a few minutes. Delete the previous release notes draft once the new one has appeared.
 
 4. **Merge any website related changes** from the release branch to `main`. The `website/` folder in the release branch and `main` should be in perfect sync at the start of the new release cycle. You can verify this with the following command:
 
