@@ -311,6 +311,26 @@ Further public release candidates might be necessary to gain more confidence in 
 10. **Announce the release** via the usual channels. Congratulations, you've made it! :tada:
 
 
+## Post-release actions
+
+### Update the current website
+
+TODO
+
+### Update the release drafter
+
+1. Execute the following on `main` to figure out the exact date of the latest release tag (replace `v0.82.0` with the tag of the latest release):
+
+```
+TZ=UTC git show --date='format-local:%Y-%m-%dT%H:%M:%SZ' --format="%cd" --summary tags/v0.82.0
+```
+
+2. Open `.github/workflows/draft-release-notes.yml` and copy the ISO timestamp printed out by the command and replace the timestamp after `RELEASE_START_TIME` with it. Also change `DRAFT_RELEASE_TAG` to that of the current alpha version (e.g., `0.83.0-alpha`).
+
+3. Push the change to `main`.
+
+
+
 ## Create a patch release (optional)
 
 TODO
