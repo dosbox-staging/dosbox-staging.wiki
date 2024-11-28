@@ -70,7 +70,7 @@ _When: 2-3 weeks before the planned release date of the RC_
 
 2. **Finalise the scope** of the release. Only bug fixes and translations should be committed to `main` 1-2 weeks before the release date. You can think of it as a "soft code freeze" period.
 
-3. **Create the release notes** for the release candidate. Use the output of the release drafter and follow the conventions established in the previous release notes. Give the team at least 4-5 days before the release date to review the notes and make changes if necessary.
+3. **Create the release notes** for the release candidate. Use the output of the [release drafter](https://github.com/dosbox-staging/dosbox-staging/releases) and follow the conventions established in the previous release notes. Give the team at least 4-5 days before the release date to review the notes and make changes if necessary.
 
     The `main` branch always contains the website and documentation sources for the _next_ release, so the new release notes need to go into `main`. Deploy the _preview_ website off `main` to show the release notes to the team.
 
