@@ -1498,6 +1498,7 @@ There is a bug in the installer when the highest drive letter is Z. Also happens
 In order to fix this bug:
 
 1. Download https://www.vogons.org/download/file.php?id=6745 and extract `JPFIX.COM` to the root of your mounted C drive: `C:\JPFIX.COM`.
+([Alternative JPFIX.ZIP file link](https://github.com/user-attachments/files/17969393/JPFIX.ZIP))
 
 2. Open Dosbox-Staging and imgmount the Jurassic Park CD-ROM: `imgmount d path\to\JP_CD-ROM.cue -t cdrom`
 
