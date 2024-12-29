@@ -256,8 +256,8 @@ In some cases, like on Fedora it is necessary to manually install the *xpad* ker
 Both the XBox One Wired and Wireless controllers work when connected over USB.
 
 For wireless, it depends on the hardware revision of the controller.
-Original controller models use a proprietary RF protocol and require the **Xbox One Wireless Adapter** USB dongle for use with a PC.
+1st and 2nd generation controller models use a proprietary RF protocol and require the **Xbox One Wireless Adapter** USB dongle for use with a PC.
 
-Later hardware revisions (with a 3.5mm headphone jack on the bottom of the controller), can optionally connect over Bluetooth.
+Starting with the 3rd generation revisions (2016 onwards), can optionally connect to PC over Bluetooth.
 
 **NOTE:** The USB Wireless dongles for the Xbox 360 and Xbox One controllers are not interchangeable.
