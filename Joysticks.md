@@ -53,7 +53,7 @@ If a game supports joystick input, but you cannot get it working properly (e.g.,
 
 Please note that DOS software supporting joystick input may not react properly when you adjust CPU cycles while they are being run, i.e. either find the appropriate number of CPU cycles it requires first or restart it for a consistent joystick experience.
 
-DOSBox Staging also supports 6 buttons joysticks, to enable support, set the emulated joystick type to 4axis. You will find that 5th and 6th buttons are in fact the negative sides of the 2nd port joystick axes. To remedy this problem and use buttons instead, in the mapper add bindings to 'Axis 3 X-' and 'Axis 4 Y-' to buttons you which to act as 5th and 6th buttons on your device. Note that you can only have a single 6 buttons joystick at any time, this is due to how they are implemented (such a device in fact uses both joystick ports).
+DOSBox Staging also supports 6 buttons joysticks, to enable support, set the emulated joystick type to 4axis. You will find that 5th and 6th buttons are in fact the negative sides of the 2nd port joystick axes. To remedy this problem and use buttons instead, in the mapper add bindings to 'Axis 3 X-' and 'Axis 4 Y-' to buttons you want to act as the 5th and 6th buttons on your device. Note that you can only have a single 6 buttons joystick at any time, this is due to how they are implemented (such a device in fact uses both joystick ports).
 
 ## Calibration
 
