@@ -11,7 +11,7 @@ In DOSBox Staging, this behavior is defined to always return the old file data. 
 3. `nasm unread.asm -o unread.com`
 4. Copy `unread.com` to a folder to be mounted with DOSBox
 5. Create a `test.txt` in that same folder with some text to read back
-6. Run the program. On success, it `test.txt` will be deleted and the text will be output to the DOS console.
+6. Run the program. On success, `test.txt` will be deleted and the text will be output to the DOS console.
 
 ```asm
 org 100h
