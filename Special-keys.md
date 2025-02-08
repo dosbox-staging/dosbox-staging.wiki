@@ -59,6 +59,7 @@ Composite emulation is only available for the `cga`, `pcjr` and `tandy` machine 
 | --- | --- |
 | F10           | Select composite control |
 | F11 / Alt+F11 | Increase/decrease the value of the selected composite control |
+| F12           | Cycles through composite modes (on, off, auto) |
 
 ## Monochrome emulation
 
