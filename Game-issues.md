@@ -1,4 +1,5 @@
 
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 
@@ -174,16 +175,13 @@ Extreme Assault, Mortal Kombat Trilogy, Network Q RAC Rally Championship**
 ---
 # Game is too slow or fast
 
-By default, DOSBox Staging uses 3000 cycles for real mode programs, and 100%
-(as fast as your host CPU can handle it) for protected mode programs.  
+By default, DOSBox Staging uses 3000 cycles for real mode programs, and 60,000
+cycles for protected mode programs.  
 
-This can give you OK results for most programs and will get the games running,
-but for optimal results, you'll often need to manually tweak the `cycles`
-setting per game. Some real mode games will run either too fast or too slow at
-3000 cycles, then some protected mode games will run either too fast, will
-misbehave or crash, or you'll get audio glitches and dropouts.
-
-Note that although **Dosbox-Staging 0.82 RC and later** still use 3000 cycles as the default for *real mode* programs, the default number of CPU cycles for **protected mode** games is now **60000** and not 100% or max cycles. 60000 cycles will greatly decrease the probability of protected mode games running too fast, misbehaving, crashing, or experiencing audio glitches and dropouts.
+This will give you good results for most programs but sometimes you'll need to
+manually tweak the cycles setting per game. Some games will run either too
+slow or too fast with these default settings, or they will misbehave or crash,
+or you'll get audio glitches and dropouts.
 
 Read the [Real and protected
 mode](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#real-and-protected-mode)
@@ -227,24 +225,17 @@ core = normal
 ---
 # Install/Setup process takes forever
 
-Should a game take a very long time (e.g. more than 30mn) to install or for a patch to apply, then you'll have to crank the cycles count up to the `max` value. You can do so either by changing the `cycles=` parameter from the global config file ([`dosbox-staging.conf`]) to `cycles=max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
+Should a game take a very long time (e.g. more than 30 minutes) to install or for a
+patch to apply, then you'll have to crank the cycles count up to the `max`
+value. You can do so either by changing the `cpu_cycles` parameter in the
+global config file ([`dosbox-staging.conf`]) to `cpu_cycles = max` or straight from the DOS `C:\>` prompt before launching `INSTALL.EXE` (or the installation executable specific to your game) by typing:
 
 ```
-C:\>cycles max
+C:\>cpu_cycles max
 C:\>INSTALL.EXE
 ```
 
 Games impacted: **Blood**, **Conquest of the New World**, **Redneck Rampage**, **Redneck Rampage Rides Again**, etc.
-
-To dive a bit deeper, in that specific scenario, having `cycles=auto` is not producing the expected result given (most) installation executables do run in [real-mode]. For DOSBox Staging the logic to apply when `cycles=auto` is fairly simple:
-* Is DOS running in [real-mode]? Yes > then `cycles=3000`
-* Is DOS in [protected mode]? (ie. [DOS/32A] or [DOS/4GW]) then `cycles=max`
-
-Below, you can see that launching an installation with `cycles=auto` will have DOSBox Staging to set `cycles` to `3000` (the executable is running in [real-mode]).
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/8100500/133436536-29610550-a518-4c1a-beae-6bc26e17f212.png">
-</p>
 
 [[Top]]
 
@@ -258,7 +249,7 @@ Below, you can see that launching an installation with `cycles=auto` will have D
    In some games, such as **Blood v1.10+**, you might need to use `machine = svga_paradise` instead.
 
 2. In Hercules, CGA, PCjr/Tandy, EGA, and older VGA titles, try setting
-   `vmem_delay = on` and a low period-accurate `cycles` setting (see [this
+   `vmem_delay = on` and a low period-accurate `cpu_cycles` setting (see [this
    table](https://dosbox-staging.github.io/getting-started/beneath-a-steel-sky/#finding-the-correct-speed-for-a-game)).
 
 [[Top]]
@@ -340,7 +331,7 @@ memsize = 24
 startup_verbosity = quiet
 
 [cpu]
-cycles = 18000
+cpu_cycles = 18000
 
 [midi]
 mididevice = none
@@ -493,7 +484,7 @@ skydrv.com cfg=.
 
 ### Preventing audio stuttering in Beneath a Steel Sky's intro sequence
 
-For Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 4000` in `dosbox-staging.conf`.
+Set `cpu_cycles_protected = 4000` in `dosbox-staging.conf`.
 
 [[Top]]
 
@@ -502,9 +493,7 @@ For Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 4000` in `d
 
 ### Fixing wobbly camera in Big Red Racing
 
-In Dosbox-Staging 0.81.2 and earlier, set `cycles = fixed 166000` in `dosbox-staging.conf`.
-
-In Dosbox-Staging 0.82 RC **or later**, set `cpu_cycles_protected = 166000` in `dosbox-staging.conf`.
+Set `cpu_cycles_protected = 166000` in `dosbox-staging.conf`.
 
 [[Top]]
 
@@ -599,7 +588,7 @@ Champ Galagon randomly crashes at the Name Entry screen. To reduce the probably 
 ```ini
 [cpu]
 core = dynamic
-cycles = 23880
+cpu_cycles = 23880
 
 [dosbox]
 dos_rate = 60
@@ -681,7 +670,8 @@ The game launches and exits just after a few seconds with a `Critical Error! Har
 
 ## Chrono Master
 
-When the musical puzzle with the Glifnod object occurs, it is necessary to set the cycles to 10000 to be able to see the flashing of the instrument lights and click at the right moment.
+When the musical puzzle with the Glifnod object occurs, it is necessary to set
+the `cpu_cycles` to 10000 to be able to see the flashing of the instrument lights and click at the right moment.
 
 [[Top]]
 
@@ -742,8 +732,8 @@ This requires the following conditions to be simultaneously met:
 According to my online research, this is the fastest CPU setting that will work:
 ```
 [cpu]
-cputype       = 386_slow
-cycles        = fixed 2400
+cputype    = 386
+cpu_cycles = 2400
 ```
 
 [[Top]]
@@ -774,7 +764,7 @@ Use this config to get rid of the in-game flicker:
 vmem_delay = on
 
 [cpu]
-cycles = 3000
+cpu_cycles = 3000
 ```
 
 [[Top]]
@@ -790,7 +780,7 @@ Use this config to get the game to run at a constant smooth speed:
 vmem_delay = 2000
 
 [cpu]
-cycles = 70000
+cpu_cycles = 70000
 ```
 
 [[Top]]
@@ -829,9 +819,7 @@ GitHub hosted alternative download link: [d2vood_a.zip](https://github.com/user-
 
 ### Fixing Descent 1 and 2 running too fast
 
-For Dosbox-Staging 0.81.2 and *earlier*, set `cycles = 100000` in `dosbox-staging.conf`, so that both games will run at a playable speed.
-
-For Dosbox-Staging 0.82 RC and **later**, set `cpu_cycles_protected = 100000` in `dosbox-staging.conf` instead.
+set `cpu_cycles_protected = 100000` in `dosbox-staging.conf`.
 
 [[Top]]
 
@@ -885,9 +873,7 @@ Next download and place all files from the [didsound patch] into the same direct
 
 ### Fixing Duke Nukem 2 running too fast
 
-For Dosbox-Staging 0.81.2 and *earlier*, set `cycles = 4500` in `dosbox-staging.conf`.
-
-For Dosbox-Staging 0.82 RC and **later**, set `cpu_cycles = 4500` in `dosbox-staging.conf`.
+Set `cpu_cycles = 4500` in `dosbox-staging.conf`.
 
 If 4500 CPU cycles still make Duke Nukem 2 run too fast on your system, adjust the number between 3000 and 4500 to run the game at a playable speed.
 
@@ -931,7 +917,7 @@ To run Eddy and Co with functioning sound, use the minimal config below:
 ```ini
 [cpu]
 core = normal
-cycles = 8000
+cpu_cycles = 8000
 ```
 
 [[Top]]
@@ -948,7 +934,7 @@ memsize = 63
 
 [cpu]
 core = dynamic
-cycles = 120000
+cpu_cycles = 120000
 
 [dos]
 xms = false
@@ -1112,7 +1098,7 @@ The game needs the CPU cycles to be set around 6500 _before_ starting the game t
 
 ```ini
 [cpu]
-cycles = 6500
+cpu_cycles = 6500
 ```
 
 [[Top]]
@@ -1233,7 +1219,7 @@ with the default config.
 vmem_delay = on
 
 [cpu]
-cycles = 1000
+cpu_cycles = 1000
 ```
 
 [[Top]]
@@ -1359,7 +1345,7 @@ Use this config to get rid of the graphics flickering:
 vmem_delay = on
 
 [cpu]
-cycles = 1500
+cpu_cycles = 1500
 ```
 
 [[Top]]
@@ -1416,7 +1402,7 @@ machine = ega
 memsize = 4
 
 [cpu]
-cycles = 1500
+cpu_cycles = 1500
 cputype = 386_prefetch
 
 [sblaster]
@@ -1483,7 +1469,7 @@ LAW.EXE
 EXIT
 ```
 
-Also, configure fixed `cycles` will help the game to run at the proper speed. Try with `cycles=fixed 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
+Also try with `cpu_cycles = 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
 
 [[Top]]
 
@@ -1783,9 +1769,9 @@ The game is sensitive to CPU speed; the mouse pointer has various problems depen
 
 There are two options to fix this:
 
-1. `cycles = 7000`. With this setting, the mouse pointer never disappears on any screen, but movement becomes jerky. This is especially noticeable on the main game world screen.
+1. `cpu_cycles = 7000`. With this setting, the mouse pointer never disappears on any screen, but movement becomes jerky. This is especially noticeable on the main game world screen.
 
-2. `cycles = 50000`. Mouse pointer movement becomes much smoother, but the cursor starts disappearing in the top 5% of the character attribute screens. Other screens are fine. This is not a problem as there's nothing to click there anyway. 
+2. `cpu_cycles = 50000`. Mouse pointer movement becomes much smoother, but the cursor starts disappearing in the top 5% of the character attribute screens. Other screens are fine. This is not a problem as there's nothing to click there anyway. 
 
 Disabling `mouse_raw_input` might also make cursor movement a bit smoother depending on your host OS and mouse.
 
@@ -1796,8 +1782,8 @@ To sum up:
 ```ini
 [cpu]
 core = dynamic
-cycles = 60000
-# on weak hardware, use cycles = 7000
+cpu_cycles = 60000
+# on weak hardware, use cpu_cycles = 7000
 
 [mouse]
 mouse_raw_input = off
@@ -1874,9 +1860,7 @@ Once edited, save the file and replace `DOS4GW.EXE` from the game directory with
 
 Need for Speed: Special Edition **modem multiplayer** becomes unplayable if the CPU cycle count is too high (the breaking point is somewhere around 80000 cycles). This issue seems to be exclusive to Special Edition.
 
-**In Dosbox-Staging 0.81.2 and earlier**, set `cycles = 60000` in `dosbox-staging.conf`.
-
-**In Dosbox-Staging 0.82 and later**, the default number of CPU cycles for protected mode games like Need for Speed is already 60000. 
+The default protected mode cycles setting of 60000 runs the game fine.
 
 [[Top]]
 
@@ -1960,7 +1944,7 @@ with the default config.
 vmem_delay = on
 
 [cpu]
-cycles = 3000
+cpu_cycles = 3000
 ```
 
 [[Top]]
@@ -1971,11 +1955,7 @@ cycles = 3000
 
 ### Fixing game crashing upon entering the first cave where you talk to the dying alien
 
-**In Dosbox-Staging 0.81.2 and earlier**, set `cycles = 60000` in `dosbox-staging.conf`.
-
 Perfect Assassin also runs normally with any CPU cycle count in the range of **60000** to **100000**.
-
-**In Dosbox-Staging 0.82 and later**, the default number of CPU cycles for protected mode games like Perfect Assassin is already 60000.  
 
 As a protected mode game, Perfect Assassin can be run out of the box in Dosbox-Staging 0.82 and later without any CPU cycle count adjustment.
 
@@ -1991,9 +1971,7 @@ As a protected mode game, Perfect Assassin can be run out of the box in Dosbox-S
 
 In order to fix the issue:
 
-In **Dosbox-Staging 0.81.2 and earlier**, set `cycles = 4000` in `dosbox-staging.conf`.
-
-In **Dosbox-Staging 0.82 RC and later**, set `cpu_cycles = 4000` in `dosbox-staging.conf`.
+Set `cpu_cycles = 4000` in `dosbox-staging.conf`.
 
 Pinball Dreams also runs normally with any CPU cycle count in the range of **4000** to **20000**.
 
@@ -2153,7 +2131,7 @@ vmemsize = 8
 dos_rate = 60
 
 [cpu]
-cycles = 120000
+cpu_cycles = 120000
 ```
 
 https://github.com/dosbox-staging/dosbox-staging/assets/1557255/35682ed2-bb46-4c07-a3ea-a19d1a9ce088
@@ -2194,7 +2172,7 @@ intro, which starts when the magic carpet leaves the top of the desert scene
 vmem_delay = on
 
 [cpu]
-cycles = 2400
+cpu_cycles = 2400
 ```
 
 [[Top]]
@@ -2374,7 +2352,7 @@ Some versions might crash either in-game or during the express audio setup phase
 ``` ini
 [cpu]
 core = dynamic
-cycles = 45000
+cpu_cycles = 45000
 
 [midi]
 mididevice = fluidsynth
@@ -2720,7 +2698,7 @@ Settings cycles to fixed 75000 for Wing Commander 3 should reduce the severity o
 
 ```
 [cpu]
-cycles = fixed 75000
+cpu_cycles = 75000
 ```
 
 [[Top]]
@@ -2783,7 +2761,7 @@ In order to run Wizball in Dosbox-Staging with working title screen music, edit 
 
 ```ini
 [cpu]
-cycles = fixed 320
+cpu_cycles = 320
 core = normal
 
 [dos]
