@@ -9,10 +9,12 @@ Just set `dos_mouse_driver = true` in the configuration file. The driver also pr
 ### Serial mouse
 
 You can use _CtMouse_ driver version **2.1b4** to test serial mouse:
-- set `serial1 = mouse` in the cofiguration file, make sure `com_mouse_model` is set to the model you want to test
-- the driver (like every DOS mouse driver developed with real PC in mind) is not compatible with `mouse_capture = seamless` setting
-- start the driver with `CTMOUSE.EXE /V` command to make sure it is going to use serial port interface; for testing mouse wheel use `CTMOUSE.EXE /P /O` command, for testing a _Mouse Systems_ mouse use `CTMOUSE.EXE /V /M` command
-- wheel movement is far less smooth than using PS/2 driver or internal emulated DOS driver; this is normal
+
+- Set `serial1 = mouse` in the configuration file and make sure `com_mouse_model` is set to the model you want to test.
+- Note the driver (like every DOS mouse driver developed with real PCs in mind) is not compatible with `mouse_capture = seamless` setting.
+- Start the driver with `CTMOUSE.EXE /V` to force using the serial port interface.
+- For testing the mouse, wheel use the `CTMOUSE.EXE /P /O` command, for testing a _Mouse Systems_ mouse, use `CTMOUSE.EXE /V /M`.
+- Wheel movement is far less smooth than with the PS/2 driver or our internal emulated DOS driver; this is normal.
 
 ### PS/2 mouse - BIOS-level access
 
