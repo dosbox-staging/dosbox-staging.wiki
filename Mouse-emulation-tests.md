@@ -1,6 +1,6 @@
 ## Mouse interfaces
 
-General note regarding mouse wheel: not many DOS software supports it, but it can be tested, for example, using _Mpxplay_ media player for DOS; mouse wheel can be user in the file browser.
+General note regarding mouse wheel: not many DOS software support it, but it can be tested (for example, in the _Mpxplay_ media player for DOS the mouse wheel can be used in the file browser).
 
 ### Emulated DOS mouse driver
 
