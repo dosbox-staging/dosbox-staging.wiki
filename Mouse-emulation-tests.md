@@ -16,42 +16,46 @@ You can use _CtMouse_ driver version **2.1b4** to test serial mouse:
 - For testing the mouse, wheel use the `CTMOUSE.EXE /P /O` command, for testing a _Mouse Systems_ mouse, use `CTMOUSE.EXE /V /M`.
 - Wheel movement is far less smooth than with the PS/2 driver or our internal emulated DOS driver; this is normal.
 
-### PS/2 mouse - BIOS-level access
+### PS/2 mouse -- BIOS-level access
 
 You can use _CtMouse_ driver version **2.1b4** to test PS/2 mouse emulation at the BIOS level:
-- make sure `ps2_mouse_model` is set to something other than `none`
-- the driver (like every DOS mouse driver developed with real PC in mind) is not compatible with `mouse_capture = seamless` setting
-- start the driver with `CTMOUSE.EXE /P` command to make sure it is going to use PS/2 interface; for testing mouse wheel use `CTMOUSE.EXE /P /O` command
 
-### PS/2 mouse - register-level access
+- Make sure `ps2_mouse_model` is set to something other than `none`.
+- Note the driver (like every DOS mouse driver developed with real PCs in mind) is not compatible with `mouse_capture = seamless` setting.
+- Start the driver with `CTMOUSE.EXE /P` to force using the PS/2 interface.
+- For testing mouse wheel, use the `CTMOUSE.EXE /P /O` command.
+
+### PS/2 mouse -- register-level access
 
 You can use _CtMouse_ driver version **2.0a4** to test PS/2 mouse emulation at register level:
-- make sure `ps2_mouse_model` is set to something other than `none`
-- the driver (like every DOS mouse driver developed with real PC in mind) is not compatible with `mouse_capture = seamless` setting
-- it is recommended to set `dos_mouse_driver = false`, as this version has problems running correctly when our internal mouse driver was started
-- start the driver with `CTMOUSE.EXE /P` command to make sure it is going to use PS/2 interface
 
+- Make sure `ps2_mouse_model` is set to something other than `none`.
+- Note the driver (like every DOS mouse driver developed with real PCs in mind) is not compatible with `mouse_capture = seamless` setting.
+- It is recommended to set `dos_mouse_driver = false` as this version has problems running correctly when our internal mouse driver is enabled.
+- Start the driver with `CTMOUSE.EXE /P` to force the PS/2 interface
 
 ### VirtualBox mouse interface
 
 You can use _VBADOS_ driver (https://git.javispedro.com/cgit/vbados.git/) to test _VirtualBox_ mouse interface emulation:
-- make sure `ps2_mouse_model` is set to something other than `none`
-- set `virtualbox_mouse = true`; you can set `vmware_mouse = false` to make sure the driver will use the intended interface
-- start the driver with `VBADOS.EXE` command
-- the driver provides the mouse wheel API (but you need to emulate a wheel-equipped PS/2 mouse for this)
-- make sure to test both host and guest cursor (use `VBADOS.EXE hostcur ON` / `VBADOS.EXE hostcur OFF` commands when the driver is loaded)
-- make sure to test both fullscreen mode and DOSBox running in the window
-- the driver is probably less compatible with games than _CtMouse_ or our internal mouse driver
+
+- Make sure `ps2_mouse_model` is set to something other than `none`.
+- Set `virtualbox_mouse = true`; you can set `vmware_mouse = false` to make sure the driver will use the intended interface.
+- Start the driver with `VBADOS.EXE` command.
+- The driver provides the mouse wheel API (but you need to emulate a wheel-equipped PS/2 mouse for this).
+- Make sure to test both host and guest cursor (use `VBADOS.EXE hostcur ON` / `VBADOS.EXE hostcur OFF` commands when the driver is loaded).
+- Make sure to test both fullscreen mode and DOSBox running in the window.
+- The driver is probably less compatible with games than _CtMouse_ or our internal mouse driver.
 
 ### VMware mouse interface
 
 You can use _VBADOS_ driver (https://git.javispedro.com/cgit/vbados.git/) to test _VMware_ mouse interface emulation:
-- make sure `ps2_mouse_model` is set to something other than `none`
-- set `vmware_mouse = true`; you can set `virtualbox_mouse = false` to make sure the driver will use the intended interface
-- start the driver with `VBADOS.EXE` command
-- the driver provides the mouse wheel API
-- make sure to test both fullscreen mode and DOSBox running in the window
-- the driver is probably less compatible with games than _CtMouse_ or our internal mouse driver
+
+- Make sure `ps2_mouse_model` is set to something other than `none`.
+- Set `vmware_mouse = true`; you can set `virtualbox_mouse = false` to make sure the driver will use the intended interface.
+- Start the driver with `VBADOS.EXE` command.
+- The driver provides the mouse wheel API.
+- Make sure to test both fullscreen mode and DOSBox running in the window.
+- The driver is probably less compatible with games than _CtMouse_ or our internal mouse driver.
 
 ## Windows 3.1x support
 
