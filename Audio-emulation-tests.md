@@ -36,6 +36,10 @@ This test pack contains the game demos and demoscene productions used in the bel
 
 [audio-tests.zip](https://github.com/user-attachments/files/17788422/audio-tests.zip)
 
+Second test pack containing a bunch of demos for SoundBlaster DAC and DMA. These test small sub-millisecond reads and most were broken before the per-frame SoundBlaster callback was introduced in #3875
+
+[soundblaster-submillisecond-dma-test-suite.zip](https://github.com/user-attachments/files/18627549/soundblaster-submillisecond-dma-test-suite.zip)
+
 
 ## AdLib / OPL / ESFM
 
