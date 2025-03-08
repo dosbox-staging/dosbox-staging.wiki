@@ -25,7 +25,7 @@
 | Archimedean Dynasty | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Archon Ultra | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Axia | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
-| Azrael's Tear | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
+| Azrael's Tear | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | B.A.T. 2 | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = auto (or cm32l)` / Alt name: The Koshan Conspiracy |
 | Batman Forever | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Batman Forever - The Arcade Game | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -66,14 +66,14 @@
 | CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Dark Seed 2 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
-| Dark Sun | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
+| Dark Sun | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | Dark Sun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
 | Desert Strike | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Deus | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: Robinson's Requiem 2 |
-| Discworld | ❌ | ✔️ | ❌ | ✔️ | ❌ |
+| Discworld | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Donald in Cold Shadow | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | [Doom I] | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Doom II | ❌ | ✔️ | ✔️ | ❌ | ❌ |
