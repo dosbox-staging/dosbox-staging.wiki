@@ -4,7 +4,7 @@
 
 | Game         |     [MT-32]    | [General MIDI] | "[GUS UltraMID]" | "[GUS Native]" |      CDDA     |    Comments   |
 |     :---:    |     :---:      |     :---:      |     :---:        |      :---:     |     :---:     |     :---:     |
-| 3-D Ultra Pinball | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| 3-D Ultra Pinball | ✔️ | ✔️ | ❌ | ❌ | D❌ |
 | 7th Guest, The | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | 11th Hour, The | ✔️ | ✔️ | ✔️ | ❌ | ❌ |
 | A-IV Network$ | ❌ | ❌ | ❌ | ❌ | ✔️ | Alt name: C.E.O. |
@@ -66,8 +66,8 @@
 | CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Dark Seed 2 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
-| Darksun | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
-| Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Dark Sun | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
+| Dark Sun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
 | Descent II | ❌ | ✔️ | ✔️ | ❌ | ✔️ |
