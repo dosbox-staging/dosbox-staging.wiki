@@ -66,7 +66,7 @@
 | CyClones | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Dark Seed 2 | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 | Darklands | ✔️ | ❌ | ❌ | ❌ | ❌ | `model = mt32` |
-| Darksun | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+| Darksun | ✔️ | ✔️ | ❌ | ❌ | ✔️ |
 | Darksun 2 | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | Death Rally | ❌ | ❌ | ❌ | ✔️ | ❌ | [GUS Native] |
 | Descent I | ❌ | ✔️ | ✔️ | ❌ | ❌ |
