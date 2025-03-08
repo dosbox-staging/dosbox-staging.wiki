@@ -1542,7 +1542,13 @@ This sets free hard drive space to 50 MB so that the game can properly read and 
 
 ## Lands of Lore 2: Guardians of Destiny
 
-### Fixing the Baccata tavern dialogue crash in 3DFX mode
+### Enabling 3dfx support
+
+Most games include their own Glide wrapper for the 3dfx Voodoo (`GLIDE2X.OVL`), but this game doesn't. To enable 3dfx support, download the below ZIP file and extract `GLIDE2X.OVL` into the game folder (e.g., `C:\WESTWOOD\LOLG3D\`).
+
+[GLIDE2X.ZIP](https://github.com/user-attachments/files/19141784/GLIDE2X.ZIP)
+
+### Fixing the Baccata tavern dialogue crash in 3dfx mode
 
 #### Method 1
 
