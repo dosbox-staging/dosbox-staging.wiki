@@ -2681,6 +2681,16 @@ Set `cpu_cycles = 4000` in `dosbox-staging.conf`.
 
 Note: This also applies to both WC1 mission packs `The Secret Missions` and `The Secret Missions 2: Crusade`.
 
+### Setting up Roland MT-32 for the GOG release of wing commander 1
+
+Unfortunately, unlike GOG's release of Wing Commander 2, GOG's release of Wing Commander 1 does **not** include the `INSTALL.EXE` file that allows you to change sound cards. As a workaround, do the following:
+
+1. Enable Roland MT-32 support in Dosbox-Staging via the [Setting up Roland MT-32 sound](https://www.dosbox-staging.org/getting-started/beneath-a-steel-sky/#setting-up-roland-mt-32-sound) section from the Dosbox-Staging Getting Started Guide.
+
+2. After setting up Roland MT-32 in Dosbox-Staging, go to your Wing Commander 1 directory then open both `WINGCMDR.CFG` and `CRUSADE.CFG` in a text editor. 
+
+3. Replace `a904` with an `r` in both config files then save and close the two files accordingly.
+
 [[Top]]
 
 ---
