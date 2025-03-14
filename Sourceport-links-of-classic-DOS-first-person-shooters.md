@@ -91,7 +91,7 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [Chocolate Descent](https://github.com/InsanityBringer/ChocolateDescent/releases)
 * [/r/descent Discord Channel](https://discord.gg/fFt7KCq)
 * [Descent Mission Archive - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/dxma/)
-* [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaignx
+* [Sector Game - Custom Levels for Descent 1, 2, and 3](https://sectorgame.com/descentfiles/?dir=uploads/Missions%20%26%20Campaignx)
 ## Freespace 1 & 2:
 
 * [Knossos - Launcher for Freespace 1 and 2](https://fsnebula.org/knossos/)
