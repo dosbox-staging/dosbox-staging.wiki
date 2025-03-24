@@ -82,6 +82,8 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 ## Star Wars - Dark Forces
 
 * [The Force Engine](https://theforceengine.github.io/)
+* [DF-21 Website - Dark Forces Custom Levels](https://df-21.net/downloads/levels/)
+* [DF-21 Discord Chat Channel](https://discord.gg/6T9NvMh2MC)
 
 ## Descent 1 2:
 
