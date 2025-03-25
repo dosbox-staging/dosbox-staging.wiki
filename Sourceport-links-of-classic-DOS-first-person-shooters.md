@@ -84,6 +84,8 @@ Although not FPS games, the Commander Keen series (whose title character makes a
 * [The Force Engine](https://theforceengine.github.io/)
 * [DF-21 Website - Dark Forces Custom Levels](https://df-21.net/downloads/levels/)
 * [DF-21 Discord Chat Channel](https://discord.gg/6T9NvMh2MC)
+* [The Crow’s Nest - The most complete and up-to-date site for reviews and downloads of add-on levels for Dark Forces](https://darkforces.reviews/)
+* [The Admiral's Command Center - Custom Levels for Dark Forces](https://tacc.massassi.net/levels/index.php?show=10&game=df&dir=desc&sortby=title)
 
 ## Descent 1 2:
 
