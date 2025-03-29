@@ -96,7 +96,6 @@ _When: 2-3 days before the planned release date of the RC_
 1. **Update/add the new version** in the following places. You can also check out an earlier "Bump 0.XX.X version to 0.XX.X" commit for a concrete example. Commit these changes as "Bump version to 0.81.0-RC1"
 
     - Update the version to **0.81.0** in these files (no "-rc1" suffix):
-      - `vcpkg.json`
       - `src/winres.rc` (update the year too)
       - `tests/files/dosbox-staging-tests.conf`
 
