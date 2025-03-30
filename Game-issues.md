@@ -2521,14 +2521,17 @@ Note: Replace the **`path\to\pandora-disc*.iso`** lines with the relevant locati
 
 ### Playing Under a Killing Moon without needing to swap discs
 
-Mount or imgmount all 4 discs as the D, E, F, and G drives respectively:
+Imgmount all 4 discs as the D, E, F, and G drives respectively:
 
 ```
-Drive D --> Disc 1
-Drive E --> Disc 2
-Drive F --> Disc 3
-Drive G --> Disc 4
+imgmount D path\to\killingmoon-disc1.iso -t cdrom
+imgmount E path\to\killingmoon-disc2.iso -t cdrom
+imgmount F path\to\killingmoon-disc3.iso -t cdrom
+imgmount G path\to\killingmoon-disc4.iso -t cdrom
 ```
+
+Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant locations of all 6 `.iso` files on your system.
+
 
 [[Top]]
 
