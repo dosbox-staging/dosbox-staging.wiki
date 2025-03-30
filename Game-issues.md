@@ -2501,16 +2501,17 @@ To fix this issue, do the following:
 
 ### Playing The Pandora Directive without needing to swap discs
 
-Mount or imgmount all 6 discs as the D, E, F, G, H, and I drives respectively:
+Imgmount all 6 discs as the D, E, F, G, H, and I drives respectively:
 
 ```
-Drive D --> Disc 1
-Drive E --> Disc 2
-Drive F --> Disc 3
-Drive G --> Disc 4
-Drive H --> Disc 5
-Drive I --> Disc 6
+imgmount D path\to\pandora-disc1.iso -t cdrom
+imgmount E path\to\pandora-disc2.iso -t cdrom
+imgmount F path\to\pandora-disc3.iso -t cdrom
+imgmount G path\to\pandora-disc4.iso -t cdrom
+imgmount H path\to\pandora-disc5.iso -t cdrom
+imgmount I path\to\pandora-disc6.iso -t cdrom
 ```
+Note: Replace the **`path\to\pandora-disc*.iso`** lines with the relevant locations of all 6 `.iso` files on your system.
 
 [[Top]]
 
