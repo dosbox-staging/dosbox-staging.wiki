@@ -681,7 +681,14 @@ the `cpu_cycles` to 10000 to be able to see the flashing of the instrument light
 
 ### Removing the need to swap discs during gameplay
 
-CCTD supports mounting or imgmounting both discs at the same time on separate drives, so mount or imgmount the GDI disc as drive D, and mount or imgmount the NOD disc as drive E.
+CCTD supports imgmounting both discs at the same time on separate drives, so imgmount the GDI disc as drive D and the NOD disc as drive E:
+
+```
+imgmount d path\to\DOSCNC_GDI.iso -t cdrom
+imgmount e path\to\DOSCNC_Nod.iso -t cdrom
+```
+
+Note: Replace the **`path\to\DOSCNC*.iso`** lines with the relevant locations on your system.
 
 [[Top]]
 
