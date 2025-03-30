@@ -2530,7 +2530,7 @@ imgmount F path\to\killingmoon-disc3.iso -t cdrom
 imgmount G path\to\killingmoon-disc4.iso -t cdrom
 ```
 
-Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant locations of all 6 `.iso` files on your system.
+Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant locations of all 4 `.iso` files on your system.
 
 
 [[Top]]
