@@ -2677,7 +2677,7 @@ To prevent Wing Commander: Armada from freezing in-game, make sure that you run 
 
 ### Fix game running too fast
 
-Set `cpu_cycles = 4000` in `dosbox-staging.conf`.
+Set `cpu_cycles = 3500` in `dosbox-staging.conf`.
 
 Note: This also applies to both WC1 mission packs `The Secret Missions` and `The Secret Missions 2: Crusade`.
 
