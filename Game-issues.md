@@ -2697,6 +2697,12 @@ Unfortunately, unlike GOG's release of Wing Commander 2, GOG's release of Wing C
 
 ## Wing Commander 2
 
+### Fix for game running too fast
+
+Set `cpu_cycles = 4000` in `dosbox-staging.conf`.
+
+Note: This also applies to both WC2 mission packs `Special Operations 1` and `Special Operations 2`.
+
 ### Preventing the game from freezing after completing the second mission
 
 To prevent Wing Commander 2 (WC2) from freezing in-game after completing the second mission, make sure that you run WC2 with the following command: 
