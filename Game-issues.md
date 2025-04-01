@@ -95,6 +95,7 @@
   - [Pro Pinball](#pro-pinball)
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
+  - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Retribution](#retribution-1994)
   - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not-the-riddle-of-master-lu)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
@@ -2189,6 +2190,33 @@ cpu_cycles = 2400
 ```
 
 [[Top]]
+
+---
+
+## Rescue Rover 1 and 2 
+
+### Skipping the instructions and hints screen in both games
+
+Normally, when you run the respective `START.BAT` files for either Rescue Rover 1 or 2, you will see an instructions and hint screen. 
+
+If you just want to go directly to the game **without** seeing this screen, do the following:
+
+1. Open both `.bat` files in a text editor.
+
+2. Add `REM` at the beginning of every line and a space after `REM`, **except** the following lines in their respective batch files:
+
+* `echo off`
+
+* `ROVER %1 %2 %3 %4 %5 %6 %7 %8 %9` 
+
+* `ROVER2 %1 %2 %3 %4 %5 %6 %7 %8 %9`
+
+3. Save both `.bat` files.
+
+4. In Dosbox-Staging, navigate to either your Rescue Rover 1 or 2 folder and run `START.BAT` as normal.
+
+[[Top]]
+
 
 ---
 
