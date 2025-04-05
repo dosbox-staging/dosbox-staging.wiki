@@ -323,7 +323,7 @@ Further public release candidates might be necessary to gain more confidence in 
 
 3. Push the change to `main`, then **verify the release notes draft** on the [releases](https://github.com/dosbox-staging/dosbox-staging/releases) page in a few minutes. Delete the previous release notes draft once the new one has appeared.
 
-4. **Merge any website related changes** from the release branch to `main`. The `website/` folder in the release branch and `main` should be in perfect sync at the start of the new release cycle for major releases (but not for patch releases, see [these notes]). You can verify this with the following command:
+4. **Merge any website related changes** from the release branch to `main`. The `website/` folder in the release branch and `main` should be in perfect sync at the start of the new release cycle for major releases (but _not_ for patch releases; see [these notes](#create-a-patch-release-optional)). You can verify this with the following command:
 
    ```
    git diff release/0.81.x..main -- website
