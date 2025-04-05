@@ -699,16 +699,18 @@ Note: Replace the **`path\to\DOSCNC*.iso`** lines with the relevant locations on
 
 ### Fixing the `Obsolete saved game` error message
 
-To fix this issue, you must mount or imgmount all 4 discs at the same time as separate drives.
+To fix this issue, you must imgmount all 4 discs at the same time as separate drives.
 
-Fortunately, CCRA supports mounting or imgmounting all 4 discs at the same time on separate drives, so mount or imgmount all 4 discs as the D, E, F, and G drives respectively:
+Fortunately, CCRA1 supports imgmounting all 4 discs at the same time on separate drives, so imgmount all 4 discs as the D, E, F, and G drives respectively:
 
 ```
-Drive D --> Red Alert (Allied Disc 1)
-Drive E --> Red Alert (Soviet Disc 2)
-Drive F --> Aftermath (Disc 3)
-Drive G --> Counterstrike (Disc 4)
+imgmount d path\to\CD1_ALLIES.iso -t cdrom
+imgmount e path\to\CD2_Soviet.iso -t cdrom
+imgmount f path\to\CD3_Counterstrike.cue -t cdrom
+imgmount g path\to\CD4_Aftermath.cue -t cdrom
 ```
+
+Note: Replace the **`path\to\CD*`** lines with the relevant locations on your system.
 
 [[Top]]
 
