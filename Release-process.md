@@ -323,7 +323,7 @@ Further public release candidates might be necessary to gain more confidence in 
 
 3. Push the change to `main`, then **verify the release notes draft** on the [releases](https://github.com/dosbox-staging/dosbox-staging/releases) page in a few minutes. Delete the previous release notes draft once the new one has appeared.
 
-4. **Merge any website related changes** from the release branch to `main`. The `website/` folder in the release branch and `main` should be in perfect sync at the start of the new release cycle. You can verify this with the following command:
+4. **Merge any website related changes** from the release branch to `main`. The `website/` folder in the release branch and `main` should be in perfect sync at the start of the new release cycle for major releases (but not for patch releases, see [these notes]). You can verify this with the following command:
 
    ```
    git diff release/0.81.x..main -- website
@@ -334,4 +334,9 @@ Further public release candidates might be necessary to gain more confidence in 
 
 ## Create a patch release (optional)
 
-TODO
+Creating a patch release is very similar to creating a regular release, just you don't need to create a new branch, only a new tag.
+
+Other notable differences:
+
+- When merging the website-related changes back to the `main` branch, only merge the release notes, download pages, and the front page. The rest of the documentation might have diverged as it contains information about new or altered features for the next major release. So you cannot just blindly copy over the state of the release branch into `main` after a patch release (but you _can_ and _should_ after a major release).
+
