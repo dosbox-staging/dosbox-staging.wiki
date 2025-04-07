@@ -1,4 +1,4 @@
-# Table of contents
+## Table of contents
 
 - [Dual OPL2 games](#dual-opl2-games)
 - [OPL3 games](#opl3-games)
