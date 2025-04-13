@@ -641,6 +641,10 @@ If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`,
 
 4. Now you can run Chasm: The Rift with either `core = auto` or `core = dynamic` in Dosbox-Staging as normal.
 
+### Recommended number of protected mode CPU cycles
+
+1. Set `cpu_cycles_protected = 250000`, either in your `dosbox-staging.conf` or relevant .bat file.
+
 ### Fix for garbled sound effects and dialogue in cut scenes
 
 1. Set `gus = false`, either in your `dosbox-staging.conf` or relevant .bat file.
@@ -648,8 +652,8 @@ If you try to run Chasm: The Rift with either `core = auto` or `core = dynamic`,
 Creating a .bat file that includes all of the above fixes is highly recommended to avoid configuring settings and running commands every time you open Dosbox-Staging.  Please refer to the example .bat file below:
 
 ```
+cpu_cycles_protected = 250000
 gus = false
-z:
 imgmount d path\to\CHASMPR.cue -t cdrom
 c:
 cd chasm
