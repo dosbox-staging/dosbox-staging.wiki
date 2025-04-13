@@ -14,6 +14,7 @@
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Reversed stereo in game](#reversed-stereo-in-game)
 - [LaserLock copy protection](#laserlock-copy-protection)
+- [Garbled GoG DOS launchers](#garbled-gog-dos-launcher)
 
 **Game-specific issues and fixes**
   - [1942: The Pacific Air War (including Gold)](#1942-the-pacific-air-war-including-gold)
@@ -293,6 +294,12 @@ More about DOS extenders: https://en.wikipedia.org/wiki/DOS_extender
 More about LaserLock: https://en.wikipedia.org/wiki/LaserLock
 
 [[Top]]
+
+---
+
+# Garbled GoG DOS launcher
+
+To fix Garbled GoG DOS launchers, follow the instructions as specified [here](https://www.dosbox-staging.org/releases/release-notes/0.81.0/?h=cp437#script-to-convert-gog-cp473-config-files-to-utf-8).
 
 ---
 
