@@ -301,6 +301,8 @@ More about LaserLock: https://en.wikipedia.org/wiki/LaserLock
 
 To fix Garbled GoG DOS launchers, follow the instructions as specified [here](https://www.dosbox-staging.org/releases/release-notes/0.81.0/?h=cp437#script-to-convert-gog-cp473-config-files-to-utf-8).
 
+[[Top]]
+
 ---
 
 ## 1942: The Pacific Air War (including Gold)
