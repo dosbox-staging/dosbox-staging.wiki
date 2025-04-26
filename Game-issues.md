@@ -83,6 +83,7 @@
   - [Lemmings (1991)](#lemmings-1991)
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
   - [Might and Magic: World of Xeen](#might-and-magic-world-of-xeen)
+  - [Mortal Kombat 3](#mortal-kombat-3)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
   - [Need for Speed](#need-for-speed)
   - [Operation Body Count](#operation-body-count)
@@ -1825,6 +1826,16 @@ The game's MT-32 driver is super crash-prone; when configured for MT-32 sound, t
 This is a problem as the music was composed for the MT-32. You might want to play the Macintosh version instead which has pre-recorded MT-32 music and features a lot more voice acting (much of the voice acting has been cut from the DOS port as the porting team could not figure out a way to compress the
 audio...)
 
+
+[[Top]]
+
+---
+
+## Mortal Kombat 3
+
+### Optimal CPU Cycle Count
+
+Set `cpu_cycles_protected = 50000` in your `dosbox-staging.conf` or relevant .bat file.
 
 [[Top]]
 
