@@ -3,6 +3,7 @@
 
 - [Always Use Imgmount for Mounting Disc Images within Dosbox Staging](#always-use-imgmount-for-mounting-disc-images-within-dosbox-staging)
 - [Bring your own CD-DA](#Bring-your-own-CD-DA)
+- [Using Cue Bin Audio Encoder (CBAE) to create audio files from CUE BIN file pairs](#using-cue-bin-audio-encoder-cbae-to-create-audio-files-from-cue-bin-file-pairs)
 - [Corridor 7's CD Music Configuration and CD Check](#corridor-7s-cd-music-configuration-and-cd-check)
 - [Create WAV Audio Files from a CUE/BIN pair with `Bchunk`](#Create-WAV-Audio-Files-from-a-CUEBIN-pair-with-bchunk)
 - [Don't Play the DOS Ports of MK and SF2: Use Fightcade](#dont-play-the-dos-ports-of-mk-and-sf2-use-fightcade)
@@ -178,6 +179,39 @@ If the songs you want to try are in a playlist (URL will contain `list=...`), th
 Keep in mind that instead of passing the full URL to the scripts, you can also use _YouTube identifier_. So instead of passing `"https://www.youtube.com/watch?v=0QKQlf8r7ls"` just pass `0QKQlf8r7ls`. The same applies to playlists: instead of passing `"https://www.youtube.com/watch?list=RDA4YeAdyYq4M"` just pass `RDA4YeAdyYq4M`. 
 
 [[Reference](https://github.com/dosbox-staging/dosbox-staging/pull/2037)] (contains further details and example)
+
+[[Top]]
+
+---
+
+# Using Cue Bin Audio Encoder (CBAE) to create audio files from CUE BIN file pairs
+
+[CBAE download link for Windows only](https://github.com/john32b/cbae/releases/tag/v0.9)
+
+[CBAE readme](https://github.com/john32b/cbae?tab=readme-ov-file#running-computer)
+
+## CBAE command examples:
+
+```
+# Encode all .cue cd images from H:\DOS\cdimages into b:\encoded\
+# and convert audio tracks to FLAC
+
+cbae H:/DOS/cdimages/*.cue -o b:/encoded -enc FLAC
+
+# Encode TombRaider2.cue into the current working directory
+# convert audio to Vorbis 128KBPS, using 12 parallel tasks
+
+cbae TombRaider2.cue -o . -enc VORBIS:128 -p 12
+
+# Print information for all cue files in current dir
+
+cbae i *.cue
+
+# Encode ONLY the audio tracks, output in the same dir as the
+# input file, name the generated tracks as "game-01, game-02..."
+
+cbae ~/game.cue -o =src -enc MP3:128 -only audio -tname "game-{no}"
+```
 
 [[Top]]
 
