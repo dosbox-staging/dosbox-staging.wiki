@@ -38,7 +38,7 @@
   - [Command & Conquer: Red Alert 1](#command--conquer-red-alert-1)
   - [Constructor](#constructor)
   - [Conquest of the New World](#conquest-of-the-new-world)
-  - [Corncub 3-D & Corncub Deluxe](#corncub-3-d--corncub-deluxe)
+  - [Corncob 3-D & Corncob Deluxe](#corncob-3-d--corncob-deluxe)
   - [Crazy Brix](#crazy-brix)
   - [Cyber Riders](#cyber-riders)
   - [Dark Seed 2 (Win3.1)](#dark-seed-2-win31)
@@ -779,7 +779,7 @@ cnwmain
 
 ---
 
-## Corncub 3-D & Corncub Deluxe
+## Corncob 3-D & Corncob Deluxe
 
 Use this config to get rid of the in-game flicker:
 
