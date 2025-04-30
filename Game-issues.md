@@ -10,6 +10,7 @@
 - [Game is choppy in full screen mode](#game-is-choppy-in-full-screen-mode)
 - [Games with unexpected behaviour](#games-with-unexpected-behaviour)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
+- [Game fails to detect CD-ROM and will not start](#game-fails-to-detect-cd-rom-and-will-not-start)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Reversed stereo in game](#reversed-stereo-in-game)
@@ -239,6 +240,32 @@ C:\>INSTALL.EXE
 ```
 
 Games impacted: **Blood**, **Conquest of the New World**, **Redneck Rampage**, **Redneck Rampage Rides Again**, etc.
+
+[[Top]]
+
+---
+
+# Game fails to detect CD-ROM and will not start
+
+Many DOS games **require** the game's CD-ROM to be inserted into a CD-ROM drive or the game will not start **at all**.
+
+You can fix this issue in one of two ways:
+
+I. Imgmount the game's CD-ROM disc image as the game's D drive: 
+
+`imgmount d c:\dosgames\descent2\DESCENT2.CUE -t cdrom`
+
+Note: If the game in question happens to support CD-Audio (For example: Descent 2), imgmounting the CUE file will also enable the game's CD-Audio. 
+
+OR
+
+II. Mount the physical CD-ROM as the game's D drive:
+
+`mount d d:\ -t cdrom`
+
+Note: If your actual optical disc drive has a different drive letter, change **`d:\`** to the relevant drive letter.
+
+`mount d f:\ -t cdrom`
 
 [[Top]]
 
