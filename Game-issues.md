@@ -257,6 +257,8 @@ I. Imgmount the game's CD-ROM disc image as the game's D drive:
 
 Note: If the game in question happens to support CD-Audio (For example: Descent 2), imgmounting the CUE file will also enable the game's CD-Audio. 
 
+[Vogons Thread: List of Games Specifically Using CD Audio](https://www.vogons.org/viewtopic.php?f=7&t=58868&p=673031#p673031)
+
 OR
 
 II. Mount the physical CD-ROM as the game's D drive:
