@@ -22,7 +22,6 @@ An inventory of tools used by the DOSBox Staging Team and community.
 | ---|---|---|
 | Git  | <img src="https://user-images.githubusercontent.com/1557255/78574678-304d3500-77df-11ea-8961-d6d1197936cc.png" height="27">  | Eases branching, merging, and code management among distributed team | 
 | GitHub  | <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" height="27">  | Allows team and community to collaborate within the repo  |
-| Gitlab | <img src="https://about.gitlab.com/images/press/logo/png/gitlab-icon-rgb.png" height="27">  | Holds tests data and regression tests   |
 
 ## Editing
 
@@ -54,24 +53,7 @@ An inventory of tools used by the DOSBox Staging Team and community.
 | [pylint](https://www.pylint.org/)  | <img src="https://www.pylint.org/css/pylint.svg" height="27"> | Ensures python scripts conform to best practices |   |
 | markdownlint  |  | Ensures Markdown files conform to best practices  |   |
 | shellcheck  |   | Ensures bash scripts conform to best practices  |   |
-| Clang Analyzer   | <img src="https://llvm.org/img/DragonMedium.png" height="27"> | Finds bugs in C, C++ through static analysis  |  |
-| Coverity  | <img src="https://cdn.freebiesupply.com/logos/large/2x/coverity-logo-svg-vector.svg" height="27">  | Finds bugs in C, C++ through static analysis   |    |
 | PVS-Studio  | <img src="https://import.viva64.com/docx/blog/0234_PVS-Studio_and_open_source_software_2/image1.png" height="27">  | Finds bugs in C, C++ through static analysis  |   |
-| GCC sanitizers  | <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/GNU_Compiler_Collection_logo.svg" height="27">  | Finds bugs in C, C++ during runtime |   |
-| Clang sanitizers  | <img src="https://llvm.org/img/DragonMedium.png" height="27">   | Finds bugs in C, C++ during runtime  |   |
-
-## Visualizing
-
-| Name | Icon | Role | Refs  |
-|---|---|---|---|
-| CppDepend  | <img src="https://www.cppdepend.com/images/cppdependlogo.png" height="27">  | Displays code flows and structural inter-relationships  |   |
-
-## Optimizing
-
-| Name | Role | Refs  |
-|---|---|---|
-| pmu-tools  | Captures performance samples from the Linux kernel  |   |
-| autofdo  | Converts Linux kernel performance samples to GCC and Clang-specific feedback inputs |   |
 
 ## Debugging
 
