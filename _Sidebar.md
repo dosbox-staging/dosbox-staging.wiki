@@ -46,10 +46,7 @@
 * [Sound issues](Sound-issues)
 
 ### Dev
-* [Coding style guide](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md#coding-style)
-* [Development tools](Development-tools)
-* [Intel compiler tips](Intel-compiler-tips)
-* [Maintenance & release notes](Maintenance-and-release-notes)
+* [How to contribute](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md)
 * [Release process](Release-process)
 * [Audio emulation tests](Audio-emulation-tests)
 * [Video emulation tests](Video-emulation-tests)
@@ -58,6 +55,7 @@
 * [CPU settings tests](CPU-settings-tests)
 * [DOS shell tests](DOS-shell-tests)
 * [Learning DOS programming](Learning-DOS-programming)
+* [Intel compiler tips](Intel-compiler-tips)
 
 ### Misc
 * [DOSBox forks](DOSBox-forks)
