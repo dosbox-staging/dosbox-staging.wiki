@@ -13,6 +13,7 @@
   - [How Do I Adjust the CPU Cycle Count in the Dosbox Staging Config File?](#how-do-i-adjust-the-cpu-cycle-count-in-the-dosbox-staging-config-file)
   - [Advanced CPU Cycle Count Configuration](#advanced-cpu-cycle-count-configuration)
   - [How Much EMS And XMS RAM Does Dosbox-Staging Support?](#how-much-ems-and-xms-ram-for-dos-games-does-dosbox-staging-support)
+  - [How do I access Dosbox-Staging's internal help screens?](#how-do-i-access-dosbox-stagings-internal-help-screens)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
@@ -190,6 +191,16 @@ Note: If you run the above command **from a .BAT file**, you must type it as `cy
 
 *In Dosbox-Staging 0.80.1 or earlier*,  the maximum supported `memsize` in `dosbox-staging.conf` is `63`, or 64 MB. 
 
+### How do I access Dosbox-Staging's internal help screens?
+
+1. Open Dosbox-Staging.
+
+2. Type `commandhere /?` and press `Enter`.  
+
+* **Important:** Replace **commandhere** with the command of the help screen you want to access, such as `mount`, `imgmount`, `dir`, or `loadfix`.
+
+* Commonly Used Examples: `mount /?`, `imgmount /?`, `dir /?`, or `loadfix /?`
+
 ### Can I override just some settings for a game?
 
 **Yes**. You can use the `-conf` or `-userconf` parameters to load multiple "layered" configurations, where subsequent config files override settings from the prior ones (except the `autoexec` section, which is merged and launched in sequence). For example:
@@ -315,6 +326,7 @@ For standard scaling, set `scaler = none` and let it be done in hardware instead
 
 ---
 # Miscellaneous
+
 ## Keyboard shortcut not working in DOS application
 If a keyboard combination does not work in a DOS application, it is likely being caught either by DOSBox Staging or even earlier by the host operating system or window manager.
 
