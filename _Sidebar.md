@@ -56,6 +56,7 @@
 * [DOS shell tests](DOS-shell-tests)
 * [Learning DOS programming](Learning-DOS-programming)
 * [Intel compiler tips](Intel-compiler-tips)
+* [Building on NixOS](Building-on-NixOS)
 
 ### Misc
 * [DOSBox forks](DOSBox-forks)
