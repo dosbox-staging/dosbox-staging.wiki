@@ -1,3 +1,4 @@
+```
 DOSBox (dosbox-staging) 0.83.0-alpha Manual
 
 ======
@@ -1876,3 +1877,4 @@ https://github.com/dosbox-staging/dosbox-staging/issues
 If you want to chat, you'll find fellow users and developers on #dosbox-staging
 channel on Luxtorpeda project Discord server:
 https://discord.gg/WwAg3Xf
+```
