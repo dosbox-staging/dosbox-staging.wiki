@@ -45,17 +45,18 @@ to run them. However, if you still want to, we recommend you to do the following
 ## Build
 
 After you `git clone https://github.com/dosbox-staging/dosbox-staging.git` and
-finish setting it up, run the following command from the terminal, with or without
-the dependencies installed:
+finish setting it up, create a NixOS.txt (text at the end of this wiki page)
+and then run the following command from the terminal, with or without the 
+dependencies installed:
 
 ``` shell
-nix-shell -p $(cat packages/NixOS.txt) --run 'meson setup build'
+nix-shell -p $(cat NixOS.txt) --run 'meson setup build'
 ```
 
 Once it's finished setting up the build, run:
 
 ``` shell
-nix-shell -p $(cat packages/NixOS.txt) --run 'meson compile -C build'
+nix-shell -p $(cat NixOS.txt) --run 'meson compile -C build'
 ```
 
 After that, you should be all set! Your binary will be located in `build/dosbox`!
@@ -98,7 +99,7 @@ nixGLNvidiaBumblebee ./build/dosbox
 nixGLIntel ./build/dosbox
 ```
 
-## packages/NixOS.txt
+## NixOS.txt Contents
 
 ```
 meson ninja gcc_multi cmake ccache SDL2 SDL2_net gtest 
