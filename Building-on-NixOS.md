@@ -1,10 +1,13 @@
 # Building on NixOS
 
-Compiling code on Nix requires slightly different inputs from other linux distros,
+> [!WARNING]
+> This is user-contributed content. NixOS is not directly supported by the DOSBox Staging team. If something doesn't work, please don't contact the core team and don't raise an issue ticket but get in touch with fellow NixOS users and update this wiki page if needed.
+
+Compiling code on Nix requires slightly different inputs from other Linux distros,
 since the appropriate environment variables for pkg-config are only avaliable
 under the `nix-shell` command.
 
-> **Note**
+> [!NOTE]
 >
 > CMake support is currently an experimental internal-only, work-in-progress
 > feature; it's not ready for public consumption yet. Please ignore the
@@ -102,8 +105,8 @@ nixGLIntel ./build/dosbox
 ## NixOS.txt Contents
 
 ```
-meson ninja gcc_multi cmake ccache SDL2 SDL2_net gtest 
-fluidsynth glib libGL libGLU libjack2 libmt32emu libogg libpng libpulseaudio 
-libslirp libsndfile opusfile libselinux speexdsp stdenv alsa-lib xorg.libXi 
-iir1 pkg-config ffmpeg
+meson ninja gcc_multi cmake ccache SDL2 SDL2_net gtest \
+  fluidsynth glib libGL libGLU libjack2 libmt32emu libogg libpng libpulseaudio \
+  libslirp libsndfile opusfile libselinux speexdsp stdenv alsa-lib xorg.libXi \
+  iir1 pkg-config ffmpeg
 ```
