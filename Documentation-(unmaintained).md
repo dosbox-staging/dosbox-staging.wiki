@@ -1,3 +1,14 @@
+## Documentation (unmaintained)
+
+> [!WARNING]
+> This is a copy of the old DOSBox `README` file. A few parts have been updated to DOSBox Staging, but most of it is really outdated. 
+> 
+> For up-to-date information about the latest stable release, please read our [Getting started guide](https://www.dosbox-staging.org/getting-started/), the release notes in the [releases section](https://www.dosbox-staging.org/releases/) of the project website, and peruse our [wiki](https://github.com/dosbox-staging/dosbox-staging/wiki).
+>
+> A comprehensive reference manual is in the works—stay tuned!
+
+### README
+
 ```
 DOSBox (dosbox-staging) 0.83.0-alpha Manual
 
