@@ -183,7 +183,8 @@ Example:
 
 `cycles=auto 5000 80% limit 20000` will use cycles=5000 for real mode games, 80% CPU throttling for protected mode games along with a hard cycle limit of 20000.
 
-Note: If you run the above command **from a .BAT file**, you must type it as `cycles=auto 5000 80%% limit 20000` because `%%` is for variables.
+> [!NOTE]
+> If you run the above command **from a .BAT file**, you must type it as `cycles=auto 5000 80%% limit 20000` because `%%` is for variables.
 
 ### How Much EMS And XMS RAM for DOS Games Does Dosbox-Staging Support?
 
@@ -336,7 +337,8 @@ If it is not DOSBox Staging that is catching the keyboard shortcut, it is probab
 
 If you cannot prevent the clash, you may be able to use the DOSBox Staging keyboard mapper to remap the key combination to something else.
 
-**Note:** If regular function keys (e.g., F1) don't work in DOS applications running under DOSBox Staging, check if your keyboard has an "Fn" key. On many modern keyboards the legacy function keys have been re-used for other functions such as multimedia keys (Mute, Volume, etc), and will not function as regular function keys unless you also press the "Fn" modifier key, e.g., Fn-F1. On some systems, such as ThinkPads, the function keys can be restored to their original function using a BIOS setting to invert the function key functionality, such that F1 is again F1 and the multimedia functions will instead need the Fn key.
+> [!NOTE]
+> If regular function keys (e.g., F1) don't work in DOS applications running under DOSBox Staging, check if your keyboard has an "Fn" key. On many modern keyboards the legacy function keys have been re-used for other functions such as multimedia keys (Mute, Volume, etc), and will not function as regular function keys unless you also press the "Fn" modifier key, e.g., Fn-F1. On some systems, such as ThinkPads, the function keys can be restored to their original function using a BIOS setting to invert the function key functionality, such that F1 is again F1 and the multimedia functions will instead need the Fn key.
 
 ## How to run your command-line interpreter of choice exclusively?
 
