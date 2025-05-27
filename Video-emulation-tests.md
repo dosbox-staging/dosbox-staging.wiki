@@ -154,7 +154,8 @@ Testing the various composite modes can be confusing, so here are a few games th
 
 Composite emulation is only available for the `cga`, `pcjr`, and `tandy` machine types (e.g., `machine = pcjr`).
 
-Note that with `composite = on`, composite emulation will be auto-enabled for graphics modes only. To enable it in text modes too, use the _CGA Comp_ hotkey action to manually enable composite mode (**F12** by default).
+> [!NOTE]
+> With `composite = on`, composite emulation will be auto-enabled for graphics modes only. To enable it in text modes too, use the _CGA Comp_ hotkey action to manually enable composite mode (**F12** by default).
 
 ### 320x200 4-colour (mode 04h, M_CGA4_COMPOSITE)
 
@@ -410,7 +411,8 @@ In the automatic "video mode-specific" CRT emulation mode (`glshader = crt-auto`
 
 Some games (most notably Amiga and Atari ST ports) "repurpose" the 16-colour EGA modes on VGA: they set up an EGA mode first, then change the default CGA/EGA palette to a custom set of sixteen 18-bit RGB colours (many Amiga and Atari ST games used a 16-colour palette out of 4096 (Amiga) or 512 (Atari ST) colours). As these games can only run on VGA adapters, we double scan them in `crt-auto` mode (although it can be argued that this case calls for single scanning to mimic the single-scanned home computer monitor look. But we're emulating PC compatibles here and how people experienced these games on PC hardware, so double scanning it is).
 
-Note that `crt-auto-machine` should always double scan when using an emulated VGA adapter—the auto-switching to a single-scanline shader for "true EGA" modes should only happen on `crt-auto`.
+> [!NOTE]
+> `crt-auto-machine` should always double scan when using an emulated VGA adapter—the auto-switching to a single-scanline shader for "true EGA" modes should only happen on `crt-auto`.
 
 ### 320x200 0Dh EGA mode with default colours
 
