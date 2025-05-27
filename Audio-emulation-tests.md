@@ -196,14 +196,15 @@ c:
 
 ### Takeover by Epical [Covox]
 
-Note: The demo needs `core = normal`. With `core = dynamic`, you get a strange warbling sound.
-
-- `--conf lptdac-covox.conf`
-- `--conf lptdac-covox.conf --set lpt_dac_covox=off`
-- `--conf lptdac-covox.conf --set lpt_dac_covox=auto`
-- `--conf lptdac-covox.conf --set "lpt_dac_covox=hpf 8 300 lpf 8 3000"` — very strong boxy "phone speaker" sound
-- `--conf lptdac-covox.conf --set rate=8000` — there is some extra noise, which is normal due to the forced low mixing rate
-- `--conf lptdac-covox.conf --set rate=96000`
+> [!NOTE]
+> The demo needs `core = normal`. With `core = dynamic`, you get a strange warbling sound.
+>
+> - `--conf lptdac-covox.conf`
+> - `--conf lptdac-covox.conf --set lpt_dac_covox=off`
+> - `--conf lptdac-covox.conf --set lpt_dac_covox=auto`
+> - `--conf lptdac-covox.conf --set "lpt_dac_covox=hpf 8 300 lpf 8 3000"` — very strong boxy "phone speaker" sound
+> - `--conf lptdac-covox.conf --set rate=8000` — there is some extra noise, which is normal due to the forced low mixing rate
+> - `--conf lptdac-covox.conf --set rate=96000`
 
 
 ## PC Speaker
@@ -293,14 +294,15 @@ bumpy
 
 ### Takeover by Epical [SB2]
 
-Note: The demo needs `core = normal`. With `core = dynamic`, you get a strange warbling sound.
-
-- `--conf sb2.conf --set sb_filter=modern`
-- `--conf sb2.conf --set sb_filter=off`
-- `--conf sb2.conf --set sb_filter=auto`
-- `--conf sb2.conf --set "sb_filter=hpf 8 300 lpf 8 3000"` — very strong boxy "phone speaker" sound
-- `--conf sb2.conf --set rate=8000`
-- `--conf sb2.conf --set rate=96000`
+> [!NOTE]
+> The demo needs `core = normal`. With `core = dynamic`, you get a strange warbling sound.
+>
+> - `--conf sb2.conf --set sb_filter=modern`
+> - `--conf sb2.conf --set sb_filter=off`
+> - `--conf sb2.conf --set sb_filter=auto`
+> - `--conf sb2.conf --set "sb_filter=hpf 8 300 lpf 8 3000"` — very strong boxy "phone speaker" sound
+> - `--conf sb2.conf --set rate=8000`
+> - `--conf sb2.conf --set rate=96000`
 
 ### Panic by Future Crew [SB Pro 1]
 
