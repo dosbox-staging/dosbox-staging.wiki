@@ -171,7 +171,8 @@ Enjoy your own CD-DA tracks in the game!
   </a>
 </p>
 
-**Note**: Screamer does have an internal CD player allowing you to change tracks at will during a race. Press the `ESC` key anytime to open it.
+> [!Note]
+> Screamer does have an internal CD player allowing you to change tracks at will during a race. Press the `ESC` key anytime to open it.
 
 ## Extra notes
 If the songs you want to try are in a playlist (URL will contain `list=...`), then you would pass that URL to the `playlist-to-tracks.sh` instead of `chapters-to-tracks.sh`. The results are the same: it creates a directory with each song as an `.opus` file.
@@ -225,7 +226,8 @@ cbae ~/game.cue -o =src -enc MP3:128 -only audio -tname "game-{no}"
 # innoextract -I Corridor7.bin "\path\to\corridor7-GOG-offline-installer-here"
 ```
 
-**Note**: The `-I` switch only extracts the file specified after it and not everything contained in the GOG offline installer.
+> [!NOTE]
+> The `-I` switch only extracts the file specified after it and not everything contained in the GOG offline installer.
 
 2) Once extracted the `.bin`/`.cue` pair, mount `Corridor7.cue` thanks to [`IMGMOUNT`] command after ensuring that both `Corridor7.cue` and `Corridor7.bin` are in the same directory:
 
@@ -342,14 +344,16 @@ Fightcade\emulator\fbneo\fcadefbneo.exe
 
 `FcadeFBNeo.exe` is your offline mode where you can play single-player mode for these games, as well as setup joysticks, controllers, etc.
 
-**Note**: before opening Fightcade 2 or `fcadefbneo.exe`, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure your peripherals. You can also play fighting games with your keyboard, though that is not recommended.
+> [!NOTE]
+> Before opening Fightcade 2 or `fcadefbneo.exe`, make sure your joystick or gamepad is connected to your PC's USB port and is recognized by Windows. If you do not do this first, you will not be able to configure your peripherals. You can also play fighting games with your keyboard, though that is not recommended.
 
 4) After `fcadefbneo.exe` is open and running, press `F6` and point the program to your ROMs folder by pressing `ROMs Dirs`.  
 
-5) After configuring your ROMs directory, under `Options`, tick the `Show Available` checkbox.  If your roms appear in the list, games will run correctly.  If they do not, find the correct rom versions that will. Once you have made sure your roms are working and your controls are set up to your liking by pressing `F5`, close FBNeo.  
+5) After configuring your ROMs directory, under `Options`, tick the `Show Available` checkbox.  If your ROMs appear in the list, games will run correctly.  If they do not, find the correct rom versions that will. Once you have made sure your ROMs are working and your controls are set up to your liking by pressing `F5`, close FBNeo.  
 
-**Please note that Dosbox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself**.
-**Do not ask about where to find ROMs in the Dosbox Staging Discord channel either**.
+> [!NOTE]
+> Please note that DOSBox Staging and Fightcade cannot and will not provide those ROMs for legal reasons, so you must do that yourself.
+> Do not ask about where to find ROMs in the DOSBox Staging Discord channel either.
 
 6) Open Fightcade 2 and log into your Fightcade account. Fightcade 2 has much better netcode than Fightcade 1, which is why you will be using FC2 for this purpose.
 
@@ -473,9 +477,9 @@ For those unaware, here is some background about [Final Doom: TNT - Evilution, M
 iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD
 ```
 
-**Note #1**: make sure that your _unpatched_ `TNT.WAD` is present within this directory first otherwise the file will not patch.
-
-**Note #2**: do not put any spaces between `-O` and `-V` switches, since those are the instructions from the included `readme.txt` file. 
+> [!NOTE]
+> - Make sure that your _unpatched_ `TNT.WAD` is present within this directory first otherwise the file will not patch.
+> - Do not put any spaces between `-O` and `-V` switches, since those are the instructions from the included `readme.txt` file. 
 
 5. Delete the _original unpatched_ `TNT.WAD`, and rename the new file created by the `-O` switch to `TNT.WAD`.  
 
@@ -619,7 +623,9 @@ cycles = 4000
 ```
 
 ## Pi4
-**Note**: with DOSBox Staging **0.78** and above, performance on this device has been greatly improved. Therefore the below is no longer valid. It is left there for the record.
+
+> [!NOTE]
+> With DOSBox Staging **0.78** and above, performance on this device has been greatly improved. Therefore the below is no longer valid. It is left there for the record.
 
 With DOSBox Staging **prior** to release **0.78** on a Pi4 with no overclock (stock) it was only possible to get up to **35000 cycles**. Roughly the same as a Pi3 above. For most demanding games you could have relatively decent results by setting:
 ``` ini
