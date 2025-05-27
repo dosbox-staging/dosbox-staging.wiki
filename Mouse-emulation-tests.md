@@ -72,10 +72,11 @@ _Windows 9x_ should be tested with the following mouse drivers:
 
 The _IntelliPoint_ software should recognize PS/2 mice mentioned above. To test the middle mouse button, use `mouse_middle_release = false` to prevent _DOSBox Staging_ from taking it over. The easiest way to test the wheel and all the buttons is to use the _IntelliPoint_ system tray utility.
 
-Notes:
-- if `ps2_mouse_model = intellimouse`, mouse buttons 4 and 5 function as a middle mouse button, even if `mouse_middle_release = true` - this should be tested too
-- _Windows 95_ does not support the mouse wheel out of the box
-- the _VMware_ mouse interface emulation is not yet compatible with the official _VMware_ mouse driver for _Windows 9x_
+> [!NOTE]
+>
+> - If `ps2_mouse_model = intellimouse`, mouse buttons 4 and 5 function as a middle mouse button, even if `mouse_middle_release = true` - this should be tested too
+> - Windows 95 does not support the mouse wheel out of the box
+> - The VMware mouse interface emulation is not yet compatible with the official _VMware_ mouse driver for _Windows 9x_
 
 ## Games which were known to be problematic in the past
 
