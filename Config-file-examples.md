@@ -53,7 +53,8 @@ Depending on your system, the file can be found at the following locations:
 - **macOS**: `~/Library/Preferences/DOSBox/`
 - **Windows**: `C:\Users\<username>\AppData\Local\DOSBox\`
 
-**Note**: GNU/Linux users can customize the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
+> [!NOTE]
+> Linux users can customise the parent (`.config/`) location by setting the `XDG_CONFIG_HOME` environment variable.
 
 If you're updating DOSBox Staging to the latest release, it would be required to also update `dosbox-staging.conf`. This will ensure you have all new parameters added. Your _existing settings will be retained_ however extraneous comments will be dropped. At the DOSBox `C:\>` prompt, simply type: 
 ```
