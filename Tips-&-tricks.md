@@ -117,7 +117,7 @@ This creates a directory named after the video name, with each track (as an `.op
 # mv "Back_To_The_80_s_Marvel83_Edition_Best_of_Synthwave_And_Retro_Electro_Music_Mix" synthwave 
 ```
 
-* Lets copy our Screamer `.iso` into this `synthwave` directory (note: the `-l` flag creates a **hard-link**, no extra disk space is used):
+* Let's copy the Screamer `.iso` into the `synthwave` directory (note: the `-l` flag creates a **hard-link**, no extra disk space is used):
 
 ```console
 # cp -l original/track01.iso synthwave/
@@ -290,7 +290,8 @@ CORR7.BAT
 
 Download page: [bchunk - Windows Release]
 
-**Note: The above release must be run from the Windows commandline, such as CMD or Powershell.**
+> [!NOTE]
+> The above release must be run from the Windows commandline, such as CMD or Powershell.**
 
 GNU/Linux users can simply install the `bchunk` package using their respective distros' package manager(s). `bchunk` itself can be run from the Bash prompt.
 
@@ -433,7 +434,8 @@ Fightcade\emulator\fbneo\fcadefbneo.exe
 
 For those unaware, here is some background about [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug].
 
-**Note: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.**
+> [!NOTE]
+> GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.**
 
 1) Go to [Team TNT's official site] to download the file `tnt31fix.zip`. That same file can also be found at [IDGames] or at this [address](http://verygame.free.fr/DooM/wad/tnt31fix.zip) as well.
 
@@ -447,7 +449,8 @@ For those unaware, here is some background about [Final Doom: TNT - Evilution, M
 C:\>doom2 -file tnt31.wad
 ```
 
-**Note:** for not having to type this on every startup, create a `.bat` file with the above command. For Steam users, in your Steam installation, use a text editor (notepad, notepad++, etc.) to add `-file tnt31.wad` to the line mentioning `doom2` or `doom2.exe` of your existing `tnt.bat` file.
+> [!NOTE]
+> For not having to type this on every startup, create a `.bat` file with the above command. For Steam users, in your Steam installation, use a text editor (notepad, notepad++, etc.) to add `-file tnt31.wad` to the line mentioning `doom2` or `doom2.exe` of your existing `tnt.bat` file.
 
 5) From now on, **Doom II** will display a message `This version of Doom has been modified.` Ignore it and press `Enter` to play the game.
 
@@ -455,7 +458,8 @@ C:\>doom2 -file tnt31.wad
 
 For those unaware, here is some background about [Final Doom: TNT - Evilution, Map 31 Yellow Key Card Bug].
 
-**Note: GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.**
+> [!NOTE]
+> GOG.com addressed the TNT Map 31 Yellow Key Card bug in its own release of Doom 2 and Final Doom, so this fix is only applicable to the physical CD and Steam releases of Final Doom - TNT: Evilution.**
 
 1. Download Iwad Patcher: [iwadpatcher-1.2-bin.zip] ([mirror #1](https://doomgate.de/files/duub/iwadpatcher12.zip)) and extract its contents.
 
@@ -481,7 +485,8 @@ iwadpatcher -Oanynamehere.wad -VTNT_19ANTH TNT.WAD
 
 DOSBox' method uses the [official patch](https://www.doomworld.com/idgames/idstuff/hexen/dkpatch) released by Raven Software in 1996. 
 
-Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because GOG editions of both games are already patched. The physical CD and Steam releases are not patched, therefore these instructions apply to them _**only**_. For Steam users, the file location is the Deathkings `base` folder. Simply mount your Deathkings `base` folder in DOSBox Staging then run the patch from that mounted folder.
+> [!NOTE]
+> If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because GOG editions of both games are already patched. The physical CD and Steam releases are not patched, therefore these instructions apply to them _**only**_. For Steam users, the file location is the Deathkings `base` folder. Simply mount your Deathkings `base` folder in DOSBox Staging then run the patch from that mounted folder.
 
 * [Files Location](https://steamdb.info/depot/2371/) for Steam's Hexen: Deathkings of the Dark Citadel Release
 
@@ -534,7 +539,8 @@ Also, for Dosbox purposes, both Hexen: Beyond Heretic and Hexen: Deathkings of t
 
 This is the **unofficial** way of patching `HEXDD.WAD` that does not require DOSBox and can be run within Windows 7 or higher. 
 
-Note: If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because the GOG editions are already patched appropriately. The physical CD and Steam releases are not patched, so these instructions apply to them only.
+> [!NOTE]
+> If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because the GOG editions are already patched appropriately. The physical CD and Steam releases are not patched, so these instructions apply to them only.
 
 Courtesy of https://doomwiki.org/wiki/Deathkings_music:
 ```
