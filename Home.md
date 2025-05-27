@@ -1,26 +1,16 @@
 # Welcome to the DOSBox Staging wiki!
 
-DOSBox Staging is an attempt to revitalize [DOSBox](https://www.dosbox.com) development process. It's not a rewrite, but a continuation and improvement on the existing DOSBox codebase while leveraging modern development tools and practices.
+DOSBox Staging is a modern continuation of DOSBox with advanced features and current development practices.
 
+It is a (mostly) drop-in replacement for older DOSBox versions—your existing configurations will continue to work, and you will have access to many advanced features.
 
-This Wiki is open to edits. Therefore any contributions are welcome. Please read the [Code of conduct] and then follow these very simple rules:
-
-- content is written with new users in mind
-- content must be accurate
-- examples must be clear and backed with data or screenshots whenever possible
-- keep things tidy (content sorted, short sentences and headlines, etc.)
-- no link to copyrighted materials
-
-The number of entries on the sidebar must be kept to a minimum. New entry is only for subject that really requires thorough explanations with lenghty examples, etc. The main objective being: for users to find information as quickly as possible.
-
-Editing happened and will happen again to guarantee proper organization of articles and data. Also if there is a typo.
-
-Use [Discord], raise a [ticket] or start a [discussion] if you are unsure about a modification or simply to catch up.
+For a detailed description of the project's scope, please refer to the [About](https://www.dosbox-staging.org/about/) page on our [website](https://www.dosbox-staging.org/).
 
 ---
-[Code of conduct]: https://github.com/dosbox-staging/dosbox-staging/blob/master/CODE_OF_CONDUCT.md
+
+This wiki is maintained by contributors with some involvement from the core DOSBox Staging dev team (e.g., the development-related pages are maintained by the dev team). Note that parts of the wiki might contain out-of-date information. For up-to-date information about the current stable release, please refer to the [Getting started guide](https://www.dosbox-staging.org/getting-started/introduction/) and our official [release notes](https://www.dosbox-staging.org/releases/).
+
+If you wish to become a contributor to make edits to this wiki, please read our [Code of conduct] first, then contact us on [Discord] or raise a [discussion ticket](https://github.com/dosbox-staging/dosbox-staging/discussions/new/choose) so we can add you to the project as an external contributor. Please also contact us on these channels if you spot any inaccuracies our outdated information.
+
+[Code of conduct]: https://github.com/dosbox-staging/dosbox-staging/blob/main/CODE_OF_CONDUCT.md
 [Discord]: https://discord.gg/WwAg3Xf
-[discussion]: https://github.com/dosbox-staging/dosbox-staging/discussions
-[DOSBox]: https://www.dosbox.com/
-[DOSBox Staging's website]: https://dosbox-staging.github.io/
-[ticket]: https://github.com/dosbox-staging/dosbox-staging/issues
