@@ -51,7 +51,8 @@ If serious regressions are found in the first few months after releasing the nex
 
 The below sections contain detailed step-by-step instructions for the various release actions.
 
-_Note: The `0.81.x` version is just an example. Don't forget to replace `0.81.x` with the actual release version as you perform these steps._
+> [!NOTE]
+> The `0.81.x` version is just an example. Don't forget to replace `0.81.x` with the actual release version as you perform these steps.
 
 ## Plan the next release
 
@@ -73,9 +74,9 @@ _When: 2-3 weeks before the planned release date of the RC_
 
 3. **Create the release notes** for the release candidate. Use the output of the [release drafter](https://github.com/dosbox-staging/dosbox-staging/releases) and follow the conventions established in the previous release notes. Give the team at least 4-5 days before the release date to review the notes and make changes if necessary.
 
-    The `main` branch always contains the website and documentation sources for the _next_ release, so the new release notes need to go into `main`. Deploy the _preview_ website off `main` to show the release notes to the team.
+    - The `main` branch always contains the website and documentation sources for the _next_ release, so the new release notes need to go into `main`. Deploy the _preview_ website off `main` to show the release notes to the team.
 
-    To compile the list of sponsors, supporters and backers, export the CSV of all transactions from [OpenCollective](https://opencollective.com/dashboard/dosbox-staging/transactions) and check the list of active [GitHub sponsors](https://github.com/sponsors/dosbox-staging/dashboard/activity) for the release period.
+    - To compile the list of sponsors, supporters and backers, export the CSV of all transactions from [OpenCollective](https://opencollective.com/dashboard/dosbox-staging/transactions) and check the list of active [GitHub sponsors](https://github.com/sponsors/dosbox-staging/dashboard/activity) for the release period.
 
 
 ### Create the release branch
