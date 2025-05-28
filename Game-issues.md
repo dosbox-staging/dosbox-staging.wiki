@@ -2912,7 +2912,7 @@ pcspeaker_filter = hpf 1 400 lpf 2 2500
 
 ## Wolfenstein 3D and the Spear of Destiny Mission Packs
 
-**Skipping the title screen and starting the game at the main menu**
+### Skipping the title screen and starting the game at the main menu
 
 1. Open Dosbox-Staging.
 
@@ -2923,6 +2923,18 @@ pcspeaker_filter = hpf 1 400 lpf 2 2500
 4. Wolfenstein 3D or Spear of Destiny will now start directly at the main menu, skipping the title screen entirely. 
 
 Tip: You can also optionally add the `NOWAIT` command line switch to a Wolfenstein 3D or Spear of Destiny .bat file to always start the game at the main menu.
+
+### Playing Wolf3D with the Wolfdosmpu mod
+
+Wolfdosmpu adds MPU-401 support, game bugfixes, modern WASD-style controls, and a `TAB` button feature for completion stats and an automap. The automap is also selectable in the Control menu.
+
+1. Go to https://github.com/ericvids/wolfdosmpu/releases/tag/1.51 and download the relevant "W" executable file for your version of Wolfenstein 3D and/or Spear of Destiny.
+
+* Note: GOG and Steam users will need `WOLF3DCW.EXE` and `SPEARCW.EXE`.
+
+2. Place the executable files in their respective `WOLF3D` and `SPEAR` game folders.
+
+3. Open Dosbox-Staging and run the relevant "W" executable file.
 
 [[Top]]
 
