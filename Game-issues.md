@@ -98,6 +98,7 @@
   - [Pro Pinball](#pro-pinball)
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
+  - [Realms of the Haunting](#realms-of-the-haunting)
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Retribution](#retribution-1994)
   - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not-the-riddle-of-master-lu)
@@ -2225,6 +2226,24 @@ To enable mouselook, you will have to do the following:
 3. Open `autoexec.cfg` in a text editor (such as Notepad, Notepad++, Nano, Vim, etc).
 
 4. Type the cvar `+mlook` and save the file.
+
+[[Top]]
+
+---
+
+## Realms of the Haunting
+
+### Fixing the "Insert Original ROTH-CD" error message
+
+1. Mount your `ROTH` folder as Dosbox-Staging's C drive.
+
+2. Copy all files from `DATA` to `ROTH`. 
+
+3. In your `config.ini`, change `SourcePath=C:\DATA` to `SourcePath=C:\ROTH`.
+
+4. Run `install` to config your sound card.
+
+5. Run `REALMS.BAT`. 
 
 [[Top]]
 
