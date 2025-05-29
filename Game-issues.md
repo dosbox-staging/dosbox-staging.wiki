@@ -616,6 +616,18 @@ Blood has a very serious save game [bug](https://github.com/OpenRift412/Blood-SA
 
 3. Run the patched `BLOOD.EXE` in Dosbox-Staging as normal.
 
+### Status bar not updating
+Running Blood (and possibly other Build engine games) in any VESA resolutions (higher than 340x200) might in some parts of the game result in your status bar not updating when picking up ammo, health, etc.
+
+You can fix this by either changing the machine in your config file like such:
+```
+machine = vesa_nolfb
+```
+
+Or by using the nolfb TSR which you can run before launching the game which disables LFB, fixing this bug if you decide to go with the default svga_s3 machine.
+You can download it from here: https://www.vogons.org/viewtopic.php?t=467
+
+
 [[Top]]
 
 ---
