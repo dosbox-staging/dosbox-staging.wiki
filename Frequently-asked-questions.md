@@ -40,7 +40,7 @@
   - [Enabling UTF-8 Support for Windows CMD](#enabling-utf-8-support-for-windows-cmd)
   - [Hard disk image requirements](#hard-disk-image-requirements)
   - [How do I view the Dosbox-Staging status window after Dosbox-Staging crashes?](#how-do-i-view-the-dosbox-staging-status-window-after-dosbox-staging-crashes)
-  - [Can I run Dosbox-Staging in a hypervisor, VM, or emulator?](#can-i-run-dosbox-staging-in-a-hypervisor-vm-or-emulator)
+  - [Can I run Dosbox-Staging in a hypervisor, VM, smartphone, or emulator?](#can-i-run-dosbox-staging-in-a-hypervisor-vm-smartphone-or-emulator)
 
 </details>
 
@@ -474,7 +474,7 @@ Each partition in the hard disk image must use the **FAT16** filesystem, while t
 
 [[Top]]
 
-## Can I run Dosbox-Staging in a hypervisor, VM, or emulator?
+## Can I run Dosbox-Staging in a hypervisor, VM, smartphone, or emulator?
 
 The Dosbox-Staging team strongly **discourages** this because of real-time audio processing issues, such as sound stuttering.
 
