@@ -478,7 +478,7 @@ Each partition in the hard disk image must use the **FAT16** filesystem, while t
 
 The Dosbox-Staging team strongly **discourages** this because of real-time audio processing issues, such as sound stuttering.
 
-Instead, please run Dosbox-Staging **natively** on a PC. Although you might be able to run Dosbox-Staging on a smartphone, Dosbox-Staging does not officially support that. As a result, do not expect any help from the dev team and do not raise any phone-related issue tickets either.
+Instead, please run Dosbox-Staging **natively** on a PC. Although you might be able to run Dosbox-Staging on a phone, Dosbox-Staging does not officially support that. As a result, do not expect any help from the dev team and do not raise any phone-related issue tickets either.
 
 [[Top]]
 
