@@ -11,6 +11,7 @@
 - [Serial ports](#serial-ports)
   - [Defaults](#defaults)
   - [Examples](#examples)
+  - [Linux permissions](#linux-permissions)
   - [Nullmodem options](#nullmodem-options)
   - [Nullmodem escape characters](#nullmodem-escape-characters)
 - [See also](#see-also)
@@ -175,6 +176,22 @@ Mouse Systems mouse:
 SERIAL 1 MOUSE TYPE:MSM
 ```
 
+## Linux permissions
+By default on Linux systems, the serial port device cannot be opened by a user. The best way to fix this is to add the user to the appropriate serial group. On most Linux systems, this group is called "dialout".
+
+To validate the serial port permissions, run the following command:
+```
+$ ls -l /dev/ttyS0
+crw-rw----. 1 root dialout 4, 64 Jun  6 13:30 /dev/ttyS0
+```
+
+In the above example, we listed the onboard serial port. The device name will be different for a USB serial device (typically `/dev/ttyUSB0`). As you can see, the "dialout" group has read and write permissions to the device, which is what our user needs.
+
+So let us add our user to the "dialout" group:
+```
+sudo usermod -a -G dialout $USER
+```
+You can validate the change with the `id` command. You may need to logout for the changes to take effect,
 
 ## Nullmodem options 
 
