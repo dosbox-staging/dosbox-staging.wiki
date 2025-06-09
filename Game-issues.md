@@ -1666,7 +1666,7 @@ UNINSTAL.EXE
 ```
 More details on that [forum discussion](https://www.vogons.org/viewtopic.php?t=20772).
 
-### Fixing the `could not detect a CD-ROM drive` error message in the GOG release of The Last Express
+### Fixing `could not detect a CD-ROM drive` in the GOG release of The Last Express
 
 The GOG release of The Last Express stores the CD-ROM data in three HPF files in the game's `data` **subfolder**.
 
