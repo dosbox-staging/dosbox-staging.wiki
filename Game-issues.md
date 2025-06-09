@@ -2261,6 +2261,24 @@ To enable mouselook, you will have to do the following:
 
 ---
 
+## Quest for Glory II: Trial by Fire
+
+Use this config to fix the vertical scrolling of the entire screen in the
+intro, which starts when the magic carpet leaves the top of the desert scene
+(it is ultra-fast and barely noticeable without `vmem_delay`).
+
+```ini
+[dosbox]
+vmem_delay = on
+
+[cpu]
+cpu_cycles = 2400
+```
+
+[[Top]]
+
+---
+
 ## Realms of the Haunting
 
 ### Fixing the "Insert Original ROTH-CD" error message
@@ -2277,23 +2295,6 @@ To enable mouselook, you will have to do the following:
 
 [[Top]]
 
----
-
-## Quest for Glory II: Trial by Fire
-
-Use this config to fix the vertical scrolling of the entire screen in the
-intro, which starts when the magic carpet leaves the top of the desert scene
-(it is ultra-fast and barely noticeable without `vmem_delay`).
-
-```ini
-[dosbox]
-vmem_delay = on
-
-[cpu]
-cpu_cycles = 2400
-```
-
-[[Top]]
 
 ---
 
