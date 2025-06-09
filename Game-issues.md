@@ -1676,6 +1676,8 @@ As a result, **before** starting the game, you will need to run the command belo
 
 Replace **path\to\The Last Express\data** with the actual location of the game folder's `data` **subfolder** on your system.
 
+**Note**: You will see a warning message from Dosbox Staging, saying that mounting folders as cdroms has limited support. This warning message is normal and the mount will complete successfully.
+
 For example, the lines below mount The Last Express' CD images, mount the Last Express game folder, and run Last Express itself:
 
 ```
