@@ -177,7 +177,7 @@ SERIAL 1 MOUSE TYPE:MSM
 ```
 
 ## Linux permissions
-By default on Linux systems, the serial port device cannot be opened by a user. The best way to fix this is to add the user to the appropriate serial group. On most Linux systems, this group is called "dialout".
+By default on Linux systems, if you are wanting to use a real serial port in DOSBox Staging, you need to allow your user to open the serial port device, as that will not be permitted by default. The best way to address this is to add your user to the appropriate serial group. On most (all?) Linux systems, this group is called "dialout".
 
 To validate the serial port permissions, run the following command:
 ```
