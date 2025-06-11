@@ -117,11 +117,11 @@ Or on the DOS command line:
 
 `serial X device [parameter:value]`
 
-device can be: `directserial` | `modem` | `nullmodem` | `mouse` |`dummy`
+device can be: `direct` | `modem` | `nullmodem` | `mouse` |`dummy`
 
 parameters:
 
-* for directserial: `irq`, `realport` (required), `rxdelay`
+* for direct: `irq`, `realport` (required), `rxdelay`
 
 * for modem: `irq`, `listenport`, `sock` (all optional)
 
@@ -148,7 +148,7 @@ Base memory addresses (COM1 to COM4): 0x3f8, 0x2f8, 0x3e8, 0x2e8
 
 An example of how to configure an actual serial port for I/O use (Windows, for dosbox-staging.conf):
 ```
-serial1=directserial realport:com1
+serial1=direct realport:com1
 ```
 
 Listen on TCP:1250 as server
