@@ -214,7 +214,7 @@ A few common errors:
 
 For error code 5 or 7, check the following:
 * Is the port not already in use by another process
-* Is the port actually present on the system (the Linux serial driver always creates dummy ttyS[0-31] serial ports, if they actually exist or not)
+* Is the port actually present on the system (the Linux serial driver always creates a number of dummy ttyS* serial ports, if they actually exist or not)
 * Is the port enabled in the BIOS of the system
 
 ## Nullmodem options 
