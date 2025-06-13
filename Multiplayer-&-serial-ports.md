@@ -194,7 +194,7 @@ sudo usermod -a -G dialout $USER
 You can validate the change with the `id -Gn` command. You may need to logout or reboot for the changes to take effect.
 
 ### Common Linux errors
-In case of problems, please check the DOSBox Staging LOG, by launching from the terminal. On success the LOG should contain a single SERIAL message such as:
+In case of problems with using real serial ports, please check the DOSBox Staging LOG, by launching from the terminal. On success the LOG should contain a single SERIAL message such as:
 
 ```
 SERIAL: Port 1 opening ttyS0.
