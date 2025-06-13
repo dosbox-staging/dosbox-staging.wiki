@@ -177,7 +177,7 @@ SERIAL 1 MOUSE TYPE:MSM
 ```
 
 ## Linux permissions
-By default on Linux systems, if you are wanting to use a real serial port in DOSBox Staging, you need to allow your user to open the serial port device, as that will not be permitted by default. The best way to address this is to add your user to the appropriate serial group. On most (all?) Linux systems, this group is called "dialout".
+By default on Linux systems, if you are wanting to use a real serial port in DOSBox Staging, you need to give your user the permission to open the serial port device, as that will not be permitted by default. The best way to address this is to add your user to the appropriate serial group. On most (all?) Linux systems, this group is called "dialout".
 
 To validate the serial port permissions, run the following command:
 ```
@@ -191,7 +191,31 @@ So let us add our user to the "dialout" group:
 ```
 sudo usermod -a -G dialout $USER
 ```
-You can validate the change with the `id` command. You may need to logout for the changes to take effect,
+You can validate the change with the `id -Gn` command. You may need to logout or reboot for the changes to take effect.
+
+### Common Linux errors
+In case of problems, please check the DOSBox Staging LOG, by launching from the terminal. On success the LOG should contain a single SERIAL message such as:
+
+```
+SERIAL: Port 1 opening ttyS0.
+```
+
+But it may be followed by an error message:
+
+```
+SERIAL: Port 1 could not open "ttyS0" due to: System error XX
+```
+
+A few common errors:
+- System error 2: the requested port does not exist
+- System error 5: IO error
+- System error 7: IO error
+- System error 13: permission denied
+
+For error code 5 or 7, check the following:
+* Is the port not already in use by another process
+* Is the port actually present on the system (the Linux serial driver always creates dummy ttyS[0-31] serial ports, if they actually exist or not)
+* Is the port enabled in the BIOS of the system
 
 ## Nullmodem options 
 
