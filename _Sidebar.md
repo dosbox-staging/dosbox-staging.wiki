@@ -46,7 +46,7 @@
 * [Sound issues](Sound-issues)
 
 ### Dev
-* [How to contribute](https://github.com/dosbox-staging/dosbox-staging/blob/master/CONTRIBUTING.md)
+* [How to contribute](https://github.com/dosbox-staging/dosbox-staging/blob/master/docs/CONTRIBUTING.md)
 * [Release process](Release-process)
 * [Audio emulation tests](Audio-emulation-tests)
 * [Video emulation tests](Video-emulation-tests)
