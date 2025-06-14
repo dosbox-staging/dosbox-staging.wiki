@@ -116,6 +116,7 @@
   - [Swing / Marble Madness](#swing--marble-madness)
   - [Tex Murphy: The Pandora Directive](#tex-murphy-the-pandora-directive)
   - [Tex Murphy: Under a Killing Moon](#tex-murphy-under-a-killing-moon)
+  - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tie Fighter](#tie-fighter)
   - [Tomb Raider 1](#tomb-raider-1)
@@ -2677,6 +2678,39 @@ Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant lo
 
 [[Top]]
 
+---
+
+## The Elder Scrolls: Arena
+
+### Playing with much better controls than the default key binds
+
+[arena.zip](https://github.com/user-attachments/files/20735570/arena.zip) contains an `arena.map` mapper file specifically modified for Dosbox-Staging that is based on [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description). 
+
+To use this mapper file, open `dosbox-staging.conf` in a text editor, go to the `[sdl]` section, locate the `mapperfile` setting, and specify the path to `arena.map` accordingly.  For example:  `mapperfile = c:\dosgames\arena\arena.map`
+
+
+If you need to type something in the game with this mod, you need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
+
+```
+QWEASD for movement
+R for rest
+F to draw your weapon
+Z for pilfering
+X to drop an item in inventory menu
+C for cast
+Shift + C for quick cast of last spell that were casted
+V for item use menu 
+TAB for character panel, 
+T for status check
+SPACE for jump
+Left Shift + SPACE for jumping forward
+M for local map
+O for world map
+```
+
+The other buttons from [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description) have not been changed.
+
+[[Top]]
 
 ---
 
