@@ -2688,7 +2688,6 @@ Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant lo
 
 To use this mapper file, open `dosbox-staging.conf` in a text editor, go to the `[sdl]` section, locate the `mapperfile` setting, and specify the path to `arena.map` accordingly.  For example:  `mapperfile = c:\dosgames\arena\arena.map`
 
-
 If you need to type something in the game with this mod, you need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
 
 ```
@@ -2700,10 +2699,10 @@ X to drop an item in inventory menu
 C for cast
 Shift + C for quick cast of last spell that were casted
 V for item use menu 
-TAB for character panel, 
+TAB for character panel 
 T for status check
 SPACE for jump
-Left Shift + SPACE for jumping forward
+Left-Shift + SPACE for jumping forward
 M for local map
 O for world map
 ```
