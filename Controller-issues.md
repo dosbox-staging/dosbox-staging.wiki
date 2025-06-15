@@ -18,6 +18,7 @@
 - [Might & Magic 4-5, World of Xeen](#might--magic-4-5-world-of-xeen)
 - [Settlers & Settlers II](#settlers--settlers-ii)
 - [Shannara](#shannara)
+- [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
 - [Ultima Underworld I & II](#ultima-underworld-i--ii)
 - [Ultimate Doom](#ultimate-doom)
 - [X-Men: Madness in Murderworld](#x-men-madness-in-murderworld)
@@ -193,6 +194,40 @@ sensitivity = 50, 100
 [[Top]]
 
 ---
+
+### The Elder Scrolls: Arena
+
+#### Playing with much better controls than the default key binds
+
+[arena.zip](https://github.com/user-attachments/files/20735570/arena.zip) contains an `arena.map` mapper file specifically modified for Dosbox-Staging that is based on [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description). 
+
+To use this mapper file, open `dosbox-staging.conf` in a text editor, go to the `[sdl]` section, locate the `mapperfile` setting, and specify the path to `arena.map` accordingly.  For example:  `mapperfile = c:\dosgames\arena\arena.map`
+
+If you need to type something in the game with this mod, you need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
+
+```
+QWEASD for movement
+R for rest
+F to draw your weapon
+Z for pilfering
+X to drop an item in inventory menu
+C for cast
+Shift + C for quick cast of last spell that were casted
+V for item use menu 
+TAB for character panel 
+T for status check
+SPACE for jump
+Left-Shift + SPACE for jumping forward
+M for local map
+O for world map
+```
+
+The other buttons from [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description) have not been changed.
+
+[[Top]]
+
+---
+
 ### Ultima Underworld I & II
 
 The mouse pointer has a weird jerky behaviour with the default settings. You cannot move it just a little, you need go over a certain "minimum movement speed threshold" to move it at all. This makes it very hard to make fine movements. The behaviour is present on real hardware too, so the game's mouse handling is simply badly coded.
