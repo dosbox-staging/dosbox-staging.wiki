@@ -83,6 +83,7 @@
   - [Leisure Suit Larry 7](#leisure-suit-larry-7)
   - [Lemmings (1991)](#lemmings-1991)
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
+  - [Lode Runner: The Legend Returns](#lode-runner-the-legend-returns)
   - [Might and Magic: World of Xeen](#might-and-magic-world-of-xeen)
   - [Mortal Kombat 3](#mortal-kombat-3)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
@@ -1849,6 +1850,18 @@ If you do not feel confident editing hex files, you can do the following:
 **Important**: Editing the `Bios` and `Boot` values will only work for running Lemmings 2 in Dosbox-Staging. These two values will **not** work in original Dosbox 0.74-3.  
 
 For original Dosbox 0.74-3, you must use `Bios = 732` and `Boot = 0` instead.
+
+[[Top]]
+
+---
+
+## Lode Runner: The Legend Returns
+
+### Configuring sound and music 
+
+1. Open Dosbox-Staging and navigate to your Lode Runner: The Legend Returns game folder.
+
+2. Type `setsound.bat` and press `Enter`.
 
 [[Top]]
 
