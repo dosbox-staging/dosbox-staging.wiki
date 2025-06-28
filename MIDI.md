@@ -123,7 +123,7 @@ _Roland GS is an extension to General MIDI used by [some games]. More on [Wikipe
 |--                   | :---:     |--                                          | :---: |    :---:    |  :---:
 | [GeneralUser GS]  | 31  | custom license    | ✔️ | ✔️ | ✔️
 | [FluidR3] | 148 | custom (MIT-like) | ✔️ | ✔️ | ✔️
-| [Creative 4GMGSMT] | 4 | Commercial, distributed by Creative Technology | ❌ | ✔️ | ✔️
+| [Creative 4MB GMGSMT] | 4 | Commercial, distributed by Creative Technology | ❌ | ✔️ | ✔️
 | [Voice Crystal GM/GS Set] | 4 | Commercial, sold by EYE & I Productions | ❌ | ✔️ | ✔️
 | [SGM-YamahaGrand-Guit-Bass]  | 538  | missing license        | ❌ | ✔️ | ❌
 | [FatBoy] | 316 | "free" for non-commercial use, share-alike | ❌ |  | ✔️
@@ -148,7 +148,7 @@ _Roland GS is an extension to General MIDI used by [some games]. More on [Wikipe
 [toh status]: https://repology.org/badge/tiny-repos/soundfont-toh.svg
 
 [Arachno]: http://www.arachnosoft.com/main/download.php?id=soundfont-sf2
-[Creative 4GMGSMT]: https://github.com/dosbox-staging/dosbox-staging/wiki/Creative-4GMGSMT
+[Creative 4MB GMGSMT]: https://github.com/dosbox-staging/dosbox-staging/wiki/Creative-4MB-GMGSMT
 [Voice Crystal GM/GS Set]: https://www.voicecrystal.com/sf4mgm.htm
 [CC BY-SA 3.0]: https://creativecommons.org/licenses/by-sa/3.0/
 [Crisis GM]: http://www.bismutnetwork.com/04CrisisGeneralMidi/Soundfont3.0.php
@@ -176,12 +176,12 @@ For more SoundFonts, the [SynthFont website] maintains a meta-list of download p
 
 ### Comparison recordings
 
-Below are comparison recordings of the **Star Wars: Dark Forces** intro music on Roland SC-55 hardware versus various SoundFonts (the FLAC originals are [here](https://archive.org/details/FluidSynth-MIDI-Comparison)). Note how Creative 4GMGSMT, GeneralUser GS, and FluidR3 are the closest to the SC-55 in overall balance and character, while others can be wildly off (including Patch93's SC-55 recreating attempt). Orchestral pieces are the best for this type of shootout as these compositions rely on well-balanced instruments a lot more than any other genre of music, making deviations from the SC-55 gold-standard very apparent.
+Below are comparison recordings of the **Star Wars: Dark Forces** intro music on Roland SC-55 hardware versus various SoundFonts (the FLAC originals are [here](https://archive.org/details/FluidSynth-MIDI-Comparison)). Note how Creative 4MB GMGSMT, GeneralUser GS, and FluidR3 are the closest to the SC-55 in overall balance and character, while others can be wildly off (including Patch93's SC-55 recreating attempt). Orchestral pieces are the best for this type of shootout as these compositions rely on well-balanced instruments a lot more than any other genre of music, making deviations from the SC-55 gold-standard very apparent.
 
 | Name                          | Recording
 |-------------------------------|------------
 | Roland SC-55 v1.21 (hardware) | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-sc-55-v1.21.mp3)
-| [Creative 4GMGSMT]              | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-creative-4gmgsmt.mp3)
+| [Creative 4MB GMGSMT]              | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-creative-4gmgsmt.mp3)
 | [GeneralUser GS]                 | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-generaluser-gs.mp3)
 | [FluidR3]                       | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-fluidr3-gm.mp3)
 | [UHD3]                          | :speaker: [Play](https://archive.org/download/FluidSynth-MIDI-Comparison/dark-forces-intro-uhd3.mp3)
