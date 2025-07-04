@@ -4,6 +4,20 @@ This page lists games and programs that have been affected by the input emulatio
 
 They're handy to regression test input-related PRs and release candidates.
 
+## Table of contents
+
+- [Keyboard](keyboard)
+- [Mouse](mouse)
+  - [Emulated DOS mouse driver](emulated-dos-mouse-driver)
+  - [Serial mouse](serial-mouse)
+  - [PS/2 mouse -- BIOS-level access](ps-2-mouse----bios-level-access)
+  - [PS/2 mouse -- register-level access](ps-2-mouse----register-level-access)
+  - [VirtualBox mouse interface](virtualbox-mouse-interface)
+  - [VMware mouse interface](vmware-mouse-interface)
+  - [Windows 3.1x support](windows-31x-support)
+  - [Windows 9x support](windows-9x-support)
+  - [Problematic games](problematic-games)
+
 ## Keyboard
 
 - **Ford Fiesta Werbespiel**: At the `name:` prompt, the game expects to read `CRLF` after pressing Enter to processed. [FIESTA.ZIP](https://github.com/user-attachments/files/17528178/Ford.Fiesta.Werbespiel.FIESTA.ZIP) 
@@ -96,7 +110,7 @@ The IntelliPoint software should recognise PS/2 mice mentioned above. To test th
 > - Windows 95 does not support the mouse wheel out of the box.
 > - The VMware mouse interface emulation is not yet compatible with the official VMware mouse driver for Windows 9x.
 
-### Games which were known to be problematic in the past
+### Problematic games
 
 The following games are worth retesting when doing changes to the emulated DOS mouse driver:
 
