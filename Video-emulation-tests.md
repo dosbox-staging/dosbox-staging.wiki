@@ -1,6 +1,4 @@
 
-# Video emulation tests
-
 This page lists games and applications for testing all video modes on all emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
 
 A good selection of programs doing non-standard things to VGA hardware is also included. These exercise specific areas of the VGA code; testing them periodically can help avoid video emulation regressions.
@@ -15,7 +13,7 @@ Test cases for all three double scanning and pixel doubling permutations:
 
 - `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force single scanning
 
-## Table of contents
+# Table of contents
 
 - [Minimum recommended set of tests](#minimum-recommended-set-of-tests)
 - [Hercules](#hercules)
@@ -42,7 +40,7 @@ Test cases for all three double scanning and pixel doubling permutations:
 - [Summary of DOS video modes](##summary-of-dos-video-modes)
 
 
-## Minimum recommended set of tests
+# Minimum recommended set of tests
 
 Whenever you change _anything_ related to VGA emulation or the BIOS video stuff, make sure to run _at least_ these tests. It's super easy to introduce regressions without realising because there are lots of subtle edge cases that only affect a handful of games!
 
@@ -68,7 +66,7 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 
 ---
 
-## Hercules
+# Hercules
 
 - Blockout
 - King's Bounty (start with `KB.EXE H`)
@@ -78,15 +76,15 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 - Total Eclipse
 
 
-## CGA
+# CGA
 
-### 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
+## 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
 
 - Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen and inventory screen)
 
 
-### 320x200 4-colour (mode 04h, CGA – M_TANDY4, EGA/VGA – M_CGA4)
+## 320x200 4-colour (mode 04h, CGA – M_TANDY4, EGA/VGA – M_CGA4)
 
 - Ancient Art of War, The
 - Below the Root
@@ -98,57 +96,57 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 - Wizardry I: Proving Grounds of the Mad Overlord  (uses the custom cyan-red-white palette with `machine = cga`)
 
 
-### 640x200 monochrome (mode 06h, CGA – M_TANDY2, EGA/VGA – M_CGA2)
+## 640x200 monochrome (mode 06h, CGA – M_TANDY2, EGA/VGA – M_CGA2)
 
 - Life and Death (title screen, doctor's profiles in the staff room)
 
 
-## PCjr
+# PCjr
 
-### 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
+## 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
 
 - Blockout (menu screen)
 
 
-### 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
+## 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
 
 - Jumpman
 
 
-### 320x200 16-colour (mode 09h, M_TANDY16)
+## 320x200 16-colour (mode 09h, M_TANDY16)
 
 - Adventures in Serenia (PCjr, 1984 version)
 
 
-## Tandy
+# Tandy
 
-### 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
+## 320x200 16-colour 40-column text mode (mode 01h, M_TANDY_TEXT)
 
 - Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
-### 320x200 4-colour graphics mode (mode 04h, M_TANDY4)
+## 320x200 4-colour graphics mode (mode 04h, M_TANDY4)
 
 - Life and Death (in-game, uses the "unofficial" tweaked cyan-red-white palette)
 
-### 640x200 monochrome (mode 06h, M_TANDY2)
+## 640x200 monochrome (mode 06h, M_TANDY2)
 
 - Life and Death (title screen, doctor's profiles in the staff room)
 
-### 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
+## 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
 
 - Maniac Mansion (v1, download from [here](https://archive.org/details/20220917_20220917_0541))
 - Starflight (RGB mode)
 - Zak McKracken and the Alien Mindbenders (v1.1, download from [here](https://archive.org/details/20220917_20220917_0541))
 
-### 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
+## 320x200 16-colour graphics mode (mode 09h, M_TANDY16)
 
 - Blockout (title screen, in-game)
 - King's Bounty
 - Space Quest I (intro, in-game)
 
 
-## CGA/PCjr/Tandy composite
+# CGA/PCjr/Tandy composite
 
 Testing the various composite modes can be confusing, so here are a few games that exercise all existing composite modes (tested with the eXoDOS versions).
 
@@ -157,7 +155,7 @@ Composite emulation is only available for the `cga`, `pcjr`, and `tandy` machine
 > [!NOTE]
 > With `composite = on`, composite emulation will be auto-enabled for graphics modes only. To enable it in text modes too, use the _CGA Comp_ hotkey action to manually enable composite mode (**F12** by default).
 
-### 320x200 4-colour (mode 04h, M_CGA4_COMPOSITE)
+## 320x200 4-colour (mode 04h, M_CGA4_COMPOSITE)
 
 - Ancient Art of War, The (CGA, Tandy)
 - Below the Root (CGA, Tandy)
@@ -165,7 +163,7 @@ Composite emulation is only available for the `cga`, `pcjr`, and `tandy` machine
 - California Games (CGA, "CGA 4-color mode", "CGA MORE-color mode")
 - Maniac Mansion Enhanced (CGA)
 
-### 320x200 4-colour (mode 04h, M_CGA16)
+## 320x200 4-colour (mode 04h, M_CGA16)
 
 - Adventures in Serenia (PCjr, 1982 version)
 - Ancient Art of War, The (PCjr)
@@ -175,57 +173,57 @@ Composite emulation is only available for the `cga`, `pcjr`, and `tandy` machine
 - Maniac Mansion Enhanced (PCjr)
 - Zak McKracken Enhanced (PCjr)
 
-### 640x200 monochrome (mode 06h, M_CGA2_COMPOSITE)
+## 640x200 monochrome (mode 06h, M_CGA2_COMPOSITE)
 
 - Bruce Lee (Tandy, `BRUCELEE.EXE`, composite mode, in-game)
 - California Games (CGA, "CGA 16-color mode")
 - Space Quest I (CGA, composite mode is auto-enabled with `composite = auto`)
 
-### 640x200 4-colour (mode 0Eh, M_CGA4_COMPOSITE)
+## 640x200 4-colour (mode 0Eh, M_CGA4_COMPOSITE)
 
 - Bruce Lee (Tandy, `BRUCELEE.EXE`, RGB mode, title screen)
 - Maniac Mansion Enhanced (Tandy)
 - Zak McKracken Enhanced (Tandy)
 
 
-## EGA
+# EGA
 
-### 320x350 16-colour 40-column text mode (mode 01h, M_TEXT)
+## 320x350 16-colour 40-column text mode (mode 01h, M_TEXT)
 
 - Blockout (menu screen)
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
-### 320x200 16-colour graphics (mode 0Dh, M_EGA)
+## 320x200 16-colour graphics (mode 0Dh, M_EGA)
 
 - Blockout
 - Catacomb 3D
 - King's Bounty
 
-### 640x350 16-colour graphics (mode 10h, M_EGA)
+## 640x350 16-colour graphics (mode 10h, M_EGA)
 
 - Blockout (title screen, in-game)
 
-### Custom modes
+## Custom modes
 
 - Gauntlet (256x200)
 
 ---
 
-## VGA
+# VGA
 
-### 320x200 256-colour graphics (mode 13h, M_VGA)
+## 320x200 256-colour graphics (mode 13h, M_VGA)
 
 - King's Bounty
 
 
-### Deluxe Paint II Enhanced
+## Deluxe Paint II Enhanced
 
 Test all video modes. Use `machine = cga`, `ega`, `tandy`, etc.
 
 Hercules works too, but the program will display a warning that can be ignored & bypassed.
 
 
-### Quake timedemo
+## Quake timedemo
 
 Use `vesa_modes = all` and change the video mode in the options menu. This is a quick way to test a good selection of unusual 256-colour VESA modes and some custom tweaked modes.
 
@@ -235,71 +233,71 @@ Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
 The logs will tell you which is which.
 
 
-### Second Reality by Future Crew
+## Second Reality by Future Crew
 
 Watch the whole demo without using pause or fast-forward (this is important; fast-forwarding can "fix" some bugs in some circumstances) and make sure everything looks correct (no corrupted graphics, no doubling, etc).
 
 The palette flash bug in the intro when the spaceship appears is "normal" and happens on real hardware too.
 
 
-### Catacomb 3D
+## Catacomb 3D
 
 Press enter a few times to start the game and make sure both the 3D viewport and the bottom HUD are visible and not stretched.
 
 Test both with `machine = vga` and `machine = ega`. With' vga', there should be zero flickering, but with `ega`, the horizontal line between the 3D area and the bottom HUD flickers in all DOSBox variants.
 
 
-### The Legend of Kyrandia: Book One
+## The Legend of Kyrandia: Book One
 
 Watch the intro and wait until the screen scrolls down vertically from the sky. There should be no flickering visual glitches.
 
 
-### Wing Commander 3
+## Wing Commander 3
 
 Watch the intro and make sure nothing appears stretched vertically.
 
 
-### Pinball Fantasies, Pinball Illusions
+## Pinball Fantasies, Pinball Illusions
 
 Both games go through a variety of super bizarre custom VGA modes during the intro. Make sure they appear "correct".
 
 
-### Ravenloft - Stone Prophet, Ravenloft - Strahd's Possession
+## Ravenloft - Stone Prophet, Ravenloft - Strahd's Possession
 
 320x400 tweaked mode
 
 
-### Exobius
+## Exobius
 
 320x200 256-colour custom VGA mode. The game uses some weird trickery which can result in the wrong VGA palette.
 
 
-### Spong
+## Spong
 
 320x200 256-colour custom VGA mode. The game uses some weird trickery which can result in the wrong VGA palette.
 
 
-### Spell it Plus!
+## Spell it Plus!
 
 Must use `machine = svga_paradise` to revert to the legacy "non-vgaonly" palette behaviour. The background of the "Please enter your name" dialog should be white (correct). With any other VGA machine type, it will appear pink (incorrect).
 
 
-### Incredible Machines 1, The
+## Incredible Machines 1, The
 
 640x441 with 1:1 PAR
 640x448 with 1:1 PAR
 
 
-### Incredible Machines 2, The
+## Incredible Machines 2, The
 
 640x441 with 1:1 PAR
 
 
-### Mario and Luigi
+## Mario and Luigi
 
 320x191 with 1:1.2 PAR
 
-### Custom modes (Mode X and variants)
+## Custom modes (Mode X and variants)
 
 - Bananoid (360x240)
 - Blood & Magic (320x400)
@@ -325,11 +323,11 @@ Must use `machine = svga_paradise` to revert to the legacy "non-vgaonly" palette
 - Threat (320x400)
 
 
-### Text modes
+## Text modes
 
 Test with `vga_8dot_font` enabled as well.
 
-#### 360x400 16-colour 40x25 text mode (mode 01h, M_TEXT)
+### 360x400 16-colour 40x25 text mode (mode 01h, M_TEXT)
 
 - Blockout (menu screen)
 - Caves of Thor (1990)
@@ -339,12 +337,12 @@ Test with `vga_8dot_font` enabled as well.
 - Space Quest I ("Welcome Aboard" start screen, inventory screen)
 
 
-#### 640x200 custom double-scanned 16-colour 80x25 text mode (M_TEXT)
+### 640x200 custom double-scanned 16-colour 80x25 text mode (M_TEXT)
 
 - Indenture (uses 8x8 CGA font)
 
 
-#### 720x400 16-colour 80x25 text mode (mode 03h, M_TEXT)
+### 720x400 16-colour 80x25 text mode (mode 03h, M_TEXT)
 
 - Dungeons of Drakklor (uses custom font)
 - Gravedigger (2002) (uses custom font)
@@ -354,26 +352,26 @@ Test with `vga_8dot_font` enabled as well.
 - Wizard's Lair (uses custom font)
 
 
-#### 640x350 16-colour 80x25 text mode (tweaked mode 03h, M_TEXT)
+### 640x350 16-colour 80x25 text mode (tweaked mode 03h, M_TEXT)
 
 - Labyrinth of Zeux (uses 8x14 EGA font)
 - MegaZeux (uses 8x14 EGA font)
 
 
-#### 640x400 16-colour custom 80x25 text mode (M_TEXT)
+### 640x400 16-colour custom 80x25 text mode (M_TEXT)
 
 - Excelsior — Phase One: Lysandia (uses custom font)
 
 
-## SVGA
+# SVGA
 
-### Deluxe Paint II Enhanced
+## Deluxe Paint II Enhanced
 
 This is an easy way to test some of the `svga_paradise` and `svga_et3000` and `svga_et4000` modes too. Press Space at the startup screen to select the SVGA driver.
 
-## VESA
+# VESA
 
-### Text modes
+## Text modes
 
 VESA text modes can be easily tested in **DOS Navigator v1.51**.
 
@@ -388,7 +386,7 @@ These modes are _not_ supposed to fill a 4:3 CRT like most non-VESA text modes. 
 - 132x60 text mode (mode 10Ch, M_TEXT) — Use the decimal value 268
 
 
-### Quake timedemo
+## Quake timedemo
 
 Use `vesa_modes = all` and change the video mode in the options menu. This is a quick way to test a good selection of unusual 256-colour VESA modes and some custom tweaked modes.
 
@@ -398,14 +396,14 @@ Examples of VESA modes: 320x400, 320x480, 400x300, 640x400, 512x384, 848x480.
 The logs will tell you which is which.
 
 
-### QPV
+## QPV
 
 Use `vesa_modes = all` and test all 15/16-bit high colour and 24/32-bit true colour VESA modes in QPV with at least `svga_s3`.
 
 TODO custom configs
 
 
-## `crt-auto` tests
+# `crt-auto` tests
 
 In the automatic "video mode-specific" CRT emulation mode (`glshader = crt-auto`), we want "true EGA" games on emulated VGA adapters to use the single scanline EGA shader. "True EGA" games set up an EGA mode and don't change the palette to use 18-bit VGA colours. These games look identical on VGA and EGA, except for the VGA double scanning.
 
@@ -414,7 +412,7 @@ Some games (most notably Amiga and Atari ST ports) "repurpose" the 16-colour EGA
 > [!NOTE]
 > `crt-auto-machine` should always double scan when using an emulated VGA adapter—the auto-switching to a single-scanline shader for "true EGA" modes should only happen on `crt-auto`.
 
-### 320x200 0Dh EGA mode with default colours
+## 320x200 0Dh EGA mode with default colours
 
 These games use the default 16-colour CGA palette, so single-scanned EGA shaders should be selected for them on an emulated VGA adapter with `glshader = crt-auto`.
 
@@ -460,16 +458,16 @@ These games use the default 16-colour CGA palette, so single-scanned EGA shaders
 - Zak McKracken and the Alien Mindbenders (Enhanced)
 
 
-#### Dragon Wars
+### Dragon Wars
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/50f07f03-fedd-4ced-b589-7ce576d73b5c" width="80%">
 
-#### Champions of Krynn
+### Champions of Krynn
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/782b6367-b433-4bc6-abcc-f94047a802be" width="80%">
 
 
-### 320x200 0Dh EGA mode with VGA colours
+## 320x200 0Dh EGA mode with VGA colours
 
 These games use custom 18-bit VGA colours. They require a VGA card (most won't even start up with `machine = ega`), therefore they must appear double-scanned with `glshader = crt-auto`.
 
@@ -493,32 +491,32 @@ These games use custom 18-bit VGA colours. They require a VGA card (most won't e
 - Zool
 
 
-#### Cadaver 
+### Cadaver 
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/76394dd5-e22c-47ad-8610-415f4ea01f87" width="80%">
 
-#### Gods
+### Gods
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/56047237-1f6a-4201-86c2-839016ed4539" width="80%">
 
 
-### 640x200 0Eh EGA mode with VGA colours
+## 640x200 0Eh EGA mode with VGA colours
 
 These games use custom 18-bit VGA colours. They require a VGA card, therefore they must appear
 double-scanned with `glshader = crt-auto`.
 
 - Rusty
 
-#### Double-scanned, correct (VGA shader)
+### Double-scanned, correct (VGA shader)
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/27766424-4377-4b17-a816-9a26841bbd08" width="80%">
 
-#### Single-scanned, incorrect (EGA shader)
+### Single-scanned, incorrect (EGA shader)
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/cfc13dc1-e366-41bb-9785-7fed0eef3956" width="80%">
 
 
-### 640x350 10h EGA mode with default colours
+## 640x350 10h EGA mode with default colours
 
 These games pick 16 colours from the standard 64-colour EGA palette, hence EGA shaders will be picked (single-scanned, but it makes no difference as 350-line modes are always single-scanned on VGA anyway).
 
@@ -541,16 +539,16 @@ These games pick 16 colours from the standard 64-colour EGA palette, hence EGA s
 - UFO
 
 
-#### Spellcasting 201
+### Spellcasting 201
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/f2398885-2b57-4f5c-ba11-67f239ba4701" width="80%">
 
-#### SimCity
+### SimCity
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/fd5c684a-6fb7-40ed-b5f8-d9cfbd244edb" width="80%">
 
 
-### 640x350 0Eh EGA mode with VGA colours
+## 640x350 0Eh EGA mode with VGA colours
 
 These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader.
 
@@ -558,7 +556,7 @@ These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader
 - Daughter of Serpents (character creation screen only)
 
 
-#### Darkseed
+### Darkseed
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/a5b651e9-d0a6-433f-8fab-902b9e6be63a" width="80%">
 
@@ -748,7 +746,7 @@ Repeat the above tests with different `glshader` and `machine` settings:
 - Repeat the steps in the 320x200 16-colour mode on EGA and VGA.
 
 
-## References
+# References
 
 - BIOS Video Modes
   -  https://minuszerodegrees.net/video/bios_video_modes.htm
@@ -756,7 +754,7 @@ Repeat the above tests with different `glshader` and `machine` settings:
 - Huge table of all BIOS video modes known to mankind 😎
   -  https://www.minuszerodegrees.net/video/bios_video_modes.txt
 
-## Summary of DOS video modes
+# Summary of DOS video modes
 
 This table lists all BIOS video modes supported by DOSBox Staging and a good selection of custom modes, along with the upscale target dimensions used by the `upscaled` image capture mode (_scaled width_ and _scaled height_ columns).
 
