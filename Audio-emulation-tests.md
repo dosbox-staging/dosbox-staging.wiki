@@ -1,7 +1,3 @@
-# Audio emulation tests
-
-## Table of contents
-
 - [General tests](#general-tests)
 - [Audio device tests](#audio-device-tests)
   - [AdLib / OPL / ESFM](#adlib--opl--esfm)
