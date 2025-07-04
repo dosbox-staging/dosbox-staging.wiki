@@ -2633,7 +2633,7 @@ While inside any of the game's platforming levels (not the overworld map), press
 
 ## Swing / Marble Madness
 
-### Fixing the `you can't start a game. You started the game as network client.` error message
+### Fixing `You can't start a game. You started the game as network client.`
 
 If the Swing CDROM is not inserted, mounted, or imgmounted, and you try to start a new single-player game, Swing will start in network mode. 
 
