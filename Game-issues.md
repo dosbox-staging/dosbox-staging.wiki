@@ -2699,9 +2699,19 @@ Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant lo
 
 [arena.zip](https://github.com/user-attachments/files/20735570/arena.zip) contains an `arena.map` mapper file specifically modified for Dosbox-Staging that is based on [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description). 
 
-To use this mapper file, open `dosbox-staging.conf` in a text editor, go to the `[sdl]` section, locate the `mapperfile` setting, and specify the path to `arena.map` accordingly.  For example:  `mapperfile = c:\dosgames\arena\arena.map`
+To use this mapper file:
 
-If you need to type something in the game with this mod, you need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
+1. Open `dosbox-staging.conf` in your text editor of choice.
+
+2. Go to the `[sdl]` section and locate the `mapperfile` setting.
+
+3. Specify the path to `arena.map` accordingly.  For example:  `mapperfile = c:\dosgames\arena\arena.map`
+
+4. Save and close `dosbox-staging.conf`.
+
+5. Start Dosbox-Staging and run The Elder Scrolls: Arena as normal.
+
+If you need to type something in the game with this mod, you will need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
 
 ```
 QWEASD for movement
