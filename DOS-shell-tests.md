@@ -1,10 +1,8 @@
-# DOS shell tests
-
 This page is for manual internal command line interface (the shell, the builtin commands, packaged "external" programs, etc.) tests. Unit tests are generally preferred, but sometimes manual tests are required either due to the inherent nature of the tests, or the implementation not being in a testable state.
 
-## CONFIG command
+# CONFIG command
 
-### Set CONFIG environment variable
+## Set CONFIG environment variable
 
 - Run `CONFIG -GET VER`
 - `SET CONFIG` should display the currently set DOS version
@@ -12,9 +10,9 @@ This page is for manual internal command line interface (the shell, the builtin 
 - Run `CONFIG -GET DOS VER`
 - `SET CONFIG` should display the currently set DOS version
 
-## DIR command
+# DIR command
 
-### DIRCMD
+## DIRCMD
 
 - Run `SET DIRCMD=` to clear the environment variable
 - Run `DIR` and note how it displays timestamps
@@ -22,9 +20,9 @@ This page is for manual internal command line interface (the shell, the builtin 
 - Run `SET DIRCMD=/B`
 - Run `DIR` again and note how there are no timestamps, as with `DIR /B`
 
-## ECHO command
+# ECHO command
 
-### Batch file inheritance
+## Batch file inheritance
 
 - Create two files with the following contents in the same directory:
 ```
@@ -42,9 +40,9 @@ REM THIS SHOULDN'T BE PRINTED VIA FILE1.BAT
 - Upon running `FILE1.BAT`, the contents of `FILE2.BAT` should not be printed
 
 
-## FOR command
+# FOR command
 
-### Wildcard Matching
+## Wildcard Matching
 
 Ensure that any instances of wildcards (* and ?) in the for command's string set properly expand to the expected files in the current directory.
 
@@ -54,12 +52,12 @@ Examples:
 
 `FOR %C IN (A??.*) DO ECHO %C` -> Echoes all files in the current directory which start with 'A', and which have a name of at MOST 3 characters and an extension.
 
-## PATH command
+# PATH command
 The output of `PATH` and `SET PATH` should display the same contents, except that the `PATH` command doesn't display the preceeding `PATH=` before the directories
 
-## RENAME command
+# RENAME command
 
-### Wildcard matching
+## Wildcard matching
 
 Wildcards are handled in both source and target of the rename.  For the source, it collects a list of all files that match the wildcard in a fairly obvious manner (should be identical to the FOR command above).
 
@@ -79,32 +77,32 @@ Examples (these have been tested in both Dosbox Staging and real MS-DOS 6.22 via
 
 `ren gamemaps.a ?test?.*` -> file gets renamed to `gtesta.a`(`?` expands to a single character from the source in the same position. `.*` keeps the file extension the same).
 
-## SET command
+# SET command
 
-### Add a variable
+## Add a variable
 
 - Enter `SET EXAMPLE=VALUE`
 - Entering `SET EXAMPLE` should display `EXAMPLE=VALUE`
 - Entering `SET` should display all environment variables, including `EXAMPLE`
 
-### Remove a variable
+## Remove a variable
 
 - Enter `SET EXAMPLE=`
 - Entering `SET EXAMPLE` should display a message saying `EXAMPLE` is not defined
 - Entering `SET` should display all environment variables and `EXAMPLE` should no longer be listed
 
-## SETVER command
+# SETVER command
 
-### Errors
+## Errors
 
 The following should display an error message
 
 - `SETVER X`
 - `SETVER /B BAD ARGS`
 
-## Piping commands
+# Piping commands
 
-### TMP and TEMP
+## TMP and TEMP
 
 Testing to make sure that these environment variables work involves looking at access timestamps for the relevant directories. This is because temporary files are deleted after they are used, so there are no traces of the file left to verify.
 
@@ -115,7 +113,7 @@ Testing to make sure that these environment variables work involves looking at a
 - Run `DIR` and make sure the timestamp of `TEMPDIR` is set to when the previous command was run
 - Run `SET TMP=TEMPDIR`, then `SET TEMP=`, then repeat the prevous three steps
 
-## Shell expansion
+# Shell expansion
 
 `expand_shell_variable = false` in config
 
@@ -126,14 +124,14 @@ Testing to make sure that these environment variables work involves looking at a
 
 - `ECHO %PATH%` should print the contents of the `PATH` environment variable
 
-## Shell redirection
+# Shell redirection
 
 - `echo foo > test.txt` should write `foo` to `test.txt`, overwriting existing content if it does exist and creating a new file containing `foo` if it does not.
 - `echo foo >> test.txt` should append a new line containing `foo` to `test.txt` if it does exist or creating a new file containing `foo` if it does not.
 
-## Shell history
+# Shell history
 
-### Encoding
+## Encoding
 
 - Run `KEYB US`
 - Run `ECHO é` (é -> ALT+130)
@@ -141,9 +139,9 @@ Testing to make sure that these environment variables work involves looking at a
 - Run `KEYB US`
 - The most recent command should be `ECHO é`
 
-### Permissions
+## Permissions
 
-#### No read
+### No read
 
 - Navigate to `$DOSBOX_CONFIG/shell_history.txt`
 - Remove the file's read permissions
@@ -151,7 +149,7 @@ Testing to make sure that these environment variables work involves looking at a
 - Start DOSBox
 - Apart from having no history, DOSBox should be working as expected
 
-#### No write
+### No write
 
 - Navigate to `$DOSBOX_CONFIG/shell_history.txt`
 - Remove the file's write permissions
@@ -159,7 +157,7 @@ Testing to make sure that these environment variables work involves looking at a
 - Start DOSBox
 - Shell history should still be visible (press up key to check)
 
-### Size limit
+## Size limit
 
 - Navigate to `$DOSBOX_CONFIG/shell_history.txt`
 - Fill it with over 500 non-empty lines
@@ -167,22 +165,22 @@ Testing to make sure that these environment variables work involves looking at a
 - Open DOSBox, then close it.
 - Shell history file should only contain the 500 most recent lines
 
-### Unsaved commands
+## Unsaved commands
 
-#### Exit
+### Exit
 
 - Run `COMMAND`
 - Run `EXIT`
 - Pressing the up arrow should give `COMMAND`
 
-#### Consectutive Repetition
+### Consectutive repetition
 
 - Run `ECHO 1`
 - Run `ECHO 2` three times
 - Pressing the up arrow should give `ECHO 2`
 - Pressing up again should give `ECHO 1`
 
-### New history file
+## New history file
 
 - Check that DOSBox is not open
 - Delete `$DOSBOX_CONFIG/shell_history.txt`
