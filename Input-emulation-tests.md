@@ -6,8 +6,8 @@ They're handy to regression test input-related PRs and release candidates.
 
 ## Table of contents
 
-- [Keyboard](keyboard)
-- [Mouse](mouse)
+- [Keyboard](#keyboard)
+- [Mouse](#mouse)
   - [Emulated DOS mouse driver](#emulated-dos-mouse-driver)
   - [Serial mouse](#serial-mouse)
   - [PS/2 mouse — BIOS-level access](#ps2-mouse--bios-level-access)
