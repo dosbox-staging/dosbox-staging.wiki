@@ -52,7 +52,6 @@
 * [CPU settings tests](CPU-settings-tests)
 * [DOS shell tests](DOS-shell-tests)
 * [Input emulation tests](Input-emulation-tests)
-* [Mouse emulation tests](Mouse-emulation-tests)
 * [Performance tests](Performance-tests)
 * [Video emulation tests](Video-emulation-tests)
 * [Learning DOS programming](Learning-DOS-programming)
