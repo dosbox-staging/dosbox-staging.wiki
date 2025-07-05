@@ -10,8 +10,8 @@ They're handy to regression test input-related PRs and release candidates.
 - [Mouse](mouse)
   - [Emulated DOS mouse driver](emulated-dos-mouse-driver)
   - [Serial mouse](serial-mouse)
-  - [PS/2 mouse -- BIOS-level access](ps-2-mouse----bios-level-access)
-  - [PS/2 mouse -- register-level access](ps-2-mouse----register-level-access)
+  - [PS/2 mouse — BIOS-level access](ps-2-mouse--bios-level-access)
+  - [PS/2 mouse — register-level access](ps-2-mouse--register-level-access)
   - [VirtualBox mouse interface](virtualbox-mouse-interface)
   - [VMware mouse interface](vmware-mouse-interface)
   - [Windows 3.1x support](windows-31x-support)
@@ -48,7 +48,7 @@ You can use **CtMouse** driver version **2.1b4** to test serial mouse:
 - For testing the mouse, wheel use the `CTMOUSE.EXE /P /O` command, for testing a **Mouse Systems** mouse, use `CTMOUSE.EXE /V /M`.
 - Wheel movement is far less smooth than with the PS/2 driver or our internal emulated DOS driver; this is normal.
 
-### PS/2 mouse -- BIOS-level access
+### PS/2 mouse — BIOS-level access
 
 You can use **CtMouse** driver version **2.1b4** to test PS/2 mouse emulation at the BIOS level:
 
@@ -57,7 +57,7 @@ You can use **CtMouse** driver version **2.1b4** to test PS/2 mouse emulation at
 - Start the driver with `CTMOUSE.EXE /P` to force using the PS/2 interface.
 - For testing mouse wheel, use the `CTMOUSE.EXE /P /O` command.
 
-### PS/2 mouse -- register-level access
+### PS/2 mouse — register-level access
 
 You can use **CtMouse** driver version **2.0a4** to test PS/2 mouse emulation at register level:
 
