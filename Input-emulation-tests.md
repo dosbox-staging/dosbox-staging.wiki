@@ -8,15 +8,15 @@ They're handy to regression test input-related PRs and release candidates.
 
 - [Keyboard](keyboard)
 - [Mouse](mouse)
-  - [Emulated DOS mouse driver](emulated-dos-mouse-driver)
-  - [Serial mouse](serial-mouse)
-  - [PS/2 mouse — BIOS-level access](ps2-mouse--bios-level-access)
-  - [PS/2 mouse — register-level access](ps2-mouse--register-level-access)
-  - [VirtualBox mouse interface](virtualbox-mouse-interface)
-  - [VMware mouse interface](vmware-mouse-interface)
-  - [Windows 3.1x support](windows-31x-support)
-  - [Windows 9x support](windows-9x-support)
-  - [Problematic games](problematic-games)
+  - [Emulated DOS mouse driver](#emulated-dos-mouse-driver)
+  - [Serial mouse](#serial-mouse)
+  - [PS/2 mouse — BIOS-level access](#ps2-mouse--bios-level-access)
+  - [PS/2 mouse — register-level access](#ps2-mouse--register-level-access)
+  - [VirtualBox mouse interface](#virtualbox-mouse-interface)
+  - [VMware mouse interface](#vmware-mouse-interface)
+  - [Windows 3.1x support](#windows-31x-support)
+  - [Windows 9x support](#windows-9x-support)
+  - [Problematic games](#problematic-games)
 
 ## Keyboard
 
