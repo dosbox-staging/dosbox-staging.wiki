@@ -1432,7 +1432,7 @@ If the game won't run with a message that at least 256 colours are required you 
 
 If the dialogue balloons exhibit a graphical glitch and are not correctly filled, it is likely you are not using a proper S3 driver. Check the [Wiki](Windows-3.1x#display) for the correct version. In short, you need version `1.41B5`. [Source](https://www.vogons.org/viewtopic.php?p=1142282).
 
-### Fix the Sharing violation error in Indiana Jones Desktop Adventures on Windows 3.11
+### Fix for the Sharing violation error in Indiana Jones Desktop Adventures on Windows 3.11
 
 Set `file_locking = off` in `dosbox-staging.conf`.
 
