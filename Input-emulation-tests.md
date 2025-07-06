@@ -36,7 +36,15 @@ General note regarding mouse wheel: not many DOS software support it, but it can
 
 ### Emulated DOS mouse driver
 
-Just set `builtin_dos_mouse_driver = true` in the configuration file. The driver also provides a mouse wheel API.
+Just set `builtin_dos_mouse_driver = on` in the configuration file. Depending on the `builtin_dos_mouse_driver_model` setting, the driver can also provides a mouse wheel API. To check that the driver is loaded into memory:
+- either use a *FreeDOS* `MEM.EXE` and type command `mem /fu /p`
+- or use the *MS-DOS 6.22* `MEM.EXE` and type command `mem /c /p`
+The builtin `MEM` command is too simplified and does not have the equivalent options yet.
+
+Even if `builtin_dos_mouse_driver = off`, the builtin DOS mouse driver can be started by running `Z:\MOUSE.COM`.
+
+One can also select older emulation method with `builtin_dos_mouse_driver = no-tsr` - this does not create the TSR detectable by the `MEM` command and does not work correctly with the **MS-DOS Prompt** available with **Windows**.
+
 
 ### Serial mouse
 
@@ -71,7 +79,7 @@ You can use **CtMouse** driver version **2.0a4** to test PS/2 mouse emulation at
 You can use **VBADOS** driver (https://git.javispedro.com/cgit/vbados.git/) to test VirtualBox mouse interface emulation:
 
 - Make sure `ps2_mouse_model` is set to something other than `none`.
-- Set `virtualbox_mouse = true`; you can set `vmware_mouse = false` to make sure the driver will use the intended interface.
+- Set `virtualbox_mouse = on`; you can set `vmware_mouse = off` to make sure the driver will use the intended interface.
 - Start the driver with `VBADOS.EXE` command.
 - The driver provides the mouse wheel API (but you need to emulate a wheel-equipped PS/2 mouse for this).
 - Make sure to test both host and guest cursor (use `VBADOS.EXE hostcur ON` / `VBADOS.EXE hostcur OFF` commands when the driver is loaded).
@@ -83,7 +91,7 @@ You can use **VBADOS** driver (https://git.javispedro.com/cgit/vbados.git/) to t
 You can use **VBADOS** driver (https://git.javispedro.com/cgit/vbados.git/) to test VMware mouse interface emulation:
 
 - Make sure `ps2_mouse_model` is set to something other than `none`.
-- Set `vmware_mouse = true`; you can set `virtualbox_mouse = false` to make sure the driver will use the intended interface.
+- Set `vmware_mouse = on`; you can set `virtualbox_mouse = off` to make sure the driver will use the intended interface.
 - Start the driver with `VBADOS.EXE` command.
 - The driver provides the mouse wheel API.
 - Make sure to test both fullscreen mode and DOSBox running in the window.
@@ -91,7 +99,23 @@ You can use **VBADOS** driver (https://git.javispedro.com/cgit/vbados.git/) to t
 
 ### Windows 3.1x support
 
-- TODO
+The following mouse drivers bundled with Windows 3.1x should work with the emulated PS/2 mouse:
+- **Microsoft, or IBM PS/2**, driver support the mouse also for DOS programs run within the **MS-DOS Prompt** window
+
+The following mouse drivers bundled with Windows 3.1x should work with the emulated serial mouse:
+- **Genius serial mouse**
+- **Logitech**, driver support the mouse also for DOS programs run within the **MS-DOS Prompt** window
+- **Mouse Systems serial mouse**
+
+The following 3rd party Windows 3.1x should work with the emulated PS/2 mouse:
+- unofficial **VMWare** mouse driver, https://github.com/NattyNarwhal/vmwmouse (warning: driver has known stability problems, reproducible also with QEMU), requires `vmware_mouse = on` and enabled `ps2_mouse_model`
+- unofficial **VirtualBox** mouse driver, https://git.javispedro.com/cgit/vbmouse.git/about/, requires `virtualbox_mouse = on` and enabled `ps2_mouse_model`, driver support the mouse also for DOS programs run within the **MS-DOS Prompt** window
+- **A4Tech 3D Scrolling Mouse Driver**, requires `ps2_mouse_model = intellimouse` or `ps2_mouse_model = explorer`
+
+The following 3rd party Windows 3.1x should work on top of the builtin DOS mouse driver:
+- **VBMouse int33 absolute mouse driver**, https://git.javispedro.com/cgit/vbados.git/about/ (due to current DOSBox code limitation, the driver does not work with the **MS-DOS Prompt** at all)
+
+
 
 ### Windows 9x support
 
@@ -102,11 +126,11 @@ Windows 9x should be tested with the following mouse drivers:
 - its built-in PS/2 mouse driver
 - Microsoft IntelliPoint software version 3.0 or later, with `ps2_mouse_model = intellimouse` and `ps2_mouse_model = explorer`.
 
-The IntelliPoint software should recognise PS/2 mice mentioned above. To test the middle mouse button, use `mouse_middle_release = false` to prevent DOSBox Staging from taking it over. The easiest way to test the wheel and all the buttons is to use the IntelliPoint system tray utility.
+The IntelliPoint software should recognize the PS/2 mice mentioned above. To test the middle mouse button, use `mouse_middle_release = off` to prevent DOSBox Staging from taking it over. The easiest way to test the wheel and all the buttons is to use the IntelliPoint system tray utility.
 
 > [!NOTE]
 >
-> - If `ps2_mouse_model = intellimouse`, mouse buttons 4 and 5 function as a middle mouse button, even if `mouse_middle_release = true` - this should be tested too.
+> - If `ps2_mouse_model = intellimouse`, mouse buttons 4 and 5 function as a middle mouse button, even if `mouse_middle_release = on` - this should be tested too.
 > - Windows 95 does not support the mouse wheel out of the box.
 > - The VMware mouse interface emulation is not yet compatible with the official VMware mouse driver for Windows 9x.
 
@@ -125,7 +149,7 @@ For this test you need a gaming mouse with a high refresh rate as these are the 
 To test the games, use the following setting:
 
 ```ini
-builtin_dos_mouse_driver         = true
+builtin_dos_mouse_driver         = on
 builtin_dos_mouse_driver_options =
 ```
 
