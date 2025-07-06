@@ -103,7 +103,7 @@ You can use **VBADOS** driver (https://git.javispedro.com/cgit/vbados.git/) to t
 The following mouse drivers bundled with Windows 3.1x should work with the emulated PS/2 mouse:
 - **Microsoft, or IBM PS/2**, driver support the mouse also for DOS programs run within the **MS-DOS Prompt** window
 
-The following mouse drivers bundled with Windows 3.1x should work with the emulated serial mouse:
+The following mouse drivers bundled with Windows 3.1x should work with the emulated serial mouse (`serial1 = mouse` or `serial2 = mouse` has to be set, depending on the concrete driver variant):
 - **Genius serial mouse**
 - **Logitech**, driver support the mouse also for DOS programs run within the **MS-DOS Prompt** window
 - **Mouse Systems serial mouse**
@@ -115,8 +115,6 @@ The following 3rd party Windows 3.1x should work with the emulated PS/2 mouse:
 
 The following 3rd party Windows 3.1x should work on top of the builtin DOS mouse driver:
 - **VBMouse int33 absolute mouse driver**, https://git.javispedro.com/cgit/vbados.git/about/ (due to current DOSBox code limitation, the driver does not work with the **MS-DOS Prompt** at all)
-
-
 
 ### Windows 9x support
 
