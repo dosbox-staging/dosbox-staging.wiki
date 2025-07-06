@@ -39,6 +39,7 @@ General note regarding mouse wheel: not many DOS software support it, but it can
 Just set `builtin_dos_mouse_driver = on` in the configuration file. Depending on the `builtin_dos_mouse_driver_model` setting, the driver can also provides a mouse wheel API. To check that the driver is loaded into memory:
 - either use a *FreeDOS* `MEM.EXE` and type command `mem /fu /p`
 - or use the *MS-DOS 6.22* `MEM.EXE` and type command `mem /c /p`
+
 The builtin `MEM` command is too simplified and does not have the equivalent options yet.
 
 Even if `builtin_dos_mouse_driver = off`, the builtin DOS mouse driver can be started by running `Z:\MOUSE.COM`.
