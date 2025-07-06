@@ -120,6 +120,10 @@ The following 3rd party Windows 3.1x should work on top of the builtin DOS mouse
 >
 > Multiple DOS windows under Windows 3.1x are not supported and are currently very unstable.
 
+> [!NOTE]
+>
+> **A4Tech 4D** mouse driver does not currently work; always use the **A4Tech 3D** mouse driver.
+
 ### Windows 9x support
 
 You need at least a 5-button mouse to fully test Windows 9x mouse support.
