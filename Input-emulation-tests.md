@@ -72,7 +72,7 @@ You can use **CtMouse** driver version **2.0a4** to test PS/2 mouse emulation at
 
 - Make sure `ps2_mouse_model` is set to something other than `none`.
 - Note the driver (like every DOS mouse driver developed with real PCs in mind) is not compatible with `mouse_capture = seamless` setting.
-- It is recommended to set `dos_mouse_driver = false` as this version has problems running correctly when our internal mouse driver is enabled.
+- It is recommended to set `builtin_dos_mouse_driver = off` as this version has problems running correctly when our internal mouse driver is enabled.
 - Start the driver with `CTMOUSE.EXE /P` to force the PS/2 interface
 
 ### VirtualBox mouse interface
