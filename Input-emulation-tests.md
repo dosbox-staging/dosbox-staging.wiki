@@ -36,7 +36,7 @@ General note regarding mouse wheel: not many DOS software support it, but it can
 
 ### Emulated DOS mouse driver
 
-Just set `dos_mouse_driver = true` in the configuration file. The driver also provides a mouse wheel API.
+Just set `builtin_dos_mouse_driver = true` in the configuration file. The driver also provides a mouse wheel API.
 
 ### Serial mouse
 
@@ -122,11 +122,11 @@ The game used to skip mouse events when using the emulated DOS mouse driver.
 
 For this test you need a gaming mouse with a high refresh rate as these are the mice that exhibit issues with the **Ultima Underworld** mouse handling code.
 
-To test the games, use the following settings:
+To test the games, use the following setting:
 
 ```ini
-dos_mouse_driver    = true
-dos_mouse_immediate = false
+builtin_dos_mouse_driver         = true
+builtin_dos_mouse_driver_options =
 ```
 
 DOSBox Staging now limits the mouse refresh rates perceived by games, by default to 200 Hz, which is still great for **DOOM**, but for **Ultima Underworld** it might be too much, therefore also execute the command:
