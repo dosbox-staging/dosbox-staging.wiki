@@ -116,6 +116,10 @@ The following 3rd party Windows 3.1x should work with the emulated PS/2 mouse:
 The following 3rd party Windows 3.1x should work on top of the builtin DOS mouse driver:
 - **VBMouse int33 absolute mouse driver**, https://git.javispedro.com/cgit/vbados.git/about/ (due to current DOSBox code limitation, the driver does not work with the **MS-DOS Prompt** at all)
 
+> [!NOTE]
+>
+> Multiple DOS windows under Windows 3.1x are not supported and are currently very unstable.
+
 ### Windows 9x support
 
 You need at least a 5-button mouse to fully test Windows 9x mouse support.
