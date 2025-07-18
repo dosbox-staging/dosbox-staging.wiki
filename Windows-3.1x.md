@@ -30,7 +30,7 @@
   - [Blurry screen/fonts](#blurry-screenfonts)
   - [Code page](#code-page)
   - [Fonts](#fonts)
-  - [`SHARE.EXE not loaded`](#shareexe-not-loaded)
+  - [`SHARE.EXE not loaded`](#shareexe-not-loaded) (no longer an issue from 0.82 onward)
   - [MS-DOS Prompt has green background](#ms-dos-prompt-has-green-background)
 
 </details>
@@ -63,7 +63,7 @@ The most important is to keep Windows in its own folder to not mix things up wit
 | :---: | :---: |
 | ![win31-folder] | ![DRIVERS-folder] |
 
-**Note**: `FAKESHARE.COM`, `RUNEXIT.EXE` and `RUNEXITW.EXE` (detailed below in this guide) can also be moved to your [`U:` drive].
+**Note**: ~`FAKESHARE.COM`~ (no longer needed from 0.82.0 onward), `RUNEXIT.EXE` and `RUNEXITW.EXE` (detailed below in this guide) can also be moved to your [`U:` drive].
 
 * Create a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
 
@@ -536,7 +536,7 @@ It is recommended to download the binary and save it next to your Windows direct
 ---
 ## Gaming issues
 
-### Game doesn't install
+### Game doesn't install (**no longer an issue from 0.82 onward**)
 
 While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below that _may or may not work_.
 
@@ -715,7 +715,7 @@ Display driver installation often overrides the default Windows fonts and startu
 
 [[Top]]
 
-## `SHARE.EXE not loaded`
+## `SHARE.EXE not loaded` (**no longer an issue from 0.82 onward**)
 
 Windows programs that rely on `SHARE.EXE` or the later Windows 3.x driver `VSHARE.386` will crash on starting with an error message that `SHARE.EXE` has not been loaded. This affects mostly office programs, e.g. Microsoft Office, Works, Publisher, Lotus Office, etc. -- [[Source#1](https://www.vogons.org/viewtopic.php?t=9405)] [[Source#2](https://www.vogons.org/viewtopic.php?t=46233)] 
 
@@ -733,7 +733,7 @@ WIN :
 EXIT
 ```
 
-For completeness sake, there is another tool known as [`NOSHARE.COM`] which achieves the same goal.
+For completeness sake, there is another tool known as [`NOSHARE.COM`] which achieves the same goal. (**no longer an issue from 0.82 onward**)
 
 [[Top]]
 
@@ -759,11 +759,11 @@ You must set `DOSPRMPT.PIF` with the PIF Editor to Video Memory: High Graphics a
 [GSview]: http://pages.cs.wisc.edu/~ghost/
 [Indiana Jones and His Desktop Adventures]: Games-issues#indiana-jones-and-his-desktop-adventures-win31
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
-[`NOSHARE.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068934/NOSHARE.ZIP
+[`NOSHARE.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068934/NOSHARE.ZIP (**no longer needed from 0.82 onward**)
 [`RUNEXIT.EXE`]: https://www.shdon.com/software/tools#runexit
 [`RUNEXITW.EXE`]: https://github.com/maximilien-noal/RUNEXITW
-[`SHARE.EXE not loaded`]: #shareexe-not-loaded
-[share not loaded]: https://user-images.githubusercontent.com/8100500/227718315-e85c6be3-ff91-45ed-b4af-47f3f18ace0d.png
+[`SHARE.EXE not loaded`]: #shareexe-not-loaded (**no longer needed from 0.82 onward**)
+[share not loaded]: https://user-images.githubusercontent.com/8100500/227718315-e85c6be3-ff91-45ed-b4af-47f3f18ace0d.png (**no longer needed from 0.82 onward**)
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [`U:` drive]: Add-Utilities#u-drive
 [waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
