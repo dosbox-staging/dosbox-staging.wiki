@@ -63,7 +63,7 @@ The most important is to keep Windows in its own folder to not mix things up wit
 | :---: | :---: |
 | ![win31-folder] | ![DRIVERS-folder] |
 
-**Note**: `FAKESHARE.COM`, `RUNEXIT.EXE` and `RUNEXITW.EXE` (detailed below in this guide) can also be moved to your [`U:` drive].
+**Note**: `RUNEXIT.EXE` and `RUNEXITW.EXE` (detailed below in this guide) can also be moved to your [`U:` drive].
 
 * Create a `+win31.conf` file to your DOS environment, open it with a text editor and copy/paste the following lines:
 
@@ -143,7 +143,7 @@ The following official updates are recommended:
 
 ## Windows Add-ons
 
-A subset of applications and games for Windows 3.1 require one or more of the following add-ons. Programs that require these add-ons, typically bundle them, but those bundled versions are often outdated. As such it is recommended to install them yourself. The latest versions compatible with WIndows 3.1 are listed below.
+A subset of applications and games for Windows 3.1 require one or more of the following add-ons. Programs that require these add-ons, typically bundle them, but those bundled versions are often outdated. As such it is recommended to install them yourself. The latest versions compatible with Windows 3.1 are listed below.
 
 Search for the files online, they are easy to find (also in your preferred locale/language).
 
@@ -169,7 +169,7 @@ The following third-party applications are also recommended:
 
 Windows 3.1 is restricted to addressing a maximum framebuffer size of 4 MB. This means the maximum mode that can be achieved will be _1600x1200 at 16-bit colors_. Some old Windows software malfunctions when too much colors are available, it is generally a good idea to stick to at most 64K colors. For gaming it is even safer to stick to 256 colors.
 
-These instructions rely on the **S3 Vision 964** driver. It works fine with the S3 Trio64 card emulated by DOSBox Staging and with most Windows software. It also exposes all the graphics modes up to 1600x1200 at 16-bit colors.
+These instructions rely on the **S3Trio64V2** driver. It works fine with the S3 Trio64 card emulated by DOSBox Staging and with most Windows software. It also exposes all the graphics modes up to 1600x1200 at 16-bit colors.
 
 First ensure DOSBox Staging is configured for emulating the S3 graphics adapter. Check your global config file ([dosbox-staging.conf]):
 
@@ -183,8 +183,8 @@ vmemsize = 4
 
 **Note #2**: same steps can be performed from Windows. Yet it's recommended to proceed as per below. Otherwise there will be trouble especially on a localized version of Windows as explained in the [fonts] section.
 
-* Download [S3 Vision 964 v1.41B5] driver.
-* Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3_964` for instance.
+* Download [S3Trio64V2 v1.70.04](https://www.dosdays.co.uk/media/s3/Trio64V2DX_GX/S3_Trio64V2-DX-GX_Binary-775-785__Win_3.1_English_v._1.70.04_-_PROD.zip) driver.
+* Uncompress and copy all files to your `DRIVERS` directory under `C:\DRIVERS\S3` for instance.
 * If you are already under Windows 3.1, close it by pressing `Alt+F4`. 
 * At the DOS `C:\>` prompt go to `C:\WINDOWS` and type `SETUP` (or `INSTALL`) to run the Windows setup program.
 * Use arrow keys to navigate to `Display` section and press `ENTER` to continue:
@@ -536,13 +536,9 @@ It is recommended to download the binary and save it next to your Windows direct
 ---
 ## Gaming issues
 
-### Game doesn't install
-
-While running installation process for the first time, some games will complain that `SHARE.EXE is not loaded`. There is a known workaround detailed in the [`SHARE.EXE not loaded`] section below that _may or may not work_.
-
 ### Game doesn't run/error 21
 
-Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21` or simply nothing happens when you double-click the game's executable. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
+Make sure to set `cputype = pentium` in your config file. Indeed without this parameter some games will throw a typical `error: 21` or simply nothing happens when you double-click the game's executable. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
 
 ### No sound
 
@@ -715,28 +711,6 @@ Display driver installation often overrides the default Windows fonts and startu
 
 [[Top]]
 
-## `SHARE.EXE not loaded`
-
-Windows programs that rely on `SHARE.EXE` or the later Windows 3.x driver `VSHARE.386` will crash on starting with an error message that `SHARE.EXE` has not been loaded. This affects mostly office programs, e.g. Microsoft Office, Works, Publisher, Lotus Office, etc. -- [[Source#1](https://www.vogons.org/viewtopic.php?t=9405)] [[Source#2](https://www.vogons.org/viewtopic.php?t=46233)] 
-
-![share not loaded]
-
-One workaround is to rely on the small utility [`FAKESHAR.COM`] which, as the name implies, fakes that `SHARE.EXE` is running. Yet this could lead to _data loss_ with the affected office programs in Windows. For gaming this should be fine though.
-
-Load `FAKESHAR.COM` before starting Windows, this way:
-
-```ini
-[autoexec]
-SET PATH=%PATH%;C:\WINDOWS;
-C:\FAKESHAR.COM
-WIN :
-EXIT
-```
-
-For completeness sake, there is another tool known as [`NOSHARE.COM`] which achieves the same goal.
-
-[[Top]]
-
 ## MS-DOS Prompt has green background
 
 You must set `DOSPRMPT.PIF` with the PIF Editor to Video Memory: High Graphics as shown here:
@@ -752,18 +726,14 @@ You must set `DOSPRMPT.PIF` with the PIF Editor to Video Memory: High Graphics a
 [dosbox-staging.conf]: Config-file-examples#global-config-file
 [DOSBox-X]: https://dosbox-x.com/wiki/Guide%3AInstalling-Windows-3.1x
 [DRIVERS-folder]: https://user-images.githubusercontent.com/8100500/227719305-1733d2c2-b957-4d11-bbcb-df771452e2c9.PNG
-[`FAKESHAR.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068869/FAKESHAR.zip
 [fonts]: #fonts
 [games for Windows 3.1]: https://en.wikipedia.org/wiki/List_of_Windows_3.x_games
 [Get Started]: Getting-started
 [GSview]: http://pages.cs.wisc.edu/~ghost/
 [Indiana Jones and His Desktop Adventures]: Games-issues#indiana-jones-and-his-desktop-adventures-win31
 [MIDI]: https://github.com/dosbox-staging/dosbox-staging/wiki/MIDI
-[`NOSHARE.COM`]: https://github.com/dosbox-staging/dosbox-staging/files/11068934/NOSHARE.ZIP
 [`RUNEXIT.EXE`]: https://www.shdon.com/software/tools#runexit
 [`RUNEXITW.EXE`]: https://github.com/maximilien-noal/RUNEXITW
-[`SHARE.EXE not loaded`]: #shareexe-not-loaded
-[share not loaded]: https://user-images.githubusercontent.com/8100500/227718315-e85c6be3-ff91-45ed-b4af-47f3f18ace0d.png
 [staging win31 env]: https://user-images.githubusercontent.com/8100500/226598448-eca2c834-28b6-4ca3-85d0-47153d053d6c.PNG
 [`U:` drive]: Add-Utilities#u-drive
 [waveout failed]: https://user-images.githubusercontent.com/8100500/226847037-eab5ba2d-f453-42f2-b8e8-d59ed425aeab.png
@@ -772,8 +742,7 @@ You must set `DOSPRMPT.PIF` with the PIF Editor to Video Memory: High Graphics a
 [Windows 3.0 section]: Windows-3.0#windows-30-installation
 [winsetup]: https://user-images.githubusercontent.com/8100500/226612109-666a3911-21d0-4afd-928e-b9eba312a240.gif
 
-[S3 Vision 964 v1.41B5]: https://github.com/dosbox-staging/dosbox-staging/files/11050083/s3-964-141B5.ZIP
-[S3 Trio 64V+]: https://github.com/dosbox-staging/dosbox-staging/files/11099841/S3_Trio64V%2B_Binary-775-785__Win_3.1_English_v._1.70.04_-_PROD.zip
+[S3Trio64 v1.70.04]: https://www.dosdays.co.uk/media/s3/Trio64V2DX_GX/S3_Trio64V2-DX-GX_Binary-775-785__Win_3.1_English_v._1.70.04_-_PROD.zip
 [win31-hires]: https://user-images.githubusercontent.com/8100500/226593344-21cbb3c0-ca3d-4850-8629-07edb3b9554b.png
 [Winsetup main screen]: https://user-images.githubusercontent.com/48332137/205486047-ef18080b-edb0-4b57-afc1-fae9db409d97.png
 [Winsetup driver selection]: https://user-images.githubusercontent.com/48332137/205486062-31c32a75-9304-470c-82ad-830a3c740823.png
