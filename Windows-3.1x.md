@@ -542,7 +542,7 @@ While running installation process for the first time, some games will complain 
 
 ### Game doesn't run/error 21
 
-Make sure to set `cputype = pentium_slow` in your config file. Indeed without this parameter some games will throw a typical `error: 21` or simply nothing happens when you double-click the game's executable. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
+Make sure to set `cputype = pentium` in your config file. Indeed without this parameter some games will throw a typical `error: 21` or simply nothing happens when you double-click the game's executable. [[Reference](https://github.com/dosbox-staging/dosbox-staging/issues/312)]
 
 ### No sound
 
