@@ -479,7 +479,7 @@ There is a way to launch a game straight on Windows start and exit to DOS as soo
 
 ```ini
 [cpu]
-cputype = pentium_slow
+cputype = pentium
 cycles  = 30000
 
 [mouse]
@@ -503,7 +503,7 @@ All you need is to run this config file. Windows should start and all your vario
 
 ### Config file explained
 
-`cputype = pentium_slow` will ensure most games do launch. Without this parameter some games will throw a typical `error: 21` or will not run at all.
+`cputype = pentium` will ensure most games do launch. Without this parameter some games will throw a typical `error: 21` or will not run at all.
 
 `cycles = 35000` sets the approximate speed of a slow Pentium. Windows 3.x works best on fast 486 or slower Pentium CPUs, so 25000 to 50000 cycles is the recommended period-accurate range.
 
