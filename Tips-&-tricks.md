@@ -704,7 +704,7 @@ Open System Settings/Keyboard/Shortcuts and uncheck or reassign any shortcut tha
 ---
 # Force Touch Bar or media keys to operate as function keys when using DOSBox Staging on macOS
 
-Open System Settings/Keyboard/Shortcuts/Function Keys and add DOSBox Staging to the list. Touch Bar now operates as function keys when using DOSBox Staging. You can access your volume keys etc by pressing the `fn` key to switch to media keys temporarily in DOSBox Staging. This functionality can also be enabled for media keys on normal keyboards by installing [Fluor for macOS](https://github.com/Pyroh/Fluor/releases).
+Open System Settings/Keyboard/Shortcuts/Function Keys and add DOSBox Staging to the list. Touch Bar now operates as function keys when using DOSBox Staging. You can access your volume keys etc by pressing the `fn` key to switch to media keys temporarily in DOSBox Staging. This functionality can also be enabled for media keys on normal keyboards by installing [Fluor for macOS](https://fluorapp.net).
 
 <img width="780" alt="System Settings with Function Keys open" src="https://github.com/dosbox-staging/dosbox-staging/assets/48192273/ba80012c-92e9-4665-a55d-30e7c535933b">
 
