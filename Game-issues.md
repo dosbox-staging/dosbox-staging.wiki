@@ -2718,7 +2718,12 @@ To use this mapper file:
 If you need to type something in the game with this mod, you will need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
 
 ```
-QWEASD for movement
+Q to turn left
+E to turn right
+W to move forward
+S to move backward
+A to strafe left
+D to strafe right
 R for rest
 F to draw your weapon
 Z for pilfering
