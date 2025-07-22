@@ -2705,17 +2705,24 @@ Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant lo
 
 To use this mapper file:
 
-1. Open `dosbox-staging.conf` in your text editor of choice.
+1. Configure Arena according to [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#the-elder-scrolls-arena).
 
-2. Go to the `[sdl]` section and locate the `mapperfile` setting.
+2. In your .bat file, make sure that the `mapperfile` location is specified in the .bat file before running Arena itself:
 
-3. Specify the path to `arena.map` accordingly.  For example:  `mapperfile = c:\dosgames\arena\arena.map`
+```
+mapperfile = path\to\arena.map
+mount d path\to\arenadisc\app -t cdrom
+c:
+cd arena_cd
+call arena.bat
+exit
+```
 
-4. Save and close `dosbox-staging.conf`.
+* Notes: Adjust your `mapperfile` and `mount` lines to the relevant locations on your system. Additionally, the `exit` command is specified so that when you eventually quit the game, you can re-start Dosbox at a later time being able to use your keyboard normally.
 
-5. Start Dosbox-Staging and run The Elder Scrolls: Arena as normal.
+3. Open Dosbox-Staging and run your Arena .bat file.
 
-If you need to type something in the game with this mod, you will need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
+If you need to type something in the game with this mod, you will need to hold down `Left-Ctrl` while typing, so keys that were changed will change back to the original. If you want to type capital letters, hold down `Left-Ctrl` and `Shift` simultaneously, then type the specific letter(s) you want to use.
 
 ```
 Q to turn left
