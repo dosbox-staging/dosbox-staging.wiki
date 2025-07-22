@@ -3631,14 +3631,11 @@ Note: This is for the **GOG Release** of The Elder Scrolls: Arena.
 8. For subsequent playthroughs, create a .bat file that contains the following commands:
 
 ```
-z: 
 mount d path\to\arenadisc\app -t cdrom
 c:
 cd arena_cd
 call arena.bat
 ```
-
-`z:` changes to the Z drive which is where the Imgmountcommand is located.
 
 `mount d path\to\arenadisc\app -t cdrom` mounts the folder as a CD-ROM which is required to satisfy the CD-ROM check on startup. Replace **path\to\arenadisc\app** with the location of the `app` folder on your system.
 
