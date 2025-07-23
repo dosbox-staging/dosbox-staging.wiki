@@ -2705,7 +2705,7 @@ Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant lo
 
 To use this mapper file:
 
-1. Configure Arena according to [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#the-elder-scrolls-arena).
+1. Configure Arena according to [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#the-elder-scrolls-arena). If you are not using the GOG release, you can skip this step.
 
 2. In your .bat file, make sure that the `mapperfile` location is specified in the .bat file before running Arena itself:
 
@@ -2718,7 +2718,7 @@ call arena.bat
 exit
 ```
 
-* Notes: Adjust your `mapperfile` and `mount` lines to the relevant locations on your system. Additionally, the `exit` command is specified so that when you eventually quit the game, you can re-start Dosbox at a later time being able to use your keyboard normally.
+* Notes: Adjust your `mapperfile` and `mount` lines to the relevant locations on your system. If you are using an ISO image for Arena's CD-ROM, then use `imgmount` instead of `mount`. Additionally, the `exit` command is specified so that when you eventually quit the game, you can re-start Dosbox at a later time being able to use your keyboard normally.
 
 3. Open Dosbox-Staging and run your Arena .bat file.
 
