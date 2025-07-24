@@ -1689,6 +1689,7 @@ For example, the lines below mount The Last Express' CD images, mount the Last E
 ```
 mount d c:\dosgames\lastexp\data -t cdrom
 mount c c:\dosgames\lastexp\
+c:
 EXPRESS.EXE
 ```
 
