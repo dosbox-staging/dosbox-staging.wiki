@@ -212,13 +212,25 @@ $ ./dosbox -userconf -conf A.conf -conf B.conf
 ```
 
 1. First, your global configuration file is loaded (`-userconf`).
-1. Second, `A.conf` is loaded, overriding any settings from your global configuration.
-1. Finally, `B.conf` is loaded, further overriding settings applied by A and the global configuration.
+2. Second, `A.conf` is loaded, overriding any settings from your global configuration.
+3. Finally, `B.conf` is loaded, further overriding settings applied by A and the global configuration.
 
 Default behavior:
 - If no `-conf` parameters are passed, then `dosbox-staging.conf` from **current working directory is used** (only this file; it doesn't matter directory is loaded as drive C or not).
 - If there's no `dosbox-staging.conf` in current working directory, then global file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`).
 - If global file does not exist, then a new one is generated.
+
+If you want to use a `.conf` file specifically tailored for one game **without** loading your global configuration file at all, use the following syntax:
+
+```console
+$ ./dosbox --noprimaryconf --conf path\to\filenamehere.conf
+```
+
+1. `--noprimaryconf` skips the global configuration file upon Dosbox-Staging startup.
+
+2. `-conf path\to\filenamehere.conf` runs the specific `.conf` file you want to use for the game in question. Replace **path\to\filenamehere.conf** with the specific location of the `.conf` file you intend to use.
+
+A common use case for `--noprimaryconf` and `-conf` being used together is creating Windows, MacOS, or Linux desktop shortcut(s) that run a DOS game upon Dosbox-Staging startup, using specific Dosbox-Staging settings for the DOS game in question.
 
 You can see exactly which files were loaded on stderr/terminal output (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
 
