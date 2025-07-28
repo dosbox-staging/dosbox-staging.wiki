@@ -225,7 +225,7 @@ Default behavior:
 
 ### How do I use a custom `.conf` file specifically configured for one game?
 
-To use a custom `.conf` file specifically configured for one game, you will need to use `--noprimaryconf` and `-conf` together when starting Dosbox-Staging either from the commandline or a desktop shortcut:
+To use a custom `.conf` file specifically configured for one game, you will need to use `--noprimaryconf` and `--conf` together when starting Dosbox-Staging either from the commandline or a desktop shortcut:
 
 ```console
 $ ./dosbox --noprimaryconf --conf path\to\filenamehere.conf
