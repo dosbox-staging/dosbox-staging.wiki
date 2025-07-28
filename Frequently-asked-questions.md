@@ -15,6 +15,7 @@
   - [How Much EMS And XMS RAM Does Dosbox-Staging Support?](#how-much-ems-and-xms-ram-for-dos-games-does-dosbox-staging-support)
   - [How do I access Dosbox-Staging's internal help screens?](#how-do-i-access-dosbox-stagings-internal-help-screens)
   - [Can I override just some settings for a game?](#can-i-override-just-some-settings-for-a-game)
+  - [How do I use a custom .conf file specifically configured for one game?](#how-do-i-use-a-custom-conf-file-specifically-configured-for-one-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
   - [How Do I Adjust Mouse Sensitivity?](#how-do-i-adjust-mouse-sensitivity)
@@ -220,7 +221,9 @@ Default behavior:
 - If there's no `dosbox-staging.conf` in current working directory, then global file is used (default path for stable release: `~/.config/dosbox/dosbox-staging.conf`).
 - If global file does not exist, then a new one is generated.
 
-If you want to use a `.conf` file specifically tailored for one game **without** loading your global configuration file at all, use the following syntax:
+### How do I use a custom `.conf` file specifically configured for one game?
+
+To use a custom `.conf` file specifically configured for one game, you will need to use `--noprimaryconf` and `-conf` together when starting Dosbox-Staging either from the commandline or a desktop shortcut:
 
 ```console
 $ ./dosbox --noprimaryconf --conf path\to\filenamehere.conf
@@ -230,7 +233,7 @@ $ ./dosbox --noprimaryconf --conf path\to\filenamehere.conf
 
 2. `-conf path\to\filenamehere.conf` runs the specific `.conf` file you want to use for the game in question. Replace **path\to\filenamehere.conf** with the specific location of the `.conf` file you intend to use.
 
-A common use case for `--noprimaryconf` and `-conf` being used together is creating Windows, MacOS, or Linux desktop shortcut(s) that run a DOS game upon Dosbox-Staging startup, using specific Dosbox-Staging settings for the DOS game in question.
+A common use case for `--noprimaryconf` and `-conf` being used together is creating Windows, MacOS, or Linux desktop shortcut(s) that run a DOS game upon Dosbox-Staging startup, utilizing specific Dosbox-Staging settings for the DOS game in question.
 
 You can see exactly which files were loaded on stderr/terminal output (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
 
