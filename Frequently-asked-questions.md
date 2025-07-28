@@ -231,9 +231,9 @@ $ ./dosbox --noprimaryconf --conf path\to\filenamehere.conf
 
 1. `--noprimaryconf` skips the global configuration file upon Dosbox-Staging startup.
 
-2. `-conf path\to\filenamehere.conf` runs the specific `.conf` file you want to use for the game in question. Replace **path\to\filenamehere.conf** with the specific location of the `.conf` file you intend to use.
+2. `--conf path\to\filenamehere.conf` runs the specific `.conf` file you want to use for the game in question. Replace **path\to\filenamehere.conf** with the specific location of the `.conf` file you intend to use.
 
-A common use case for `--noprimaryconf` and `-conf` being used together is creating Windows, MacOS, or Linux desktop shortcut(s) that run a DOS game upon Dosbox-Staging startup, utilizing specific Dosbox-Staging settings for the DOS game in question.
+A common use case for `--noprimaryconf` and `--conf` being used together is creating Windows, MacOS, or Linux desktop shortcut(s) that run a DOS game upon Dosbox-Staging startup, utilizing specific Dosbox-Staging settings for the DOS game in question.
 
 You can see exactly which files were loaded on stderr/terminal output (I know, not the best place); they are prefixed with `CONFIG`, e.g.:
 
