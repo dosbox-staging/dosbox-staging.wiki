@@ -229,7 +229,7 @@ To use a custom `.conf` file specifically configured for one game, you will need
 $ ./dosbox --noprimaryconf --conf path\to\filenamehere.conf
 ```
 
-1. `--noprimaryconf` skips the global configuration file upon Dosbox-Staging startup.
+1. `--noprimaryconf` skips the [global configuration file](https://github.com/dosbox-staging/dosbox-staging/wiki/Frequently-asked-questions#where-is-the-config-file) upon Dosbox-Staging startup.
 
 2. `--conf path\to\filenamehere.conf` runs the specific `.conf` file you want to use for the game in question. Replace **path\to\filenamehere.conf** with the specific location of the `.conf` file you intend to use.
 
