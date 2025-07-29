@@ -1,3 +1,5 @@
+# Running games from batch files
+
 <details>
   <summary>Table of index (click to expand)</summary>
 
