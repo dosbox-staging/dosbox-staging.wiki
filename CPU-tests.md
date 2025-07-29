@@ -1,4 +1,4 @@
-# CPU settings tests
+# CPU tests
 
 > **Important**
 > - Always start Staging with `--noprimaryconf`.
