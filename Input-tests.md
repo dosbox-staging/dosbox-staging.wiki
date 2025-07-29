@@ -1,4 +1,4 @@
-# Input emulation tests
+# Input tests
 
 This page lists games and programs that have been affected by the input emulation; be it at the DOS or SDL level.
 
