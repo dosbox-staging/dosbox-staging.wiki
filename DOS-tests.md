@@ -1,4 +1,4 @@
-# DOS shell tests
+# DOS tests
 
 This page is for manual internal command line interface (the shell, the builtin commands, packaged "external" programs, etc.) tests. Unit tests are generally preferred, but sometimes manual tests are required either due to the inherent nature of the tests, or the implementation not being in a testable state.
 
