@@ -60,7 +60,7 @@
 
 ### Misc
 * [DOSBox forks](DOSBox-forks)
-* [Game controls guide](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-controls-guide)
-* [Preparing games to run with batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files)
+* [Game controls guide](Game-controls-guide)
+* [Running games from batch files](Running-games-from-batch-files)
 * [Sourceports of classic FPS games](Sourceport-links-of-classic-DOS-first-person-shooters)
 * [Working with disk images in Windows 3.x](Working-with-disk-images-in-Windows-3.x)
