@@ -1,4 +1,4 @@
-# Audio emulation tests
+# Audio tests
 
 ## Table of contents
 
