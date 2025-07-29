@@ -1,5 +1,5 @@
 
-# Video emulation tests
+# Video tests
 
 This page lists games and applications for testing all video modes on all emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
 
