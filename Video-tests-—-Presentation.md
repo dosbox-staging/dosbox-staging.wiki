@@ -27,6 +27,7 @@ TODO
 - **Fixed 60 Hz refresh rate, `vsync = on`**
   - should result in no tearing in either windowed or fullscreen mode
   - 3D games and 2D scrolling will appear juddery in 70 Hz VGA games—that's normal on a 60 Hz display
+  - no excessive frame skipping should occur (the output should not look like a slideshow compared to the non-vsync'ed output, just the frame pacing should be a bit uneven)
   - there should be no audio artifacts (glitches, drop-outs, etc.)
   - the music and the gameplay should not be slower than in the no vsync case
 
