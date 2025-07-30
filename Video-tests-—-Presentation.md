@@ -2,7 +2,7 @@
 
 These games and demos are ideal for frame presentation testing as they use a variety of standard and custom VGA refresh rates, 3D rendering at the refresh rate of the video mode (without frame skipping), or 100% smooth 2D scrolling (done via VGA tricks, not by moving pixels with the CPU).
 
-If you've never seen how these games look on a real CRT or a good VRR monitor, you'll have problems determining if the results look "smooth enough". It's highly recommended to get good VRR monitor that isn't afflicted by the infamous VRR flicker. If you only have a fixed 60 Hz monitor, forcing the DOS rate to match the host rate is also a good way to at least get a feel for how perfect smooth scrolling looks like. If you can create a custom 70 Hz mode on your monitor, that's even better. 
+If you've never seen how these games look on a real CRT or a good VRR monitor, you'll have problems determining if the results look "smooth enough". It's highly recommended to get a good VRR monitor that isn't afflicted by the infamous VRR flicker to perform these tests. If you only have a fixed 60 Hz monitor, forcing the DOS rate to match the host rate is also a good way to at least get a feel for how perfect smooth scrolling looks like. If you can create a custom 70 Hz mode on your monitor, that's even better. 
 
 We know for certain that on Windows we can achieve stellar, virtually perfect results on Nvidia cards connected to VRR monitors (but only in fullscreen mode; there's a slight judder in windowed mode). The macOS fullscreen results are good too, but there's a bit more judder in windowed mode compared to Windows (this was tested on the same monitor).
 
