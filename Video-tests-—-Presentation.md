@@ -81,7 +81,7 @@ Recommended config: 100k cycles, Sound Canvas + SB 16
 Voodoo, 640x480
 
 
-### Star Wars - Dark Forces
+### Star Wars — Dark Forces
 
 Recommended config: 60k cycles, Sound Canvas + SB 16
 
