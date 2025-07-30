@@ -1,19 +1,79 @@
 # Video tests — Presentation
 
-## Games & demos used for testing
+These games and demos are ideal for frame presentation testing as they use a variety of standard and custom VGA modes. Many use custom refresh rates that deviate from the 320x200 @ 70 Hz VGA standard.
 
-These games and demos use a variety of standard and custom VGA modes, some with custom refresh rates that deviate from the 320x200 @ 70 Hz VGA standard. The recommended test configuration is show next to each entry:
+## Table of contents
 
-- **Azrael's Tear** (100k cycles, Sound Canvas + SB 16 sound)
-- **Dark Seed** (10k cycles, OPL sound)
-- **Eric the Unready** (25k cycles, MT-32 + SB Pro sound)
-- **Lands of Lore 2** (Voodoo, 640x480, 100k cycles)
-- **moralhardcandy** (640x480, 400k cycles)
-- **Pinball Dreams** (10k cycles, SB Pro, SB 16, "maximum" sound quality)
-- **Prehistorik 2** (10k cycles, GUS)
-- **Show by Majic 12** (10k cycles, GUS)
-- **Star Wars - Dark Forces** (60k cycles, Sounnd Canvas + SB 16 sound)
-- **Superfrog** (10k cycles, SB Pro sound)
-- **Tomb Raider** (200 cycles, 640x480, SB 16 sound)
+TODO
+
+## Test cases
+
+TODO
+
+## 2D games
+
+### Dark Seed
+
+Recommended config: 10k cycles, OPL
+
+### Eric the Unready
+
+Recommended config: 25k cycles, MT-32 + SB Pro
+
+
+
+
+### Pinball Dreams
+
+Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality
+
+### Prehistorik 2
+
+Recommended config: 10k cycles, GUS
+
+
+
+### Superfrog
+
+Recommended config: 10k cycles, SB Pro sound
+
+---
+
+## 3D games
+
+### Azrael's Tear
+
+Recommended config: 100k cycles, Sound Canvas + SB 16
+
+### Lands of Lore 2
+
+Recommended config: 100k cycles, Sound Canvas + SB 16
+
+Voodoo, 640x480
+
+### Star Wars - Dark Forces
+
+Recommended config: 60k cycles, Sound Canvas + SB 16
+
+### Tomb Raider**
+
+Recommended config: 200 cycles, SB 16
+
+640x480
+
+---
+
+## Demos
+
+### moralhardcandy
+
+Recommended config: 400k cycles, SB 16
+640x480
+
+### Show by Majic 12
+
+Recommended config: 10k cycles, GUS
+
+
 
 
