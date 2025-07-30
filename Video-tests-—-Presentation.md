@@ -10,7 +10,7 @@ TODO
 
 - **Pinball Dreams** — Smooth 2D scrolling @ 70 Hz
 - **Star Wars — Dark Forces** — Smooth 3D frame pacing @ 70 Hz
-- **Show by Majic 12** — Non-standard VGA refresh rates
+- **Show by Majic 12** — Non-standard VGA refresh rates, smooth 2D scrolling
 
 ## Test cases
 
@@ -73,15 +73,18 @@ Recommended config: 10k cycles, SB Pro sound
 
 Recommended config: 100k cycles, Sound Canvas + SB 16
 
+
 ### Lands of Lore 2
 
 Recommended config: 100k cycles, Sound Canvas + SB 16
 
 Voodoo, 640x480
 
+
 ### Star Wars - Dark Forces
 
 Recommended config: 60k cycles, Sound Canvas + SB 16
+
 
 ### Tomb Raider**
 
