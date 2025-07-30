@@ -86,7 +86,7 @@ Voodoo, 640x480
 Recommended config: 60k cycles, Sound Canvas + SB 16
 
 
-### Tomb Raider**
+### Tomb Raider
 
 Recommended config: 200 cycles, SB 16
 
