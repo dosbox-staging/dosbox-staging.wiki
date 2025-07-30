@@ -1,6 +1,6 @@
 # Video tests — Presentation
 
-These games and demos are ideal for frame presentation testing as they use a variety of standard and custom VGA modes. Many use custom refresh rates that deviate from the 320x200 @ 70 Hz VGA standard.
+These games and demos are ideal for frame presentation testing as they use a variety of standard and custom VGA refresh rates, 3D rendering at the refresh rate of the video mode (without frame skipping), or 100% smooth 2D scrolling (done via VGA tricks, not by moving pixels with the CPU).
 
 ## Table of contents
 
