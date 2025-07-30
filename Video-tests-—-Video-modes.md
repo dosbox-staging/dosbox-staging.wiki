@@ -397,11 +397,8 @@ TODO custom configs
 
 ## References
 
-- BIOS Video Modes
-  -  https://minuszerodegrees.net/video/bios_video_modes.htm
-
-- Huge table of all BIOS video modes known to mankind 😎
-  -  https://www.minuszerodegrees.net/video/bios_video_modes.txt
+- [BIOS Video Modes](https://minuszerodegrees.net/video/bios_video_modes.htm) 
+- [Huge table of all BIOS video modes known to mankind](https://www.minuszerodegrees.net/video/bios_video_modes.txt) 😎
 
 ## Summary of DOS video modes
 
