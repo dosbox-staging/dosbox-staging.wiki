@@ -404,6 +404,7 @@ Use `vesa_modes = all` and test all 15/16-bit high colour and 24/32-bit true col
 
 TODO custom configs
 
+---
 
 ## `crt-auto` tests
 
@@ -562,6 +563,110 @@ These games set up 16 custom 18-bit VGA colours so they must pick the VGA shader
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/a5b651e9-d0a6-433f-8fab-902b9e6be63a" width="80%">
 
+
+### `crt-auto` tests using QPV
+
+Use the following specially prepared test pics in QPV: [test-pics.zip](https://github.com/dosbox-staging/dosbox-staging/files/14071021/test-pics.zip)
+
+[Grafx2](http://grafx2.chez.com/) is great for manipulating of paletted/bitplane-based graphics files.
+
+Make sure QPV is configured for EGA modes. You should have something like this in `QPV.CFG`:
+
+```
+# 16-colour EGA/VGA modes
+ 320  200   16     40 $0d 0
+ 640  200   16     80 $0e 0
+ 640  350   16     80 $10 0
+ 640  480   16     80 $12 0
+```
+
+Turn off auto resolution (`#` key) and select the 320x200 16-colour mode (with the `+` and `-` keys).
+
+Details about the test images:
+
+#### MONKEY1.IFF
+
+320x200, 16-colour, EGA palette in canonical EGA colour order.
+<img width="436" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/1fe6b753-f582-40fd-8fda-53705989e116">
+
+<img width="941" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/c168ce72-df71-4bdc-b88f-0444463f10c1">
+
+
+#### MONKEY2.IFF
+
+320x200, 16-colour, EGA palette, but with bright cyan missing.
+<img width="438" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/00a82f0d-dc0b-4243-80a5-2e64683a12d8">
+
+<img width="947" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/8d53cb84-599e-4e07-bad3-d5f94c744db3">
+
+#### SQ3.IFF
+
+320x200, 16-colour, EGA palette, but with brown missing and a completely different colour ordering.
+<img width="438" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/fb3085ea-be49-4640-9385-622c0fe3eeb6">
+
+<img width="947" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/6d996bd2-c002-4bdb-8566-625708fdd457">
+
+#### MAGICWLD.IFF
+
+320x200, 16-colour, non-EGA palette. 
+<img width="438" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/b458e2d0-4882-4a15-b171-638afde6f8a8">
+
+<img width="819" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/17e85f97-9c4a-491e-89c3-68d118560976">
+
+#### SCOOPEX.IFF
+
+320x200, 16-colour, non-EGA palette. 
+<img width="436" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/0b0a456c-c755-42b5-a04b-fff01c3228ef">
+
+<img width="776" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/006c7b14-dd23-4b70-b03f-7d99884b8ad7">
+
+
+#### Test 1
+
+Perform the following in QPV with `glshader = crt-auto`:
+
+- Press enter on `MONKEY1.IFF` — EGA shader should be picked.
+- Press Esc to return to the 640x480 interface screen.
+- Press enter on `MONKEY2.IFF` — EGA shader should be picked.
+- Press Esc.
+- Press enter on `SQ3.IFF` — EGA shader should be picked.
+- Press Esc.
+- Press enter on `MAGICWLD.IFF` — VGA shader should be picked.
+- Press Esc.
+- Press enter on `SCOOPEX.IFF` — VGA shader should be picked.
+
+#### Test 2
+
+Perform the following in QPV with `glshader = crt-auto`:
+
+- Press enter on `MONKEY1.IFF` — EGA shader should be picked
+- Press enter to advance to `MONKEY2.IFF` — This involves no screen mode change, but as the image still contains EGA colours only, the EGA shader remains active.
+- Press enter to advance to `SCOOPEX.IFF` — This contains VGA colours, so the VGA shader should be selected.
+- Press enter to advance to `SQ3.IFF` — This has EGA colours, but no screen mode change is involved, so should be stuck with the VGA shader.
+- Press Esc and then Enter to display `SQ3.IFF` but trigger a screen mode change — EGA shader should be picked.
+
+#### Test 3
+
+Repeat the above tests with different `glshader` and `machine` settings:
+
+- `glshader = none` & `sharp` — Should work as expected.
+- `glshader = crt-auto-arcade` & `crt-auto-arcade-sharp` — The single-scanned arcade shaders should always be picked.
+- `glshader = crt-auto-machine` & `machine = vga` — Always the VGA shader should be picked.
+
+
+### `crt-auto` tests using Deluxe Paint IIe
+
+- Use `glshader = crt-auto`.
+- Start Deluxe Paint in EGA 640x350 16 colors mode (option "e").
+- An EGA shader should be picked.
+- Open the palette editor with the **P** key, then start dragging the RGB sliders around.
+- Deluxe Paint snaps the colours to the 64-colour EGA palette, so no shader switching should take place.
+- Repeat the test in the VGA 640x350 16-colour mode (option "j"). This mode allows you to set VGA colours for this EGA screen mode.
+- The EGA shader should be picked initially, but once you start dragging the RGB sliders, the shader should auto-switch to VGA.
+- Repeat the steps in the 320x200 16-colour mode on EGA and VGA.
+
+---
+
 ## Confusing "enhanced" VGA versions
 
 Some games have the "EGA look" but still trigger double scanning on VGA adapters because of some slightly tweaked colours.
@@ -643,109 +748,6 @@ The blue is a bit darker in VGA mode, therefore it's technically not the standar
 
 <img src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/31d88b8a-50ad-459f-afe2-00f98d125984" width="80%">
 
-
-## `crt-auto` tests using QPV
-
-Use the following specially prepared test pics in QPV: [test-pics.zip](https://github.com/dosbox-staging/dosbox-staging/files/14071021/test-pics.zip)
-
-[Grafx2](http://grafx2.chez.com/) is great for manipulating of paletted/bitplane-based graphics files.
-
-Make sure QPV is configured for EGA modes. You should have something like this in `QPV.CFG`:
-
-```
-# 16-colour EGA/VGA modes
- 320  200   16     40 $0d 0
- 640  200   16     80 $0e 0
- 640  350   16     80 $10 0
- 640  480   16     80 $12 0
-```
-
-Turn off auto resolution (`#` key) and select the 320x200 16-colour mode (with the `+` and `-` keys).
-
-Details about the test images:
-
-#### MONKEY1.IFF
-
-320x200, 16-colour, EGA palette in canonical EGA colour order.
-<img width="436" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/1fe6b753-f582-40fd-8fda-53705989e116">
-
-<img width="941" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/c168ce72-df71-4bdc-b88f-0444463f10c1">
-
-
-#### MONKEY2.IFF
-
-320x200, 16-colour, EGA palette, but with bright cyan missing.
-<img width="438" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/00a82f0d-dc0b-4243-80a5-2e64683a12d8">
-
-<img width="947" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/8d53cb84-599e-4e07-bad3-d5f94c744db3">
-
-
-#### SQ3.IFF
-
-320x200, 16-colour, EGA palette, but with brown missing and a completely different colour ordering.
-<img width="438" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/fb3085ea-be49-4640-9385-622c0fe3eeb6">
-
-<img width="947" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/6d996bd2-c002-4bdb-8566-625708fdd457">
-
-#### MAGICWLD.IFF
-
-320x200, 16-colour, non-EGA palette. 
-<img width="438" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/b458e2d0-4882-4a15-b171-638afde6f8a8">
-
-<img width="819" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/17e85f97-9c4a-491e-89c3-68d118560976">
-
-
-#### SCOOPEX.IFF
-
-320x200, 16-colour, non-EGA palette. 
-<img width="436" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/0b0a456c-c755-42b5-a04b-fff01c3228ef">
-
-<img width="776" alt="image" src="https://github.com/dosbox-staging/dosbox-staging/assets/698770/006c7b14-dd23-4b70-b03f-7d99884b8ad7">
-
-
-### Test 1
-
-Perform the following in QPV with `glshader = crt-auto`:
-
-- Press enter on `MONKEY1.IFF` — EGA shader should be picked.
-- Press Esc to return to the 640x480 interface screen.
-- Press enter on `MONKEY2.IFF` — EGA shader should be picked.
-- Press Esc.
-- Press enter on `SQ3.IFF` — EGA shader should be picked.
-- Press Esc.
-- Press enter on `MAGICWLD.IFF` — VGA shader should be picked.
-- Press Esc.
-- Press enter on `SCOOPEX.IFF` — VGA shader should be picked.
-
-### Test 2
-
-Perform the following in QPV with `glshader = crt-auto`:
-
-- Press enter on `MONKEY1.IFF` — EGA shader should be picked
-- Press enter to advance to `MONKEY2.IFF` — This involves no screen mode change, but as the image still contains EGA colours only, the EGA shader remains active.
-- Press enter to advance to `SCOOPEX.IFF` — This contains VGA colours, so the VGA shader should be selected.
-- Press enter to advance to `SQ3.IFF` — This has EGA colours, but no screen mode change is involved, so should be stuck with the VGA shader.
-- Press Esc and then Enter to display `SQ3.IFF` but trigger a screen mode change — EGA shader should be picked.
-
-### Test 3
-
-Repeat the above tests with different `glshader` and `machine` settings:
-
-- `glshader = none` & `sharp` — Should work as expected.
-- `glshader = crt-auto-arcade` & `crt-auto-arcade-sharp` — The single-scanned arcade shaders should always be picked.
-- `glshader = crt-auto-machine` & `machine = vga` — Always the VGA shader should be picked.
-
-
-## `crt-auto` tests using Deluxe Paint IIe
-
-- Use `glshader = crt-auto`.
-- Start Deluxe Paint in EGA 640x350 16 colors mode (option "e").
-- An EGA shader should be picked.
-- Open the palette editor with the **P** key, then start dragging the RGB sliders around.
-- Deluxe Paint snaps the colours to the 64-colour EGA palette, so no shader switching should take place.
-- Repeat the test in the VGA 640x350 16-colour mode (option "j"). This mode allows you to set VGA colours for this EGA screen mode.
-- The EGA shader should be picked initially, but once you start dragging the RGB sliders, the shader should auto-switch to VGA.
-- Repeat the steps in the 320x200 16-colour mode on EGA and VGA.
 
 
 ## References
