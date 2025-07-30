@@ -57,7 +57,6 @@
 * [Video tests — CRT shaders](Video-tests-—-CRT-shaders)
 * [Learning DOS programming](Learning-DOS-programming)
 * [Intel compiler tips](Intel-compiler-tips)
-* [Building on NixOS](Building-on-NixOS)
 
 ### Misc
 * [DOSBox forks](DOSBox-forks)
@@ -65,3 +64,4 @@
 * [Running games from batch files](Running-games-from-batch-files)
 * [Sourceports of classic FPS games](Sourceport-links-of-classic-DOS-first-person-shooters)
 * [Working with disk images in Windows 3.x](Working-with-disk-images-in-Windows-3.x)
+* [Building on NixOS](Building-on-NixOS)
