@@ -9,7 +9,7 @@ These games and demos use a variety of standard and custom VGA modes, some with 
 - **Eric the Unready** (25k cycles, MT-32 + SB Pro sound)
 - **Lands of Lore 2** (Voodoo, 640x480, 100k cycles)
 - **moralhardcandy** (640x480, 400k cycles)
-- **Pinball Dreams **(10k cycles, SB Pro, SB 16, "maximum" sound quality)
+- **Pinball Dreams** (10k cycles, SB Pro, SB 16, "maximum" sound quality)
 - **Prehistorik 2** (10k cycles, GUS)
 - **Show by Majic 12** (10k cycles, GUS)
 - **Star Wars - Dark Forces** (60k cycles, Sounnd Canvas + SB 16 sound)
