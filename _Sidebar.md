@@ -55,6 +55,7 @@
 * [Performance tests](Performance-tests)
 * [Video tests — Video modes](Video-tests-—-Video-modes)
 * [Video tests — CRT shaders](Video-tests-—-CRT-shaders)
+* [Video tests — Presentation](Video-tests-—-Presentation)
 * [Learning DOS programming](Learning-DOS-programming)
 * [Intel compiler tips](Intel-compiler-tips)
 
