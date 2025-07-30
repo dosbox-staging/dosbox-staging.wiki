@@ -6,9 +6,17 @@ These games and demos are ideal for frame presentation testing as they use a var
 
 TODO
 
+## Minimum recommended set of tests
+
+- **Pinball Dreams** — Smooth 2D scrolling @ 70 Hz
+- **Star Wars — Dark Forces** — Smooth 3D frame pacing @ 70 Hz
+- **Show by Majic 12** — Non-standard VGA refresh rates
+
 ## Test cases
 
 TODO
+
+---
 
 ## 2D games
 
@@ -16,10 +24,10 @@ TODO
 
 Recommended config: 10k cycles, OPL
 
+
 ### Eric the Unready
 
 Recommended config: 25k cycles, MT-32 + SB Pro
-
 
 
 
@@ -27,10 +35,10 @@ Recommended config: 25k cycles, MT-32 + SB Pro
 
 Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality
 
+
 ### Prehistorik 2
 
 Recommended config: 10k cycles, GUS
-
 
 
 ### Superfrog
