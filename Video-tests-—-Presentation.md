@@ -20,15 +20,10 @@ TODO
 
 ## 2D games
 
-### Dark Seed
-
-Recommended config: 10k cycles, OPL
-
 
 ### Eric the Unready
 
 Recommended config: 25k cycles, MT-32 + SB Pro
-
 
 
 ### Pinball Dreams
@@ -73,15 +68,57 @@ Recommended config: 200 cycles, SB 16
 
 ## Demos
 
-### moralhardcandy
+### moralhardcandy by blasphemy
 
-Recommended config: 400k cycles, SB 16
-640x480
+Download link: https://www.pouet.net/prod.php?which=11
+
+Recommended config: 400k cycles, GUS
+
+Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
+
+```ini
+[dosbox]
+memsize = 64
+
+[cpu]
+cpu_cycles_protected = 400000
+cpu_throttle = on
+
+[gus]
+gus = on
+
+[autoexec]
+c:
+candyd
+```
+
+### te-2rb by The Planet Of Leather Moomins
+
+Download link: https://www.pouet.net/prod.php?which=117
+
+Recommended config: 400k cycles, GUS
+
+Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
+
+```ini
+[cpu]
+cpu_cycles_protected = 400000
+cpu_throttle = on
+
+[gus]
+gus = on
+
+[autoexec]
+c:
+demo
+```
 
 ### Show by Majic 12
 
 Recommended config: 10k cycles, GUS
 
+The demos does a lot of smooth 2D scrolling and uses some custom video modes:
 
-
-
+- 320x240 @ 63.317 Hz
+- 320x236 @ 63.317 Hz 
+- 320x240 @ 59.713 Hz
