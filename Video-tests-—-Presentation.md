@@ -14,7 +14,32 @@ TODO
 
 ## Test cases
 
-TODO
+- **VRR monitor, default settings**
+  - should result in no tearing and perfect frame-pacing and smooth 2D scrolling
+  - smooth-scrolling might be a bit juddery in windowed mode, but should be perfect in fullscreen
+  - `fullscreen_mode = forced-borderless` might result in the same slightly juddery scrolling as windowed mode—use real (exlcusive) fullscreen for testing in fullscreen 
+
+- **Fixed 60 Hz refresh rate, default settings**
+  - should result in no tearing in windowed mode on Windows and macOS, and on Linux too if the desktop compositor uses triple-buffering/vsync
+  - should result in tearing in fullscreen mode
+  - 3D games and 2D scrolling will appear juddery in 70 Hz VGA games—that's normal on a 60 Hz display
+
+- **Fixed 60 Hz refresh rate, `vsync = on`**
+  - should result in no tearing in either windowed or fullscreen mode
+  - 3D games and 2D scrolling will appear juddery in 70 Hz VGA games—that's normal on a 60 Hz display
+  - there should be no audio artifacts (glitches, drop-outs, etc.)
+  - the music and the gameplay should not be slower than in the no vsync case
+
+- **Fixes 60 Hz refresh rate, `dos_rate = host`**
+  - should result in no tearing and perfectly smooth 3D and 2D scrolling (as we're forcing the DOS rate to exactly match our host refresh rate)
+  - some games might misbehave when forcing a rate different than what the game was coded for (e.g., Pinball Dreams is a 70 Hz VGA game, so when forced to run at 60 Hz, scrolling will appear 100% smooth but the gameplay will be slowed down by about 20%)
+  - there should be no audio artifacts (glitches, drop-outs, etc.)
+
+- **Custom 70 Hz refresh rate, `dos_rate = host`**
+  - should result in no tearing and perfectly smooth 3D and 2D scrolling (as we're forcing the DOS rate to exactly match our host refresh rate)
+  - the music and the gameplay should not be slower than in the no vsync case (technically it will be a tiny bit slower, but that's not noticeable)
+
+- **Optional:** Test with fixed 50 Hz refresh rate, a custom fixed 80 Hz mode, fixed 120 Hz, etc.
 
 ---
 
@@ -70,8 +95,7 @@ Recommended config: 200 cycles, SB 16
 
 ### moralhardcandy by blasphemy
 
-Download link: https://www.pouet.net/prod.php?which=11
-
+[Download link](https://www.pouet.net/prod.php?which=11)<br>
 Recommended config: 400k cycles, GUS
 
 Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
@@ -94,8 +118,7 @@ candyd
 
 ### te-2rb by The Planet Of Leather Moomins
 
-Download link: https://www.pouet.net/prod.php?which=117
-
+[Download link](https://www.pouet.net/prod.php?which=117)<br>
 Recommended config: 400k cycles, GUS
 
 Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
