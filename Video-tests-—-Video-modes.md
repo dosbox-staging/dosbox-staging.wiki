@@ -36,23 +36,23 @@ Test cases for all three double scanning and pixel doubling permutations:
 
 Whenever you change _anything_ related to VGA emulation or the BIOS video stuff, make sure to run _at least_ these tests. It's super easy to introduce regressions without realising because there are lots of subtle edge cases that only affect a handful of games!
 
-- **Adventures in Serenia** (320x200 16-colour mode on PCjr)
-- **Blockout** (Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes)
-- **Bruce Lee** (all CGA, PCjr and Tandy composite modes)
-- **Deluxe Paint II Enhanced** (Hercules, CGA, EGA, VGA, Tandy, and SVGA modes)
-- **Drakkhen** (320x200 16-colour EGA mode; `crt-auto` should pick an EGA shader)
-- **Exobius** (320x200 256-colour VGA mode; does some weird trickery can result in the wrong VGA palette)
-- **Gods** (320x200 16-colour EGA mode with VGA colours; `glshader = crt-auto` should pick a VGA shader)
-- **Indenture** (640x200 custom double-scanned 16-colour 80x25 text mode on VGA)
-- **Jumpman** (160x200 16-colour mode on PCjr)
-- **King's Bounty** (Hercules, CGA with custom palette support, EGA, Tandy, 320x200 256-colour VGA mode)
-- **Life and Death** (unofficial cyan-red-white CGA palette; 640x200 monochrome mode)
-- **Maniac Mansion v1** (160x200 16-colour mode on Tandy)
-- **Quake** (320x200 256-colour VGA, plus a good selection of custom VGA and VESA modes)
-- **Scorched Earth** (a good selection of custom VGA modes)
-- **Space Quest I** (Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes)
-- **Spell it Plus!** (320x200 VGA; must use `machine = svga_paradise` otherwise the graphics is tinted pink)
-- **Total Eclipse** (Hercules, CGA with custom palettes, EGA & Tandy low-res modes)
+- **Adventures in Serenia** — 320x200 16-colour mode on PCjr
+- **Blockout** — Hercules, Tandy, CGA, EGA low-res modes; EGA 640x350; 40-column text modes
+- **Bruce Lee** — all CGA, PCjr and Tandy composite modes
+- **Deluxe Paint II Enhanced** — Hercules, CGA, EGA, VGA, Tandy, and SVGA modes
+- **Drakkhen** — 320x200 16-colour EGA mode; `crt-auto` should pick an EGA shader
+- **Exobius** — 320x200 256-colour VGA mode; does some weird trickery can result in the wrong VGA palette
+- **Gods** — 320x200 16-colour EGA mode with VGA colours; `glshader = crt-auto` should pick a VGA shader
+- **Indenture** — 640x200 custom double-scanned 16-colour 80x25 text mode on VGA
+- **Jumpman** — 160x200 16-colour mode on PCjr
+- **King's Bounty** — Hercules, CGA with custom palette support, EGA, Tandy, 320x200 256-colour VGA mode
+- **Life and Death** — unofficial cyan-red-white CGA palette; 640x200 monochrome mode
+- **Maniac Mansion v1** — 160x200 16-colour mode on Tandy
+- **Quake** — 320x200 256-colour VGA, plus a good selection of custom VGA and VESA modes
+- **Scorched Earth** — a good selection of custom VGA modes
+- **Space Quest I** — Hercules, CGA, CGA composite, Tandy low-res modes; CGA composite auto-detection; 40-column text modes
+- **Spell it Plus!** — 320x200 VGA; must use `machine = svga_paradise` otherwise the graphics is tinted pink
+- **Total Eclipse** — Hercules, CGA with custom palettes, EGA & Tandy low-res modes
 
 Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further tests. Start from the top and perform as many as you can.
 
