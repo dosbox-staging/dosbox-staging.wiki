@@ -2,6 +2,12 @@
 
 These games and demos are ideal for frame presentation testing as they use a variety of standard and custom VGA refresh rates, 3D rendering at the refresh rate of the video mode (without frame skipping), or 100% smooth 2D scrolling (done via VGA tricks, not by moving pixels with the CPU).
 
+If you've never seen how these games look on a real CRT or a good VRR monitor, you'll have problems determining if the results look "smooth enough". There's no other good solution to this than getting a good VRR monitor that isn't afflicted by VRR flicker and familiarising yourself with how the games should look like.
+
+What we know for certain is that on Windows we can achieve stellar, virtually perfect results on Nvidia cards and VRR monitors (but only in fullscreen mode; there's a slight judder in windowed mode). The macOS fullscreen results are good too, but there's a bit more judder in windowed mode compared to Windows (this was tested on the same monitor).
+
+Forcing the DOS rate to match the host rate is also a good way to at least get a feel of how perfect smooth scrolling looks like if you only have a fixed 60 Hz monitor. 
+
 ## Table of contents
 
 TODO
@@ -13,12 +19,6 @@ TODO
 - **Show by Majic 12** — Non-standard VGA refresh rates, smooth 2D scrolling
 
 ## Test cases
-
-If you've never seen how these games look on a real CRT or a good VRR monitor, you'll have problems determining if the results look "smooth enough". There's no other good solution to this than getting a good VRR monitor that isn't afflicted by VRR flicker and familiarising yourself with how the games should look like.
-
-What we know for certain is that on Windows we can achieve stellar, virtually perfect results on Nvidia cards and VRR monitors (but only in fullscreen mode; there's a slight judder in windowed mode). The macOS fullscreen results are good too, but there's a bit more judder in windowed mode compared to Windows (this was tested on the same monitor).
-
-Forcing the DOS rate to match the host rate is also a good way to at least get a feel of how perfect smooth scrolling looks like if you only have a fixed 60 Hz monitor. 
 
 - **VRR monitor, default settings**
   - should result in no tearing and perfect frame-pacing and smooth 2D scrolling
