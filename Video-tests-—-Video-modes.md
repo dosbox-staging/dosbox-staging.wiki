@@ -1,7 +1,6 @@
+# Video tests — Video modes
 
-# Video tests
-
-This page lists games and applications for testing all video modes on all emulated graphics adapters. Unless otherwise noted, games are from eXoDOS v6.
+This page lists games and applications for testing all video modes on all emulated graphics adapters.
 
 A good selection of programs doing non-standard things to VGA hardware is also included. These exercise specific areas of the VGA code; testing them periodically can help avoid video emulation regressions.
 
