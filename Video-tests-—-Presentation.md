@@ -50,17 +50,11 @@ TODO
 
 ## 2D games
 
-
-### Eric the Unready
-
-Recommended config: 25k cycles, MT-32 + SB Pro
-
-
 ### Pinball Dreams
 
 Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality
 
-Uses the standard 320x200 70 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests.
+Uses the standard 320x200 70 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
 
 
 ### Prehistorik 2
@@ -93,10 +87,18 @@ Recommended config: 100k cycles, Sound Canvas + SB 16
 
 Voodoo, 640x480
 
+TODO
+
+### Pinball Illusions
+
+TODO
+
 
 ### Star Wars — Dark Forces
 
 Recommended config: 60k cycles, Sound Canvas + SB 16
+
+TODO
 
 
 ### Tomb Raider
@@ -104,6 +106,8 @@ Recommended config: 60k cycles, Sound Canvas + SB 16
 Recommended config: 200 cycles, SB 16
 
 640x480
+
+TODO
 
 ---
 
