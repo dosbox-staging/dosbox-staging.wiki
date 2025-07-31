@@ -35,7 +35,6 @@
 * [True 16-bit audio games](True-16-bit-audio-games)
 
 ### Video
-* [High refresh rate gaming](High-refresh-rate-gaming)
 * [UniVBE](UniVBE)
 * [Video cards](Video-cards)
 
