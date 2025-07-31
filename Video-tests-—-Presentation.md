@@ -12,8 +12,8 @@ TODO
 
 ## Minimum recommended set of tests
 
-- **Pinball Dreams** — Smooth 2D scrolling @ 70 Hz
-- **Star Wars — Dark Forces** — Smooth 3D frame pacing @ 70 Hz
+- **Pinball Dreams** — Smooth 2D scrolling at 70 Hz
+- **Star Wars — Dark Forces** — Smooth 3D frame pacing at 70 Hz
 - **Show by Majic 12** — Non-standard VGA refresh rates, smooth 2D scrolling
 
 ## Test cases
@@ -114,7 +114,7 @@ Recommended config: 200 cycles, SB 16
 [Download link](https://www.pouet.net/prod.php?which=11)<br>
 Recommended config: 400k cycles, GUS
 
-Good performance-intensive late 90s 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
+Good performance-intensive late 90s 3D demo that uses a 640x480 70 Hz VESA mode. 
 
 ```ini
 [dosbox]
@@ -137,7 +137,7 @@ candyd
 [Download link](https://www.pouet.net/prod.php?which=117)<br>
 Recommended config: 400k cycles, GUS
 
-Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
+Good performance-intensive 3D demo that uses a 640x480 70 Hz VESA mode. 
 
 ```ini
 [cpu]
@@ -158,8 +158,8 @@ Recommended config: 10k cycles, GUS
 
 The demos does a lot of smooth 2D scrolling and uses some custom video modes:
 
-- 320x240 @ 63.317 Hz
-- 320x236 @ 63.317 Hz 
-- 320x240 @ 59.713 Hz
+- 320x240 / 63.317 Hz
+- 320x236 / 63.317 Hz 
+- 320x240 / 59.713 Hz
 
 The scrolling parts should all look perfectly smooth on VRR displays; the demo must have zero unevenness or tearing.
