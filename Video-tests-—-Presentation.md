@@ -60,10 +60,16 @@ Recommended config: 25k cycles, MT-32 + SB Pro
 
 Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality
 
+Uses the standard 320x200 70 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests.
+
 
 ### Prehistorik 2
 
 Recommended config: 10k cycles, GUS
+
+Uses the standard 320x200 70 Hz VGA mode. There is a big image scrolling from left to right when starting a new game; that should be perfectly smooth. Note it jumps a bit around at lower cycles settings, so use 10k
+
+The actual game is designed to run at a low FPS, probably ~17.5 Hz, so in-game scrolling isn't supposed to be smooth at all.
 
 
 ### Superfrog
@@ -77,6 +83,8 @@ Recommended config: 10k cycles, SB Pro sound
 ### Azrael's Tear
 
 Recommended config: 100k cycles, Sound Canvas + SB 16
+
+It's a demanding late 90s 640x480 game that needs 100k cycles or higher to run without slowdowns. Good general test with Sound Canvas emulation enabled to make sure there are no weird hiccups and audio-buffer starving going on (e.g., by missing frames with vsync on fixed 60 Hz displays).
 
 
 ### Lands of Lore 2
@@ -106,7 +114,7 @@ Recommended config: 200 cycles, SB 16
 [Download link](https://www.pouet.net/prod.php?which=11)<br>
 Recommended config: 400k cycles, GUS
 
-Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
+Good performance-intensive late 90s 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
 
 ```ini
 [dosbox]
@@ -153,3 +161,5 @@ The demos does a lot of smooth 2D scrolling and uses some custom video modes:
 - 320x240 @ 63.317 Hz
 - 320x236 @ 63.317 Hz 
 - 320x240 @ 59.713 Hz
+
+The scrolling parts should all look perfectly smooth on VRR displays; the demo must have zero unevenness or tearing.
