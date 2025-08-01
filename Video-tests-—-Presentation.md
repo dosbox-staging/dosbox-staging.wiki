@@ -1,16 +1,48 @@
 # Video tests — Presentation
 
-These games and demos are ideal for frame presentation testing as they use a variety of standard and custom VGA refresh rates, 3D rendering at the refresh rate of the video mode (without frame skipping), or 100% smooth 2D scrolling (done via VGA tricks, not by moving pixels with the CPU).
+These games and demos are ideal for frame presentation testing as they use a
+variety of standard and custom VGA refresh rates, 3D rendering at the refresh
+rate of the video mode (without frame skipping), or 100% smooth 2D scrolling
+(done via VGA tricks, not by moving pixels with the CPU).
 
-If you've never seen how these games look on a real CRT or a good VRR monitor, you'll have problems determining if the results look "smooth enough". It's highly recommended to get a good VRR monitor that isn't afflicted by the infamous VRR flicker to perform these tests. If you only have a fixed 60 Hz monitor, forcing the DOS rate to match the host rate is also a good way to at least get a feel for how perfect smooth scrolling looks like. If you can create a custom 70 Hz mode on your monitor, that's even better. 
+If you've never seen how these games look on a real CRT or a good VRR monitor,
+you'll have problems determining if the results look "smooth enough". It's
+highly recommended to get a good VRR monitor that isn't afflicted by the
+infamous VRR flicker to perform these tests. If you only have a fixed 60 Hz
+monitor, forcing the DOS rate to match the host rate is also a good way to at
+least get a feel for how perfect smooth scrolling looks like. If you can
+create a custom 70 Hz mode on your monitor, that's even better. 
 
 We know for certain that on Windows we can achieve stellar, virtually perfect results on Nvidia cards connected to VRR monitors (but only in fullscreen mode; there's a slight judder in windowed mode). The macOS fullscreen results are good too, but there's a bit more judder in windowed mode compared to Windows (this was tested on the same monitor).
 
 ## Table of contents
 
-TODO
+- [Minimum recommended set of tests](#minimum-recommended-set-of-tests)
+- [Test cases](#test-cases)
+- [2D games](#2d-games)
+  - [Epic Pinball](#epic-pinball)
+  - [Jazz Jackrabbit](#jazz-jackrabbit)
+  - [Mario and Luigi](#mario-and-luigi)
+  - [Pinball Dreams](#pinball-dreams)
+  - [Pinball Illusions](#pinball-illusions)
+  - [Prehistorik 2](#prehistorik-2)
+  - [Superfrog](#superfrog)
+  - [Zool](#zool)
+- [3D games](#3d-games)
+  - [Azrael's Tear](#azrael-s-tear)
+  - [Star Wars — Dark Forces](#)
+  - [Tomb Raider](#tomb-raider)
+  - [Tomb Raider (3dfx Voodoo)](#tomb-raider-3dfx-voodoo)
+- [Demos](#demos)
+  - [moralhardcandy by blasphemy](#moralhardcandy-by-blasphemy)
+  - [Show by Majic 12](#show-by-majic-12)
+  - [te-2rb by TPOLM](#te-2rb-by-tpolm)
+
+---
 
 ## Minimum recommended set of tests
+
+Non-trivial changes _must_ be tested on Windows, macOS, and common Linux desktops in both VRR mode on a VRR monitor and in fixed 60 Hz refresh mode.
 
 - **Pinball Dreams** — Smooth 2D scrolling at 70 Hz
 - **Star Wars — Dark Forces** — Smooth 3D frame pacing at 70 Hz
@@ -50,11 +82,29 @@ TODO
 
 ## 2D games
 
+### Epic Pinball
+
+TODO
+
+### Jazz Jackrabbit
+
+TODO
+
+### Mario and Luigi
+
+TODO
+
+
 ### Pinball Dreams
 
 Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality
 
 Uses the standard 320x200 70 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
+
+
+### Pinball Illusions
+
+TODO
 
 
 ### Prehistorik 2
@@ -70,6 +120,13 @@ The actual game is designed to run at a low FPS, probably ~17.5 Hz, so in-game s
 
 Recommended config: 10k cycles, SB Pro sound
 
+TODO
+
+
+### Zool
+
+TODO
+
 ---
 
 ## 3D games
@@ -78,20 +135,10 @@ Recommended config: 10k cycles, SB Pro sound
 
 Recommended config: 100k cycles, Sound Canvas + SB 16
 
-It's a demanding late 90s 640x480 game that needs 100k cycles or higher to run without slowdowns. Good general test with Sound Canvas emulation enabled to make sure there are no weird hiccups and audio-buffer starving going on (e.g., by missing frames with vsync on fixed 60 Hz displays).
-
-
-### Lands of Lore 2
-
-Recommended config: 100k cycles, Sound Canvas + SB 16
-
-Voodoo, 640x480
-
-TODO
-
-### Pinball Illusions
-
-TODO
+It's a demanding late 90s 640x480 game that needs 100k cycles or higher to run
+without slowdowns. Good general test with Sound Canvas emulation enabled to
+make sure there are no weird hiccups and audio-buffer starving going on (e.g.,
+by missing frames with vsync on fixed 60 Hz displays).
 
 
 ### Star Wars — Dark Forces
@@ -105,7 +152,14 @@ TODO
 
 Recommended config: 200 cycles, SB 16
 
-640x480
+TODO
+
+
+### Tomb Raider (3dfx Voodoo)
+
+TODO
+
+### Quake
 
 TODO
 
@@ -118,7 +172,8 @@ TODO
 [Download link](https://www.pouet.net/prod.php?which=11)<br>
 Recommended config: 400k cycles, GUS
 
-Good performance-intensive late 90s 3D demo that uses a 640x480 70 Hz VESA mode. 
+Good performance-intensive late 90s 3D demo that uses a 640x480 70 Hz VESA
+mode. 
 
 ```ini
 [dosbox]
@@ -136,7 +191,7 @@ c:
 candyd
 ```
 
-### te-2rb by The Planet Of Leather Moomins
+### te-2rb by TPOLM
 
 [Download link](https://www.pouet.net/prod.php?which=117)<br>
 Recommended config: 400k cycles, GUS
@@ -166,4 +221,6 @@ The demos does a lot of smooth 2D scrolling and uses some custom video modes:
 - 320x236 / 63.317 Hz 
 - 320x240 / 59.713 Hz
 
-The scrolling parts should all look perfectly smooth on VRR displays; the demo must have zero unevenness or tearing.
+The scrolling parts should all look perfectly smooth on VRR displays; the demo
+must have zero unevenness or tearing.
+
