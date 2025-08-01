@@ -152,7 +152,7 @@ Uses a custom 320x199 @ 59.713 Hz mode in-game. Very good smooth scrolling test.
 
 _Recommended config: 100k cycles, Sound Canvas + SB 16_
 
-Uses the 640x480 @ ??? Hz VESA mode. 
+Uses the 640x480 @ 70.007 Hz VESA mode. 
 
 - A demanding late 90s game that needs 100k cycles or higher to run
 without slowdowns.
