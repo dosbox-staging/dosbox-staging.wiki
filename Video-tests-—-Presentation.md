@@ -116,7 +116,11 @@ Uses the standard 320x200 @ 70.086 Hz VGA mode. The intro credits scroller and t
 
 ### Pinball Illusions
 
-TODO
+_Recommended config: 25k cycles, GUS_
+
+Uses a custom 320x240 @ 59.713 Hz mode in-game and smooth scrolling.
+
+Start with `ILLUSIONS O` then select the 320x240 mode.
 
 
 ### Prehistorik 2
