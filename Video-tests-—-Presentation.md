@@ -228,7 +228,7 @@ demo
 _Recommended config: 10k cycles, GUS_
 [Download link](https://www.pouet.net/prod.php?which=1158)
 
-The demos does a lot of smooth 2D scrolling and uses some custom video modes:
+The demo does a lot of smooth 2D scrolling and uses some custom video modes:
 
 - 320x240 @ 63.317 Hz
 - 320x236 @ 63.317 Hz 
