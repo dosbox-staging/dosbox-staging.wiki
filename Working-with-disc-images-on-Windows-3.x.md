@@ -60,4 +60,4 @@ Now we must add the icon for the batch file to game Program Group like this:
 
 ---
 
-[Top]: Working-with-disk-images-in-Windows-3.x
+[Top]: Working-with-disc-images-on-Windows-3.x
