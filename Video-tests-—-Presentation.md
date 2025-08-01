@@ -44,8 +44,8 @@ We know for certain that on Windows we can achieve stellar, virtually perfect re
 
 Non-trivial changes _must_ be tested on Windows, macOS, and common Linux desktops in both VRR mode on a VRR monitor and in fixed 60 Hz refresh mode.
 
-- **Pinball Dreams** — Smooth 2D scrolling at 70 Hz
-- **Star Wars — Dark Forces** — Smooth 3D frame pacing at 70 Hz
+- **Pinball Dreams** — Smooth 2D scrolling @ 70.086 Hz
+- **Star Wars — Dark Forces** — Smooth 3D frame pacing @ 70.086 Hz
 - **Show by Majic 12** — Non-standard VGA refresh rates, smooth 2D scrolling
 
 ## Test cases
@@ -84,11 +84,19 @@ Non-trivial changes _must_ be tested on Windows, macOS, and common Linux desktop
 
 ### Epic Pinball
 
-TODO
+Recommended config: 25k cycles, SB Pro
+
+Uses a custom 320x240 @ 59.713 Hz mode in-game and smooth scrolling.
+
 
 ### Jazz Jackrabbit
 
-TODO
+Recommended config: 25k cycles, GUS
+
+Uses a custom 320x199 @ 59.713 Hz mode in-game. The game has both smooth-scrolling 2D and 3D parts.
+
+Start a new game or just wait for a few seconds in the main menu for demo mode to start.
+
 
 ### Mario and Luigi
 
@@ -99,7 +107,7 @@ TODO
 
 Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality
 
-Uses the standard 320x200 70 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
+Uses the standard 320x200 @ 70 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
 
 
 ### Pinball Illusions
@@ -111,14 +119,14 @@ TODO
 
 Recommended config: 10k cycles, GUS
 
-Uses the standard 320x200 70 Hz VGA mode. There is a big image scrolling from left to right when starting a new game; that should be perfectly smooth. Note it jumps a bit around at lower cycles settings, so use 10k
+Uses the standard 320x200 @ 70 Hz VGA mode. There is a big image scrolling from left to right when starting a new game; that should be perfectly smooth. Note it jumps a bit around at lower cycles settings, so use 10k
 
 The actual game is designed to run at a low FPS, probably ~17.5 Hz, so in-game scrolling isn't supposed to be smooth at all.
 
 
 ### Superfrog
 
-Recommended config: 10k cycles, SB Pro sound
+Recommended config: 10k cycles, SB Pro
 
 TODO
 
@@ -172,7 +180,7 @@ TODO
 [Download link](https://www.pouet.net/prod.php?which=11)<br>
 Recommended config: 400k cycles, GUS
 
-Good performance-intensive late 90s 3D demo that uses a 640x480 70 Hz VESA
+Good performance-intensive late 90s 3D demo that uses a 640x480 @ 70 Hz VESA
 mode. 
 
 ```ini
@@ -196,7 +204,7 @@ candyd
 [Download link](https://www.pouet.net/prod.php?which=117)<br>
 Recommended config: 400k cycles, GUS
 
-Good performance-intensive 3D demo that uses a 640x480 70 Hz VESA mode. 
+Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
 
 ```ini
 [cpu]
