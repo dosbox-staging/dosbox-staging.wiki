@@ -198,7 +198,7 @@ Uses the 640x480 @ 60 Hz Voodoo mode.
 _Recommended config: 400k cycles, GUS_<br>
 [Download link](https://www.pouet.net/prod.php?which=11)
 
-Good performance-intensive late 90s 3D demo that uses a 640x480 @ 70 Hz VESA
+Good performance-intensive late 90s 3D demo that uses a 640x480 @ 70.007 Hz VESA
 mode. 
 
 ```ini
@@ -222,7 +222,7 @@ candyd
 _Recommended config: 400k cycles, GUS_<br>
 [Download link](https://www.pouet.net/prod.php?which=117)
 
-Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
+Good performance-intensive 3D demo that uses a 640x480 @ 70.007 Hz VESA mode. 
 
 ```ini
 [cpu]
