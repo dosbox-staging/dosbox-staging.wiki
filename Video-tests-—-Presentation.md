@@ -42,7 +42,6 @@ good too, but there's a bit more judder in windowed mode compared to Windows
   - [Show by Majic 12](#show-by-majic-12)
   - [te-2rb by TPOLM](#te-2rb-by-tpolm)
 
----
 
 ## Minimum recommended set of tests
 
@@ -82,7 +81,6 @@ Non-trivial changes _must_ be tested on Windows, macOS, and common Linux desktop
 
 - **Optional:** Repeat the above tests with fixed 50 Hz refresh rate, fixed 120 Hz rate, a custom fixed 80 Hz mode, etc.
 
----
 
 ## 2D games
 
@@ -148,8 +146,6 @@ _Recommended config: 10k cycles, SB Pro_
 Uses a custom 320x199 @ 59.713 Hz mode in-game. Very good smooth scrolling test.
 
 
----
-
 ## 3D games
 
 ### Azrael's Tear
@@ -194,7 +190,6 @@ Uses the 640x480 @ 60 Hz Voodoo mode.
 
 - Do not set `cpu_throttle = on` and do not change the cycles at runtime as that will cause the controls to be stuck.
 
----
 
 ## Demos
 
