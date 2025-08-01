@@ -13,7 +13,11 @@ monitor, forcing the DOS rate to match the host rate is also a good way to at
 least get a feel for how perfect smooth scrolling looks like. If you can
 create a custom 70 Hz mode on your monitor, that's even better. 
 
-We know for certain that on Windows we can achieve stellar, virtually perfect results on Nvidia cards connected to VRR monitors (but only in fullscreen mode; there's a slight judder in windowed mode). The macOS fullscreen results are good too, but there's a bit more judder in windowed mode compared to Windows (this was tested on the same monitor).
+We know for certain that on Windows we can achieve stellar, virtually perfect
+results on Nvidia cards connected to VRR monitors (but only in fullscreen mode;
+there's a slight judder in windowed mode). The macOS fullscreen results are
+good too, but there's a bit more judder in windowed mode compared to Windows
+(this was tested on the same monitor).
 
 ## Table of contents
 
@@ -91,7 +95,7 @@ Uses a custom 320x240 @ 59.713 Hz mode in-game and smooth scrolling.
 
 ### Jazz Jackrabbit
 
-Recommended config: 25k cycles, GUS
+_Recommended config: 25k cycles, GUS_
 
 Uses a custom 320x199 @ 59.713 Hz mode in-game. The game has both smooth-scrolling 2D and 3D parts.
 
@@ -105,9 +109,9 @@ TODO
 
 ### Pinball Dreams
 
-Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality
+_Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality_
 
-Uses the standard 320x200 @ 70 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
+Uses the standard 320x200 @ 70.086 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
 
 
 ### Pinball Illusions
@@ -117,16 +121,16 @@ TODO
 
 ### Prehistorik 2
 
-Recommended config: 10k cycles, GUS
+_Recommended config: 10k cycles, GUS_
 
-Uses the standard 320x200 @ 70 Hz VGA mode. There is a big image scrolling from left to right when starting a new game; that should be perfectly smooth. Note it jumps a bit around at lower cycles settings, so use 10k
+Uses the standard 320x200 @ 70.086 Hz VGA mode. There is a big image scrolling from left to right when starting a new game; that should be perfectly smooth. Note it jumps a bit around at lower cycles settings, so use 10k
 
 The actual game is designed to run at a low FPS, probably ~17.5 Hz, so in-game scrolling isn't supposed to be smooth at all.
 
 
 ### Superfrog
 
-Recommended config: 10k cycles, SB Pro
+_Recommended config: 10k cycles, SB Pro_
 
 TODO
 
@@ -141,7 +145,7 @@ TODO
 
 ### Azrael's Tear
 
-Recommended config: 100k cycles, Sound Canvas + SB 16
+_Recommended config: 100k cycles, Sound Canvas + SB 16_
 
 It's a demanding late 90s 640x480 game that needs 100k cycles or higher to run
 without slowdowns. Good general test with Sound Canvas emulation enabled to
@@ -151,14 +155,14 @@ by missing frames with vsync on fixed 60 Hz displays).
 
 ### Star Wars — Dark Forces
 
-Recommended config: 60k cycles, Sound Canvas + SB 16
+_Recommended config: 60k cycles, Sound Canvas + SB 16_
 
 TODO
 
 
 ### Tomb Raider
 
-Recommended config: 200 cycles, SB 16
+_Recommended config: 200 cycles, SB 16_
 
 TODO
 
@@ -177,8 +181,8 @@ TODO
 
 ### moralhardcandy by blasphemy
 
-[Download link](https://www.pouet.net/prod.php?which=11)<br>
-Recommended config: 400k cycles, GUS
+_Recommended config: 400k cycles, GUS_<br>
+[Download link](https://www.pouet.net/prod.php?which=11)
 
 Good performance-intensive late 90s 3D demo that uses a 640x480 @ 70 Hz VESA
 mode. 
@@ -201,8 +205,8 @@ candyd
 
 ### te-2rb by TPOLM
 
-[Download link](https://www.pouet.net/prod.php?which=117)<br>
-Recommended config: 400k cycles, GUS
+_Recommended config: 400k cycles, GUS_<br>
+[Download link](https://www.pouet.net/prod.php?which=117)
 
 Good performance-intensive 3D demo that uses a 640x480 @ 70 Hz VESA mode. 
 
@@ -221,13 +225,14 @@ demo
 
 ### Show by Majic 12
 
-Recommended config: 10k cycles, GUS
+_Recommended config: 10k cycles, GUS_
+[Download link](https://www.pouet.net/prod.php?which=1158)
 
 The demos does a lot of smooth 2D scrolling and uses some custom video modes:
 
-- 320x240 / 63.317 Hz
-- 320x236 / 63.317 Hz 
-- 320x240 / 59.713 Hz
+- 320x240 @ 63.317 Hz
+- 320x236 @ 63.317 Hz 
+- 320x240 @ 59.713 Hz
 
 The scrolling parts should all look perfectly smooth on VRR displays; the demo
 must have zero unevenness or tearing.
