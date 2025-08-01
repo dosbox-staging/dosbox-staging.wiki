@@ -128,16 +128,19 @@ Uses the standard 320x200 @ 70.086 Hz VGA mode. There is a big image scrolling f
 The actual game is designed to run at a low FPS, probably ~17.5 Hz, so in-game scrolling isn't supposed to be smooth at all.
 
 
+### Return to Zork (RealMagic)
+
+_Recommended config: 25k cycles, SB 16_
+
+Just make sure the game starts up and the RealMagic videos are playing.
+
+
 ### Superfrog
 
 _Recommended config: 10k cycles, SB Pro_
 
-TODO
+Uses a custom 320x199 @ 59.713 Hz mode in-game. Very good 2D smooth-scrolling test.
 
-
-### Zool
-
-TODO
 
 ---
 
