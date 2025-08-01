@@ -90,35 +90,37 @@ Non-trivial changes _must_ be tested on Windows, macOS, and common Linux desktop
 
 _Recommended config: 25k cycles, SB Pro_
 
-Uses a custom 320x240 @ 59.713 Hz mode in-game and smooth scrolling.
+Uses a custom 320x240 @ 59.713 Hz mode in-game. Good vertical smooth scrolling test.
 
 
 ### Jazz Jackrabbit
 
 _Recommended config: 25k cycles, GUS_
 
-Uses a custom 320x199 @ 59.713 Hz mode in-game. The game has both smooth-scrolling 2D and 3D parts.
+Uses a custom 320x199 @ 59.713 Hz mode in-game. The game has both smooth scrolling 2D and 3D parts.
 
 Start a new game or just wait for a few seconds in the main menu for demo mode to start.
 
 
 ### Mario and Luigi
 
-TODO
+_Recommended config: 10k cycles_
+
+Uses a custom 320x191 @ 70.086 Hz VGA mode. Very good horizontal smooth scrolling test because the scrolling speed is low.
 
 
 ### Pinball Dreams
 
 _Recommended config: 10k cycles, SB Pro, SB 16, maximum sound quality_
 
-Uses the standard 320x200 @ 70.086 Hz VGA mode. The intro credits scroller and the actual game are good smooth 2D scrolling tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
+Uses the standard 320x200 @ 70.086 Hz VGA mode. The intro credits scroller and the actual game are good vertical smooth tests. These should appear perfectly smooth on VRR displays or when forcing a custom `dos_rate`. 
 
 
 ### Pinball Illusions
 
 _Recommended config: 25k cycles, GUS_
 
-Uses a custom 320x240 @ 59.713 Hz mode in-game and smooth scrolling.
+Uses a custom 320x240 @ 59.713 Hz mode in-game. Good vertical smooth scrolling test.
 
 Start with `ILLUSIONS O` then select the 320x240 mode.
 
@@ -127,7 +129,7 @@ Start with `ILLUSIONS O` then select the 320x240 mode.
 
 _Recommended config: 10k cycles, GUS_
 
-Uses the standard 320x200 @ 70.086 Hz VGA mode. There is a big image scrolling from left to right when starting a new game; that should be perfectly smooth. Note it jumps a bit around at lower cycles settings, so use 10k
+Uses the standard 320x200 @ 70.086 Hz VGA mode. There is a big image scrolling in horizontally when starting a new game; that should be perfectly smooth. It might flicker a little on lower cycles settings, so make sure to use 10k cycles.
 
 The actual game is designed to run at a low FPS, probably ~17.5 Hz, so in-game scrolling isn't supposed to be smooth at all.
 
@@ -143,7 +145,7 @@ Just make sure the game starts up and the RealMagic videos are playing.
 
 _Recommended config: 10k cycles, SB Pro_
 
-Uses a custom 320x199 @ 59.713 Hz mode in-game. Very good 2D smooth-scrolling test.
+Uses a custom 320x199 @ 59.713 Hz mode in-game. Very good smooth scrolling test.
 
 
 ---
