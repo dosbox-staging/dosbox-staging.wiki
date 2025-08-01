@@ -138,7 +138,7 @@ The actual game is designed to run at a low FPS, probably ~17.5 Hz, so in-game s
 
 _Recommended config: 25k cycles, SB 16_
 
-Just make sure the game starts up and the RealMagic videos are playing.
+Uses the standard 320x200 @ 70.086 Hz VGA mode. Just make sure the game starts up and the RealMagic videos are playing.
 
 
 ### Superfrog
@@ -156,29 +156,43 @@ Uses a custom 320x199 @ 59.713 Hz mode in-game. Very good smooth scrolling test.
 
 _Recommended config: 100k cycles, Sound Canvas + SB 16_
 
-It's a demanding late 90s 640x480 game that needs 100k cycles or higher to run
-without slowdowns. Good general test with Sound Canvas emulation enabled to
-make sure there are no weird hiccups and audio-buffer starving going on (e.g.,
-by missing frames with vsync on fixed 60 Hz displays).
+Uses the 640x480 @ ??? Hz VESA mode. 
+
+- A demanding late 90s game that needs 100k cycles or higher to run
+without slowdowns.
+- Good general test with Sound Canvas emulation enabled to
+make sure there is no audio buffer starvation going on (e.g.,
+by missing frames with vsync enabled on fixed 60 Hz displays).
 
 
 ### Star Wars — Dark Forces
 
 _Recommended config: 60k cycles, Sound Canvas + SB 16_
 
-TODO
+Uses the standard 320x200 @ 70.086 Hz VGA mode.
+
+- Start a new game and keep pressing the left or right cursor key to keep turning around; this will tear a lot without vsync.
+- Make sure the music is not slowing down when there are screen updates with vsync enabled.
 
 
-### Tomb Raider
+### Tomb Raider Gold
 
-_Recommended config: 200 cycles, SB 16_
+_Recommended config: 200k cycles, SB 16_
 
-TODO
+Uses the 640x480 @ 70.007 Hz VESA mode.
+
+- A very demanding late 90s game that needs 200k cycles or higher to run without slowdowns with software rendering.
+- Set `cpu_cycles_protected = 200000` (300k is even better). Do not set `cpu_throttle = on` and do not change the cycles at runtime as that will cause the controls to be stuck.
+- Start a new game then press F1 to switch to 640x480 mode, then F3 a few times to maximise the viewport area.
 
 
-### Tomb Raider (3dfx Voodoo)
+### Tomb Raider Gold (3dfx Voodoo)
 
-TODO
+_Recommended config: 90k cycles, SB 16_
+
+Uses the 640x480 @ 60 Hz Voodoo mode.
+
+- Do not set `cpu_throttle = on` and do not change the cycles at runtime as that will cause the controls to be stuck.
 
 ---
 
