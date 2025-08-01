@@ -88,7 +88,7 @@ Non-trivial changes _must_ be tested on Windows, macOS, and common Linux desktop
 
 ### Epic Pinball
 
-Recommended config: 25k cycles, SB Pro
+_Recommended config: 25k cycles, SB Pro_
 
 Uses a custom 320x240 @ 59.713 Hz mode in-game and smooth scrolling.
 
@@ -175,10 +175,6 @@ TODO
 
 
 ### Tomb Raider (3dfx Voodoo)
-
-TODO
-
-### Quake
 
 TODO
 
