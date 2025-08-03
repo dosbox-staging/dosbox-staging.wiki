@@ -32,7 +32,7 @@ By default Windows 3.x runs batch files in full screen DOS Prompt which is annoy
 
 ## Adding icons for batch files
 
-You've now added `RUN.BAT` to your game directory for example Civilization II which was installed in `C:\CIV2`.
+You've now added `MOUNTER.BAT` to your game directory for example Civilization II which was installed in `C:\CIV2`.
 
 Now we must add the icon for the batch file to game Program Group like this:
 
