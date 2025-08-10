@@ -2006,8 +2006,8 @@ To be able to finish level 40:
 * After pressing `Left-Shift + Alt + B`, you will see the message `Bogus Mode` in the upper lefthand corner of the screen.
 
 ```
-Warps to any level			Left-Shift + Alt + W
-Reloads all Weapons			Left-Shift + Alt + R
+Warps to any level			    Left-Shift + Alt + W
+Reloads all Weapons			    Left-Shift + Alt + R
 Invincibility Toggle			Left-Shift + Alt + I
 Plays current music track		Left-Shift + Alt + P
 Stops current music track		Left-Shift + Alt + S
