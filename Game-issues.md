@@ -2708,7 +2708,7 @@ Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant lo
 
 To use this mapper file:
 
-1. Configure Arena according to [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Preparing-games-to-run-with-batch-files#the-elder-scrolls-arena). If you are not running the GOG release, you can skip this step.
+1. Configure Arena according to [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Running-games-from-batch-files#the-elder-scrolls-arena). If you are not running the GOG release, you can skip this step.
 
 2. In your .bat file, make sure that the `mapperfile` location is specified in the .bat file before running Arena itself:
 
