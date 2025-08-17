@@ -148,7 +148,7 @@ The code execution cannot proceed because VCRUNTIME140_1.dll was not found.
 Reinstalling the program may fix this problem.
 ```
 
-You need to install the latest **64-bit** [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) for Visual Studio (**vc_redist.x64.exe**).
+You need to install the latest **64-bit** [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) for Visual Studio called **`vc_redist.x64.exe`**.
 
 [[Top]]
 
