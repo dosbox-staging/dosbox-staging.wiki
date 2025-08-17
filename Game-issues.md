@@ -1053,6 +1053,8 @@ Note: To configure sound, music, and controls for Exhumed / Powerslave, you must
 
 1. Download the [EX / PS DeHacker](http://ctpax-cheater.losthost.org/htmldocs/pefs/expsdehk.zip) zip file and extract its contents, **excluding the `SOURCES` folder**, to your `powslave` folder.
 
+* Alternative download link: [expsdehk.zip](https://github.com/user-attachments/files/21824473/expsdehk.zip)
+
 2. Open Dosbox-Staging, navigate to your `powslave` folder, and run `EXPSDEHK.EXE`.
 
 3. In `EXPSDEHK.EXE`'s main menu, open the `HACKS SETUP` submenu, and place checkmarks on `Tweak Strafe Buttons Code` and `Fix C Key to Work Properly` by pressing `Enter`.
