@@ -17,26 +17,27 @@ DOSBox forks are sorted into four categories:
   - [DOSee](https://github.com/bengarrett/DOSee) ![](https://img.shields.io/github/commit-activity/y/bengarrett/DOSee?style=social)
   - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
   - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as the backend ![](https://img.shields.io/github/commit-activity/y/MaddTheSane/Boxer?style=social)
+  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social)
   - [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi (Uses DOSBox Staging as of version 2.5)
   - [DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html) - DOSBox-X fork customized for use with DOS applications
   - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - DOSBox-X fork customized for use with WordPerfect
   - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) ![](https://img.shields.io/github/commit-activity/y/DominusExult/buildbot?style=social) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
-  - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
-  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
-  - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
+  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) ([Github](https://github.com/akmed772/dosvax)) ![](https://img.shields.io/github/commit-activity/y/akmed772/dosvax?style=social) - Japanese AX emulation
+  - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) ([Github](https://github.com/nanshiki/DOSVAXJ3) ![](https://img.shields.io/github/commit-activity/y/nanshiki/DOSVAXJ3?style=social), [Github SDL](https://github.com/nanshiki/SDL-IM-plus) ![](https://img.shields.io/github/commit-activity/y/nanshiki/SDL-IM-plus?style=social))- More Japanese systems
   - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)  ![](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
 
 ## Dormant
 
-  - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/dreamlayers/em-dosbox?style=social) - heavily used by Internet Archive
-  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social)
+  - [EM-DOSBox hpvb](https://github.com/hpvb/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/hpvb/em-dosbox?style=social) - fork of dreamlayers EM-DOSBox with [elements from Staging](https://github.com/dreamlayers/em-dosbox/issues/68#issuecomment-2166643128)
+  - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
 
 ## Dead
 
+  - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/dreamlayers/em-dosbox?style=social) - heavily used by Internet Archive, [abandoned](https://github.com/dreamlayers/em-dosbox/issues/68)
   - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port, author contributed similar changes to DOSBox-X as well
