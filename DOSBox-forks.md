@@ -12,27 +12,27 @@ DOSBox forks are sorted into four categories:
   - **[DOSBox Staging](https://www.dosbox-staging.org/) ([GitHub](https://github.com/dosbox-staging/dosbox-staging))** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social)
   - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
   - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
-  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/m/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/), Github mirrors [here](https://github.com/jwilk-mirrors/dosbox) and [here](https://github.com/countingpine/dosbox-svn))
-  - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/m/caiiiycuk/js-dos?style=social)
-  - [DOSee](https://github.com/bengarrett/DOSee) ![](https://img.shields.io/github/commit-activity/m/bengarrett/DOSee?style=social)
-  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/m/realnc/dosbox-core?style=social) - realnc's RetroArch core
-  - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as the backend ![](https://img.shields.io/github/commit-activity/m/MaddTheSane/Boxer?style=social)
+  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/y/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/), Github mirrors [here](https://github.com/jwilk-mirrors/dosbox) and [here](https://github.com/countingpine/dosbox-svn))
+  - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/y/caiiiycuk/js-dos?style=social)
+  - [DOSee](https://github.com/bengarrett/DOSee) ![](https://img.shields.io/github/commit-activity/y/bengarrett/DOSee?style=social)
+  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
+  - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as the backend ![](https://img.shields.io/github/commit-activity/y/MaddTheSane/Boxer?style=social)
   - [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi (Uses DOSBox Staging as of version 2.5)
   - [DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html) - DOSBox-X fork customized for use with DOS applications
   - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - DOSBox-X fork customized for use with WordPerfect
-  - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
+  - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) ![](https://img.shields.io/github/commit-activity/y/DominusExult/buildbot?style=social) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
   - [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
   - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) - Japanese AX emulation
   - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) - More Japanese systems
-  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox) - Rewrite in Java
+  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)  ![](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
 
 ## Dormant
 
-  - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive
-  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)
+  - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/dreamlayers/em-dosbox?style=social) - heavily used by Internet Archive
+  - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social)
   - [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
 
 ## Dead
@@ -41,40 +41,40 @@ DOSBox forks are sorted into four categories:
   - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port, author contributed similar changes to DOSBox-X as well
   - [DOSBox Staging - Pyra Port](https://pyra-handheld.com/repo/apps/38)
-  - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
-  - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
+  - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))  ![](https://img.shields.io/github/commit-activity/y/tomas/em-dosbox?style=social)
+  - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) ![](https://img.shields.io/github/commit-activity/y/jrdennisoss/dosboxrm?style=social) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
   - [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html)); no source code, no releases since 2019
-  - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging)
-  - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect)
-  - [duganchen/dosbox](https://github.com/duganchen/dosbox)
-  - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) - custom CRT shader
-  - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) - iOS port
+  - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging) ![](https://img.shields.io/github/commit-activity/y/BasFaggingerAuer/dosbox-staging?style=social)
+  - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect) ![](https://img.shields.io/github/commit-activity/y/bladeSk/DOSBox-pixel-perfect?style=social)
+  - [duganchen/dosbox](https://github.com/duganchen/dosbox) ![](https://img.shields.io/github/commit-activity/y/duganchen/dosbox?style=social)
+  - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
+  - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) ![](https://img.shields.io/github/commit-activity/y/litchie/dospad?style=social) - iOS port
   - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
   - [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
   - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
   - PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
-  - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
-  - [DOSBox Wii](https://github.com/dborth/dosbox-wii) - Nintendo Wii port
-  - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) - Maintenance fork, updated against SVN r-4301
+  - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) ![](https://img.shields.io/github/commit-activity/y/pierrelouys/dosbox_psp?style=social) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
+  - [DOSBox Wii](https://github.com/dborth/dosbox-wii) ![](https://img.shields.io/github/commit-activity/y/dborth/dosbox-wii?style=social) - Nintendo Wii port
+  - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) ![](https://img.shields.io/github/commit-activity/y/retro100/dosbox-wii?style=social) - Maintenance fork, updated against SVN r-4301
   - [Boxer](http://boxerapp.com/)
-  - [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) - port implementing OpenGL ES (!)
+  - [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) ![](https://img.shields.io/github/commit-activity/y/aqualung99/dosbox-0.74-ES?style=social) - port implementing OpenGL ES (!)
   - DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X and DOSBox Staging
   - [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
-  - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
+  - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) ![](https://img.shields.io/github/commit-activity/y/ykhwong/dosbox-svn-daum?style=social) - very notable fork
   - MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
   - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
   - [UBER BUILD](http://www.vogons.org/viewtopic.php?p=193022#193022)
   - [Naclbox](http://www.naclbox.com/) ([patch series](http://www.naclbox.com/about/thestart))
-  - [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) - SDL2 + some additional Android work
+  - [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) ![](https://img.shields.io/github/commit-activity/y/meesokim/dosbox-sdl2?style=social) - SDL2 + some additional Android work
   - [gulikoza's build](http://www.si-gamer.net/gulikoza/) - source of Voodoo patch
-  - [waltervn/dosbox](https://github.com/waltervn/dosbox) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
-  - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
+  - [waltervn/dosbox](https://github.com/waltervn/dosbox) ![](https://img.shields.io/github/commit-activity/y/waltervn/dosbox?style=social) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps) ![](https://img.shields.io/github/commit-activity/y/waltervn/opl3_fpga-apps?style=social), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga) ![](https://img.shields.io/github/commit-activity/y/gtaylormb/opl3_fpga?style=social)
+  - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) ![](https://img.shields.io/github/commit-activity/y/lab313ru/idados_dosbox?style=social) "idados debugger plugin"
   - [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
   - [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
   - [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
-  - [gururise/dosbox](https://github.com/gururise/dosbox) - source dump of DosBox Turbo
+  - [gururise/dosbox](https://github.com/gururise/dosbox) ![](https://img.shields.io/github/commit-activity/y/gururise/dosbox?style=social) - source dump of DosBox Turbo
   - [aDOSBox](https://code.google.com/archive/p/adosbox/) - Android port
   - [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
   - [DOSBOXDC](http://gpf.dcemu.co.uk/dcdoxbox.shtml) - Sega Dreamcast port
@@ -87,7 +87,7 @@ DOSBox forks are sorted into four categories:
   - DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
   - DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
-  - [DebugDOSBox](https://github.com/Patedam/DebugDosBox) - build that replaces the debugger UI using the ImGui framework and gl3w. 
+  - [DebugDOSBox](https://github.com/Patedam/DebugDosBox) ![](https://img.shields.io/github/commit-activity/y/Patedam/DebugDosBox?style=social) - build that replaces the debugger UI using the ImGui framework and gl3w. 
   - [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
 
 ## No status
