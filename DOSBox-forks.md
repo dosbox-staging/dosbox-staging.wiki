@@ -39,7 +39,7 @@ DOSBox forks are sorted into four categories:
 
   - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
   - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
-  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port
+  - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port, author contributed similar changes to DOSBox-X as well
   - [DOSBox Staging - Pyra Port](https://pyra-handheld.com/repo/apps/38)
   - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))
   - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
