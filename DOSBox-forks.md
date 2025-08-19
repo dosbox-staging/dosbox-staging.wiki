@@ -9,24 +9,26 @@ DOSBox forks are sorted into four categories:
 
 ## Active
 
-  - **[DOSBox Staging](https://www.dosbox-staging.org/) ([GitHub](https://github.com/dosbox-staging/dosbox-staging))** ![](https://img.shields.io/github/commit-activity/m/dosbox-staging/dosbox-staging?style=social)
-  - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/m/joncampbell123/dosbox-x?style=social)
-  - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/m/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
-  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/y/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/), Github mirrors [here](https://github.com/jwilk-mirrors/dosbox) and [here](https://github.com/countingpine/dosbox-svn))
+  - **[DOSBox Staging](https://www.dosbox-staging.org/) ([GitHub](https://github.com/dosbox-staging/dosbox-staging))** ![](https://img.shields.io/github/commit-activity/y/dosbox-staging/dosbox-staging?style=social)
+  - [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![](https://img.shields.io/github/commit-activity/y/joncampbell123/dosbox-x?style=social)
+  - [DOSBox Pure](https://github.com/schellingb/dosbox-pure) ![](https://img.shields.io/github/commit-activity/y/schellingb/dosbox-pure?style=social) - schellingb's RetroArch core
   - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/y/caiiiycuk/js-dos?style=social)
+  - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) ([Github](https://github.com/nanshiki/DOSVAXJ3) ![](https://img.shields.io/github/commit-activity/y/nanshiki/DOSVAXJ3?style=social), [Github SDL](https://github.com/nanshiki/SDL-IM-plus) ![](https://img.shields.io/github/commit-activity/y/nanshiki/SDL-IM-plus?style=social))- Japanese systems
+  - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) ![](https://img.shields.io/github/commit-activity/y/DominusExult/buildbot?style=social) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
   - [DOSee](https://github.com/bengarrett/DOSee) ![](https://img.shields.io/github/commit-activity/y/bengarrett/DOSee?style=social)
-  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
+  - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) ![](https://img.shields.io/github/commit-activity/y/litchie/dospad?style=social) - iOS port
+  - [DOSBox Wii](https://github.com/dborth/dosbox-wii) ![](https://img.shields.io/github/commit-activity/y/dborth/dosbox-wii?style=social) - Nintendo Wii port
+  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) ([Github](https://github.com/akmed772/dosvax)) ![](https://img.shields.io/github/commit-activity/y/akmed772/dosvax?style=social) - Japanese AX emulation
+  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)  ![](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
   - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) - uses DOSBox Staging as the backend ![](https://img.shields.io/github/commit-activity/y/MaddTheSane/Boxer?style=social)
+  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
+  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/y/jwilk-mirrors/dosbox?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/), Github mirrors [here](https://github.com/jwilk-mirrors/dosbox) and [here](https://github.com/countingpine/dosbox-svn))
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social)
   - [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi (Uses DOSBox Staging as of version 2.5)
   - [DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html) - DOSBox-X fork customized for use with DOS applications
   - [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html) - DOSBox-X fork customized for use with WordPerfect
-  - [unnamed Dominus' snapshot](https://github.com/DominusExult/buildbot) ![](https://img.shields.io/github/commit-activity/y/DominusExult/buildbot?style=social) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
   - [dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched) - PPA + many patches
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
-  - [DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) ([Github](https://github.com/akmed772/dosvax)) ![](https://img.shields.io/github/commit-activity/y/akmed772/dosvax?style=social) - Japanese AX emulation
-  - [DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) ([Github](https://github.com/nanshiki/DOSVAXJ3) ![](https://img.shields.io/github/commit-activity/y/nanshiki/DOSVAXJ3?style=social), [Github SDL](https://github.com/nanshiki/SDL-IM-plus) ![](https://img.shields.io/github/commit-activity/y/nanshiki/SDL-IM-plus?style=social))- More Japanese systems
-  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)  ![](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
 
 ## Dormant
@@ -50,14 +52,12 @@ DOSBox forks are sorted into four categories:
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect) ![](https://img.shields.io/github/commit-activity/y/bladeSk/DOSBox-pixel-perfect?style=social)
   - [duganchen/dosbox](https://github.com/duganchen/dosbox) ![](https://img.shields.io/github/commit-activity/y/duganchen/dosbox?style=social)
   - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
-  - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) ![](https://img.shields.io/github/commit-activity/y/litchie/dospad?style=social) - iOS port
   - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
   - [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
   - [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
   - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
   - PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
   - [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) ![](https://img.shields.io/github/commit-activity/y/pierrelouys/dosbox_psp?style=social) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
-  - [DOSBox Wii](https://github.com/dborth/dosbox-wii) ![](https://img.shields.io/github/commit-activity/y/dborth/dosbox-wii?style=social) - Nintendo Wii port
   - [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) ![](https://img.shields.io/github/commit-activity/y/retro100/dosbox-wii?style=social) - Maintenance fork, updated against SVN r-4301
   - [Boxer](http://boxerapp.com/)
   - [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) ![](https://img.shields.io/github/commit-activity/y/aqualung99/dosbox-0.74-ES?style=social) - port implementing OpenGL ES (!)
