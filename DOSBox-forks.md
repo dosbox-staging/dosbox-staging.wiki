@@ -75,10 +75,10 @@ DOSBox forks are sorted into four categories:
   - [waltervn/dosbox](https://github.com/waltervn/dosbox) ![](https://img.shields.io/github/commit-activity/y/waltervn/dosbox?style=social) - `opl3fpga` support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps) ![](https://img.shields.io/github/commit-activity/y/waltervn/opl3_fpga-apps?style=social), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga) ![](https://img.shields.io/github/commit-activity/y/gtaylormb/opl3_fpga?style=social)
   - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) ![](https://img.shields.io/github/commit-activity/y/lab313ru/idados_dosbox?style=social) "idados debugger plugin"
   - [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
-  - [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
+  - [AnDOSBox](http://sites.google.com/site/andosbox/) ([Play Store archive link](https://web.archive.org/web/20250119025915/https://play.google.com/store/apps/details?id=com.locnet.dosbox)) - Android port - ver. 0.74, v1.2.8, 2012-10-18
   - DosBox Turbo ([archive link](https://web.archive.org/web/20210723151227/http://dosboxturbo.priorityencoding.com/), [Play Store archive link](https://web.archive.org/web/20240731013215/https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
   - [gururise/dosbox](https://github.com/gururise/dosbox) ![](https://img.shields.io/github/commit-activity/y/gururise/dosbox?style=social) - source dump of DosBox Turbo
-  - [aDOSBox](https://code.google.com/archive/p/adosbox/) - Android port
+  - [aDOSBox](https://code.google.com/archive/p/adosbox/) ([Play Store archive link](https://web.archive.org/web/20161119032145/https://play.google.com/store/apps/details?id=org.hystudio.android.dosbox)) - Android port
   - [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
   - [DOSBOXDC](http://gpf.dcemu.co.uk/dcdoxbox.shtml) - Sega Dreamcast port
   - [Symbian DOSBox](http://sourceforge.net/projects/s60dosbox/) - Symbian port
@@ -92,6 +92,7 @@ DOSBox forks are sorted into four categories:
   - DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
   - [DebugDOSBox](https://github.com/Patedam/DebugDosBox) ![](https://img.shields.io/github/commit-activity/y/Patedam/DebugDosBox?style=social) - build that replaces the debugger UI using the ImGui framework and gl3w. 
   - Ldosbox for Android ([dead link](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US)) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
+  - DOSBox 0.70 optimized for PXA270(iwmmxt) ([archive link](https://web.archive.org/web/20141215235753/http://www.oesf.org/forum/index.php?s=1dec7dd003587d385fbec45efb1ffbaa&showtopic=18415&st=270&p=156742&))
 
 ## No status
 
