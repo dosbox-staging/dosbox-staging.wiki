@@ -84,6 +84,7 @@
   - [Lemmings (1991)](#lemmings-1991)
   - [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
   - [Lode Runner: The Legend Returns](#lode-runner-the-legend-returns)
+  - [MechWarrior 1](#mechwarrior-1)
   - [Might and Magic: World of Xeen](#might-and-magic-world-of-xeen)
   - [Mortal Kombat 3](#mortal-kombat-3)
   - [Mortal Kombat Trilogy](#mortal-kombat-trilogy)
@@ -1871,6 +1872,16 @@ For original Dosbox 0.74-3, you must use `Bios = 732` and `Boot = 0` instead.
 2. Type `setsound.bat` and press `Enter`.
 
 [[Top]]
+
+---
+
+## MechWarrior 1
+
+### Fixing MechWarrior 1 going straight to the victory screen after starting a mission
+
+To fix the issue where after starting a mission, Mechwarrior plays the intro and goes straight to the victory screen without any gameplay, run Mechwarrior 1 with the following command:
+
+`loadfix MW.EXE`
 
 ---
 
