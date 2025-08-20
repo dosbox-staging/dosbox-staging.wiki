@@ -31,6 +31,9 @@ DOSBox forks are sorted into four categories:
   - [vDos](https://www.vdos.info/) - versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
   - [DOSBox Staging Rendition](https://sourceforge.net/projects/dosbox-staging-rendition/) (together with [DosClient](https://sourceforge.net/projects/dosbox-rendition/) and [RReady](https://sourceforge.net/projects/rready-speedy3d-for-dosbox/)) - fork supporting Speedy3D and RRedline APIs ([discussion](https://github.com/dosbox-staging/dosbox-staging/discussions/3156))
+  - [DOSBOX-CRT](https://mattiasgustavsson.itch.io/dosbox-crt) ([Github](https://github.com/mattiasgustavsson/dosbox-crt)) ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
+  - [DOSBOX-CRT-WIDESCREEN](https://nukekangaroo.itch.io/dosbox-crt-widescreen) - widescreen version of DOSBOX-CRT
+  - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
 
 ## Dormant
 
@@ -42,9 +45,8 @@ DOSBox forks are sorted into four categories:
 
   - [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/dreamlayers/em-dosbox?style=social) - heavily used by Internet Archive, [abandoned](https://github.com/dreamlayers/em-dosbox/issues/68)
   - [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
-  - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port, author contributed similar changes to DOSBox-X as well
-  - [DOSBox Staging - Pyra Port](https://pyra-handheld.com/repo/apps/38)
+  - DOSBox Staging - Pyra Port ([dead link](https://pyra-handheld.com/repo/apps/38))
   - [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox))  ![](https://img.shields.io/github/commit-activity/y/tomas/em-dosbox?style=social)
   - [dosboxrm](https://github.com/jrdennisoss/dosboxrm) ![](https://img.shields.io/github/commit-activity/y/jrdennisoss/dosboxrm?style=social) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
   - [vDosPlus](http://www.vdosplus.org/) - maintainer shifted development to DOSBox-X and DOSBox Staging
@@ -52,9 +54,8 @@ DOSBox forks are sorted into four categories:
   - [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging) ![](https://img.shields.io/github/commit-activity/y/BasFaggingerAuer/dosbox-staging?style=social)
   - [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect) ![](https://img.shields.io/github/commit-activity/y/bladeSk/DOSBox-pixel-perfect?style=social)
   - [duganchen/dosbox](https://github.com/duganchen/dosbox) ![](https://img.shields.io/github/commit-activity/y/duganchen/dosbox?style=social)
-  - [DOSBOX-CRT](https://github.com/mattiasgustavsson/dosbox-crt) ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
   - [DOSBox-X Emscripten](https://github.com/yksoft1/dosbox-x-vanilla-sdl/tree/emscripten)
-  - [DOSBox ECE](https://yesterplay.net/dosboxece/) - patch series
+  - DOSBox ECE ([archive link](https://web.archive.org/web/20240616235522/https://yesterplay.net/dosboxece/), [archive link DE](https://blog.elia.myds.me/?page_id=502)) - patch series
   - [jDosbox](https://sourceforge.net/projects/jdosbox/) - code ported to Java
   - [JsDOSBox](https://sourceforge.net/projects/jsdosbox/) - code ported to JavaScript
   - PSP DOSBox ([archive link](https://web.archive.org/web/20110823232539/http://www.pspdosbox.co.uk/index.php)) - Sony PlayStation Portable port
@@ -63,7 +64,7 @@ DOSBox forks are sorted into four categories:
   - [Boxer](http://boxerapp.com/)
   - [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) ![](https://img.shields.io/github/commit-activity/y/aqualung99/dosbox-0.74-ES?style=social) - port implementing OpenGL ES (!)
   - DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X and DOSBox Staging
-  - [9xbox](https://sourceforge.net/projects/win9xbox/) - seems like vaporware
+  - 9xbox ([archive link](https://web.archive.org/web/20170611212204/https://sourceforge.net/projects/win9xbox/)) - seems like vaporware
   - [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) ![](https://img.shields.io/github/commit-activity/y/ykhwong/dosbox-svn-daum?style=social) - very notable fork
   - MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
   - [Megabuild 6b](https://ucon64.sourceforge.io/#ucon64misc) - MB6 rebased to newer SVN revision
@@ -75,7 +76,7 @@ DOSBox forks are sorted into four categories:
   - [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) ![](https://img.shields.io/github/commit-activity/y/lab313ru/idados_dosbox?style=social) "idados debugger plugin"
   - [DOSXBox](https://www.xbox-hq.com/html/modules.php?name=Xbox_Homebrew&op=view&gid=11) - XBox port
   - [AnDOSBox](http://sites.google.com/site/andosbox/) - Android port - ver. 0.74, v1.2.8, 2012-10-18
-  - [DosBox Turbo](http://dosboxturbo.priorityencoding.com/) ([Play Store](https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
+  - DosBox Turbo ([archive link](https://web.archive.org/web/20210723151227/http://dosboxturbo.priorityencoding.com/), [Play Store archive link](https://web.archive.org/web/20240731013215/https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
   - [gururise/dosbox](https://github.com/gururise/dosbox) ![](https://img.shields.io/github/commit-activity/y/gururise/dosbox?style=social) - source dump of DosBox Turbo
   - [aDOSBox](https://code.google.com/archive/p/adosbox/) - Android port
   - [DOSBox](http://www.slaanesh.net/2013/03/dosbox-074-open-dingux.html) - Dingoo A320 port
@@ -90,7 +91,7 @@ DOSBox forks are sorted into four categories:
   - DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
   - [DebugDOSBox](https://github.com/Patedam/DebugDosBox) ![](https://img.shields.io/github/commit-activity/y/Patedam/DebugDosBox?style=social) - build that replaces the debugger UI using the ImGui framework and gl3w. 
-  - [Ldosbox for Android](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
+  - Ldosbox for Android ([dead link](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US)) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
 
 ## No status
 
