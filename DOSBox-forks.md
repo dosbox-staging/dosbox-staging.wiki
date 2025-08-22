@@ -21,7 +21,7 @@ DOSBox forks are sorted into four categories:
   - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)  ![](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
   - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) ![](https://img.shields.io/github/commit-activity/y/MaddTheSane/Boxer?style=social) - for macOS, uses DOSBox Staging as the backend
   - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
-  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/y/countingpine/dosbox-svn?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/), Github mirrors [here](https://github.com/jwilk-mirrors/dosbox) and [here](https://github.com/countingpine/dosbox-svn))
+  - [DOSBox](https://www.dosbox.com/) ![](https://img.shields.io/github/commit-activity/y/countingpine/dosbox-svn?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/), Github mirrors [here](https://github.com/jwilk-mirrors/dosbox) and [here](https://github.com/countingpine/dosbox-svn), 3rd party [binary builds](http://www.emucr.com/search/label/DOSBox))
   - [MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals) ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social) - DOSBox with special features and patches like ECE
   - [DOSBOX-CRT](https://mattiasgustavsson.itch.io/dosbox-crt) ([Github](https://github.com/mattiasgustavsson/dosbox-crt)) ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
   - [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi (Uses DOSBox Staging as of version 2.5)
@@ -86,13 +86,15 @@ DOSBox forks are sorted into four categories:
   - [DosBox for GP2x Wiz](http://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,72,198) - GP2X Wiz port
   - [Dosbox for GP2x Caanoo](http://dl.openhandhelds.org/cgi-bin/caanoo.cgi?0,0,0,0,72,826) - GP2x Caanoo port
   - DOSBox PPC ([archive link](https://web.archive.org/web/20120426082603/http://n0p.8bit.fm/?DOSBox_PPC)) - PocketPC - Windows Mobile 2003 port
-  - DosBox-Addons ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
+  - DosBox-Addons Moe ([archive link](https://web.archive.org/web/20080321070350/http://garni.ch/dosbox/)) - patches + Linux build; author managed to upstream some changes
   - DosBox 0.61 w/MT-32 Combined Source ([archive link](https://web.archive.org/web/20110707172314/http://www.artworxinn.com/alex/downloads.htm)) - build supporting MT-32 emulation; probably a precursor to Munt (?)
   - DOSBox on IRIX ([archive link](https://web.archive.org/web/20110726052218/http://www.spam-filter.de/dosbox/dosbox_on_irix)) - the only known use of MIPS backend?
   - DOSBox with TCP/IP Networking ([archive link](https://web.archive.org/web/20140419132245/http://www.spam-filter.de/dosbox/dosbox_ne2000)) - old Mac OS X build + HAL's NE2K patch
   - [DebugDOSBox](https://github.com/Patedam/DebugDosBox) ![](https://img.shields.io/github/commit-activity/y/Patedam/DebugDosBox?style=social) - build that replaces the debugger UI using the ImGui framework and gl3w. 
   - Ldosbox for Android ([dead link](https://play.google.com/store/apps/details?id=lb.myapp.ldosbox&hl=en&gl=US)) - Android Port - it was updated in 2020, but the author said he probably won't work it further.
   - DOSBox 0.70 optimized for PXA270(iwmmxt) ([archive link](https://web.archive.org/web/20141215235753/http://www.oesf.org/forum/index.php?s=1dec7dd003587d385fbec45efb1ffbaa&showtopic=18415&st=270&p=156742&))
+  - [Zirias](http://www.vogons.org/viewtopic.php?p=186679#186679) - Debian Linux APT packaged version of DOSBox with Glide
+  - rhoenie/Marcus Herbert ([archive link](https://web.archive.org/web/20120625225742/http://www.spam-filter.de/bastelstunde)) - Mac OS X G3, G4, G5, x86, NE2k
 
 ## No status
 
