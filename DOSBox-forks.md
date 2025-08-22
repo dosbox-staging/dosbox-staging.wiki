@@ -34,6 +34,7 @@ DOSBox forks are sorted into four categories:
   - [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
   - [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - [DOSBOX-CRT-WIDESCREEN](https://nukekangaroo.itch.io/dosbox-crt-widescreen) - widescreen version of DOSBOX-CRT
+  - [DOSBox](https://sourceforge.net/projects/irix-programs/) ([discussion](https://www.vogons.org/viewtopic.php?t=105128)) - IRIX port of 0.61 by goon
 
 ## Dormant
 
