@@ -14,8 +14,8 @@
   - [Linux permissions](#linux-permissions)
   - [Nullmodem options](#nullmodem-options)
   - [Nullmodem escape characters](#nullmodem-escape-characters)
-- [See also](#see-also)
 - [TCP/IP](#tcpip)
+- [See also](#see-also)
 
 </details>
 
@@ -277,20 +277,6 @@ The protocol is not formally described and may change in future, but for develop
   * +2 for DTR high (sent with DSR pin)
   * +4 for Line Control Break [todo: when is this used?]
 
-# See also
-
-* [serial port source code](https://github.com/dosbox-staging/dosbox-staging/tree/main/src/hardware/serialport) — dosbox-stage github
-* Device Library: [Simple IO cards](https://www.vogonswiki.com/index.php/IO), [Modems](https://www.vogonswiki.com/index.php/Modem) — Vogons wiki
-
-[serialmain]: https://user-images.githubusercontent.com/48192273/229949871-f15ec85d-58b6-45bc-a4bc-31653a95b564.png
-[serialhost1]: https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png
-[serialhost2]: https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png
-[serialhost3]: https://user-images.githubusercontent.com/48192273/230167217-d247454c-f2a8-4960-a6ec-999322ab4181.png
-[serialclient1]: https://user-images.githubusercontent.com/48192273/230206975-3efe0c83-4689-42ea-82b2-fa98d199f342.png
-[serialclient2]: https://user-images.githubusercontent.com/48192273/230207051-285cb316-af36-453f-b4e5-bcb164163db9.png
-[atf1]: https://user-images.githubusercontent.com/48192273/229958882-48a0a2f0-7bb3-4cbd-9655-c9d7405c5649.png
-[atf2]: https://user-images.githubusercontent.com/48192273/229962538-aa5559e6-a69f-4e8f-84d5-ee9708969cbb.png
-
 # TCP/IP
 
 1. Open `dosbox-staging.conf` and verify that the setting `ne2000` in the `[ethernet]` section is set to `true`. 
@@ -326,3 +312,17 @@ dhcp.exe
 * [Portforward.com: How do I configure port forwarding on my router?](https://portforward.com/how-to-port-forward/)
 
 * [Portforward.com: Port forwarding instructions for specific routers sorted by manufacturer](https://portforward.com/router.htm)
+
+# See also
+
+* [serial port source code](https://github.com/dosbox-staging/dosbox-staging/tree/main/src/hardware/serialport) — dosbox-stage github
+* Device Library: [Simple IO cards](https://www.vogonswiki.com/index.php/IO), [Modems](https://www.vogonswiki.com/index.php/Modem) — Vogons wiki
+
+[serialmain]: https://user-images.githubusercontent.com/48192273/229949871-f15ec85d-58b6-45bc-a4bc-31653a95b564.png
+[serialhost1]: https://user-images.githubusercontent.com/48192273/229955817-ff762c89-a026-45bb-a628-ad60d391621c.png
+[serialhost2]: https://user-images.githubusercontent.com/48192273/229955825-f70a693b-40ed-4d46-8972-815fa7e5ca87.png
+[serialhost3]: https://user-images.githubusercontent.com/48192273/230167217-d247454c-f2a8-4960-a6ec-999322ab4181.png
+[serialclient1]: https://user-images.githubusercontent.com/48192273/230206975-3efe0c83-4689-42ea-82b2-fa98d199f342.png
+[serialclient2]: https://user-images.githubusercontent.com/48192273/230207051-285cb316-af36-453f-b4e5-bcb164163db9.png
+[atf1]: https://user-images.githubusercontent.com/48192273/229958882-48a0a2f0-7bb3-4cbd-9655-c9d7405c5649.png
+[atf2]: https://user-images.githubusercontent.com/48192273/229962538-aa5559e6-a69f-4e8f-84d5-ee9708969cbb.png
