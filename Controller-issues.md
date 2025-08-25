@@ -14,6 +14,7 @@
 - [Eric the Unready](#eric-the-unready)
 - [FastTracker II](#fasttracker-ii)
 - [Knights of Xentar](#knights-of-xentar)
+- [Lemmings 2: The Tribes](#lemmings-2-the-tribes)
 - [Mega Man 1 (DOS Game)](#mega-man-1-dos-game)
 - [Mega Man 3 (DOS Game)](#mega-man-3-dos-game)
 - [Might & Magic 4-5, World of Xeen](#might--magic-4-5-world-of-xeen)
@@ -123,6 +124,18 @@ sensitivity = 50, 100
 ```
 
 [[Top]]
+
+---
+
+### Lemmings 2: The Tribes
+
+To quit to DOS from in-game:
+
+1. While playing any level, double-click on the `Nuke` icon (the icon that looks like an explosion) to kill all the Lemmings.
+
+2. On the next screen, single-click on the `Menu` icon. 
+
+3. You will then return to the Main Menu where you can single-click the `Exit` button to quit to DOS.
 
 ---
 
