@@ -10,6 +10,7 @@
 
 - [Azrael's Tear](#azraels-tear)
 - [Bedlam](#bedlam)
+- [Chip's Challenge](#chips-challenge)
 - [Eric the Unready](#eric-the-unready)
 - [FastTracker II](#fasttracker-ii)
 - [Knights of Xentar](#knights-of-xentar)
@@ -80,6 +81,13 @@ The mouse pointer movement becomes very laggy and "sticky" when using a cycles s
 [cpu]
 cycles = fixed 10000
 ```
+
+[[Top]]
+
+---
+### Chip's Challenge
+
+In order to reach the prompt to quit to DOS, you must press the `CTRL` and `X` keys simultaneously **twice**.
 
 [[Top]]
 
