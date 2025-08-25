@@ -137,6 +137,8 @@ To quit to DOS from in-game:
 
 3. You will then return to the Main Menu where you can single-click the `Exit` button to quit to DOS.
 
+[[Top]]
+
 ---
 
 ### Mega Man 1 (DOS Game)
