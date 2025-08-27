@@ -18,6 +18,7 @@
   - [How do I use a custom .conf file specifically configured for one game?](#how-do-i-use-a-custom-conf-file-specifically-configured-for-one-game)
   - [How is `[autoexec]` handled when using multiple config files?](#how-is-autoexec-handled-when-using-multiple-config-files)
   - [Update the global config file](#update-the-global-config-file)
+  - [How do I mount a network share in Dosbox?](#how-do-i-mount-a-network-share-in-dosbox)
   - [How Do I Adjust Mouse Sensitivity?](#how-do-i-adjust-mouse-sensitivity)
   - [How Do I Enable Raw Mouse Input?](#how-do-i-enable-raw-mouse-input)
   - [Special Keys](#special-keys)
@@ -272,6 +273,54 @@ You have to run DOSBox Staging first then type in the following command:
 ```console
 C:\>config -wc
 ```
+
+### How do I mount a network share in Dosbox?
+
+#### Windows
+
+1. Open `dosbox-staging.conf` in a text editor.
+
+2. Go to the `[autoexec]` section.
+
+3. Add the line `mount c //PC-NAME/foldernamehere/dosgames/`.
+
+* Important: You cannot mount the first directory, in this case `foldernamehere`. You have to use a subdirectory of `foldernamehere`, in this case `dosgames`. Additionally, the trailing slash `/`  after `dosgames` is **mandatory** or the mount will not complete successfully.
+
+* Replace **//PC-NAME/foldernamehere/dosgames/** with the specific network share path you want to use on your system.
+
+4. Add `c:` to the next line.
+
+5. Save and close `dosbox-staging.conf`.
+
+6. Open Dosbox-Staging and you will be in your mounted C drive.
+
+#### Linux - SAMBA network shares
+
+* Important: Verify that `cifs-utils` or a similarly named equivalent package for your Linux OS is installed before following the steps below:
+
+1. Create your mount point: `sudo mkdir /mnt/samba_share`
+
+2. Mount the SAMBA share: `sudo mount -t cifs //server_ip/share_name /mnt/samba_share`
+
+* If you instead want a persistent mount that survives reboots, open `/etc/fstab` in a text editor, add the following line, and save the file: 
+
+* `//server_ip/share_name /mnt/samba_share cifs defaults 0 0`.
+
+* You will then need to open Bash and run `sudo mount -a` to mount the share immediately.
+
+3. Open `dosbox-staging.conf` in a text editor.
+
+4. Go to the `[autoexec]` section.
+
+5. Add the line `mount c /mnt/samba_share`. 
+
+6. Add `c:` to the next line.
+
+7. Save and close `dosbox-staging.conf`.
+
+8. Open Dosbox-Staging and you will be in your mounted C drive.
+
+* Alternatively, if you also want to use passwords for your Linux-mounted SAMBA shares, read [this page](https://linuxvox.com/blog/mount-samba-share-linux/#common_%20practices) accordingly.
 
 ### How Do I Adjust Mouse Sensitivity?
 
