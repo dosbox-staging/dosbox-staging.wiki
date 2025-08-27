@@ -296,7 +296,7 @@ C:\>config -wc
 
 #### Linux - SAMBA network shares
 
-* Important: Verify that `cifs-utils` or a similarly named equivalent package for your Linux OS is installed before following the steps below:
+* Important: Verify that `cifs-utils` or a similarly named equivalent package for your Linux distro is installed before following the steps below:
 
 1. Create your mount point: `sudo mkdir /mnt/samba_share`
 
