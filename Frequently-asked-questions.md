@@ -304,7 +304,7 @@ C:\>config -wc
 
 * If you instead want a persistent mount that survives reboots, open `/etc/fstab` in a text editor, add the following line, and save the file: 
 
-* `//server_ip/share_name /mnt/samba_share cifs defaults 0 0`.
+* `//server_ip/share_name /mnt/samba_share cifs defaults 0 0`
 
 * You will then need to open Bash and run `sudo mount -a` to mount the share immediately.
 
