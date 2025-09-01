@@ -157,6 +157,7 @@ The following third-party applications are also recommended:
 - Adobe Acrobat Reader **3.01**: to read PDF files (often games include a manual in that format on the disk).
 - Windows for Workgroups Accessory Files (`WFWADD.EXE` file): some legacy accessories, includes Reversi.
 - Adobe Type Manager **3.02** (ATM)
+- Intel INDEO Codec **4.1** : Audio and video codecs used by some programs
 
 [[Top]]
 
