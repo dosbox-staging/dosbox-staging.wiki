@@ -49,7 +49,7 @@ The recommended version of Windows to run with DOSBox Staging is **Windows for W
 ---
 # Installation
 
-Installing Windows 3.1 is a quick and easy task nowadays. It was definitely not the case back when the Operating System came out. There are plenty of excellent guides online to proceed with a clean installation (eg. from [DOSBox-X] and [Dominus']). Therefore we will not reinvent the wheel and assume the reader followed the naming conventions and directories structure described in [Get Started].
+Installing Windows 3.1 is a quick and easy task nowadays. It was definitely not the case back when the Operating System came out. There are plenty of excellent guides online to proceed with a clean installation (e.g., from [DOSBox-X] and [Dominus']). Therefore we will not reinvent the wheel and assume the reader followed the naming conventions and directories structure described in [Get Started].
 
 The most important is to keep Windows in its own folder to not mix things up with your other existing DOS environment. It will be much easier to reinstall the OS should something go wrong (disclaimer: it will).
 
@@ -126,7 +126,7 @@ EXIT
 
 ![win31-desktop]
 
-**Pro-tip**: you can add `:` after the `WIN` command (eg. `WIN :`). **This will not display the Windows logo on startup, speeding things up a bit.**
+**Pro-tip**: you can add `:` after the `WIN` command (e.g., `WIN :`). **This will not display the Windows logo on startup, speeding things up a bit.**
 
 [[Top]]
 
@@ -143,7 +143,7 @@ The following official updates are recommended:
 
 ## Windows Add-ons
 
-A subset of applications and games for Windows 3.1 require one or more of the following add-ons. Programs that require these add-ons, typically bundle them, but those bundled versions are often outdated. As such it is recommended to install them yourself. The latest versions compatible with WIndows 3.1 are listed below.
+A subset of applications and games for Windows 3.1 require one or more of the following add-ons. Programs that require these add-ons, typically bundle them, but those bundled versions are often outdated. As such it is recommended to install them yourself. The latest versions compatible with Windows 3.1 are listed below.
 
 Search for the files online, they are easy to find (also in your preferred locale/language).
 
@@ -152,12 +152,12 @@ Search for the files online, they are easy to find (also in your preferred local
 - Win32s **1.30c** (`WIN32S.ZIP` file): allows for running 32-bit applications, includes FreeCell.
 - WinG API **1.0** (`WING.ZIP` file): API required by many games and some applications.
 
-The following third-party applications are also recommended:
+The following third-party applications may also be needed in certain cases:
 
 - Adobe Acrobat Reader **3.01**: to read PDF files (often games include a manual in that format on the disk).
 - Windows for Workgroups Accessory Files (`WFWADD.EXE` file): some legacy accessories, includes Reversi.
-- Adobe Type Manager **3.02** (ATM)
-- Intel INDEO Codec **4.1** : Audio and video codecs used by some programs
+- Adobe Type Manager **3.02** (ATM): Adobe PostScript Type 1 Font manager
+- Intel INDEO **4.1** : Audio and video codecs needed by some programs
 
 [[Top]]
 
@@ -447,7 +447,7 @@ It is also possible to use the [A4 Tech 3D Mouse driver](https://archive.org/det
 ---
 # Gaming
 
-Even if there are not that many [games for Windows 3.1] compared to the gigantic MS-DOS library, some still deserve a look though like Bad Mojo, Bermuda Syndrome, Daedalus Encounter or Indiana Jones Desktop Adventures to name a few. Configuring games to run on Windows 3.1 is no difficult task. It just requires patience and some extra softwares. 
+Even if there are not that many [games for Windows 3.1] compared to the gigantic MS-DOS library, some still deserve a look though like Bad Mojo, Bermuda Syndrome, Daedalus Encounter or Indiana Jones Desktop Adventures to name a few. Configuring games to run on Windows 3.1 is no difficult task. It just requires patience and some extra software. 
 
 **This section assumes you have installed the S3 and SB16 recommended drivers as well as all extensions as described in the sections above.**
 
@@ -463,7 +463,7 @@ A few games come with a CD Audio soundtrack (eg. Donald in Cold Shadow). You hav
 * Launch `Control Panel`
 * Open `Drivers`
 * Click `Add`, and select `[MCI] CD Audio`
-* Type the path to your Windows 3.1 installation disks (eg. `C:\INSTALL`)
+* Type the path to your Windows 3.1 installation disks (e.g., `C:\INSTALL`)
 * You get a confirmation notice:
 
 ```
@@ -474,7 +474,7 @@ One CDROM drive was detected. Installation is complete
 
 ## Config file
 
-There is a way to launch a game straight on Windows start and exit to DOS as soon as that game quits. This is especially convenient if you do rely on a frontend to run your games. The following `<mygame.conf>` config file should cover most cases. As usual any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
+There is a way to launch a game straight on Windows start and exit to DOS as soon as that game quits. This is especially convenient if you do rely on a front-end to run your games. The following `<mygame.conf>` config file should cover most cases. As usual any other parameters will be sourced from your global config file ([dosbox-staging.conf]).
 
 ```ini
 [cpu]
