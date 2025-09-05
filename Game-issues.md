@@ -111,6 +111,7 @@
   - [SFPD Homicide](#sfpd-homicide)
   - [SimCity 2000](#simcity-2000)
   - [Skynet / The Terminator: SkyNET](#skynet--the-terminator-skynet)
+  - [Spelljammer: Pirates of Realmspace](#spelljammer-pirates-of-realmspace)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Stargunner](#stargunner)
   - [Supaplex](#supaplex)
@@ -2526,6 +2527,28 @@ Note: **In Dosbox-Staging 0.82 and later**, the `loadfix` command can now be run
 1. Download the [SkyNET Unofficial Patch 2017.zip](https://github.com/user-attachments/files/16029788/SkyNET.Unofficial.Patch.2017.zip). 
 
 2. Extract the patch's files and folders to your SkyNET game folder, overwriting the ones already there. 
+
+---
+
+## Spelljammer: Pirates of Realmspace
+
+### Fixing game crashing whenever certain enemies attack (e.g. Umberhulk or Undead)
+
+Set `sbtype = sb16` in `dosbox-staging.conf`. 
+
+### Fixing game crashing whenever you click `loot` at the end of a battle
+
+1. Open Dosbox-Staging and navigate to your spelljammer game directory.
+
+2. Run `SOUND.EXE`.
+
+3. Hit `7` to change the values to `LAPC music` and `Soundblaster Pro Sound Effects`.
+
+4. Save your settings and exit the sound program.
+
+5. Run Spelljammer as normal.
+
+[[Top]]
 
 ---
 
