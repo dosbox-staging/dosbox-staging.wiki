@@ -100,6 +100,7 @@
   - [Pro Pinball](#pro-pinball)
   - [Quake 1](#quake-1)
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
+  - [Ravenloft: Strahd's Possession](#ravenloft-strahds-possession)
   - [Realms of the Haunting](#realms-of-the-haunting)
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Retribution](#retribution-1994)
@@ -2316,6 +2317,29 @@ cpu_cycles = 2400
 
 ---
 
+## Ravenloft: Strahd's Possession
+
+### Fixing arrows not dealing any damage to enemies
+
+1. Outside of Dosbox-Staging, open your strahd game folder.
+
+2. In the `rloft` subfolder, first make a backup of the file `objects.dat` just in case something goes wrong later. 
+
+3. Open `objects.dat` in a hex editor. 
+
+* If you do not currently have a hex editor installed on your operating system, visit [Hex Editors for Windows](https://superuser.com/questions/14465/hex-editors-for-windows), 
+[Hex Editors for Macs](https://stackoverflow.com/questions/827326/whats-a-good-hex-editor-viewer-for-the-mac), [Hex Editors for Linux](https://www.tecmint.com/best-hex-editors-for-linux/), or [Using Vim as a Hex Editor](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor#2234) accordingly.
+
+4. Navigate to offset `0xEB0` and highlight the hex range `0xEB5 - 0xEBA`.
+
+5. Edit `00 00 00 00 00 00` to `01 06 00 01 06 00`, save your changes, and close the hex editor.
+
+6. Run Strahd's Possession as normal in Dosbox-Staging.
+
+[[Top]]
+
+---
+
 ## Realms of the Haunting
 
 ### Fixing the "Insert Original ROTH-CD" error message
@@ -2331,7 +2355,6 @@ cpu_cycles = 2400
 5. Run `REALMS.BAT`. 
 
 [[Top]]
-
 
 ---
 
