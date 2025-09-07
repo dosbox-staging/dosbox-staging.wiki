@@ -445,6 +445,10 @@ Should you have a black screen instead of the intro video (the sound still plays
 
 **Note**: there's another fix available coded by a user from [old-games.ru](https://www.old-games.ru) named Werta. It's a Windows tool automatically patching a bunch of the game files.
 
+### Fixing Alpha Storm's CD Audio not playing in the opening movie
+
+This issue was fixed with the implementation of seeking in the MSCDEX driver for [Dosbox-Staging 0.81.1](https://www.dosbox-staging.org/releases/release-notes/0.81.1/#implement-seeking-in-mscdex) and beyond.
+
 [[Top]]
 
 ---
