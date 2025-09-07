@@ -2771,7 +2771,7 @@ To use this mapper file:
 
 1. Configure Arena according to [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Running-games-from-batch-files#the-elder-scrolls-arena). If you are not running the GOG release, you can skip this step.
 
-2. In your .bat file, make sure that the `mapperfile` location is specified in the .bat file before running Arena itself:
+2. Create a new .bat file, give it a name like `arenakb.bat`, and make sure that the `mapperfile` location is specified in the new .bat file before running Arena itself:
 
 ```
 mapperfile = path\to\arena.map
@@ -2784,7 +2784,7 @@ exit
 
 * Notes: Adjust your `mapperfile` and `mount` lines to the relevant locations on your system. If you are using an ISO image for Arena's CD-ROM, then use `imgmount` instead of `mount`. Additionally, the `exit` command is specified so that when you eventually quit the game, you can re-start Dosbox at a later time being able to use your keyboard normally.
 
-3. Open Dosbox-Staging and run your Arena .bat file.
+3. Open Dosbox-Staging and run your newly created .bat file, in this case `arenakb.bat`.
 
 If you need to type something in the game with this mod, you will need to hold down `Left-Ctrl` while typing, so keys that were changed will change back to the original. If you want to type capital letters, hold down `Left-Ctrl` and `Shift` simultaneously, then type the specific letter(s) you want to use.
 
