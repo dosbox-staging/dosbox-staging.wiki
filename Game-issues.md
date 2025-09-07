@@ -123,6 +123,7 @@
   - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [Tie Fighter](#tie-fighter)
+  - [Time Warriors](#time-warriors)
   - [Tomb Raider 1](#tomb-raider-1)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Viper (1998)](#viper-1998)
@@ -2896,6 +2897,16 @@ debug mission\b2m4gw.tie < fix.key > fix.out
 ```
 
 Simply get and copy the [`DEBUG.EXE`] utility to your environment as described in the [Utilities] section of the Wiki.
+
+[[Top]]
+
+---
+
+## Time Warriors
+
+### Fixing Time Warrior's CD Audio not playing in the main menu and during gameplay
+
+This issue was fixed with the implementation of seeking in the MSCDEX driver for [Dosbox-Staging 0.81.1](https://www.dosbox-staging.org/releases/release-notes/0.81.1/#implement-seeking-in-mscdex) and beyond.
 
 [[Top]]
 
