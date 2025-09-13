@@ -2994,7 +2994,7 @@ The W.C.A.T mod fixes several game and content bugs for the original Wing Comman
 
 Visit https://alltinker.itch.io/wcat for more information and to download the mod.
 
-Note: The current release is "beta" / "in development", so back up your Wing Commander 1 folder in the event something goes wrong.
+Note: The current release is "beta" / "in development", so back up your Wing Commander 1 folder first in the event something goes wrong.
 
 [[Top]]
 
