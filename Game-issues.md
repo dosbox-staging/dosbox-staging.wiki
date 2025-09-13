@@ -2988,6 +2988,14 @@ Unfortunately, unlike GOG's release of Wing Commander 2, GOG's release of Wing C
 
 3. Replace `a904` with an `r` in both config files then save and close the two files accordingly.
 
+### W.C.A.T. - The Wing Commander AllTinker Overhaul Mod
+
+The W.C.A.T mod fixes several game and content bugs for the original Wing Commander. 
+
+Visit https://alltinker.itch.io/wcat for more information and to download the mod.
+
+Note: The current release is "beta" / "in development", so back up your Wing Commander 1 folder in the event something goes wrong.
+
 [[Top]]
 
 ---
