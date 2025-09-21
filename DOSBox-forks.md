@@ -27,13 +27,13 @@ and two types:
   - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) ![](https://img.shields.io/github/commit-activity/y/MaddTheSane/Boxer?style=social) - for macOS, uses DOSBox Staging as the backend
   - **[DOSBOX-CRT-WIDESCREEN](https://nukekangaroo.itch.io/dosbox-crt-widescreen) ([Github](https://github.com/NukeKangaroo/dosbox-crt-widescreen))** ![](https://img.shields.io/github/commit-activity/y/NukeKangaroo/dosbox-crt-widescreen?style=social) - widescreen version of DOSBOX-CRT
   - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
-  - **[MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)** ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social) - DOSBox with special features and patches like ECE
+  - **[MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)** ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social) - DOSBox with [special features and patches](https://github.com/MartyShepard/DOSBox-Optionals/issues/24) like ECE
   - 2025-05-16 **[DOSBOX-CRT](https://mattiasgustavsson.itch.io/dosbox-crt) ([Github](https://github.com/mattiasgustavsson/dosbox-crt))** ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
   - 2025-04-19 **[DOSBox Staging Rendition](https://sourceforge.net/projects/dosbox-staging-rendition/)** (together with [DosClient](https://sourceforge.net/projects/dosbox-rendition/) and [RReady](https://sourceforge.net/projects/rready-speedy3d-for-dosbox/)) - fork supporting Speedy3D and RRedline APIs ([discussion](https://github.com/dosbox-staging/dosbox-staging/discussions/3156))
-  - 2025-04-04 **[dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched)** - i30817 Personal Package Archive (PPA) + many patches
-  - 2025-07-18 **[DOSBox-X-App](http://www.columbia.edu/~em36/dosboxapp.html)** - a slightly customized version of DOSBox-X, combined with external programs and commands that make it easy to print and create PDFs from DOS applications.
-  - 2025-07-18 [DOSBoxWP](http://www.columbia.edu/~em36/wpdos/dosboxwp.html)/[vDosWP](https://mendelson.org/wpdos/vdoswp.html) - DOSBox-X/vDos forks customized for use with WordPerfect
-  - 2025-05-01 **[vDos](https://www.vdos.info/) ([changelog](https://github.com/joncampbell123/dosbox-x/discussions/5807))** - focuses exclusively on serious end-user programs; versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
+  - 2025-04-04 **[dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched)** - i30817 Personal Package Archive (PPA) of DOSBox + patches for MT-32, >2GB images (for Win95), Glide emulation, GL shaders, scripts 'dosboxmount' and 'copy-on-write-drive' that mount a writeable overlay for read-only directories and show a list of ready to play dosbox conf files from scanning that overlay filesystem for those files.
+  - 2025-07-18 **[DOSBox-X-App](https://mendelson.org/dosboxapp.html)** - a slightly customized version of DOSBox-X, combined with external programs and commands that make it easy to print and create PDFs from DOS applications.
+  - 2025-07-18 [DOSBoxWP](https://mendelson.org/wpdos/dosboxwp.html)/[vDosWP](https://mendelson.org/wpdos/vdoswp.html) - DOSBox-X/vDos forks customized for use with WordPerfect
+  - 2025-05-01 **[vDos](https://www.vdos.info/) ([changelog](https://github.com/joncampbell123/dosbox-x/discussions/5807))** - focuses exclusively on serious end-user programs, printing, clipboard text support, workflow of using DOSBox programs together with regular host apps; versions prior to 2015.11.01 available to download; base source code for newer versions available after making a small donation while some code becomes closed-source with nag screens in networked environments unless registered
   - 2025-08-25 unnamed Dominus' snapshot ([buildbot](https://github.com/DominusExult/buildbot)) - Dominus fixes broken official macOS builds ([.dmg binary](https://www.dropbox.com/s/kbrf5elbcu66kst/Dosbox-Snapshot.dmg?dl=1))
   - 2025-01-09 [Dosbian](https://cmaiolino.wordpress.com/dosbian/) - DOSBox made into a Linux distro for Raspberry Pi (Uses DOSBox Staging as of version 2.5)
   - 2025-08-22 [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
@@ -44,7 +44,7 @@ and two types:
 
   - 2024-06-13 [EM-DOSBox hpvb](https://github.com/hpvb/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/hpvb/em-dosbox?style=social) - fork of dreamlayers EM-DOSBox with [elements from Staging](https://github.com/dreamlayers/em-dosbox/issues/68#issuecomment-2166643128)
   - 2024-07-16 [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
-  - 2024-07-02 [Win31DOSBox](http://www.columbia.edu/~em36/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
+  - 2024-07-02 [Win31DOSBox](https://mendelson.org/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
 
 ## Dead
 
