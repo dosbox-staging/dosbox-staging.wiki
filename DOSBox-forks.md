@@ -27,7 +27,7 @@ and two types:
   - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) ![](https://img.shields.io/github/commit-activity/y/MaddTheSane/Boxer?style=social) - for macOS, uses DOSBox Staging as the backend
   - **[DOSBOX-CRT-WIDESCREEN](https://nukekangaroo.itch.io/dosbox-crt-widescreen) ([Github](https://github.com/NukeKangaroo/dosbox-crt-widescreen))** ![](https://img.shields.io/github/commit-activity/y/NukeKangaroo/dosbox-crt-widescreen?style=social) - widescreen version of DOSBOX-CRT
   - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
-  - **[MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)** ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social) - DOSBox with [special features and patches](https://github.com/MartyShepard/DOSBox-Optionals/issues/24) like ECE
+  - **[MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)** ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social) (discussions at [Vogons](https://www.vogons.org/viewtopic.php?p=628750#p628750), [Raysworld](https://cgboard.raysworld.ch/showthread.php?tid=25892))- DOSBox with [special features and patches](https://github.com/MartyShepard/DOSBox-Optionals/issues/24) like ECE
   - 2025-05-16 **[DOSBOX-CRT](https://mattiasgustavsson.itch.io/dosbox-crt) ([Github](https://github.com/mattiasgustavsson/dosbox-crt))** ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
   - 2025-04-19 **[DOSBox Staging Rendition](https://sourceforge.net/projects/dosbox-staging-rendition/)** (together with [DosClient](https://sourceforge.net/projects/dosbox-rendition/) and [RReady](https://sourceforge.net/projects/rready-speedy3d-for-dosbox/)) - fork supporting Speedy3D and RRedline APIs ([discussion](https://github.com/dosbox-staging/dosbox-staging/discussions/3156))
   - 2025-04-04 **[dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched)** - i30817 Personal Package Archive (PPA) of DOSBox + patches for MT-32, >2GB images (for Win95), Glide emulation, GL shaders, scripts 'dosboxmount' and 'copy-on-write-drive' that mount a writeable overlay for read-only directories and show a list of ready to play dosbox conf files from scanning that overlay filesystem for those files.
@@ -43,7 +43,7 @@ and two types:
 ## Dormant
 
   - 2024-06-13 [EM-DOSBox hpvb](https://github.com/hpvb/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/hpvb/em-dosbox?style=social) - fork of dreamlayers EM-DOSBox with [elements from Staging](https://github.com/dreamlayers/em-dosbox/issues/68#issuecomment-2166643128)
-  - 2024-07-16 [Magic Dosbox](http://magicbox.imejl.sk/) ([Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
+  - 2024-07-16 [Magic Dosbox](http://magicbox.imejl.sk/) (Android [Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - 2024-07-02 [Win31DOSBox](https://mendelson.org/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
 
 ## Dead
@@ -85,7 +85,7 @@ and two types:
   - 2020 DOSBox SVN-lfn ([archive link](https://web.archive.org/web/20210105223911/http://www.columbia.edu/~em36/wpdos/dosbox-vdos-lfn.html), [SourceForge](https://sourceforge.net/projects/dosbox-svn-lfn/)) - maintainer merged code and shifted development to DOSBox-X and DOSBox Staging
   - 2023 DOSBox ECE ([archive link](https://web.archive.org/web/20240616235522/https://yesterplay.net/dosboxece/), [archive link DE](https://blog.elia.myds.me/?page_id=502)) - patch series
   - 2012 [AnDOSBox](http://sites.google.com/site/andosbox/) ([Play Store archive link](https://web.archive.org/web/20250119025915/https://play.google.com/store/apps/details?id=com.locnet.dosbox)) - Android port - ver. 0.74, v1.2.8, 2012-10-18
-  - 2017 9xbox ([archive link](https://web.archive.org/web/20170611212204/https://sourceforge.net/projects/win9xbox/)) - seems like vaporware
+  - 2017 9xbox ([archive link](https://web.archive.org/web/20170611212204/https://sourceforge.net/projects/win9xbox/)) ([discussion](https://www.vogons.org/viewtopic.php?t=36310)) - the idea was to create a version of Dosbox which easily handles installing windows 3.11, 95, 98 and possibly ME
   - 2010 MegaBuild ([archive link](https://web.archive.org/web/20100219145734/http://home.arcor.de/h-a-l-9000/)) - many features, source code preserved on branch [`vogons/hal9k-megabuild6-r3661`](https://github.com/dosbox-staging/dosbox-staging/tree/vogons/hal9k-megabuild6-r3661)
   - 2021 DosBox Turbo ([archive link](https://web.archive.org/web/20210723151227/http://dosboxturbo.priorityencoding.com/), [Play Store archive link](https://web.archive.org/web/20240731013215/https://play.google.com/store/apps/details?id=com.fishstix.dosbox)) - Android port - source not public, project does not mention it at all
   - 2016 [aDOSBox](https://code.google.com/archive/p/adosbox/) ([Play Store archive link](https://web.archive.org/web/20161119032145/https://play.google.com/store/apps/details?id=org.hystudio.android.dosbox)) - Android port
@@ -107,4 +107,4 @@ and two types:
 
 # See also
 
-Equivalent list(s) of old DOSBox wiki: [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports)
+Equivalent list(s) of old DOSBox wiki [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports), Vogons [discussion about forks](https://www.vogons.org/viewtopic.php?p=1191844#p1191844).
