@@ -33,6 +33,7 @@
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
   - [Blood](#blood)
   - [CHAMP Galagon](#champ-galagon)
+  - [Chaos Engine](#chaos-engine)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Chrono Master](#chrono-master)
@@ -688,6 +689,25 @@ ipx = false
 
 [speaker]
 pcspeaker = none
+```
+
+[[Top]]
+
+---
+
+## Chaos Engine
+
+### Fixing Chaos Engine hanging at the game start prompt
+
+Set the following values in `dosbox-staging.conf` accordingly:
+
+```ini
+[dosbox]
+memsize = 31
+
+[cpu]
+cputype = 386
+cpu_cycles = 6000
 ```
 
 [[Top]]
