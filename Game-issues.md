@@ -76,6 +76,7 @@
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
+  - [Jungle Strike](#jungle-strike)
   - [Jurassic Park (1993)](#jurassic-park-1993)
   - [Jurassic War](#jurassic-war)
   - [King's Quest 4](#kings-quest-4)
@@ -1567,6 +1568,16 @@ EXIT
 ```
 
 Also try with `cpu_cycles = 21500`. [[Reference](https://www.pcgamingwiki.com/wiki/Judge_Dredd)]
+
+[[Top]]
+
+---
+
+## Jungle Strike
+
+### Fixing horizontal screen tearing around bottom quarter of the display area
+
+Set `cpu_cycles = 7000` in `dosbox-staging.conf`.
 
 [[Top]]
 
