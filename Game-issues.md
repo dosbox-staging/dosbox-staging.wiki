@@ -21,6 +21,7 @@
   - [1942: The Pacific Air War (including Gold)](#1942-the-pacific-air-war-including-gold)
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
+  - [Alone in the Dark 1 and 2](#alone-in-the-dark-1-and-2)
   - [Alpha Storm](#alpha-storm)
   - [Another World / Out of This World (1991)](#out-of-this-world)
   - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
@@ -435,6 +436,18 @@ Inside the game at the main menu, select options, and then set the music's volum
 ### How to climb the ramps on Level 25
 
 To go up the ramps, you must press the `Shift` key to run.
+
+[[Top]]
+
+---
+
+## Alone in the Dark 1 and 2
+
+### Fixing double-tap arrow not starting the running action
+
+For Alone in the Dark **1**, set `cpu_cycles = 6000` in `dosbox-staging.conf`.
+
+For Alone in the Dark *2*, set `cpu_cycles = 25000` in `dosbox-staging.conf`.
 
 [[Top]]
 
