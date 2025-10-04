@@ -113,6 +113,7 @@
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [SFPD Homicide](#sfpd-homicide)
+  - [Shadow Warrior](#shadow-warrior)
   - [SimCity 2000](#simcity-2000)
   - [Skynet / The Terminator: SkyNET](#skynet--the-terminator-skynet)
   - [Spelljammer: Pirates of Realmspace](#spelljammer-pirates-of-realmspace)
@@ -2566,6 +2567,24 @@ Go to the game directory, open file `SFPD.INI` and edit value `Wing` from `0` to
 [wing10.zip](https://github.com/dosbox-staging/dosbox-staging/files/15445689/wing10.zip)
 
 Set Windows 3.x display driver to 640x480 resolution with 256 colours for optimal experience with this game.
+
+[[Top]]
+
+---
+
+## Shadow Warrior
+
+The 3DFX version does not include a copy of `GLIDE2X.OVL`. This can be obtained from a different game. The one bundled with Archimedean Dynasty has been confirmed to work. Only the single file `GLIDE2X.OVL` is needed and must be copied into the game directory.
+
+https://soggi.org/misc/3dfx-voodoo-game-patches.htm
+https://soggi.org/files/misc/game-patches/Archimedean-Dynasty_3dfx.7z
+
+The 3DFX version throws an error failing to allocate 4MB of RAM for Glide. To resolve this, increase the `memsize` to at least 24:
+
+```
+[dosbox]
+memsize = 24
+```
 
 [[Top]]
 
