@@ -2577,7 +2577,8 @@ Set Windows 3.x display driver to 640x480 resolution with 256 colours for optima
 The 3DFX version does not include a copy of `GLIDE2X.OVL`. This can be obtained from a different game. The one bundled with Archimedean Dynasty has been confirmed to work. Only the single file `GLIDE2X.OVL` is needed and must be copied into the game directory.
 
 https://soggi.org/misc/3dfx-voodoo-game-patches.htm
-https://soggi.org/files/misc/game-patches/Archimedean-Dynasty_3dfx.7z
+
+https://soggi.org/files/misc/game-patches/Archimedean-Dynasty_3dfx.7z - Direct Link
 
 The 3DFX version throws an error failing to allocate 4MB of RAM for Glide. To resolve this, increase the `memsize` to at least 24:
 
