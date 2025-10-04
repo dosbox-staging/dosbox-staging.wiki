@@ -18,11 +18,13 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 1. Select File menu, select Print/Fax...
 
-<img width="500" alt="Screenshot 2025-10-04 at 4 54 09" src="https://github.com/user-attachments/assets/2e858d3e-9d19-4f5c-a1c8-fc0cc7250121" />
-
 2. From Current Printer choose Select...
 
-<img width="500" alt="Screenshot 2025-10-04 at 4 57 28" src="https://github.com/user-attachments/assets/7885dd13-9822-410a-b575-dc3259dcba92" />
+3. Select Add Printer...
+
+4. WordPerfect for DOS 6.2 recommends using Apple LaserWriter driver as a generic PostScript printer driver. This driver has all the PostScript bells and whistles turned on, including colour support. Select Apple LaserWriter and continue to the next step.
+
+If you don't have it installed in your WordPerfect for DOS 6.2 printer driver directory, you can now install it by selecting Other Dir... and specifying printer driver directory as `D:\COREL\WPC62DOS\` and Select OK.
 
 ### Configuring a PostScript printer for print-to-file workflow
 
