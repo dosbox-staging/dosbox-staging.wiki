@@ -36,9 +36,9 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 3. Select Prompt for Filename (this will make the printer solely print-to-file) and select OK.
 
-4. In Directory for Soft Fonts specify default `C:\PSFONTS` or a directory of your choosing where your PostScript Type 1 fonts are located.
+4. In Directory for Soft Fonts specify default `C:\PSFONTS` or a directory of your choosing where your PostScript Type 1 fonts are located. Select OK.
 
-5. Select OK, select Close in Select Printer window and select Close in Print/Fax window to return to the WordPerfect for DOS editing mode. Happy Printing!
+5. Select Close in Select Printer window and select Close in Print/Fax window to return to the WordPerfect for DOS editing mode. Happy Printing!
 
 [[Top]]
 
