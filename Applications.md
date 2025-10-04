@@ -24,4 +24,4 @@ Note: [Win32s v1.30](https://winworldpc.com/product/win32s/130), which ships wit
 
 ---
 
-[Top]: Setting-up-applications-for-dosbox-staging
+[Top]: Applications
