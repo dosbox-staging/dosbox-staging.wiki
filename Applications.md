@@ -14,7 +14,7 @@
 
 WordPerfect for DOS is still used to this day by professionals in their late career years or running their small business from retirement, for example, a law firm. Setting up WordPerfect for DOS's modern PostScript to PDF pipeline is poorly documented, so let's walk through the necessary steps.
 
-### Adding a PostScript printer
+### Adding a PostScript printer driver
 
 1. Select File menu, select Print/Fax...
 
@@ -22,11 +22,13 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 3. Select Add Printer...
 
-4. WordPerfect for DOS 6.2 recommends using Apple LaserWriter driver as a generic PostScript printer driver. This driver has all the PostScript bells and whistles turned on, including colour support. Select Apple LaserWriter and continue to step 6.
+4. WordPerfect for DOS 6.2 manual recommends using Passthru PostScript driver as a print-to-file PostScript printer driver. This driver has all the PostScript bells and whistles turned on, including colour support. For older versions of WordPerfect for DOS that don't include Passthru PostScript driver, selecting Apple LaserWriter driver is a good choice. Select Passthru PostScript, choose Select... and continue to next chapter.
 
-5. If you don't have it installed in your WordPerfect for DOS 6.2 printer driver directory, you can now install it by selecting Other Dir... and specifying printer driver directory as `D:\COREL\WPC62DOS\` or equivalent from WordPerfect install media in hand and Select OK. This will now add all the printers in the selected directory to a list for the user to choose from and this will take a while. Select Apple LaserWriter and continue to step 6.
+5. If you don't have Passthru PostScript installed in your WordPerfect for DOS 6.2 printer driver directory, you can now install it by selecting Other Dir... and specifying printer driver directory as `D:\COREL\WPC62DOS\` or equivalent from WordPerfect install media in hand and Select OK. This will now add all the printers in the selected directory to a list for the user to choose from and this will take a while. Select Passthru PostScript, choose Select... and continue to next chapter.
 
-6. 
+### Configuring a PostScript printer for print-to-file workflow
+
+
 
 [[Top]]
 
