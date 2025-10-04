@@ -8,9 +8,11 @@
 
 ---
 
-# WordPerfect for DOS 6.2
+# Setting up applications for DOSBox Staging
 
-## Printing to PostScript file
+## WordPerfect for DOS 6.2
+
+### Printing to PostScript file
 
 WordPerfect for DOS is still used to this day by professionals in their late career years or running their small business part-time from retirement, for example, a law firm. Setting up WordPerfect for DOS for modern PostScript to PDF pipeline (or printing to local PostScript printer) is poorly documented, so let's walk through the necessary steps.
 
