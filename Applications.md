@@ -8,9 +8,9 @@
 
 ---
 
-## WordPerfect for DOS
+## WordPerfect for DOS 6.2
 
-### 6.2
+### Printing to PostScript file
 
 Adobe Photoshop 4.x will not run by clicking the application icon after install. To run Adobe Photoshop 4.x, you must open File Manager and run `PHOTOSHP.EXE` manually. The first attempt to run after starting a fresh Windows session will always fail with no warning provided, and the second attempt will run the program successfully.
 
