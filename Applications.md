@@ -26,7 +26,7 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 3. Select Add Printer...
 
-4. Edward Mendelson's excellent [WordPerfect for DOS](https://mendelson.org/wpdos/) resource recommends using Tektronix Phaser ColorQuick driver as a print-to-file PostScript printer driver. This driver has all the PostScript bells and whistles turned on, including colour printing support. For older versions of WordPerfect for DOS that don't include Tektronix Phaser ColorQuick driver, selecting Apple LaserWriter IINTX driver is a safe choice. Select Tektronix Phaser ColorQuick, choose Select..., use default filename and select OK. Continue to next chapter.
+4. Edward Mendelson's excellent [WordPerfect for DOS](https://mendelson.org/wpdos/) resource recommends using Tektronix Phaser ColorQuick driver as a print-to-file PostScript printer driver. This driver has all the bells and whistles turned on, including colour printing support. For older versions of WordPerfect for DOS that don't include Tektronix Phaser ColorQuick driver, selecting Apple LaserWriter IINTX driver is a safe choice. Select Tektronix Phaser ColorQuick, choose Select..., use default filename and select OK. Continue to next chapter.
 
 5. If you don't have Tektronix Phaser ColorQuick driver installed in your WordPerfect for DOS 6.2 printer driver directory, you can now install it by selecting Other Dir... and specifying printer driver directory as `D:\COREL\WPC62DOS\` or equivalent from WordPerfect install media in hand and select OK. This will now add all the printers in the selected directory to a list for the user to choose from and this will take a while. Select Tektronix Phaser ColorQuick, choose Select..., use default filename and select OK. Continue to next chapter.
 
