@@ -38,7 +38,7 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 3. Select Prompt for Filename (this will make the printer solely print-to-file) and select OK.
 
-4. Make sure Printer Configured for Color checkbox is checked.
+4. Make sure Printer Configured for Color is selected.
 
 5. In Directory for Soft Fonts specify default `C:\PSFONTS` or a directory of your choosing where your PostScript Type 1 fonts are located. Select OK.
 
