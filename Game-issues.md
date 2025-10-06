@@ -448,7 +448,7 @@ To go up the ramps, you must press the `Shift` key to run.
 
 ### Fixing double-tap arrow not starting the running action
 
-For Alone in the Dark **1**, set `cpu_cycles = 6000` in `dosbox-staging.conf`.
+For Alone in the Dark *1*, set `cpu_cycles = 6000` in `dosbox-staging.conf`.
 
 For Alone in the Dark *2*, set `cpu_cycles = 25000` in `dosbox-staging.conf`.
 
