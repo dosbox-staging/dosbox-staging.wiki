@@ -44,7 +44,7 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 6. Select Close in Select Printer window and select Close in Print/Fax window to return to the WordPerfect for DOS editing mode.
 
-7. In Print/Fax window select Print to start the print-to-file process. You can specify just the filename for example `WPDOC1.PS` (the file will go to your default document directory `C:\WPDOCS`) or specify the directory where the file goes for example `C:\PSFILES\WPDOC1.PS`. Select OK and wait for the print-to-file process to complete. If you're processing huge files, for example, legal discovery documents (these can be several thousand pages), you can monitor progress of the print job by selecting Control Printer... in Print/Fax window. Happy printing!
+7. In Print/Fax window select Print to start the print-to-file process. You can specify just the filename for example `WPDOC1.PS` (the file will go to your default document directory `C:\WPDOCS`) or specify the directory where the file goes for example `C:\PSFILES\WPDOC1.PS`. Select OK and wait for the print-to-file process to complete. If you're processing large files, for example, legal discovery documents (these can be several thousand pages), you can monitor progress of the print job by selecting Control Printer... in Print/Fax window. Happy printing!
 
 [[Top]]
 
