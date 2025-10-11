@@ -46,6 +46,19 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 7. In Print/Fax window select Print to start the print-to-file process. You can specify just the filename for example `WPDOC1.PS` (the file will go to your default document directory `C:\WPDOCS`) or specify the directory where the file goes for example `C:\PSFILES\WPDOC1.PS`. Select OK and wait for the print-to-file process to complete. If you're processing large files, for example, legal discovery documents (these can be several thousand pages), you can monitor progress of the print job by selecting Control Printer... in Print/Fax window. Happy printing!
 
+### Tips
+
+If you need your PDF documents to be searchable, it's a good idea to stick to [PostScript Level 2 Core Font Set](https://en.wikipedia.org/wiki/PostScript_fonts#Core_Font_Set). The PostScript interpreter in WordPerfect 6.2 for DOS doesn't do a good job of ensuring documents to be searchable, unless PostScript Level 2 Core Font Set is used. For example, if your document was largely authored in Roman-WP font family, you can switch it to Times font family, which is the equivalent in PostScript Level 2 Core Font Set.
+
+Here's a small table to get this right:
+
+| WordPerfect font | PostScript font
+| Roman-WP*        | Times*
+| Helve-WP*        | Helvetica*     
+| Courier-WP*      | Courier*     
+
+An asterisk denotes each font family's Bold, Italic, and Bold-Italic equivalents.
+
 [[Top]]
 
 ---
