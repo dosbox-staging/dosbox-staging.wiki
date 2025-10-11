@@ -53,6 +53,7 @@ If you need your PDF documents to be searchable, it's a good idea to stick to [P
 Here's a small table to get this right:
 
 | WordPerfect font | PostScript font
+|--                |--
 | Roman-WP*        | Times*
 | Helve-WP*        | Helvetica*     
 | Courier-WP*      | Courier*     
