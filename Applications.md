@@ -32,7 +32,7 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 ### Configuring a PostScript printer for print-to-file workflow
 
-1. Information window pops up displaying information about the added printer. Do note that adding Tektronix Phaser ColorQuick printer adds [35 PostScript Type 1 fonts](https://en.wikipedia.org/wiki/PostScript_fonts#Core_Font_Set) defined in PostScript Level 2 to WordPerfect. Select close to proceed.
+1. Information window pops up displaying information about the added printer. Do note that adding Tektronix Phaser ColorQuick printer adds 35 PostScript Type 1 fonts defined in [PostScript Level 2 Core Font Set](https://en.wikipedia.org/wiki/PostScript_fonts#Core_Font_Set) to WordPerfect. Select close to proceed.
 
 2. In Edit Printer Setup menu select Port...
 
