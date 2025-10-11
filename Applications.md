@@ -3,7 +3,7 @@
   <summary>Table of contents (click to expand)</summary>
 
 - [Setting up applications for DOSBox Staging](#setting-up-applications-for-dosbox-staging)
-  - [WordPerfect 6.2 for DOS](#wordperfect-for-dos-62)
+  - [WordPerfect 6.2 for DOS](#wordperfect-62-for-dos)
 </details>
 
 ---
