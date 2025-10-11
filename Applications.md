@@ -3,7 +3,7 @@
   <summary>Table of contents (click to expand)</summary>
 
 - [Setting up applications for DOSBox Staging](#setting-up-applications-for-dosbox-staging)
-  - [WordPerfect for DOS 6.2](#wordperfect-for-dos-62)
+  - [WordPerfect 6.2 for DOS](#wordperfect-for-dos-62)
 </details>
 
 ---
@@ -12,11 +12,11 @@
 
 <img width="308" height="382" alt="obsolete_technology_2x" src="https://github.com/user-attachments/assets/be144ee7-9fe9-492a-ab3d-1463fdc6699c" />
 
-## WordPerfect for DOS 6.2
+## WordPerfect 6.2 for DOS
 
 ### Printing to PostScript file
 
-WordPerfect for DOS is still used to this day by professionals in their late career years or running their small business part-time from retirement, for example, a law firm. Setting up WordPerfect for DOS for modern PostScript to PDF pipeline (or printing to a local PostScript printer) is poorly documented, so let's walk through the necessary steps.
+WordPerfect for DOS is still used to this day by professionals in their late career years or running their small business part-time from retirement, for example, a law firm. Setting up WordPerfect 6.2 for DOS for modern PostScript to PDF pipeline (or printing to a local PostScript printer) is poorly documented, so let's walk through the necessary steps.
 
 ### Adding a PostScript printer
 
@@ -26,9 +26,9 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 3. Select Add Printer...
 
-4. Edward Mendelson's excellent [WordPerfect for DOS](https://mendelson.org/wpdos/) resource recommends using Tektronix Phaser ColorQuick driver as a print-to-file PostScript printer driver. This driver supports PostScript Level 2, and is able to support every presentation feature in WordPerfect for DOS 6.2. For older versions of WordPerfect for DOS that don't include Tektronix Phaser ColorQuick driver, selecting Apple LaserWriter IINTX driver is a safe choice. Select Tektronix Phaser ColorQuick, choose Select..., use default filename and select OK. Continue to next chapter.
+4. Edward Mendelson's excellent [WordPerfect for DOS](https://mendelson.org/wpdos/) resource recommends using Tektronix Phaser ColorQuick driver as a print-to-file PostScript printer driver. This driver supports PostScript Level 2, and is able to support every presentation feature in WordPerfect 6.2 for DOS. For older versions of WordPerfect for DOS that don't include Tektronix Phaser ColorQuick driver, selecting Apple LaserWriter IINTX driver is a safe choice. Select Tektronix Phaser ColorQuick, choose Select..., use default filename and select OK. Continue to next chapter.
 
-5. If you don't have Tektronix Phaser ColorQuick driver installed in your WordPerfect for DOS 6.2 printer driver directory, you can now install it by selecting Other Dir... and specifying printer driver directory as `D:\COREL\WPC62DOS\` or equivalent from WordPerfect install media in hand and select OK. This will now add all the printers in the selected directory to a list for the user to choose from and this will take a while. Select Tektronix Phaser ColorQuick, choose Select..., use default filename and select OK. Continue to next chapter.
+5. If you don't have Tektronix Phaser ColorQuick driver installed in your WordPerfect 6.2 for DOS printer driver directory, you can now install it by selecting Other Dir... and specifying printer driver directory as `D:\COREL\WPC62DOS\` or equivalent from WordPerfect install media in hand and select OK. This will now add all the printers in the selected directory to a list for the user to choose from and this will take a while. Select Tektronix Phaser ColorQuick, choose Select..., use default filename and select OK. Continue to next chapter.
 
 ### Configuring a PostScript printer for print-to-file workflow
 
@@ -42,7 +42,7 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 5. In Directory for Soft Fonts specify default `C:\PSFONTS` or a directory of your choosing where your PostScript Type 1 fonts are located. Select OK.
 
-6. Select Close in Select Printer window and select Close in Print/Fax window to return to the WordPerfect for DOS editing mode.
+6. Select Close in Select Printer window and select Close in Print/Fax window to return to the WordPerfect editing mode.
 
 7. In Print/Fax window select Print to start the print-to-file process. You can specify just the filename for example `WPDOC1.PS` (the file will go to your default document directory `C:\WPDOCS`) or specify the directory where the file goes for example `C:\PSFILES\WPDOC1.PS`. Select OK and wait for the print-to-file process to complete. If you're processing large files, for example, legal discovery documents (these can be several thousand pages), you can monitor progress of the print job by selecting Control Printer... in Print/Fax window. Happy printing!
 
