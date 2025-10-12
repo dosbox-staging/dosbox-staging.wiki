@@ -16,7 +16,7 @@
 
 ### Printing to PostScript file
 
-WordPerfect for DOS is still used to this day by professionals in their late career years or running their small business part-time from retirement, for example, a law firm. Setting up WordPerfect 6.2 for DOS for modern PostScript to PDF pipeline (or printing to a local PostScript printer) is poorly documented, so let's walk through the necessary steps.
+WordPerfect for DOS is still used to this day by professionals in their late career years or working part-time from retirement. Setting up WordPerfect 6.2 for DOS for modern PostScript to PDF pipeline (or printing to a local PostScript printer) is poorly documented, so let's walk through the necessary steps.
 
 ### Adding a PostScript printer
 
