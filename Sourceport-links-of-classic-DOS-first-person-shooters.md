@@ -187,6 +187,7 @@ Note: You can also enable debug mode in the Bstone sourceport by running the `--
 ## **Rise of the Triad - Dark War**:
 
 * [RottEXPR](https://github.com/LTCHIPS/rottexpr/releases/tag/v0.0)
+* [Barrett](https://github.com/lunarmeadow/barrett)
 
 ## **Ken's Labyrinth**:
 
