@@ -248,7 +248,7 @@ Perform the following in QPV with `glshader = crt-auto`:
 - Press enter on `MONKEY1.IFF` — EGA shader should be picked
 - Press enter to advance to `MONKEY2.IFF` — This involves no screen mode change, but as the image still contains EGA colours only, the EGA shader remains active.
 - Press enter to advance to `SCOOPEX.IFF` — This contains VGA colours, so the VGA shader should be selected.
-- Press enter to advance to `SQ3.IFF` — This has EGA colours, but no screen mode change is involved, so should be stuck with the VGA shader.
+- Press enter to advance to `SQ3.IFF` — This has EGA colours, but no screen mode change is involved, so we should be stuck with the VGA shader.
 - Press Esc and then Enter to display `SQ3.IFF` but trigger a screen mode change — EGA shader should be picked.
 
 #### Test 3
