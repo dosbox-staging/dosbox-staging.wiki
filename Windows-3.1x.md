@@ -44,6 +44,8 @@ The recommended version of Windows to run with DOSBox Staging is **Windows for W
 
 **Note**: DOSBox Staging versions prior to **0.78.0** do not support networking features of Windows for Workgroups 3.11 unless booted into a disk image.
 
+Additionally, DOSBox Staging supports FAT16 images **only**. Win9x and FAT32 images are [out of scope](https://www.dosbox-staging.org/about/#non-goals) and unsupported respectively.
+
 [[Top]]
 
 ---
