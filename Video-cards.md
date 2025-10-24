@@ -164,7 +164,7 @@ memsize = 64
 ---
 # Hercules
 
-The Hercules Graphics Card (**HGC**) was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with MDA with the addition of a single 720x350 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
+The Hercules Graphics Card (**HGC**) was released in 1982 by Hercules Computer Technology. It is a monochrome card that is backward compatible with MDA with the addition of a single 720x348 graphics mode. This made it a very popular card for businesses, and due to its graphics support it is supported by many games. The vertical refresh of Hercules like MDA is only 50Hz, but with the phosphor glow of green and amber monochrome monitors this was not noticeable.
 
 **Note**: Some software like CheckIt, QBasic and the MS-DOS Editor may detect a Hercules adapter as MDA, unless a TSR like `QBHERC.COM` or `MSHERC.COM` is loaded into memory.
 
