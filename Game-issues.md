@@ -24,6 +24,7 @@
   - [Alone in the Dark 1 and 2](#alone-in-the-dark-1-and-2)
   - [Alpha Storm](#alpha-storm)
   - [Another World / Out of This World (1991)](#out-of-this-world)
+  - [Arctic Baron / Transarctic](#arctic-baron--transarctic)
   - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Bad Cat](#bad-cat)
@@ -465,6 +466,22 @@ Should you have a black screen instead of the intro video (the sound still plays
 ### Fixing Alpha Storm's CD Audio not playing in the opening movie
 
 This issue was fixed with the implementation of seeking in the MSCDEX driver for [Dosbox-Staging 0.81.1](https://www.dosbox-staging.org/releases/release-notes/0.81.1/#implement-seeking-in-mscdex) and beyond.
+
+[[Top]]
+
+---
+
+## Arctic Baron / Transarctic
+
+The game measures the performance at the start of the game before the logo appears. It will then use this as a divider for the animation speed.
+That being said, you need to have a stable measurement during that phase or else the game will run too fast or too slow.
+
+Moreover, the measured speed will also determine if the game runs with:
+* Adlib only
+* Adlib + Sound effects
+* Sound effects only
+
+On top of that, it is also cycle-sensitive. It uses the SB DAC mode and if the emulation runs too slowly, the effects might sound choppy.
 
 [[Top]]
 
