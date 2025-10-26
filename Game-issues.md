@@ -483,7 +483,8 @@ Moreover, the measured speed will also determine if the game runs with:
 
 On top of that, it is also cycle-sensitive. It uses the SB DAC mode and if the emulation runs too slowly, the effects might sound choppy.
 
-~5000 cycles are recommended. A tone is played at the first company logo. If it sounds choppy, you have to increase the cycles.
+~5000 cycles are recommended. A tone is played at the first company logo. If it sounds choppy, you have to increase or decrease the cycles.
+If the cycles are too high, the music might be missing.
 
 [[Top]]
 
