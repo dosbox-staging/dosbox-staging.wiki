@@ -50,6 +50,10 @@ WordPerfect for DOS is still used to this day by professionals in their late car
 
 ### Tips
 
+You can print raw PostScript to your local PostScript printer by drag and dropping the PostScript file on your printer's print queue window. This works on Windows, macOS and in most Linux desktop environments:
+
+<img width="687" height="377" alt="Screenshot 2025-10-27 at 3 01 56" src="https://github.com/user-attachments/assets/530f642c-3b67-4be0-ac34-0f08303a0be5" />
+
 If you need your PDF documents to be searchable, it's a good idea to stick to [PostScript Level 2 Core Font Set](https://en.wikipedia.org/wiki/PostScript_fonts#Core_Font_Set). The PostScript interpreter in WordPerfect 6.2 for DOS doesn't do a good job of ensuring documents to be searchable, unless PostScript Level 2 Core Font Set is used. For example, if your document was largely authored in Roman-WP font family, you can switch it to Times font family, which is the equivalent in PostScript Level 2 Core Font Set.
 
 Here's a small table to get this right:
