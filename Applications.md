@@ -11,6 +11,7 @@
 # Setting up applications for DOSBox Staging
 
 <img width="308" height="382" alt="obsolete_technology_2x" src="https://github.com/user-attachments/assets/be144ee7-9fe9-492a-ab3d-1463fdc6699c" />
+https://xkcd.com/1891/
 
 ## WordPerfect 6.2 for DOS
 
