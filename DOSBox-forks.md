@@ -19,17 +19,16 @@ and two types:
   - [js-dos](https://github.com/caiiiycuk/js-dos) ![](https://img.shields.io/github/commit-activity/y/caiiiycuk/js-dos?style=social) - WebAssembly and pure JS versions of DOSBox and DOSBox-X
   - **[DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html) ([Github](https://github.com/nanshiki/DOSVAXJ3)** ![](https://img.shields.io/github/commit-activity/y/nanshiki/DOSVAXJ3?style=social), [Github SDL](https://github.com/nanshiki/SDL-IM-plus) ![](https://img.shields.io/github/commit-activity/y/nanshiki/SDL-IM-plus?style=social)) - Japanese systems, derivative of DOSVAX, most of the DOSVAX/J3 additions are also ported to DOSBox-X (list of [differences](https://www.nanshiki.co.jp/software/dosboxdiff.html)).
   - [DOSee](https://github.com/bengarrett/DOSee) ![](https://img.shields.io/github/commit-activity/y/bengarrett/DOSee?style=social) - fork of Internet Archive [The Emularity](https://github.com/db48x/emularity) that uses EM-DOSBox JavaScript port of DOSBox. DOSee is considered feature complete. A fork is recommended for any new features.
-  - [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) ![](https://img.shields.io/github/commit-activity/y/litchie/dospad?style=social) - iOS port
+  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
   - [DOSBox Wii](https://github.com/dborth/dosbox-wii) ![](https://img.shields.io/github/commit-activity/y/dborth/dosbox-wii?style=social) - Nintendo Wii port
   - **[DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm) ([Github](https://github.com/akmed772/dosvax))** ![](https://img.shields.io/github/commit-activity/y/akmed772/dosvax?style=social) - Japanese AX emulation, authors recommend using DOSVAXJ3
-  - [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)  ![](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
   - **[DOSBox](https://www.dosbox.com/)** ![](https://img.shields.io/github/commit-activity/y/countingpine/dosbox-svn?style=social) ([SourceForge](https://sourceforge.net/projects/dosbox/), Github mirrors [here](https://github.com/jwilk-mirrors/dosbox) and [here](https://github.com/countingpine/dosbox-svn), 3rd party [binary builds](http://www.emucr.com/search/label/DOSBox))
   - [MaddTheSane/Boxer](https://github.com/MaddTheSane/Boxer) ![](https://img.shields.io/github/commit-activity/y/MaddTheSane/Boxer?style=social) - frontend for macOS, uses DOSBox Staging as the backend
   - **[DOSBOX-CRT-WIDESCREEN](https://nukekangaroo.itch.io/dosbox-crt-widescreen) ([Github](https://github.com/NukeKangaroo/dosbox-crt-widescreen))** ![](https://img.shields.io/github/commit-activity/y/NukeKangaroo/dosbox-crt-widescreen?style=social) - widescreen version of DOSBOX-CRT
-  - [dosbox-core](https://github.com/realnc/dosbox-core) ![](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
   - **[MartyShepard/DOSBox-Optionals](https://github.com/MartyShepard/DOSBox-Optionals)** ![](https://img.shields.io/github/commit-activity/y/MartyShepard/DOSBox-Optionals?style=social) (discussions at [Vogons](https://www.vogons.org/viewtopic.php?p=628750#p628750), [Raysworld](https://cgboard.raysworld.ch/showthread.php?tid=25892))- DOSBox with [special features and patches](https://github.com/MartyShepard/DOSBox-Optionals/issues/24) like ECE
   - 2025-05-16 **[DOSBOX-CRT](https://mattiasgustavsson.itch.io/dosbox-crt) ([Github](https://github.com/mattiasgustavsson/dosbox-crt))** ![](https://img.shields.io/github/commit-activity/y/mattiasgustavsson/dosbox-crt?style=social) - custom CRT shader
   - 2025-04-19 **[DOSBox Staging Rendition](https://sourceforge.net/projects/dosbox-staging-rendition/)** (together with [DosClient](https://sourceforge.net/projects/dosbox-rendition/) and [RReady](https://sourceforge.net/projects/rready-speedy3d-for-dosbox/)) - fork supporting Speedy3D and RRedline APIs ([discussion](https://github.com/dosbox-staging/dosbox-staging/discussions/3156))
+  - 2025-04-13 [iDOS](https://litchie.com/dospad) ([GitHub](https://github.com/litchie/dospad)) ![](https://img.shields.io/github/commit-activity/y/litchie/dospad?style=social) - iOS port
   - 2025-04-04 **[dosbox-patched](https://code.launchpad.net/~i30817/+archive/dosbox-patched)** - i30817 Personal Package Archive (PPA) of DOSBox + patches for MT-32, >2GB images (for Win95), Glide emulation, GL shaders, scripts 'dosboxmount' and 'copy-on-write-drive' that mount a writeable overlay for read-only directories and show a list of ready to play dosbox conf files from scanning that overlay filesystem for those files.
   - 2025-07-18 **[DOSBox-X-App](https://mendelson.org/dosboxapp.html)** - a slightly customized version of DOSBox-X, combined with external programs and commands that make it easy to print and create PDFs from DOS applications.
   - 2025-07-18 [DOSBoxWP](https://mendelson.org/wpdos/dosboxwp.html)/[vDosWP](https://mendelson.org/wpdos/vdoswp.html) - DOSBox-X/vDos forks customized for use with WordPerfect
@@ -39,12 +38,13 @@ and two types:
   - 2025-08-22 [DOSBox RTG](https://aminet.net/package/misc/emu/DOSBox_RTG) - Amiga 68k port
   - 2024-12-12 [DOSBox](https://chrome.google.com/webstore/detail/dosbox/fhiaojggjnioflnbomhlolbdkhnmkojn) - ChromeOS port
   - 2025-05-19 [DOSBox](https://sourceforge.net/projects/irix-programs/) ([discussion](https://www.vogons.org/viewtopic.php?t=105128)) - IRIX port of 0.61 by goon
+  - 2025-10-26 [Magic Dosbox](http://magicbox.imejl.sk/) (Android Play Store [Lite](https://play.google.com/store/apps/details?id=bruenor.magicbox.free), [Full](https://play.google.com/store/apps/details?id=bruenor.magicbox)) - GPL violator: modified GPL2 sources not public and does not respond to requests
 
 ## Dormant
 
   - 2024-06-13 [EM-DOSBox hpvb](https://github.com/hpvb/em-dosbox) ![](https://img.shields.io/github/commit-activity/y/hpvb/em-dosbox?style=social) - fork of dreamlayers EM-DOSBox with [elements from Staging](https://github.com/dreamlayers/em-dosbox/issues/68#issuecomment-2166643128)
-  - 2024-07-16 [Magic Dosbox](http://magicbox.imejl.sk/) (Android [Play Store](https://play.google.com/store/apps/details?id=bruenor.magicbox.free)) - GPL violator: modified GPL2 sources not public and does not respond to requests
   - 2024-07-02 [Win31DOSBox](https://mendelson.org/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
+  - 2024-10-12 [jDosbox GitHub](https://github.com/Tennessene/jDOSBox)  ![](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
 
 ## Dead
 
