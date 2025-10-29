@@ -64,7 +64,7 @@ Here's a small table to get this right:
 | Helve-WP*               | Helvetica*     
 | Courier-WP*             | Courier*     
 
-'*' denotes each font family's Bold, Italic, and Bold-Italic equivalents.
+An * denotes each font family's Bold, Italic, and Bold-Italic equivalents.
 
 [[Top]]
 
