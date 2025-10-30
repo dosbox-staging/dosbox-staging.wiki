@@ -118,6 +118,7 @@
   - [SimCity 2000](#simcity-2000)
   - [Skynet / The Terminator: SkyNET](#skynet--the-terminator-skynet)
   - [Spelljammer: Pirates of Realmspace](#spelljammer-pirates-of-realmspace)
+  - [Star Rank Boxing II](#star-rank-boxing-ii)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
   - [Stargunner](#stargunner)
   - [Supaplex](#supaplex)
@@ -2659,6 +2660,24 @@ Set `sbtype = sb16` in `dosbox-staging.conf`.
 4. Save your settings and exit the sound program.
 
 5. Run Spelljammer as normal.
+
+[[Top]]
+
+---
+
+## Star Rank Boxing II
+
+### Bypassing the prompt to insert a floppy disk after running `BOXING.EXE`
+
+I. Imgmount **any** floppy disk image (`.img` file).
+
+`imgmount a path\to\imgfile -t floppy`
+
+Note: Replace **path\to\imgfile** with the floppy disk image you want to use.
+
+II. Run `BOXING.EXE` as normal. 
+
+As long as Star Rank Boxing II detects that a floppy disk was inserted, the game will run.
 
 [[Top]]
 
