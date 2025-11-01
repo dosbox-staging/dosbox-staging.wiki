@@ -16,24 +16,6 @@ Obsolete Technology from https://xkcd.com/1891/
 
 ## WordPerfect 6.2 for DOS
 
-### Making it run fast
-
-Create a batch file in your WordPerfect application directory, for example `RUN.BAT`:
-
-```
-config -set "core=dynamic"
-config -set cpu_cycles=100000
-config -set cpu_cycles_protected=100000
-wp
-config -set "core=auto"
-config -set cpu_cycles=3000
-config -set cpu_cycles_protected=60000
-```
-
-To run WordPerfect from now on, type `RUN` in your WordPerfect application directory and press `↵ Return` key.
-
-More information about batch files and DOSBox Staging from here: [Running games from batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Running-games-from-batch-files)
-
 ### Printing to PostScript file
 
 WordPerfect for DOS is still used to this day by professionals in their late career years or working part-time from retirement. Setting up WordPerfect 6.2 for DOS for modern PostScript to PDF pipeline (or printing to a local PostScript printer) is poorly documented, so let's walk through the necessary steps.
@@ -87,6 +69,24 @@ Here's a small table to get this right:
 | Courier-WP*             | Courier*     
 
 *️⃣ denotes each font family's Regular, Bold, Italic, and Bold-Italic equivalents.
+
+### Making WordPerfect for DOS to run fast
+
+Create a batch file in your WordPerfect application directory, for example `RUN.BAT`:
+
+```
+config -set "core=dynamic"
+config -set cpu_cycles=100000
+config -set cpu_cycles_protected=100000
+wp
+config -set "core=auto"
+config -set cpu_cycles=3000
+config -set cpu_cycles_protected=60000
+```
+
+To run WordPerfect from now on, type `RUN` in your WordPerfect application directory and press the `↵ Return` key.
+
+More information about batch files and DOSBox Staging from here: [Running games from batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Running-games-from-batch-files)
 
 [[Top]]
 
