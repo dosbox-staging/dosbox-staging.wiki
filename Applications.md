@@ -86,7 +86,7 @@ config -set cpu_cycles_protected=60000
 
 To run WordPerfect from now on, type `RUN` in your WordPerfect application directory and press the `↵ Return` key.
 
-More about running batch files with DOSBox Staging from here: [Running games from batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Running-games-from-batch-files)
+More about using batch files with DOSBox Staging from here: [Running games from batch files](https://github.com/dosbox-staging/dosbox-staging/wiki/Running-games-from-batch-files)
 
 [[Top]]
 
