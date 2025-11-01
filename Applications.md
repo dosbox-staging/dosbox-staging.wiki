@@ -70,7 +70,7 @@ Here's a small table to get this right:
 
 *️⃣ denotes each font family's Regular, Bold, Italic, and Bold-Italic equivalents.
 
-### Making WordPerfect for DOS to run fast
+### Making WordPerfect for DOS run fast
 
 Create a batch file in your WordPerfect application directory, for example `RUN.BAT`:
 
