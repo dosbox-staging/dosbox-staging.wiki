@@ -8,11 +8,11 @@ To test things thoroughly, all three allow/force double scanning and pixel doubl
 
 Test cases for all three double scanning and pixel doubling permutations:
 
-- `glshader = none` or `crt-auto` — allow pixel doubling, allow single scanning (**WARNING!** With `crt-auto` you must test on 1440p or higher resolution in fullscreen! At 1080p, single scanning is forced by the `vga-1080p-fake-double-scan` shader.)
+- `shader = none` or `crt-auto` — allow pixel doubling, allow single scanning (**WARNING!** With `crt-auto` you must test on 1440p or higher resolution in fullscreen! At 1080p, single scanning is forced by the `vga-1080p-fake-double-scan` shader.)
 
-- `glshader = crt-auto-arcade-sharp` — allow pixel doubling, force single scanning
+- `shader = crt-auto-arcade-sharp` — allow pixel doubling, force single scanning
 
-- `glshader = sharp` or `crt-auto-arcade` — force no pixel doubling, force single scanning
+- `shader = sharp` or `crt-auto-arcade` — force no pixel doubling, force single scanning
 
 ## Table of contents
 
@@ -42,7 +42,7 @@ Whenever you change _anything_ related to VGA emulation or the BIOS video stuff,
 - **Deluxe Paint II Enhanced** — Hercules, CGA, EGA, VGA, Tandy, and SVGA modes
 - **Drakkhen** — 320x200 16-colour EGA mode; `crt-auto` should pick an EGA shader
 - **Exobius** — 320x200 256-colour VGA mode; does some weird trickery can result in the wrong VGA palette
-- **Gods** — 320x200 16-colour EGA mode with VGA colours; `glshader = crt-auto` should pick a VGA shader
+- **Gods** — 320x200 16-colour EGA mode with VGA colours; `shader = crt-auto` should pick a VGA shader
 - **Indenture** — 640x200 custom double-scanned 16-colour 80x25 text mode on VGA
 - **Jumpman** — 160x200 16-colour mode on PCjr
 - **King's Bounty** — Hercules, CGA with custom palette support, EGA, Tandy, 320x200 256-colour VGA mode
