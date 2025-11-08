@@ -14,7 +14,7 @@
 
 ## `crt-auto` tests
 
-In the automatic "video mode-specific" CRT emulation mode (`glshader = crt-auto`), we want "true EGA" games on emulated VGA adapters to use the single scanline EGA shader. "True EGA" games set up an EGA mode and don't change the palette to use 18-bit VGA colours. These games look identical on VGA and EGA, except for the VGA double scanning.
+In the automatic "video mode-specific" CRT emulation mode (`shader = crt-auto`), we want "true EGA" games on emulated VGA adapters to use the single scanline EGA shader. "True EGA" games set up an EGA mode and don't change the palette to use 18-bit VGA colours. These games look identical on VGA and EGA, except for the VGA double scanning.
 
 Some games (most notably Amiga and Atari ST ports) "repurpose" the 16-colour EGA modes on VGA: they set up an EGA mode first, then change the default CGA/EGA palette to a custom set of sixteen 18-bit RGB colours (many Amiga and Atari ST games used a 16-colour palette out of 4096 (Amiga) or 512 (Atari ST) colours). As these games can only run on VGA adapters, we double scan them in `crt-auto` mode (although it can be argued that this case calls for single scanning to mimic the single-scanned home computer monitor look. But we're emulating PC compatibles here and how people experienced these games on PC hardware, so double scanning it is).
 
@@ -23,7 +23,7 @@ Some games (most notably Amiga and Atari ST ports) "repurpose" the 16-colour EGA
 
 ### 320x200 0Dh EGA mode with default colours
 
-These games use the default 16-colour CGA palette, so single-scanned EGA shaders should be selected for them on an emulated VGA adapter with `glshader = crt-auto`.
+These games use the default 16-colour CGA palette, so single-scanned EGA shaders should be selected for them on an emulated VGA adapter with `shader = crt-auto`.
 
 - 2400 A.D.
 - Arachnophobia
@@ -78,7 +78,7 @@ These games use the default 16-colour CGA palette, so single-scanned EGA shaders
 
 ### 320x200 0Dh EGA mode with VGA colours
 
-These games use custom 18-bit VGA colours. They require a VGA card (most won't even start up with `machine = ega`), therefore they must appear double-scanned with `glshader = crt-auto`.
+These games use custom 18-bit VGA colours. They require a VGA card (most won't even start up with `machine = ega`), therefore they must appear double-scanned with `shader = crt-auto`.
 
 - Blues Brothers
 - Cadaver
@@ -112,7 +112,7 @@ These games use custom 18-bit VGA colours. They require a VGA card (most won't e
 ### 640x200 0Eh EGA mode with VGA colours
 
 These games use custom 18-bit VGA colours. They require a VGA card, therefore they must appear
-double-scanned with `glshader = crt-auto`.
+double-scanned with `shader = crt-auto`.
 
 - Rusty
 
@@ -229,7 +229,7 @@ Details about the test images:
 
 #### Test 1
 
-Perform the following in QPV with `glshader = crt-auto`:
+Perform the following in QPV with `shader = crt-auto`:
 
 - Press enter on `MONKEY1.IFF` — EGA shader should be picked.
 - Press Esc to return to the 640x480 interface screen.
@@ -243,7 +243,7 @@ Perform the following in QPV with `glshader = crt-auto`:
 
 #### Test 2
 
-Perform the following in QPV with `glshader = crt-auto`:
+Perform the following in QPV with `shader = crt-auto`:
 
 - Press enter on `MONKEY1.IFF` — EGA shader should be picked
 - Press enter to advance to `MONKEY2.IFF` — This involves no screen mode change, but as the image still contains EGA colours only, the EGA shader remains active.
@@ -253,16 +253,20 @@ Perform the following in QPV with `glshader = crt-auto`:
 
 #### Test 3
 
-Repeat the above tests with different `glshader` and `machine` settings:
+Repeat the above tests with different `shader` and `machine` settings:
 
-- `glshader = none` & `sharp` — Should work as expected.
-- `glshader = crt-auto-arcade` & `crt-auto-arcade-sharp` — The single-scanned arcade shaders should always be picked.
-- `glshader = crt-auto-machine` & `machine = vga` — Always the VGA shader should be picked.
+- `shader = none`, `sharp` & `nearest` — Should work as expected.
+- `shader = crt-auto-arcade` & `crt-auto-arcade-sharp` — The single-scanned arcade shaders should be always picked.
+- `shader = crt-auto-machine` & `machine = vga` — The VGA shader should be always picked.
+
+#### Test 4
+
+Repeat the above tests with `output = texture` and `texturenb`.
 
 
 ### `crt-auto` tests using Deluxe Paint IIe
 
-- Use `glshader = crt-auto`.
+- Use `shader = crt-auto`.
 - Start Deluxe Paint in EGA 640x350 16 colors mode (option "e").
 - An EGA shader should be picked.
 - Open the palette editor with the **P** key, then start dragging the RGB sliders around.
