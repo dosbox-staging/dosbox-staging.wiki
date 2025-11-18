@@ -49,6 +49,7 @@
   - [Descent 1 and 2](#descent-1-and-2)
   - [Doom 1 and 2](#doom-1-and-2)
   - [Down in the Dumps](#down-in-the-dumps)
+  - [Dragon's Lair (1993)](#dragons-lair-1993)
   - [Duke Nukem 2](#Duke-Nukem-2)
   - [Duke Nukem 3D](#duke-nukem-3d)
   - [Dunkle Schatten 2](#dunkle-schatten-2)
@@ -998,6 +999,22 @@ PLAYDID.BAT
 ```
 
 Next download and place all files from the [didsound patch] into the same directory. Execute `HMISETUP.EXE` to set up the sound (only "digital" as there's no MIDI) and run the game with `PLAYDID.BAT`. Make sure to mount the ISO image accordingly.
+
+[[Top]]
+
+---
+
+## Dragon's Lair (1993)
+
+### Recommended Dragon's Lair CPU cycle settings
+
+Set `cpu_cycles = 1500` in `dosbox-staging.conf`. If the gameplay is still too slow, then use a number between 1500 and 2000.
+
+### Running Dragon's Lair results in a black screen
+
+To fix this issue, set `vga_render_per_scanline = false` in `dosbox-staging.conf`.
+
+[This page](https://www.dosbox-staging.org/releases/release-notes/0.81.1/#option-for-legacy-vga-rendering) explains how the `vga_render_per_scanline` setting works.
 
 [[Top]]
 
