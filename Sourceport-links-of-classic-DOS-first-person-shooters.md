@@ -1,7 +1,8 @@
 ## Doom 1, Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen 1, Strife, HacX, Chex Quest 1 & 2:
 
-* [GZDoom, LZDoom, and QZDoom](https://zdoom.org/downloads)
+* [UZDoom and GZDoom](https://zdoom.org/downloads)
 * [(G)ZDoom Discord Channel](https://discord.gg/tmTSDTp)
+* [Mr. Icarus Youtube Video: How To Play Doom Mods With UZDoom](https://www.youtube.com/watch?v=FOu6b83vmW4)
 * [Mr. Icarus Youtube Video: So You Want To Play Doom Mods - Get Started With GZDoom and ZDL](https://www.youtube.com/watch?v=34HfmGvUJIM)
 * [Mr. Icarus Youtube Video: The Best DOOM Total Conversion Mods](https://youtu.be/O2Db5O5-xk0)
 * [Mr. Icarus Youtube Video: Even More Great DOOM Total Conversion Mods](https://www.youtube.com/watch?v=w81nemE4oZ0)
