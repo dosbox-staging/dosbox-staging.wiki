@@ -384,9 +384,9 @@ JEMMEX.EXE FRAME=E000 LOAD
 
 I. Open `dosbox-staging.conf` in a text editor, go to the `[autoexec]` section, and add the following line for your game folder mount:
 
-`mount c c:\dosgames -freesize 50`
+`mount c c:\dosgames -freesize 64`
 
-Note: Replace **c:\dosgames** with the relevant DOS game folder on your system. Additionally, Across the Rhine requires a minimum of **40 Megabytes (MB)** of hard drive space, so for the `-freesize` switch, set the number to **41** or higher. In this case, the number **50** satisfies the hard drive space requirement because the amount of hard drive space reported to the game installer by Dosbox-Staging will be **50 MB**.
+Note: Replace **c:\dosgames** with the relevant DOS game folder on your system. Additionally, Across the Rhine requires a minimum of **40 Megabytes (MB)** of hard drive space and **12 Megabytes (12 MB)** of swap file space, so for the `-freesize` switch, set the number to **52** or higher. In this case, the number **64** satisfies the hard drive space and swap file space requirements because the amount of overall drive space reported to the game installer by Dosbox-Staging will be **64 MB**.
 
 II. Save and close `dosbox-staging.conf`.
 
