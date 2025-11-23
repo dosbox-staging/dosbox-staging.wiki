@@ -404,7 +404,7 @@ Note: Replace `d:\` or `path\to\across_the_rhine.iso` with the relevant location
 
 IV.  [Across the Rhine's manual](https://www.scribd.com/document/498205647/1944-Across-the-Rhine-Install-Guide-PC) states that the game further **requires** a `temp` folder in order to run.  At Dosbox-Staging's command prompt in the root of your mounted C drive, type the command `md temp` and press `Enter`. This command will create a new folder in your mounted C drive called `c:\temp`. 
 
-V. Navigate to your D drive and run `INSTALL.EXE`. The installer will now properly detect the missing virtual memory, allowing you to install the game normally.
+V. Navigate to your D drive, type `install`, and press `Enter`. The installer will now properly detect the missing virtual memory, allowing you to install the game normally.
 
 [[Top]]
 
