@@ -19,6 +19,7 @@
 
 **Game-specific issues and fixes**
   - [1942: The Pacific Air War (including Gold)](#1942-the-pacific-air-war-including-gold)
+  - [Across the Rhine](#across-the-rhine)
   - [Albion](#albion)
   - [Alien Trilogy](#alien-trilogy)
   - [Alone in the Dark 1 and 2](#alone-in-the-dark-1-and-2)
@@ -374,6 +375,40 @@ JEMMEX.EXE FRAME=E000 LOAD
 
 
 [[Top]]
+
+---
+
+## Across the Rhine
+
+### Fixing Across the Rhine not installing due to lack of virtual memory
+
+I. Open `dosbox-staging.conf` in a text editor, go to the `[autoexec]` section, and add the following line for your game folder mount:
+
+`mount c c:\dosgames -freesize 50`
+
+Note: Replace **c:\dosgames** with the relevant DOS game folder on your system. Additionally, Across the Rhine requires a minimum of **40 Megabytes (MB)** of hard drive space, so for the `-freesize` switch, set the number to **41** or higher. In this case, the number **50** satisfies the hard drive space requirement because the amount of hard drive space reported to the game installer by Dosbox-Staging will be **50 MB**.
+
+II. Save and close `dosbox-staging.conf`.
+
+III. Open Dosbox-Staging, then `mount` or `imgmount` the Across the Rhine CDROM.
+
+For example:
+
+`mount d d:\ -t cdrom`
+
+OR
+
+`imgmount d path\to\across_the_rhine.iso -t cdrom`
+
+Note: Replace `d:\` or `path\to\across_the_rhine.iso` with the relevant location on your system, depending on the command you want to use.
+
+IV.  [Across the Rhine's manual](https://www.scribd.com/document/498205647/1944-Across-the-Rhine-Install-Guide-PC) states that the game further **requires** a `temp` folder in order to run.  At Dosbox-Staging's command prompt in the root of your mounted C drive, type the command `md temp` and press `Enter`. This command will create a new folder in your mounted C drive called `c:\temp`. 
+
+V. Navigate to your D drive and run `INSTALL.EXE`. The installer will now properly detect the missing virtual memory, allowing you to install the game normally.
+
+[[Top]]
+
+---
 
 ## Albion
 
