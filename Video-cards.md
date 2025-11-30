@@ -34,10 +34,10 @@
   - [VGA configuration](#vga-configuration)
   - [VGA references](#vga-references)
 - [Paradise Systems](#paradise-systems)
-- [RealMagic/ReelMagic](#realmagicreelmagic)
-  - [RealMagic/ReelMagic supported games](#realmagicreelmagic-supported-games)
-  - [RealMagic/ReelMagic configuration](#realmagicreelmagic-configuration)
-  - [RealMagic/ReelMagic references](#realmagicreelmagic-references)
+- [RealMagic](#realmagic)
+  - [RealMagic supported games](#realmagic-supported-games)
+  - [RealMagic configuration](#realmagic-configuration)
+  - [RealMagic references](#realmagic-references)
 - [S3 Trio64](#s3-trio64)
   - [VESA BIOS Extensions](#vesa-bios-extensions)
   - [S3 Trio64 configuration](#s3-trio64-configuration)
@@ -549,13 +549,13 @@ vmemsize = auto
 [[Top]]
 
 ---
-# RealMagic/ReelMagic
+# RealMagic
 
-RealMagic (or ReelMagic), from [Sigma Designs], was one of the first fully compliant [MPEG] playback boards on the market in the mid-1990s. RealMagic is a hardware-accelerated MPEG decoder that mixes its video stream into a computer video card's output through the video card's feature connector. It is also a [Sound Blaster]-compatible sound card. [[Wikipedia](https://en.wikipedia.org/wiki/RealMagic)]
+RealMagic (aka ReelMagic), from [Sigma Designs], was one of the first fully compliant [MPEG] playback boards on the market in the mid-1990s. RealMagic is a hardware-accelerated MPEG decoder that mixes its video stream into a computer video card's output through the video card's feature connector. It is also a [Sound Blaster]-compatible sound card. [[Wikipedia](https://en.wikipedia.org/wiki/RealMagic)]
 
-**Note**: most ReelMagic MPEG file assets have been encoded in a non-standard way which prevents them from playing in a standard MPEG media player such as [VLC]. In order to get things properly working in DOSBox Staging, a few changes to the MPEG decoder have been introduced.
+**Note**: most RealMagic MPEG file assets have been encoded in a non-standard way which prevents them from playing in a standard MPEG media player such as [VLC]. In order to get things properly working in DOSBox Staging, a few changes to the MPEG decoder have been introduced.
 
-**NOTE:** the ReelMagic adapter is not a regular video card, but rather an add-on that is only supported by some software titles. It must be paired with a VGA or SVGA adapter.
+**NOTE:** the RealMagic adapter is not a regular video card, but rather an add-on that is only supported by some software titles. It must be paired with a VGA or SVGA adapter.
 
 Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be simply enabled in DOSBox Staging. Feel free to have a look to [Jon Dennis' repository].
 
@@ -569,24 +569,24 @@ Thanks to the amazing work by **Jon Dennis** (@jrdennisoss) this card can now be
 </details>
 
 <details>
-  <summary>Advertisement for the ReelMagic (click to see).</summary>
+  <summary>Advertisement for the RealMagic (click to see).</summary>
 
-![ReelMagic_Ad]
+![RealMagic_Ad]
 
 </details>
 
 <details>
-  <summary>Advertisement for the ReelMagic **Lite** (click to see).</summary>
+  <summary>Advertisement for the RealMagic **Lite** (click to see).</summary>
 
-![ReelMagic_Lite_Ad]
+![RealMagic_Lite_Ad]
 
 </details>
 
-## RealMagic/ReelMagic supported games
+## RealMagic supported games
 
 Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for providing such list.
 
-| Game         | 'ReelMagic' special edition | `reelmagic_key` |    Comments   |
+| Game         | 'RealMagic' special edition | `reelmagic_key` |    Comments   |
 |     :---:    |            :---:            |      :---:      |     :---:     |
 | 11th Hour, The | ? | ? | Requires testing |
 | Brain Dead at 13 | ? | ? | Requires testing |
@@ -597,7 +597,7 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | Dragon's Lair | ✔️ | `auto` |
 | Dragon's Lair II | ? | ? | Requires testing |
 | Dune | ? | ? | Requires testing |
-| Entity | ✔️ | `auto` | Jon Denis:  "game does freeze when picking up scrolls on 386SX with ReelMagic Lite as well." |
+| Entity | ✔️ | `auto` | Jon Denis:  "game does freeze when picking up scrolls on 386SX with RealMagic Lite as well." |
 | Flash Traffic | ✔️ | `auto` |
 | Gabriel Knight: Sins of the Fathers | ? | ? | Requires testing |
 | Horde, The | ✔️ | `thehorde` |
@@ -615,7 +615,7 @@ Thanks to [Vogons](https://www.vogons.org/viewtopic.php?p=775327#p775327) for pr
 | Under a Killing Moon | ? | ? | Requires testing |
 | Video Cube - Space | ? | ? | Requires testing |
 
-## RealMagic/ReelMagic configuration
+## RealMagic configuration
 
 To enable the RealMagic card add the following section to your game's config file (or in the global config).
 
@@ -624,7 +624,7 @@ To enable the RealMagic card add the following section to your game's config fil
 reelmagic = on
 ```
 
-## RealMagic/ReelMagic references
+## RealMagic references
 
 * [#2077](https://github.com/dosbox-staging/dosbox-staging/pull/2077)
 * https://github.com/dosbox-staging/dosbox-staging/issues/1112
@@ -813,8 +813,8 @@ vmemsize = auto
 [MDA_ibm_5150_text]: https://user-images.githubusercontent.com/8100500/211147392-6cb6d957-2888-43d0-9921-de0e32d139f5.jpg
 [MPEG]: https://en.wikipedia.org/wiki/MPEG
 [PCjr]: #ibm-pcjr
-[ReelMagic_Ad]: https://user-images.githubusercontent.com/8100500/210815797-35de31da-8498-428e-8844-8cecb8e62aeb.png
-[ReelMagic_Lite_Ad]: https://user-images.githubusercontent.com/8100500/210218440-972e2dd2-c423-464a-9a6e-7d5a87df746b.jpg
+[RealMagic_Ad]: https://user-images.githubusercontent.com/8100500/210815797-35de31da-8498-428e-8844-8cecb8e62aeb.png
+[RealMagic_Lite_Ad]: https://user-images.githubusercontent.com/8100500/210218440-972e2dd2-c423-464a-9a6e-7d5a87df746b.jpg
 [S3 Trio]: #s3-trio64
 [S3 Trio64]: https://www.vgamuseum.info/index.php/component/k2/item/357-s3-trio64
 [Sigma Designs]: https://en.wikipedia.org/wiki/Sigma_Designs
