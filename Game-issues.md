@@ -2986,6 +2986,10 @@ In `dosbox-staging.conf`, set `vsync = off` and `dos_rate = 60`.
 
 ## The Elder Scrolls: Daggerfall
 
+### Recommended number of protected mode CPU cycles for The Elder Scrolls: Daggerfall
+
+In `dosbox-staging.conf`, set `cpu_cycles_protected = 50000`.
+
 ### Recommended improvements
 
 ```
