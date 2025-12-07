@@ -2972,6 +2972,10 @@ O for world map
 
 The other buttons from [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description) have not been changed.
 
+### Fixing game slowdown whenever pixellation effect happens in fullscreen mode
+
+In `dosbox-staging.conf`, set `vsync = off` and `dos_rate = 60`.
+
 [[Top]]
 
 ---
