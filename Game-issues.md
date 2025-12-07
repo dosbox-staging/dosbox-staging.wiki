@@ -2923,6 +2923,10 @@ Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant lo
 
 ## The Elder Scrolls: Arena
 
+### Recommended number of CPU cycles for The Elder Scrolls: Arena
+
+In `dosbox-staging.conf`, set `cpu_cycles = 50000`.
+
 ### Playing with much better controls than the default key binds
 
 [arena.zip](https://github.com/user-attachments/files/20735570/arena.zip) contains an `arena.map` mapper file specifically modified for Dosbox-Staging that is based on [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description). 
