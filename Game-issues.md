@@ -24,6 +24,7 @@
   - [Alien Trilogy](#alien-trilogy)
   - [Alone in the Dark 1 and 2](#alone-in-the-dark-1-and-2)
   - [Alpha Storm](#alpha-storm)
+  - [An Elder Scrolls Legend: Battlespire](#an-elder-scrolls-legend-battlespire)
   - [Another World / Out of This World (1991)](#out-of-this-world)
   - [Arctic Baron / Transarctica](#arctic-baron--transarctica)
   - [Around the World - Christmas (1999)](#around-the-world---christmas-1999)
@@ -505,6 +506,28 @@ Should you have a black screen instead of the intro video (the sound still plays
 This issue was fixed with the implementation of seeking in the MSCDEX driver for [Dosbox-Staging 0.81.1](https://www.dosbox-staging.org/releases/release-notes/0.81.1/#implement-seeking-in-mscdex) and beyond.
 
 [[Top]]
+
+---
+
+## An Elder Scrolls Legend: Battlespire
+
+### Recommended number of protected mode CPU cycles for Battlespire
+
+In `dosbox-staging.conf`, set `cpu_cycles_protected = 200000`.
+
+### Fixing DPMI warning
+
+1. In `dosbox-staging.conf`, set `memsize = 63`.
+
+2. In `SPIRE.BAT`, change `set causeway=MAXMEM:40;PRE:40;NAME:spire.swp` to `set causeway=MAXMEM:72;PRE:40;NAME:spire.swp`.
+
+Note: Although DPMI is not specifically needed to run the game, enabling DPMI will result in a very significant performance boost when properly enabled.
+
+### Fixing `unable to allocate OBJECT memory` error
+
+In `SPIRE.BAT`, add this line before the `video` line:
+
+`OBJMEMSIZE 	 9000`
 
 ---
 
