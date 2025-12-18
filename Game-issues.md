@@ -85,6 +85,7 @@
   - [Jurassic Park (1993)](#jurassic-park-1993)
   - [Jurassic War](#jurassic-war)
   - [King's Quest 4](#kings-quest-4)
+  - [Lands of Lore 1: The Throne of Chaos](#lands-of-lore-1-the-throne-of-chaos)
   - [Lands of Lore 2: Guardians of Destiny](#lands-of-lore-2-guardians-of-destiny)
   - [Last Express](#last-express)
   - [Leisure Suit Larry 7](#leisure-suit-larry-7)
@@ -1760,6 +1761,34 @@ Use `-freesize` parameter when mounting the hard drive to work around this issue
 `mount c path\to\kingsquest4 -freesize 50`
 
 This sets free hard drive space to 50 MB so that the game can properly read and write save games.
+
+[[Top]]
+
+---
+
+## Lands of Lore 1: The Throne of Chaos
+
+### Running the GOG release of Lands of Lore 1
+
+I. Locate the file `game.dat` in your Lands of Lore 1 game folder. 
+
+Note: Despite its filename and file extension, `game.dat` is an **iso file** which must be imgmounted or Lands of Lore 1 will not run at all.
+
+II. Open Dosbox-Staging and imgmount `game.dat` as your D drive:
+
+`imgmount d path\to\game.dat -t cdrom`
+
+Note: Replace **path\to\game.dat** with the relevant location on your system.
+
+III. Mount your Lands of Lore 1 game folder as your C drive:
+
+`mount c path\to\lore1`
+
+Note: Replace **path\to\lore1** with the relevant location on your system.
+
+IV. Navigate to your C drive and run `LOLCD.EXE` to start the game.
+
+Yes, the game executable's name is `LOLCD.EXE`.
 
 [[Top]]
 
