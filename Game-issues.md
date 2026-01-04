@@ -1152,6 +1152,36 @@ ems = false
 umb = false
 ```
 
+### Extracting game data from Redguard's original Windows installer
+
+Note: This **does not** apply to the GOG release.
+
+Depending on the operating system you are using, follow the relevant instructions below:
+
+https://en.uesp.net/wiki/Redguard:Extracting_Game_Data#In_Linux
+
+https://en.uesp.net/wiki/Redguard:Extracting_Game_Data#In_Mac_OS_X
+
+https://en.uesp.net/wiki/Redguard:Extracting_Game_Data#In_Windows
+
+You can then `mount` the game folder in Dosbox-Staging and run Redguard as normal.
+
+### Running the 3DFX Glide Renderer Version of Redguard
+
+I. Download and run **Dosbox-Staging 0.81 or later** for 3DFX Glide support.
+
+Note: Go to the `[voodoo]` section in `dosbox-staging.conf` to adjust 3DFX Voodoo settings when relevant:
+
+[Dosbox-Staging FAQ: Where Is the Config File?](https://github.com/dosbox-staging/dosbox-staging/wiki/Frequently-asked-questions#where-is-the-config-file)
+
+II. Mount your Redguard game folder in Dosbox-Staging with the `mount` command:
+
+For example: `mount c path\to\redguardfolder`
+
+Note: Replace **path\to\redguardfolder** with the specific location of your Redguard folder on your system.
+
+III. Navigate to your Redguard game folder in Dosbox-Staging, type `RGFX.EXE`, and press `Enter`.
+
 [[Top]]
 
 ---
