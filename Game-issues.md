@@ -1671,6 +1671,20 @@ Restart Jetfighter: the Adventure by typing and running `JF.EXE b` in Dosbox Sta
 
 ## Jim Power: The Lost Dimension
 
+### Game controls are unresponsive
+
+1. Press  `CTRL + F10` to regain control of the mouse.
+
+2. Click on the X in the upper righthand corner of the Dosbox-Staging window to close Dosbox-Staging.
+
+3. Outside of Dosbox-Staging, open the Jim Power game directory.
+
+4. Delete the file `jim.cfg`.
+
+5. Reopen Dosbox-Staging and navigate to the Jim Power game directory.
+
+5. Run Jim Power as normal and the game will recreate the file `jim.cfg`.
+
 ### Game hangs between level transitions or when running out of lives
 
 1. Download [jimfix.zip](https://github.com/user-attachments/files/25224193/jimfix.zip) and extract the file `jimfix.com` into the Jim Power game directory.
