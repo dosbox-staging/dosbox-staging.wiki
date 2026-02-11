@@ -79,6 +79,7 @@
   - [Indiana Jones and His Desktop Adventures (Win3.1)](#indiana-jones-and-his-desktop-adventures-win31)
   - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
   - [JetFighter: The Adventure](#jetfighter-the-adventure)
+  - [Jim Power: The Lost Dimension](#jim-power-the-lost-dimension)
   - [Johnny Bazookatone](#johnny-bazookatone)
   - [Judge Dredd](#judge-dredd)
   - [Jungle Strike](#jungle-strike)
@@ -1663,6 +1664,22 @@ umb = false
 Restart Jetfighter: the Adventure by typing and running `JF.EXE b` in Dosbox Staging's command prompt. 
 
 `JF.EXE b` will bypass the title screen completely, thereby opening the game menu.
+
+[[Top]]
+
+---
+
+## Jim Power: The Lost Dimension
+
+### Game hangs between level transitions or when running out of lives
+
+1. Download [jimfix.zip](https://github.com/user-attachments/files/25224193/jimfix.zip) and extract the file `jimfix.com` into the Jim Power game directory.
+
+2. Open Dosbox-Staging and navigate to the Jim Power game directory.
+
+3. Type `jimfix.com` and press `Enter`.
+
+4. Press the `END` key on the keyboard to clear any hangs whenever they occur.
 
 [[Top]]
 
