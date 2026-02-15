@@ -140,6 +140,7 @@
   - [Viper (1998)](#viper-1998)
   - [Virtual Pool](#virtual-pool)
   - [Wing Commander: Armada](#wing-commander-armada)
+  - [Wing Commander: Privateer](#wing-commander-privateer)
   - [Wing Commander 1](#wing-commander-1)
   - [Wing Commander 2](#wing-commander-2)
   - [Wing Commander 3](#wing-commander-3)
@@ -3245,6 +3246,22 @@ The game has occasional audio and video stutters if the cycles are set too high.
 To prevent Wing Commander: Armada from freezing in-game, make sure that you run Armada with the following command:
 
 `loadfix -65 ARMADA.EXE`
+
+[[Top]]
+
+---
+
+## Wing Commander: Privateer
+
+### Setting optimal CPU cycles
+
+In `dosbox-staging.conf`, set `cpu_cycles = 4000`.
+
+### Fixing audio popping
+
+In `dosbox-staging.conf`, set `xms = false`, `ems = true`, **and** `memsize = 16`.
+
+Wing Commander: Privateer requires **16 MB of Expanded Memory (EMS)** to run sound and music normally. If these values are not set accordingly, Privateer will experience sound corruption on systems with 32 MB or more of EMS.
 
 [[Top]]
 
