@@ -9,7 +9,7 @@
 - [Game is too slow or fast](#game-is-too-slow-or-fast)
 - [Game is choppy in full screen mode](#game-is-choppy-in-full-screen-mode)
 - [Games with unexpected behaviour](#games-with-unexpected-behaviour)
-- [Game does not run properly or at all because EMS is required but not set](#game-does-not-run-properly-or-at-all-because-ems-is-required-but-not-set)
+- [Game does not run properly or at all because EMS is not set](#game-does-not-run-properly-or-at-all-because-ems-is-not-set)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Game fails to detect CD-ROM and will not start](#game-fails-to-detect-cd-rom-and-will-not-start)
 - [Screen flickering](#screen-flickering)
@@ -248,7 +248,7 @@ core = normal
 
 ---
 
-# Game does not run properly or at all because EMS is required but not set
+# Game does not run properly or at all because EMS is not set
 
 For any games listed below, set `xms = false` **and** `ems = true` in `dosbox-staging.conf`. If these games are not set to run using **only** EMS, they will either fail to play the music and sound properly or not run at all:
 
