@@ -126,6 +126,7 @@
   - [Spelljammer: Pirates of Realmspace](#spelljammer-pirates-of-realmspace)
   - [Star Rank Boxing II](#star-rank-boxing-ii)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
+  - [Star Wars: Rebel Assault 2](#star-wars-rebel-assault-2)
   - [Stargunner](#stargunner)
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
@@ -2953,6 +2954,18 @@ dark.exe
 ```
 
 **Essentially, the Dark Forces folder is mounted twice: First as the emulated C drive and second as the emulated CD drive with drive letter D to bypass the CD Check.**  You can still access all your other DOS games (if any) in your emulated C drive without issues.
+
+[[Top]]
+
+---
+
+## Star Wars: Rebel Assault 2
+
+### Game's system info screen says not to use Expanded Memory
+
+Star Wars: Rebel Assault 2 **does not** run using Expanded Memory at all. 
+
+In `dosbox-staging.conf`, set **`ems = false`**, then run Rebel Assault 2 in Dosbox-Staging as normal.  
 
 [[Top]]
 
