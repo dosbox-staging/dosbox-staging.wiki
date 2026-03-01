@@ -131,6 +131,7 @@
   - [Supaplex](#supaplex)
   - [Super Dog Story](#super-dog-story)
   - [Swing / Marble Madness](#swing--marble-madness)
+  - [Synnergist](#synnergist)
   - [Tex Murphy: The Pandora Directive](#tex-murphy-the-pandora-directive)
   - [Tex Murphy: Under a Killing Moon](#tex-murphy-under-a-killing-moon)
   - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
@@ -3037,6 +3038,24 @@ To fix this issue, do the following:
 * You will now have two mount points: one for the mounted C drive and one for the D drive mounted as a CDROM.
 
 4. Navigate to your mounted C drive and run `SWING.EXE` as normal.
+
+[[Top]]
+
+---
+
+## Synnergist
+
+### Music test fails during game installation
+
+1. When the Synnergist installer reaches the `digital sound device` screen, change `DMA channel number` from `5` to `1`.  Leave `Port address` and `IRQ number` at their default values.
+
+2. Select `Play a short sound clip to check these settings` and press `Enter`.
+
+3. If sound is now heard, select `Accept these settings` and press `Enter`.
+
+4. Proceed with the installation as normal.
+
+* Tip: In the future, when encountering issues where a game's sound and music does not play, verify that the game is using Dosbox-Staging's default audio hardware values of `I/O Port Address 220, IRQ 7, and DMA 1` for sound and music. If these values are not set accordingly, games will run without sound and music.
 
 [[Top]]
 
