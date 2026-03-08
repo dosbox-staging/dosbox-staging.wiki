@@ -1,4 +1,4 @@
-# Video tests — CRT shaders
+# Video tests — Auto CRT shaders
 
 ## Table of contents
 
