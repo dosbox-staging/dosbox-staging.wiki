@@ -136,6 +136,7 @@
   - [Tex Murphy: Under a Killing Moon](#tex-murphy-under-a-killing-moon)
   - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
+  - [The Forgotten Land](#the-forgotten-land)
   - [Tie Fighter](#tie-fighter)
   - [Time Warriors](#time-warriors)
   - [Tomb Raider 1](#tomb-raider-1)
@@ -3227,6 +3228,18 @@ Version: 9.1.2
 12. Fortunately, unlike The Elder Scrolls: Arena, you can configure WASD keyboard controls in Daggerfall by also pressing `Escape`, then clicking on the `Keyboard` menu accordingly.
 
 13. Enjoy Daggerfall.
+
+[[Top]]
+
+---
+
+## The Forgotten Land
+
+**Important:** This game and its game menus are in **Korean**. As a result, the ability to read and understand the **Korean language** is required in order to play it at all.
+
+### Fixing the `error: won't run with expanded memory` error message
+
+In `dosbox-staging.conf`, set `ems = false` **and** `xms = true`.
 
 [[Top]]
 
