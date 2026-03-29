@@ -54,7 +54,6 @@
 
 ### Misc
 * [DOSBox forks](DOSBox-forks)
-* [Game controls guide](Game-controls-guide)
 * [Running games from batch files](Running-games-from-batch-files)
 * [Sourceports of classic FPS games](Sourceport-links-of-classic-DOS-first-person-shooters)
 * [Working with disc images on Windows 3.x](Working-with-disc-images-on-Windows-3.x)
