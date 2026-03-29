@@ -8,7 +8,6 @@
 * [Applications](Applications)
 * [Config file examples](Config-file-examples)
 * [Dual-mouse gaming](Dual-mouse-gaming)
-* [Instant launch](Instant-launch)
 * [Joysticks and Gamepads](Joysticks)
 * [Keymapper](Keymapper)
 * [Multiplayer & serial ports](multiplayer-&-serial-ports)
