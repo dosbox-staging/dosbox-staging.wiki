@@ -1,8 +1,5 @@
 ### General
 
-* [About](https://dosbox-staging.github.io/about/)
-* [Building & installing](https://github.com/dosbox-staging/dosbox-staging#get-the-source)
-* [Documentation (unmaintained)](Documentation-(unmaintained))
 * [FAQ](Frequently-asked-questions)
 * [Tips & tricks](Tips-&-tricks)
 
@@ -11,7 +8,6 @@
 * [Applications](Applications)
 * [Config file examples](Config-file-examples)
 * [Dual-mouse gaming](Dual-mouse-gaming)
-* [Getting started](Getting-started)
 * [Instant launch](Instant-launch)
 * [Joysticks and Gamepads](Joysticks)
 * [Keymapper](Keymapper)
