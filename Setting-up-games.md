@@ -1,4 +1,4 @@
-# Running games from batch files
+# Setting up games
 
 <details>
   <summary>Table of index (click to expand)</summary>
