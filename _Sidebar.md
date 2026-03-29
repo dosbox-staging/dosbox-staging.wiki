@@ -30,7 +30,6 @@
 ### Audio
 * [Audio mixer signal flow diagram](Audio-mixer-signal-flow-diagram)
 * [Audio configuration recommendations](Audio-configuration-recommendations)
-* [GUS enhancements](Gravis-UltraSound-enhancements)
 * [MIDI](MIDI)
 * [Sound cards](Sound-cards)
 * [True 16-bit audio games](True-16-bit-audio-games)
