@@ -53,6 +53,6 @@
 * [Intel compiler tips](Intel-compiler-tips)
 
 ### Misc
-* [Setting up games](Setting up games)
+* [Setting up games](Setting-up-games)
 * [Sourceports of classic FPS games](Sourceport-links-of-classic-DOS-first-person-shooters)
 * [Working with disc images on Windows 3.x](Working-with-disc-images-on-Windows-3.x)
