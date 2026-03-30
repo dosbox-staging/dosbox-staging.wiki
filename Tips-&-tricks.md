@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Parts of this page may be outdated.** Some information may no longer reflect the current state of DOSBox Staging. Please verify against the [official documentation](https://dosbox-staging.github.io/docs/documentation/).
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 

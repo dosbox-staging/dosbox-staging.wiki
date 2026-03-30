@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See [Joystick](https://dosbox-staging.github.io/docs/documentation/input/joystick/) and [Key mapper](https://dosbox-staging.github.io/docs/documentation/input/keymapper/) in the DOSBox Staging documentation for the maintained version.
+
 # Joysticks and Gamepads
 
 <details>

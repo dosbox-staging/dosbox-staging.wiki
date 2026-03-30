@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Parts of this page may be outdated.** Some configuration examples may be outdated. See the [Configuration](https://dosbox-staging.github.io/docs/documentation/configuration/) chapter of the manual for current guidance.
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 

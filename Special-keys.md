@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See [Keyboard shortcuts](https://dosbox-staging.github.io/docs/documentation/appendices/shortcuts/) in the DOSBox Staging documentation for the maintained version.
+
 # Table of contents
 
 - [Special keys](#special-keys)

@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See [AdLib, CMS & Sound Blaster](https://dosbox-staging.github.io/docs/documentation/sound/sound-devices/adlib-cms-sound-blaster/) in the DOSBox Staging documentation for the maintained version.
+
 ## Table of contents
 
 - [Dual OPL2 games](#dual-opl2-games)

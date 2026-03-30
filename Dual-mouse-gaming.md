@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See [Mouse](https://dosbox-staging.github.io/docs/documentation/input/mouse/) in the DOSBox Staging documentation for the maintained version.
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 

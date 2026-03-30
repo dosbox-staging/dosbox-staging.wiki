@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See [Key mapper](https://dosbox-staging.github.io/docs/documentation/input/keymapper/) in the DOSBox Staging documentation for the maintained version.
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 

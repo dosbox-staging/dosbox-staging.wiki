@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Parts of this page may be outdated.** The Y: drive (added in version 0.79) provides bundled third-party utilities by default, making this guide largely unnecessary. Please verify against the [official documentation](https://dosbox-staging.github.io/docs/documentation/).
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 

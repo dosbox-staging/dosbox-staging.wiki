@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See the [Sound section](https://dosbox-staging.github.io/docs/documentation/sound/overview/) in the DOSBox Staging documentation for the maintained version.
+
 <details>
   <summary>Table of index (click to expand)</summary>
 

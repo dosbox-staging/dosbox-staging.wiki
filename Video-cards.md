@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See [Graphics adapters](https://dosbox-staging.github.io/docs/documentation/graphics/adapters/) in the DOSBox Staging documentation for the maintained version.
+
 <details>
   <summary>Table of contents (click to expand)</summary>
 

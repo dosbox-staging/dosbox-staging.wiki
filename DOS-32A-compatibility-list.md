@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Parts of this page may be outdated.** As noted on this page, most games no longer need DOS/32A. This list is provided for historical reference. Please verify against the [official documentation](https://dosbox-staging.github.io/docs/documentation/).
+
 # Overview
 
 Please read that [page] to learn more about the DOS/32A extender. The following list is kept for historical reasons now. You no longer need to switch to DOS/32A anymore. There are (very) few exceptions like Albion but it is safe for you to just stick to whatever extender your games come with.

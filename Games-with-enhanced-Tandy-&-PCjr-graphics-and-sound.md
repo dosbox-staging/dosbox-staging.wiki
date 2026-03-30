@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This content has been moved to the manual.** See [Tandy 3 Voice](https://dosbox-staging.github.io/docs/documentation/sound/sound-devices/tandy/) in the DOSBox Staging documentation for the maintained version.
+
 
 This is a list of games that use the enhanced graphics and sound
 capabilities of the PCjr and earlier Tandy line of computers.
