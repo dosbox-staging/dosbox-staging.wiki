@@ -2,6 +2,7 @@
   <summary>Table of index (click to expand)</summary>
 
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loud--cant-hear-sound-effects)
+- [Dosbox-Staging muted in Linux](#dosbox-staging-muted-in-linux)
 - [HMI setup with GUS](#hmi-setup-with-gus)
 - [No sound or music at all in any game](#no-sound-or-music-at-all-in-any-game)
 - [Reversed stereo](#reversed-stereo)
@@ -40,6 +41,14 @@ Open `SETUP.INI` and under `[MIDISETTINGS]` change the line that contains `Devic
 
 **Don't run ULTRAMID.EXE!** Always run `LOADPATS.EXE` located in game folder first before running the setup utility or the game. 
 After this the setup utility should automatically detect GUS at port 240.
+
+[[Top]]
+
+---
+
+# Dosbox-Staging muted in Linux
+
+If you are using Pipewire for sound in Linux, check the application audio settings to un-mute Dosbox-Staging.
 
 [[Top]]
 
