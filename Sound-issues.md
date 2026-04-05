@@ -33,6 +33,14 @@ exit
 
 ---
 
+# Dosbox-Staging muted in Linux
+
+If using Pipewire for sound in Linux, check the application audio settings to un-mute Dosbox-Staging.
+
+[[Top]]
+
+---
+
 # HMI setup with GUS
 Some games relying on **HMI (Human-Machine Interface)** will fail  [Gravis UltraSound] detection during setup (e.g. The Terminator: Future Shock, Daggerfall, Ripper, Witchaven, etc.) There is a fix provided for the issue in this [Vogons thread](https://www.vogons.org/viewtopic.php?p=184969#p184969):
 
@@ -41,14 +49,6 @@ Open `SETUP.INI` and under `[MIDISETTINGS]` change the line that contains `Devic
 
 **Don't run ULTRAMID.EXE!** Always run `LOADPATS.EXE` located in game folder first before running the setup utility or the game. 
 After this the setup utility should automatically detect GUS at port 240.
-
-[[Top]]
-
----
-
-# Dosbox-Staging muted in Linux
-
-If using Pipewire for sound in Linux, check the application audio settings to un-mute Dosbox-Staging.
 
 [[Top]]
 
