@@ -48,7 +48,7 @@ After this the setup utility should automatically detect GUS at port 240.
 
 # Dosbox-Staging muted in Linux
 
-If you are using Pipewire for sound in Linux, check the application audio settings to un-mute Dosbox-Staging.
+If using Pipewire for sound in Linux, check the application audio settings to un-mute Dosbox-Staging.
 
 [[Top]]
 
