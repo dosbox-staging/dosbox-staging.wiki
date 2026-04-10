@@ -4,6 +4,7 @@
 - [CD Audio too loud/can't hear sound effects](#cd-audio-too-loud--cant-hear-sound-effects)
 - [Dosbox-Staging muted in Linux](#dosbox-staging-muted-in-linux)
 - [HMI setup with GUS](#hmi-setup-with-gus)
+- [Lowering a game's volume](#lowering-a-games-volume)
 - [No sound or music at all in any game](#no-sound-or-music-at-all-in-any-game)
 - [Reversed stereo](#reversed-stereo)
 - [Sound Blaster-specific](#sound-blaster-specific)
@@ -49,6 +50,22 @@ Open `SETUP.INI` and under `[MIDISETTINGS]` change the line that contains `Devic
 
 **Don't run ULTRAMID.EXE!** Always run `LOADPATS.EXE` located in game folder first before running the setup utility or the game. 
 After this the setup utility should automatically detect GUS at port 240.
+
+[[Top]]
+
+---
+
+# Lowering a game's volume
+
+I. Open Dosbox-Staging.
+
+II. At the Dosbox-Staging command prompt, type `mixer master 50` and press `Enter`. 
+
+III. Navigate to the game folder and run the game's executable as normal.
+
+Important: `100` is the default volume. Increasing the number increases the volume, while decreasing the number does the opposite. Additionally, to keep the volume setting for later playthroughs, place the `mixer master 50` command in the `[autoexec]` section of `dosbox-staging.conf`.
+
+[Dosbox Wiki: where is dosbox.conf located?](https://github.com/dosbox-staging/dosbox-staging/wiki/Frequently-asked-questions#where-is-the-config-file)
 
 [[Top]]
 
