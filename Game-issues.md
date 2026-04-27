@@ -2758,7 +2758,7 @@ mapperfile = rocky.map
 
 ## Rules of Engagement 2
 
-### Fixing game crashing on startup
+### Fixing game version 1.08 crashing on startup
 
 1. Outside of Dosbox-Staging, download [roe2fix.zip](https://github.com/user-attachments/files/27130956/roe2fix.zip).
 
