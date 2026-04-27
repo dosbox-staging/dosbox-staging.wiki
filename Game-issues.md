@@ -117,6 +117,7 @@
   - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not-the-riddle-of-master-lu)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
   - [Rocky's Boots](#rockys-boots-1982)
+  - [Rules of Engagement 2](#rules-of-engagement-2)
   - [Screamer](#screamer)
   - [Screamer 2](#screamer-2---italian-version)
   - [SFPD Homicide](#sfpd-homicide)
@@ -2750,6 +2751,20 @@ Reference the map file in the `sdl` section of your game's configuration.
 [sdl]
 mapperfile = rocky.map
 ```
+
+[[Top]]
+
+---
+
+## Rules of Engagement 2
+
+### Fixing game crashing on startup
+
+1. Outside of Dosbox-Staging, download [roe2fix.zip](https://github.com/user-attachments/files/27130956/roe2fix.zip).
+
+2. Extract the file `ROE2FIX.COM` into the Rules of Engagement 2 game folder.
+
+3. Open Dosbox-Staging, navigate to the Rules of Engagement 2 game folder, and run `ROE2FIX.COM`.
 
 [[Top]]
 
