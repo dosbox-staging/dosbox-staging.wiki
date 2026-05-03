@@ -182,7 +182,7 @@ To run batch files type for example `GAMEPREP.BAT` or `GAMEPREP` and hit the `â†
 
 3. For 95% of DOS games, you must open `SETUP.EXE`, configure and save the relevant settings, then exit the setup program.
 
-* Note: Some games have a **different** filename for their setup file, such as Exhumed / Powerslave's `MENU.EXE`. Other games have an **additional** setup file solely for configuring sound and music, such as Rise of the Triad's `SNDSETUP.EXE` or Lode Runner: The Legend Returns' `SETSOUND.BAT`.
+* Note: Some games have a **different** filename for their setup file, such as Exhumed / Powerslave's `MENU.EXE`. Other games have an **additional** setup file solely for configuring sound and music, such as Rise of the Triad's `SNDSETUP.EXE` or Lode Runner: The Legend Returns' `SETSOUND.BAT`. Other filenames for the setup file include but are not limited to `SOUND.EXE`, `CONFIG.EXE`, `SETUP.COM`, and `SVGASET.EXE`.
 
 * If a game does not have **any** kind of setup file in its game directory, the game's settings will most likely be found in the game executable's main menu itself. Examples of games with internal setup menus include, but are not limited to: Bio Menace, Commander Keen 4 through 6, Major Stryker, and Wolfenstein 3D. 
 
