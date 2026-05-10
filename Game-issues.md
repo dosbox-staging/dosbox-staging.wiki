@@ -135,6 +135,7 @@
   - [Synnergist](#synnergist)
   - [Tex Murphy: The Pandora Directive](#tex-murphy-the-pandora-directive)
   - [Tex Murphy: Under a Killing Moon](#tex-murphy-under-a-killing-moon)
+  - [The Amazing Spider-Man and Captain America in Dr. Doom's Revenge](#the-amazing-spider-man-and-captain-america-in-dr-dooms-revenge)
   - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [The Forgotten Land](#the-forgotten-land)
@@ -3112,6 +3113,32 @@ imgmount G path\to\killingmoon-disc4.iso -t cdrom
 
 Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant locations of all 4 `.iso` files on your system.
 
+
+[[Top]]
+
+---
+
+## The Amazing Spider-Man and Captain America in Dr. Doom's Revenge
+
+### Game returns to the command prompt after the `Additional Information` screen
+
+This occurred because the user ran the **wrong** executable file `STARTUP.COM`. 
+
+In order to play the game, instead type **`MARVEL.COM`** and press `Enter`.
+
+Important: `.COM` files in the DOS context are not URLs for websites, but are another form of executable file.
+
+1. In `dosbox-staging.conf`, set `machine = ega`.
+
+2. Open Dosbox-Staging, navigate to the game folder, and run the executable file **`MARVEL.COM`** as normal.
+
+* Optional: **Before** running **`MARVEL.COM`**, type `sound ba000`in the game folder at the Dosbox-Staging command prompt and press `ENTER` to enable the game's Adlib music.
+
+3. After running **`MARVEL.COM`**, at the `Select Video Mode` screen, choose `EGA`.
+
+4. After reaching the `Additional Information` screen, press `Enter`.
+
+5. The game will now run as normal.
 
 [[Top]]
 
