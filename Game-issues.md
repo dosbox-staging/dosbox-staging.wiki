@@ -3128,7 +3128,9 @@ In order to play the game, instead type **`MARVEL.COM`** and press `Enter`.
 
 Important: `.COM` files in the DOS context are not URLs for websites, but are another form of executable file.
 
-1. In `dosbox-staging.conf`, set `machine = ega`.
+### Running the game in EGA mode
+
+1. In `dosbox-staging.conf`, set `machine = ega` because EGA is the greatest graphics mode that the game supports.
 
 2. Open Dosbox-Staging, navigate to the game folder, and run the executable file **`MARVEL.COM`** as normal.
 
