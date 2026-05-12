@@ -25,6 +25,7 @@
   - [Alien Trilogy](#alien-trilogy)
   - [Alone in the Dark 1 and 2](#alone-in-the-dark-1-and-2)
   - [Alpha Storm](#alpha-storm)
+  - [Amberstar](#amberstar)
   - [An Elder Scrolls Legend: Battlespire](#an-elder-scrolls-legend-battlespire)
   - [Another World / Out of This World (1991)](#out-of-this-world)
   - [Arctic Baron / Transarctica](#arctic-baron--transarctica)
@@ -546,6 +547,20 @@ Should you have a black screen instead of the intro video (the sound still plays
 ### Fixing Alpha Storm's CD Audio not playing in the opening movie
 
 This issue was fixed with the implementation of seeking in the MSCDEX driver for [Dosbox-Staging 0.81.1](https://www.dosbox-staging.org/releases/release-notes/0.81.1/#implement-seeking-in-mscdex) and beyond.
+
+[[Top]]
+
+---
+
+## Amberstar
+
+### Recommended number of real mode CPU cycles for Amberstar
+
+In `dosbox-staging.conf`, set `cpu_cycles` to any number within the range of `6000` and `20000`.
+
+### Fixing invisible in-game cursor
+
+In `dosbox-staging.conf`, set `cpu_cycles` to any number within the range of `6000` and `20000`.
 
 [[Top]]
 
