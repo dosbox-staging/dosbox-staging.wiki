@@ -2714,15 +2714,15 @@ II. Save and close `TAKE2.INI`.
 III. Open Dosbox-Staging 0.83 RC1 or later, then mount all 6 discs as the D, E, F, G, H, and I drives respectively:
 
 ```
-mount D path\to\ripper-disc1.iso -t cdrom
-mount E path\to\ripper-disc2.iso -t cdrom
-mount F path\to\ripper-disc3.iso -t cdrom
-mount G path\to\ripper-disc4.iso -t cdrom
-mount H path\to\ripper-disc5.iso -t cdrom
-mount I path\to\ripper-disc6.iso -t cdrom
+mount D path\to\ripper-disc1.cue -t cdrom
+mount E path\to\ripper-disc2.cue -t cdrom
+mount F path\to\ripper-disc3.cue -t cdrom
+mount G path\to\ripper-disc4.cue -t cdrom
+mount H path\to\ripper-disc5.cue -t cdrom
+mount I path\to\ripper-disc6.cue -t cdrom
 ```
 
-Note: The user will need to replace the **`path\to\ripper-disc*.iso`** lines with the relevant locations of all 6 .iso files on his or her system.
+Note: The user will need to replace the **`path\to\ripper-disc*.cue`** lines with the relevant locations of all 6 .cue files on his or her system.
 
 IV. Navigate to the Ripper game folder and run Ripper as normal.
 
