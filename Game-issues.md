@@ -116,6 +116,7 @@
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Retribution](#retribution-1994)
   - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not-the-riddle-of-master-lu)
+  - [Ripper (1996)](#ripper-1996)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
   - [Rocky's Boots](#rockys-boots-1982)
   - [Rules of Engagement 2](#rules-of-engagement-2)
@@ -2697,6 +2698,33 @@ General MIDI music cannot be selected with Sound Blaster 16:
 3. Set `MIDI_TYPE_NAME` to value `General Midi`.
 
 4. Make sure `MIDI_PORT` is set to value `330` or the configured address of your MIDI interface.
+
+[[Top]]
+
+---
+
+## Ripper (1996)
+
+### Playing Ripper without needing to swap discs
+
+I. Outside of Dosbox-Staging, open `TAKE2.INI` in a text editor and assign drive letters D, E, F, G, H, and I to discs 1, 2, 3, 4, 5, and 6 respectively.
+
+II. Save and close `TAKE2.INI`.
+
+III. Open Dosbox-Staging 0.83 RC1 or later, then mount all 6 discs as the D, E, F, G, H, and I drives respectively:
+
+```
+mount D path\to\ripper-disc1.iso -t cdrom
+mount E path\to\ripper-disc2.iso -t cdrom
+mount F path\to\ripper-disc3.iso -t cdrom
+mount G path\to\ripper-disc4.iso -t cdrom
+mount H path\to\ripper-disc5.iso -t cdrom
+mount I path\to\ripper-disc6.iso -t cdrom
+```
+
+Note: The user will need to replace the **`path\to\ripper-disc*.iso`** lines with the relevant locations of all 6 .iso files on his or her system.
+
+IV. Navigate to the Ripper game folder and run Ripper as normal.
 
 [[Top]]
 
