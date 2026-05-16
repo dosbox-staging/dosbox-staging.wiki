@@ -42,6 +42,7 @@
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
   - [Chrono Master](#chrono-master)
+  - [C.I.T.Y. 2000](#city-2000)
   - [Command & Conquer 1: Tiberian Dawn](#command--conquer-1-tiberian-dawn)
   - [Command & Conquer: Red Alert 1](#command--conquer-red-alert-1)
   - [Constructor](#constructor)
@@ -914,6 +915,51 @@ The game launches and exits just after a few seconds with a `Critical Error! Har
 
 When the musical puzzle with the Glifnod object occurs, it is necessary to set
 the `cpu_cycles` to 10000 to be able to see the flashing of the instrument lights and click at the right moment.
+
+[[Top]]
+
+---
+
+## C.I.T.Y. 2000
+
+### Fixing unresponsive mouse in Madame Tussauds when starting dialogue
+
+I. In Dosbox-Staging, install C.I.T.Y. 2000 from the CDROM.
+
+II. Download [City2000 Update.zip](https://github.com/user-attachments/files/27863273/City2000.Update.zip) and copy the contents of the zip file's `UPDATE` folder into the `C:\CITY2000\LONDON\` folder.  
+
+III. Install [Microsoft's Mouse 9.01 driver](https://github.com/user-attachments/files/27859193/msmouse-9.01.zip) by unzipping the file `MSMOUSE.EXE` into the `C:\CITY2000\LONDON\` folder.  
+
+IV. Close Dosbox-Staging.
+
+V. In `dosbox-staging.conf`, set the following values:
+
+```ini
+[sdl]
+fullscreen = on
+
+[cpu]
+cpu_cycles = 16000
+
+[sblaster]
+sbtype = sbpro2
+
+[mouse]
+builtin_dos_mouse_driver = off
+mouse_sensitivity = 55,65
+
+[autoexec]
+@echo off
+mount c path\to\dosgames
+c:
+cd city2000\london
+msmouse /p4 /r1 /s50 /z /q
+call london.bat
+```
+
+Note: The user must replace **mount c path\to\dosgames** with the relevant folder containing DOS games on his or her system.
+
+VI. Open Dosbox-Staging again and the mouse will remain responsive in Madame Tussauds when starting dialogue.
 
 [[Top]]
 
