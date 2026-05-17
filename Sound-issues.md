@@ -99,6 +99,7 @@ Filenames for this setup file can include, but **are not** limited to:
 ```
 CONFIG.BAT
 CONFIG.COM
+CONFIG.EXE
 INSTALL.BAT
 INSTALL.COM
 INSTALL.EXE
