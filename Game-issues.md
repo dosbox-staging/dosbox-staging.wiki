@@ -950,6 +950,7 @@ mouse_sensitivity = 55,65
 
 [autoexec]
 @echo off
+mount d path\to\city2000.cue -t cdrom
 mount c path\to\dosgames
 c:
 cd city2000\london
@@ -957,7 +958,7 @@ msmouse /p4 /r1 /s50 /z /q
 call london.bat
 ```
 
-Note: The user must replace **mount c path\to\dosgames** with the relevant folder containing DOS games on his or her system.
+Notes: The user must replace **path\to\city2000.cue** with the relevant location of the CDROM `.cue` file on his or her system in order to play the game's music and videos. The user must also replace **mount c path\to\dosgames** with the relevant folder containing DOS games on his or her system. 
 
 VI. Open Dosbox-Staging again and the mouse will remain responsive in Madame Tussauds when starting dialogue.
 
