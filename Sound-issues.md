@@ -94,7 +94,33 @@ Note: GUS needs to be [configured and enabled first](https://github.com/dosbox-s
 
 To make sure your game's music and sound are working correctly, open Dosbox-Staging, navigate to your game's folder, run your game's setup file, and set the appropriate hardware values for the sound card you want the game to use. 
 
-Filenames for this setup file can include, but are not limited to `SETUP.EXE`, `INSTALL.EXE`, `SNDSETUP.EXE`, `MENU.EXE`, etc. Also be aware that some games only need Hardware I/O Address, IRQ, and DMA configuration in the game itself without requiring a separate setup file.  
+Filenames for this setup file can include, but **are not** limited to: 
+
+```
+CONFIG.BAT
+CONFIG.COM
+INSTALL.BAT
+INSTALL.COM
+INSTALL.EXE
+MENU.EXE
+SETSOUND.BAT
+SETUP.BAT
+SETUP.COM
+SETUP.EXE
+SNDSETUP.EXE
+SOUND.BAT
+SOUND.COM
+SOUND.EXE
+SVGASET.EXE
+```
+
+`MENU.EXE` is the setup file for the 1996 MS-DOS first person shooter [Exhumed aka Powerslave](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#exhumed--powerslave-1996).
+
+`SNDSETUP.EXE` is the dedicated sound and music setup file for the 1994 MS-DOS first person shooter [Rise of the Triad: Dark War](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#rise-of-the-triad-dark-war).
+
+`SVGASET.EXE` is the dedicated video mode setup file for the 1995 MS-DOS combat flight simulation game **Navy Strike**.
+
+Also be aware that some games only need Hardware I/O Address, IRQ, and DMA configuration in the game itself without requiring a separate setup file.  Check your game's relevant documentation for further information on setup files, especially the game's manual.
 
 [[Top]]
 
