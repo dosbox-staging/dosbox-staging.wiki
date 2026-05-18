@@ -47,6 +47,7 @@
   - [Command & Conquer: Red Alert 1](#command--conquer-red-alert-1)
   - [Constructor](#constructor)
   - [Conquest of the New World](#conquest-of-the-new-world)
+  - [Contra](#contra)
   - [Corncob 3-D & Corncob Deluxe](#corncob-3-d--corncob-deluxe)
   - [Crazy Brix](#crazy-brix)
   - [Cyber Riders](#cyber-riders)
@@ -1048,6 +1049,28 @@ REM set DOS4GVM=MAXMEM#16000000
 cnwmain
 ```
 2. simply run the game with `CNWMAIN.EXE` instead.
+
+[[Top]]
+
+---
+
+## Contra 
+
+### Required configuration settings to run Contra
+
+**Note: This is the DOS port of Contra with CGA graphics, not the NES / Famicom version.**
+
+In `dosbox-staging.conf`, set the following values:
+
+```ini
+[dosbox]
+machine = cga
+
+[cpu]
+core = normal
+cputype = 386_prefetch
+cpu_cycles = auto
+```
 
 [[Top]]
 
