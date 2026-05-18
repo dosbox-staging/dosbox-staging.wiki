@@ -64,6 +64,7 @@
   - [Eric the Unready](#eric-the-unready)
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fallout](#fallout)
+  - [Fifa International Soccer (1994)](#fifa-international-soccer-1994)
   - [Fifa 96](#fifa-96)
   - [Flashback](#flashback)
   - [Fleet Defender: The F14 Tomcat Simulation](#fleet-defender-the-f14-tomcat-simulation)
@@ -1419,6 +1420,62 @@ master_patches=data
 3. Save `fallout.cfg` and close the file.
 
 4. Open Dosbox-Staging and run Fallout as normal.
+
+[[Top]]
+
+---
+
+##  FIFA International Soccer (1994)
+
+### Required CPU settings to run FIFA International Soccer (1994)
+
+In `dosbox-staging.conf`, set `core = normal` **and** `cputype = 386_prefetch`.
+
+### Adjusting sound and music settings
+
+I. Open Dosbox-Staging and run **`CONFIG.EXE`** from the game folder.
+
+II. Highlight `SFX Card In Use` and keep pressing the right arrow key on the keyboard to choose a preferred sound card, such as `Sound Blaster 2.0`.
+
+III. Scroll to `Music Card In Use` and keep pressing the right arrow key on the keyboard to choose a preferred music card, such as `Sound Blaster 2.0`.
+
+IV. Scroll to `Change SFX Defaults` and press `Enter`.
+
+V. Input the following values:
+
+```
+IO Address  0220h
+IRQ         07
+DMA Channel 01
+DMA IRQ     01
+```
+
+VI. Select `Finished Changes` and press `Enter`.
+
+VII. Scroll to `Change Music Card Defaults`  and press `Enter`. 
+
+VIII. Input the following values:
+
+```
+IO Address  0220h
+IRQ         07
+DMA Channel 01
+DMA IRQ     01
+```
+
+IX. Select `Finished Changes` and press `Enter`.
+
+X. Scroll to `Test Sound effects` and press `Enter`.  
+
+XI. After the sound effect successfully plays, press `Enter` to stop the sound test.
+
+XII. Scroll to `Test Music` and press `Enter`.
+
+XIII. After the music successfully plays, press `Enter` to stop the sound test.
+
+XIV. Scroll to `Quit.` and press `Enter` to return to the DOS prompt.
+
+XV. Type `FIFA.EXE` and press `Enter` to play FIFA International Soccer (1994)
 
 [[Top]]
 
