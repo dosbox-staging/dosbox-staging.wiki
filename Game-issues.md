@@ -144,6 +144,7 @@
   - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [The Forgotten Land](#the-forgotten-land)
+  - [The Terminator (1991)](#the-terminator-1991)
   - [Tie Fighter](#tie-fighter)
   - [Time Warriors](#time-warriors)
   - [Tomb Raider 1](#tomb-raider-1)
@@ -3454,6 +3455,16 @@ Version: 9.1.2
 ### Fixing the `error: won't run with expanded memory` error message
 
 In `dosbox-staging.conf`, set `ems = false` **and** `xms = true`.
+
+[[Top]]
+
+---
+
+## The Terminator (1991)
+
+### Required CPU settings to run The Terminator (1991)
+
+In `dosbox-staging.conf`, set `core = normal` **and** `cputype = 386_prefetch`.
 
 [[Top]]
 
