@@ -3773,6 +3773,20 @@ In Map Pack C, Episode 4, Floor 8, to find the silver key, enter the room with 2
 
 ---
 
+## Worms
+
+Worms has a persistent DMA transfer bug we haven't been able to fix with Sound Blaster 16 and other newer Sound Blaster card emulations.
+
+The workaround is setting `sbtype` to Sound Blaster 1.0:
+
+```
+C:\>config -set sbtype=sb1
+```
+
+[[Top]]
+
+---
+
 ## X-COM: Terror from the Deep
 
 If the game freezes at launch at a black screen, that's most likely because the startup batch script tries to run an executable called `INTRO` not present in the game's directory.
@@ -3796,20 +3810,6 @@ In `dosbox-staging.conf`, set `core = normal` **and** `cputype = 386_prefetch`.
 ### Game controls to play X-Men: Madness in Murderworld
 
 For game controls, refer to [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/Controller-issues#x-men-madness-in-murderworld) of the Controller Issues page in the Dosbox-Staging Wiki.
-
-[[Top]]
-
----
-
-## Worms
-
-Worms has a persistent DMA transfer bug we haven't been able to fix with Sound Blaster 16 and other newer Sound Blaster card emulations.
-
-The workaround is setting `sbtype` to Sound Blaster 1.0:
-
-```
-C:\>config -set sbtype=sb1
-```
 
 [[Top]]
 
