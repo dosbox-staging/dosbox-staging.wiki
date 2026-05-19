@@ -164,6 +164,7 @@
   - [Wolfenstein 3D Super Upgrades: WolfMaster 2.0](#wolfenstein-3d-super-upgrades-wolfmaster-20)
   - [Worms](#worms)
   - [X-COM: Terror from the Deep](#x-com-terror-from-the-deep)
+  - [X-Men: Madness in Murderworld](#x-men-madness-in-murderworld)
 </details>
 
 ---
@@ -3781,6 +3782,20 @@ What happens then is the built-in DOSBox `INTRO` command is launched instead whi
 The workaround is to remove the`Z:\` drive from the path which contains the `INTRO` command. Execute `SET PATH=Y:\DOS` before running the game's startup script (any `PATH` will do that doesn't contains the `Z:\` drive).
 
 You can restore the default path with `SET PATH=Z:\;Y:\DOS` after exiting the game.
+
+[[Top]]
+
+---
+
+## X-Men: Madness in Murderworld
+
+### Required CPU settings to run X-Men: Madness in Murderworld
+
+In `dosbox-staging.conf`, set `core = normal` **and** `cputype = 386_prefetch`.
+
+### Game controls to play X-Men: Madness in Murderworld
+
+For game controls, refer to [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/Controller-issues#x-men-madness-in-murderworld) of the Controller Issues page in the Dosbox-Staging Wiki.
 
 [[Top]]
 
