@@ -148,6 +148,7 @@
   - [Tie Fighter](#tie-fighter)
   - [Time Warriors](#time-warriors)
   - [Tomb Raider 1](#tomb-raider-1)
+  - [Tornado](#tornado)
   - [Ultima Underworld I & II](#ultima-underworld-i--ii)
   - [Viper (1998)](#viper-1998)
   - [Virtual Pool](#virtual-pool)
@@ -3505,6 +3506,14 @@ This issue was fixed with the implementation of seeking in the MSCDEX driver for
 The inventory crash does **not** happen in `xms` mode, so you will need to set `ems = false` ***and*** `xms = true` in `dosbox-staging.conf`.
 
 [[Top]]
+
+---
+
+## Tornado
+
+### Fixing Tornado crashing in game
+
+In `dosbox-staging.conf`, set `builtin_dos_mouse_driver_model = 3button`.
 
 ---
 
