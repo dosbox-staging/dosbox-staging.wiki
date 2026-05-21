@@ -3515,6 +3515,8 @@ The inventory crash does **not** happen in `xms` mode, so you will need to set `
 
 In `dosbox-staging.conf`, set `builtin_dos_mouse_driver_model = 3button`.
 
+[[Top]]
+
 ---
 
 ## Ultima Underworld I & II
