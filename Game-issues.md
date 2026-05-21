@@ -3531,6 +3531,10 @@ mouse_raw_input = off
 mouse_sensitivity = 150
 ```
 
+### Fixing the wonky stuck mouse movement when moving the mouse very slowly
+
+In `dosbox-staging.conf`, set `builtin_dos_mouse_driver_move_threshold = 2`. 
+
 [[Top]]
 
 ---
