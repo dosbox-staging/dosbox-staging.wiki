@@ -3331,9 +3331,9 @@ In `dosbox-staging.conf`, set `vsync = off` and `dos_rate = 60`.
 
 ### Playing with much better controls than the default key binds
 
-[arena.zip](https://github.com/user-attachments/files/20735570/arena.zip) contains an `arena.map` mapper file specifically modified for Dosbox-Staging that is based on [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description).  
+[arena.zip](https://github.com/user-attachments/files/20735570/arena.zip) contains an `arena.map` mapper file specifically modified for Dosbox-Staging that is based on [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description). 
 
-Note: The latest version of TES Arena Re-Remapped, version **4.0**, now provides its own mapper file specifically for Dosbox-Staging. This mapper file can be used instead of the above `arena.map` file, but make sure that in the .bat file below that `mapperfile = ` points to the location of the TES Arena Re-Remapped 4.0 mapper file.
+Note: The latest version of TES Arena Re-Remapped, version **4.0**, now provides its own mapper file specifically for Dosbox-Staging. This mapper file can be used instead of the above `arena.map` file, but make sure that in the .bat file below that `mapperfile = ` points to the location of the TES Arena Re-Remapped 4.0 mapper file. For those who do not want to create a Nexus account to download the mapper file, instead go to [ModDB: TES Arena Re-Remapped](https://www.moddb.com/downloads/tes-arena-remapped).
 
 To use this mapper file:
 
