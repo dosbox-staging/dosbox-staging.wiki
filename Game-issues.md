@@ -78,6 +78,7 @@
   - [GTA/GTA "London"](#gta)
   - [Hammer of the Gods](#hammer-of-the-gods)
   - [Heroes of Might & Magic](#heroes-of-might--magic)
+  - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hi-Octane](#hi-octane)
   - [Hostages (USA: Hostage: Rescue Mission)](#hostages-usa-hostage-rescue-mission)
   - [In the 1st Degree](#in-the-1st-degree)
@@ -1753,6 +1754,121 @@ You can check it worked well by looking after DOSBox Staging's log while running
 ```
 DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 ```
+[[Top]]
+
+---
+
+## Hexen: Beyond Heretic 
+
+### Using `touch` to fix invalid time stamp error in Hexen's installer
+
+https://www.vogons.org/viewtopic.php?p=176300#p176300
+
+```
+(Courtesy of Vogons user Rogo):
+
+There actually is a solution without using unlicensed copies of the game(s). 
+Raymond's initial idea was the right way to go. 
+The patcher looks for the date 10-15-95. Using touch, the command would look like:
+
+touch -d '15 October 1995' /path/to/hexen/*.*
+
+The patcher still gives me an error using this method, 
+but the hexen.exe and hexen.wad files were both patched successfully.
+```
+The specific command syntax needed can be either:
+
+`touch -d "1995-10-15" /path/to/hexen/*.*`
+
+or
+
+`touch -t 199510150000 /path/to/hexen/*.*`
+
+For further information on how to use the `touch` command's `-d` or `-t` switches, go [here](https://www.man7.org/linux/man-pages/man1/touch.1.html#DATE_STRING).
+
+To read the same documentation at the Bash prompt, run `man touch` or `info touch` accordingly.
+
+Windows users will need to read [this](https://www.winhelponline.com/blog/change-accessed-modified-created-file-date-timestamp-windows/) and change all three timestamps, (Created, Modified, and Accessed), to the above date.
+
+### Deathkings of the Dark Citadel - official DOS patch to fix CD music playing incorrectly
+
+Dosbox Staging's method uses the [official patch](https://www.doomworld.com/idgames/idstuff/hexen/dkpatch) released by Raven Software in 1996. 
+
+> [!NOTE]
+> If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because GOG editions of both games are already patched. The physical CD and Steam releases are not patched, therefore these instructions apply to them _**only**_. For Steam users, the file location is the Deathkings `base` folder. Simply mount your Deathkings `base` folder in DOSBox Staging then run the patch from that mounted folder.
+
+* [Files Location](https://steamdb.info/depot/2371/) for Steam's Hexen: Deathkings of the Dark Citadel Release
+
+The instructions below assume that you installed **Hexen: Beyond Heretic 1.1** in `c:\hexen`, because that is where Hexen: Deathkings of the Dark Citadel's installer assumes Hexen: Beyond Heretic has been installed. Deathkings also requires **Hexen 1.1** to be installed, and the Deathkings' physical CD itself contains a patch to upgrade Hexen: Beyond Heretic from **1.0** to **1.1** (in case you need it).
+
+I. Install Hexen: Deathkings of the Dark Citadel itself using Dosbox Staging. The default folder will be `C:\HEXENDK`
+but you can change this to whatever you want. 
+
+II. Close Dosbox Staging, go to https://www.doomworld.com/idgames/idstuff/hexen/dkpatch and download `dkpatch.zip`
+from one of the given links on the right side of the page.
+
+III. Extract both `PATCH.EXE` and `PATCH.RTP` from `dkpatch.zip` into your newly created Deathkings directory. 
+If you used the default Deathkings location, you will now have `C:\HEXENDK\PATCH.EXE` and `C:\HEXENDK\PATCH.RTP`
+in this directory. If you used another location, place these two files in the Deathkings install folder you 
+previously designated.
+
+IV. Reopen Dosbox Staging, go to the Deathkings directory the installer created, type the word `"patch"` without quotes or capital letters, and press `Enter`.
+
+V. The patcher will run and update `HEXDD.WAD` to version 1.1 and you will now be able to play Hexen's CD music 
+correctly within Dosbox Staging (Now would also be a good time to back up `HEXDD.WAD` if you have not already done so).
+
+VI. To mount Hexen's CUE file within Dosbox Staging for proper CD Music playback, use:
+
+`mount d path\to\hexencuefile.cue -t cdrom`
+
+VII. While still in Dosbox Staging, go to your `c:\hexen` folder and open `setup.exe`. In the setup menu that appears, 
+select `Choose Music Sound Card` and then the option `CD Audio`. Press `Enter` to accept the changes. If 
+this option is not set, Hexen will not play the mounted CD audio files.
+
+VIII. Back at `setup.exe`'s main menu, press `Escape`. When it asks `Quitting to DOS - Save Settings?`, select `Yes` 
+and press `Enter`. If you select `Save Parameters and Run Hexen` instead of pressing `Escape`, `setup.exe` will 
+launch the base Hexen game and not Deathkings of the Dark Citadel.
+
+IX. Now return to your `c:\hexendk` folder and run `hexendk.exe` to play Deathkings of the Dark Citadel.
+
+To reiterate: within Dosbox Staging, you must mount the CD audio, set the `CD Audio` option under `Choose Music Sound
+Card` in `setup.exe` and then run `Deathkings of the Dark Citadel`. If these steps are not followed, Hexen's 
+CD audio will not play. 
+
+### Deathkings of the Dark Citadel - unofficial non-DOS patch via Iwadpatcher-1.2
+
+This is the **unofficial** way of patching `HEXDD.WAD` that does not require Dosbox Staging and can be run within Windows 7 or higher. 
+
+> [!NOTE]
+> If you have the **GOG editions** of Hexen: Beyond Heretic and Hexen: Deathkings of the Dark Citadel, you will **not** have to follow these instructions, because the GOG editions are already patched appropriately. The physical CD and Steam releases are not patched, so these instructions apply to them _**only**_.
+
+I. Download http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip and extract its contents.
+
+II. Open the `iwadpatcher1.2-bin` folder, hold down the `Shift` key, and right click within the folder.
+
+III. Select `Open command window here` in the right click menu that just appeared.
+
+IV. In the Powershell window that appears, type the following command and press `Enter`:
+
+`.\iwadpatcher.exe -Oanynamehere.wad -VHEXDD_11 HEXDD.WAD`
+
+Make sure that your unpatched `HEXDD.WAD` is present within this directory first or the file will not patch. Also, do not put any spaces between the `-O` and `-V` switches, since those are the instructions from the included `readme.txt` file. 
+
+V. After you have patched your original `HEXDD.WAD`, delete it and rename your new file created by the `-O` switch to `HEXDD.WAD`.
+
+VI. Place `HEXDD.WAD` in either your Dosbox Staging Deathkings installation directory or the directory of a source port of choice.
+
+Iwad Patcher 1.2 - Direct Download Links: [iwadpatcher-1.2-bin.zip](http://downloads.zdaemon.org/iwadpatcher-1.2-bin.zip) ([mirror #1](https://doomgate.de/files/duub/iwadpatcher12.zip))
+
+### Deathkings of the Dark Citadel - Unofficial non-DOS patch via Omniscient
+
+Omniscient uses a GUI and not the commandline to unofficially patch Doom 1 / Ultimate Doom, Doom 2, Final Doom, Heretic, Hexen 1, and Strife IWADs.
+
+* [Omniscient - Official Site](https://drinkybird.net/doom/omniscient)
+* [Omniscient - Official Doomworld Thread](https://www.doomworld.com/forum/topic/126465-omniscient-super-simple-iwad-patcher/)
+
+Drag your Doom Engine-based IWAD onto the running Omniscient program's window and patch accordingly. Omniscient recognizes `HEXDD.WAD` as an IWAD so this program will work with Deathkings. 
+
 [[Top]]
 
 ---
