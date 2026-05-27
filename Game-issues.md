@@ -118,6 +118,7 @@
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
   - [Ravenloft: Strahd's Possession](#ravenloft-strahds-possession)
   - [Realms of the Haunting](#realms-of-the-haunting)
+  - [Renegade: Battle for Jacob's Star](#renegade-battle-for-jacobs-star)
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Retribution](#retribution-1994)
   - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not-the-riddle-of-master-lu)
@@ -2908,6 +2909,22 @@ cpu_cycles = 2400
 4. Run `install` to config your sound card.
 
 5. Run `REALMS.BAT`. 
+
+[[Top]]
+
+---
+
+## Renegade: Battle for Jacob's Star
+
+### Recommended number of protected mode CPU cycles
+
+In `dosbox-staging.conf`, set `cpu_cycles_protected = 75000`.
+
+### Running the correct game executable
+
+The correct game executable in order to run the game is **`R.EXE`**. 
+
+The `RENEGADE.BAT` batch file in the game folder has one line that already points to `R.EXE`, meaning as long as either file is executed, the game will run.
 
 [[Top]]
 
