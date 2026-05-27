@@ -118,7 +118,7 @@
   - [Quest for Glory II: Trial by Fire](#quest-for-glory-ii-trial-by-fire)
   - [Ravenloft: Strahd's Possession](#ravenloft-strahds-possession)
   - [Realms of the Haunting](#realms-of-the-haunting)
-  - [Renegade: Battle for Jacob's Star](#renegade-battle-for-jacobs-star)
+  - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Retribution](#retribution-1994)
   - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not-the-riddle-of-master-lu)
@@ -2914,7 +2914,7 @@ cpu_cycles = 2400
 
 ---
 
-## Renegade: Battle for Jacob's Star
+## Renegade: The Battle for Jacob's Star
 
 ### Recommended number of protected mode CPU cycles
 
