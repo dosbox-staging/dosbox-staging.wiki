@@ -61,6 +61,7 @@
   - [Dunkle Schatten 2](#dunkle-schatten-2)
   - [Eddy and Co (1995)](#eddy-and-co-1995)
   - [Elder Scrolls Adventures: Redguard (1998)](#elder-scrolls-adventures-redguard-1998)
+  - [Epic Pinball](#epic-pinball)
   - [Eric the Unready](#eric-the-unready)
   - [Exhumed / Powerslave (1996)](#exhumed--powerslave-1996)
   - [Fallout](#fallout)
@@ -1313,6 +1314,22 @@ For example: `mount c path\to\redguardfolder`
 Note: Replace **path\to\redguardfolder** with the specific location of your Redguard folder on your system.
 
 III. Navigate to your Redguard game folder in Dosbox-Staging, type `RGFX.EXE`, and press `Enter`.
+
+[[Top]]
+
+---
+
+## Epic Pinball
+
+###  Recommended number of real mode CPU cycles
+
+In `dosbox-staging.conf`, set `cpu_cycles = auto`.
+
+### Running the correct game executable
+
+The correct game executable in order to run the game is **`PINBALL.EXE`**. 
+
+The various `EP*.EXE` files are for the pinball tables themselves.
 
 [[Top]]
 
