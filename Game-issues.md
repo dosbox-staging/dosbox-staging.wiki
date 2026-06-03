@@ -1778,7 +1778,7 @@ DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 
 ## Hexen: Beyond Heretic 
 
-### Using `touch` to fix invalid time stamp error in Hexen's installer
+### Using `touch` to fix Hexen 1.0 to 1.1 patcher's invalid time stamp error 
 
 https://www.vogons.org/viewtopic.php?p=176300#p176300
 
