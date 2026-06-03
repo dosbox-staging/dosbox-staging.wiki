@@ -1780,6 +1780,9 @@ DMA Transfer:16-bit PCM Stereo Auto-Init freq 22050 rate 44100 size 1024
 
 ### Using `touch` to fix Hexen 1.0 to 1.1 patcher's invalid time stamp error 
 
+> [!NOTE]
+> If you have the **GOG edition** of Hexen: Beyond Heretic, you will **not** have to use the `touch` command because the GOG edition is already version 1.1. The physical CD and Steam releases are version _1.0_, therefore the instructions involving the `touch` command apply to them _**only**_. 
+
 https://www.vogons.org/viewtopic.php?p=176300#p176300
 
 ```
