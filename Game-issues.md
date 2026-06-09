@@ -522,6 +522,8 @@ With those in place, run the game's `setup.exe`, select Gravis UltraSound for bo
 
 Inside the game at the main menu, select options, and then set the music's volume to 100 and SFX's volume to 127 (full). This lets the music play at a comfortable ambient level.
 
+After initial setup, re-enable `sbtype = sb16` in `dosbox-staging.conf`, otherwise audio during the game intro will not play.
+
 [[Top]]
 
 ---
