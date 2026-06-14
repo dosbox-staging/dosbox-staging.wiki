@@ -2485,6 +2485,15 @@ The game's MT-32 driver is super crash-prone; when configured for MT-32 sound, t
 This is a problem as the music was composed for the MT-32. You might want to play the Macintosh version instead which has pre-recorded MT-32 music and features a lot more voice acting (much of the voice acting has been cut from the DOS port as the porting team could not figure out a way to compress the
 audio...)
 
+### Fixing the game's MT-32 driver crashing
+
+I. Download https://finalpatch.github.io/xeen/INTRO.CC.zip or alternatively, [INTRO.CC.zip](https://github.com/user-attachments/files/28920685/INTRO.CC.zip).
+
+II. Back up the original `INTRO.CC` file in a separate location.
+
+III. Extract `INTRO.CC` from the zip file and overwrite the existing `INTRO.CC` in the Xeen game folder.
+
+The root cause of the MT-32 driver crashing is explained in further detail [here](https://finalpatch.github.io/xeen/index.html).
 
 [[Top]]
 
