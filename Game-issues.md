@@ -2491,7 +2491,9 @@ I. Download https://finalpatch.github.io/xeen/INTRO.CC.zip or alternatively, [IN
 
 II. Back up the original `INTRO.CC` file in a separate location.
 
-III. Extract `INTRO.CC` from the zip file and overwrite the existing `INTRO.CC` in the Xeen game folder.
+III. Extract `INTRO.CC.patched` from the zip file into the Xeen game folder and delete the existing `INTRO.CC` file. 
+
+IV. Rename `INTRO.CC.patched` to `INTRO.CC`.
 
 The root cause of the MT-32 driver crashing is explained in further detail [here](https://finalpatch.github.io/xeen/index.html).
 
