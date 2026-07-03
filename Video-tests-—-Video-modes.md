@@ -102,8 +102,8 @@ Refer to the [VGA](#vga), [SVGA](#svga), and [VESA](#vesa) sections for further 
 
 ### 160x200 16-colour graphics mode (mode 08h, M_TANDY16)
 
-- Jumpman
-
+- Jumpman (Tandy)
+- Maniac Mansion (v1, Tandy)
 
 ### 320x200 16-colour (mode 09h, M_TANDY16)
 
