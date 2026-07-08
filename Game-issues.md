@@ -12,7 +12,7 @@
 - [Game does not run properly or at all because EMS is not set](#game-does-not-run-properly-or-at-all-because-ems-is-not-set)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Game fails to detect CD-ROM and will not start](#game-fails-to-detect-cd-rom-and-will-not-start)
-- [Name variations for a game's setup utility](#name-variations-for-a-games-setup-utility)
+- [Opening a game's setup utility to configure sound, music, and controls](#opening-a-games-setup-utility-to-configure-sound-music-and-controls)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Reversed stereo in game](#reversed-stereo-in-game)
@@ -346,9 +346,9 @@ Note: If your actual optical disc drive has a different drive letter, change **`
 
 ---
 
-# Name variations for a game's setup utility
+# Opening a game's setup utility to configure sound, music, and controls
 
-DOS games store the settings for their sound, music, and controls in a setup utility. If this file is not accessed in DOS, many DOS games will run without any music and sound, but with default controls that may not be to the user's liking.
+DOS games store the settings for their sound, music, and controls in a setup utility located in the game folder. If this file is not run and configured in DOS, many DOS games will run without any music and sound, but with default controls that may not be to the user's liking.
 
 To access a game's setup utility: 
 
