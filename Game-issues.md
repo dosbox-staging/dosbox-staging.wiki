@@ -12,6 +12,7 @@
 - [Game does not run properly or at all because EMS is not set](#game-does-not-run-properly-or-at-all-because-ems-is-not-set)
 - [Install/setup process takes forever](#installsetup-process-takes-forever)
 - [Game fails to detect CD-ROM and will not start](#game-fails-to-detect-cd-rom-and-will-not-start)
+- [Name variations for a game's setup utility](#name-variations-for-a-games-setup-utility)
 - [Screen flickering](#screen-flickering)
 - [Setup reports `not enough space`](#setup-reports-not-enough-space)
 - [Reversed stereo in game](#reversed-stereo-in-game)
@@ -344,6 +345,53 @@ Note: If your actual optical disc drive has a different drive letter, change **`
 [[Top]]
 
 ---
+
+# Name variations for a game's setup utility
+
+DOS games store the settings for their sound, music, and controls in a setup utility. If this file is not accessed in DOS, many DOS games will run without any music and sound, but with default controls that may not be to the user's liking.
+
+To access a game's setup utility: 
+
+1. Open Dosbox-Staging and navigate to the game folder.
+
+2. Type `dir setup*` and press `Enter`.  
+
+3. Type `dir install*` and press `Enter`.
+
+4. If the output of either command displays the filename `SETUP.EXE` or `INSTALL.EXE`, type the name of the file and press `Enter` to configure the games sound, music, and controls accordingly.
+
+5. If the game folder does **not** have either `SETUP.EXE` or `INSTALL.EXE`, search for any of the following equivalents:
+
+```
+CONFIG.BAT
+CONFIG.COM
+CONFIG.EXE
+INSTALL.BAT
+INSTALL.COM
+MENU.EXE
+SETSOUND.BAT
+SETUP.BAT
+SETUP.COM
+SNDSETUP.EXE
+SOUND.BAT
+SOUND.COM
+SOUND.EXE
+SVGASET.EXE
+```
+
+6. If a game does not have **any** kind of setup or install file in its game directory, the game's settings will most likely be found in the game executable's main menu itself. Examples of games with internal setup menus include, but are not limited to:
+
+```
+Bio Menace
+Commander Keen 4 through 6
+Major Stryker
+Wolfenstein 3D
+```
+
+[[Top]]
+
+---
+
 # Screen flickering
 
 1. If the whole screen or part of it (like the HUD) is flickering in late-90s
