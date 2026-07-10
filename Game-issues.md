@@ -388,6 +388,8 @@ Major Stryker
 Wolfenstein 3D
 ```
 
+7. When a DOS game's sound and music does not play, verify in the game's setup utility that the game is using Dosbox-Staging's default Sound Blaster audio hardware values of `I/O Port Address 220, IRQ 7, and DMA 1` for sound and music. If these values are not set accordingly, games will run **without** sound and music. If the DOS game in question instead uses CD Audio for its music, also refer to [this section](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues/#game-fails-to-detect-cd-rom-and-will-not-start).
+
 [[Top]]
 
 ---
