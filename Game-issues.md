@@ -3071,7 +3071,7 @@ REELMAGIC: Operating at 48000 Hz without resampling
 REELMAGIC: Initialised ReelMagic MPEG playback card and driver
 ```
 
-**Important: If these two lines do not appear in the Dosbox Status Window, then the ReelMagic card and driver are not enabled.**
+**Important: If these two lines do not appear there, then the ReelMagic card and driver are not enabled.**
 
 III. Navigate to the Return to Zork game folder and run the file `RTZ.BAT` to start the game.
 
