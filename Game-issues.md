@@ -123,6 +123,7 @@
   - [Renegade: The Battle for Jacob's Star](#renegade-the-battle-for-jacobs-star)
   - [Rescue Rover 1 and 2](#rescue-rover-1-and-2)
   - [Retribution](#retribution-1994)
+  - [Return to Zork](#return-to-zork)
   - [Ripley's Believe It or Not!: The Riddle of Master Lu](#ripleys-believe-it-or-not-the-riddle-of-master-lu)
   - [Ripper (1996)](#ripper-1996)
   - [Rise of the Triad: Dark War](#rise-of-the-triad-dark-war)
@@ -3044,6 +3045,35 @@ If you just want to go directly to the game **without** seeing this screen, do t
 The installer performs a CD speed test and will crash with a divide error if run from the ISO.
 
 To skip the CD speed test, run `install /c`.
+
+[[Top]]
+
+---
+
+## Return to Zork
+
+### Fixing static / distortion noise after videos play
+
+In `dosbox-staging.conf`, set `sbtype = sbpro2`.
+
+Additionally, open Dosbox-Staging, run the game's setup utility `INSTALL.EXE`, and choose `Sound Blaster Pro`.
+
+### Playing the ReelMagic version
+
+I. In `dosbox-staging.conf`, set `reelmagic = on` and `xms = true` if the latter is not already set to that value.
+
+**Important: XMS is required to play the ReelMagic version which will not run if this value is not set.**
+
+II. Open Dosbox-Staging and verify that the following two lines are displayed in the Dosbox Status Window:
+
+```
+REELMAGIC: Operating at 48000 Hz without resampling
+REELMAGIC: Initialised ReelMagic MPEG playback card and driver
+```
+
+**Important: If these two lines do not appear in the Dosbox Status Window, then the ReelMagic card and driver are not enabled.**
+
+III. Navigate to the Return to Zork game folder and run the file `RTZ.BAT` to start the game.
 
 [[Top]]
 
