@@ -163,6 +163,7 @@
   - [Wing Commander 2](#wing-commander-2)
   - [Wing Commander 3](#wing-commander-3)
   - [Wing Commander 4](#wing-commander-4)
+  - [Wings of Glory](#wings-of-glory)
   - [Wingstar](#wingstar)
   - [Witchaven I & II](#witchaven-i--ii)
   - [Wizball](#wizball)
@@ -3887,6 +3888,27 @@ cpu_cycles = 75000
 ### Optimal CPU cycles
 
 Set `cpu_cycles_protected = 50000` in `dosbox-staging.conf`.
+
+[[Top]]
+
+---
+
+## Wings of Glory
+
+### Improving plane maneuverability when using a joystick
+
+In `dosbox-staging.conf`, set the following values:
+
+```ini
+[dos]
+ems = false
+
+[ipx]
+ipx = false
+
+[joystick]
+timed = false
+```
 
 [[Top]]
 
