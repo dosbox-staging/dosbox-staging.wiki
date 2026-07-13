@@ -224,12 +224,36 @@ sensitivity = 50, 100
 
 [arena.zip](https://github.com/user-attachments/files/20735570/arena.zip) contains an `arena.map` mapper file specifically modified for Dosbox-Staging that is based on [TES Arena Re-Remapped 3.0](https://www.nexusmods.com/tesarena/mods/1?tab=description). 
 
-To use this mapper file, open `dosbox-staging.conf` in a text editor, go to the `[sdl]` section, locate the `mapperfile` setting, and specify the path to `arena.map` accordingly.  For example:  `mapperfile = c:\dosgames\arena\arena.map`
+Note: The latest version of TES Arena Re-Remapped, version **4.0**, now provides its own mapper file specifically for Dosbox-Staging. This mapper file can be used instead of the above `arena.map` file, but make sure that in the .bat file below that `mapperfile = ` points to the location of the TES Arena Re-Remapped 4.0 mapper file. For those who do not want to create a Nexus account to download the mapper file, instead go to [ModDB: TES Arena Re-Remapped](https://www.moddb.com/downloads/tes-arena-remapped).
 
-If you need to type something in the game with this mod, you need to hold down `Left-Ctrl`, so keys that were changed will change back to the original. 
+To use this mapper file:
+
+1. Configure Arena according to [these instructions](https://github.com/dosbox-staging/dosbox-staging/wiki/Setting-up-games#the-elder-scrolls-arena). If you are not running the GOG release, you can skip this step.
+
+2. Create a new .bat file, give it a name like `arenakb.bat`, and make sure that the `mapperfile` location is specified in the new .bat file before running Arena itself:
 
 ```
-QWEASD for movement
+mapperfile = path\to\arena.map
+mount d path\to\arenadisc\app -t cdrom
+c:
+cd arena_cd
+call arena.bat
+exit
+```
+
+* Notes: Adjust your `mapperfile` and `mount` lines to the relevant locations on your system. If you are using an ISO image for Arena's CD-ROM, then use `imgmount` instead of `mount`. Additionally, the `exit` command is specified so that when you eventually quit the game, you can re-start Dosbox at a later time being able to use your keyboard normally.
+
+3. Open Dosbox-Staging and run your newly created .bat file, in this case `arenakb.bat`.
+
+If you need to type something in the game with this mod, you will need to hold down `Left-Ctrl` while typing, so keys that were changed will change back to the original. If you want to type capital letters, hold down `Left-Ctrl` and `Shift` simultaneously, then type the specific letter(s) you want to use.
+
+```
+Q to turn left
+E to turn right
+W to move forward
+S to move backward
+A to strafe left
+D to strafe right
 R for rest
 F to draw your weapon
 Z for pilfering
