@@ -1,5 +1,5 @@
 > [!WARNING]
-> **Parts of this page may be outdated.** Some configuration examples may be outdated. See the [Configuration](https://dosbox-staging.github.io/docs/documentation/configuration/) chapter of the manual for current guidance.
+> **Parts of this page may be outdated.** Some configuration examples may be outdated. See the [Configuration](https://www.dosbox-staging.org/0.83/manual/using-dosbox-staging/configuration/) chapter of the manual for current guidance.
 
 <details>
   <summary>Table of contents (click to expand)</summary>
