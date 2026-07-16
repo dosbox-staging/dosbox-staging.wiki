@@ -38,6 +38,7 @@
   - [Big Red Racing](#big-red-racing)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
   - [Blood](#blood)
+  - [Broken Sword 1: The Shadow of the Templars](#broken-sword-1-the-shadow-of-the-templars)
   - [CHAMP Galagon](#champ-galagon)
   - [Chaos Engine](#chaos-engine)
   - [Chasm: The Rift](#chasm-the-rift)
@@ -857,6 +858,16 @@ machine = vesa_nolfb
 Or by using the nolfb TSR which you can run before launching the game which disables LFB, fixing this bug if you decide to go with the default svga_s3 machine.
 You can download it from here: https://www.vogons.org/viewtopic.php?t=467
 
+
+[[Top]]
+
+---
+
+## Broken Sword 1: The Shadow of the Templars
+
+### First 22 seconds of the intro are a black screen 
+
+This is **intentional** on the game's part because the narrator is doing a voice-over. 
 
 [[Top]]
 
