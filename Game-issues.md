@@ -388,6 +388,7 @@ SVGASET.EXE
 Bio Menace
 Commander Keen 4 through 6
 Major Stryker
+Quake 1
 Wolfenstein 3D
 ```
 
