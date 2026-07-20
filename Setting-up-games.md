@@ -130,6 +130,7 @@
   - [Teddybear's Revenge by Eclipse (Demoscene)](#teddybears-revenge-by-eclipse-demoscene)
   - [The Elder Scrolls: Arena](#the-elder-scrolls-arena)
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
+  - [The Space Pigs Mega Demo](#the-space-pigs-mega-demo)
   - [Tyrian 2000](#tyrian-2000)
   - [Ultima Underworld 1 and 2](#ultima-underworld-1-and-2)
   - [Viper (1998)](#viper-1998)
@@ -3687,6 +3688,16 @@ FALL.EXE Z.CFG
 `FALL.EXE Z.CFG` runs The Elder Scrolls: Daggerfall itself.
 
 After verifying that Daggerfall is working correctly in Dosbox-Staging, read the [Recommended Improvements for Daggerfall](https://github.com/dosbox-staging/dosbox-staging/wiki/Game-issues#the-elder-scrolls-daggerfall) section on the Dosbox-Staging Wiki's Game Issues page. After completing the steps listed there, Daggerfall will be patched to its latest official version (2.13), game performance will be improved, mouselook will be enabled,  savestates will no longer be corrupted, and WASD Controls will be configured.
+
+## The Space Pigs Mega Demo
+
+### Demo must be run in high memory
+
+I. Open Dosbox-Staging.
+
+II. Navigate to the Space Pigs Mega Demo folder.
+
+III. Run `loadfix megademo.exe`.
 
 ## Tyrian 2000
 
