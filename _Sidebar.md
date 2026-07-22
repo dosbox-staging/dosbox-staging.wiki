@@ -51,6 +51,7 @@
 * [Video tests — Video modes](Video-tests-—-Video-modes)
 * [Learning DOS programming](Learning-DOS-programming)
 * [Intel compiler tips](Intel-compiler-tips)
+* [Dev articles](Dev-articles)
 
 ### Misc
 * [Setting up games](Setting-up-games)
