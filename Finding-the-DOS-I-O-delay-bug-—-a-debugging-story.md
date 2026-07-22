@@ -2,6 +2,8 @@
 
 _Written by Claude Code_
 
+_Related PR: [#4991](https://github.com/dosbox-staging/dosbox-staging/pull/4991)_
+
 This is the story of how a two-year-old crash workaround
 (`vga_render_per_scanline`) turned out to be hiding a ~20-year-old timing bug
 in DOSBox's DOS file I/O code, and how we found it in one evening of
