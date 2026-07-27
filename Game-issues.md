@@ -3728,7 +3728,7 @@ Version: 9.1.2
 
 ## The Forgotten Land
 
-**Important:** This game and its game menus are in **Korean**. As a result, the ability to read and understand the **Korean language** is required in order to play it at all.
+**Important:** This game and its game menus are in **Korean only**, therefore the player must be able to read and understand Korean accordingly.
 
 ### Fixing the `error: won't run with expanded memory` error message
 
