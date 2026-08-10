@@ -139,6 +139,7 @@
   - [Spelljammer: Pirates of Realmspace](#spelljammer-pirates-of-realmspace)
   - [Star Rank Boxing II](#star-rank-boxing-ii)
   - [Star Wars Dark Forces](#star-wars-dark-forces)
+  - [Star Wars: Rebel Assault 1](#star-wars-rebel-assault-1)
   - [Star Wars: Rebel Assault 2](#star-wars-rebel-assault-2)
   - [Stargunner](#stargunner)
   - [Supaplex](#supaplex)
@@ -3419,6 +3420,40 @@ dark.exe
 ```
 
 **Essentially, the Dark Forces folder is mounted twice: First as the emulated C drive and second as the emulated CD drive with drive letter D to bypass the CD Check.**  You can still access all your other DOS games (if any) in your emulated C drive without issues.
+
+[[Top]]
+
+---
+
+## Star Wars: Rebel Assault 1
+
+### Optimal CPU cycles protected count
+
+In `dosbox-staging.conf`, set `cpu_cycles_protected = 60000`.
+
+### Configuring sound, music, and controls
+
+I. Open Dosbox-Staging.
+
+II. Mount the Star Wars: Rebel Assault 1 iso as the D drive:
+
+`mount d path\to\rebel_assault1.iso -t cdrom`
+
+Note: The user must replace **path\to\rebel_assault1.iso** with the relevant location of the iso file in his or her system.
+
+III. Navigate to the D drive and run `REBEL.EXE` which is the Star Wars Rebel Assault 1's setup utility.
+
+IV. Select `Configuration`.
+
+V. Set `Sound Card` to `Sound Blaster and compatibles` and `CD Drive Speed` to `3x`.
+
+VI. Set `IRQ Number` to `7`, `Input Device` according to user preference, `DMA Channel` to `1`, and press `OK`.
+
+VII. Click on `Play Rebel Assault` which will run the game executable `ASSAULT.EXE`.
+
+Note: If after clicking `Play Rebel Assault`, `cpu_cycles_protected` is not `60000` when the game starts, press `CTRL` and `F12` simultaneously to increase the number to `60000`. Alternatively, if `cpu_cycles_protected` is greater than `60000`, press `CTRL` and `F11` simultaneously to decrease the count to `60000`.
+
+VIII. For subsequent playthroughs since the game has now been configured, run the game executable `ASSAULT.EXE` **instead of** `REBEL.EXE`.
 
 [[Top]]
 
