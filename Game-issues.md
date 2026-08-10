@@ -3616,7 +3616,7 @@ Important: `.COM` files in the DOS context are not URLs for websites, but are an
 
 2. Open Dosbox-Staging, navigate to the game folder, and run the executable file **`MARVEL.COM`** as normal.
 
-* Optional: **Before** running **`MARVEL.COM`**, type `sound ba000`in the game folder at the Dosbox-Staging command prompt and press `ENTER` to enable the game's Adlib music.
+* Optional: **Before** running **`MARVEL.COM`**, type `sound ba000` in the game folder at the Dosbox-Staging command prompt and press `ENTER` to enable the game's Adlib music.
 
 3. After running **`MARVEL.COM`**, at the `Select Video Mode` screen, choose `EGA`.
 
