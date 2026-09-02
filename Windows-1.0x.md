@@ -18,7 +18,7 @@
 # Introduction
 This guide was last verified with DOSBox-Staging version 0.83. Configuration options and behavior may change in future releases.
 
-Windows 1.0x was Microsoft's first commercial release of Windows.
+Windows 1.0x was Microsoft's first release of the Windows graphical operating environment, initially released in 1985.
 
 There were four official releases, plus some OEM editions. The IBM OEM edition is the most interesting as it adds notable hardware support.
 
