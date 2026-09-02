@@ -275,6 +275,8 @@ CONFIG -SET MOUSE COM_MOUSE_MODEL=2BUTTON
 CONFIG -SET SERIAL SERIAL1=MOUSE
 ```
 
+Then during Windows SETUP, when asked what kind of pointing device you have, select the "Microsoft Mouse (Bus/Serial)" option.
+
 **Mouse Systems mouse**
 This is an alternative mouse that can be used. It supports up-to 3 mouse buttons.
 
