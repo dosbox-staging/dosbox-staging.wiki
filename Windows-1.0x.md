@@ -2,127 +2,50 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-  - [Windows 1.01](#windows-101)
-  - [Windows 1.02](#windows-102)
-  - [Windows 1.03](#windows-103)
-  - [Windows 1.04](#windows-104)
-  - [Windows 1.04 - IBM OEM](#windows-104---IBM-OEM)
-- [DOSBox Config](#dosbox-config)
+- [Which version should I use?](#which-version-should-i-use)
+- [DOSBox-Staging Config](#dosbox-staging-config)
 - [Installation](#installation)
 - [Video](#video)
 - [Mouse](#mouse)
 - [Printing](#printing)
 - [Known Issues](#known-issues)
-  - [Running Windows 1.0x SETUP](#running-windows-10x-setup)
-  - [Running Windows 1.0x from DOSBox Staging](#running-windows-10x-from-dosbox-staging)
-  - [Running Windows 1.0x from real DOS](#running-windows-10x-from-real-dos)
+- [Historical version information](#historical-version-information)
 - [Resources](#resources)
 
 </details>
 
 ---
 # Introduction
-Windows 1.0x was the first Windows release
+This guide was last verified with DOSBox-Staging version 0.83. Configuration options and behavior may change in future releases.
 
-NOTE: Although Windows 1.0x can be installed in DOSBox, there is little practical use other than curiosity or historical research. Most early 16-bit Windows games and applications run just as well, or better, under the later [Windows 3.1x](Windows-3.1x).
+Windows 1.0x was Microsoft's first commercial release of Windows.
 
-## Windows 1.01
-Initial US release, released on November 20, 1985.
-It was an early release, specifically meant for the US market.
-It lacks support for international keyboards or other regional settings.
+There were four official releases, plus some OEM editions. The IBM OEM edition is the most interesting as it adds notable hardware support.
 
-When running `SETUP` to install Windows 1.01, it is recommended to select the following options for use with DOSBox:
-- Select "Continue" to start the installation
-- Confirm to install to `C:\WINDOWS`
-- Select "Continue" to confirm you understand the requirements
-- Select "Microsoft Mouse (Bus/Serial)"
-- Select "EGA (more than 64K) with Enhanced Color Display"
-- When Windows setup asks for the "Build" disk, press ENTER
-- When Windows setup asks for the "Utilities" disk, press ENTER
-- When asked about a printer, select to Continue
-- When Windows setup asks for the "Desktop Applications" disk, press ENTER
-- When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
+| Version      | Release       | Notable additions                         | Recommended video | Mouse           |
+| ------------ | ------------- | ----------------------------------------- | ----------------- | --------------- |
+| 1.01         | Nov. 20, 1985 | Initial US release                        | EGA               | Microsoft Mouse |
+| 1.02         | May 14, 1986  | International keyboards/regional settings | EGA               | Microsoft Mouse |
+| 1.03         | Aug. 24, 1986 | Additional drivers, including Tandy       | EGA               | Microsoft Mouse |
+| 1.04         | Apr. 8, 1987  | Basic PS/2 support                        | EGA               | Microsoft Mouse |
+| 1.04 IBM OEM | May 27, 1987  | VGA, MCGA, 8514/A, PS/2 mouse             | VGA               | PS/2 Mouse      |
 
-## Windows 1.02
-Release May 14, 1986, mainly for the European market. It adds support for international keyboards and regional settings.
-
-When running `SETUP` to install Windows 1.02, it is recommended to select the following options for use with DOSBox:
-- Select "Continue" to start the installation
-- Select "Setup on a hard disk"
-- Confirm to install to `C:\WINDOWS`
-- Select "Continue" to confirm you understand the requirements
-- Select an appropriate keyboard layout
-- Select "Microsoft Mouse (Bus/Serial)"
-- Select "EGA (more than 64K) with Enhanced Color Display"
-- When Windows setup asks for the "Build" disk, press ENTER
-- When Windows setup asks for the "Utilities" disk, press ENTER
-- When asked about a printer, select to Continue
-- When Windows setup asks for the "Font" disk, press ENTER
-- When Windows setup asks for the "Desktop Applications" disk, press ENTER
-- When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
-
-## Windows 1.03
-Windows 1.03 was released August 24, 1986. It adds additional drivers, including for Tandy graphics.
-
-When running `SETUP` to install Windows 1.03, it is recommended to select the following options:
-- Select "Continue" to start the installation
-- Select "Setup on a hard disk"
-- Confirm to install to `C:\WINDOWS`
-- Select "Continue" to confirm you understand the requirements
-- Select an appropriate keyboard layout
-- Select "Microsoft Mouse (Bus/Serial)"
-- Select "EGA (more than 64K) with Enhanced Color Display"
-- When Windows setup asks for the "Build" disk, press ENTER
-- When Windows setup asks for the "Utilities" disk, press ENTER
-- When asked about a printer, select to Continue
-- When Windows setup asks for the "Font" disk, press ENTER
-- When Windows setup asks for the "Desktop Applications" disk, press ENTER
-- When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
-
-## Windows 1.04
-Released April 8, 1987. Adds very basic support for PS/2 (but lacks drivers for PS/2 mouse or VGA).
-
-When running `SETUP` to install Windows 1.04, it is recommended to select the following options:
-- Select "Continue" to start the installation
-- Select "Setup on a hard disk"
-- Confirm to install to `C:\WINDOWS`
-- Select "Continue" to confirm you understand the requirements
-- Select an appropriate keyboard layout
-- Select "Microsoft Mouse (Bus/Serial)"
-- Select "EGA (more than 64K) with Enhanced Color Display"
-- When Windows setup asks for the "Build" disk, press ENTER
-- When Windows setup asks for the "Utilities" disk, press ENTER
-- When asked about a printer, select to Continue
-- When Windows setup asks for the "Font" disk, press ENTER
-- When Windows setup asks for the "Desktop Applications" disk, press ENTER
-- When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
-
-## Windows 1.04 - IBM OEM
-Released May 27, 1987 by IBM as part of their "Personal Publishing System" and "Collegiate Kit" bundles.
-
-This release adds support for VGA, MCGA, 8514/A and PS/2 Mouse.
-
-When running `SETUP` to install Windows 1.04 - IBM OEM release, it is recommended to select the following options:
-- Select "Continue" to start the installation
-- Select "Setup on a hard disk"
-- Confirm to install to `C:\WINDOWS`
-- Select "Continue" to confirm you understand the requirements
-- Select an appropriate keyboard layout
-- Select "IBM Personal System/2 Mouse"
-- Select "IBM Personal System/2 Model 50, 60, 80"
-- When Windows setup asks for the "Build" disk, press ENTER
-- When Windows setup asks for the "Utilities" disk, press ENTER
-- When asked about a printer, select to Continue
-- When Windows setup asks for the "Font" disk, press ENTER
-- When Windows setup asks for the "Desktop Applications" disk, press ENTER
-- When Windows setup asks for the "Microsoft Write Program" disk, press ENTER
-
-[[Top]]
+NOTE: Various other OEM versions were released by system vendors, these have not been tested with DOSBox-Staging, and may not work as they were meant for specific hardware which is not emulated.
 
 ---
-# DOSBox config
-Here is an example dosbox config for use with Windows 1.0x. Save this as `dosbox.conf` in the root of the directory where you will install Windows 1.0x.
-Make sure to adjust the **MOUNT** path for the C: drive to a suitable location for your host system.
+## Which version should I use?
+
+Generally the **Windows 1.04** or **1.04 IBM OEM** versions should be preferred.
+
+Important: **Windows 1.04 IBM OEM** is different from the standard Windows 1.04 release. If you want VGA and PS/2 mouse support, use the IBM OEM release and select the appropriate video and mouse drivers during SETUP.
+
+NOTE: Running **Windows 1.0x** in DOSBox-Staging, generally has little practical use outside of historical interest and compatibility testing. Most early 16-bit Windows applications will generally be easier to use with [Windows 3.1x](Windows-3.1x).
+
+
+---
+# DOSBox-Staging config
+Here is an example DOSBox-Staging configuration file for use with Windows 1.0x. Save this as `dosbox.conf` in the root of the directory where you will install Windows 1.0x.
+Make sure to adjust the **MOUNT** path for the virtual C: drive to a suitable location for your host system.
 
 ```ini
 [dos]
@@ -131,22 +54,31 @@ expand_shell_variable=true
 
 [autoexec]
 @ECHO OFF
+
+REM Change this path to the directory which will contain your Windows 1.0x installation
 MOUNT C /home/myuser/winroot
+
 C:
 SET PATH=%PATH%;C:\WINDOWS;
+
+REM Detect the IBM OEM release
 IF EXIST C:\WINDOWS\IBMMOUSE.DRV GOTO WINDOWS.IBM
 IF EXIST C:\WINDOWS\WIN.COM      GOTO WINDOWS
+
 ECHO No Windows installation found
 GOTO END
 
 :WINDOWS
-ECHO Starting Windows 1.0x with Serial Mouse Systems Mouse
+ECHO Starting Windows 1.0x with Microsoft Mouse
+CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows 1.0x'
+CONFIG -SET MOUSE COM_MOUSE_MODEL=2BUTTON
 CONFIG -SET SERIAL SERIAL1=mouse
 C:\WINDOWS\WIN.COM
 GOTO END
 
 :WINDOWS.IBM
 ECHO Starting Windows 1.04 IBM OEM Release
+CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows 1.04 IBM OEM'
 C:\WINDOWS\WIN.COM
 GOTO END
 
@@ -157,116 +89,240 @@ GOTO END
 
 ---
 # Installation
-The installation steps provided are for installing Windows 1.0x in a folder mount. It is also possible to boot real DOS in DOSBox and run Windows 1.0x from there, but this is not covered by these instructions.
 
-Start DOSBox with the above config file, and mount the DOSBox virtual C: drive to a folder:
+The installation steps provided are for installing Windows 1.0x in a folder mount. It is also possible to boot real DOS in DOSBox-Staging and run Windows 1.0x from there, but this is not covered by these instructions.
 
-e.g. to mount the current host directory (`.`) as the virtual DOSBox C: drive, and make it the current drive:
+Two preparation methods are described below. For both methods it is assumed that you have started DOSBox-Staging with the config file above.
 
-```bat
-SUBST A: .
-MOUNT C .
-C:
-```
+## Preparation: Recommended method
 
-Windows 1.0x shipped on three to seven floppy disks, depending on version and media type.
-It is possible to mount them all and swap between them with the CTRL-F4 hot-key when prompted by the Windows installer to swap the disk.
-But this is a laborious process, and DOSBox provides no feedback that the disk has been swapped or which disk is the current one (other then looking at the LOG output).
+**In short:** For the simplest installation, extract the contents of all Windows 1.x floppy images into a single `C:\INSTALL` directory, start DOSBox-Staging with the configuration file above, and run `C:\INSTALL\SETUP`.
 
-If you want to use this process, it is recommended to use high-density media types such as 1.2MB disk images.
+Windows 1.x has unusual installation requirements and does not properly recognize a conventional hard-disk directory as installation media. The procedure below uses a floppy substitution method to work around this limitation.
 
-e.g., when using a 5 disk version:
+**Step-by-step:** Start DOSBox-Staging with the above config file, and ensure the DOSBox-Staging virtual C: drive is mounted to a host folder:
 
-```bat
-IMGMOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG DISK05.IMG
-A:
-SETUP
-```
-
-Another way is to extract the contents of all the disk images and place it in a single folder, such as `INSTALL`.
+The next step is to extract the contents of all the disk images and copy this content into a single folder, such as `INSTALL`.
 This is also useful if in the future you ever need to re-install Windows 1.0x.
-You can use any program that can open the disk image files to extract them, including DOSBox itself!
+You can use any program that can open the disk image files to extract them, including DOSBox-Staging itself!
 
-e.g., from DOSBox when using a 5 disk version:
+For example, from the DOSBox-Staging terminal when using a 5 disk Windows version:
 
 ```bat
 MKDIR INSTALL
-IMGMOUNT -T FLOPPY A DISK01.IMG
+MOUNT A DISK01.IMG
 COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK02.IMG
+MOUNT -U A
+MOUNT A DISK02.IMG
 COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK03.IMG
+MOUNT -U A
+MOUNT A DISK03.IMG
 COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK04.IMG
+MOUNT -U A
+MOUNT A DISK04.IMG
 COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK05.IMG
+MOUNT -U A
+MOUNT A DISK05.IMG
 COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
+MOUNT -U A
 ```
 
-What you are doing here, in order is
+NOTE: Adjust both the disk image names and the amount of disks in the above example as required for the version you intend to use.
+
+These commands perform the following steps:
 1. create an `INSTALL` directory
-2. mount a floppy disk image on the DOSBox virtual A: drive
+2. mount a floppy disk image on the DOSBox-Staging virtual A: drive
 3. copy the contents of the floppy disk to the `INSTALL` folder
 4. unmount the floppy disk
 5. repeat steps 2-4 until all disks have been copied.
 
-After this, you can start the Windows installation simply from the `C:\INSTALL` folder, and the installer will not prompt for disk changes.
+The final two steps are to use the `SUBST` command to map the `INSTALL` folder on the emulated C: drive to the DOS drive A:. This is necessary as Windows 1.x SETUP expects its installation source to be presented as a floppy drive. Followed by the actual `SETUP` program to perform the installation.
 
 ```bat
-CD INSTALL
+SUBST A: INSTALL
+A:
 SETUP
 ```
+
+---
+## Preparation: Alternative method
+
+Windows 1.0x shipped on three to seven floppy disks, depending on version and media type.
+It is possible to mount them all and swap between them with a key combination, when prompted by the Windows SETUP program to swap the disk.
+But this is a laborious process, and DOSBox-Staging provides no feedback that the disk has been swapped or which disk is the current one (other than looking at the DOSBox-Staging LOG output).
+
+If you want to use this process, it is recommended to use high-density media types such as 1.2MB disk images to minimize the amount of disk swaps needed.
+
+e.g., to mount a 5 disk Windows version to the A: drive:
+
+```bat
+MOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG DISK05.IMG
+A:
+SETUP
+```
+
+When SETUP prompts you to change a disk, press the key combination (by default CTRL-F4), to swap to the next disk in the sequence, and confirm to SETUP that the next disk is inserted.
+
+## Windows SETUP
+### Windows 1.01
+As this was a US-only release, there are no options for regional preferences, such as keyboard layout.
+
+During SETUP select the following options:
+
+1. Continue
+2. Install to **C:\WINDOWS**
+3. Continue to confirm requirements
+4. Pointing device: **Microsoft Mouse (Bus/Serial)**
+5. Graphics adapter: **EGA (more than 64K) with Enhanced Color Display**
+6. Accept the default/continue for the remaining disks:
+   - Build
+   - Utilities
+   - Printer
+   - Desktop Applications
+   - Microsoft Write Program
+
+### Windows 1.02 - 1.04
+The main difference is that you will be asked to select your keyboard layout.
+
+1. Continue
+2. Select to "Setup on a hard disk"
+2. Install to **C:\WINDOWS**
+3. Continue to confirm requirements
+4. Keyboard: Select an appropriate option for your system
+4. Pointing device: **Microsoft Mouse (Bus/Serial)**
+5. Graphics adapter: **EGA (more than 64K) with Enhanced Color Display**
+6. Accept the default/continue for the remaining disks:
+   - Build
+   - Utilities
+   - Printer
+   - Desktop Applications
+   - Microsoft Write Program
+
+### Windows 1.04 IBM OEM
+This release introduces IBM PS/2 specific hardware support.
+
+1. Continue
+2. Select to "Setup on a hard disk"
+2. Install to **C:\WINDOWS**
+3. Continue to confirm requirements
+4. Keyboard: Select an appropriate option for your system
+4. Pointing device: **IBM Personal System/2 Mouse**
+5. Graphics adapter: **IBM Personal System/2 Model 50, 60, 80**
+6. Accept the default/continue for the remaining disks:
+   - Build
+   - Utilities
+   - Printer
+   - Desktop Applications
+   - Microsoft Write Program
+
+The above options will setup Windows for PS/2 mouse and VGA graphics.
 
 [[Top]]
 
 ---
 # Video
-By default, the best possible video option that DOSBox Staging can offer is:
-- VGA 640x480 in 16 colours for the IBM OEM release of Windows 1.04
-- EGA 640x350 in 16 colours for all other Windows 1.0x releases
+By default, the best possible video option that DOSBox-Staging can offer is:
 
-While there are no Windows 1.0x drivers for any of the SVGA adapters that DOSBox Staging emulates, there is a [patch available](http://www.seasip.info/DOS/Win1/vga.html) that can convert the Windows 1.0x EGA driver to VESA 800x600 in 16 colours.
-But note that this does not work with the IBM OEM release of Windows 1.04, as that release does not include the EGA drivers.
+| Windows version      | Maximum supported configuration in DOSBox-Staging |
+| -------------------- | ------------------------------------------------- |
+| Windows 1.01–1.04    | EGA 640×350, 16 colors                            |
+| Windows 1.04 IBM OEM | VGA 640×480, 16 colors                            |
+
+
+While there are no Windows 1.0x drivers for any of the SVGA adapters that DOSBox-Staging can emulate, there is a [patch available](http://www.seasip.info/DOS/Win1/vga.html) that can convert the Windows 1.0x EGA driver to VESA 800x600 in 16 colors.
+But note that this does not work with the Windows 1.04 IBM OEM release, as that release does not include the necessary EGA drivers.
 
 [[Top]]
 
 ---
 # Mouse
-Windows 1.0x does not use the DOS mouse driver that DOSBox provides.
-Instead it uses its own mouse driver, which must be selected during Windows `SETUP`.
-This has the effect that by default you will need to click in the DOSBox window to lock the mouse to the window area.
+Except for the special **Windows 1.04 IBM OEM** release, Windows 1.0x does not support the IBM PS/2 mouse that DOSBox-Staging emulates by default. As such it is necessary to configure DOSBox-Staging to emulate a serial mouse instead, and select an appropriate mouse model during Windows SETUP.
 
-It is possible to set DOSBox Staging to seamless mouse mode regardless, but this can cause some issues with the mouse cursor positioning, especially around the window borders.
-To enable this, add the following lines to your DOSBox config file:
+DOSBox-Staging by default provides a DOS Mouse driver. However, Windows requires its own mouse driver to be used instead, which must be selected during Windows `SETUP`.
+
+Because of this change of mouse driver, you loose seamless mouse support when running DOSBox-Staging in windowed mode, and you must click in the DOSBox-Staging window for it to "capture" the mouse and allow it to be used by Windows.
+
+To release the mouse, you can (by default) press the middle mouse button or use the CTRL-F10 key combination.
+
+It is possible to set DOSBox-Staging to seamless mouse mode regardless, but this can cause some issues with the mouse cursor positioning, especially around the window borders.
+To enable this, add the following lines to your DOSBox-Staging config file:
 
 ```ini
 [mouse]
-mouse_capture=seamless
+mouse_capture = seamless
 ```
+
+If you find your mouse too sensitive in Windows 1.0x, you may want to change the default sensitivity by setting something like `mouse_sensitivity = 60` (default value is 100) in the `[mouse]` section of your DOSBox-Staging config file.
+
+### Windows 1.0x
+
+There are two mouse types supported by Windows 1.0x that can be used with DOSBox-Staging
+
+**Microsoft mouse**
+This is the mouse used in the config example. It supports up-to 2 mouse buttons.
+
+Set the following options in your DOSBox-Staging config:
+```ini
+[mouse]
+com_mouse_model = 2button
+
+[serial]
+serial1 = mouse
+```
+Or run the following commands from the DOSBox-Staging terminal:
+```bat
+CONFIG -SET MOUSE COM_MOUSE_MODEL=2BUTTON
+CONFIG -SET SERIAL SERIAL1=MOUSE
+```
+
+**Mouse Systems mouse**
+This is an alternative mouse that can be used. It supports up-to 3 mouse buttons.
+
+Set the following options in your DOSBox-Staging config:
+```ini
+[serial]
+serial1 = mouse
+```
+or run the following command from the DOSBox terminal:
+```bat
+CONFIG -SET SERIAL SERIAL1=MOUSE
+```
+
+Then during Windows SETUP, when asked what kind of pointing device you have, select the "Mouse Systems or VisiOn Mouse (COM1)" option.
+
+
+Then during Windows SETUP, when asked what kind of pointing device you have, select the "Microsoft Mouse (Bus/Serial)" option.
+
+### Windows 1.04 IBM OEM
+
+This is the only Windows 1.0x release that supports the IBM PS/2 mouse, which DOSBox-Staging emulates by default. As such it does not require any special DOSBox-Staging config settings. During Windows SETUP, when asked what kind of pointing device you have, simply select the "IBM Personal System/2 Mouse" option.
 
 [[Top]]
 
 ---
 # Printing
-DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
-As such you cannot print directly from Windows 1.0x to a real printer.
 
-Also the work-around available in later Windows versions to print to a file does not appear to be supported by Windows 1.0x.
+Printing is not currently supported. DOSBox-Staging does not emulate a printer, so Windows 1.0x cannot print directly to a physical printer. The usual "print to file" workaround available in later Windows versions also is not supported by this release..
 
 [[Top]]
 
 ---
+
+# Historical version information
+- Windows 1.01 (1985-11-20) was the initial US release. As it was an early release, specifically meant for the US market, it lacks support for international keyboards or other regional settings.
+- Windows 1.02 (1986-05-14) adds (limited) support for international keyboards and regional settings.
+- Windows 1.03 (1986-08-24) adds additional drivers, including for Tandy 1000 graphics.
+- Windows 1.04 (1986-04-08) adds very basic support for IBM PS/2 (but lacks drivers for PS/2 mouse or VGA).
+- Windows 1.04 IBM OEM (1987-05-27). Released by IBM as part of their "Personal Publishing System" and "Collegiate Kit" bundles. This release adds support for VGA, MCGA, 8514/A and PS/2 Mouse.
+
+[[Top]]
+
 # Known issues
 ## Running Windows 1.0x SETUP
 Windows 1.0x SETUP does not really support installing from a HDD folder. As such you need to trick it by first running something like `SUBST A: C:\INSTALL`, and then running `SETUP`.
 
 ## Running Windows 1.0x from real DOS
-- Windows 1.0x will refuse to run from DOS 4.0 or later. When using such a DOS version, it is necessary to load `SETVER` to allow Windows 1.0x to run.
+When running Windows 1.0x under DOS 4.0 or later, load `SETVER` before starting Windows. See the DOS documentation for the appropriate `SETVER` configuration for your DOS version.
 
 # Resources
 - [Wikipedia: Windows 1.0](https://en.wikipedia.org/wiki/Windows_1.0)
