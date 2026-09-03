@@ -481,4 +481,4 @@ Issues that you may encounter when running Windows 2.x from real DOS:
 * [BetaWiki: Windows 2.x](https://betawiki.net/wiki/Windows_2.x)
 * [OS/2 Museum: Windows/386 2.01](https://www.os2museum.com/wp/windows386-2-01/)
 * [Overview of Windows 1.x/2.x Applications](https://toastytech.com/guis/win2x.html)
-[Top]: Windows-1.0x
+[Top]: Windows-2.x
