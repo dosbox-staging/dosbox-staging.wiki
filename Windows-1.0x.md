@@ -106,10 +106,6 @@ The next step is to extract the contents of all the disk images and copy this co
 This is also useful if in the future you ever need to re-install Windows 1.0x.
 You can use any program that can open the disk image files to extract them, including DOSBox-Staging itself!
 
-```bat
-MKDIR INSTALL
-```
-
 For example, from the DOSBox-Staging terminal when using a 5 disk Windows version:
 
 Create the `INSTALL` directory:
@@ -118,7 +114,6 @@ MKDIR INSTALL
 ```
 
 Then mount each disk image, copy its contents, and unmount it.
-
 
 ```bat
 MOUNT A DISK01.IMG
