@@ -303,7 +303,7 @@ This is the only Windows 1.0x release that supports the IBM PS/2 mouse, which DO
 ---
 # Printing
 
-Printing is not currently supported. DOSBox-Staging does not emulate a printer, as such Windows 1.0x cannot print. The usual "print to file" workaround available in later Windows versions also is not supported by this release..
+Printing is not currently supported. DOSBox-Staging does not emulate a printer, as such Windows 1.0x cannot print. The usual "print to file" workaround available in later Windows versions also is not supported by this release.
 
 [[Top]]
 
