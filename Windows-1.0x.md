@@ -121,19 +121,22 @@ Then mount each disk image, copy its contents, and unmount it.
 
 
 ```bat
-MKDIR INSTALL
 MOUNT A DISK01.IMG
 COPY A:\*.* C:\INSTALL
 MOUNT -U A
+
 MOUNT A DISK02.IMG
 COPY A:\*.* C:\INSTALL
 MOUNT -U A
+
 MOUNT A DISK03.IMG
 COPY A:\*.* C:\INSTALL
 MOUNT -U A
+
 MOUNT A DISK04.IMG
 COPY A:\*.* C:\INSTALL
 MOUNT -U A
+
 MOUNT A DISK05.IMG
 COPY A:\*.* C:\INSTALL
 MOUNT -U A
