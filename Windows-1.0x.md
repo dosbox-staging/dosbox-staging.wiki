@@ -301,9 +301,6 @@ CONFIG -SET SERIAL SERIAL1=MOUSE
 
 Then during Windows SETUP, when asked what kind of pointing device you have, select the "Mouse Systems or VisiOn Mouse (COM1)" option.
 
-
-Then during Windows SETUP, when asked what kind of pointing device you have, select the "Microsoft Mouse (Bus/Serial)" option.
-
 ### Windows 1.04 IBM OEM
 
 This is the only Windows 1.0x release that supports the IBM PS/2 mouse, which DOSBox-Staging emulates by default. As such it does not require any special DOSBox-Staging config settings. During Windows SETUP, when asked what kind of pointing device you have, simply select the "IBM Personal System/2 Mouse" option.
