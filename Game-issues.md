@@ -1908,7 +1908,7 @@ correctly within Dosbox Staging (Now would also be a good time to back up `HEXDD
 
 VI. To mount Hexen's CUE file within Dosbox Staging for proper CD Music playback, use:
 
-`mount d path\to\hexencuefile.cue -t cdrom`
+`mount d path\to\hexencuefile.cue`
 
 VII. While still in Dosbox Staging, go to your `c:\hexen` folder and open `setup.exe`. In the setup menu that appears, 
 select `Choose Music Sound Card` and then the option `CD Audio`. Press `Enter` to accept the changes. If 
@@ -2164,7 +2164,7 @@ In order to fix this bug:
 1. Download https://www.vogons.org/download/file.php?id=6745 and extract `JPFIX.COM` to the root of your mounted C drive: `C:\JPFIX.COM`.
 ([Alternative JPFIX.ZIP file link](https://github.com/user-attachments/files/17969393/JPFIX.ZIP))
 
-2. Open Dosbox-Staging and imgmount the Jurassic Park CD-ROM: `imgmount d path\to\JP_CD-ROM.cue -t cdrom`
+2. Open Dosbox-Staging and imgmount the Jurassic Park CD-ROM: `mount d path\to\JP_CD-ROM.cue`
 
 * Of course, replace **path\to\JP_CD-ROM.cue** with the location on your system.
 
@@ -2228,7 +2228,7 @@ Note: Despite its filename and file extension, `game.dat` is an **iso file** whi
 
 II. Open Dosbox-Staging and imgmount `game.dat` as your D drive:
 
-`imgmount d path\to\game.dat -t cdrom`
+`mount d path\to\game.dat -t cdrom`
 
 Note: Replace **path\to\game.dat** with the relevant location on your system.
 
@@ -2438,7 +2438,7 @@ Then Type 'L2' to play.
 
 In order to install Lemmings 2 via CD image, you will need to do the following.
 
-1) In Dosbox-Staging 0.79 and beyond, imgmount the CD image as your D Drive: `imgmount d path\to\lemmings2.iso` and change to the D drive with `D:`.
+1) In Dosbox-Staging 0.79 and beyond, imgmount the CD image as your D Drive: `mount d path\to\lemmings2.iso` and change to the D drive with `D:`.
 
 2) From the root of the CD image, xcopy all files, folders and subfolders to your mounted C drive: `xcopy /e /i *.* c:\lem2`
 
@@ -3119,12 +3119,12 @@ II. Save and close `TAKE2.INI`.
 III. Open Dosbox-Staging 0.83 RC1 or later, then mount all 6 discs as the D, E, F, G, H, and I drives respectively:
 
 ```
-mount D path\to\ripper-disc1.cue -t cdrom
-mount E path\to\ripper-disc2.cue -t cdrom
-mount F path\to\ripper-disc3.cue -t cdrom
-mount G path\to\ripper-disc4.cue -t cdrom
-mount H path\to\ripper-disc5.cue -t cdrom
-mount I path\to\ripper-disc6.cue -t cdrom
+mount D path\to\ripper-disc1.cue
+mount E path\to\ripper-disc2.cue
+mount F path\to\ripper-disc3.cue
+mount G path\to\ripper-disc4.cue
+mount H path\to\ripper-disc5.cue
+mount I path\to\ripper-disc6.cue
 ```
 
 Note: The user will need to replace the **`path\to\ripper-disc*.cue`** lines with the relevant locations of all 6 .cue files on his or her system.
@@ -3437,7 +3437,7 @@ I. Open Dosbox-Staging.
 
 II. Mount the Star Wars: Rebel Assault 1 iso as the D drive:
 
-`mount d path\to\rebel_assault1.iso -t cdrom`
+`mount d path\to\rebel_assault1.iso`
 
 Note: The user must replace **path\to\rebel_assault1.iso** with the relevant location of the iso file in his or her system.
 
@@ -3567,12 +3567,12 @@ To fix this issue, do the following:
 Imgmount all 6 discs as the D, E, F, G, H, and I drives respectively:
 
 ```
-imgmount D path\to\pandora-disc1.iso -t cdrom
-imgmount E path\to\pandora-disc2.iso -t cdrom
-imgmount F path\to\pandora-disc3.iso -t cdrom
-imgmount G path\to\pandora-disc4.iso -t cdrom
-imgmount H path\to\pandora-disc5.iso -t cdrom
-imgmount I path\to\pandora-disc6.iso -t cdrom
+mount D path\to\pandora-disc1.iso
+mount E path\to\pandora-disc2.iso
+mount F path\to\pandora-disc3.iso
+mount G path\to\pandora-disc4.iso
+mount H path\to\pandora-disc5.iso
+mount I path\to\pandora-disc6.iso
 ```
 Note: Replace the **`path\to\pandora-disc*.iso`** lines with the relevant locations of all 6 `.iso` files on your system.
 
@@ -3587,10 +3587,10 @@ Note: Replace the **`path\to\pandora-disc*.iso`** lines with the relevant locati
 Imgmount all 4 discs as the D, E, F, and G drives respectively:
 
 ```
-imgmount D path\to\killingmoon-disc1.iso -t cdrom
-imgmount E path\to\killingmoon-disc2.iso -t cdrom
-imgmount F path\to\killingmoon-disc3.iso -t cdrom
-imgmount G path\to\killingmoon-disc4.iso -t cdrom
+mount D path\to\killingmoon-disc1.iso
+mount E path\to\killingmoon-disc2.iso
+mount F path\to\killingmoon-disc3.iso
+mount G path\to\killingmoon-disc4.iso
 ```
 
 Note: Replace the **`path\to\killingmoon-disc*.iso`** lines with the relevant locations of all 4 `.iso` files on your system.
