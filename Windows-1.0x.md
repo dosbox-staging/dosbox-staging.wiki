@@ -39,7 +39,7 @@ Generally the **Windows 1.04** or **1.04 IBM OEM** versions should be preferred.
 
 Important: **Windows 1.04 IBM OEM** is different from the standard Windows 1.04 release. If you want VGA and PS/2 mouse support, use the IBM OEM release and select the appropriate video and mouse drivers during SETUP.
 
-NOTE: Running **Windows 1.0x** in DOSBox-Staging, generally has little practical use outside of historical interest and compatibility testing. Most early 16-bit Windows applications will generally be easier to use with [Windows 3.1x](Windows-3.1x).
+> NOTE: Running **Windows 1.0x** in DOSBox-Staging, generally has little practical use outside of historical interest and compatibility testing. Most early 16-bit Windows applications will generally be easier to use with [Windows 3.1x](Windows-3.1x).
 
 
 ---
@@ -174,6 +174,9 @@ SETUP
 When SETUP prompts you to change a disk, press the key combination (by default CTRL-F4), to swap to the next disk in the sequence, and confirm to SETUP that the next disk is inserted.
 
 ## Windows SETUP
+
+The exact options shown by `SETUP` depend on the Windows edition.
+
 ### Windows 1.01
 As this was a US-only release, there are no options for regional preferences, such as keyboard layout.
 
