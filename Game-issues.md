@@ -328,9 +328,9 @@ You can fix this issue in one of two ways:
 
 I. Imgmount the game's CD-ROM disc image as the game's D drive: 
 
-`imgmount d c:\dosgames\marioms\mario_is_missing.iso -t cdrom`
+`mount d c:\dosgames\marioms\mario_is_missing.iso`
 
-`imgmount d c:\dosgames\descent2\DESCENT2.CUE -t cdrom`
+`mount d c:\dosgames\descent2\DESCENT2.CUE`
 
 Note: If the game in question happens to support CD-Audio (For example: Descent 2), imgmounting the CUE file will also enable the game's CD-Audio. 
 
