@@ -96,9 +96,9 @@ Two preparation methods are described below. For both methods it is assumed that
 
 ## Preparation: Recommended method
 
-**In short:** For the simplest installation, extract the contents of all Windows 1.x floppy images into a single `C:\INSTALL` directory, start DOSBox-Staging with the configuration file above, and run `C:\INSTALL\SETUP`.
+**In short:** For the simplest installation, extract the contents of all Windows 1.0x floppy images into a single `C:\INSTALL` directory, start DOSBox-Staging with the configuration file above, and run `C:\INSTALL\SETUP`.
 
-Windows 1.x has unusual installation requirements and does not properly recognize a conventional hard-disk directory as installation media. The procedure below uses a floppy substitution method to work around this limitation.
+Windows 1.0x has unusual installation requirements and does not properly recognize a conventional hard-disk directory as installation media. The procedure below uses a floppy substitution method to work around this limitation.
 
 **Step-by-step:** Start DOSBox-Staging with the above config file, and ensure the DOSBox-Staging virtual C: drive is mounted to a host folder:
 
@@ -146,7 +146,7 @@ These commands perform the following steps:
 4. unmount the floppy disk
 5. repeat steps 2-4 until all disks have been copied.
 
-The final two steps are to use the `SUBST` command to map the `INSTALL` folder on the emulated C: drive to the DOS drive A:. This is necessary as Windows 1.x SETUP expects its installation source to be presented as a floppy drive. Followed by the actual `SETUP` program to perform the installation.
+The final two steps are to use the `SUBST` command to map the `INSTALL` folder on the emulated C: drive to the DOS drive A:. This is necessary as Windows 1.0x SETUP expects its installation source to be presented as a floppy drive. Followed by the actual `SETUP` program to perform the installation.
 
 ```bat
 SUBST A: INSTALL
