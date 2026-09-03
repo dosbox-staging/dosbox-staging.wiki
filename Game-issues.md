@@ -508,7 +508,7 @@ For example:
 
 OR
 
-`imgmount d path\to\across_the_rhine.iso -t cdrom`
+`mount d path\to\across_the_rhine.iso`
 
 Note: Replace `d:\` or `path\to\across_the_rhine.iso` with the relevant location on your system, depending on the command you want to use.
 
