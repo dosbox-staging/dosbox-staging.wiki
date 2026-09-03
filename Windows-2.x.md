@@ -53,7 +53,7 @@ The Windows 2.x naming scheme can be confusing. The `/286` and `/386` suffixes d
 
 | Edition               | Typical installation directory | Start command under DOSBox Staging | 386 features   |
 | --------------------- | ------------------------------ | ---------------------------------- | -------------- |
-| Windows 2.01          | `C:\WIN386`                    | `WIN86.COM`                        | Not available  |
+| Windows/386 2.01      | `C:\WIN386`                    | `WIN86.COM`                        | Not available  |
 | Windows 2.03          | `C:\WINDOWS`                   | `WIN.COM`                          | Not applicable |
 | Windows/386 2.03      | `C:\WIN386`                    | `WIN86.COM`                        | Not available  |
 | Windows/286 2.10/2.11 | `C:\WINDOWS`                   | `WIN.COM`                          | Not applicable |
