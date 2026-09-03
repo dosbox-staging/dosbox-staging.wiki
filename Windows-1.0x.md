@@ -223,11 +223,10 @@ The above options will setup Windows for PS/2 mouse and VGA graphics.
 # Video
 By default, the best possible video option that DOSBox-Staging can offer is:
 
-| Windows version      | Maximum supported configuration in DOSBox-Staging |
-| -------------------- | ------------------------------------------------- |
-| Windows 1.01–1.04    | EGA 640×350, 16 colors                            |
-| Windows 1.04 IBM OEM | VGA 640×480, 16 colors                            |
-
+| Windows version      | Maximum supported configuration | Option to select in Windows SETUP               |
+| -------------------- | ------------------------------- |-------------------------------------------------|
+| Windows 1.01–1.04    | EGA 640×350, 16 colors          | EGA (more than 64K) with Enhanced Color Display |
+| Windows 1.04 IBM OEM | VGA 640×480, 16 colors          | IBM Personal System/2 Model 50, 60, 80          |
 
 While there are no Windows 1.0x drivers for any of the SVGA adapters that DOSBox-Staging can emulate, there is a [patch available](http://www.seasip.info/DOS/Win1/vga.html) that can convert the Windows 1.0x EGA driver to VESA 800x600 in 16 colors.
 But note that this does not work with the Windows 1.04 IBM OEM release, as that release does not include the necessary EGA drivers.
