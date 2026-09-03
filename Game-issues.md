@@ -732,7 +732,7 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 2. Open Dosbox-Staging and imgmount the Beneath the Steel Sky CDROM image as the D drive: 
 
-* `imgmount d path\to\steelsky.iso -t cdrom`
+* `mount d path\to\steelsky.iso`
 
 * Replace **path\to\steelsky.iso** with the location of the game ISO on your system.
 
@@ -742,7 +742,7 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 4. Unmount the Beneath a Steel Sky game CDROM:
 
-* `imgmount -u d`
+* `mount -u d`
 
 5. Navigate to your Beneath a Steel Sky game folder and run `skydrv.com cfg=.`
 
@@ -959,7 +959,7 @@ Creating a .bat file that includes all of the above fixes is highly recommended 
 ```
 cpu_cycles_protected = 250000
 gus = false
-imgmount d path\to\CHASMPR.cue -t cdrom
+mount d path\to\CHASMPR.cue
 c:
 cd chasm
 chasm.exe
@@ -1026,7 +1026,7 @@ mouse_sensitivity = 55,65
 
 [autoexec]
 @echo off
-mount d path\to\city2000.cue -t cdrom
+mount d path\to\city2000.cue
 mount c path\to\dosgames
 c:
 cd city2000\london
@@ -1049,8 +1049,8 @@ VI. Open Dosbox-Staging again and the mouse will remain responsive in Madame Tus
 CCTD supports imgmounting both discs at the same time on separate drives, so imgmount the GDI disc as drive D and the NOD disc as drive E:
 
 ```
-imgmount d path\to\DOSCNC_GDI.iso -t cdrom
-imgmount e path\to\DOSCNC_Nod.iso -t cdrom
+mount d path\to\DOSCNC_GDI.iso
+mount e path\to\DOSCNC_Nod.iso
 ```
 
 Note: Replace the **`path\to\DOSCNC*.iso`** lines with the relevant locations on your system.
@@ -1068,10 +1068,10 @@ To fix this issue, you must imgmount all 4 discs at the same time as separate dr
 Fortunately, CCRA1 supports imgmounting all 4 discs at the same time on separate drives, so imgmount all 4 discs as the D, E, F, and G drives respectively:
 
 ```
-imgmount d path\to\CD1_ALLIES.iso -t cdrom
-imgmount e path\to\CD2_Soviet.iso -t cdrom
-imgmount f path\to\CD3_Counterstrike.cue -t cdrom
-imgmount g path\to\CD4_Aftermath.cue -t cdrom
+mount d path\to\CD1_ALLIES.iso
+mount e path\to\CD2_Soviet.iso
+mount f path\to\CD3_Counterstrike.cue
+mount g path\to\CD4_Aftermath.cue
 ```
 
 Note: Replace the **`path\to\CD*`** lines with the relevant locations on your system.
@@ -1643,7 +1643,7 @@ The workaround is to disable or change the **Close window** keyboard shortcut in
 
 1. Open Dosbox-Staging and imgmount the relevant ISO file as your D drive:
 
-* `imgmount d path\to\amazonqueen.iso -t cdrom`
+* `mount d path\to\amazonqueen.iso`
 
 * Replace **path\to\amazonqueen.iso** with the location of the game ISO on your system.
 
