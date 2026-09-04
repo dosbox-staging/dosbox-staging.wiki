@@ -45,7 +45,6 @@
   - [Chessmaster 3000](#chessmaster-3000)
   - [Chrono Master](#chrono-master)
   - [C.I.T.Y. 2000](#city-2000)
-  - [Command & Conquer 1: Tiberian Dawn](#command--conquer-1-tiberian-dawn)
   - [Command & Conquer: Red Alert 1](#command--conquer-red-alert-1)
   - [Constructor](#constructor)
   - [Conquest of the New World](#conquest-of-the-new-world)
@@ -1037,23 +1036,6 @@ call london.bat
 Notes: The user must replace **path\to\city2000.cue** with the relevant location of the CDROM `.cue` file on his or her system in order to play the game's music and videos. The user must also replace **mount c path\to\dosgames** with the relevant folder containing DOS games on his or her system. 
 
 VI. Open Dosbox-Staging again and the mouse will remain responsive in Madame Tussauds when starting dialogue.
-
-[[Top]]
-
----
-
-## Command & Conquer 1: Tiberian Dawn
-
-### Removing the need to swap discs during gameplay
-
-CCTD supports imgmounting both discs at the same time on separate drives, so imgmount the GDI disc as drive D and the NOD disc as drive E:
-
-```
-mount d path\to\DOSCNC_GDI.iso
-mount e path\to\DOSCNC_Nod.iso
-```
-
-Note: Replace the **`path\to\DOSCNC*.iso`** lines with the relevant locations on your system.
 
 [[Top]]
 
