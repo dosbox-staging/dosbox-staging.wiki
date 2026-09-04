@@ -2,19 +2,13 @@
   <summary>Table of index (click to expand)</summary>
 
 - [Introduction](#introduction)
-  - [Windows 3.0](#windows-30)
-  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition)
-- [DOSBox Config](#dosbox-config)
+- [Which version should I use?](#which-version-should-i-use)
+- [DOSBox-Staging Config](#dosbox-staging-config)
 - [Installation](#installation)
-  - [Windows 3.0](#windows-30-installation)
-  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-installation)
-- [Video Driver](#video-driver)
-- [Sound](#sound)
-  - [Windows 3.0](#Windows-30-sound)
-  - [Windows 3.0 Multimedia Edition](#windows-30-multimedia-edition-sound)
-    - [MIDI](#midi)
+- [Video](#video)
 - [Mouse](#mouse)
 - [Printing](#printing)
+- [Known Issues](#known-issues)
 - [Resources](#resources)
 
 </details>
@@ -22,45 +16,83 @@
 ---
 # Introduction
 
-NOTE: Although Windows 3.0 can be installed in DOSBox, there is little practical use other than curiosity or historical research. Most early 16-bit Windows games and applications run just as well, or better, under the later [Windows 3.1x](Windows-3.1x).
+This guide was last verified with DOSBox-Staging version 0.83. Configuration options and behavior may change in future releases.
 
-## Windows 3.0
+This guide explains how to install and run Microsoft Windows 3.0 with DOSBox Staging.
+
+> NOTE: Running **Windows 3.0** in DOSBox-Staging, generally has little practical use outside of historical interest and compatibility testing. Most early 16-bit Windows applications will generally be easier to use with [Windows 3.1x](Windows-3.1x).
+
+## Quick start
+
+If you just want to get Windows 3.0 running, follow these steps:
+
+1. Identify which Windows 3.0 edition you intend to use, using the table below.
+2. Create a DOSBox Staging config file using the recommended configuration.
+3. For a floppy-based edition, extract the contents of all installation disks into a single `C:\INSTALL` directory.
+4. Run `SETUP` from the installation directory.
+5. After installation, restart DOSBox Staging and Windows will start automatically using the configuration above.
+6. If you want higher-resolution or higher-colour video, install a compatible third-party video driver.
+
+## Which version should I use?
+
+Windows 3.0 was released in several revisions and configurations. The standard releases were distributed on floppy disks, while the **Multimedia Edition was not released as a standalone retail product**. It was supplied by OEMs as part of multimedia hardware bundles.
+
+| Version / bundle                                       | Installation media | Main differences                                                              |
+| ------------------------------------------------------ | ------------------ | ----------------------------------------------------------------------------- |
+| Windows 3.0                                            | Floppy disks       | Original retail release                                                       |
+| Windows 3.0a                                           | Floppy disks       | Bug-fixes                                                                  |
+| Windows 3.0a Multimedia Edition — Creative Labs bundle | CD-ROM             | Windows 3.0a with Multimedia Extensions and Creative Labs multimedia software |
+| Windows 3.0a Multimedia Edition — Tandy bundle         | CD-ROM             | Windows 3.0a with Multimedia Extensions and Tandy multimedia software         |
+
+There may have been additional OEM bundles containing the Multimedia Edition, but the **Creative Labs** and **Tandy** bundles are the two known surviving examples covered by this guide.
+
+### Windows 3.0 and Windows 3.0a
+
 ![windows 3.0](https://user-images.githubusercontent.com/17701098/208112526-2ed45afa-a191-4962-bc36-e1d75f3cea63.png)
 
-Windows 3.0 is part of a series of 16-bit operating environments produced by Microsoft for use on personal computers, released May 22, 1990.
+Windows 3.0 was released on May 22, 1990. Windows 3.0a followed in December 1990 and fixed several problems found in the original release.
 
-It is a successor to Windows 2.x, and provides the following new or updated features:
+Windows 3.0 provides the following new or updated features compared to its predecessor:
+
 - Revamped UI
 - Supports up to 16MB RAM
 - Supports virtual memory (swap)
 
-A minor **Windows 3.0a** update was released in December 1990 which fixed some installer problems, and allows programs to call into real-mode when started in standard mode.
+Both versions were available as standard retail Windows products and were distributed on floppy disks.
 
-## Windows 3.0 Multimedia Edition
+### Windows 3.0a Multimedia Edition
+
 ![Windows 3.0 Multimedia Edition](https://user-images.githubusercontent.com/17701098/208112672-2d6c62e0-1a3f-470f-bf92-9d9514763a68.png)
 
-In October 1991, Microsoft made an **OEM only** release of **Windows 3.0a with Multimedia Extensions**, also known as Windows 3.0a Multimedia Edition. It was not available as a stand-alone release, nor was it available as a separate add-on to Windows 3.0.
+In October 1991, Microsoft released Windows 3.0a with **Multimedia Extensions** as an OEM product.
 
-The Multimedia Edition, in addition to any OEM customisation features adds:
-- Support for digital audio files
-- Support for MIDI devices
-- Support for screensavers
-- Support for joysticks
-- Support for audio CD-ROMs
+It was **not sold as a standalone retail version of Windows**. Instead, OEMs bundled it with multimedia hardware, typically including a CD-ROM drive and Sound Blaster Pro-compatible audio hardware.
 
-Two OEM Multimedia Editions are known to exist:
-- Creative Labs edition, shipped with a Multimedia upgrade kit
-- Tandy edition, shipped with a Multimedia upgrade kit
+The Multimedia Edition adds support for:
 
-Both Multimedia upgrade kits shipped with a CD-ROM drive and **Sound Blaster Pro**, although in the Tandy edition it was re-branded as either the **Tandy Sound Blaster Pro 16** or **Tandy Sound Blaster (16 bit)**.
+* Digital audio
+* MIDI devices
+* Screensavers
+* Joysticks
+* Audio CD-ROMs
 
-Unlike a regular Windows 3.0 edition, which only came on floppy disks, these Multimedia editions came on CD-ROM.
+Two surviving OEM bundles are known:
 
-[[Top]]
+* **Creative Labs Multimedia Edition**
+* **Tandy Multimedia Edition**
+
+The two bundles contain substantially the same Multimedia Edition of Windows, but differ in their bundled hardware, software and associated configuration. In particular, the Tandy edition uses different default Sound Blaster IRQ/DMA settings.
+
+Other OEM bundles may have existed, but are no longer known to survive or have not been documented sufficiently to include here.
 
 ---
-# DOSBox config
-Here is an example dosbox config for use with Windows 3.0. Save this as `dosbox.conf` in the root of the directory where you will install Windows 3.0.
+
+# DOSBox Staging config
+
+The following is a recommended starting configuration for Windows 3.0.
+
+Save it as `dosbox.conf` in the directory where you intend to install Windows.
+
 ```ini
 [dos]
 expand_shell_variable=true
@@ -71,29 +103,38 @@ machine=svga_et4000
 
 [sblaster]
 sbtype=sbpro1
+
 # For the Tandy Windows 3.0 Multimedia Edition,
-# you may want to un-comment the following settings
+# uncomment these settings:
 # irq=10
 # dma=3
 
 [autoexec]
 @ECHO OFF
-MOUNT C .
+
+REM Change this path to the directory which will contain your Windows 1.0x installation
+MOUNT C /home/myuser/winroot
+
 C:
+
+REM Detect the IBM OEM release
 IF EXIST C:\MWINDOWS\WIN.COM GOTO MWINDOWS
 IF EXIST C:\WINDOWS\WIN.COM GOTO WINDOWS
+
 ECHO No Windows installation found
 GOTO END
 
 :MWINDOWS
-echo Starting Windows 3.0a with Multimedia Extensions
+ECHO Starting Windows 3.0a with Multimedia Extensions
+CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows 3.0a Multimedia'
 SET PATH=%PATH%;C:\MWINDOWS;
 SET TEMP=C:\MWINDOWS\TEMP
 C:\MWINDOWS\WIN.COM
 GOTO END
 
 :WINDOWS
-echo Starting Windows 3.0
+ECHO Starting Windows 3.0
+CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows 3.0'
 SET PATH=%PATH%;C:\WINDOWS;
 SET TEMP=C:\WINDOWS\TEMP
 C:\WINDOWS\WIN.COM
@@ -102,227 +143,482 @@ GOTO END
 :END
 ```
 
-[[Top]]
+### Why are these settings used?
+
+| Setting                      | Purpose                                                                            |
+| ---------------------------- | ---------------------------------------------------------------------------------- |
+| `expand_shell_variable=true` | Enables the shell-variable behaviour used by the startup configuration.            |
+| `memsize=16`                 | Provides a 16 MB DOSBox memory configuration.                                      |
+| `machine=svga_et4000`        | Provides the recommended video adapter for Windows 3.0.                            |
+| `sbtype=sbpro1`              | Provides the Sound Blaster Pro hardware required by the known Multimedia Editions. |
+| `irq=10` / `dma=3`           | Required for the default Tandy Multimedia Edition sound configuration.             |
+
+The `autoexec` section detects whether standard Windows 3.0 or the Multimedia Edition is installed and launches the appropriate copy of `WIN.COM`.
+
+If you prefer to start Windows manually, use:
+
+```dos
+C:\WINDOWS\WIN.COM
+```
+
+or, for the Multimedia Edition:
+
+```dos
+C:\MWINDOWS\WIN.COM
+```
 
 ---
+
 # Installation
-The installation steps provided are for installing Windows 3.0 in a folder mount, as that is the recommended way of running Windows 3.0. It is also possible to boot real DOS in DOSBox and run Windows 3.0 from there, but this is not covered by these instructions.
 
-Start DOSBox with the above config file, and mount the DOSBox virtual C: drive to a folder:
+The procedure below installs Windows 3.0 into a DOSBox Staging folder mount.
 
-e.g. to mount the current host directory (`.`) as the virtual DOSBox C: drive, and make it the current drive:
+It is also possible to boot a real DOS installation in DOSBox Staging and run Windows 3.0 from there, but that configuration is not covered by this guide.
 
-```bat
-MOUNT C .
-C:
+## Preparation: Recommended method
+
+The easiest way to install the floppy-based versions of Windows 3.0 is to extract the contents of all installation disks into a single directory.
+
+For example:
+
+```dos
+C:\INSTALL
 ```
 
-NOTE: If during installation you get prompted that setup needs "mouse.SYS", press the "Cancel" button followed by "Ignore". It is looking for the DOS driver for the Microsoft Mouse, which is not actually needed unless you are running real DOS in DOSBox, and want mouse support when running DOS applications from Windows 3.0.
+This avoids having to swap floppy images while Windows SETUP is running and also provides a convenient copy of the installation files if Windows needs to be reinstalled later.
 
-## Windows 3.0 Installation
-Windows 3.0 shipped on five to fifteen floppy disks, depending on media type. It is possible to mount them all and swap between them with the CTRL-F4 hot-key when prompted by the Windows installer to swap the disk. But this is a laborious process, and DOSBox provides no feedback that the disk has been swapped or which disk is the current one (other then looking at the LOG output).
+Start DOSBox Staging with the configuration above. The configuration mounts the directory containing `dosbox.conf` as the virtual `C:` drive.
 
-If you want to use this process, it is recommended to use high-density media types such as 1.2MB disk images.
+### Copy the installation disks
 
-e.g., when using a 5 disk version (1.2MB media type):
+Create an `INSTALL` directory:
 
-```bat
-IMGMOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG DISK05.IMG
-A:
-SETUP
-```
-
-Another way is to extract the contents of all the disk images and place it in a single folder, such as `INSTALL`. This is also useful if in the future you ever need to re-install Windows 3.0. You can use any program that can open the disk image files to extract them, including DOSBox itself!
-
-e.g., from DOSBox when using a 5 disk version (1.2MB media type):
-
-```bat
+```dos
 MKDIR INSTALL
-IMGMOUNT -T FLOPPY A DISK01.IMG
-COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK02.IMG
-COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK03.IMG
-COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK04.IMG
-COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
-IMGMOUNT -T FLOPPY A DISK05.IMG
-COPY A:\*.* C:\INSTALL
-IMGMOUNT -U A
 ```
-What you are doing here, in order is
-1. create an `INSTALL` directory
-2. mount a floppy disk image on the DOSBox virtual A: drive
-3. copy the contents of the floppy disk to the `INSTALL` folder
-4. unmount the floppy disk
-5. repeat steps 2-4 until all disks have been copied.
 
-After this, you can start the Windows installation simply from the `C:\INSTALL` folder, and the installer will not prompt for disk changes.
+Then mount each disk image, copy its contents, and unmount it.
 
-```bat
-CD INSTALL
+For example, for a five-disk 1.2 MB release:
+
+```dos
+MOUNT A DISK01.IMG
+COPY A:\*.* C:\INSTALL
+MOUNT -U A
+
+MOUNT A DISK02.IMG
+COPY A:\*.* C:\INSTALL
+MOUNT -U A
+
+MOUNT A DISK03.IMG
+COPY A:\*.* C:\INSTALL
+MOUNT -U A
+
+MOUNT A DISK04.IMG
+COPY A:\*.* C:\INSTALL
+MOUNT -U A
+
+MOUNT A DISK05.IMG
+COPY A:\*.* C:\INSTALL
+MOUNT -U A
+```
+
+Adjust the filenames and number of disks to match your Windows release.
+
+These commands perform the following steps:
+
+1. Create the `INSTALL` directory.
+2. Mount a floppy image as drive `A:`.
+3. Copy the contents of the disk to `C:\INSTALL`.
+4. Unmount the disk.
+5. Repeat the process for every installation disk.
+
+Once all disks have been copied, start the installer:
+
+```dos
+C:
+CD \INSTALL
 SETUP
 ```
 
 ![Windows 3.0 setup](https://user-images.githubusercontent.com/17701098/208112875-ce27b48a-149d-4447-8a45-fc8714984aac.png)
 
+### Alternative method: Mount all floppy images
+
+Windows 3.0 can also be installed directly from a set of floppy images.
+
+For example:
+
+```dos
+MOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG DISK05.IMG
+A:
+SETUP
+```
+
+When Windows SETUP asks for another disk, use `CTRL-F4` to switch to the next disk image and then tell SETUP to continue.
+
+This method works, but is less convenient because DOSBox Staging does not provide an on-screen indication of which disk image is currently mounted.
+
+Using the combined `C:\INSTALL` directory is therefore recommended.
+
+> **Note:** If SETUP asks for `mouse.SYS`, press **Cancel**, followed by **Ignore**. Windows 3.0 does not require the DOS Microsoft Mouse driver when running in the DOSBox Staging DOS environment.
+
+---
+
 ## Windows 3.0 Multimedia Edition installation
-The Multimedia Editions shipped on CD-ROM, which makes the installation a lot easier.
 
-The process is as follows:
-1. mount the CD image file on a virtual drive letter in DOSBox
-2. go to the virtual drive and enter the `MWIN` directory
-3. start the `SETUP` program.
+The Multimedia Edition was distributed on CD-ROM, making installation considerably simpler.
 
-e.g.,
-```bat
-IMGMOUNT -T CDROM D WIN30ME.ISO
+The basic procedure is:
+
+1. Mount the CD image.
+2. Change to the `MWIN` directory.
+3. Run `SETUP`.
+
+For example:
+
+```dos
+MOUNT -T CDROM D WIN30ME.ISO
 D:
 CD MWIN
 SETUP.EXE
 ```
 
-![Windows 3.0MM - Tandy OEM](https://user-images.githubusercontent.com/17701098/208112970-0ebae86b-a8b4-4d77-9bb1-b01c99a589f9.png)
+The installer will install the Multimedia Edition into `C:\MWINDOWS` by default.
 
-[[Top]]
+![Windows 3.0MM setup - Tandy OEM](https://user-images.githubusercontent.com/17701098/208112970-0ebae86b-a8b4-4d77-9bb1-b01c99a589f9.png)
 
 ---
+
+# Windows SETUP
+
+The exact options presented by Windows SETUP vary between editions.
+
+For a standard Windows 3.0 installation, select the default VGA display driver during installation:
+
+* **Display:** VGA 640x480, 16 colors
+
+A higher-resolution or higher-colour video driver can be installed after Windows has been successfully installed.
+
+---
+
 # Video
-When running `SETUP` to install Windows 3.0, select the default VGA 640x480 in 16 colour driver. After installation, a 3rd party video driver can be installed.
 
-The best DOSBox emulated video adaptor for Windows 3.0 is the **Tseng Labs ET4000**. For this set `machine=svga_et4000` in your dosbox config file. The latest Windows 3.0 compatible drivers, released Jan 15, 1992 are available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+The recommended DOSBox Staging video adapter for Windows 3.0 is the **Tseng Labs ET4000**.
 
-This will allow video modes such as:
-- 640x480 up to 16.7M colours
-- 800x600 up to 65k colours
-- 1024x768 up to 256 colours
-- 1280x1024 with 16 colours
+The configuration above therefore uses:
 
-NOTE: The ET4000 Turbo (ETTURBO) driver options are not compatible with the DOSBox ET4000 emulation.
+```ini
+[dosbox]
+machine=svga_et4000
+```
 
-Alternatively you can use one of the following:
-- **Tseng Labs ET3000** using `machine=svga_et3000` and the drivers dated [Jan 15, 1992](https://ftp.zx.net.nz/pub/archive/files.mpoli.fi/pub/hardware/DISPLAY/TSENG/ET3-W31.ZIP)
-- **Paradise Systems PVGA1A** using `machine=svga_paradise` using the drivers dated [Dec 19, 1990](http://vogonsdrivers.com/getfile.php?fileid=243&menustate=0)
+During the initial Windows installation, use the standard:
 
-When selecting a colour depth, keep in mind that some 3rd party Windows software will not work, or work properly, at colour depths greater than 256 colours.
+```text
+VGA 640x480, 16 colour
+```
 
-[[Top]]
+driver.
+
+After installation, a compatible third-party Windows 3.0 video driver can be installed.
+
+The latest known Windows 3.0-compatible ET4000 drivers were released on January 15, 1992 and is available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+
+### Available ET4000 modes
+
+Depending on the driver and color depth selected, the ET4000 driver can provide modes including:
+
+| Resolution | Maximum color depth |
+| ---------- | ------------------- |
+| 640x480    | 16.7 million colors |
+| 800x600    | 65,000 colors       |
+| 1024x768   | 256 colors          |
+| 1280x1024  | 16 colors           |
+
+> **Important:** Do not select the ET4000 Turbo (`ETTURBO`) option during driver installation. This ET4000 variant is not supported by DOSBox Staging.
+
+### Choosing a color depth
+
+Although Windows 3.0 can operate at color depths greater than 256 colors with the appropriate video driver, some third-party Windows software does not work correctly at higher colour depths.
+
+If an application behaves incorrectly, try switching Windows back to **256 colors or fewer**.
 
 ---
+
 # Sound
 
-## Windows 3.0 Sound
-Windows 3.0 does not really support sound. It only supports the PC Speaker, and even then is limited to a simple "beep" sound.
+## Windows 3.0
 
-Some early Windows games will directly access the PC Speaker, without a driver, to get more complex sounds.
+Standard Windows 3.0 has very limited built-in sound support.
 
-In addition, it is possible to install early versions of [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP), which provides its own proprietary sound API, to allow the included Jukebox and Mixer to access the hardware.
+It supports the PC Speaker, primarily for simple beep sounds.
 
-## Windows 3.0 Multimedia Edition Sound
-The known editions only work properly with a **Sound Blaster Pro**, so be sure to set-up your DOSBox config with `sbtype=sbpro1`. There are no known drivers for other sound cards, and this edition is incompatible with Sound Blaster drivers for other Windows versions.
+Some early Windows games access the PC Speaker directly rather than using a Windows sound driver and can therefore produce more complex sounds.
 
-The Creative Labs edition during installation will ask for base IO port, IRQ and DMA for the Sound Blaster Pro. But the Tandy edition will only ask for the base IO port. The Tandy edition defaults to a rather uncommon IRQ 10 and DMA 3. As such you either need to set those in your dosbox config file as `irq=10` and `dma=3`, or alternatively, after finishing the installation edit `C:\MWINDOWS\SYSTEM.INI` to set the IRQ to 7 and DMA to 1. Failing to do so can cause Windows to crash when playing sounds.
+Early versions of the [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP) can also be installed. This provides a proprietary sound API used by applications such as the included Jukebox and Mixer.
 
-Apart from the included software from Microsoft or the OEM there is little 3rd party software that supports this edition. Be sure to look on the game box for both support for Windows 3.0 and the "Multimedia Windows" or "Windows MPC" logo.
+## Windows 3.0 Multimedia Edition
 
-Some known titles:
-- Early Sierra Online Windows editions such as:
-  - [Mixed Up Mother Goose](https://www.mobygames.com/game/win3x/roberta-williams-mixed-up-mother-goose_)
-  - [King’s Quest V](https://www.mobygames.com/game/win3x/kings-quest-v-absence-makes-the-heart-go-yonder)
-  - [King's Quest VI](https://www.mobygames.com/game/win3x/kings-quest-vi-heir-today-gone-tomorrow)
-  - [Space Quest IV](https://www.mobygames.com/game/win3x/space-quest-iv-roger-wilco-and-the-time-rippers)
-  - [Laura Bow 2](https://www.mobygames.com/game/win3x/dagger-of-amon-ra)
-  - [Freddy Pharkas](https://www.mobygames.com/game/win3x/freddy-pharkas-frontier-pharmacist)
-  - [EcoQuest 1](https://www.mobygames.com/game/lost-secret-of-the-rainforest) (original CD-ROM edition)
-- [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
+The known Windows 3.0 Multimedia Editions require a **Sound Blaster Pro** configuration.
 
-### MIDI
-By default the Sound Blaster Pro OPL2 chips will be used to play back MIDI files when using the Multimedia edition "Media Player" application. But if DOSBox-Staging is properly set-up for MIDI playback using for instance the integrated FluidSynth or an external (to DOSBox) MIDI synthesizer, this can be used with the Multimedia Edition.
+Use:
 
-To use the DOSBox-Staging integrated FluidSynth, add the following config section to your `dosbox.conf` config file:
+```ini
+[sblaster]
+sbtype=sbpro1
+```
+
+There are no known drivers for other sound cards, and the Multimedia Edition is not compatible with sound card drivers intended for other Windows versions.
+
+### Creative Labs edition
+
+During installation, the Creative Labs edition asks for the Sound Blaster Pro:
+
+* Base I/O port
+* IRQ
+* DMA
+
+Enter values matching the DOSBox Staging Sound Blaster configuration.
+
+### Tandy edition
+
+The Tandy edition only asks for the base I/O port during installation.
+
+It uses the following default settings:
+
+```text
+IRQ 10
+DMA 3
+```
+
+These are unusual settings, so either configure DOSBox Staging accordingly:
+
+```ini
+[sblaster]
+sbtype=sbpro1
+irq=10
+dma=3
+```
+
+or change the Windows configuration after installation.
+
+To use the more conventional IRQ 7 / DMA 1 configuration, edit:
+
+```text
+C:\MWINDOWS\SYSTEM.INI
+```
+
+and change the Sound Blaster settings accordingly.
+
+> **Important:** Incorrect IRQ or DMA settings can cause Windows to crash when playing sounds.
+
+### Multimedia software compatibility
+
+There is relatively little third-party software specifically supporting Windows 3.0 Multimedia Edition.
+
+When looking for compatible games or applications, check the packaging for support for:
+
+* Windows 3.0
+* Multimedia Windows
+* Windows MPC
+
+Some known examples include early Windows editions of:
+
+* [Mixed Up Mother Goose](https://www.mobygames.com/game/win3x/roberta-williams-mixed-up-mother-goose_)
+* [King’s Quest V](https://www.mobygames.com/game/win3x/kings-quest-v-absence-makes-the-heart-go-yonder)
+* [King's Quest VI](https://www.mobygames.com/game/win3x/kings-quest-vi-heir-today-gone-tomorrow)
+* [Space Quest IV](https://www.mobygames.com/game/win3x/space-quest-iv-roger-wilco-and-the-time-rippers)
+* [Laura Bow 2](https://www.mobygames.com/game/win3x/dagger-of-amon-ra)
+* [Freddy Pharkas](https://www.mobygames.com/game/win3x/freddy-pharkas-frontier-pharmacist)
+* [EcoQuest 1](https://www.mobygames.com/game/lost-secret-of-the-rainforest) (original CD-ROM edition)
+* [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
+
+---
+
+# MIDI
+
+The Windows 3.0 Multimedia Edition can use MIDI playback through its Media Player application.
+
+By default, MIDI playback uses the Sound Blaster Pro OPL2 synthesizer.
+
+DOSBox Staging can instead provide MIDI playback through its integrated FluidSynth synthesizer or an external MIDI device.
+
+## Configure FluidSynth
+
+Add the following to `dosbox.conf`:
+
 ```ini
 [midi]
-mididevice = fluidsynth
+mididevice=fluidsynth
 
 [fluidsynth]
-soundfont = default.sf2
+soundfont=default.sf2
 ```
-If this worked, running the `MIXER` command from the DOSBox prompt should show an "FSYNTH" channel. If not, you will have to change the `soundfont =` setting to point to a valid MIDI sound font file on the host. See [MIDI sound fonts](../MIDI#soundfonts) for examples.
 
-To set-up MIDI in Windows 3.0 Multimedia Edition, go to "Control Panel" and open "MIDI Mapper".
+If this configuration is working, running:
 
-In the "MIDI Mapper" dialogue box click on the "New…​" button. You will be asked for a name and description. You can name it anything you like, for instance "SBPro Ext MIDI", and click the "OK" button. You do not have to enter anything for the Description.
+```dos
+MIXER
+```
+
+from the DOSBox Staging prompt should show an `FSYNTH` channel.
+
+If it does not, change the `soundfont=` setting to point to a valid MIDI soundfont on the host system.
+
+See the DOSBox Staging [MIDI documentation](../MIDI#soundfonts) for information about obtaining and configuring soundfonts.
+
+## Configure MIDI Mapper in Windows
+
+Inside Windows 3.0 Multimedia Edition:
+
+1. Open **Control Panel**.
+2. Open **MIDI Mapper**.
+3. Click **New...**.
+4. Enter a name, such as: `SBPro Ext MIDI`
+5. Leave the description blank if desired.
+6. Click **OK**.
 
 ![image](https://user-images.githubusercontent.com/17701098/208109295-666ed1a0-84ef-4836-ac18-78885b9ce4f3.png)
 
-You will then get a "MIDI Setup" window. The only thing you want to change here is the "Port Name" to "SB MIDI Out" for all 16 lines. You may also notice that for each line the active checkbox gets checked, this is correct. Once finished click the "OK" button and confirm the save.
+7. In the **MIDI Setup** window, set **Port Name** to: `SB MIDI Out`
+8. Set this for all 16 lines.
+9. Leave the active checkboxes enabled.
+10. Click **OK** and confirm the configuration.
 
 ![image](https://user-images.githubusercontent.com/17701098/208109335-b9f2b346-7466-4788-8ce7-62c4806bef00.png)
 
-You should now be able to open the Windows 3.0 "Media Player" application and playback something like `C:\MWINDOWS\MMDATA\CANYON.MID`.
+You can then use **Media Player** to play a MIDI file.
 
-[[Top]]
+For example:
+
+```text
+C:\MWINDOWS\MMDATA\CANYON.MID
+```
 
 ---
+
 # Mouse
-An alternative mouse driver can optionally be installed, which when running Windows 3.0 in windowed mode, will allow the mouse to move-in and out without locking the mouse to the window.
 
-Please see the [Windows 3.1x improved mouse driver](Windows-3.1x#mouse-improved-driver) section for more details.
+DOSBox Staging provides mouse support automatically, but Windows 3.0 can optionally use an alternative mouse driver.
 
-[[Top]]
+The improved Windows mouse driver allows the mouse to move between the Windows window and the host desktop without locking it to the Windows window when running in windowed mode.
+
+See the [Windows 3.1x improved mouse driver](Windows-3.1x#mouse-improved-driver) documentation for details.
 
 ---
+
 # Printing
-DOSBox-Staging has no support for emulating a printer, or even for emulating a parallel printer port.
-As such you cannot print directly from Windows 3.0 to a real printer.
 
-But there is a work-around. To use the ability of Windows 3.0 to print to a file, which can then be opened on the host with an application able to handle PostScript files, for printing or saving as PDF.
+DOSBox Staging does not emulate a printer. Windows 3.0 therefore cannot print directly via DOSBox Staging.
 
-In Windows 3.0, open the "Control Panel" followed by the "Printers" control panel.
-In the list of printers, select the "QMS ColorScript 100" (a 300 dpi PostScript Level 2 colour printer) and click the "Install..." button.
+A workaround is to configure Windows to print to a file using a PostScript printer driver. The resulting `.ps` file can then be processed on the host system and either printed or converted to PDF.
+
+## Install the PostScript printer
+
+1. Open **Control Panel**.
+2. Open **Printers**.
+3. Select: `QMS ColorScript 100`
+4. Click **Install...**.
 
 ![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
 
-When it prompts you for a Windows setup disk, point it to the location where you unpacked the Windows 3.0 installation disks. e.g., `C:\INSTALL`.
+5. When Windows asks for the setup disk, point it to the Windows installation files, for example: `C:\INSTALL`
 
 ![Printer driver disk](https://user-images.githubusercontent.com/17701098/208148430-f515f020-feda-45b0-88e0-c3622bf449f3.png)
 
-Make sure the newly installed printer is highlighted, and press the "Configure..." button.
-From the ports, select "FILE:" and press the "Setup..." button.
+6. Select the newly installed printer.
+7. Click **Configure...**.
+8. Select: `FILE:`
+9. Click **Setup...**.
 
 ![Printer port setup](https://user-images.githubusercontent.com/17701098/208148801-4f08c8aa-bd32-44aa-a9de-a8a772442bb0.png)
 
-Now make sure the Printer is again set to "QMS ColorScript 100", and the Paper Size is set to something appropriate, and click on "OK".
+10. Confirm that the printer is still set to: `QMS ColorScript 100`
+11. Select an appropriate paper size.
+12. Click **OK** until you return to **Control Panel**.
 
 ![Printer configuration](https://user-images.githubusercontent.com/17701098/208149311-f98d722d-1e80-4098-a0bb-3afdd2b72de8.png)
 
-Close all the dialog's, by pressing "OK" until you're back at the "Control Panel".
+When an application prints, Windows will display a **Print To File** dialog.
 
-Now when you print in a Windows application, it will open a "Print To File" dialog where you can enter a path and filename (if a path is not specified, the file will be saved in either `C:\WINDOWS`, or for the multimedia edition in `C:\MWINDOWS`).
-It is recommended to use the file extension `.ps` as it will be saved as a PostScript file.
+Use a filename ending in: `.ps`
+
+If no path is specified, Windows will normally save the file in: `C:\WINDOWS`
+
+or, for the Multimedia Edition: `C:\MWINDOWS`
 
 ![Printing to FILE](https://user-images.githubusercontent.com/17701098/208149797-3e953989-62b4-4f64-9651-75e9dceb1247.png)
 
-You can now open the file on the host and either print it, or convert it to PDF.
-This is easiest on Linux, as it normally has the necessary tools installed.
-For Windows hosts it will be necessary to install something like [GSview](http://pages.cs.wisc.edu/~ghost/).
+The resulting PostScript file can then be opened or converted on the host system.
 
-For macOS hosts, starting with macOS Ventura (13) PostScript support was removed from the Preview application. With this edition it is still possible to drag a PostScript file to the printer icon, but this support was also removed in macOS Sonoma (14). With recent macOS versions it is necessary to install ghostscript via brew to get the "ps2pdf" CLI utility to allow converting a PostScript file to PDF.
+### Linux hosts
 
-[[Top]]
+Linux systems commonly have the necessary "ghostscript" PostScript tools available.
+
+### Windows hosts
+
+A PostScript viewer/converter such as [GSview](http://pages.cs.wisc.edu/~ghost/) can be used.
+
+### macOS hosts
+
+Recent versions of macOS no longer provide the same built-in PostScript support that earlier releases did.
+
+On current macOS versions, installing Ghostscript and using its `ps2pdf` utility is one way to convert the generated PostScript file to PDF.
+
+---
+
+# Known issues
+
+## SETUP asks for `mouse.SYS`
+
+This is the DOS Microsoft Mouse driver.
+
+When installing Windows 3.0 in DOSBox Staging's built-in DOS environment, it is not required.
+
+Select:
+
+1. **Cancel**
+2. **Ignore**
+
+## Windows asks for another installation disk
+
+If you installed from individual floppy images, press `CTRL-F4` to switch to the next mounted image.
+
+For a simpler installation, copy all installation disks into `C:\INSTALL` before running SETUP.
+
+## Windows crashes when playing Multimedia Edition sounds
+
+Check the Sound Blaster configuration.
+
+For the Tandy edition, either configure:
+
+```ini
+[sblaster]
+sbtype=sbpro1
+irq=10
+dma=3
+```
+
+or change `SYSTEM.INI` to use the alternative IRQ 7 / DMA 1 configuration.
+
+## A Windows application does not work correctly at high colour depth
+
+Some third-party Windows software is incompatible with colour depths greater than 256 colours.
+
+Try using a 256-colour video mode.
+
+## ET4000 driver causes problems
+
+Do not enable the ET4000 Turbo (`ETTURBO`) options. They are not compatible with DOSBox Staging's ET4000 emulation.
 
 ---
 
 # Resources
-- [Wikipedia: Windows 3.0](https://en.wikipedia.org/wiki/Windows_3.0)
-- [BetaWiki: Windows 3.0](https://betawiki.net/wiki/Windows_3.0)
-- [BetaWiki: Windows 3.00a Multimedia Edition](https://betawiki.net/wiki/Windows_3.00a_Multimedia_Edition)
-- [Nerdy Pleasures: Windows 3.0 Multimedia Edition - Early Windows Multimedia Gaming](https://nerdlypleasures.blogspot.com/2016/12/windows-30-multimedia-edition-early.html)
 
-[[Top]]
+* [Wikipedia: Windows 3.0](https://en.wikipedia.org/wiki/Windows_3.0)
+* [BetaWiki: Windows 3.0](https://betawiki.net/Windows_3.0)
+* [BetaWiki: Windows 3.00a Multimedia Edition](https://betawiki.net/Windows_3.00a_Multimedia_Edition)
+* [Nerdy Pleasures: Windows 3.0 Multimedia Edition](https://nerdlypleasures.blogspot.com/)
 
-[Top]: Windows-3.0
+---
