@@ -46,7 +46,7 @@ If you just want to get Windows 2.x running, follow these steps:
 
 ## Which version should I use?
 
-Generally the last version should be preferred, in this case *Windows/286 2.11* or *Windows/386 2.11*.
+Generally the last version should be preferred, in this case **Windows/286 2.11** or **Windows/386 2.11**.
 
 The Windows 2.x naming scheme can be confusing. The `/286` and `/386` suffixes describe the systems the editions were marketed for, but they do not necessarily prevent the software from running on earlier CPUs.
 
