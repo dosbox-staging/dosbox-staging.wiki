@@ -9,7 +9,6 @@
 - [Mouse](#mouse)
 - [Printing](#printing)
 - [Known Issues](#known-issues)
-- [Historical version information](#historical-version-information)
 - [Resources](#resources)
 
 </details>
@@ -19,112 +18,126 @@
 
 This guide was last verified with DOSBox-Staging version 0.83. Configuration options and behavior may change in future releases.
 
-This page explains how to install and run Microsoft Windows 2.x with DOSBox Staging.
+This guide explains how to install and run Microsoft Windows 3.0 with DOSBox Staging.
 
-Windows 2.0x was Microsoft's second major release of the Windows graphical operating environment, initially released in 1987. It introduced various new features, such as:
-
-- Overlapping windows (Windows 1.x only supported tiled windows)
-- Minimization and maximization of windows.
-- Improved keyboard shortcuts
-- Improved shell design
-- VGA graphics support
-- LIM EMS 4.0 memory support
-
-> **Important:** Windows/386 can be run under DOSBox Staging's built-in DOS environment, but only in **8086 compatibility mode**. Its 386-specific protected-mode features require booting a real DOS installation in DOSBox Staging.
+> NOTE: Running **Windows 3.0** in DOSBox-Staging, generally has little practical use outside of historical interest and compatibility testing. Most early 16-bit Windows applications will generally be easier to use with [Windows 3.1x](Windows-3.1x).
 
 ## Quick start
 
-If you just want to get Windows 2.x running, follow these steps:
+If you just want to get Windows 3.0 running, follow these steps:
 
-1. Identify your Windows 2.x edition using the table below.
-2. Configure DOSBox Staging using the recommended configuration.
-3. Copy the Windows installation disks into a single `C:\INSTALL` directory.
-4. Run `SETUP` from `C:\INSTALL`.
-5. Start Windows using the appropriate command:
-
-   * `WIN.COM` for standard Windows 2.x and Windows/286.
-   * `WIN86.COM` for Windows/386 when running from DOSBox Staging's built-in DOS.
+1. Identify which Windows 3.0 edition you intend to use, using the table below.
+2. Create a DOSBox Staging config file using the recommended configuration.
+3. For a floppy-based edition, extract the contents of all installation disks into a single `C:\INSTALL` directory.
+4. Run `SETUP` from the installation directory.
+5. After installation, restart DOSBox Staging and Windows will start automatically using the configuration above.
+6. If you want higher-resolution or higher-colour video, install a compatible third-party video driver.
 
 ## Which version should I use?
 
-Generally the last version should be preferred, in this case **Windows/286 2.11** or **Windows/386 2.11**.
+Windows 3.0 was released in several revisions and configurations. The standard releases were distributed on floppy disks, while the **Multimedia Edition was not released as a standalone retail product**. It was supplied by OEMs as part of multimedia hardware bundles.
 
-The Windows 2.x naming scheme can be confusing. The `/286` and `/386` suffixes describe the systems the editions were marketed for, but they do not necessarily prevent the software from running on earlier CPUs.
+| Version / bundle                                       | Installation media | Main differences                                                              |
+| ------------------------------------------------------ | ------------------ | ----------------------------------------------------------------------------- |
+| Windows 3.0                                            | Floppy disks       | Original retail release                                                       |
+| Windows 3.0a                                           | Floppy disks       | Bug-fixes                                                                  |
+| Windows 3.0a Multimedia Edition — Creative Labs bundle | CD-ROM             | Windows 3.0a with Multimedia Extensions and Creative Labs multimedia software |
+| Windows 3.0a Multimedia Edition — Tandy bundle         | CD-ROM             | Windows 3.0a with Multimedia Extensions and Tandy multimedia software         |
 
-| Edition               | Typical installation directory | Start command under DOSBox Staging | 386 features   |
-| --------------------- | ------------------------------ | ---------------------------------- | -------------- |
-| Windows/386 2.01      | `C:\WIN386`                    | `WIN86.COM`                        | Not available  |
-| Windows 2.03          | `C:\WINDOWS`                   | `WIN.COM`                          | Not applicable |
-| Windows/386 2.03      | `C:\WIN386`                    | `WIN86.COM`                        | Not available  |
-| Windows/286 2.10/2.11 | `C:\WINDOWS`                   | `WIN.COM`                          | Not applicable |
-| Windows/386 2.10/2.11 | `C:\WIN386`                    | `WIN86.COM`                        | Not available  |
+There may have been additional OEM bundles containing the Multimedia Edition, but the **Creative Labs** and **Tandy** bundles are the two known surviving examples covered by this guide.
 
-### What do `/286` and `/386` mean?
+### Windows 3.0 and Windows 3.0a
 
-* Editions ending in `/286` were marketed for 286-class computers.
-* Editions ending in `/386` were marketed for 386-class computers.
-* Editions without either suffix were primarily intended for 8086/8088-class computers.
+![windows 3.0](https://user-images.githubusercontent.com/17701098/208112526-2ed45afa-a191-4962-bc36-e1d75f3cea63.png)
 
-In practice, `/286` editions can also run on 8086/8088 systems. Their main 286-specific addition was the bundled `HIMEM.SYS` driver, which provides access to the High Memory Area (HMA) on 286 and later systems.
+Windows 3.0 was released on May 22, 1990. Windows 3.0a followed in December 1990 and fixed several problems found in the original release.
 
-Likewise, `/386` editions can run on 8086/8088 or 286 systems by starting Windows with `WIN86.COM` rather than `WIN386.EXE`. They simply do not provide the 386-specific enhancements in that mode.
+Windows 3.0 provides the following new or updated features compared to its predecessor:
 
-> NOTE: Running **Windows 2.x** in DOSBox-Staging, generally has little practical use outside of historical interest and compatibility testing. Most early 16-bit Windows applications will generally be easier to use with [Windows 3.1x](Windows-3.1x).
+- Revamped UI
+- Supports up to 16MB RAM
+- Supports virtual memory (swap)
+
+Both versions were available as standard retail Windows products and were distributed on floppy disks.
+
+### Windows 3.0a Multimedia Edition
+
+![Windows 3.0 Multimedia Edition](https://user-images.githubusercontent.com/17701098/208112672-2d6c62e0-1a3f-470f-bf92-9d9514763a68.png)
+
+In October 1991, Microsoft released Windows 3.0a with **Multimedia Extensions** as an OEM product.
+
+It was **not sold as a standalone retail version of Windows**. Instead, OEMs bundled it with multimedia hardware, typically including a CD-ROM drive and Sound Blaster Pro-compatible audio hardware.
+
+The Multimedia Edition adds support for:
+
+* Digital audio
+* MIDI devices
+* Screensavers
+* Joysticks
+* Audio CD-ROMs
+
+Two surviving OEM bundles are known:
+
+* **Creative Labs Multimedia Edition**
+* **Tandy Multimedia Edition**
+
+The two bundles contain substantially the same Multimedia Edition of Windows, but differ in their bundled hardware, software and associated configuration. In particular, the Tandy edition uses different default Sound Blaster IRQ/DMA settings.
+
+Other OEM bundles may have existed, but are no longer known to survive or have not been documented sufficiently to include here.
 
 ---
 
 # DOSBox Staging config
 
-Here is an example DOSBox-Staging configuration file for use with Windows 2.x. Save this as `dosbox.conf` in the root of the directory where you will install Windows 2.x. Make sure to adjust the `MOUNT` path for the virtual C: drive to a suitable location for your host system.
+The following is a recommended starting configuration for Windows 3.0.
+
+Save it as `dosbox.conf` in the directory where you intend to install Windows.
 
 ```ini
 [dos]
-ver=4.0
-ems=false
-xms=false
-umb=false
 expand_shell_variable=true
 
 [dosbox]
 memsize=16
+machine=svga_et4000
+
+[sblaster]
+sbtype=sbpro1
+
+# For the Tandy Windows 3.0 Multimedia Edition,
+# uncomment these settings:
+# irq=10
+# dma=3
 
 [autoexec]
 @ECHO OFF
 
-REM Change this path to the directory which will contain your Windows 2.x installation
+REM Change this path to the directory which will contain your Windows 1.0x installation
 MOUNT C /home/myuser/winroot
 
 C:
 
-REM Detect the Windows version
-IF EXIST C:\WINDOWS\WIN.COM     GOTO WINDOWS
-IF EXIST C:\WIN386\HIMEM.SYS    GOTO WIN386
-IF EXIST C:\WIN386\CVTPAINT.EXE GOTO WIN386
-IF EXIST C:\WIN386\WIN86.COM    GOTO WIN386.201
+REM Detect the IBM OEM release
+IF EXIST C:\MWINDOWS\WIN.COM GOTO MWINDOWS
+IF EXIST C:\WINDOWS\WIN.COM GOTO WINDOWS
+
 ECHO No Windows installation found
 GOTO END
 
+:MWINDOWS
+ECHO Starting Windows 3.0a with Multimedia Extensions
+CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows 3.0a Multimedia'
+SET PATH=%PATH%;C:\MWINDOWS;
+SET TEMP=C:\MWINDOWS\TEMP
+C:\MWINDOWS\WIN.COM
+GOTO END
+
 :WINDOWS
-ECHO Starting Windows 2.x
-CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows 2.x'
+ECHO Starting Windows 3.0
+CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows 3.0'
 SET PATH=%PATH%;C:\WINDOWS;
+SET TEMP=C:\WINDOWS\TEMP
 C:\WINDOWS\WIN.COM
-GOTO END
-
-:WIN386.201
-ECHO Starting Windows/386 2.01 in 8086 mode with serial mouse
-CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows/386 2.01'
-CONFIG -SET MOUSE COM_MOUSE_MODEL=2BUTTON
-CONFIG -SET SERIAL SERIAL1=mouse
-SET PATH=%PATH%;C:\WIN386
-C:\WIN386\WIN86.COM
-GOTO END
-
-:WIN386
-ECHO Starting Windows/386 2.x in 8086 mode with PS/2 mouse
-CONFIG -SET SDL WINDOW_TITLEBAR PROGRAM='Windows/386 2.x'
-SET PATH=%PATH%;C:\WIN386
-C:\WIN386\WIN86.COM
 GOTO END
 
 :END
@@ -132,56 +145,63 @@ GOTO END
 
 ### Why are these settings used?
 
-| Setting                      | Purpose                                                                   |
-| ---------------------------- | ------------------------------------------------------------------------- |
-| `ver=4.0`                    | Reports DOS version 4.0, which is necessary for Windows 2.x compatibility. |
-| `ems=false`                  | Disables EMS memory emulation.                                                             |
-| `xms=false`                  | Disables XMS memory emulation.                                                             |
-| `umb=false`                  | Disables upper-memory blocks.                                             |
-| `expand_shell_variable=true` | Enables the shell-variable behaviour used by the configuration.           |
-| `memsize=16`                 | Provides a 16 MB DOSBox memory configuration.                             |
+| Setting                      | Purpose                                                                            |
+| ---------------------------- | ---------------------------------------------------------------------------------- |
+| `expand_shell_variable=true` | Enables the shell-variable behaviour used by the startup configuration.            |
+| `memsize=16`                 | Provides a 16 MB DOSBox memory configuration.                                      |
+| `machine=svga_et4000`        | Provides the recommended video adapter for Windows 3.0.                            |
+| `sbtype=sbpro1`              | Provides the Sound Blaster Pro hardware required by the known Multimedia Editions. |
+| `irq=10` / `dma=3`           | Required for the default Tandy Multimedia Edition sound configuration.             |
 
-The automatic startup section detects the installed Windows edition and launches the appropriate executable.
+The `autoexec` section detects whether standard Windows 3.0 or the Multimedia Edition is installed and launches the appropriate copy of `WIN.COM`.
 
-If you prefer to start Windows manually, the important commands are:
+If you prefer to start Windows manually, use:
 
-```text
+```dos
 C:\WINDOWS\WIN.COM
 ```
 
-or, for Windows/386 running in 8086 compatibility mode:
+or, for the Multimedia Edition:
 
-```text
-C:\WIN386\WIN86.COM
+```dos
+C:\MWINDOWS\WIN.COM
 ```
 
 ---
 
 # Installation
 
-The procedure below installs Windows 2.x into a DOSBox Staging folder mount.
+The procedure below installs Windows 3.0 into a DOSBox Staging folder mount.
 
-It is also possible to boot real DOS in DOSBox Staging and install Windows 2.x there. That configuration is particularly relevant if you want to use Windows/386's 386 features; see [Running Windows 2.x from real DOS](#running-windows-2x-from-real-dos).
+It is also possible to boot a real DOS installation in DOSBox Staging and run Windows 3.0 from there, but that configuration is not covered by this guide.
 
 ## Preparation: Recommended method
 
-**In short**: For the simplest installation, extract the contents of all Windows 2.x floppy images into a single `C:\INSTALL` directory, start DOSBox-Staging with the configuration file above, and run `C:\INSTALL\SETUP`.
+The easiest way to install the floppy-based versions of Windows 3.0 is to extract the contents of all installation disks into a single directory.
 
-**Step-by-step**: Start DOSBox-Staging with the above config file, and ensure the DOSBox-Staging virtual C: drive is mounted to a host folder:
+For example:
 
-The next step is to extract the contents of all the disk images and copy this content into a single folder, such as INSTALL. This is also useful if in the future you ever need to re-install Windows 1.0x. You can use any program that can open the disk image files to extract them, including DOSBox-Staging itself!
+```dos
+C:\INSTALL
+```
 
-For example, from the DOSBox-Staging terminal when using a 4 disk Windows version:
+This avoids having to swap floppy images while Windows SETUP is running and also provides a convenient copy of the installation files if Windows needs to be reinstalled later.
 
-Create the `INSTALL` directory:
+Start DOSBox Staging with the configuration above. The configuration mounts the directory containing `dosbox.conf` as the virtual `C:` drive.
 
-```bat
+### Copy the installation disks
+
+Create an `INSTALL` directory:
+
+```dos
 MKDIR INSTALL
 ```
 
 Then mount each disk image, copy its contents, and unmount it.
 
-```text
+For example, for a five-disk 1.2 MB release:
+
+```dos
 MOUNT A DISK01.IMG
 COPY A:\*.* C:\INSTALL
 MOUNT -U A
@@ -197,289 +217,410 @@ MOUNT -U A
 MOUNT A DISK04.IMG
 COPY A:\*.* C:\INSTALL
 MOUNT -U A
+
+MOUNT A DISK05.IMG
+COPY A:\*.* C:\INSTALL
+MOUNT -U A
 ```
 
-NOTE: Adjust both the disk image names and the amount of disks in the above example as required for the version you intend to use.
+Adjust the filenames and number of disks to match your Windows release.
 
 These commands perform the following steps:
-1. create an `INSTALL` directory
-2. mount a floppy disk image on the DOSBox-Staging virtual A: drive
-3. copy the contents of the floppy disk to the `INSTALL` folder
-4. unmount the floppy disk
-5. repeat steps 2-4 until all disks have been copied.
 
-The final two steps are to use the `SUBST` command to map the INSTALL folder on the emulated C: drive to the DOS drive A:. This is necessary as some early Windows 2.x SETUP programs expect its installation source to be presented as a floppy drive. Followed by the actual SETUP program to perform the installation.
+1. Create the `INSTALL` directory.
+2. Mount a floppy image as drive `A:`.
+3. Copy the contents of the disk to `C:\INSTALL`.
+4. Unmount the disk.
+5. Repeat the process for every installation disk.
 
-```bat
-SUBST A: INSTALL
+Once all disks have been copied, start the installer:
+
+```dos
+C:
+CD \INSTALL
+SETUP
+```
+
+![Windows 3.0 setup](https://user-images.githubusercontent.com/17701098/208112875-ce27b48a-149d-4447-8a45-fc8714984aac.png)
+
+### Alternative method: Mount all floppy images
+
+Windows 3.0 can also be installed directly from a set of floppy images.
+
+For example:
+
+```dos
+MOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG DISK05.IMG
 A:
 SETUP
 ```
 
-### Preparation: Alternative method
+When Windows SETUP asks for another disk, use `CTRL-F4` to switch to the next disk image and then tell SETUP to continue.
 
-Windows 2.x shipped on four to ten floppy disks, depending on version and media type.
-It is possible to mount them all and swap between them with a key combination, when prompted by the Windows SETUP program to swap the disk.
-But this is a laborious process, and DOSBox-Staging provides no feedback that the disk has been swapped or which disk is the current one (other than looking at the DOSBox-Staging LOG output).
+This method works, but is less convenient because DOSBox Staging does not provide an on-screen indication of which disk image is currently mounted.
 
-If you want to use this process, it is recommended to use high-density media types such as 1.2MB disk images to minimize the amount of disk swaps needed.
+Using the combined `C:\INSTALL` directory is therefore recommended.
 
-e.g., to mount a 4 disk Windows version to the A: drive:
-
-```bat
-MOUNT A DISK01.IMG DISK02.IMG DISK03.IMG DISK04.IMG
-A:
-SETUP
-```
-
-When SETUP prompts you to change a disk, press the key combination (by default CTRL-F4), to swap to the next disk in the sequence, and confirm to SETUP that the next disk is inserted.
+> **Note:** If SETUP asks for `mouse.SYS`, press **Cancel**, followed by **Ignore**. Windows 3.0 does not require the DOS Microsoft Mouse driver when running in the DOSBox Staging DOS environment.
 
 ---
 
-## Windows SETUP
+## Windows 3.0 Multimedia Edition installation
 
-The exact options shown by `SETUP` depend on the Windows edition.
+The Multimedia Edition was distributed on CD-ROM, making installation considerably simpler.
 
-### Windows/386 2.01
+The basic procedure is:
 
-The recommended options for DOSBox Staging are:
+1. Mount the CD image.
+2. Change to the `MWIN` directory.
+3. Run `SETUP`.
 
-1. Press **ENTER** to start the installation.
-2. Install to: `C:\WIN386`
-3. Computer:  **COMPAQ 80386-Based Personal computers**
-4. Display adapter:  **VGA 640x480**
-5. Select the appropriate keyboard layout.
-6. Select:  **Microsoft Bus or Serial Mouse**
-7. Confirm the settings with: **No Change**
-8. When asked about a printer, select: **Continue Setup**
-9. Select the appropriate country for regional settings.
+For example:
 
-### Windows 2.03
+```dos
+MOUNT -T CDROM D WIN30ME.ISO
+D:
+CD MWIN
+SETUP.EXE
+```
 
-For standard Windows 2.03:
+The installer will install the Multimedia Edition into `C:\MWINDOWS` by default.
 
-1. Select **Install on a hard disk**.
-2. Install to: `C:\WINDOWS`
-3. Computer: **IBM Personal System/2 Model 50, 60 or 80**
-4. Display adapter: **IBM (or 100% compatible) VGA (Video Graphics Array)**
-5. Select the appropriate keyboard layout.
-6. Select:
-   - **Microsoft Mouse connected to PS/2 Mouse Port**
-   - or:
-   - **IBM Personal Systems/2 Mouse**
-7. Confirm with: **No Change**
-8. When asked about a printer, select: **Continue Setup**
-9. Select the appropriate country for regional settings.
-10. Select: **Finish Setup**
+![Windows 3.0MM setup - Tandy OEM](https://user-images.githubusercontent.com/17701098/208112970-0ebae86b-a8b4-4d77-9bb1-b01c99a589f9.png)
 
-### Windows/386 2.03
+---
 
-For Windows/386 2.03:
+# Windows SETUP
 
-1. Select **Install on a hard disk**.
-2. Install to: `C:\WIN386`
-3. Computer: **IBM Personal System/2 Model 80**
-4. Display adapter: **VGA Video Graphics Array 640x480**
-5. Select the appropriate keyboard layout.
-6. Select:
-    - **Microsoft Mouse connected to PS/2 Mouse Port**
-    - or:
-    - **IBM Personal Systems/2 Mouse**
-7. Confirm with: **No Change**
-8. When asked about a printer, select: **Continue Setup**
-9. Select the appropriate country for regional settings.
-10. Select: **Finish Setup**
+The exact options presented by Windows SETUP vary between editions.
 
-### Windows/286 2.10 / 2.11
+For a standard Windows 3.0 installation, select the default VGA display driver during installation:
 
-For Windows/286 2.1x:
+* **Display:** VGA 640x480, 16 colors
 
-1. Select **Continue Setup**.
-2. Install to: 'C:\WINDOWS`
-3. Computer: **IBM Personal System/2 Model 50, 60 or 80**
-4. Select the appropriate keyboard layout
-5. For running from the DOSBox shell, select: **No extended memory**
-6. When asked about a printer, select: **Continue Setup**
-7. Select the appropriate country for regional settings.
-8. Select: **Finish Setup**
-9. Select: **No modification to AUTOEXEC.BAT**
-10. Select: **Continue without running Memset**
-
-### Windows/386 2.10 / 2.11
-
-For Windows/386 2.1x:
-
-1. Select **Continue Setup**.
-2. Install to: `C:\WIN386`
-3. Computer: **IBM Personal System/2 Model 80**
-4. Select the appropriate keyboard layout
-5. When asked about a printer, select: **Continue Setup**
-6. Select the appropriate country for regional settings.
-7. Select: **No modification to AUTOEXEC.BAT**
-8. Select: **Continue without running Memset**
+A higher-resolution or higher-colour video driver can be installed after Windows has been successfully installed.
 
 ---
 
 # Video
 
-The best standard video option that DOSBox Staging can offer is:
+The recommended DOSBox Staging video adapter for Windows 3.0 is the **Tseng Labs ET4000**.
 
-**VGA 640 × 480, 16 colours**
+The configuration above therefore uses:
 
-While there are no Windows 2.x drivers for any of the SVGA adapters that DOSBox-Staging can emulate, there is a [patch available](https://www.seasip.info/Windows/Win2x/) that can convert the Windows 2.x EGA or VGA driver to VESA 800x600 in 16 colors.
+```ini
+[dosbox]
+machine=svga_et4000
+```
+
+During the initial Windows installation, use the standard:
+
+```text
+VGA 640x480, 16 colour
+```
+
+driver.
+
+After installation, a compatible third-party Windows 3.0 video driver can be installed.
+
+The latest known Windows 3.0-compatible ET4000 drivers were released on January 15, 1992 and is available [here](http://vogonsdrivers.com/getfile.php?fileid=292&menustate=0).
+
+### Available ET4000 modes
+
+Depending on the driver and color depth selected, the ET4000 driver can provide modes including:
+
+| Resolution | Maximum color depth |
+| ---------- | ------------------- |
+| 640x480    | 16.7 million colors |
+| 800x600    | 65,000 colors       |
+| 1024x768   | 256 colors          |
+| 1280x1024  | 16 colors           |
+
+> **Important:** Do not select the ET4000 Turbo (`ETTURBO`) option during driver installation. This ET4000 variant is not supported by DOSBox Staging.
+
+### Choosing a color depth
+
+Although Windows 3.0 can operate at color depths greater than 256 colors with the appropriate video driver, some third-party Windows software does not work correctly at higher colour depths.
+
+If an application behaves incorrectly, try switching Windows back to **256 colors or fewer**.
+
+---
+
+# Sound
+
+## Windows 3.0
+
+Standard Windows 3.0 has very limited built-in sound support.
+
+It supports the PC Speaker, primarily for simple beep sounds.
+
+Some early Windows games access the PC Speaker directly rather than using a Windows sound driver and can therefore produce more complex sounds.
+
+Early versions of the [Sound Blaster software for Windows 3.0](http://mpolibbs.steptail.com/hardware/SOUND/CLABS/WIN30.ZIP) can also be installed. This provides a proprietary sound API used by applications such as the included Jukebox and Mixer.
+
+## Windows 3.0 Multimedia Edition
+
+The known Windows 3.0 Multimedia Editions require a **Sound Blaster Pro** configuration.
+
+Use:
+
+```ini
+[sblaster]
+sbtype=sbpro1
+```
+
+There are no known drivers for other sound cards, and the Multimedia Edition is not compatible with sound card drivers intended for other Windows versions.
+
+### Creative Labs edition
+
+During installation, the Creative Labs edition asks for the Sound Blaster Pro:
+
+* Base I/O port
+* IRQ
+* DMA
+
+Enter values matching the DOSBox Staging Sound Blaster configuration.
+
+### Tandy edition
+
+The Tandy edition only asks for the base I/O port during installation.
+
+It uses the following default settings:
+
+```text
+IRQ 10
+DMA 3
+```
+
+These are unusual settings, so either configure DOSBox Staging accordingly:
+
+```ini
+[sblaster]
+sbtype=sbpro1
+irq=10
+dma=3
+```
+
+or change the Windows configuration after installation.
+
+To use the more conventional IRQ 7 / DMA 1 configuration, edit:
+
+```text
+C:\MWINDOWS\SYSTEM.INI
+```
+
+and change the Sound Blaster settings accordingly.
+
+> **Important:** Incorrect IRQ or DMA settings can cause Windows to crash when playing sounds.
+
+### Multimedia software compatibility
+
+There is relatively little third-party software specifically supporting Windows 3.0 Multimedia Edition.
+
+When looking for compatible games or applications, check the packaging for support for:
+
+* Windows 3.0
+* Multimedia Windows
+* Windows MPC
+
+Some known examples include early Windows editions of:
+
+* [Mixed Up Mother Goose](https://www.mobygames.com/game/win3x/roberta-williams-mixed-up-mother-goose_)
+* [King’s Quest V](https://www.mobygames.com/game/win3x/kings-quest-v-absence-makes-the-heart-go-yonder)
+* [King's Quest VI](https://www.mobygames.com/game/win3x/kings-quest-vi-heir-today-gone-tomorrow)
+* [Space Quest IV](https://www.mobygames.com/game/win3x/space-quest-iv-roger-wilco-and-the-time-rippers)
+* [Laura Bow 2](https://www.mobygames.com/game/win3x/dagger-of-amon-ra)
+* [Freddy Pharkas](https://www.mobygames.com/game/win3x/freddy-pharkas-frontier-pharmacist)
+* [EcoQuest 1](https://www.mobygames.com/game/lost-secret-of-the-rainforest) (original CD-ROM edition)
+* [Battle Chess Enhanced CD-ROM](https://www.mobygames.com/game/win3x/battle-chess-enhanced-cd-rom)
+
+---
+
+# MIDI
+
+The Windows 3.0 Multimedia Edition can use MIDI playback through its Media Player application.
+
+By default, MIDI playback uses the Sound Blaster Pro OPL2 synthesizer.
+
+DOSBox Staging can instead provide MIDI playback through its integrated FluidSynth synthesizer or an external MIDI device.
+
+## Configure FluidSynth
+
+Add the following to `dosbox.conf`:
+
+```ini
+[midi]
+mididevice=fluidsynth
+
+[fluidsynth]
+soundfont=default.sf2
+```
+
+If this configuration is working, running:
+
+```dos
+MIXER
+```
+
+from the DOSBox Staging prompt should show an `FSYNTH` channel.
+
+If it does not, change the `soundfont=` setting to point to a valid MIDI soundfont on the host system.
+
+See the DOSBox Staging [MIDI documentation](../MIDI#soundfonts) for information about obtaining and configuring soundfonts.
+
+## Configure MIDI Mapper in Windows
+
+Inside Windows 3.0 Multimedia Edition:
+
+1. Open **Control Panel**.
+2. Open **MIDI Mapper**.
+3. Click **New...**.
+4. Enter a name, such as: `SBPro Ext MIDI`
+5. Leave the description blank if desired.
+6. Click **OK**.
+
+![image](https://user-images.githubusercontent.com/17701098/208109295-666ed1a0-84ef-4836-ac18-78885b9ce4f3.png)
+
+7. In the **MIDI Setup** window, set **Port Name** to: `SB MIDI Out`
+8. Set this for all 16 lines.
+9. Leave the active checkboxes enabled.
+10. Click **OK** and confirm the configuration.
+
+![image](https://user-images.githubusercontent.com/17701098/208109335-b9f2b346-7466-4788-8ce7-62c4806bef00.png)
+
+You can then use **Media Player** to play a MIDI file.
+
+For example:
+
+```text
+C:\MWINDOWS\MMDATA\CANYON.MID
+```
 
 ---
 
 # Mouse
 
-Except for the initial **Windows/386 2.01** release, Windows 2.x supports the IBM PS/2 mouse that DOSBox-Staging emulates by default. For the initial Windows/386 2.01 release it is necessary to configure DOSBox-Staging to emulate a serial mouse instead, and select an appropriate mouse model during Windows SETUP.
+DOSBox Staging provides mouse support automatically, but Windows 3.0 can optionally use an alternative mouse driver.
 
-DOSBox-Staging by default provides a DOS Mouse driver. However, Windows requires its own mouse driver to be used instead, which must be selected during Windows `SETUP`.
+The improved Windows mouse driver allows the mouse to move between the Windows window and the host desktop without locking it to the Windows window when running in windowed mode.
 
-Because of this change of mouse driver, you loose seamless mouse support when running DOSBox-Staging in windowed mode, and you must click in the DOSBox-Staging window for it to "capture" the mouse and allow it to be used by Windows.
-
-To release the mouse, you can (by default) press the middle mouse button or use the CTRL-F10 key combination.
-
-It is possible to set DOSBox-Staging to seamless mouse mode regardless, but this can cause some issues with the mouse cursor positioning, especially around the window borders.
-To enable this, add the following lines to your DOSBox-Staging config file:
-
-```ini
-[mouse]
-mouse_capture = seamless
-```
-
-If you find your mouse too sensitive in Windows 2.x, you may want to change the default sensitivity by setting something like `mouse_sensitivity = 60` (default value is 100) in the `[mouse]` section of your DOSBox-Staging config file.
-
-### Windows/386 2.01
-
-There is one mouse type supported by Windows/386 2.01 that can be used with DOSBox-Staging
-
-**Microsoft mouse**
-This is the mouse used in the config example. It supports up-to 2 mouse buttons.
-
-Set the following options in your DOSBox-Staging config:
-```ini
-[mouse]
-com_mouse_model = 2button
-
-[serial]
-serial1 = mouse
-```
-Or run the following commands from the DOSBox-Staging terminal:
-```bat
-CONFIG -SET MOUSE COM_MOUSE_MODEL=2BUTTON
-CONFIG -SET SERIAL SERIAL1=MOUSE
-```
-
-Then during Windows SETUP, when asked what kind of pointing device you have, select the "Microsoft Bus or Serial Mouse" option.
+See the [Windows 3.1x improved mouse driver](Windows-3.1x#mouse-improved-driver) documentation for details.
 
 ---
 
 # Printing
 
-Printing is not currently supported. DOSBox-Staging does not emulate a printer, as such Windows 2.x cannot print. The usual "print to file" workaround available in later Windows versions also is not supported by this release.
+DOSBox Staging does not emulate a printer. Windows 3.0 therefore cannot print directly via DOSBox Staging.
+
+A workaround is to configure Windows to print to a file using a PostScript printer driver. The resulting `.ps` file can then be processed on the host system and either printed or converted to PDF.
+
+## Install the PostScript printer
+
+1. Open **Control Panel**.
+2. Open **Printers**.
+3. Select: `QMS ColorScript 100`
+4. Click **Install...**.
+
+![Install printer](https://user-images.githubusercontent.com/17701098/208148294-8b777709-1cd5-4f18-b4d0-b06f986b91e5.png)
+
+5. When Windows asks for the setup disk, point it to the Windows installation files, for example: `C:\INSTALL`
+
+![Printer driver disk](https://user-images.githubusercontent.com/17701098/208148430-f515f020-feda-45b0-88e0-c3622bf449f3.png)
+
+6. Select the newly installed printer.
+7. Click **Configure...**.
+8. Select: `FILE:`
+9. Click **Setup...**.
+
+![Printer port setup](https://user-images.githubusercontent.com/17701098/208148801-4f08c8aa-bd32-44aa-a9de-a8a772442bb0.png)
+
+10. Confirm that the printer is still set to: `QMS ColorScript 100`
+11. Select an appropriate paper size.
+12. Click **OK** until you return to **Control Panel**.
+
+![Printer configuration](https://user-images.githubusercontent.com/17701098/208149311-f98d722d-1e80-4098-a0bb-3afdd2b72de8.png)
+
+When an application prints, Windows will display a **Print To File** dialog.
+
+Use a filename ending in: `.ps`
+
+If no path is specified, Windows will normally save the file in: `C:\WINDOWS`
+
+or, for the Multimedia Edition: `C:\MWINDOWS`
+
+![Printing to FILE](https://user-images.githubusercontent.com/17701098/208149797-3e953989-62b4-4f64-9651-75e9dceb1247.png)
+
+The resulting PostScript file can then be opened or converted on the host system.
+
+### Linux hosts
+
+Linux systems commonly have the necessary "ghostscript" PostScript tools available.
+
+### Windows hosts
+
+A PostScript viewer/converter such as [GSview](http://pages.cs.wisc.edu/~ghost/) can be used.
+
+### macOS hosts
+
+Recent versions of macOS no longer provide the same built-in PostScript support that earlier releases did.
+
+On current macOS versions, installing Ghostscript and using its `ps2pdf` utility is one way to convert the generated PostScript file to PDF.
 
 ---
 
 # Known issues
 
-## SETUP asks for an installation disk that is already present
+## SETUP asks for `mouse.SYS`
 
-Some versions of the Windows 2.x `SETUP` program have a bug where they cannot find files in the installation directory, even when all installation files have been copied to the hard disk.
+This is the DOS Microsoft Mouse driver.
 
-For example, `SETUP` may ask for the **Microsoft Windows Write and VM-Control Disk** even though its files are already in `C:\INSTALL`.
+When installing Windows 3.0 in DOSBox Staging's built-in DOS environment, it is not required.
 
-### Workaround
+Select:
 
-Exit the SETUP program and make the installation directory available as drive `A:`:
+1. **Cancel**
+2. **Ignore**
 
-```bat
-SUBST A C:\INSTALL
-A:
-SETUP
+## Windows asks for another installation disk
+
+If you installed from individual floppy images, press `CTRL-F4` to switch to the next mounted image.
+
+For a simpler installation, copy all installation disks into `C:\INSTALL` before running SETUP.
+
+## Windows crashes when playing Multimedia Edition sounds
+
+Check the Sound Blaster configuration.
+
+For the Tandy edition, either configure:
+
+```ini
+[sblaster]
+sbtype=sbpro1
+irq=10
+dma=3
 ```
 
-This will restart the SETUP program to continue the installation.
+or change `SYSTEM.INI` to use the alternative IRQ 7 / DMA 1 configuration.
 
----
+## A Windows application does not work correctly at high colour depth
 
-## Windows/386 reports "Unsupported DOS version"
+Some third-party Windows software is incompatible with colour depths greater than 256 colours.
 
-When running Windows/386 from DOSBox Staging's built-in DOS environment, start Windows with:
+Try using a 256-colour video mode.
 
-```bat
-WIN86.COM
-```
+## ET4000 driver causes problems
 
-Do **not** use:
-
-```bat
-WIN386.EXE
-```
-
-Windows/386 2.x can only run in 8086 compatibility mode in this emulated environment.
-
----
-
-## Windows/386 starts, but its 386 features are unavailable
-
-This is expected when using DOSBox Staging's built-in DOS environment.
-
-Windows/386's 386-specific protected-mode features require a real DOS environment.
-
-If you need actual 386 mode, boot a real DOS installation inside DOSBox Staging instead.
-
----
-
-## Windows 2.1x cannot use the HMA
-
-Windows 2.1x supports the High Memory Area (HMA).
-
-When running from the DOSBox Staging shell, however, the HMA is already in use. DOSBox Staging does not support the `DOS=LOW` `CONFIG.SYS` option needed to make the HMA available to Windows 2.1x.
-
-This limitation can be avoided by booting real DOS in DOSBox Staging.
-
----
-
-## Windows/386 2.1x reports that the memory configuration has changed
-
-Windows/386 2.1x may display a warning at startup saying that the memory configuration has been altered.
-
-When running from the DOSBox Staging shell, you must confirm this warning each time by clicking **OK**.
-
----
-
-# Running Windows 2.x from real DOS
-
-The limitations described above apply specifically to running Windows 2.x from DOSBox Staging's built-in DOS environment.
-
-It is also possible to boot a real DOS installation inside DOSBox Staging.
-
-This is useful when you need:
-
-* Windows/386's actual 386 protected-mode functionality.
-* HMA support in Windows 2.1x.
-
-Issues that you may encounter when running Windows 2.x from real DOS:
- - Windows 2.x refuses to run under DOS 5.0 or later unless `SETVER` is used to report a compatible DOS version. When using DOS 5.0 or later, load `SETVER` before starting Windows 2.x.
-- With DOS 5.0 or later, the DOS `HIMEM.SYS` driver normally occupies the HMA. To allow Windows 2.1x to use the HMA, add: `DOS=LOW` to `CONFIG.SYS`.
-
----
-
-# Historical version information
-- Windows/386 2.01 (1987-09-07) was an early Windows/386 release, specifically targeting the Compaq Deskpro 386. 
-- Windows 2.03 and Windows/386 2.03 (1987-11-16) adds additional drivers and support for IBM PC-Compatible systems. It also added support the the IBM PS/2 mouse.
-- Windows/286 2.10 and Windows/386 2.10 (1988-05-27) adds HMA support through the bundled `HIMEM.SYS` driver.
-- Windows/286 2.11 and Windows/386 2.11 (1989-03-13) included changes to memory management, AppleTalk support, and updated printer drivers intended to improve printing performance.
+Do not enable the ET4000 Turbo (`ETTURBO`) options. They are not compatible with DOSBox Staging's ET4000 emulation.
 
 ---
 
 # Resources
 
-* [Wikipedia: Windows 2.0](https://en.wikipedia.org/wiki/Windows_2.0)
-* [Wikipedia: Windows 2.1x](https://en.wikipedia.org/wiki/Windows_2.1x)
-* [BetaWiki: Windows 2.x](https://betawiki.net/wiki/Windows_2.x)
-* [OS/2 Museum: Windows/386 2.01](https://www.os2museum.com/wp/windows386-2-01/)
-* [Overview of Windows 1.x/2.x Applications](https://toastytech.com/guis/win2x.html)
+* [Wikipedia: Windows 3.0](https://en.wikipedia.org/wiki/Windows_3.0)
+* [BetaWiki: Windows 3.0](https://betawiki.net/Windows_3.0)
+* [BetaWiki: Windows 3.00a Multimedia Edition](https://betawiki.net/Windows_3.00a_Multimedia_Edition)
+* [Nerdy Pleasures: Windows 3.0 Multimedia Edition](https://nerdlypleasures.blogspot.com/)
 
-[Top]: Windows-2.x
+---
+
+[Top](#windows-30)
