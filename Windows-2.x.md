@@ -50,13 +50,13 @@ Generally the last version should be preferred, in this case Windows/286 2.11 or
 
 The Windows 2.x naming scheme can be confusing. The `/286` and `/386` suffixes describe the systems the editions were marketed for, but they do not necessarily prevent the software from running on earlier CPUs.
 
-| Edition	| Typical installation directory |	Start command under DOSBox Staging	| 386 features |
-|-------------|-----------------------|---------------------|-----------|
-| Windows/386 2.01	| C:\WIN386	| WIN86.COM	| Not available |
-| Windows 2.03	| C:\WINDOWS	| WIN.COM	| Not applicable |
-| Windows/386 2.03	| C:\WIN386	| WIN86.COM	| Not available |
-| Windows/286 2.10/2.11	| C:\WINDOWS	| WIN.COM	| Not applicable |
-| Windows/386 2.10/2.11	| C:\WIN386	| WIN86.COM	| Not available |
+| Edition               | Typical installation directory | Start command under DOSBox Staging | 386 features   |
+|-----------------------|--------------------------------|------------------------------------|----------------|
+| Windows/386 2.01	| C:\WIN386	                 | WIN86.COM                          | Not available  |
+| Windows 2.03	        | C:\WINDOWS                     | WIN.COM                            | Not applicable |
+| Windows/386 2.03	| C:\WIN386                      | WIN86.COM                          | Not available  |
+| Windows/286 2.10/2.11	| C:\WINDOWS                     | WIN.COM                            | Not applicable |
+| Windows/386 2.10/2.11	| C:\WIN386                      | WIN86.COM                          | Not available  |
 
 What do /286 and /386 mean?
 
@@ -130,14 +130,14 @@ GOTO END
 ```
 
 ### Why are these settings used?
-| Setting	| Purpose |
-|---------|-----------|
-| ver=4.0	| Reports DOS version 4.0, which is necessary for Windows 2.x compatibility. |
-| ems=false	| Disables EMS memory emulation. |
-| xms=false	| Disables XMS memory emulation. |
-| umb=false	| Disables upper-memory blocks. |
-| expand_shell_variable=true	| Enables the shell-variable behaviour used by the configuration. |
-| memsize=16 |	Provides a 16 MB DOSBox memory configuration. |
+| Setting                    | Purpose                                                                    |
+|----------------------------|----------------------------------------------------------------------------|
+| ver=4.0                    | Reports DOS version 4.0, which is necessary for Windows 2.x compatibility. |
+| ems=false                  | Disables EMS memory emulation.                                             |
+| xms=false                  | Disables XMS memory emulation.                                             |
+| umb=false                  | Disables upper-memory blocks.                                              |
+| expand_shell_variable=true | Enables the shell-variable behaviour used by the configuration.            |
+| memsize=16                 | Provides a 16 MB DOSBox memory configuration.                              |
 
 The automatic startup section detects the installed Windows edition and launches the appropriate executable.
 
