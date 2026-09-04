@@ -23,12 +23,13 @@ This page explains how to install and run Microsoft Windows 2.x with DOSBox Stag
 
 Windows 2.0x was Microsoft's second major release of the Windows graphical operating environment, initially released in 1987. It introduced various new features, such as:
 
-Overlapping windows (Windows 1.x only supported tiled windows)
-Minimization and maximization of windows.
-Improved keyboard shortcuts
-Improved shell design
-VGA graphics support
-LIM EMS 4.0 memory support
+* Overlapping windows (Windows 1.x only supported tiled windows)
+* Minimization and maximization of windows.
+* Improved keyboard shortcuts
+* Improved shell design
+* VGA graphics support
+* LIM EMS 4.0 memory support
+
 > **Important**: Windows/386 can be run under DOSBox Staging's built-in DOS environment, but only in 8086 compatibility mode. Its 386-specific protected-mode features require booting a real DOS installation in DOSBox Staging.
 
 ## Quick start
