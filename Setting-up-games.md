@@ -717,28 +717,6 @@ Note 1: Command & Conquer (1995) was released as **freeware** in 2007.  You can 
 
 Note 2: GDI stands for the **fictional** [Global Defense Initiative](https://cnc.fandom.com/wiki/Global_Defense_Initiative), while the [Brotherhood of Nod](https://cnc.fandom.com/wiki/Brotherhood_of_Nod) is the GDI's **fictional** nemesis.
 
-Note 3: Command & Conquer (1995) supports the use of **multiple CD-ROM drives**. Having both CD-ROM disc images imgmounted ensures that the game will never ask you to swap discs.
-
-```
-z:
-imgmount d path\to\DOSCNC_GDI.iso -t cdrom
-imgmount e path\to\DOSCNC_Nod.iso -t cdrom
-c:
-cd comcon
-C&C.EXE
-```
-`z:` changes to the Z drive which is where the Imgmount command is located.
-
-`imgmount d path\to\DOSCNC_GDI.iso -t cdrom` imgmounts the *first* of two CD-ROM disc images, that C&C **requires** in order to run, as your D drive. Replace **path\to\DOSCNC_GDI.iso** with the specific location of the iso file on your system.
-
-`imgmount e path\to\DOSCNC_Nod.iso -t cdrom` imgmounts the *second* of two CD-ROM disc images, that C&C **requires** in order to run, as your E drive. Replace **path\to\DOSCNC_Nod.iso** with the specific location of the iso file on your system.
-
-`c:` changes to the C drive.
-
-`cd comcon` changes to the Command & Conquer game folder.
-
-`C&C.EXE` runs Command & Conquer itself.
-
 ## Commander Keen 1, 2, and 3: Invasion of the Vorticons
 
 Commander Keen 1, 2, and 3 sound their best with pcspeaker's `impulse` setting. The following three separate .bat files will run their respective Commander Keen episodes with impulse pcspeaker enabled:
