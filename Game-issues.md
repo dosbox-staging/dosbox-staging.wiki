@@ -152,6 +152,7 @@
   - [The Elder Scrolls: Daggerfall](#the-elder-scrolls-daggerfall)
   - [The Forgotten Land](#the-forgotten-land)
   - [The Terminator (1991)](#the-terminator-1991)
+  - [Theme Park](#theme-park)
   - [Tie Fighter](#tie-fighter)
   - [Time Warriors](#time-warriors)
   - [Tomb Raider 1](#tomb-raider-1)
@@ -3762,6 +3763,27 @@ In `dosbox-staging.conf`, set `ems = false` **and** `xms = true`.
 In `dosbox-staging.conf`, set `core = normal` **and** `cputype = 386_prefetch`.
 
 [[Top]]
+
+---
+
+## Theme Park
+
+### Crashing During Gameplay
+
+The default DOSBox Staging configuration will cause the game to lockup after a short time playing.  It has been suggested in the GOG Forums to limit DOSBox Memory Allocation for the game to less than 16 MB:
+
+```
+[dosbox]
+memsize = 8
+```
+
+The dosbox.conf file that comes with the GOG package sets a cycles limit:
+
+```
+[cpu]
+cpu_cycles           = 7000
+cpu_cycles_protected = 7000
+```
 
 ---
 
