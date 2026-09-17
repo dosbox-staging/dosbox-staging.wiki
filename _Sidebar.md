@@ -6,7 +6,6 @@
 ### How-to's
 * [Adding utilities](Adding-utilities)
 * [Applications](Applications)
-* [Config file examples](Config-file-examples)
 * [Dual-mouse gaming](Dual-mouse-gaming)
 * [Joysticks and Gamepads](Joysticks)
 * [Keymapper](Keymapper)
