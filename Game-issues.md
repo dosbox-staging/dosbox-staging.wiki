@@ -2913,7 +2913,7 @@ https://github.com/dosbox-staging/dosbox-staging/assets/1557255/35682ed2-bb46-4c
 
 I. In `dosbox-staging.conf`, set `innovation = off`.
 
-II Save and close `dosbox-staging.conf`.
+II. Save and close `dosbox-staging.conf`.
 
 III. Open Dosbox-Staging 0.83 or later.
 
