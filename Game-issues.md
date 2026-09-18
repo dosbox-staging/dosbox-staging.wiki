@@ -2909,6 +2909,15 @@ cpu_cycles = 120000
 
 https://github.com/dosbox-staging/dosbox-staging/assets/1557255/35682ed2-bb46-4c07-a3ea-a19d1a9ce088
 
+### Fixing stuck menu navigation and flippers in Pro Pinball: the Web
+
+I. In `dosbox-staging.conf`, set `innovation = off`.
+
+II Save and close `dosbox-staging.conf`.
+
+III. Open Dosbox-Staging 0.83 or later.
+
+IV. Navigate to the Pro Pinball: the Web game folder and run the game as normal.
 
 [[Top]]
 
