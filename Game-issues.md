@@ -744,18 +744,19 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 * `mount -u d`
 
-5. Navigate to your Beneath a Steel Sky game folder and run `skydrv.com cfg=.`
+5. Navigate to your Beneath a Steel Sky game folder and run `skydrv.com CFG=.`
+
+* Important: You must use **uppercase** `CFG`! This is a quirk of the game — the game’s code looks for the `CFG=` parameter in a case-sensitive manner and will ignore lowercase `cfg=` (e.g., if you’ve configured the game for a non-English language, using lowercase `cfg=` will not load the configuration and the game will revert to English subtitles).
 
 * The `skydrv.com` program will search for the game files in your `c:\sky` folder and then run Beneath a Steel Sky without needing the CDROM in order to start the game. 
 
-For subsequent playthroughs, create a batch file that includes the following commands to run Beneath a Steel Sky without needing the CDROM:
+For subsequent playthroughs, create a batch file that includes the following commands to run Beneath a Steel Sky without needing the CDROM.
 
 ```
 c:
 cd sky
-skydrv.com cfg=.
+skydrv.com CFG=.
 ```
-
 ### Preventing audio stuttering in Beneath a Steel Sky's intro sequence
 
 Set `cpu_cycles_protected = 4000` in `dosbox-staging.conf`.
