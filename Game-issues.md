@@ -726,17 +726,19 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 ### Running Beneath a Steel Sky without the CDROM
 
 
-1. Download [skydrv.zip](https://github.com/user-attachments/files/16470781/skydrv.zip) and extract the file `skydrv.com` into your Beneath a Steel Sky game folder on your C drive to be mounted:  
+1. Download [skydrv.zip](https://github.com/user-attachments/files/16470781/skydrv.zip) and extract the file `skydrv.com` into your Beneath a Steel Sky game folder.
 
-* For example: `c:\sky`
+2. Open Dosbox-Staging, mount your dosgames folder as the C drive, then mount the Beneath the Steel Sky CDROM image as the D drive: 
 
-2. Open Dosbox-Staging and imgmount the Beneath the Steel Sky CDROM image as the D drive: 
+* `mount c path\to\dosgamesfolderhere`
 
 * `mount d path\to\steelsky.iso`
 
+* Replace **path\to\dosgamesfolderhere** with the location of your DOS games folder on your system.
+
 * Replace **path\to\steelsky.iso** with the location of the game ISO on your system.
 
-3. Copy the CDROM's contents to your `c:\sky` folder: 
+3. Copy the CDROM's contents to your Beneath a Steel Sky game folder, for example: `c:\sky`: 
 
 * `copy d:\*.* c:\sky`
 
@@ -750,7 +752,11 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 
 * The `skydrv.com` program will search for the game files in your `c:\sky` folder and then run Beneath a Steel Sky without needing the CDROM in order to start the game. 
 
-For subsequent playthroughs, create a batch file that includes the following commands to run Beneath a Steel Sky without needing the CDROM.
+For subsequent playthroughs:
+
+I. Add `mount c path\to\dosgamesfolderhere` to the `[autoexec]` section of `dosbox-staging.conf` so that your DOS game folder is auto-mounted every time Dosbox-Staging is run. Make sure to replace **path\to\dosgamesfolderhere** with the location of your DOS games folder on your system accordingly.
+
+II. Create a batch file that includes the following commands to run Beneath a Steel Sky without the CDROM:
 
 ```
 c:
