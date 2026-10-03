@@ -83,6 +83,7 @@
   - [Hexen: Beyond Heretic](#hexen-beyond-heretic)
   - [Hi-Octane](#hi-octane)
   - [Hostages (USA: Hostage: Rescue Mission)](#hostages-usa-hostage-rescue-mission)
+  - [Igor: Objective Uikokahonia](#igor-objective-uikokahonia)
   - [In the 1st Degree](#in-the-1st-degree)
   - [Indiana Jones and His Desktop Adventures (Win3.1)](#indiana-jones-and-his-desktop-adventures-win31)
   - [Jazz Jackrabbit 1](#jazz-jackrabbit-1)
@@ -1971,6 +1972,16 @@ vmem_delay = on
 [cpu]
 cpu_cycles = 1500
 ```
+
+[[Top]]
+
+---
+
+## Igor: Objective Uikokahonia
+
+### Fixing sound issues
+
+In `dosbox-staging.conf`, set `sbtype = sbpro2`.
 
 [[Top]]
 
