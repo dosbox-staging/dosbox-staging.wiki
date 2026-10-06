@@ -1079,6 +1079,8 @@ While starting the game, Dosbox will freeze and spew a bunch of "Illegal Write" 
 
 In `dosbox-staging.conf`, set `builtin_dos_mouse_driver_move_threshold = 2 1` **and** `mouse_sensitivity = 100 50`.
 
+Alternatively, setting `mouse_sensitivity = 130,65`, or any X-axis value twice that of the Y-axis value, without changing `builtin_dos_mouse_driver_move_threshold = 1` resolves the issue as well.
+
 [[Top]]
 
 ---
