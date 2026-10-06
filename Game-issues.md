@@ -1075,6 +1075,10 @@ Note: Replace the **`path\to\CD*`** lines with the relevant locations on your sy
 
 While starting the game, Dosbox will freeze and spew a bunch of "Illegal Write" errors in the status window for a couple seconds until actually launching the game. To fix this, you must delete files `UNIVBE.DRV` and `UVCONFIG.DAT` from directory `<GAME DIRECTORY>\SETTINGS`. This forces UNIVBE to do another video card discovery process which fixes the issue.
 
+### Fixing slow horizontal mouse movement and fast vertical mouse movement
+
+In `dosbox-staging.conf`, set `builtin_dos_mouse_driver_move_threshold = 2 1` **and** `mouse_sensitivity = 100 50`.
+
 [[Top]]
 
 ---
