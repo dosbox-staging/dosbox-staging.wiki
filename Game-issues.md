@@ -40,6 +40,7 @@
   - [Blood](#blood)
   - [Broken Sword 1: The Shadow of the Templars](#broken-sword-1-the-shadow-of-the-templars)
   - [CHAMP Galagon](#champ-galagon)
+  - [Championship Manager: Season 97/98](#championship-manager-season-9798)
   - [Chaos Engine](#chaos-engine)
   - [Chasm: The Rift](#chasm-the-rift)
   - [Chessmaster 3000](#chessmaster-3000)
@@ -914,6 +915,32 @@ ipx = false
 [speaker]
 pcspeaker = none
 ```
+
+[[Top]]
+
+---
+
+## Championship Manager: Season 97/98
+
+### Updating CM97/98 to the game's latest version 2.93
+
+To update Championship Manager: Season 97/98 to version 2.93, the latest version of the game:
+
+I. Download [cm98_upd.zip](https://github.com/user-attachments/files/33312301/cm98_upd.zip) and extract the entire contents of the zip file to the game folder. Also verify that the file `PATCHZIP.EXE` is now present in the Championship Manager: Season 97/98 game folder. 
+
+II. Open Dosbox-Staging and mount either your Season 97/98 physical CD-ROM or CD-ROM disc image.
+
+Examples: `mount d d:\ -t cdrom` or `mount d c:\games\cm98\cm98.iso`
+
+Note 1: Replace `d:\` with the physical drive letter or mount point of the optical disc drive as reported by Windows, MacOS, Linux etc.
+
+Note 2: Replace **c:\games\cm98\cm98.iso** with the relevant location of the iso file on the user's system.
+
+III. After successfully mounting the game's physical CD-ROM or CD-ROM disc image in Dosbox-Staging, navigate to the Season 97/98 game folder.
+
+IV. In the game folder, type `PATCHZIP.EXE` and press `Enter`.
+
+V. After the game is patched, the main options screen will show **v2.93** in the top left hand corner of the screen.
 
 [[Top]]
 
