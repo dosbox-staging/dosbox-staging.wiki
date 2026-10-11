@@ -3855,7 +3855,7 @@ In `dosbox-staging.conf`, set `builtin_dos_mouse_driver_model = 3button`.
 
 ### Unofficial SVGA high-resolution port
 
-For unofficial SVGA support in Tornado, visit [SVGA Tornado: Digital Integration Tornado & Desert Storm in High-Resolution 800x600 VESA](https://github.com/amalahama/SVGA-Tornado-Release#svga-tornado-digital-integration-tornado--desert-storm-in-high-resolution-800x600-vesa).
+Visit [SVGA Tornado: Digital Integration Tornado & Desert Storm in High-Resolution 800x600 VESA](https://github.com/amalahama/SVGA-Tornado-Release#svga-tornado-digital-integration-tornado--desert-storm-in-high-resolution-800x600-vesa).
 
 [[Top]]
 
