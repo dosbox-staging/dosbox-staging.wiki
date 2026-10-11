@@ -4036,7 +4036,7 @@ To fix the issue, set `sbtype = sbpro2` in `dosbox-staging.conf`.
 
 ## Witchaven I & II
 
-The games are infamous for being buggy. Fortunately, the source code to both games has been made available to the public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The file is available on [ETTiNGRiNDER's Fortress](https://web.archive.org/web/20250421101437/https://ettingrinder.youfailit.net/wh-egwhaven.html), or alternatively [here](https://github.com/user-attachments/files/28916891/egwhaven_13b_run.zip) as a `.zip` file.
+The games are infamous for being buggy. Fortunately, the source code to both games has been made available to the public thanks to former Capstone employee **Les Bird**. This allowed **ETTiNGRiNDER** and the community to fix many of those bugs. Thanks to all of them. The outcome is a patch called after **EGwhaven**. The file is available on [ETTiNGRiNDER's Fortress](https://web.archive.org/web/20220813051813/https://ettingrinder.youfailit.net/wh-egwhaven.html), or alternatively [here](https://github.com/user-attachments/files/28916891/egwhaven_13b_run.zip) as a `.zip` file.
 
 From the `README.TXT` included:
 ```txt
