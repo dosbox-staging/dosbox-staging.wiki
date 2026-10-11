@@ -3841,7 +3841,7 @@ This issue was fixed with the implementation of seeking in the MSCDEX driver for
 
 ### Fixing Tomb Raider crashing when accessing the inventory in `ems` mode
 
-To avoid the inventory crash in `xms` mode, you will need to set `ems = false` ***and*** `xms = true` in `dosbox-staging.conf`.
+To avoid the inventory crash in `ems` mode, you will need to set `ems = false` ***and*** `xms = true` in `dosbox-staging.conf`.
 
 [[Top]]
 
