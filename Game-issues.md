@@ -34,6 +34,7 @@
   - [Atlantis: The Lost Tales](#atlantis-the-lost-tales)
   - [Bad Cat](#bad-cat)
   - [BAO Flight Simulator - Flight Shop Addon](#bao-flight-simulator---flight-shop-addon)
+  - [Battlehawk 1942](#battlehawk-1942)
   - [Beneath a Steel Sky](#beneath-a-steel-sky)
   - [Big Red Racing](#big-red-racing)
   - [Blake Stone: Aliens of Gold and Planet Strike](#blake-stone-aliens-of-gold-and-planet-strike)
@@ -718,6 +719,16 @@ The game is unresponsive to mouse movement in DOSBox. Even after increasing mous
 2. Open Dosbox-Staging.
 3. Install Microsoft Flight Simulator 5 which can be done from DOS or Windows 3.1.
 4. Install the Flight Shop Addon in Windows 3.1 **only**.
+
+[[Top]]
+
+---
+
+## Battlehawk 1942
+
+### Fixing video degradation after quitting Battlehawk 1942 and running Microsoft Diagnostics
+
+To fix the previously described video degradation, type `MODE COLS=80 LINES=25` at the Dosbox-Staging command prompt and press `Enter`.
 
 [[Top]]
 
