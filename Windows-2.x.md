@@ -78,7 +78,7 @@ Here is an example DOSBox-Staging configuration file for use with Windows 2.x. S
 
 ```ini
 [dos]
-ver=4.0
+ver=3.1
 ems=false
 xms=false
 umb=false
@@ -132,7 +132,7 @@ GOTO END
 ### Why are these settings used?
 | Setting                    | Purpose                                                                    |
 |----------------------------|----------------------------------------------------------------------------|
-| ver=4.0                    | Reports DOS version 4.0, which is necessary for Windows 2.x compatibility. |
+| ver=3.1                    | Reports DOS version 3.1, which is necessary for Windows 2.x compatibility. |
 | ems=false                  | Disables EMS memory emulation.                                             |
 | xms=false                  | Disables XMS memory emulation.                                             |
 | umb=false                  | Disables upper-memory blocks.                                              |
