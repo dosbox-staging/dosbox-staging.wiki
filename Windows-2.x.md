@@ -451,7 +451,7 @@ Issues that you may encounter when running Windows 2.x from real DOS:
 # Historical version information
 
 * Windows/386 2.01 (1987-09-07) was an early Windows/386 release, specifically targeting the Compaq Deskpro 386.
-* Windows 2.03 and Windows/386 2.03 (1987-11-16) adds additional drivers and support for IBM PC-Compatible systems. It also added support the the IBM PS/2 mouse.
+* Windows 2.03 and Windows/386 2.03 (1987-11-16) adds additional drivers and support for IBM PC-Compatible systems. It also added support for the IBM PS/2 mouse.
 * Windows/286 2.10 and Windows/386 2.10 (1988-05-27) adds HMA support through the bundled HIMEM.SYS driver.
 * Windows/286 2.11 and Windows/386 2.11 (1989-03-13) included changes to memory management, AppleTalk support, and updated printer drivers intended to improve printing performance.
 
