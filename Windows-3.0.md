@@ -112,7 +112,7 @@ sbtype=sbpro1
 [autoexec]
 @ECHO OFF
 
-REM Change this path to the directory which will contain your Windows 1.0x installation
+REM Change this path to the directory which will contain your Windows 3.0 installation
 MOUNT C /home/myuser/winroot
 
 C:
