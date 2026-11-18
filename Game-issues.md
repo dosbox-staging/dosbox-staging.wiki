@@ -789,6 +789,16 @@ Set `cpu_cycles_protected = 4000` in `dosbox-staging.conf`.
 
 Set `cpu_cycles_protected = 166000` in `dosbox-staging.conf`.
 
+### Brrfix wobbly camera patch for the DOS version of Big Red Racing
+
+I. Download the file `brr-dos-patch-0.1.0.zip` from the [Brrfix Github page](https://github.com/reeshub/brrfix/tags). 
+
+II. Extract the file `BRRPATCH.EXE` into the Big Red Racing game folder that contains `RACING.EXE`.
+
+III. Open Dosbox-Staging, navigate to the Big Red Racing game folder, and run `BRRPATCH.EXE`.
+
+IV. After the patching is complete, run `RACING.EXE` as normal.
+
 [[Top]]
 
 ---
