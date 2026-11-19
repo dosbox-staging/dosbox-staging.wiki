@@ -3285,6 +3285,13 @@ core    = normal
 
 Once you're done, simply revert back to any previous values you had; otherwise, the games will not run properly.
 
+### SVGA patch that fixes memory corruption, crashes and distorted polygons
+
+I. Go to the [Screamer SVGA patch Gitlab page](https://gitlab.com/ergoithz/screamer-patch/-/tags) and download the file `screamer-svga.bps`.
+
+II. Follow [these instructions](https://gitlab.com/ergoithz/screamer-patch/#installation) to apply the SVGA patch file `screamer-svga.bps` to the game's executable file `STARTH.EXE`.
+
+III. Open Dosbox-Staging, navigate to the Screamer game folder, and run `STARTH.EXE` as normal.
 
 [[Top]]
 
